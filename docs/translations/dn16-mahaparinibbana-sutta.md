@@ -18,7 +18,7 @@
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
 - Draft status: this edition is being translated one recitation section at a
-  time. It is not yet published on the reader. Sections 1 to 3 of 6 are
+  time. It is not yet published on the reader. Sections 1 to 4 of 6 are
   complete.
 
 ## Translation
@@ -2211,3 +2211,539 @@ on to say:
 > and make an end of dissatisfaction."
 
 The third recitation section is finished.
+
+### The Elephant's Look
+
+Then the Buddha dressed in the morning, took his bowl and robe, and went into
+Vesālī for alms. After the meal, on his return from almsround, he turned his
+whole body to look back at Vesālī, the way an elephant looks. Then he said to
+Venerable Ānanda:
+
+"Ānanda, this will be the Tathāgata's last look at Vesālī. Come, Ānanda. Let's
+go to Bhaṇḍa Village."
+
+"Yes, Bhante," Ānanda replied.
+
+### Four Things at Bhaṇḍa Village
+
+Then the Buddha went to Bhaṇḍa Village together with a large bhikkhu sangha,
+and stayed there. There the Buddha said to the bhikkhus:
+
+"Bhikkhus, because we did not understand and penetrate four things, you and I
+have wandered and roamed for such a long time. Which four?
+
+Bhikkhus, because we did not understand and penetrate noble conduct, you and I
+have wandered and roamed for such a long time.
+
+Because we did not understand and penetrate noble unification of mind, you and
+I have wandered and roamed for such a long time.
+
+Because we did not understand and penetrate noble discernment, you and I have
+wandered and roamed for such a long time.
+
+Because we did not understand and penetrate noble release, you and I have
+wandered and roamed for such a long time.
+
+But now, bhikkhus, noble conduct has been understood and penetrated. Noble
+unification of mind has been understood and penetrated. Noble discernment has
+been understood and penetrated. Noble release has been understood and
+penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
+becoming is worn away. Now there is no more renewed becoming."
+
+That is what the Buddha said. When the Sugata had said this, the Teacher went
+on to say:
+
+> "Conduct, unification of mind, discernment,
+> and unsurpassed release:
+> these things were understood
+> by Gotama the renowned.
+>
+> So the Buddha, knowing them directly,
+> taught the Dhamma to the bhikkhus.
+> The Teacher, who made an end of dissatisfaction,
+> the one with vision, is fully quenched."
+
+While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
+to the bhikkhus:
+
+"This is conduct. This is unification of mind. This is discernment.
+Unification of mind that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in unification of mind bears great fruit
+and great benefit. A mind that is steeped in discernment is completely
+released from the outflows: the sensual outflow, the outflow of becoming, and
+the outflow of ignorance."
+
+### Four Great References
+
+When the Buddha had stayed at Bhaṇḍa Village as long as he wished, he said to
+Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Hatthi Village, Amba Village, Jambu Village, and on
+to Bhoganagara."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Bhoganagara together with a large bhikkhu sangha.
+There he stayed at the Ānanda shrine. There the Buddha said to the bhikkhus:
+
+"Bhikkhus, I will teach you four great references. Listen, and pay close
+attention. I will speak."
+
+"Yes, Bhante," the bhikkhus replied.
+
+The Buddha said this:
+
+"Bhikkhus, suppose a bhikkhu were to say: 'Friends, I heard and learned this
+from the Buddha's own mouth: this is the Dhamma, this is the training, this is
+the Teacher's instruction.'
+
+Bhikkhus, you should neither approve nor dismiss what that bhikkhu says.
+Without approving or dismissing it, learn its words and phrases well. Then
+check them against the discourses and compare them with the training.
+
+If, when you check them against the discourses and compare them with the
+training, they do not fit the discourses or agree with the training, you
+should conclude: 'Clearly this is not the word of the Buddha. This bhikkhu got
+it wrong.' And you should reject it.
+
+If, when you check them against the discourses and compare them with the
+training, they fit the discourses and agree with the training, you should
+conclude: 'Clearly this is the word of the Buddha. This bhikkhu got it right.'
+Bhikkhus, you should remember this as the first great reference.
+
+Next, bhikkhus, suppose a bhikkhu were to say: 'In such and such a monastery
+lives a Saṅgha with senior bhikkhus and leaders. I heard and learned this from
+that Saṅgha in person: this is the Dhamma, this is the training, this is the
+Teacher's instruction.'
+
+Bhikkhus, you should neither approve nor dismiss what that bhikkhu says.
+Without approving or dismissing it, learn its words and phrases well. Then
+check them against the discourses and compare them with the training.
+
+If, when you check them against the discourses and compare them with the
+training, they do not fit the discourses or agree with the training, you
+should conclude: 'Clearly this is not the word of the Buddha. That Saṅgha got
+it wrong.' And you should reject it.
+
+If, when you check them against the discourses and compare them with the
+training, they fit the discourses and agree with the training, you should
+conclude: 'Clearly this is the word of the Buddha. That Saṅgha got it right.'
+Bhikkhus, you should remember this as the second great reference.
+
+Next, bhikkhus, suppose a bhikkhu were to say: 'In such and such a monastery
+live several senior bhikkhus who are learned, who have received the tradition,
+and who have memorized the Dhamma, the training, and the outlines. I heard and
+learned this from those senior bhikkhus in person: this is the Dhamma, this is
+the training, this is the Teacher's instruction.'
+
+Bhikkhus, you should neither approve nor dismiss what that bhikkhu says.
+Without approving or dismissing it, learn its words and phrases well. Then
+check them against the discourses and compare them with the training.
+
+If, when you check them against the discourses and compare them with the
+training, they do not fit the discourses or agree with the training, you
+should conclude: 'Clearly this is not the word of the Buddha. Those senior
+bhikkhus got it wrong.' And you should reject it.
+
+If, when you check them against the discourses and compare them with the
+training, they fit the discourses and agree with the training, you should
+conclude: 'Clearly this is the word of the Buddha. Those senior bhikkhus got
+it right.' Bhikkhus, you should remember this as the third great reference.
+
+Next, bhikkhus, suppose a bhikkhu were to say: 'In such and such a monastery
+lives a single senior bhikkhu who is learned, who has received the tradition,
+and who has memorized the Dhamma, the training, and the outlines. I heard and
+learned this from that senior bhikkhu in person: this is the Dhamma, this is
+the training, this is the Teacher's instruction.'
+
+Bhikkhus, you should neither approve nor dismiss what that bhikkhu says.
+Without approving or dismissing it, learn its words and phrases well. Then
+check them against the discourses and compare them with the training.
+
+If, when you check them against the discourses and compare them with the
+training, they do not fit the discourses or agree with the training, you
+should conclude: 'Clearly this is not the word of the Buddha. That senior
+bhikkhu got it wrong.' And you should reject it.
+
+If, when you check them against the discourses and compare them with the
+training, they fit the discourses and agree with the training, you should
+conclude: 'Clearly this is the word of the Buddha. That senior bhikkhu got it
+right.' Bhikkhus, you should remember this as the fourth great reference.
+
+Bhikkhus, you should remember these four great references."
+
+While the Buddha was staying at Bhoganagara at the Ānanda shrine, he often
+gave this Dhamma talk to the bhikkhus:
+
+"This is conduct. This is unification of mind. This is discernment.
+Unification of mind that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in unification of mind bears great fruit
+and great benefit. A mind that is steeped in discernment is completely
+released from the outflows: the sensual outflow, the outflow of becoming, and
+the outflow of ignorance."
+
+### Cunda's Meal
+
+When the Buddha had stayed at Bhoganagara as long as he wished, he said to
+Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Pāvā."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Pāvā together with a large bhikkhu sangha. There he
+stayed in the mango grove of Cunda the smith.
+
+Cunda the smith heard that the Buddha had arrived at Pāvā and was staying in
+his mango grove. He went to the Buddha, bowed, and sat down to one side. As he
+sat there, the Buddha taught him with a Dhamma talk. He showed him the Dhamma,
+encouraged him, inspired him, and gladdened him. Then Cunda said to the
+Buddha:
+
+"Bhante, would the Buddha and the bhikkhu sangha please accept tomorrow's meal
+from me?"
+
+The Buddha accepted by staying silent.
+
+Cunda understood that he had accepted. He got up from his seat, bowed, walked
+around him with his right side toward him, and left.
+
+When the night had passed, Cunda had fine food prepared in his own house, both
+hard and soft, and a large amount of a dish called sūkaramaddava. Then he had
+the time announced to the Buddha: "It is time, Bhante. The meal is ready."
+
+Then in the morning the Buddha dressed, took his bowl and robe, and went with
+the bhikkhu sangha to Cunda's house. There he sat on the seat prepared for him
+and said to Cunda:
+
+"Cunda, serve me the sūkaramaddava you have prepared. Serve the bhikkhu sangha
+the other food you have prepared, both hard and soft."
+
+"Yes, Bhante," Cunda replied. He served the Buddha the sūkaramaddava he had
+prepared, and served the bhikkhu sangha the other food, both hard and soft.
+
+Then the Buddha said to Cunda:
+
+"Cunda, bury the rest of the sūkaramaddava in a pit. Cunda, I see no one in
+this world, with its devas, Māras, and Brahmās, among this population with its
+ascetics and brahmins, its gods and humans, who could eat it and properly
+digest it, except the Tathāgata."
+
+"Yes, Bhante," Cunda replied. He buried the rest of the sūkaramaddava in a
+pit. Then he went to the Buddha, bowed, and sat down to one side. The Buddha
+taught him with a Dhamma talk. He showed him the Dhamma, encouraged him,
+inspired him, and gladdened him. Then he got up from his seat and left.
+
+### The Last Illness
+
+After the Buddha had eaten Cunda the smith's meal, a severe illness arose in
+him, with bloody diarrhea. He had strong, sharp pains, close to death. But he
+endured them with remembering and clear knowing, without being troubled. Then
+the Buddha said to Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Kusinārā."
+
+"Yes, Bhante," Ānanda replied.
+
+> I have heard that after eating the meal
+> of Cunda the smith,
+> the steadfast one was struck by illness,
+> sharp and close to death.
+>
+> When he had eaten the sūkaramaddava,
+> a sharp sickness arose in the Teacher.
+> Still purging, the Buddha said:
+> "I am going to the town of Kusinārā."
+
+### Water for the Buddha
+
+Then the Buddha left the road and went to the root of a tree. He said to
+Venerable Ānanda:
+
+"Please, Ānanda, fold my outer robe in four and spread it out. I am tired,
+Ānanda. I will sit down."
+
+"Yes, Bhante," Ānanda replied, and he folded the outer robe in four and spread
+it out. The Buddha sat on the seat prepared for him. Then he said to Venerable
+Ānanda:
+
+"Please, Ānanda, bring me some water. I am thirsty, Ānanda. I will drink."
+
+When he had said this, Venerable Ānanda said to the Buddha:
+
+"Bhante, about five hundred carts have just gone across. The water is shallow,
+churned up by the wheels, and it flows stirred up and muddy. But the Kakudhā
+river is not far away, Bhante. Its water is clear, sweet, cool, and clean. It
+has good places to get in, and it is delightful. There the Buddha can drink
+and cool his limbs."
+
+A second time the Buddha said to Venerable Ānanda:
+
+"Please, Ānanda, bring me some water. I am thirsty, Ānanda. I will drink."
+
+A second time Venerable Ānanda said to the Buddha:
+
+"Bhante, about five hundred carts have just gone across. The water is shallow,
+churned up by the wheels, and it flows stirred up and muddy. But the Kakudhā
+river is not far away, Bhante. Its water is clear, sweet, cool, and clean. It
+has good places to get in, and it is delightful. There the Buddha can drink
+and cool his limbs."
+
+A third time the Buddha said to Venerable Ānanda:
+
+"Please, Ānanda, bring me some water. I am thirsty, Ānanda. I will drink."
+
+"Yes, Bhante," Ānanda replied. He took the bowl and went to the stream. Though
+the stream was shallow, churned up by the wheels, and flowing stirred up and
+muddy, as Ānanda came near it flowed clear, bright, and unclouded. Ānanda
+thought:
+
+"How amazing, how incredible, are the Tathāgata's great power and might! This
+stream was shallow, churned up by the wheels, and flowing stirred up and
+muddy. But as I came near, it flowed clear, bright, and unclouded."
+
+He took water in the bowl, went to the Buddha, and said:
+
+"How amazing, Bhante, how incredible, are the Tathāgata's great power and
+might! Just now, Bhante, that stream was shallow, churned up by the wheels,
+and flowing stirred up and muddy. But as I came near, it flowed clear, bright,
+and unclouded. Let the Buddha drink the water! Let the Sugata drink the
+water!"
+
+Then the Buddha drank the water.
+
+### Pukkusa the Malla
+
+At that time Pukkusa the Malla, a disciple of Āḷāra Kālāma, was traveling
+along the road from Kusinārā to Pāvā. He saw the Buddha sitting at the root of
+a tree. He went to him, bowed, sat down to one side, and said:
+
+"How amazing, Bhante, how incredible! Those who have gone forth live in such a
+peaceful way.
+
+Once, Bhante, Āḷāra Kālāma was traveling along a road. He left the road and
+sat at the root of a tree not far away for the day's meditation. Then about
+five hundred carts passed by, very close to him. A man who was walking behind
+that caravan of carts went to Āḷāra Kālāma and said:
+
+'Bhante, did you see about five hundred carts go by?'
+
+'No, friend, I did not see them.'
+
+'Then, Bhante, did you hear the sound?'
+
+'No, friend, I did not hear the sound.'
+
+'Then, Bhante, were you asleep?'
+
+'No, friend, I was not asleep.'
+
+'Then, Bhante, were you conscious?'
+
+'Yes, friend.'
+
+'So, Bhante, while conscious and awake, you neither saw nor heard about five
+hundred carts going by very close to you. Yet your outer robe is covered with
+dust?'
+
+'Yes, friend.'
+
+Then, Bhante, that man thought: 'How amazing, how incredible! Those who have
+gone forth live in such a peaceful way. For while conscious and awake, he
+neither saw nor heard about five hundred carts going by very close to him.' He
+declared his great confidence in Āḷāra Kālāma, and left."
+
+"What do you think, Pukkusa? Which is harder to do, which is harder to
+achieve? To be conscious and awake, and neither see nor hear about five
+hundred carts going by very close to you? Or to be conscious and awake, and
+neither see nor hear anything while the sky rains and thunders, lightning
+flashes, and thunderbolts strike?"
+
+"Bhante, what do five hundred carts amount to? Or six hundred, seven hundred,
+eight hundred, nine hundred, a thousand, or a hundred thousand carts? Surely
+it is much harder to do, and much harder to achieve, to be conscious and
+awake, and neither see nor hear anything while the sky rains and thunders,
+lightning flashes, and thunderbolts strike."
+
+"Pukkusa, at one time I was staying at Ātumā, in a threshing house. At that
+time, while the sky rained and thundered, lightning flashed, and thunderbolts
+struck, two farmers who were brothers were killed not far from the threshing
+house, along with four oxen. Then a great crowd of people came out of Ātumā to
+the place where the two brothers and the four oxen had been killed.
+
+At that time, Pukkusa, I had come out of the threshing house and was walking
+up and down in the open air by its door. Then a man from that great crowd came
+to me, bowed, and stood to one side. I said to him:
+
+'Friend, why has this great crowd gathered?'
+
+'Just now, Bhante, while the sky rained and thundered, lightning flashed, and
+thunderbolts struck, two farmers who were brothers were killed, along with
+four oxen. That is why this great crowd has gathered. But where were you,
+Bhante?'
+
+'I was right here, friend.'
+
+'Then, Bhante, did you see it?'
+
+'No, friend, I did not see it.'
+
+'Then, Bhante, did you hear the sound?'
+
+'No, friend, I did not hear the sound.'
+
+'Then, Bhante, were you asleep?'
+
+'No, friend, I was not asleep.'
+
+'Then, Bhante, were you conscious?'
+
+'Yes, friend.'
+
+'So, Bhante, while conscious and awake, you neither saw nor heard anything
+while the sky rained and thundered, lightning flashed, and thunderbolts
+struck?'
+
+'Yes, friend.'
+
+Then, Pukkusa, that man thought: 'How amazing, how incredible! Those who have
+gone forth live in such a peaceful way. For while conscious and awake, he
+neither saw nor heard anything while the sky rained and thundered, lightning
+flashed, and thunderbolts struck.' He declared his great confidence in me,
+bowed, walked around me with his right side toward me, and left."
+
+When he had said this, Pukkusa the Malla said to the Buddha:
+
+"Bhante, I toss away my confidence in Āḷāra Kālāma to a great wind, or let a
+swift river carry it off. Excellent, Bhante! Excellent, Bhante!
+
+Just as if someone were to set upright what had been overturned, reveal what
+was hidden, point out the way to someone who was lost, or hold up an oil lamp
+in the dark so that those with eyes could see forms, so too the Buddha has
+made the Dhamma clear in many ways.
+
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus.
+May the Buddha remember me as a lay follower gone for refuge from this day for
+life."
+
+### The Golden Robes
+
+Then Pukkusa the Malla said to a certain man: "Please, my man, bring me a pair
+of robes of gold cloth, polished and ready to wear."
+
+"Yes, sir," that man replied, and he brought the pair of robes of gold cloth,
+polished and ready to wear. Then Pukkusa offered them to the Buddha:
+
+"Bhante, here is a pair of robes of gold cloth, polished and ready to wear.
+Out of compassion, may the Buddha please accept them."
+
+"Well then, Pukkusa, clothe me in one and Ānanda in the other."
+
+"Yes, Bhante," Pukkusa replied. He clothed the Buddha in one, and Venerable
+Ānanda in the other.
+
+Then the Buddha taught Pukkusa with a Dhamma talk. He showed him the Dhamma,
+encouraged him, inspired him, and gladdened him. Then Pukkusa got up from his
+seat, bowed, walked around the Buddha with his right side toward him, and
+left.
+
+Soon after Pukkusa had left, Venerable Ānanda placed the pair of robes of gold
+cloth, polished and ready to wear, on the Buddha's body. When it was placed on
+the Buddha's body, the gold seemed to lose its shine. Then Venerable Ānanda
+said to the Buddha:
+
+"How amazing, Bhante, how incredible! The color of the Tathāgata's skin is so
+pure and bright. When this pair of robes of gold cloth, polished and ready to
+wear, is placed on the Buddha's body, it seems to lose its shine."
+
+"That's so, Ānanda, that's so. There are two times when the Tathāgata's body
+becomes especially pure, and the color of his skin especially bright. What are
+the two? The night on which the Tathāgata awakens to the unsurpassed full
+awakening, and the night on which he reaches final nibbāna in the nibbāna
+element without remainder. These are the two times when the Tathāgata's body
+becomes especially pure, and the color of his skin especially bright.
+
+Ānanda, tonight, in the last watch of the night, the Tathāgata will reach
+final nibbāna. It will be at Upavattana near Kusinārā, in the sal forest of
+the Mallas, between a pair of sal trees. Come, Ānanda. Let's go to the Kakudhā
+river."
+
+"Yes, Bhante," Ānanda replied.
+
+> Pukkusa brought a pair of robes
+> of polished gold cloth.
+> Clothed in them, the Teacher
+> shone with the color of gold.
+
+### At the Kakudhā River
+
+Then the Buddha went to the Kakudhā river together with a large bhikkhu
+sangha. He went down into the river, bathed, drank, and came out again. Then
+he went to a mango grove and said to Venerable Cundaka:
+
+"Please, Cundaka, fold my outer robe in four and spread it out. I am tired,
+Cundaka. I will lie down."
+
+"Yes, Bhante," Cundaka replied, and he folded the outer robe in four and
+spread it out. Then the Buddha lay down on his right side in the lion's
+posture, with one foot on top of the other, with remembering and clear
+knowing, keeping in mind the time to get up. And Venerable Cundaka sat right
+there in front of the Buddha.
+
+> The Buddha went to the Kakudhā river,
+> with its clear, sweet, and bright water.
+> The Teacher went down into it, though very tired,
+> the Tathāgata, without equal in the world.
+>
+> When he had bathed and drunk, the Teacher came out,
+> honored in the middle of the group of bhikkhus.
+> The Buddha, the one who set rolling the Dhamma here,
+> the great sage, went to the mango grove.
+>
+> He said to the bhikkhu named Cundaka:
+> "Fold my robe in four and spread it out for me to lie down."
+> Urged by the one whose self is developed,
+> Cunda quickly spread out the robe folded in four.
+>
+> The Teacher lay down, very tired,
+> and Cunda sat there in front of him.
+
+### Cunda's Gift
+
+Then the Buddha said to Venerable Ānanda:
+
+"Ānanda, someone might make Cunda the smith feel remorse. They might say:
+'Friend Cunda, it is your loss and your misfortune that the Tathāgata reached
+final nibbāna after eating his last meal from you.' Ānanda, you should dispel
+Cunda the smith's remorse like this:
+
+'Friend Cunda, it is your gain and your good fortune that the Tathāgata
+reached final nibbāna after eating his last meal from you. Friend Cunda, I
+heard and learned this from the Buddha's own mouth:
+
+"There are two meals that have exactly the same fruit and exactly the same
+result. They are far more fruitful and beneficial than any other meal. What
+are the two? The meal the Tathāgata eats before he awakens to the unsurpassed
+full awakening, and the meal he eats before he reaches final nibbāna in the
+nibbāna element without remainder. These two meals have exactly the same fruit
+and exactly the same result. They are far more fruitful and beneficial than
+any other meal."
+
+Venerable Cunda the smith has piled up an action that leads to long life.
+Venerable Cunda the smith has piled up an action that leads to beauty.
+Venerable Cunda the smith has piled up an action that leads to happiness.
+Venerable Cunda the smith has piled up an action that leads to fame. Venerable
+Cunda the smith has piled up an action that leads to heaven. Venerable Cunda
+the smith has piled up an action that leads to authority.'
+
+Ānanda, you should dispel Cunda the smith's remorse like this."
+
+Then, understanding what this meant, the Buddha expressed this inspired saying
+at that time:
+
+> "For one who gives, benefit grows.
+> For one who restrains themselves, no enmity builds up.
+> A wholesome person gives up what is harmful.
+> With passion, aversion, and confusion ended, they are fully quenched."
+
+The fourth recitation section is finished.

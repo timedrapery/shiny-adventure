@@ -120,6 +120,28 @@ choices, source calls, and edition notes that govern it.
   are put together are liable to pass away. Bring it to completion through
   heedfulness.` Section 6 has the same words as the Buddha's last words. The
   two must stay identical.
+- `nāgāpalokita` is rendered `turned his whole body to look back … the way an
+  elephant looks`.
+- `ariya sīla, samādhi, paññā, vimutti` at Bhaṇḍa Village use the governed
+  words with `noble`: `noble conduct`, `noble unification of mind`, `noble
+  discernment`, and `noble release`.
+- `mahāpadesa` is rendered `great reference`. `sutte osāretabbāni, vinaye
+  sandassetabbāni` is rendered `check them against the discourses and compare
+  them with the training`. `vinaya` is `the training` throughout this passage,
+  and `mātikā` is `the outlines`.
+- `sūkaramaddava` is left untranslated and introduced as `a dish called
+  sūkaramaddava`. Its meaning is disputed: tender pork, or something pigs
+  enjoy, such as a kind of mushroom. The Pali does not settle it, so the
+  translation does not either.
+- `lohitapakkhandikā` is rendered `bloody diarrhea`.
+- `siṅgīvaṇṇaṃ yugamaṭṭhaṃ dhāraṇīyaṃ` is rendered `a pair of robes of gold
+  cloth, polished and ready to wear`. `hataccikaṃ viya khāyati` is rendered
+  `seemed to lose its shine`.
+- `sīhaseyya` is `the lion's posture`, and `uṭṭhānasaññaṃ manasikaritvā` is
+  `keeping in mind the time to get up`.
+- In the closing udāna, `puñña` is `benefit`, `vera` is `enmity`, `kusala` is
+  `wholesome`, and `pāpaka` is `harmful`, per their records. `sanibbuto` is
+  `fully quenched`.
 
 ## Source Calls
 
@@ -138,11 +160,15 @@ choices, source calls, and edition notes that govern it.
   For the Rājagaha places, the edition's collapsed text lists every place in
   one breath. The translation follows the pattern of the full passages around
   it: each occasion names its city and its one place.
+- In section 4 the edition abbreviates the third and fourth great references.
+  They are written out in full. The verses that the compilers add to the
+  narrative are set as unquoted verse blocks, so they read as narration, not
+  as the Buddha's speech.
 - Each recitation section ends with the edition's marker, such as
   `Paṭhamabhāṇavāro`. The translation keeps it as `The first recitation
   section is finished.`, and so on.
 
 ## Edition Status
 
-- Draft. Sections 1 to 3 of 6 are translated. The sutta is not yet
+- Draft. Sections 1 to 4 of 6 are translated. The sutta is not yet
   registered in `scripts/surface_registry.py` and has no reader page.
