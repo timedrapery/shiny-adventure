@@ -106,5 +106,4 @@ choices, source calls, and edition notes that govern it.
 ## Edition Status
 
 - Draft. Sections 1 and 2 of 6 are translated. The sutta is not yet
-  registered in
-  `scripts/surface_registry.py` and has no reader page.
+  registered in `scripts/surface_registry.py` and has no reader page.
