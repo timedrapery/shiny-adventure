@@ -17,8 +17,6 @@
   rendered `recognition`; and `parinibbāna` is rendered `final nibbāna`.
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
-- Draft status: this edition was translated one recitation section at a time.
-  All six sections are complete. It is not yet published on the reader.
 
 ## Translation
 

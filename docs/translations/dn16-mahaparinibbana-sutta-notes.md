@@ -232,5 +232,18 @@ choices, source calls, and edition notes that govern it.
 
 ## Edition Status
 
-- Draft. All six sections are translated. The sutta is not yet
-  registered in `scripts/surface_registry.py` and has no reader page.
+- This companion supports the first stable study edition of the repo's DN 16
+  translation surface. It was translated one recitation section at a time and
+  is published on the reader.
+- Open decisions carried forward: the `āyusaṅkhāra` and `jīvitasaṅkhāra`
+  pair, and the AN 8.39 ruling on `samaṇa`.
+- Future revisions should be driven by source-audit gains, term-policy
+  expansion, or real readability improvements, not routine wording churn.
+
+## Readability Review
+
+- Standard: `plain-english-v1`
+- Status: `provisional`
+- Review result: drafted to the plain-English standard section by section.
+  The recurring formulas match their wording in DN 2, DN 15, and the earlier
+  sections. No read-aloud review has been recorded yet.

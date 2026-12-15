@@ -95,6 +95,7 @@ The third discourse is finished.
 
 - [← The Two Nibbāna Elements](iti44-nibbanadhatu-sutta.md)
 - [All suttas](index.md)
+- [The Buddha's Last Days →](dn16-mahaparinibbana-sutta.md)
 
 </nav>
 
