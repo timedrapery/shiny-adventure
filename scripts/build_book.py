@@ -159,10 +159,10 @@ def strip_web_furniture(text: str) -> str:
     """Remove the parts of a reader page that only make sense on the web."""
     text = HTML_COMMENT.sub("", text)
     text = SKIP_LINK_LINE.sub("", text)
-    text = TERMS_DETAILS.sub("\n", text)
-    text = READING_NAV.sub("\n", text)
-    text = FEEDBACK_SECTION.sub("\n", text)
-    text = FEEDBACK_MANIFEST.sub("\n", text)
+    text = TERMS_DETAILS.sub("\n\n", text)
+    text = READING_NAV.sub("\n\n", text)
+    text = FEEDBACK_SECTION.sub("\n\n", text)
+    text = FEEDBACK_MANIFEST.sub("\n\n", text)
     text = ABBR_LINE.sub("", text)
     text = verse_to_line_blocks(text)
     # The website uses a separate Markdown page. In the combined manuscript,
