@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2610 |
-| Governed surfaces | 934 |
-| Ungoverned surfaces | 1676 |
-| Coverage by surface | 35.8% |
-| Coverage by occurrence | 57.2% |
+| Distinct surfaces | 2636 |
+| Governed surfaces | 936 |
+| Ungoverned surfaces | 1700 |
+| Coverage by surface | 35.5% |
+| Coverage by occurrence | 57.0% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -36,10 +36,10 @@ single row as a lead rather than a fact.
 | --- | --- |
 | `compound` | 85 |
 | `exact` | 417 |
-| `inflected` | 432 |
-| `none` | 1676 |
+| `inflected` | 434 |
+| `none` | 1700 |
 
-### Ungoverned surfaces by frequency (1676 total)
+### Ungoverned surfaces by frequency (1700 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -47,16 +47,16 @@ single row as a lead rather than a fact.
 | `paticca` | 22 | mn121-culasunnata-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, terms/ |
 | `uppajjati` | 21 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, terms/ |
 | `cetaso` | 19 | dn16-mahaparinibbana-sutta-notes.md, dn2-samannaphala-sutta-notes.md, mn119-kayagatasati-sutta-notes.md, mn122-mahasunnata-sutta-notes.md, mn141-saccavibhanga-sutta-notes.md |
-| `panca` | 14 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, mn122-mahasunnata-sutta-notes.md, mn99-subha-sutta-notes.md |
+| `panca` | 15 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `mama` | 13 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn12-61-assutava-sutta-notes.md, sn22-59-anattalakkhana-sutta-notes.md |
 | `sabbe` | 13 | an3-136-uppada-sutta-notes.md, terms/ |
 | `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
-| `bahulikata` | 10 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, sn46-1-himavanta-sutta-notes.md, terms/ |
+| `bahulikata` | 11 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
+| `bhavita` | 10 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
 | `kinci` | 10 | mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/ |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
 | `titthati` | 10 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
-| `bhavita` | 9 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, sn46-1-himavanta-sutta-notes.md, terms/ |
 | `cetasa` | 9 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, mn39-maha-assapura-sutta-notes.md, terms/ |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
@@ -83,12 +83,13 @@ That was measured and abandoned — see the note in
 | Measure | Value |
 | --- | --- |
 | Documents declaring renderings | 120 |
-| Declared renderings | 849 |
-| Findings | 1 |
+| Declared renderings | 857 |
+| Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |
 | --- | --- | --- | --- | --- |
 | an8-39-abhisanda-sutta-notes.md | `samaṇa` | unlisted | ascetics and brahmins | recluse |
+| dn16-mahaparinibbana-sutta-notes.md | `āyusaṅkhāra` | unlisted | the vitality conditioner | vitality conditioner |
 
 ## Review queue
 

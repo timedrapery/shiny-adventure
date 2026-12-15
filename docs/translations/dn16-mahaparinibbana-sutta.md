@@ -18,7 +18,7 @@
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
 - Draft status: this edition is being translated one recitation section at a
-  time. It is not yet published on the reader. Sections 1 and 2 of 6 are
+  time. It is not yet published on the reader. Sections 1 to 3 of 6 are
   complete.
 
 ## Translation
@@ -1251,3 +1251,963 @@ with the Dhamma as their island, the Dhamma as their refuge, and no other
 refuge. Those bhikkhus who want to train will be my very best."
 
 The second recitation section is finished.
+
+### The Hint at the Cāpāla Shrine
+
+Then the Buddha dressed in the morning, took his bowl and robe, and went into
+Vesālī for alms. After the meal, on his return from almsround, he said to
+Venerable Ānanda:
+
+"Ānanda, bring a sitting cloth. Let's go to the Cāpāla shrine for the day's
+meditation."
+
+"Yes, Bhante," Ānanda replied. He took the sitting cloth and followed close
+behind the Buddha.
+
+Then the Buddha went to the Cāpāla shrine and sat on the seat prepared for
+him. Ānanda bowed and sat down to one side. The Buddha said to him:
+
+"Vesālī is delightful, Ānanda. The Udena shrine is delightful. The Gotamaka
+shrine is delightful. The Sattamba shrine is delightful. The Bahuputta shrine
+is delightful. The Sārandada shrine is delightful. The Cāpāla shrine is
+delightful.
+
+Ānanda, anyone who has developed and cultivated the four bases of power, made
+them a vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out could, if they wished, live on for an eon or for the rest of
+an eon. The Tathāgata has developed and cultivated the four bases of power,
+made them a vehicle and a foundation, kept them up, consolidated them, and
+properly carried them out. If he wished, Ānanda, the Tathāgata could live on
+for an eon or for the rest of an eon."
+
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
+did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!" It was as if his mind were
+possessed by Māra.
+
+A second time the Buddha said to Venerable Ānanda:
+
+"Vesālī is delightful, Ānanda. The Udena shrine is delightful. The Gotamaka
+shrine is delightful. The Sattamba shrine is delightful. The Bahuputta shrine
+is delightful. The Sārandada shrine is delightful. The Cāpāla shrine is
+delightful.
+
+Ānanda, anyone who has developed and cultivated the four bases of power, made
+them a vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out could, if they wished, live on for an eon or for the rest of
+an eon. The Tathāgata has developed and cultivated the four bases of power,
+made them a vehicle and a foundation, kept them up, consolidated them, and
+properly carried them out. If he wished, Ānanda, the Tathāgata could live on
+for an eon or for the rest of an eon."
+
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
+did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!" It was as if his mind were
+possessed by Māra.
+
+A third time the Buddha said to Venerable Ānanda:
+
+"Vesālī is delightful, Ānanda. The Udena shrine is delightful. The Gotamaka
+shrine is delightful. The Sattamba shrine is delightful. The Bahuputta shrine
+is delightful. The Sārandada shrine is delightful. The Cāpāla shrine is
+delightful.
+
+Ānanda, anyone who has developed and cultivated the four bases of power, made
+them a vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out could, if they wished, live on for an eon or for the rest of
+an eon. The Tathāgata has developed and cultivated the four bases of power,
+made them a vehicle and a foundation, kept them up, consolidated them, and
+properly carried them out. If he wished, Ānanda, the Tathāgata could live on
+for an eon or for the rest of an eon."
+
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
+did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!" It was as if his mind were
+possessed by Māra.
+
+Then the Buddha said to Venerable Ānanda: "Go, Ānanda, when you are ready."
+
+"Yes, Bhante," Ānanda replied. He got up from his seat, bowed, walked around
+the Buddha with his right side toward him, and sat at the root of a tree not
+far away.
+
+### Māra's Request
+
+Soon after Ānanda had left, Māra the Wicked One went to the Buddha, stood to
+one side, and said:
+
+"Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna.
+
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
+bhikkhus are my disciples who are competent, trained, assured, and learned.
+They must remember the Dhamma, practice in line with the Dhamma, practice
+properly, and live by the Dhamma. They must learn their own teacher's doctrine
+and be able to explain it, teach it, set it out, establish it, open it up,
+analyze it, and make it clear. When other doctrines come up, they must be able
+to refute them thoroughly with good reasons, and teach the Dhamma
+convincingly.'
+
+But now, Bhante, the Buddha's bhikkhus are his disciples who are competent,
+trained, assured, and learned. They remember the Dhamma, practice in line with
+the Dhamma, practice properly, and live by the Dhamma. They have learned their
+own teacher's doctrine and can explain it, teach it, set it out, establish it,
+open it up, analyze it, and make it clear. When other doctrines come up, they
+refute them thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna.
+
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
+bhikkhunīs are my disciples who are competent, trained, assured, and learned.
+They must remember the Dhamma, practice in line with the Dhamma, practice
+properly, and live by the Dhamma. They must learn their own teacher's doctrine
+and be able to explain it, teach it, set it out, establish it, open it up,
+analyze it, and make it clear. When other doctrines come up, they must be able
+to refute them thoroughly with good reasons, and teach the Dhamma
+convincingly.'
+
+But now, Bhante, the Buddha's bhikkhunīs are his disciples who are competent,
+trained, assured, and learned. They remember the Dhamma, practice in line with
+the Dhamma, practice properly, and live by the Dhamma. They have learned their
+own teacher's doctrine and can explain it, teach it, set it out, establish it,
+open it up, analyze it, and make it clear. When other doctrines come up, they
+refute them thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna.
+
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
+laymen are my disciples who are competent, trained, assured, and learned. They
+must remember the Dhamma, practice in line with the Dhamma, practice properly,
+and live by the Dhamma. They must learn their own teacher's doctrine and be
+able to explain it, teach it, set it out, establish it, open it up, analyze
+it, and make it clear. When other doctrines come up, they must be able to
+refute them thoroughly with good reasons, and teach the Dhamma convincingly.'
+
+But now, Bhante, the Buddha's laymen are his disciples who are competent,
+trained, assured, and learned. They remember the Dhamma, practice in line with
+the Dhamma, practice properly, and live by the Dhamma. They have learned their
+own teacher's doctrine and can explain it, teach it, set it out, establish it,
+open it up, analyze it, and make it clear. When other doctrines come up, they
+refute them thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna.
+
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
+laywomen are my disciples who are competent, trained, assured, and learned.
+They must remember the Dhamma, practice in line with the Dhamma, practice
+properly, and live by the Dhamma. They must learn their own teacher's doctrine
+and be able to explain it, teach it, set it out, establish it, open it up,
+analyze it, and make it clear. When other doctrines come up, they must be able
+to refute them thoroughly with good reasons, and teach the Dhamma
+convincingly.'
+
+But now, Bhante, the Buddha's laywomen are his disciples who are competent,
+trained, assured, and learned. They remember the Dhamma, practice in line with
+the Dhamma, practice properly, and live by the Dhamma. They have learned their
+own teacher's doctrine and can explain it, teach it, set it out, establish it,
+open it up, analyze it, and make it clear. When other doctrines come up, they
+refute them thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna.
+
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until
+this spiritual life of mine is successful, prosperous, extensive, popular,
+widespread, and well proclaimed among gods and humans.'
+
+But now, Bhante, the Buddha's spiritual life is successful, prosperous,
+extensive, popular, widespread, and well proclaimed among gods and humans.
+
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna."
+
+When he had said this, the Buddha said to Māra the Wicked One:
+
+"Relax, Wicked One. The Tathāgata's final nibbāna will not be long. Three
+months from now, the Tathāgata will reach final nibbāna."
+
+### The Buddha Lets Go of the Vitality Conditioner
+
+Then at the Cāpāla shrine the Buddha, with remembering and clear knowing, let
+go of the vitality conditioner. When he had let it go, there was a great
+earthquake, terrifying and hair-raising, and the thunder of the heavens burst
+out. Then, understanding what this meant, the Buddha expressed this inspired
+saying at that time:
+
+> "The sage gave up the putting-together of becoming,
+> the measured and the unmeasured, the source of existence.
+> Delighting within, unified,
+> he burst the shell of self-existence like armor."
+
+### Eight Causes of a Great Earthquake
+
+Then Venerable Ānanda thought:
+
+"How amazing, how incredible! That was a great earthquake, a really great
+earthquake, terrifying and hair-raising, and the thunder of the heavens burst
+out. What is the cause, what is the reason, for a great earthquake to happen?"
+
+Then Venerable Ānanda went to the Buddha, bowed, sat down to one side, and
+said:
+
+"How amazing, Bhante, how incredible! That was a great earthquake, Bhante, a
+really great earthquake, terrifying and hair-raising, and the thunder of the
+heavens burst out. What is the cause, Bhante, what is the reason, for a great
+earthquake to happen?"
+
+"Ānanda, there are eight causes, eight reasons, for a great earthquake to
+happen. What are the eight?
+
+Ānanda, this great earth stands on water. The water stands on air, and the air
+stands in space. There comes a time when great winds blow. The great winds
+shake the water, and the shaking water shakes the earth. This is the first
+cause, the first reason, for a great earthquake to happen.
+
+Next, Ānanda, there is an ascetic or brahmin who has power and has mastered
+their mind, or a deva who is mighty and powerful. They have developed a
+limited recognition of earth and a limitless recognition of water. They make
+this earth shake, quake, tremble, and shudder. This is the second cause, the
+second reason, for a great earthquake to happen.
+
+Next, Ānanda, when the being who will become the Buddha passes away from the
+host of Tusita devas and, with remembering and clear knowing, is conceived in
+his mother's womb, this earth shakes, quakes, trembles, and shudders. This is
+the third cause, the third reason, for a great earthquake to happen.
+
+Next, Ānanda, when the being who will become the Buddha, with remembering and
+clear knowing, comes out of his mother's womb, this earth shakes, quakes,
+trembles, and shudders. This is the fourth cause, the fourth reason, for a
+great earthquake to happen.
+
+Next, Ānanda, when the Tathāgata awakens to the unsurpassed full awakening,
+this earth shakes, quakes, trembles, and shudders. This is the fifth cause,
+the fifth reason, for a great earthquake to happen.
+
+Next, Ānanda, when the Tathāgata sets rolling the unsurpassed wheel of the
+Dhamma, this earth shakes, quakes, trembles, and shudders. This is the sixth
+cause, the sixth reason, for a great earthquake to happen.
+
+Next, Ānanda, when the Tathāgata, with remembering and clear knowing, lets go
+of the vitality conditioner, this earth shakes, quakes, trembles, and
+shudders. This is the seventh cause, the seventh reason, for a great
+earthquake to happen.
+
+Next, Ānanda, when the Tathāgata reaches final nibbāna in the nibbāna element
+without remainder, this earth shakes, quakes, trembles, and shudders. This is
+the eighth cause, the eighth reason, for a great earthquake to happen.
+
+These, Ānanda, are the eight causes, the eight reasons, for a great earthquake
+to happen.
+
+### Eight Assemblies
+
+Ānanda, there are these eight assemblies. What are the eight? The assembly of
+aristocrats, the assembly of brahmins, the assembly of householders, the
+assembly of ascetics, the assembly of the Four Great Kings, the assembly of
+the Thirty-Three, the assembly of Māras, and the assembly of Brahmās.
+
+I remember going to many hundreds of assemblies of aristocrats. There I used
+to sit with them, chat with them, and have discussions with them. Whatever
+their appearance was, my appearance became like theirs. Whatever their voice
+was, my voice became like theirs. I taught them with a Dhamma talk. I showed
+them the Dhamma, encouraged them, inspired them, and gladdened them. But while
+I was speaking, they did not know me. They wondered: 'Who is this speaking? Is
+it a deva or a human?' When I had taught them, I vanished. But when I had
+vanished, they did not know me. They wondered: 'Who was that who vanished? Was
+it a deva or a human?'
+
+I remember going to many hundreds of assemblies of brahmins. There I used to
+sit with them, chat with them, and have discussions with them. Whatever their
+appearance was, my appearance became like theirs. Whatever their voice was, my
+voice became like theirs. I taught them with a Dhamma talk. I showed them the
+Dhamma, encouraged them, inspired them, and gladdened them. But while I was
+speaking, they did not know me. They wondered: 'Who is this speaking? Is it a
+deva or a human?' When I had taught them, I vanished. But when I had vanished,
+they did not know me. They wondered: 'Who was that who vanished? Was it a deva
+or a human?'
+
+I remember going to many hundreds of assemblies of householders. There I used
+to sit with them, chat with them, and have discussions with them. Whatever
+their appearance was, my appearance became like theirs. Whatever their voice
+was, my voice became like theirs. I taught them with a Dhamma talk. I showed
+them the Dhamma, encouraged them, inspired them, and gladdened them. But while
+I was speaking, they did not know me. They wondered: 'Who is this speaking? Is
+it a deva or a human?' When I had taught them, I vanished. But when I had
+vanished, they did not know me. They wondered: 'Who was that who vanished? Was
+it a deva or a human?'
+
+I remember going to many hundreds of assemblies of ascetics. There I used to
+sit with them, chat with them, and have discussions with them. Whatever their
+appearance was, my appearance became like theirs. Whatever their voice was, my
+voice became like theirs. I taught them with a Dhamma talk. I showed them the
+Dhamma, encouraged them, inspired them, and gladdened them. But while I was
+speaking, they did not know me. They wondered: 'Who is this speaking? Is it a
+deva or a human?' When I had taught them, I vanished. But when I had vanished,
+they did not know me. They wondered: 'Who was that who vanished? Was it a deva
+or a human?'
+
+I remember going to many hundreds of assemblies of the Four Great Kings. There
+I used to sit with them, chat with them, and have discussions with them.
+Whatever their appearance was, my appearance became like theirs. Whatever
+their voice was, my voice became like theirs. I taught them with a Dhamma
+talk. I showed them the Dhamma, encouraged them, inspired them, and gladdened
+them. But while I was speaking, they did not know me. They wondered: 'Who is
+this speaking? Is it a deva or a human?' When I had taught them, I vanished.
+But when I had vanished, they did not know me. They wondered: 'Who was that
+who vanished? Was it a deva or a human?'
+
+I remember going to many hundreds of assemblies of the Thirty-Three. There I
+used to sit with them, chat with them, and have discussions with them.
+Whatever their appearance was, my appearance became like theirs. Whatever
+their voice was, my voice became like theirs. I taught them with a Dhamma
+talk. I showed them the Dhamma, encouraged them, inspired them, and gladdened
+them. But while I was speaking, they did not know me. They wondered: 'Who is
+this speaking? Is it a deva or a human?' When I had taught them, I vanished.
+But when I had vanished, they did not know me. They wondered: 'Who was that
+who vanished? Was it a deva or a human?'
+
+I remember going to many hundreds of assemblies of Māras. There I used to sit
+with them, chat with them, and have discussions with them. Whatever their
+appearance was, my appearance became like theirs. Whatever their voice was, my
+voice became like theirs. I taught them with a Dhamma talk. I showed them the
+Dhamma, encouraged them, inspired them, and gladdened them. But while I was
+speaking, they did not know me. They wondered: 'Who is this speaking? Is it a
+deva or a human?' When I had taught them, I vanished. But when I had vanished,
+they did not know me. They wondered: 'Who was that who vanished? Was it a deva
+or a human?'
+
+I remember going to many hundreds of assemblies of Brahmās. There I used to
+sit with them, chat with them, and have discussions with them. Whatever their
+appearance was, my appearance became like theirs. Whatever their voice was, my
+voice became like theirs. I taught them with a Dhamma talk. I showed them the
+Dhamma, encouraged them, inspired them, and gladdened them. But while I was
+speaking, they did not know me. They wondered: 'Who is this speaking? Is it a
+deva or a human?' When I had taught them, I vanished. But when I had vanished,
+they did not know me. They wondered: 'Who was that who vanished? Was it a deva
+or a human?'
+
+These, Ānanda, are the eight assemblies.
+
+### Eight Dimensions of Mastery
+
+Ānanda, there are these eight dimensions of mastery. What are the eight?
+
+Someone recognizing form internally sees limited forms, both beautiful and
+ugly externally. Mastering them, they recognize: 'I know, I see.' This is the
+first dimension of mastery.
+
+Someone recognizing form internally sees limitless forms, both beautiful and
+ugly externally. Mastering them, they recognize: 'I know, I see.' This is the
+second dimension of mastery.
+
+Someone not recognizing form internally sees limited forms, both beautiful and
+ugly externally. Mastering them, they recognize: 'I know, I see.' This is the
+third dimension of mastery.
+
+Someone not recognizing form internally sees limitless forms, both beautiful
+and ugly externally. Mastering them, they recognize: 'I know, I see.' This is
+the fourth dimension of mastery.
+
+Someone not recognizing form internally sees forms externally that are blue,
+blue in color, with a blue hue and a blue glow. They are like a flax flower,
+which is blue, blue in color, with a blue hue and a blue glow. Or they are
+like Benares cloth, smoothed on both sides, which is blue, blue in color, with
+a blue hue and a blue glow. In the same way, someone not recognizing form
+internally sees forms externally that are blue, blue in color, with a blue hue
+and a blue glow. Mastering them, they recognize: 'I know, I see.' This is the
+fifth dimension of mastery.
+
+Someone not recognizing form internally sees forms externally that are yellow,
+yellow in color, with a yellow hue and a yellow glow. They are like a kaṇikāra
+flower, which is yellow, yellow in color, with a yellow hue and a yellow glow.
+Or they are like Benares cloth, smoothed on both sides, which is yellow,
+yellow in color, with a yellow hue and a yellow glow. In the same way, someone
+not recognizing form internally sees forms externally that are yellow, yellow
+in color, with a yellow hue and a yellow glow. Mastering them, they recognize:
+'I know, I see.' This is the sixth dimension of mastery.
+
+Someone not recognizing form internally sees forms externally that are red,
+red in color, with a red hue and a red glow. They are like a scarlet mallow
+flower, which is red, red in color, with a red hue and a red glow. Or they are
+like Benares cloth, smoothed on both sides, which is red, red in color, with a
+red hue and a red glow. In the same way, someone not recognizing form
+internally sees forms externally that are red, red in color, with a red hue
+and a red glow. Mastering them, they recognize: 'I know, I see.' This is the
+seventh dimension of mastery.
+
+Someone not recognizing form internally sees forms externally that are white,
+white in color, with a white hue and a white glow. They are like the morning
+star, which is white, white in color, with a white hue and a white glow. Or
+they are like Benares cloth, smoothed on both sides, which is white, white in
+color, with a white hue and a white glow. In the same way, someone not
+recognizing form internally sees forms externally that are white, white in
+color, with a white hue and a white glow. Mastering them, they recognize: 'I
+know, I see.' This is the eighth dimension of mastery.
+
+These, Ānanda, are the eight dimensions of mastery.
+
+### Eight Releases
+
+Ānanda, there are these eight releases. What are the eight?
+
+Someone who has form sees forms. This is the first release.
+
+Not recognizing form internally, they see forms externally. This is the second
+release.
+
+They are intent only on the beautiful. This is the third release.
+
+By completely going beyond recognitions of form, with the ending of
+recognitions of resistance, and not attending to recognitions of diversity,
+they enter and remain in the sphere of boundless space, aware that 'space is
+boundless.' This is the fourth release.
+
+By completely going beyond the sphere of boundless space, they enter and
+remain in the sphere of boundless knowing, aware that 'knowing is boundless.'
+This is the fifth release.
+
+By completely going beyond the sphere of boundless knowing, they enter and
+remain in the sphere of nothingness, aware that 'there is nothing.' This is
+the sixth release.
+
+By completely going beyond the sphere of nothingness, they enter and remain in
+the sphere of neither-recognition-nor-non-recognition. This is the seventh
+release.
+
+By completely going beyond the sphere of neither-recognition-nor-non-
+recognition, they enter and remain in the cessation of recognition and felt
+experience. This is the eighth release.
+
+These, Ānanda, are the eight releases.
+
+### Māra at Uruvelā and Today
+
+Ānanda, at one time I was staying at Uruvelā on the bank of the Nerañjarā
+river, at the goatherd's banyan tree, when I had just awakened. Then Māra the
+Wicked One came to me, stood to one side, and said: 'Bhante, let the Buddha
+reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time
+for the Buddha's final nibbāna.' When he had said this, I said to Māra the
+Wicked One:
+
+'Wicked One, I will not reach final nibbāna until my bhikkhus are my disciples
+who are competent, trained, assured, and learned. They must remember the
+Dhamma, practice in line with the Dhamma, practice properly, and live by the
+Dhamma. They must learn their own teacher's doctrine and be able to explain
+it, teach it, set it out, establish it, open it up, analyze it, and make it
+clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my bhikkhunīs are my
+disciples who are competent, trained, assured, and learned. They must remember
+the Dhamma, practice in line with the Dhamma, practice properly, and live by
+the Dhamma. They must learn their own teacher's doctrine and be able to
+explain it, teach it, set it out, establish it, open it up, analyze it, and
+make it clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my laymen are my disciples
+who are competent, trained, assured, and learned. They must remember the
+Dhamma, practice in line with the Dhamma, practice properly, and live by the
+Dhamma. They must learn their own teacher's doctrine and be able to explain
+it, teach it, set it out, establish it, open it up, analyze it, and make it
+clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my laywomen are my disciples
+who are competent, trained, assured, and learned. They must remember the
+Dhamma, practice in line with the Dhamma, practice properly, and live by the
+Dhamma. They must learn their own teacher's doctrine and be able to explain
+it, teach it, set it out, establish it, open it up, analyze it, and make it
+clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until this spiritual life of mine
+is successful, prosperous, extensive, popular, widespread, and well proclaimed
+among gods and humans.'
+
+And just now, Ānanda, today at the Cāpāla shrine, Māra the Wicked One came to
+me, stood to one side, and said:
+
+'Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
+nibbāna! Now is the time for the Buddha's final nibbāna. For the Buddha once
+said: "Wicked One, I will not reach final nibbāna until my bhikkhus are my
+disciples who are competent, trained, assured, and learned. They must remember
+the Dhamma, practice in line with the Dhamma, practice properly, and live by
+the Dhamma. They must learn their own teacher's doctrine and be able to
+explain it, teach it, set it out, establish it, open it up, analyze it, and
+make it clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my bhikkhunīs are my
+disciples who are competent, trained, assured, and learned. They must remember
+the Dhamma, practice in line with the Dhamma, practice properly, and live by
+the Dhamma. They must learn their own teacher's doctrine and be able to
+explain it, teach it, set it out, establish it, open it up, analyze it, and
+make it clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my laymen are my disciples
+who are competent, trained, assured, and learned. They must remember the
+Dhamma, practice in line with the Dhamma, practice properly, and live by the
+Dhamma. They must learn their own teacher's doctrine and be able to explain
+it, teach it, set it out, establish it, open it up, analyze it, and make it
+clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until my laywomen are my disciples
+who are competent, trained, assured, and learned. They must remember the
+Dhamma, practice in line with the Dhamma, practice properly, and live by the
+Dhamma. They must learn their own teacher's doctrine and be able to explain
+it, teach it, set it out, establish it, open it up, analyze it, and make it
+clear. When other doctrines come up, they must be able to refute them
+thoroughly with good reasons, and teach the Dhamma convincingly.
+
+Wicked One, I will not reach final nibbāna until this spiritual life of mine
+is successful, prosperous, extensive, popular, widespread, and well proclaimed
+among gods and humans." But now, Bhante, the Buddha's spiritual life is
+successful, prosperous, extensive, popular, widespread, and well proclaimed
+among gods and humans. Bhante, let the Buddha reach final nibbāna now! Let the
+Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.'
+
+When he had said this, I said to Māra the Wicked One: 'Relax, Wicked One. The
+Tathāgata's final nibbāna will not be long. Three months from now, the
+Tathāgata will reach final nibbāna.' And just now, Ānanda, today at the Cāpāla
+shrine, the Tathāgata, with remembering and clear knowing, let go of the
+vitality conditioner."
+
+### Ānanda's Request
+
+When he had said this, Venerable Ānanda said to the Buddha: "Bhante, let the
+Buddha live on for the eon! Let the Sugata live on for the eon, for the
+welfare and happiness of many people, out of compassion for the world, for the
+good, welfare, and happiness of gods and humans!"
+
+"Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
+Tathāgata."
+
+A second time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!"
+
+"Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
+Tathāgata."
+
+A third time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!"
+
+"Ānanda, do you have faith in the Tathāgata's awakening?"
+
+"Yes, Bhante."
+
+"Then why, Ānanda, do you press the Tathāgata as many as three times?"
+
+"Bhante, I have heard and learned this from the Buddha's own mouth: 'Ānanda,
+anyone who has developed and cultivated the four bases of power, made them a
+vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out could, if they wished, live on for an eon or for the rest of
+an eon. The Tathāgata has developed and cultivated the four bases of power,
+made them a vehicle and a foundation, kept them up, consolidated them, and
+properly carried them out. If he wished, Ānanda, the Tathāgata could live on
+for an eon or for the rest of an eon.'"
+
+"Ānanda, do you have faith?"
+
+"Yes, Bhante."
+
+"Then, Ānanda, this is your own mistake, your own failure. Even though the
+Tathāgata gave such an obvious sign, such a clear hint, you did not understand
+it. You did not beg the Tathāgata: 'Bhante, let the Buddha live on for the
+eon! Let the Sugata live on for the eon, for the welfare and happiness of many
+people, out of compassion for the world, for the good, welfare, and happiness
+of gods and humans!' If you had begged the Tathāgata, he would have refused
+you twice, but agreed the third time. So, Ānanda, this is your own mistake,
+your own failure.
+
+Ānanda, at one time I was staying near Rājagaha, on the Vulture's Peak
+mountain. There too I said to you: 'Rājagaha is delightful, Ānanda. The
+Vulture's Peak mountain is delightful. Ānanda, anyone who has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out could, if they
+wished, live on for an eon or for the rest of an eon. The Tathāgata has
+developed and cultivated the four bases of power, made them a vehicle and a
+foundation, kept them up, consolidated them, and properly carried them out. If
+he wished, Ānanda, the Tathāgata could live on for an eon or for the rest of
+an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the Gotama banyan
+tree. There too I said to you: 'Rājagaha is delightful, Ānanda. The Gotama
+banyan tree is delightful. Ānanda, anyone who has developed and cultivated the
+four bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the Robbers' Cliff.
+There too I said to you: 'Rājagaha is delightful, Ānanda. The Robbers' Cliff
+is delightful. Ānanda, anyone who has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out could, if they wished, live on for an eon
+or for the rest of an eon. The Tathāgata has developed and cultivated the four
+bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out. If he wished, Ānanda, the
+Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, in the Sattapaṇṇi cave
+on the slope of Mount Vebhāra. There too I said to you: 'Rājagaha is
+delightful, Ānanda. The Sattapaṇṇi cave on the slope of Mount Vebhāra is
+delightful. Ānanda, anyone who has developed and cultivated the four bases of
+power, made them a vehicle and a foundation, kept them up, consolidated them,
+and properly carried them out could, if they wished, live on for an eon or for
+the rest of an eon. The Tathāgata has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
+live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the Black Rock on
+the slope of Mount Isigili. There too I said to you: 'Rājagaha is delightful,
+Ānanda. The Black Rock on the slope of Mount Isigili is delightful. Ānanda,
+anyone who has developed and cultivated the four bases of power, made them a
+vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out could, if they wished, live on for an eon or for the rest of
+an eon. The Tathāgata has developed and cultivated the four bases of power,
+made them a vehicle and a foundation, kept them up, consolidated them, and
+properly carried them out. If he wished, Ānanda, the Tathāgata could live on
+for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the Snake's Hood
+Grotto in the Cool Wood. There too I said to you: 'Rājagaha is delightful,
+Ānanda. The Snake's Hood Grotto in the Cool Wood is delightful. Ānanda, anyone
+who has developed and cultivated the four bases of power, made them a vehicle
+and a foundation, kept them up, consolidated them, and properly carried them
+out could, if they wished, live on for an eon or for the rest of an eon. The
+Tathāgata has developed and cultivated the four bases of power, made them a
+vehicle and a foundation, kept them up, consolidated them, and properly
+carried them out. If he wished, Ānanda, the Tathāgata could live on for an eon
+or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the Tapoda park.
+There too I said to you: 'Rājagaha is delightful, Ānanda. The Tapoda park is
+delightful. Ānanda, anyone who has developed and cultivated the four bases of
+power, made them a vehicle and a foundation, kept them up, consolidated them,
+and properly carried them out could, if they wished, live on for an eon or for
+the rest of an eon. The Tathāgata has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
+live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, in the Bamboo Grove,
+the squirrels' feeding ground. There too I said to you: 'Rājagaha is
+delightful, Ānanda. The Bamboo Grove, the squirrels' feeding ground is
+delightful. Ānanda, anyone who has developed and cultivated the four bases of
+power, made them a vehicle and a foundation, kept them up, consolidated them,
+and properly carried them out could, if they wished, live on for an eon or for
+the rest of an eon. The Tathāgata has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
+live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, in Jīvaka's mango
+grove. There too I said to you: 'Rājagaha is delightful, Ānanda. Jīvaka's
+mango grove is delightful. Ānanda, anyone who has developed and cultivated the
+four bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying there near Rājagaha, at the deer park at
+Maddakucchi. There too I said to you: 'Rājagaha is delightful, Ānanda. The
+deer park at Maddakucchi is delightful. Ānanda, anyone who has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out could, if they
+wished, live on for an eon or for the rest of an eon. The Tathāgata has
+developed and cultivated the four bases of power, made them a vehicle and a
+foundation, kept them up, consolidated them, and properly carried them out. If
+he wished, Ānanda, the Tathāgata could live on for an eon or for the rest of
+an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying right here near Vesālī, at the Udena shrine.
+There too I said to you: 'Vesālī is delightful, Ānanda. The Udena shrine is
+delightful. Ānanda, anyone who has developed and cultivated the four bases of
+power, made them a vehicle and a foundation, kept them up, consolidated them,
+and properly carried them out could, if they wished, live on for an eon or for
+the rest of an eon. The Tathāgata has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
+live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying right here near Vesālī, at the Gotamaka
+shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Gotamaka
+shrine is delightful. Ānanda, anyone who has developed and cultivated the four
+bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying right here near Vesālī, at the Sattamba
+shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Sattamba
+shrine is delightful. Ānanda, anyone who has developed and cultivated the four
+bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying right here near Vesālī, at the Bahuputta
+shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Bahuputta
+shrine is delightful. Ānanda, anyone who has developed and cultivated the four
+bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, at one time I was staying right here near Vesālī, at the Sārandada
+shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Sārandada
+shrine is delightful. Ānanda, anyone who has developed and cultivated the four
+bases of power, made them a vehicle and a foundation, kept them up,
+consolidated them, and properly carried them out could, if they wished, live
+on for an eon or for the rest of an eon. The Tathāgata has developed and
+cultivated the four bases of power, made them a vehicle and a foundation, kept
+them up, consolidated them, and properly carried them out. If he wished,
+Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+And just now, today at the Cāpāla shrine, I said to you: 'Vesālī is
+delightful, Ānanda. The Udena shrine is delightful. The Gotamaka shrine is
+delightful. The Sattamba shrine is delightful. The Bahuputta shrine is
+delightful. The Sārandada shrine is delightful. The Cāpāla shrine is
+delightful. Ānanda, anyone who has developed and cultivated the four bases of
+power, made them a vehicle and a foundation, kept them up, consolidated them,
+and properly carried them out could, if they wished, live on for an eon or for
+the rest of an eon. The Tathāgata has developed and cultivated the four bases
+of power, made them a vehicle and a foundation, kept them up, consolidated
+them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
+live on for an eon or for the rest of an eon.'
+
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you
+did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
+live on for the eon! Let the Sugata live on for the eon, for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
+he would have refused you twice, but agreed the third time. So, Ānanda, this
+is your own mistake, your own failure.
+
+Ānanda, didn't I explain this to you before? We must be parted and separated
+from all that is dear and loved, and it must become otherwise. How could it be
+that what is born, has come to be, is conditioned, and is liable to fall apart
+should not fall apart? That is not possible.
+
+The Tathāgata has given up, spat out, freed, abandoned, and let go of the
+vitality conditioner. He has spoken with certainty: 'The Tathāgata's final
+nibbāna will not be long. Three months from now, the Tathāgata will reach
+final nibbāna.' It is not possible that the Tathāgata would take that back for
+the sake of staying alive.
+
+Come, Ānanda. Let's go to the hall with the peaked roof in the Great Wood."
+
+"Yes, Bhante," Ānanda replied.
+
+### The Teachings to Keep
+
+Then the Buddha went with Venerable Ānanda to the hall with the peaked roof in
+the Great Wood. There he said to Ānanda:
+
+"Go, Ānanda. Gather all the bhikkhus who live in the area around Vesālī in the
+assembly hall."
+
+"Yes, Bhante," Ānanda replied. He gathered all the bhikkhus who lived around
+Vesālī in the assembly hall. Then he went to the Buddha, bowed, stood to one
+side, and said:
+
+"Bhante, the bhikkhu sangha has gathered. Please go when you are ready."
+
+Then the Buddha went to the assembly hall and sat down on the seat prepared
+for him. He said to the bhikkhus:
+
+"So, bhikkhus, I have taught you the teachings I directly know. You should
+learn them well, practice them, develop them, and cultivate them, so that this
+spiritual life may last long and endure. That will be for the welfare and
+happiness of many people, out of compassion for the world, for the good,
+welfare, and happiness of gods and humans.
+
+And what are the teachings I have taught from my own direct knowing, which you
+should learn them well, practice them, develop them, and cultivate them, so
+that this spiritual life may last long and endure. That will be for the
+welfare and happiness of many people, out of compassion for the world, for the
+good, welfare, and happiness of gods and humans?
+
+They are the four establishments of sati, the four right exertions, the four
+bases of power, the five faculties, the five strengths, the seven awakening
+factors, and the noble eightfold path.
+
+These, bhikkhus, are the teachings I have taught from my own direct knowing,
+which you should learn them well, practice them, develop them, and cultivate
+them, so that this spiritual life may last long and endure. That will be for
+the welfare and happiness of many people, out of compassion for the world, for
+the good, welfare, and happiness of gods and humans."
+
+Then the Buddha said to the bhikkhus:
+
+"Come now, bhikkhus, I tell you: all things that are put together are liable
+to pass away. Bring it to completion through heedfulness. The Tathāgata's
+final nibbāna will not be long. Three months from now, the Tathāgata will
+reach final nibbāna."
+
+That is what the Buddha said. When the Sugata had said this, the Teacher went
+on to say:
+
+> "I am ripe in years.
+> Little of my life is left.
+> I will leave you and go.
+> I have made a refuge for myself.
+>
+> Be heedful, bhikkhus,
+> remembering, and of good conduct.
+> With your intentions well unified,
+> look after your own mind.
+>
+> Whoever lives heedfully
+> in this Dhamma and training
+> will leave behind birth and wandering
+> and make an end of dissatisfaction."
+
+The third recitation section is finished.
