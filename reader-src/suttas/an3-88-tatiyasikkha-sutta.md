@@ -20,8 +20,8 @@ conduct, the mind, and discernment.
 The long middle section lists traditional degrees of completion. You do not
 need to memorize them. Its point is the closing line: complete training brings
 complete success, partial training still brings partial success, and none of
-the work is wasted. Small mistakes can be repaired, while the commitments
-fundamental to the spiritual life must remain steady.
+the work goes to waste. You can repair small mistakes, but the commitments at
+the heart of the spiritual life must stay steady.
 
 ## Translation
 

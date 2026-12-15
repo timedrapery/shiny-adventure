@@ -13,11 +13,12 @@
 
 ## Before you read
 
-This is a long practice text built around one question: what changes when
-remembering is repeatedly directed to the body? It moves from breathing and
+This is a long practice text built around one question: what changes when you
+direct remembering to the body again and again? It moves from breathing and
 ordinary movement through the body's contents, its elements, death, deep
-unification of mind, resilience, and ten claimed results. You do not need to settle how
-to interpret every extraordinary result before following that practical arc.
+unification of mind, resilience, and ten claimed results. You do not need to
+settle how to interpret every extraordinary result before following that
+practical arc.
 
 ## Translation
 
