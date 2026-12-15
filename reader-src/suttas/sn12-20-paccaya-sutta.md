@@ -20,13 +20,13 @@ the Buddha here teaches them separately.
 
 The first half says something unusual: the pattern holds whether or not anyone
 ever discovers it. A teacher does not invent it. He wakes up to it, and then
-points at it and says "Look." That is why the teaching is meant to be checked
-rather than believed.
+points at it and says "Look." That is why the teaching asks you to check it,
+not believe it.
 
 The second half stops the first half from becoming a metaphysics. Every single
-item in the sequence—including ignorance, and including knowing—is
-impermanent and on its way out. Nothing in the list is permanent, and the
-stable pattern is not some further thing standing behind the list.
+item in the sequence—including ignorance, and including knowing—is impermanent
+and on its way out. Nothing in the list is permanent, and the stable pattern
+is not some further thing standing behind the list.
 
 The ending is practical. Someone who has actually seen this has no use for the
 questions "What was I? What will I be? What am I?" There is nothing left for
