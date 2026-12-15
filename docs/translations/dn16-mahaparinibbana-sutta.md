@@ -18,7 +18,7 @@
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
 - Draft status: this edition is being translated one recitation section at a
-  time. It is not yet published on the reader. Sections 1 to 4 of 6 are
+  time. It is not yet published on the reader. Sections 1 to 5 of 6 are
   complete.
 
 ## Translation
@@ -2747,3 +2747,566 @@ at that time:
 > With passion, aversion, and confusion ended, they are fully quenched."
 
 The fourth recitation section is finished.
+
+### The Paired Sal Trees
+
+Then the Buddha said to Venerable Ānanda:
+
+"Come, Ānanda. Let's go to the far bank of the Hiraññavatī river, to
+Upavattana near Kusinārā, the sal forest of the Mallas."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went with a large bhikkhu sangha to the far bank of the
+Hiraññavatī river, to Upavattana near Kusinārā, the sal forest of the Mallas.
+There he said to Venerable Ānanda:
+
+"Please, Ānanda, set out a couch for me between the paired sal trees, with its
+head to the north. I am tired, Ānanda. I will lie down."
+
+"Yes, Bhante," Ānanda replied, and he set out a couch between the paired sal
+trees, with its head to the north. Then the Buddha lay down on his right side
+in the lion's posture, with one foot on top of the other, with remembering and
+clear knowing.
+
+At that time the paired sal trees were in full bloom, though it was not the
+season for flowering. They scattered and sprinkled and strewed their flowers
+over the Tathāgata's body in worship of him. Heavenly coral-tree flowers fell
+from the sky, and they scattered and sprinkled and strewed over the
+Tathāgata's body in worship of him. Heavenly sandalwood powder fell from the
+sky, and it scattered and sprinkled and strewed over the Tathāgata's body in
+worship of him. Heavenly music played in the sky in worship of the Tathāgata.
+Heavenly songs sounded in the sky in worship of the Tathāgata.
+
+Then the Buddha said to Venerable Ānanda:
+
+"Ānanda, the paired sal trees are in full bloom, though it is not the season
+for flowering. They scatter and sprinkle and strew their flowers over the
+Tathāgata's body in worship of him. Heavenly coral-tree flowers fall from the
+sky, and they scatter and sprinkle and strew over the Tathāgata's body in
+worship of him. Heavenly sandalwood powder falls from the sky, and it scatters
+and sprinkles and strews over the Tathāgata's body in worship of him. Heavenly
+music plays in the sky in worship of the Tathāgata. Heavenly songs sound in
+the sky in worship of the Tathāgata.
+
+But, Ānanda, this is not how the Tathāgata is honored, respected, revered,
+venerated, and esteemed. Ānanda, whatever bhikkhu or bhikkhunī, lay man or lay
+woman, lives practicing in line with the Dhamma, practicing properly, and
+living by the Dhamma, honors, respects, reveres, venerates, and esteems the
+Tathāgata with the highest worship.
+
+So, Ānanda, you should train like this: 'We will live practicing in line with
+the Dhamma, practicing properly, and living by the Dhamma.'"
+
+### Venerable Upavāṇa
+
+At that time Venerable Upavāṇa was standing in front of the Buddha, fanning
+him. The Buddha sent him away: "Move aside, bhikkhu. Do not stand in front of
+me."
+
+Then Venerable Ānanda thought: "For a long time Venerable Upavāṇa has been the
+Buddha's attendant, staying close to him and keeping near him. But now, at the
+very end, the Buddha sends him away: 'Move aside, bhikkhu. Do not stand in
+front of me.' What is the cause, what is the reason, that the Buddha sends
+Venerable Upavāṇa away?"
+
+Then Venerable Ānanda said to the Buddha: "Bhante, for a long time Venerable
+Upavāṇa has been the Buddha's attendant, staying close to him and keeping near
+him. But now, at the very end, the Buddha sends him away: 'Move aside,
+bhikkhu. Do not stand in front of me.' What is the cause, Bhante, what is the
+reason, that the Buddha sends Venerable Upavāṇa away?"
+
+"Ānanda, devas from ten world systems have gathered, for the most part, to see
+the Tathāgata. For twelve leagues all around Upavattana near Kusinārā, the sal
+forest of the Mallas, there is not a spot even the size of the tip of a hair
+that is not filled with powerful devas. Ānanda, the devas are complaining:
+
+'We have come a long way to see the Tathāgata. Only rarely do Tathāgatas,
+arahants, fully awakened Buddhas, arise in the world. Tonight, in the last
+watch of the night, the Tathāgata will reach final nibbāna. And this powerful
+bhikkhu is standing in front of the Buddha, blocking our view. We will not get
+to see the Tathāgata at the very end.'"
+
+"But, Bhante, what are the devas doing that the Buddha is attending to?"
+
+"Ānanda, there are devas in the sky who perceive it as earth. They tear their
+hair and weep. They raise their arms and weep. They fall down as if their legs
+were cut off, and roll back and forth, crying: 'Too soon the Buddha will reach
+final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one
+with vision will vanish from the world!'
+
+Ānanda, there are devas on the earth who perceive it as earth. They tear their
+hair and weep. They raise their arms and weep. They fall down as if their legs
+were cut off, and roll back and forth, crying: 'Too soon the Buddha will reach
+final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one
+with vision will vanish from the world!'
+
+But the devas who are free of passion endure it with remembering and clear
+knowing: 'Things that are put together are impermanent. How could it be
+otherwise?'"
+
+### Four Places That Inspire Urgency
+
+"Bhante, before, at the end of the rains retreat, bhikkhus from all quarters
+used to come to see the Tathāgata. We used to get to see those inspiring
+bhikkhus and spend time with them. But when the Buddha has passed, Bhante, we
+will not get to see those inspiring bhikkhus or spend time with them."
+
+"Ānanda, there are these four places that a person of good family who has
+faith should see, places that inspire urgency. What are the four?
+
+'Here the Tathāgata was born.' This is a place that a person of good family
+who has faith should see, a place that inspires urgency.
+
+'Here the Tathāgata awoke to the unsurpassed full awakening.' This is a place
+that a person of good family who has faith should see, a place that inspires
+urgency.
+
+'Here the Tathāgata set rolling the unsurpassed wheel of the Dhamma.' This is
+a place that a person of good family who has faith should see, a place that
+inspires urgency.
+
+'Here the Tathāgata reached final nibbāna in the nibbāna element without
+remainder.' This is a place that a person of good family who has faith should
+see, a place that inspires urgency.
+
+These, Ānanda, are the four places that a person of good family who has faith
+should see, places that inspire urgency.
+
+Ānanda, bhikkhus and bhikkhunīs, lay men and lay women who have faith will
+come to these places, thinking: 'Here the Tathāgata was born.', 'Here the
+Tathāgata awoke to the unsurpassed full awakening.', 'Here the Tathāgata set
+rolling the unsurpassed wheel of the Dhamma.', and 'Here the Tathāgata reached
+final nibbāna in the nibbāna element without remainder.' Anyone who dies with
+a confident mind while wandering on pilgrimage to these shrines will be reborn
+after death, when the body breaks up, in a good destination, a heavenly
+world."
+
+### Ānanda's Questions
+
+"Bhante, how should we act toward women?"
+
+"Do not look at them, Ānanda."
+
+"But if we see them, Bhante, how should we act?"
+
+"Do not speak to them, Ānanda."
+
+"But if we speak to them, Bhante, how should we act?"
+
+"Keep remembering established, Ānanda."
+
+"Bhante, what should we do about the Tathāgata's body?"
+
+"Ānanda, do not busy yourselves with honoring the Tathāgata's body. Please,
+Ānanda, strive for your own true goal. Work at your own true goal, and live
+heedful, ardent, and resolute for your own true goal. There are wise
+aristocrats, wise brahmins, and wise householders who have great confidence in
+the Tathāgata. They will honor the Tathāgata's body."
+
+"But Bhante, how should they treat the Tathāgata's body?"
+
+"Ānanda, they should treat the Tathāgata's body the way people treat the body
+of a wheel-turning monarch."
+
+"But Bhante, how do people treat the body of a wheel-turning monarch?"
+
+"Ānanda, they wrap the body of a wheel-turning monarch in new cloth. Then they
+wrap it in teased cotton, and then in new cloth again. In this way they wrap
+the body in five hundred double layers. Then they place it in an iron vat of
+oil and cover it with another iron vat. They build a funeral pyre of all kinds
+of fragrant wood and cremate the body. They build a stupa for the wheel-
+turning monarch at a crossroads. That, Ānanda, is how people treat the body of
+a wheel-turning monarch.
+
+Ānanda, the Tathāgata's body should be treated the way people treat the body
+of a wheel-turning monarch. A stupa for the Tathāgata should be built at a
+crossroads. Those who offer garlands, scents, or colored powder there, or bow
+there, or bring confidence to their minds there, will have welfare and
+happiness for a long time.
+
+### Four People Worthy of a Stupa
+
+Ānanda, there are these four people worthy of a stupa. What are the four? A
+Tathāgata, an arahant, a fully awakened Buddha, is worthy of a stupa. A
+solitary Buddha is worthy of a stupa. A disciple of the Tathāgata is worthy of
+a stupa. A wheel-turning monarch is worthy of a stupa.
+
+And for what reason, Ānanda, is a Tathāgata, an arahant, a fully awakened
+Buddha worthy of a stupa? Many people bring confidence to their minds,
+thinking: 'This is the stupa of that Blessed One, the arahant, the fully
+awakened Buddha.' With confident minds, they are reborn after death, when the
+body breaks up, in a good destination, a heavenly world. This is the reason a
+Tathāgata, an arahant, a fully awakened Buddha is worthy of a stupa.
+
+And for what reason, Ānanda, is a solitary Buddha worthy of a stupa? Many
+people bring confidence to their minds, thinking: 'This is the stupa of that
+Blessed One, the solitary Buddha.' With confident minds, they are reborn after
+death, when the body breaks up, in a good destination, a heavenly world. This
+is the reason a solitary Buddha is worthy of a stupa.
+
+And for what reason, Ānanda, is a disciple of the Tathāgata worthy of a stupa?
+Many people bring confidence to their minds, thinking: 'This is the stupa of a
+disciple of that Blessed One, the arahant, the fully awakened Buddha.' With
+confident minds, they are reborn after death, when the body breaks up, in a
+good destination, a heavenly world. This is the reason a disciple of the
+Tathāgata is worthy of a stupa.
+
+And for what reason, Ānanda, is a wheel-turning monarch worthy of a stupa?
+Many people bring confidence to their minds, thinking: 'This is the stupa of
+that just and righteous king.' With confident minds, they are reborn after
+death, when the body breaks up, in a good destination, a heavenly world. This
+is the reason a wheel-turning monarch is worthy of a stupa.
+
+These, Ānanda, are the four people worthy of a stupa."
+
+### Ānanda's Amazing Qualities
+
+Then Venerable Ānanda went into a dwelling. He stood leaning on the door
+frame, weeping: "I am still a trainee with more to do. And my Teacher, who is
+so kind to me, is about to reach final nibbāna."
+
+Then the Buddha said to the bhikkhus: "Bhikkhus, where is Ānanda?"
+
+"Bhante, Venerable Ānanda has gone into a dwelling. He is standing there
+leaning on the door frame, weeping: 'I am still a trainee with more to do. And
+my Teacher, who is so kind to me, is about to reach final nibbāna.'"
+
+Then the Buddha said to a certain bhikkhu: "Come, bhikkhu. In my name, tell
+Ānanda: 'Friend Ānanda, the Teacher calls you.'"
+
+"Yes, Bhante," that bhikkhu replied. He went to Venerable Ānanda and said:
+"Friend Ānanda, the Teacher calls you."
+
+"Yes, friend," Ānanda replied. He went to the Buddha, bowed, and sat down to
+one side. The Buddha said to him:
+
+"Enough, Ānanda. Do not grieve. Do not lament. Didn't I explain this to you
+before? We must be parted and separated from all that is dear and loved, and
+it must become otherwise. How could it be that what is born, has come to be,
+is conditioned, and is liable to fall apart, even the Tathāgata's body, should
+not fall apart? That is not possible.
+
+Ānanda, for a long time you have attended to the Tathāgata with friendliness
+in what you do with the body, helpful and happy, wholehearted and without
+limit. You have attended to him with friendliness in what you say, helpful and
+happy, wholehearted and without limit. You have attended to him with
+friendliness in what you think, helpful and happy, wholehearted and without
+limit. Ānanda, you have done good. Keep up your effort, and soon you will be
+free of outflows."
+
+Then the Buddha said to the bhikkhus:
+
+"Bhikkhus, the arahants, the fully awakened Buddhas, of the past had
+attendants who were the very best, just as Ānanda is for me. The arahants, the
+fully awakened Buddhas, of the future will have attendants who are the very
+best, just as Ānanda is for me.
+
+Bhikkhus, Ānanda is wise. Bhikkhus, Ānanda is intelligent. He knows: 'This is
+the right time for bhikkhus to come and see the Tathāgata. This is the right
+time for bhikkhunīs, for lay men, for lay women, for kings and royal
+ministers, and for followers of other paths and their disciples.'
+
+Bhikkhus, there are these four amazing and incredible qualities in Ānanda.
+What are the four?
+
+If an assembly of bhikkhus goes to see Ānanda, they are delighted by the sight
+of him. If Ānanda teaches the Dhamma there, they are delighted by what he
+says. And the assembly of bhikkhus is still not satisfied when Ānanda falls
+silent.
+
+If an assembly of bhikkhunīs goes to see Ānanda, they are delighted by the
+sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
+he says. And the assembly of bhikkhunīs is still not satisfied when Ānanda
+falls silent.
+
+If an assembly of lay men goes to see Ānanda, they are delighted by the sight
+of him. If Ānanda teaches the Dhamma there, they are delighted by what he
+says. And the assembly of lay men is still not satisfied when Ānanda falls
+silent.
+
+If an assembly of lay women goes to see Ānanda, they are delighted by the
+sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
+he says. And the assembly of lay women is still not satisfied when Ānanda
+falls silent.
+
+These, bhikkhus, are the four amazing and incredible qualities in Ānanda.
+
+Bhikkhus, there are these four amazing and incredible qualities in a wheel-
+turning monarch. What are the four?
+
+If an assembly of aristocrats goes to see the wheel-turning monarch, they are
+delighted by the sight of him. If the wheel-turning monarch speaks there, they
+are delighted by what he says. And the assembly of aristocrats is still not
+satisfied when the wheel-turning monarch falls silent.
+
+If an assembly of brahmins goes to see the wheel-turning monarch, they are
+delighted by the sight of him. If the wheel-turning monarch speaks there, they
+are delighted by what he says. And the assembly of brahmins is still not
+satisfied when the wheel-turning monarch falls silent.
+
+If an assembly of householders goes to see the wheel-turning monarch, they are
+delighted by the sight of him. If the wheel-turning monarch speaks there, they
+are delighted by what he says. And the assembly of householders is still not
+satisfied when the wheel-turning monarch falls silent.
+
+If an assembly of ascetics goes to see the wheel-turning monarch, they are
+delighted by the sight of him. If the wheel-turning monarch speaks there, they
+are delighted by what he says. And the assembly of ascetics is still not
+satisfied when the wheel-turning monarch falls silent.
+
+In the same way, bhikkhus, there are these four amazing and incredible
+qualities in Ānanda.
+
+If an assembly of bhikkhus goes to see Ānanda, they are delighted by the sight
+of him. If Ānanda teaches the Dhamma there, they are delighted by what he
+says. And the assembly of bhikkhus is still not satisfied when Ānanda falls
+silent.
+
+If an assembly of bhikkhunīs goes to see Ānanda, they are delighted by the
+sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
+he says. And the assembly of bhikkhunīs is still not satisfied when Ānanda
+falls silent.
+
+If an assembly of lay men goes to see Ānanda, they are delighted by the sight
+of him. If Ānanda teaches the Dhamma there, they are delighted by what he
+says. And the assembly of lay men is still not satisfied when Ānanda falls
+silent.
+
+If an assembly of lay women goes to see Ānanda, they are delighted by the
+sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
+he says. And the assembly of lay women is still not satisfied when Ānanda
+falls silent.
+
+These, bhikkhus, are the four amazing and incredible qualities in Ānanda."
+
+### Kusāvatī, the Royal Capital
+
+When he had said this, Venerable Ānanda said to the Buddha:
+
+"Bhante, please do not reach final nibbāna in this little town, this jungle
+town, this branch town. There are other great cities, Bhante, such as Campā,
+Rājagaha, Sāvatthī, Sāketa, Kosambī, and Benares. Let the Buddha reach final
+nibbāna there. There are many wealthy aristocrats, wealthy brahmins, and
+wealthy householders there who have great confidence in the Tathāgata. They
+will honor the Tathāgata's body."
+
+"Do not say that, Ānanda. Do not say that it is a little town, a jungle town,
+a branch town.
+
+Ānanda, once upon a time there was a king named Mahāsudassana. He was a wheel-
+turning monarch, a just and righteous king. He had conquered the four corners
+of the land, brought stability to the country, and possessed the seven
+treasures. Ānanda, this Kusinārā was King Mahāsudassana's royal capital, named
+Kusāvatī. It was twelve leagues long from east to west, and seven leagues wide
+from north to south.
+
+Ānanda, the royal capital Kusāvatī was successful and prosperous, full of
+people and crowded with humans, with plenty of food. Ānanda, the devas have a
+royal capital named Āḷakamandā that is successful and prosperous, full of
+people and crowded with spirits, with plenty of food. In the same way, the
+royal capital Kusāvatī was successful and prosperous, full of people and
+crowded with humans, with plenty of food.
+
+Ānanda, the royal capital Kusāvatī was never free of ten sounds, day or night:
+the sound of elephants, horses, chariots, drums, tabors, lutes, singing,
+conches, cymbals, and gongs, and the tenth, the cry: 'Eat, drink, and enjoy!'
+
+### The Mallas Pay Their Respects
+
+Go, Ānanda. Enter Kusinārā and tell the Mallas of Kusinārā: 'Vāseṭṭhas,
+tonight, in the last watch of the night, the Tathāgata will reach final
+nibbāna. Come, Vāseṭṭhas! Come, Vāseṭṭhas! Do not regret it later, thinking:
+"The Tathāgata reached final nibbāna in our own village district, and we did
+not get to see him at the very end."'"
+
+"Yes, Bhante," Ānanda replied. He dressed, took his bowl and robe, and went
+into Kusinārā with another bhikkhu.
+
+At that time the Mallas of Kusinārā had gathered in their meeting hall on some
+business. Venerable Ānanda went to the meeting hall and told them:
+
+"Vāseṭṭhas, tonight, in the last watch of the night, the Tathāgata will reach
+final nibbāna. Come, Vāseṭṭhas! Come, Vāseṭṭhas! Do not regret it later,
+thinking: 'The Tathāgata reached final nibbāna in our own village district,
+and we did not get to see him at the very end.'"
+
+When they heard what Venerable Ānanda said, the Mallas, their sons, their
+daughters-in-law, and their wives were shocked, saddened, and distressed. Some
+of them tore their hair and wept. They raised their arms and wept. They fell
+down as if their legs were cut off, and rolled back and forth, crying: "Too
+soon the Buddha will reach final nibbāna! Too soon the Sugata will reach final
+nibbāna! Too soon the one with vision will vanish from the world!"
+
+Then, shocked, saddened, and distressed, the Mallas, their sons, their
+daughters-in-law, and their wives went to Venerable Ānanda at Upavattana, the
+sal forest of the Mallas.
+
+Then Venerable Ānanda thought: "If I let the Mallas of Kusinārā pay respects
+to the Buddha one at a time, the night will be over before they have all done
+so. Why don't I group them family by family, and have them pay respects to the
+Buddha like this: 'Bhante, the Malla named so-and-so, with his children, wife,
+retinue, and ministers, bows with his head at the Buddha's feet'?"
+
+So Venerable Ānanda grouped the Mallas of Kusinārā family by family, and had
+them pay respects to the Buddha like this: "Bhante, the Malla named so-and-so,
+with his children, wife, retinue, and ministers, bows with his head at the
+Buddha's feet."
+
+In this way Venerable Ānanda had all the Mallas of Kusinārā pay respects to
+the Buddha in the first watch of the night.
+
+### Subhadda the Wanderer
+
+At that time a wanderer named Subhadda was living in Kusinārā. He heard that
+the ascetic Gotama would reach final nibbāna that night, in the last watch of
+the night. Then he thought:
+
+"I have heard old and senior wanderers, teachers of teachers, saying: 'Only
+rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in the world.'
+Tonight, in the last watch of the night, the ascetic Gotama will reach final
+nibbāna. And a doubt has come up in me. I have confidence in the ascetic
+Gotama. The ascetic Gotama could teach me the Dhamma in such a way that I
+could give up this doubt."
+
+Then Subhadda went to Venerable Ānanda at Upavattana, the sal forest of the
+Mallas, and said:
+
+"Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
+saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
+the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+reach final nibbāna. And a doubt has come up in me. I have confidence in the
+ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+that I could give up this doubt. Master Ānanda, may I please get to see the
+ascetic Gotama?"
+
+When he had said this, Venerable Ānanda said to Subhadda:
+
+"Enough, friend Subhadda. Do not bother the Tathāgata. The Buddha is tired."
+
+A second time Subhadda said to Venerable Ānanda:
+
+"Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
+saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
+the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+reach final nibbāna. And a doubt has come up in me. I have confidence in the
+ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+that I could give up this doubt. Master Ānanda, may I please get to see the
+ascetic Gotama?"
+
+A second time Venerable Ānanda said to Subhadda:
+
+"Enough, friend Subhadda. Do not bother the Tathāgata. The Buddha is tired."
+
+A third time Subhadda said to Venerable Ānanda:
+
+"Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
+saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
+the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+reach final nibbāna. And a doubt has come up in me. I have confidence in the
+ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+that I could give up this doubt. Master Ānanda, may I please get to see the
+ascetic Gotama?"
+
+A third time Venerable Ānanda said to Subhadda:
+
+"Enough, friend Subhadda. Do not bother the Tathāgata. The Buddha is tired."
+
+The Buddha heard this conversation between Venerable Ānanda and Subhadda. He
+said to Venerable Ānanda:
+
+"Enough, Ānanda. Do not keep Subhadda away. Let Subhadda see the Tathāgata.
+Whatever Subhadda asks me, he will ask because he wants to understand, not to
+bother me. And whatever I tell him in answer, he will quickly understand."
+
+Then Venerable Ānanda said to Subhadda: "Go, friend Subhadda. The Buddha is
+giving you the chance."
+
+Then Subhadda went to the Buddha and exchanged greetings with him. When the
+polite and friendly talk was over, he sat down to one side and said:
+
+"Master Gotama, there are these ascetics and brahmins who lead orders and
+communities, who teach communities, who are well known and famous, founders of
+paths, highly regarded by many people. That is, Pūraṇa Kassapa, Makkhali
+Gosāla, Ajita Kesakambala, Pakudha Kaccāyana, Sañcaya Belaṭṭhaputta, and
+Nigaṇṭha Nāṭaputta. Have they all understood, as they each claim? Or has none
+of them understood? Or have some understood and some not?"
+
+"Enough, Subhadda. Let that be: whether they have all understood, as they each
+claim, or none of them has understood, or some have understood and some not.
+Subhadda, I will teach you the Dhamma. Listen, and pay close attention. I will
+speak."
+
+"Yes, Bhante," Subhadda replied. The Buddha said this:
+
+"Subhadda, in whatever Dhamma and training the noble eightfold path is not
+found, no first ascetic is found there, no second ascetic, no third ascetic,
+and no fourth ascetic. But in whatever Dhamma and training the noble eightfold
+path is found, a first ascetic is found there, a second ascetic, a third
+ascetic, and a fourth ascetic.
+
+Subhadda, the noble eightfold path is found in this Dhamma and training. Only
+here is there a first ascetic, a second ascetic, a third ascetic, and a fourth
+ascetic. Other paths are empty of ascetics. And Subhadda, if these bhikkhus
+live rightly, the world will not be empty of arahants.
+
+> I was twenty-nine years old, Subhadda,
+> when I went forth, seeking what is wholesome.
+> It is more than fifty years, Subhadda,
+> since I went forth.
+> Outside here there is not even an ascetic
+> who acts within the true Dhamma's range.
+
+There is no second ascetic, no third ascetic, and no fourth ascetic. Other
+paths are empty of ascetics. And Subhadda, if these bhikkhus live rightly, the
+world will not be empty of arahants."
+
+When he had said this, Subhadda said to the Buddha:
+
+"Excellent, Bhante! Excellent, Bhante!
+
+Just as if someone were to set upright what had been overturned, reveal what
+was hidden, point out the way to someone who was lost, or hold up an oil lamp
+in the dark so that those with eyes could see forms, so too the Buddha has
+made the Dhamma clear in many ways.
+
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus.
+Bhante, may I receive the going forth and the full ordination in the Buddha's
+presence?"
+
+"Subhadda, anyone who was formerly a follower of another path and wants the
+going forth and full ordination in this Dhamma and training must live on
+probation for four months. After four months, if the bhikkhus are satisfied,
+they give the going forth and full ordination into the state of a bhikkhu. But
+I know that people differ in this."
+
+"Bhante, if those who were formerly followers of another path and want the
+going forth and full ordination in this Dhamma and training must live on
+probation for four months, and after four months, if the bhikkhus are
+satisfied, they give the going forth and full ordination into the state of a
+bhikkhu, then I will live on probation for four years. After four years, if
+the bhikkhus are satisfied, let them give me the going forth and full
+ordination into the state of a bhikkhu."
+
+Then the Buddha said to Venerable Ānanda: "Well then, Ānanda, give Subhadda
+the going forth."
+
+"Yes, Bhante," Ānanda replied.
+
+Then Subhadda said to Venerable Ānanda: "It is your gain, friend Ānanda, your
+good fortune, that you have been anointed here as pupils in the Teacher's
+presence."
+
+And Subhadda received the going forth and the full ordination in the Buddha's
+presence. Not long after his full ordination, Venerable Subhadda, living
+alone, withdrawn, heedful, ardent, and resolute, soon realized the goal for
+which people of good family rightly go forth from the home life into
+homelessness: the unsurpassed end of the spiritual life. He realized it for
+himself here and now with his own higher knowing, entered it, and lived in it.
+He knew: 'Birth is worn away. The spiritual life has been lived. What had to
+be done has been done. There is no more of this state of being.'
+
+And Venerable Subhadda became one of the arahants. He was the last personal
+disciple of the Buddha.
+
+The fifth recitation section is finished.

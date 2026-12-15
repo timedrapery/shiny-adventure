@@ -142,6 +142,35 @@ choices, source calls, and edition notes that govern it.
 - In the closing udāna, `puñña` is `benefit`, `vera` is `enmity`, `kusala` is
   `wholesome`, and `pāpaka` is `harmful`, per their records. `sanibbuto` is
   `fully quenched`.
+- `mandāravapuppha` is `coral-tree flowers`. The honour list `sakkato garukato
+  mānito pūjito apacito` is `honored, respected, revered, venerated, and
+  esteemed`.
+- `dhammānudhammappaṭipanna … sāmīcippaṭipanna … anudhammacārī` is
+  `practicing in line with the Dhamma, practicing properly, and living by the
+  Dhamma`, as in Māra's request in section 3.
+- `pathavīsaññiniyo` is rendered `who perceive it as earth`. The devas in the
+  sky treat the sky as ground to fall on.
+- `saṃvejanīya ṭhāna` is `a place that inspires urgency`, from the `samvega`
+  record.
+- The three answers about women (`adassanaṃ`, `anālāpo`, `sati
+  upaṭṭhāpetabbā`) are given plainly: `Do not look at them`, `Do not speak to
+  them`, and `Keep remembering established`. They are addressed to monastics,
+  and the translation does not soften or explain them inside the text.
+- `cakkavatti` is `wheel-turning monarch`. `thūpa` is `stupa`.
+  `paccekasambuddha` is `solitary Buddha`.
+- `sekho sakaraṇīyo` is `a trainee with more to do`, from the `sekha`
+  record. `kapisīsa` is `the door frame`.
+- `advaya … appamāṇa` in the praise of Ānanda's service is `wholehearted and
+  without limit`.
+- `paribbājaka` is `wanderer`, per its record.
+- In the answer to Subhadda, the four `samaṇa` are kept as `first … fourth
+  ascetic`. The commentary reads them as the four noble persons, but the text
+  does not say so, and the open AN 8.39 ruling on `samaṇa` is not prejudged.
+- `parivāsa` is `living on probation`. `antevāsikābhiseka` is `anointed …
+  as pupils in the Teacher's presence`.
+- The arahant formula uses `Birth is worn away … There is no more of this
+  state of being`, the wording already in the repository, with `spiritual
+  life` for `brahmacariya`, per its record.
 
 ## Source Calls
 
@@ -164,11 +193,15 @@ choices, source calls, and edition notes that govern it.
   They are written out in full. The verses that the compilers add to the
   narrative are set as unquoted verse blocks, so they read as narration, not
   as the Buddha's speech.
+- In section 5 the edition abbreviates the assemblies around the
+  wheel-turning monarch and Ānanda, and Subhadda's three requests. They are
+  written out in full. The Mahāsudassana story is told here only briefly, as
+  the edition gives it; its full form is DN 17.
 - Each recitation section ends with the edition's marker, such as
   `Paṭhamabhāṇavāro`. The translation keeps it as `The first recitation
   section is finished.`, and so on.
 
 ## Edition Status
 
-- Draft. Sections 1 to 4 of 6 are translated. The sutta is not yet
+- Draft. Sections 1 to 5 of 6 are translated. The sutta is not yet
   registered in `scripts/surface_registry.py` and has no reader page.
