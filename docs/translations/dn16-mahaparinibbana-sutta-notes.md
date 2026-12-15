@@ -87,6 +87,39 @@ choices, source calls, and edition notes that govern it.
   as your refuge`. `dīpa` can mean `island` or `lamp`. `Island` fits the
   pairing with `refuge`, a place of safety.
 - `tamatagge` is rendered `will be my very best`.
+- `āyusaṅkhāra` is rendered `the vitality conditioner`, per the
+  `ayu-sankhara` record. Section 2's `jīvitasaṅkhāra` stays `the force of
+  life`, because there is no record for it and `jīvita` (life) is not `āyu`
+  (vitality). This pair is flagged for a ruling: the two could share one
+  rendering if the records are aligned.
+- `kappa` in `kappaṃ vā tiṭṭheyya kappāvasesaṃ vā` is rendered `an eon or the
+  rest of an eon`. The word can also mean a full lifespan. The translation
+  keeps the plain sense and does not settle the debate.
+- `iddhipāda` is `basis of power`. The development string `bhāvitā bahulīkatā
+  yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā` is rendered `developed
+  and cultivated, made a vehicle and a foundation, kept up, consolidated, and
+  properly carried out`.
+- `oḷārike nimitte … oḷārike obhāse` is rendered `such an obvious sign, such a
+  clear hint`.
+- `māro pāpimā` is rendered `Māra the Wicked One`, and the vocative `pāpima`
+  is `Wicked One`.
+- The disciple qualities in Māra's request are rendered as plain verbs. For
+  example, `sappāṭihāriyaṃ dhammaṃ desessanti` is `teach the Dhamma
+  convincingly`. The Pali double negative `na tāva … yāva … na` is rendered
+  `until`.
+- The udāna after the vitality conditioner is let go is rendered closely. Its
+  `tulam atulañca` is `the measured and the unmeasured`, and `kavacam iva
+  attasambhavaṃ` is `the shell of self-existence like armor`.
+- `abhibhāyatana` is rendered `dimension of mastery`. The colour similes keep
+  the flax flower, the kaṇikāra flower, the scarlet mallow flower, the
+  morning star, and Benares cloth.
+- The eight releases (`vimokkha`) follow the wording of DN 15 exactly.
+- `cattāro sammappadhānā` is `the four right exertions`, per its record.
+  `pañca balāni` is `the five strengths`, per its record.
+- `vayadhammā saṅkhārā, appamādena sampādetha` is rendered `all things that
+  are put together are liable to pass away. Bring it to completion through
+  heedfulness.` Section 6 has the same words as the Buddha's last words. The
+  two must stay identical.
 
 ## Source Calls
 
@@ -99,11 +132,17 @@ choices, source calls, and edition notes that govern it.
 - The edition abbreviates the list of lay followers at Nātika and three of the
   four establishments of sati with `pe`. Each name, question, answer, and
   formula is written out in full.
+- In section 3 the edition abbreviates the second and third hints, Māra's
+  repeated request, the eight assemblies, Ānanda's three requests, and the
+  list of earlier hints at Rājagaha and Vesālī. All are written out in full.
+  For the Rājagaha places, the edition's collapsed text lists every place in
+  one breath. The translation follows the pattern of the full passages around
+  it: each occasion names its city and its one place.
 - Each recitation section ends with the edition's marker, such as
   `Paṭhamabhāṇavāro`. The translation keeps it as `The first recitation
   section is finished.`, and so on.
 
 ## Edition Status
 
-- Draft. Sections 1 and 2 of 6 are translated. The sutta is not yet
+- Draft. Sections 1 to 3 of 6 are translated. The sutta is not yet
   registered in `scripts/surface_registry.py` and has no reader page.
