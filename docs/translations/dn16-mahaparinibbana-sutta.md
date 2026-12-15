@@ -17,9 +17,8 @@
   rendered `recognition`; and `parinibbāna` is rendered `final nibbāna`.
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
-- Draft status: this edition is being translated one recitation section at a
-  time. It is not yet published on the reader. Sections 1 to 5 of 6 are
-  complete.
+- Draft status: this edition was translated one recitation section at a time.
+  All six sections are complete. It is not yet published on the reader.
 
 ## Translation
 
@@ -2827,7 +2826,7 @@ watch of the night, the Tathāgata will reach final nibbāna. And this powerful
 bhikkhu is standing in front of the Buddha, blocking our view. We will not get
 to see the Tathāgata at the very end.'"
 
-"But, Bhante, what are the devas doing that the Buddha is attending to?"
+"But Bhante, what are the devas doing that the Buddha is attending to?"
 
 "Ānanda, there are devas in the sky who perceive it as earth. They tear their
 hair and weep. They raise their arms and weep. They fall down as if their legs
@@ -3310,3 +3309,520 @@ And Venerable Subhadda became one of the arahants. He was the last personal
 disciple of the Buddha.
 
 The fifth recitation section is finished.
+
+### The Teacher After the Teacher
+
+Then the Buddha said to Venerable Ānanda:
+
+"Ānanda, some of you might think: 'The Teacher's word is a thing of the past.
+We have no Teacher.' But that is not how you should see it, Ānanda. The Dhamma
+and the training that I have taught and laid down for you will be your Teacher
+after I am gone.
+
+Ānanda, at present the bhikkhus address each other as 'friend.' After I am
+gone, they should not address each other that way. A more senior bhikkhu
+should address a more junior bhikkhu by name, by clan, or as 'friend.' A more
+junior bhikkhu should address a more senior bhikkhu as 'Bhante' or
+'Venerable.'
+
+Ānanda, after I am gone, if the Saṅgha wishes, it may abolish the lesser and
+minor training rules.
+
+Ānanda, after I am gone, the bhikkhu Channa should be given the supreme
+penalty."
+
+"But Bhante, what is the supreme penalty?"
+
+"Ānanda, the bhikkhu Channa may say whatever he likes. But the bhikkhus should
+not speak to him, advise him, or instruct him."
+
+### The Last Invitation
+
+Then the Buddha said to the bhikkhus:
+
+"Bhikkhus, it may be that even one bhikkhu has doubt or uncertainty about the
+Buddha, the Dhamma, the Saṅgha, the path, or the practice. Ask, bhikkhus. Do
+not regret it later, thinking: 'Our Teacher was right in front of us, but we
+could not ask the Buddha in person.'"
+
+When he had said this, the bhikkhus were silent.
+
+A second time the Buddha said to the bhikkhus:
+
+"Bhikkhus, it may be that even one bhikkhu has doubt or uncertainty about the
+Buddha, the Dhamma, the Saṅgha, the path, or the practice. Ask, bhikkhus. Do
+not regret it later, thinking: 'Our Teacher was right in front of us, but we
+could not ask the Buddha in person.'"
+
+A second time the bhikkhus were silent.
+
+A third time the Buddha said to the bhikkhus:
+
+"Bhikkhus, it may be that even one bhikkhu has doubt or uncertainty about the
+Buddha, the Dhamma, the Saṅgha, the path, or the practice. Ask, bhikkhus. Do
+not regret it later, thinking: 'Our Teacher was right in front of us, but we
+could not ask the Buddha in person.'"
+
+A third time the bhikkhus were silent.
+
+Then the Buddha said to the bhikkhus:
+
+"Bhikkhus, it may be that you do not ask out of respect for the Teacher. Then
+let a friend tell a friend."
+
+When he had said this, the bhikkhus were silent.
+
+Then Venerable Ānanda said to the Buddha:
+
+"How amazing, Bhante, how incredible! I have such confidence in this bhikkhu
+sangha. Not even one bhikkhu has doubt or uncertainty about the Buddha, the
+Dhamma, the Saṅgha, the path, or the practice."
+
+"Ānanda, you speak from confidence. But the Tathāgata knows it. In this
+bhikkhu sangha not even one bhikkhu has doubt or uncertainty about the Buddha,
+the Dhamma, the Saṅgha, the path, or the practice. Ānanda, even the least of
+these five hundred bhikkhus is a stream-enterer, not liable to fall into the
+lower realms, certain, and bound for awakening."
+
+### The Last Words
+
+Then the Buddha said to the bhikkhus:
+
+"Come now, bhikkhus, I tell you: all things that are put together are liable
+to pass away. Bring it to completion through heedfulness."
+
+These were the Tathāgata's last words.
+
+### The Final Nibbāna
+
+Then the Buddha entered the first mental theme. Emerging from the first mental
+theme, he entered the second mental theme. Emerging from the second mental
+theme, he entered the third mental theme. Emerging from the third mental
+theme, he entered the fourth mental theme. Emerging from the fourth mental
+theme, he entered the sphere of boundless space. Emerging from the sphere of
+boundless space, he entered the sphere of boundless knowing. Emerging from the
+sphere of boundless knowing, he entered the sphere of nothingness. Emerging
+from the sphere of nothingness, he entered the sphere of neither-recognition-
+nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
+recognition, he entered the cessation of recognition and felt experience.
+
+Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
+Buddha has reached final nibbāna."
+
+"No, friend Ānanda, the Buddha has not reached final nibbāna. He has entered
+the cessation of recognition and felt experience."
+
+Then, emerging from the cessation of recognition and felt experience, the
+Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
+from the sphere of neither-recognition-nor-non-recognition, he entered the
+sphere of nothingness. Emerging from the sphere of nothingness, he entered the
+sphere of boundless knowing. Emerging from the sphere of boundless knowing, he
+entered the sphere of boundless space. Emerging from the sphere of boundless
+space, he entered the fourth mental theme. Emerging from the fourth mental
+theme, he entered the third mental theme. Emerging from the third mental
+theme, he entered the second mental theme. Emerging from the second mental
+theme, he entered the first mental theme. Emerging from the first mental
+theme, he entered the second mental theme. Emerging from the second mental
+theme, he entered the third mental theme. Emerging from the third mental
+theme, he entered the fourth mental theme. Emerging from the fourth mental
+theme, the Buddha immediately reached final nibbāna.
+
+When the Buddha reached final nibbāna, at that very moment there was a great
+earthquake, terrifying and hair-raising, and the thunder of the heavens burst
+out.
+
+When the Buddha reached final nibbāna, at that very moment Brahmā Sahampati
+spoke this verse:
+
+> "All beings in the world
+> must lay down this bodily heap,
+> since even such a Teacher as this,
+> without equal in the world,
+> the Tathāgata, who had gained the powers,
+> the awakened one, is fully quenched."
+
+When the Buddha reached final nibbāna, at that very moment Sakka, lord of
+devas, spoke this verse:
+
+> "Put-together things are impermanent.
+> Their nature is to arise and pass away.
+> Having arisen, they are quenched.
+> Their stilling is happiness."
+
+When the Buddha reached final nibbāna, at that very moment Venerable Anuruddha
+spoke these verses:
+
+> "There was no more breathing in and out
+> for the one of steady mind, the stable one.
+> Unstirred, bent on peace,
+> the sage passed away.
+>
+> With a mind that did not shrink,
+> he endured the pain.
+> Like the quenching of a lamp
+> was the release of his mind."
+
+When the Buddha reached final nibbāna, at that very moment Venerable Ānanda
+spoke this verse:
+
+> "Then there was terror,
+> then the hair stood on end,
+> when the awakened one, endowed
+> with every excellence, was fully quenched."
+
+When the Buddha reached final nibbāna, some of the bhikkhus there who were not
+free of passion raised their arms and wept. They fell down as if their legs
+were cut off, and rolled back and forth, crying: "Too soon the Buddha has
+reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too soon
+the one with vision has vanished from the world!"
+
+But the bhikkhus who were free of passion endured it with remembering and
+clear knowing: "Things that are put together are impermanent. How could it be
+otherwise?"
+
+Then Venerable Anuruddha said to the bhikkhus:
+
+"Enough, friends. Do not grieve. Do not lament. Didn't the Buddha explain this
+to us before? We must be parted and separated from all that is dear and loved,
+and it must become otherwise. How could it be that what is born, has come to
+be, is conditioned, and is liable to fall apart should not fall apart? That is
+not possible. Friends, the devas are complaining."
+
+"But Bhante, what kind of devas is Venerable Anuruddha attending to?"
+
+"Friend Ānanda, there are devas in the sky who perceive it as earth. They tear
+their hair and weep. They raise their arms and weep. They fall down as if
+their legs were cut off, and roll back and forth, crying: 'Too soon the Buddha
+has reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too
+soon the one with vision has vanished from the world!'
+
+Friend Ānanda, there are devas on the earth who perceive it as earth. They
+tear their hair and weep. They raise their arms and weep. They fall down as if
+their legs were cut off, and roll back and forth, crying: 'Too soon the Buddha
+has reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too
+soon the one with vision has vanished from the world!'
+
+But the devas who are free of passion endure it with remembering and clear
+knowing: 'Things that are put together are impermanent. How could it be
+otherwise?'"
+
+Then Venerable Anuruddha and Venerable Ānanda spent the rest of that night in
+Dhamma talk.
+
+Then Venerable Anuruddha said to Venerable Ānanda: "Go, friend Ānanda. Enter
+Kusinārā and tell the Mallas of Kusinārā: 'Vāseṭṭhas, the Buddha has reached
+final nibbāna. Do what you think is right.'"
+
+"Yes, Bhante," Ānanda replied. In the morning he dressed, took his bowl and
+robe, and went into Kusinārā with another bhikkhu.
+
+At that time the Mallas of Kusinārā had gathered in their meeting hall on that
+very business. Venerable Ānanda went to the meeting hall and told them:
+"Vāseṭṭhas, the Buddha has reached final nibbāna. Do what you think is right."
+
+When they heard what Venerable Ānanda said, the Mallas, their sons, their
+daughters-in-law, and their wives were shocked, saddened, and distressed. Some
+of them they tore their hair and wept. They raised their arms and wept. They
+fell down as if their legs were cut off, and rolled back and forth, crying:
+"Too soon the Buddha has reached final nibbāna! Too soon the Sugata has
+reached final nibbāna! Too soon the one with vision has vanished from the
+world!"
+
+### Honoring the Buddha's Body
+
+Then the Mallas of Kusinārā ordered their men: "Well then, my men, gather all
+the scents and garlands and all the musicians in Kusinārā."
+
+Then the Mallas of Kusinārā took the scents and garlands, all the musicians,
+and five hundred pairs of cloths, and went to Upavattana, the sal forest of
+the Mallas, where the Buddha's body lay. They spent the day honoring,
+respecting, revering, and venerating the Buddha's body with dancing, singing,
+music, garlands, and scents, making canopies of cloth, and setting up
+pavilions.
+
+Then the Mallas of Kusinārā thought: "It is too late today to cremate the
+Buddha's body. We will cremate it tomorrow."
+
+So the Mallas of Kusinārā spent a second day honoring, respecting, revering,
+and venerating the Buddha's body with dancing, singing, music, garlands, and
+scents, making canopies of cloth, and setting up pavilions. They spent a third
+day, a fourth day, a fifth day, and a sixth day in the same way.
+
+Then on the seventh day the Mallas of Kusinārā thought: "We will carry the
+Buddha's body to the south of the town, honoring, respecting, revering, and
+venerating it with dancing, singing, music, garlands, and scents. Then we will
+cremate it outside the town, to the south."
+
+At that time eight leading Mallas, who had bathed their heads and put on new
+clothes, thought: "We will lift the Buddha's body." But they could not lift
+it. Then the Mallas of Kusinārā said to Venerable Anuruddha:
+
+"Venerable Anuruddha, what is the cause, what is the reason, that these eight
+leading Mallas, who have bathed their heads and put on new clothes, cannot
+lift the Buddha's body?"
+
+"Vāseṭṭhas, you intend one thing, but the devas intend another."
+
+"But Bhante, what do the devas intend?"
+
+"Vāseṭṭhas, you intend this: 'We will carry the Buddha's body to the south of
+the town, honoring, respecting, revering, and venerating it with dancing,
+singing, music, garlands, and scents. Then we will cremate it outside the
+town, to the south.' But the devas intend this: 'We will carry the Buddha's
+body to the north of the town, honoring, respecting, revering, and venerating
+it with heavenly dancing, singing, music, and scents. We will bring it into
+the town by the north gate and carry it through the middle of the town. We
+will leave by the east gate and cremate the Buddha's body to the east of the
+town, at the Mallas' shrine called Makuṭabandhana.'"
+
+"Bhante, let it be as the devas intend."
+
+At that time all of Kusinārā, even the drains and rubbish heaps, was strewn
+knee-deep with coral-tree flowers. Then the devas and the Mallas of Kusinārā
+carried the Buddha's body to the north of the town, honoring, respecting,
+revering, and venerating it with heavenly and human dancing, singing, music,
+garlands, and scents. They brought it into the town by the north gate and
+carried it through the middle of the town. They left by the east gate, and set
+down the Buddha's body to the east of the town, at the Mallas' shrine called
+Makuṭabandhana.
+
+Then the Mallas of Kusinārā said to Venerable Ānanda: "Venerable Ānanda, how
+should we treat the Tathāgata's body?"
+
+"Vāseṭṭhas, you should treat the Tathāgata's body the way people treat the
+body of a wheel-turning monarch."
+
+"But Venerable Ānanda, how do people treat the body of a wheel-turning
+monarch?"
+
+"Vāseṭṭhas, they wrap the body of a wheel-turning monarch in new cloth. Then
+they wrap it in teased cotton, and then in new cloth again. In this way they
+wrap the body in five hundred double layers. Then they place it in an iron vat
+of oil and cover it with another iron vat. They build a funeral pyre of all
+kinds of fragrant wood and cremate the body. They build a stupa for the wheel-
+turning monarch at a crossroads. That, Vāseṭṭhas, is how people treat the body
+of a wheel-turning monarch.
+
+Vāseṭṭhas, the Tathāgata's body should be treated the way people treat the
+body of a wheel-turning monarch. A stupa for the Tathāgata should be built at
+a crossroads. Those who offer garlands, scents, or colored powder there, or
+bow there, or bring confidence to their minds there, will have welfare and
+happiness for a long time."
+
+Then the Mallas of Kusinārā ordered their men: "Well then, my men, gather all
+the Mallas' teased cotton."
+
+Then the Mallas of Kusinārā wrapped the Buddha's body in new cloth. Then they
+wrapped it in teased cotton, and then in new cloth again. In this way they
+wrapped the Buddha's body in five hundred double layers. Then they placed it
+in an iron vat of oil and covered it with another iron vat. They built a
+funeral pyre of all kinds of fragrant wood, and lifted the Buddha's body onto
+the pyre.
+
+### Venerable Mahākassapa
+
+At that time Venerable Mahākassapa was traveling along the road from Pāvā to
+Kusinārā with a large bhikkhu sangha of about five hundred bhikkhus. He left
+the road and sat at the root of a tree.
+
+At that time a certain Ājīvaka ascetic was traveling along the road to Pāvā,
+carrying a coral-tree flower from Kusinārā. Venerable Mahākassapa saw him
+coming in the distance, and said to him:
+
+"Friend, do you know our Teacher?"
+
+"Yes, friend, I know him. The ascetic Gotama reached final nibbāna a week ago
+today. I picked up this coral-tree flower there."
+
+Then some of the bhikkhus there who were not free of passion raised their arms
+and wept. They fell down as if their legs were cut off, and rolled back and
+forth, crying: "Too soon the Buddha has reached final nibbāna! Too soon the
+Sugata has reached final nibbāna! Too soon the one with vision has vanished
+from the world!"
+
+But the bhikkhus who were free of passion endured it with remembering and
+clear knowing: "Things that are put together are impermanent. How could it be
+otherwise?"
+
+At that time a certain Subhadda, who had gone forth in old age, was sitting in
+that group. He said to the bhikkhus:
+
+"Enough, friends. Do not grieve. Do not lament. We are well rid of that great
+ascetic. We used to be troubled by him saying: 'This is allowed for you. This
+is not allowed for you.' But now we can do what we like, and not do what we
+don't like."
+
+Then Venerable Mahākassapa said to the bhikkhus:
+
+"Enough, friends. Do not grieve. Do not lament. Didn't the Buddha explain this
+to us before? We must be parted and separated from all that is dear and loved,
+and it must become otherwise. How could it be that what is born, has come to
+be, is conditioned, and is liable to fall apart, even the Tathāgata's body,
+should not fall apart? That is not possible."
+
+At that time four leading Mallas, who had bathed their heads and put on new
+clothes, thought: "We will light the Buddha's funeral pyre." But they could
+not light it. Then the Mallas of Kusinārā said to Venerable Anuruddha:
+
+"Venerable Anuruddha, what is the cause, what is the reason, that these four
+leading Mallas, who have bathed their heads and put on new clothes, cannot
+light the Buddha's funeral pyre?"
+
+"Vāseṭṭhas, the devas intend something else."
+
+"But Bhante, what do the devas intend?"
+
+"Vāseṭṭhas, the devas intend this: 'Venerable Mahākassapa is traveling along
+the road from Pāvā to Kusinārā with a large bhikkhu sangha of about five
+hundred bhikkhus. The Buddha's funeral pyre will not catch fire until
+Venerable Mahākassapa has bowed with his head at the Buddha's feet.'"
+
+"Bhante, let it be as the devas intend."
+
+Then Venerable Mahākassapa went to the Buddha's funeral pyre at the Mallas'
+shrine called Makuṭabandhana in Kusinārā. He arranged his robe over one
+shoulder, raised his joined palms, walked around the pyre three times with his
+right side toward it, and bowed with his head at the Buddha's feet. The five
+hundred bhikkhus also arranged their robes over one shoulder, raised their
+joined palms, walked around the pyre three times with their right side toward
+it, and bowed with their heads at the Buddha's feet. And when Venerable
+Mahākassapa and the five hundred bhikkhus had bowed, the Buddha's funeral pyre
+caught fire by itself.
+
+As the Buddha's body burned, no ash or soot could be found from the outer
+skin, the inner skin, the flesh, the sinews, or the joint fluid. Only the
+bodily relics were left. When ghee or oil burns, no ash or soot can be found.
+In the same way, as the Buddha's body burned, no ash or soot could be found
+from the outer skin, the inner skin, the flesh, the sinews, or the joint
+fluid. Only the bodily relics were left. And of the five hundred pairs of
+cloths, only two did not burn: the innermost one and the outermost one.
+
+When the Buddha's body had burned, a stream of water appeared from the sky and
+put out the Buddha's funeral pyre. Water also rose up from the sal trees and
+put out the pyre. The Mallas of Kusinārā also put out the pyre with water
+scented with all kinds of fragrances.
+
+Then the Mallas of Kusinārā kept the Buddha's relics in their meeting hall for
+a week. They surrounded them with a lattice of spears and a wall of bows, and
+they honored, respected, revered, and venerated them with dancing, singing,
+music, garlands, and scents.
+
+### Dividing the Relics
+
+King Ajātasattu of Magadha, son of the Videhan princess, heard that the Buddha
+had reached final nibbāna at Kusinārā. He sent a messenger to the Mallas of
+Kusinārā: "The Buddha was an aristocrat, and I am an aristocrat. I too deserve
+a share of the Buddha's relics. I too will build a stupa for the Buddha's
+relics and hold a festival."
+
+The Licchavis of Vesālī heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a
+festival."
+
+The Sakyans of Kapilavatthu heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was our
+most eminent relative. We too deserve a share of the Buddha's relics. We too
+will build a stupa for the Buddha's relics and hold a festival."
+
+The Bulis of Allakappa heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a
+festival."
+
+The Koḷiyas of Rāmagāma heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a
+festival."
+
+The brahmin of Veṭṭhadīpa heard that the Buddha had reached final nibbāna at
+Kusinārā. He sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and I am a brahmin. I too deserve a share of the Buddha's relics.
+I too will build a stupa for the Buddha's relics and hold a festival."
+
+The Mallas of Pāvā heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a
+festival."
+
+When this was said, the Mallas of Kusinārā said to those groups and
+communities: "The Buddha reached final nibbāna in our own village district. We
+will not give away a share of the Buddha's relics."
+
+When this was said, Doṇa the brahmin said to those groups and communities:
+
+> "Sirs, hear one word from me.
+> Our Buddha taught patience.
+> It would not be good if there were a fight
+> over shares of the best of persons.
+>
+> Sirs, let us all come together in harmony,
+> on friendly terms, and make eight shares.
+> Let there be stupas far and wide in every direction,
+> so that many people gain confidence in the one with vision."
+
+"Well then, brahmin, you yourself divide the Buddha's relics into eight equal,
+fair shares."
+
+"Yes, sirs," Doṇa the brahmin replied. He divided the Buddha's relics into
+eight equal, fair shares. Then he said to those groups and communities: "Sirs,
+please give me this measuring vessel. I too will build a stupa for the
+measuring vessel and hold a festival." And they gave Doṇa the brahmin the
+measuring vessel.
+
+The Moriyas of Pipphalivana heard that the Buddha had reached final nibbāna at
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
+aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a
+festival."
+
+"There is no share of the Buddha's relics left. The Buddha's relics have been
+divided. Take the embers from here." And they took the embers from there.
+
+### The Relic Stupas
+
+Then King Ajātasattu of Magadha, son of the Videhan princess, built a stupa
+for the Buddha's relics at Rājagaha and held a festival. The Licchavis of
+Vesālī built a stupa for the Buddha's relics at Vesālī and held a festival.
+The Sakyans of Kapilavatthu built a stupa for the Buddha's relics at
+Kapilavatthu and held a festival. The Bulis of Allakappa built a stupa for the
+Buddha's relics at Allakappa and held a festival. The Koḷiyas of Rāmagāma
+built a stupa for the Buddha's relics at Rāmagāma and held a festival. The
+brahmin of Veṭṭhadīpa built a stupa for the Buddha's relics at Veṭṭhadīpa and
+held a festival. The Mallas of Pāvā built a stupa for the Buddha's relics at
+Pāvā and held a festival. The Mallas of Kusinārā built a stupa for the
+Buddha's relics at Kusinārā and held a festival. Doṇa the brahmin built a
+stupa for the measuring vessel and held a festival. The Moriyas of
+Pipphalivana built a stupa for the embers at Pipphalivana and held a festival.
+
+So there were eight stupas for the bodily relics, a ninth for the measuring
+vessel, and a tenth for the embers. That is how it was in the past.
+
+> Eight measures of relics of the one with vision:
+> seven measures are worshipped in Jambudīpa,
+> and one measure of the best of men
+> is worshipped by the king of nāgas at Rāmagāma.
+>
+> One tooth is worshipped in the heaven of the Thirty-Three,
+> and one is worshipped in the city of Gandhāra.
+> One more is in the realm of the king of Kaliṅga,
+> and one more the king of nāgas worships.
+>
+> By its glory this rich earth
+> is adorned with the finest offerings.
+> So the body of the one with vision
+> is well honored by those most honored.
+>
+> It is worshipped by the lords of gods, nāgas, and men,
+> and likewise by the best rulers of humans.
+> Pay homage to it with joined palms,
+> for a Buddha is hard to meet in a hundred eons.
+>
+> Forty teeth, all of them equal,
+> and the hair of the head and the body:
+> the gods took them away one by one
+> to the world systems beyond.
