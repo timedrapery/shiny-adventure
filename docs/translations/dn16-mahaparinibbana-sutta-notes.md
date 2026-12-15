@@ -171,6 +171,24 @@ choices, source calls, and edition notes that govern it.
 - The arahant formula uses `Birth is worn away … There is no more of this
   state of being`, the wording already in the repository, with `spiritual
   life` for `brahmacariya`, per its record.
+- Section 6. `vayadhammā saṅkhārā appamādena sampādetha` keeps the wording
+  first used in section 3: `all things that are put together are liable to
+  pass away. Bring it to completion through heedfulness.`
+- `brahmadaṇḍa` is `the supreme penalty`. The text itself defines it, so no
+  gloss is added.
+- `khuddānukhuddakāni sikkhāpadāni` is `the lesser and minor training rules`.
+- The ascent and descent through the meditative states use `mental theme`
+  for `jhāna`, as in DN 2 and the earlier sections, and the sphere names
+  already fixed in section 3.
+- Sakka's verse renders `aniccā vata saṅkhārā` as `Put-together things are
+  impermanent`, to keep `saṅkhārā` in line with `things that are put
+  together` in the prose.
+- `mandāravapuppha` is `coral-tree flower`. `sattipañjara` and
+  `dhanupākāra` are `a lattice of spears` and `a wall of bows`.
+- `tumba` is `the measuring vessel`, and `doṇa` in the closing verses is
+  `measure`. The brahmin's name Doṇa is kept as a name.
+- `thūpañca mahañca karissāmi` is `build a stupa … and hold a festival`.
+- `ñātiseṭṭho` in the Sakyans' claim is `our most eminent relative`.
 
 ## Source Calls
 
@@ -197,11 +215,22 @@ choices, source calls, and edition notes that govern it.
   wheel-turning monarch and Ānanda, and Subhadda's three requests. They are
   written out in full. The Mahāsudassana story is told here only briefly, as
   the edition gives it; its full form is DN 17.
+- Section 6. The Chaṭṭha Saṅgāyana text has no closing marker for a sixth
+  recitation section. The sutta ends with `Evametaṃ bhūtapubbanti` and the
+  closing verses, and the next block in the book is DN 17. The translation
+  ends on those verses and adds no section-end line.
+- The edition spells the place `Veṭṭhadīpa`, and the translation follows it.
+- The relic claims and the six days of honoring the body are written out in
+  full, as are the second and third invitations, which the edition abbreviates
+  with `pe`.
+- The closing verses about the relics and teeth are printed in the edition as
+  part of the sutta. They are translated as verse without comment on their
+  date.
 - Each recitation section ends with the edition's marker, such as
   `Paṭhamabhāṇavāro`. The translation keeps it as `The first recitation
   section is finished.`, and so on.
 
 ## Edition Status
 
-- Draft. Sections 1 to 5 of 6 are translated. The sutta is not yet
+- Draft. All six sections are translated. The sutta is not yet
   registered in `scripts/surface_registry.py` and has no reader page.
