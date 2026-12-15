@@ -18,7 +18,8 @@
 - Repetition in the Pali is written out in full, including passages the
   edition abbreviates.
 - Draft status: this edition is being translated one recitation section at a
-  time. It is not yet published on the reader. Section 1 of 6 is complete.
+  time. It is not yet published on the reader. Sections 1 and 2 of 6 are
+  complete.
 
 ## Translation
 
@@ -765,3 +766,488 @@ saying at that time:
 > the wise have already crossed."
 
 The first recitation section is finished.
+
+### The Four Noble Truths at Koṭi Village
+
+Then the Buddha said to Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Koṭi Village."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Koṭi Village together with a large bhikkhu sangha, and
+stayed there. There the Buddha said to the bhikkhus:
+
+"Bhikkhus, because we did not understand and penetrate four noble truths, you
+and I have wandered and roamed for such a long time. Which four?
+
+Bhikkhus, because we did not understand and penetrate the noble truth of
+dissatisfaction, you and I have wandered and roamed for such a long time.
+
+Because we did not understand and penetrate the noble truth of the origin of
+dissatisfaction, you and I have wandered and roamed for such a long time.
+
+Because we did not understand and penetrate the noble truth of the quenching
+of dissatisfaction, you and I have wandered and roamed for such a long time.
+
+Because we did not understand and penetrate the noble truth of the path of
+practice that leads to the quenching of dissatisfaction, you and I have
+wandered and roamed for such a long time.
+
+But now, bhikkhus, the noble truth of dissatisfaction has been understood and
+penetrated. The noble truth of the origin of dissatisfaction has been
+understood and penetrated. The noble truth of the quenching of dissatisfaction
+has been understood and penetrated. The noble truth of the path of practice
+that leads to the quenching of dissatisfaction has been understood and
+penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
+becoming is worn away. Now there is no more renewed becoming."
+
+That is what the Buddha said. When the Sugata had said this, the Teacher went
+on to say:
+
+> "Because the four noble truths
+> were not seen as they really are,
+> we wandered for a long time
+> through one birth after another.
+>
+> Now these truths have been seen.
+> The cord that leads to becoming is pulled out.
+> The root of dissatisfaction is cut off.
+> Now there is no more renewed becoming."
+
+While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
+to the bhikkhus:
+
+"This is conduct. This is unification of mind. This is discernment.
+Unification of mind that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in unification of mind bears great fruit
+and great benefit. A mind that is steeped in discernment is completely
+released from the outflows: the sensual outflow, the outflow of becoming, and
+the outflow of ignorance."
+
+### Where the Dead Have Gone
+
+When the Buddha had stayed at Koṭi Village as long as he wished, he said to
+Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Nātika."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Nātika together with a large bhikkhu sangha. There he
+stayed in the brick house.
+
+Then Venerable Ānanda went to the Buddha, bowed, sat down to one side, and
+said:
+
+"Bhante, Sāḷha the bhikkhu has died at Nātika. Where has he gone? What is his
+next life?
+
+Bhante, Nandā the bhikkhunī has died at Nātika. Where has she gone? What is
+her next life?
+
+Bhante, Sudatta the lay follower has died at Nātika. Where has he gone? What
+is his next life?
+
+Bhante, Sujātā the lay follower has died at Nātika. Where has she gone? What
+is her next life?
+
+Bhante, Kukkuṭa the lay follower has died at Nātika. Where has he gone? What
+is his next life?
+
+Bhante, Kāḷimba the lay follower has died at Nātika. Where has he gone? What
+is his next life?
+
+Bhante, Nikaṭa the lay follower has died at Nātika. Where has he gone? What is
+his next life?
+
+Bhante, Kaṭissaha the lay follower has died at Nātika. Where has he gone? What
+is his next life?
+
+Bhante, Tuṭṭha the lay follower has died at Nātika. Where has he gone? What is
+his next life?
+
+Bhante, Santuṭṭha the lay follower has died at Nātika. Where has he gone? What
+is his next life?
+
+Bhante, Bhadda the lay follower has died at Nātika. Where has he gone? What is
+his next life?
+
+Bhante, Subhadda the lay follower has died at Nātika. Where has he gone? What
+is his next life?"
+
+"Ānanda, Sāḷha the bhikkhu, with the wearing away of the outflows, realized
+for himself here and now release of mind and release through discernment, both
+free of outflows. He lived having entered them.
+
+Nandā the bhikkhunī, with the complete wearing away of the five lower fetters,
+was spontaneously reborn. She will reach final nibbāna there, and is not
+liable to return from that world.
+
+Sudatta the lay follower, with the complete wearing away of three fetters and
+the thinning of passion, aversion, and confusion, is a once-returner. He will
+return to this world just one more time and then make an end of
+dissatisfaction.
+
+Sujātā the lay follower, with the complete wearing away of three fetters, is a
+stream-enterer. She is not liable to fall into the lower realms, she is
+certain, and she is bound for awakening.
+
+Kukkuṭa the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Kāḷimba the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Nikaṭa the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Kaṭissaha the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Tuṭṭha the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Santuṭṭha the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Bhadda the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Subhadda the lay follower, with the complete wearing away of the five lower
+fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+not liable to return from that world.
+
+Ānanda, more than fifty lay followers have died at Nātika who, with the
+complete wearing away of the five lower fetters, were spontaneously reborn.
+They will reach final nibbāna there, and are not liable to return from that
+world.
+
+More than ninety lay followers have died at Nātika who, with the complete
+wearing away of three fetters and the thinning of passion, aversion, and
+confusion, are once-returners. They will return to this world just one more
+time and then make an end of dissatisfaction.
+
+More than five hundred lay followers have died at Nātika who, with the
+complete wearing away of three fetters, are stream-enterers. They are not
+liable to fall into the lower realms, they are certain, and they are bound for
+awakening.
+
+### The Mirror of the Dhamma
+
+Ānanda, it is not surprising that a human being should die. But if you come to
+the Tathāgata and ask about each one who dies, that is tiresome for the
+Tathāgata.
+
+So, Ānanda, I will teach you a way of teaching called the mirror of the
+Dhamma. A noble disciple who has it could, if they wished, declare of
+themselves:
+
+'I have finished with hell, the animal realm, and the hungry-ghost realm. I
+have finished with the woeful state, the bad destination, the downfall state.
+I am a stream-enterer, not liable to fall into the lower realms, certain, and
+bound for awakening.'
+
+And what, Ānanda, is this way of teaching called the mirror of the Dhamma? A
+noble disciple who has it could, if they wished, declare of themselves:
+
+'I have finished with hell, the animal realm, and the hungry-ghost realm. I
+have finished with the woeful state, the bad destination, the downfall state.
+I am a stream-enterer, not liable to fall into the lower realms, certain, and
+bound for awakening.'
+
+Here, Ānanda, a noble disciple has verified confidence in the Buddha:
+
+> 'That Blessed One is the arahant, the fully awakened Buddha, accomplished in
+> knowledge and conduct, holy, knower of the world, unsurpassed guide for
+> those fit for training, teacher of gods and humans, awakened, blessed.'
+
+They have verified confidence in the Dhamma:
+
+> 'The Dhamma is well taught by the Buddha, visible here and now, timeless,
+> inviting you to come and see, leading onward, and to be known personally by
+> the wise.'
+
+They have verified confidence in the Saṅgha:
+
+> 'The Buddha's Saṅgha of disciples practices well, directly, properly, and
+> rightly. It consists of the four pairs of persons, the eight kinds of
+> individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
+> reverential greeting. It is the unsurpassed field of merit for the world.'
+
+They have the conduct that the noble ones love. That conduct is unbroken,
+untorn, unspotted, and unblemished. It frees a person. Wise people praise it.
+It is not held onto wrongly, and it leads to unification of mind.
+
+This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
+disciple who has it could, if they wished, declare of themselves:
+
+'I have finished with hell, the animal realm, and the hungry-ghost realm. I
+have finished with the woeful state, the bad destination, the downfall state.
+I am a stream-enterer, not liable to fall into the lower realms, certain, and
+bound for awakening.'"
+
+While the Buddha was staying at Nātika in the brick house, he often gave this
+Dhamma talk to the bhikkhus:
+
+"This is conduct. This is unification of mind. This is discernment.
+Unification of mind that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in unification of mind bears great fruit
+and great benefit. A mind that is steeped in discernment is completely
+released from the outflows: the sensual outflow, the outflow of becoming, and
+the outflow of ignorance."
+
+### Remembering and Clear Knowing at Vesālī
+
+When the Buddha had stayed at Nātika as long as he wished, he said to
+Venerable Ānanda:
+
+"Come, Ānanda. Let's go to Vesālī."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Vesālī together with a large bhikkhu sangha. There he
+stayed in Ambapālī's mango grove. There the Buddha said to the bhikkhus:
+
+"Bhikkhus, a bhikkhu should live remembering and with clear knowing. This is
+my instruction to you.
+
+And how, bhikkhus, does a bhikkhu remember? Here a bhikkhu remains observing
+the body in relation to the body, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside.
+
+They remain observing felt experience in relation to felt experience, ardent,
+with clear knowing, with remembering, and with coveting and distress about the
+world put aside.
+
+They remain observing the heart in relation to the heart, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing dhammas among dhammas, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside.
+
+That is how a bhikkhu remembers.
+
+And how, bhikkhus, does a bhikkhu have clear knowing? Here a bhikkhu acts with
+clear knowing when going forward and coming back, when looking ahead and
+looking away, when bending and stretching, when carrying robe and bowl, when
+eating, drinking, chewing, and tasting, when urinating and defecating, when
+walking, standing, sitting, falling asleep, waking, speaking, and keeping
+silent.
+
+That is how a bhikkhu has clear knowing.
+
+Bhikkhus, a bhikkhu should live remembering and with clear knowing. This is my
+instruction to you."
+
+### Ambapālī the Courtesan
+
+Ambapālī the courtesan heard that the Buddha had arrived at Vesālī and was
+staying in her mango grove. She had the finest carriages harnessed, mounted
+one herself, and drove out of Vesālī with them toward her own park. She went
+by carriage as far as the ground allowed. Then she got down and approached the
+Buddha on foot. She bowed and sat down to one side.
+
+As she sat there, the Buddha taught her with a Dhamma talk. He showed her the
+Dhamma, encouraged her, inspired her, and gladdened her. Then she said to the
+Buddha:
+
+"Bhante, would the Buddha and the bhikkhu sangha please accept tomorrow's meal
+from me?"
+
+The Buddha accepted by staying silent.
+
+Ambapālī understood that he had accepted. She got up from her seat, bowed,
+walked around him with her right side toward him, and left.
+
+The Licchavis of Vesālī heard that the Buddha had arrived at Vesālī and was
+staying in Ambapālī's mango grove. They had the finest carriages harnessed,
+mounted them, and drove out of Vesālī.
+
+Some of the Licchavis were all in blue: blue in color, with blue clothes and
+blue ornaments. Some were all in yellow: yellow in color, with yellow clothes
+and yellow ornaments. Some were all in red: red in color, with red clothes and
+red ornaments. Some were all in white: white in color, with white clothes and
+white ornaments.
+
+Then Ambapālī drove straight at the young Licchavis, axle to axle, wheel to
+wheel, and yoke to yoke. The Licchavis said to her:
+
+"Hey, Ambapālī, why are you driving straight at us young Licchavis, axle to
+axle, wheel to wheel, and yoke to yoke?"
+
+"Because, young masters, I have invited the Buddha and the bhikkhu sangha for
+tomorrow's meal."
+
+"Hey, Ambapālī, give us that meal for a hundred thousand."
+
+"Young masters, even if you gave me Vesālī and all its lands, I would not give
+up that meal."
+
+The Licchavis snapped their fingers: "We've been beaten by the mango girl!
+We've been beaten by the mango girl!"
+
+Then the Licchavis went on to Ambapālī's mango grove. The Buddha saw them
+coming in the distance, and said to the bhikkhus:
+
+"Bhikkhus, any of you who have never seen the devas of the Thirty-Three, look
+at this assembly of Licchavis. Look closely at this assembly of Licchavis.
+Think of this assembly of Licchavis as like the assembly of the Thirty-Three."
+
+The Licchavis went by carriage as far as the ground allowed. Then they got
+down and approached the Buddha on foot. They bowed and sat down to one side.
+
+As they sat there, the Buddha taught them with a Dhamma talk. He showed them
+the Dhamma, encouraged them, inspired them, and gladdened them. Then they said
+to the Buddha:
+
+"Bhante, would the Buddha and the bhikkhu sangha please accept tomorrow's meal
+from us?"
+
+"Licchavis, I have already accepted tomorrow's meal from Ambapālī the
+courtesan."
+
+The Licchavis snapped their fingers: "We've been beaten by the mango girl!
+We've been beaten by the mango girl!"
+
+Then the Licchavis approved and agreed with what the Buddha had said. They got
+up from their seats, bowed, walked around him with their right side toward
+him, and left.
+
+When the night had passed, Ambapālī had fine food prepared in her own park,
+both hard and soft. Then she had the time announced to the Buddha: "It is
+time, Bhante. The meal is ready."
+
+Then in the morning the Buddha dressed, took his bowl and robe, and went with
+the bhikkhu sangha to Ambapālī's house. There he sat on the seat prepared for
+him.
+
+Then Ambapālī served and satisfied the bhikkhu sangha headed by the Buddha
+with her own hands, with fine food both hard and soft. When the Buddha had
+eaten and taken his hand from his bowl, she took a low seat and sat down to
+one side. Then she said to the Buddha:
+
+"Bhante, I give this park to the bhikkhu sangha headed by the Buddha."
+
+The Buddha accepted the park. Then he taught her with a Dhamma talk. He showed
+her the Dhamma, encouraged her, inspired her, and gladdened her. Then he got
+up from his seat and left.
+
+While the Buddha was staying at Vesālī in Ambapālī's mango grove, he often
+gave this Dhamma talk to the bhikkhus:
+
+"This is conduct. This is unification of mind. This is discernment.
+Unification of mind that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in unification of mind bears great fruit
+and great benefit. A mind that is steeped in discernment is completely
+released from the outflows: the sensual outflow, the outflow of becoming, and
+the outflow of ignorance."
+
+### The Rains at Beluva
+
+When the Buddha had stayed in Ambapālī's mango grove as long as he wished, he
+said to Venerable Ānanda:
+
+"Come, Ānanda. Let's go to the little village of Beluva."
+
+"Yes, Bhante," Ānanda replied.
+
+Then the Buddha went to Beluva together with a large bhikkhu sangha, and
+stayed there. There the Buddha said to the bhikkhus:
+
+"Bhikkhus, go and enter the rains retreat around Vesālī, wherever you have
+friends, acquaintances, or companions. I will enter the rains retreat right
+here in Beluva."
+
+"Yes, Bhante," the bhikkhus replied. They entered the rains retreat around
+Vesālī, wherever they had friends, acquaintances, or companions. But the
+Buddha entered the rains retreat right there in Beluva.
+
+### The Buddha's Illness
+
+After the Buddha had entered the rains retreat, a severe illness arose in him.
+He had strong, sharp pains, close to death. But he endured them with
+remembering and clear knowing, without being troubled. Then the Buddha
+thought:
+
+"It would not be right for me to reach final nibbāna without speaking to my
+attendants and without taking leave of the bhikkhu sangha. Why don't I push
+back this illness with energy, and live on, keeping hold of the force of
+life?"
+
+So the Buddha pushed back that illness with energy, and lived on, keeping hold
+of the force of life. Then his illness calmed down.
+
+Soon after the Buddha had recovered from his illness, he came out of his
+dwelling and sat on a seat prepared in the shade behind it. Then Venerable
+Ānanda went to him, bowed, sat down to one side, and said:
+
+"Bhante, I have seen the Buddha comfortable. I have seen the Buddha well. But,
+Bhante, my body felt as if it were drugged. I lost my bearings, and things
+were not clear to me, because of the Buddha's illness. Still, I had one small
+comfort. I thought: 'The Buddha will not reach final nibbāna until he has said
+something about the bhikkhu sangha.'"
+
+"But Ānanda, what does the bhikkhu sangha expect of me? I have taught the
+Dhamma without making any inside and outside. The Tathāgata does not have the
+closed fist of a teacher when it comes to the teachings.
+
+Ānanda, someone might think: 'I will lead the bhikkhu sangha,' or 'The bhikkhu
+sangha looks to me.' Surely that person would say something about the bhikkhu
+sangha. But the Tathāgata does not think: 'I will lead the bhikkhu sangha,' or
+'The bhikkhu sangha looks to me.' So why would the Tathāgata say something
+about the bhikkhu sangha?
+
+Ānanda, I am now old, aged, elderly. I have come to the last stage of life. I
+am eighty years old. An old cart keeps going only by being held together with
+straps. In the same way, Ānanda, I think the Tathāgata's body keeps going only
+by being strapped together.
+
+Ānanda, there are times when the Tathāgata gives no attention to any signs,
+and certain felt experiences are quenched. Then he enters and lives in the
+signless unification of mind. At those times the Tathāgata's body is more
+comfortable.
+
+### Be Your Own Island
+
+So, Ānanda, live with yourselves as your island, yourselves as your refuge,
+and no other refuge. Live with the Dhamma as your island, the Dhamma as your
+refuge, and no other refuge.
+
+And how, Ānanda, does a bhikkhu live with themselves as their island,
+themselves as their refuge, and no other refuge? How do they live with the
+Dhamma as their island, the Dhamma as their refuge, and no other refuge?
+
+Here, Ānanda, a bhikkhu remains observing the body in relation to the body,
+ardent, with clear knowing, with remembering, and with coveting and distress
+about the world put aside.
+
+They remain observing felt experience in relation to felt experience, ardent,
+with clear knowing, with remembering, and with coveting and distress about the
+world put aside.
+
+They remain observing the heart in relation to the heart, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing dhammas among dhammas, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside.
+
+That is how a bhikkhu lives with themselves as their island, themselves as
+their refuge, and no other refuge. That is how they live with the Dhamma as
+their island, the Dhamma as their refuge, and no other refuge.
+
+Ānanda, some bhikkhus, now or after I am gone, will live with themselves as
+their island, themselves as their refuge, and no other refuge. They will live
+with the Dhamma as their island, the Dhamma as their refuge, and no other
+refuge. Those bhikkhus who want to train will be my very best."
+
+The second recitation section is finished.

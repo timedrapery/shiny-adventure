@@ -57,6 +57,36 @@ choices, source calls, and edition notes that govern it.
 - `puṭabhedana` is rendered `a center where goods are unpacked and traded`.
 - `mithubheda` is rendered `turning them against each other` in Vassakāra's
   reply and `the breaking of alliances` in the prophecy.
+- `bhavanetti` is rendered `the cord that leads to becoming`. The image is a
+  leash or rope that keeps drawing a being on into further becoming.
+- `sugata` stays `Sugata` in narration, per its record. Inside the Buddha
+  recollection formula the wording follows the shared formula used in DN 2
+  and AN 11.12.
+- `kā gati, ko abhisamparāyo` is rendered `Where has he gone? What is his next
+  life?`.
+- The four outcomes at Nātika follow the wording already used in AN 3.88:
+  `release of mind and release through discernment, both free of outflows`,
+  `spontaneously reborn`, `once-returner`, and `stream-enterer`. `niyata
+  sambodhiparāyaṇa` is rendered `certain, and bound for awakening`.
+- `dhammādāsa dhammapariyāya` is rendered `a way of teaching called the mirror
+  of the Dhamma`. `aveccappasāda` is `verified confidence`, per its record.
+  `ariyakanta sīla` is `the conduct that the noble ones love`.
+- The satipaṭṭhāna and clear-knowing formulas at Vesālī and Beluva follow the
+  wording of MN 10 exactly.
+- `gaṇikā` is rendered `courtesan`. The Licchavis' `je` is a rude form of
+  address, rendered `Hey`. `ayyaputtā` is `young masters`. `ambakā` is `the
+  mango girl`, a jibe on Ambapālī's name.
+- `jīvitasaṅkhāraṃ adhiṭṭhāya` is rendered `keeping hold of the force of
+  life`. Section 3 returns to the related `āyusaṅkhāra`. The two will be
+  aligned when that section is drafted.
+- `madhurakajāto viya kāyo` is rendered `my body felt as if it were drugged`.
+- `ācariyamuṭṭhi` is rendered `the closed fist of a teacher`.
+- `animitta cetosamādhi` is `the signless unification of mind`, per its
+  record.
+- `attadīpa … attasaraṇa` is rendered `yourselves as your island, yourselves
+  as your refuge`. `dīpa` can mean `island` or `lamp`. `Island` fits the
+  pairing with `refuge`, a place of safety.
+- `tamatagge` is rendered `will be my very best`.
 
 ## Source Calls
 
@@ -66,11 +96,15 @@ choices, source calls, and edition notes that govern it.
 - The three verses after the meal are set as one indented verse block. The
   Pali `saññate brahmacārayo` is taken with `sīlavante`: the people fed are
   those of good conduct, restrained, who live the spiritual life.
-- The first recitation section ends with the edition's marker
+- The edition abbreviates the list of lay followers at Nātika and three of the
+  four establishments of sati with `pe`. Each name, question, answer, and
+  formula is written out in full.
+- Each recitation section ends with the edition's marker, such as
   `Paṭhamabhāṇavāro`. The translation keeps it as `The first recitation
-  section is finished.`
+  section is finished.`, and so on.
 
 ## Edition Status
 
-- Draft. Section 1 of 6 is translated. The sutta is not yet registered in
+- Draft. Sections 1 and 2 of 6 are translated. The sutta is not yet
+  registered in
   `scripts/surface_registry.py` and has no reader page.
