@@ -483,6 +483,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dn15-mahanidana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="dn16",
+        label="DN 16",
+        main_relpath="docs/translations/dn16-mahaparinibbana-sutta.md",
+        notes_relpath="docs/translations/dn16-mahaparinibbana-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="iti44",
         label="Iti 44",
         main_relpath="docs/translations/iti44-nibbanadhatu-sutta.md",
@@ -1265,6 +1271,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "It says that there is, and nothing more about it.",
         reader_title="Why There Is a Way Out",
     ),
+    "dn16": ReaderMeta(
+        "Mahāparinibbāna Sutta", 5, 18,
+        "The longest text in the set: the Buddha's last journey, his last "
+        "teachings, and his death. Read it last, when the lists it recalls "
+        "are already familiar.",
+        reader_title="The Buddha's Last Days",
+    ),
 }
 
 
@@ -1288,7 +1301,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
+        "an3_88", "ud8_3", "dn16", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
     ),
     "Not-self": (
         "sn22_59", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -1309,7 +1322,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

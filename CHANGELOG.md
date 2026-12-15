@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- DN 16, the Mahāparinibbāna Sutta, translated from the Chaṭṭha Saṅgāyana
+  text in six recitation sections and published on the reader as "The
+  Buddha's Last Days", with an introduction, at the end of set 5. The
+  corpus is now 81 texts.
 - `docs/support-text-standard.md`: rules for reader introductions, "Before
   you read" guides, and glossary definitions, drawn from the principles of
   ASD-STE100 Simplified Technical English (short sentences, one idea per
@@ -606,7 +610,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 80 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 81 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
