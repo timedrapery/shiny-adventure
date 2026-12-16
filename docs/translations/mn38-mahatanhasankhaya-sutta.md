@@ -517,8 +517,8 @@ teacher'?"
 
 "No, Bhante."
 
-"Would you say: 'The recluse says this — and we speak as we do because it is
-what the recluse says'?"
+"Would you say: 'The renunciant says this — and we speak as we do because it is
+what the renunciant says'?"
 
 "No, Bhante."
 
@@ -527,7 +527,7 @@ what the recluse says'?"
 "No, Bhante."
 
 "Would you return to the observances and auspicious rites of the various
-recluses and brahmins as something essential?"
+renunciants and brahmins as something essential?"
 
 "No, Bhante."
 
@@ -609,7 +609,7 @@ Bhikkhus, a Tathāgata arises in the world — an arahant, perfectly and fully
 awakened, accomplished in knowledge and conduct, well-departed, knower of the
 world, unsurpassed guide for those to be tamed, teacher of gods and humans,
 awakened, blessed. He has realized for himself, with direct knowledge, this
-world with its gods, Māras, and Brahmās, this population with its recluses and
+world with its gods, Māras, and Brahmās, this population with its renunciants and
 brahmins, its gods and humans, and he makes it known to others. He teaches a
 Dhamma that is good in the beginning, good in the middle, and good in the end,
 with meaning and with phrasing. He reveals a spiritual life that is utterly

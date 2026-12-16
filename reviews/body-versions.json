@@ -22,35 +22,35 @@
       "revised_on": "2026-11-11"
     },
     "mn11": {
-      "body_sha256": "0cdf78600ada25558c9ebfe94f8f3d955b320fec2b6dc3ca11e12562283c0ae7",
-      "revised_on": "2026-11-09"
+      "body_sha256": "ef09471c582f16a0b25d8b17151e1764f426654b0005c1329bea7eecd5db241c",
+      "revised_on": "2026-12-16"
     },
     "mn18": {
-      "body_sha256": "b82f8425ac8b244fb98f66c56447590614c61b1fa3aecb395efb0b42b0e0b622",
-      "revised_on": "2026-11-10"
+      "body_sha256": "2fab0c6cb70f0a51c55c2e5e09f5cb48c134f6ad221e4acb0b8d41368539b421",
+      "revised_on": "2026-12-16"
     },
     "mn19": {
       "body_sha256": "be7796b474bcf43063c6a539ea646197db7a2b2f95006b9ad0eb9922c86b7227",
       "revised_on": "2026-11-09"
     },
     "mn22": {
-      "body_sha256": "f732679544986a626414b744a4348973c10055b40f7aa319306dabed312e4b06",
-      "revised_on": "2026-11-09"
+      "body_sha256": "21cfc4d996511c9328eed02fb63d140295ff8f35ecbeeb8b6ed3be1206563d57",
+      "revised_on": "2026-12-16"
     },
     "mn26": {
-      "body_sha256": "fad88e4bd95c0667f0eb399e02777fb873d856943d059717e61f10398413a83b",
-      "revised_on": "2026-11-09"
+      "body_sha256": "84b66ceb00424e0d89da0f27533c2eb5a886df8f85f5ab3f89931d1131e0c284",
+      "revised_on": "2026-12-16"
     },
     "mn36": {
-      "body_sha256": "474dba642b30650df556e45268e873ec0f481e7608c1d3ea495a7e52e973d3d0",
-      "revised_on": "2026-11-09"
+      "body_sha256": "3bc02b1bee87c3668ed73ad4777daf0114a2aa132ed687cc502dc52ab40633c6",
+      "revised_on": "2026-12-16"
     },
     "mn38": {
-      "body_sha256": "0812ebe33514adbd8c9e3b95f6cee55b13a79de3fa6fab9320059e036a2913a1",
-      "revised_on": "2026-11-10"
+      "body_sha256": "4815d4183bb9d7c242c4a7b0e94f54534ae06291f0d09f6402a78c8728cb8c3b",
+      "revised_on": "2026-12-16"
     },
     "mn39": {
-      "body_sha256": "7d8b7c1575f2e578842d9728b6f7ab54738383cf8f4727035284dc5e91057073",
+      "body_sha256": "c5e3d1938a9f00b80a0f831156b541b0b6f03bb127f1d3cb5c995c455e937502",
       "revised_on": "2026-12-16"
     },
     "mn43": {
@@ -74,8 +74,8 @@
       "revised_on": "2026-11-09"
     },
     "mn99": {
-      "body_sha256": "d3899bf346d6961b8a3b656bc8057d10ce2e5467c7b4a4cc978093e158539d28",
-      "revised_on": "2026-11-09"
+      "body_sha256": "3edb88386b5144724eae215fc1e3e13f45ca2cd63f11fea55474383e02528cc6",
+      "revised_on": "2026-12-16"
     },
     "mn113": {
       "body_sha256": "92e65f00bb8f1bb6000278d988c3132b96f382411fcbec3cc7a379d39ac688ab",
@@ -222,8 +222,8 @@
       "revised_on": "2026-08-24"
     },
     "an3_65": {
-      "body_sha256": "e6aceddf78a3d2b0361438aca13cd83bff9088367722eb2244aa5680b4cbeb6d",
-      "revised_on": "2026-11-09"
+      "body_sha256": "203e69023d6426a0de035a91980894c67b8d26edfa9c0ad389da82fc940212b6",
+      "revised_on": "2026-12-16"
     },
     "an6_19": {
       "body_sha256": "8db14b637564e4746361b0c7b9880af71c5ce6564577adbb4bc8a5390b8d4b14",
@@ -262,8 +262,8 @@
       "revised_on": "2026-11-09"
     },
     "an8_39": {
-      "body_sha256": "a11ba7de50b051609e12ae7fb28bf71b3fda14609ea980bedb336bfc2998ad16",
-      "revised_on": "2026-11-09"
+      "body_sha256": "097655bb480bf9fc7b0f91149c2d956405bf7b8ad26b1789e97f0b4a149e4d6f",
+      "revised_on": "2026-12-16"
     },
     "an10_60": {
       "body_sha256": "dfa291050a0a8e5a5e61b7859fb3189417aba575029a9f4fab49ff925297ed6e",
@@ -278,15 +278,15 @@
       "revised_on": "2026-11-11"
     },
     "dn2": {
-      "body_sha256": "6f6d0e6e8e6d54a8fe44402d5ab86798d96a50544b03a0c673be2aef9861617e",
-      "revised_on": "2026-11-11"
+      "body_sha256": "1771bbc31d60382f43c49b04ce36aeabad13cd94c8535b9d0b30a78f78fddb46",
+      "revised_on": "2026-12-16"
     },
     "dn15": {
       "body_sha256": "0770845c43844286bed4ebc447c7afe4d5d132eccb60cc4502bae1cdb58df20d",
       "revised_on": "2026-11-09"
     },
     "dn16": {
-      "body_sha256": "51acd3f3e383ffa88cb81152ab0891bb80243f4ec99dec5ece7554982e2be873",
+      "body_sha256": "3e7f51c12f8052687c728b42058521d1591f7a20d0a4c9c72784b61584ea3e29",
       "revised_on": "2026-12-16"
     },
     "iti44": {

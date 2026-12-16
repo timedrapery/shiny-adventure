@@ -42,7 +42,7 @@ house of a certain householder on some business.
 Then Subha said to that householder:
 
 "Householder, I have heard that Sāvatthī is not without arahants. Which
-ascetic or brahmin should we visit today?"
+renunciant or brahmin should we visit today?"
 
 "Sir, the Buddha is staying near Sāvatthī, in Jeta's Grove, in
 Anāthapiṇḍika's monastery. Visit the Buddha."
@@ -174,11 +174,11 @@ When this was said, Subha, Todeyya's son, became angry and displeased because
 the Buddha had compared the brahmins to a line of blind men. Criticizing and
 taunting the Buddha, he said:
 
-"The ascetic Gotama will be shown up!
+"The renunciant Gotama will be shown up!
 
 Master Gotama, the brahmin Pokkharasāti Opamañña of the Subhaga grove says:
 
-'This is exactly how it is with some ascetics and brahmins who claim a
+'This is exactly how it is with some renunciants and brahmins who claim a
 distinction in knowledge and vision beyond the human, worthy of the noble
 ones. Their statement turns out to be only laughable, only a name, empty and
 hollow. For how could a human being know, see, or directly realize a
@@ -186,12 +186,12 @@ distinction in knowledge and vision beyond the human, worthy of the noble
 ones? That is not possible.'"
 
 "Student, does the brahmin Pokkharasāti Opamañña of the Subhaga grove know the
-minds of all those ascetics and brahmins by encompassing them with his own
+minds of all those renunciants and brahmins by encompassing them with his own
 mind?"
 
 "Master Gotama, Pokkharasāti does not even know the mind of his own servant
 girl Puṇṇikā by encompassing it with his mind. How then could he know the
-minds of all those ascetics and brahmins?"
+minds of all those renunciants and brahmins?"
 
 "Suppose, student, a man blind from birth could not see dark and bright
 forms, nor blue forms, nor yellow forms, nor red forms, nor crimson forms. He
@@ -412,7 +412,7 @@ When this was said, Subha said to the Buddha:
 
 "Master Gotama, I have heard:
 
-'The ascetic Gotama knows the path to company with divinity.'"
+'The renunciant Gotama knows the path to company with divinity.'"
 
 "What do you think, student? Is the village of Naḷakāra near here, not far
 from here?"
@@ -441,7 +441,7 @@ divinity by practicing in that way."
 
 "Master Gotama, I have heard:
 
-'The ascetic Gotama teaches the path to company with divinity.'
+'The renunciant Gotama teaches the path to company with divinity.'
 
 May Master Gotama teach me that path to company with divinity."
 
@@ -557,21 +557,21 @@ Todeyya's son, coming in the distance and said:
 
 "Well then, where is Master Bhāradvāja coming from in the middle of the day?"
 
-"Good man, I have just come from the presence of the ascetic Gotama."
+"Good man, I have just come from the presence of the renunciant Gotama."
 
-"What do you think, Master Bhāradvāja? Do you consider the ascetic Gotama
+"What do you think, Master Bhāradvāja? Do you consider the renunciant Gotama
 wise in his clarity of understanding?"
 
-"Good man, who am I to know the clarity of the ascetic Gotama's understanding?
+"Good man, who am I to know the clarity of the renunciant Gotama's understanding?
 Anyone who knew it would have to be like him."
 
-"Master Bhāradvāja praises the ascetic Gotama with high praise indeed."
+"Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
-"Good man, who am I to praise the ascetic Gotama? He is praised by those who
+"Good man, who am I to praise the renunciant Gotama? He is praised by those who
 are praised as the best among gods and humans.
 
 And those five dhammas that the brahmins lay down for making merit and for
-succeeding in what is skillful, the ascetic Gotama says are supports of the
+succeeding in what is skillful, the renunciant Gotama says are supports of the
 mind for developing a mind free of enmity and ill will."
 
 When this was said, Jānussoṇi got down from his all-white chariot, arranged
@@ -583,7 +583,7 @@ whose realm the Tathāgata lives, the arahant, the rightly self-awakened
 Buddha!"
 
 <details class="reader-terms">
-<summary>Words used in this translation (31)</summary>
+<summary>Words used in this translation (32)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -631,6 +631,8 @@ Buddha!"
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>rejoicing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>restlessness and worry</dfn></dt>
 <dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -655,7 +657,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `d3899bf3`
+- **Text last revised:** 2026-12-16 · body version `3edb8838`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -694,6 +696,7 @@ Buddha!"
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).

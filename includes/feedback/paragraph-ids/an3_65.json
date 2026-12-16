@@ -1,6 +1,6 @@
 {
   "surface_key": "an3_65",
-  "body_sha256": "e6aceddf78a3d2b0361438aca13cd83bff9088367722eb2244aa5680b4cbeb6d",
+  "body_sha256": "203e69023d6426a0de035a91980894c67b8d26edfa9c0ad389da82fc940212b6",
   "next_id": 64,
   "passages": [
     {
@@ -12,10 +12,12 @@
     },
     {
       "id": "p002",
-      "fingerprint": "ad8598639de86d27",
+      "fingerprint": "a8f6801ca402a335",
       "section": "The Setting",
-      "preview": "The Kālāmas of Kesamutta heard: \"The recluse Gotama — a Sakyan, gone fo…",
-      "previous_fingerprints": []
+      "preview": "The Kālāmas of Kesamutta heard: \"The renunciant Gotama — a Sakyan, gone…",
+      "previous_fingerprints": [
+        "ad8598639de86d27"
+      ]
     },
     {
       "id": "p003",
@@ -26,11 +28,12 @@
     },
     {
       "id": "p004",
-      "fingerprint": "6cc2d2a8b954eb6e",
+      "fingerprint": "00dcf0ac1d657ec3",
       "section": "The Kālāmas' Uncertainty",
-      "preview": "\"Bhante, there are some recluses and brahmins who come to Kesamutta. Th…",
+      "preview": "\"Bhante, there are some renunciants and brahmins who come to Kesamutta.…",
       "previous_fingerprints": [
-        "e59ccf3ad9ed8001"
+        "e59ccf3ad9ed8001",
+        "6cc2d2a8b954eb6e"
       ]
     },
     {
@@ -42,10 +45,12 @@
     },
     {
       "id": "p006",
-      "fingerprint": "f4dbf6916b5c9d13",
+      "fingerprint": "541a2b9d9497e68b",
       "section": "The Ten Criteria",
       "preview": "Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "f4dbf6916b5c9d13"
+      ]
     },
     {
       "id": "p007",
@@ -196,17 +201,21 @@
     },
     {
       "id": "p028",
-      "fingerprint": "b305b84e56b2f88e",
+      "fingerprint": "8d89bc694faaa7e0",
       "section": "The Three Roots of Harm",
       "preview": "\"So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmissi…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "b305b84e56b2f88e"
+      ]
     },
     {
       "id": "p029",
-      "fingerprint": "f4dbf6916b5c9d13",
+      "fingerprint": "541a2b9d9497e68b",
       "section": "The Three Roots of Welfare",
       "preview": "Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "f4dbf6916b5c9d13"
+      ]
     },
     {
       "id": "p030",
@@ -315,10 +324,12 @@
     },
     {
       "id": "p045",
-      "fingerprint": "d64db5b692f72338",
+      "fingerprint": "6f1bb6e550a7a56f",
       "section": "The Three Roots of Welfare",
       "preview": "\"So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmissi…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "d64db5b692f72338"
+      ]
     },
     {
       "id": "p046",

@@ -78,18 +78,17 @@ sufficient lexicon coverage:
 
 ## Re-audit Calls
 
-- Resolved: `samaṇa` is now a major lexicon entry, `terms/major/samana.json`
-  (promoted from a thinner minor entry that had recorded an unused
-  "contemplative" default; the major entry corrects this to `recluse`,
-  matching actual usage). `Recluse` is the clearest modern English that
-  preserves the withdrawn, quieted sense without importing asceticism or
-  harshness, and MN 39 makes it the central term of address, closing with its
-  folk etymology (`samita` = calmed). It is used consistently across all
-  seven-title instances.
-- `brāhmaṇo` is rendered `brahmin` as a title alongside `recluse` throughout,
+- Resolved: `samaṇa` is a major lexicon entry, `terms/major/samana.json`. By
+  editorial ruling (2026-12-16) it is `renunciant` on every surface; MN 39
+  used `recluse` before. `Renunciant` names someone who has given up household
+  life, without the harshness of `ascetic` or the isolation of `recluse`. MN
+  39 makes it the central term of address, closing with its folk etymology
+  (`samita` = calmed). It is used consistently across all seven-title
+  instances.
+- `brāhmaṇo` is rendered `brahmin` as a title alongside `renunciant` throughout,
   with `brahmin` as the established English form.
 - The seven closing epithets (`samaṇa`, `brāhmaṇa`, `nhātaka`, `vedagū`,
-  `sottiyo`, `ariya`, `arahaṁ`) are rendered `recluse`, `brahmin`, `bathed
+  `sottiyo`, `ariya`, `arahaṁ`) are rendered `renunciant`, `brahmin`, `bathed
   one`, `knowledge-master`, `one cleansed`, `noble one`, and `perfected one`.
   The folk etymologies in sections 23–29 are translated to show the wordplay:
   `samita` (calmed) for `samaṇa`; `bāhita` (expelled) for `brāhmaṇa`;
@@ -139,15 +138,15 @@ sufficient lexicon coverage:
 ## Editorial Presentation
 
 - The main translation is divided into seven sections: `The Setting`, `What
-  Makes a True Recluse`, `Settling Into Seclusion`, `Abandoning the Five
+  Makes a True Renunciant`, `Settling Into Seclusion`, `Abandoning the Five
   Hindrances`, `Five Similes for the Hindrances`, `The Four Mental
   Themes`, `Three Higher Knowledges`, and `Seven Titles Explained`.
 - The "still more to do" refrain (`'mā vo sāmaññatthikānaṁ sataṁ sāmaññattho
   parihāyi, sati uttariṁ karaṇīye'`) is rendered consistently as: `I declare
-  to you, bhikkhus, I announce to you: 'You who seek the recluse's goal — do
-  not let the recluse's goal decline while there is still more to do.'` In
+  to you, bhikkhus, I announce to you: 'You who seek the renunciant's goal —
+  do not let the renunciant's goal decline while there is still more to do.'` In
   the middle steps, this is abbreviated to `I declare to you: do not let the
-  recluse's goal decline while there is still more to do.` — following the
+  renunciant's goal decline while there is still more to do.` — following the
   pattern set in the Pali's own abbreviation of the middle iterations.
 - Repetition is preserved throughout: body-permeation formulas, simile
   structure, three-higher-knowledge opener, and seven-title closing are all

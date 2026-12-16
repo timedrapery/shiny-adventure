@@ -37,7 +37,7 @@ source-audit calls, and edition notes that govern it.
 ## Re-audit Calls
 
 - Daṇḍapāṇi's opening question is kept short and source-facing:
-  `What does the ascetic say? What does he declare?` The reply is not recast
+  `What does the renunciant say? What does he declare?` The reply is not recast
   as a modern doctrinal platform statement.
 - `saññā nānusenti` in the opening exchange is rendered with underlying
   recognition-language rather than turned into opinion-language or abstract

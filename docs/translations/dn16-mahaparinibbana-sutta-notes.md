@@ -164,8 +164,9 @@ choices, source calls, and edition notes that govern it.
   without limit`.
 - `paribbājaka` is `wanderer`, per its record.
 - In the answer to Subhadda, the four `samaṇa` are kept as `first … fourth
-  ascetic`. The commentary reads them as the four noble persons, but the text
-  does not say so, and the open AN 8.39 ruling on `samaṇa` is not prejudged.
+  renunciant`. The commentary reads them as the four noble persons, but the
+  text does not say so. `samaṇa` is `renunciant` throughout, by the
+  2026-12-16 ruling.
 - `parivāsa` is `living on probation`. `antevāsikābhiseka` is `anointed …
   as pupils in the Teacher's presence`.
 - The arahant formula uses `Birth is worn away … There is no more of this

@@ -55,7 +55,7 @@ Buddha:
 
 ### Saccaka's Claim
 
-"Master Gotama, there are some recluses and brahmins who live committed to
+"Master Gotama, there are some renunciants and brahmins who live committed to
 development of body, but not to development of mind. They are struck by
 painful bodily feeling. It has happened before that someone struck by
 painful bodily feeling had their thighs seize up, or their heart burst, or
@@ -63,7 +63,7 @@ hot blood gush from their mouth, or they went mad, their mind unhinged. For
 them, Master Gotama, the mind follows the body and is ruled by the body. Why
 is that? Because the mind is undeveloped.
 
-"And there are some recluses and brahmins who live committed to development
+"And there are some renunciants and brahmins who live committed to development
 of mind, but not to development of body. They are struck by painful mental
 feeling. It has happened before that someone struck by painful mental
 feeling had their thighs seize up, or their heart burst, or hot blood gush
@@ -352,11 +352,11 @@ water?"
 is lying in water. That man would get nothing but weariness and
 frustration."
 
-"In the same way, Aggivessana, there are recluses and brahmins who do not
+"In the same way, Aggivessana, there are renunciants and brahmins who do not
 live withdrawn from sensual pleasures in body and mind. Their sensual
 desire, sensual affection, sensual infatuation, sensual thirst, and sensual
 fever for sensual pleasures has not been well abandoned and well stilled
-within them. Even if those good recluses and brahmins feel painful, sharp,
+within them. Even if those good renunciants and brahmins feel painful, sharp,
 harsh, bitter feelings that are self-inflicted, they are incapable of
 knowledge and vision, of unsurpassed awakening. And even if they do not feel
 painful, sharp, harsh, bitter feelings that are self-inflicted, they are
@@ -378,11 +378,11 @@ green, sappy wood lying on dry land far from water?"
 lying on dry land far from water. That man would get nothing but weariness
 and frustration."
 
-"In the same way, Aggivessana, there are recluses and brahmins who live
+"In the same way, Aggivessana, there are renunciants and brahmins who live
 withdrawn from sensual pleasures in body and mind. But their sensual desire,
 sensual affection, sensual infatuation, sensual thirst, and sensual fever for
 sensual pleasures has not been well abandoned and well stilled within them.
-Even if those good recluses and brahmins feel painful, sharp, harsh, bitter
+Even if those good renunciants and brahmins feel painful, sharp, harsh, bitter
 feelings that are self-inflicted, they are incapable of knowledge and
 vision, of unsurpassed awakening. And even if they do not feel painful,
 sharp, harsh, bitter feelings that are self-inflicted, they are incapable of
@@ -403,11 +403,11 @@ sapless wood lying on dry land far from water?"
 "Because that wood is dry and sapless, Master Gotama, and on top of that it
 is lying on dry land far from water."
 
-"In the same way, Aggivessana, there are recluses and brahmins who live
+"In the same way, Aggivessana, there are renunciants and brahmins who live
 withdrawn from sensual pleasures in body and mind, and their sensual desire,
 sensual affection, sensual infatuation, sensual thirst, and sensual fever for
 sensual pleasures has been well abandoned and well stilled within them. Even
-if those good recluses and brahmins feel painful, sharp, harsh, bitter
+if those good renunciants and brahmins feel painful, sharp, harsh, bitter
 feelings that are self-inflicted, they are capable of knowledge and vision,
 of unsurpassed awakening. And even if they do not feel painful, sharp,
 harsh, bitter feelings that are self-inflicted, they are capable of
@@ -508,9 +508,9 @@ did not slip. But my body was strained and not at rest, because I was worn
 down by that painful exertion. Even painful feeling like that, once it
 arose, did not take over my heart.
 
-"And some deities who saw me said: 'The recluse Gotama is dead.' Other
-deities said: 'The recluse Gotama is not dead, but he is dying.' Other deities
-said: 'The recluse Gotama is not dead, and he is not dying. The recluse
+"And some deities who saw me said: 'The renunciant Gotama is dead.' Other
+deities said: 'The renunciant Gotama is not dead, but he is dying.' Other deities
+said: 'The renunciant Gotama is not dead, and he is not dying. The renunciant
 Gotama is an arahant. This is simply how an arahant lives.'
 
 ### Starving the Body
@@ -553,19 +553,19 @@ because I ate so little.
 "To soothe my body, I rubbed my limbs with my hands. As I did, the hair,
 rotted at the roots, fell from my body, because I ate so little.
 
-"And some people who saw me said: 'The recluse Gotama is black.' Other people
-said: 'The recluse Gotama is not black. He is brown.' Other people said:
-'The recluse Gotama is not black, and he is not brown either. His skin is the
+"And some people who saw me said: 'The renunciant Gotama is black.' Other people
+said: 'The renunciant Gotama is not black. He is brown.' Other people said:
+'The renunciant Gotama is not black, and he is not brown either. His skin is the
 color of a maṅgura fish.' That is how far the pure, bright color of my skin
 had been ruined, because I ate so little.
 
 ### Could There Be Another Path?
 
-"Then I thought: 'Whatever recluses and brahmins in the past have felt
+"Then I thought: 'Whatever renunciants and brahmins in the past have felt
 painful, sharp, harsh, bitter feelings that were self-inflicted, this is the
-utmost. There is none beyond it. Whatever recluses and brahmins in the future
+utmost. There is none beyond it. Whatever renunciants and brahmins in the future
 will feel painful, sharp, harsh, bitter feelings that are self-inflicted,
-this is the utmost. There is none beyond it. Whatever recluses and brahmins
+this is the utmost. There is none beyond it. Whatever renunciants and brahmins
 now feel painful, sharp, harsh, bitter feelings that are self-inflicted, this
 is the utmost. There is none beyond it. But with this bitter, grueling
 practice I have not reached any superhuman distinction in knowledge and
@@ -595,9 +595,9 @@ porridge?'
 "So I ate some solid food, some rice and porridge.
 
 "At that time five bhikkhus were attending on me, thinking: 'Whatever
-teaching the recluse Gotama reaches, he will tell us.' But when I ate some
+teaching the renunciant Gotama reaches, he will tell us.' But when I ate some
 solid food, some rice and porridge, those five bhikkhus became disenchanted
-with me and left, saying: 'The recluse Gotama lives in luxury. He has given
+with me and left, saying: 'The renunciant Gotama lives in luxury. He has given
 up exertion and gone back to luxury.'
 
 ### The Four Mental Themes
@@ -683,7 +683,7 @@ did not take over my heart.
 ### Teaching and Resting
 
 "Aggivessana, I remember teaching the Dhamma to an assembly of many hundreds.
-Each person there thinks: 'The recluse Gotama is teaching the Dhamma just for
+Each person there thinks: 'The renunciant Gotama is teaching the Dhamma just for
 me.' But it should not be seen like that. The Tathāgata teaches others the
 Dhamma only so that they will understand.
 
@@ -698,7 +698,7 @@ awakened Buddha. But does Master Gotama remember sleeping during the day?"
 back from alms-round, spreading out my outer robe folded in four, lying down on
 my right side, and falling asleep remembering and clearly knowing."
 
-"Some recluses and brahmins call that living in confusion, Master Gotama."
+"Some renunciants and brahmins call that living in confusion, Master Gotama."
 
 "That is not what makes someone confused or not confused, Aggivessana. But I
 will tell you how someone is confused and how someone is not confused.

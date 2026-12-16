@@ -155,17 +155,21 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
-        "body_sha256": "e6aceddf78a3d2b0361438aca13cd83bff9088367722eb2244aa5680b4cbeb6d",
-        "reviewers": [
-          {
-            "label": "A1",
-            "reviewed_on": "2026-11-11",
-            "read_complete": true,
-            "observations": [],
-            "note": "Full text read aloud; nothing caught in delivery."
-          }
-        ]
+        "status": "pending",
+        "reviewers": [],
+        "superseded_review": {
+          "body_sha256": "e6aceddf78a3d2b0361438aca13cd83bff9088367722eb2244aa5680b4cbeb6d",
+          "reviewers": [
+            {
+              "label": "A1",
+              "reviewed_on": "2026-11-11",
+              "read_complete": true,
+              "observations": [],
+              "note": "Full text read aloud; nothing caught in delivery."
+            }
+          ],
+          "note": "Read against an earlier body. The 2026-12-16 samaṇa ruling changed recluse to renunciant in eight places, so the read no longer matches the published text. A fresh full read is needed."
+        }
       },
       "newcomer_reviews": []
     },

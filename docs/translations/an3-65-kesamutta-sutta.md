@@ -31,7 +31,7 @@ So I have heard. At one time the Buddha was wandering in the land of the
 Kosalans together with a large Saṅgha of bhikkhus when he arrived at a town of
 the Kālāmas called Kesamutta.
 
-The Kālāmas of Kesamutta heard: "The recluse Gotama — a Sakyan, gone forth
+The Kālāmas of Kesamutta heard: "The renunciant Gotama — a Sakyan, gone forth
 from a Sakyan family — has arrived at Kesamutta. This good report has spread
 about that Blessed One: 'He is indeed the Buddha, the arahant, perfectly
 and fully awakened...' It is good to see such arahants."
@@ -44,13 +44,13 @@ silence. Seated to one side, the Kālāmas of Kesamutta said to the Buddha:
 
 ### The Kālāmas' Uncertainty
 
-"Bhante, there are some recluses and brahmins who come to Kesamutta. They
+"Bhante, there are some renunciants and brahmins who come to Kesamutta. They
 explain and illuminate only their own doctrine, while they attack, belittle,
-disparage, and mock the doctrines of others. Then other recluses and brahmins
+disparage, and mock the doctrines of others. Then other renunciants and brahmins
 come to Kesamutta, and they too explain and illuminate only their own doctrine,
 while they attack, belittle, disparage, and mock the doctrines of others.
 Bhante, we are left with doubt and uncertainty: which of these venerable
-recluses and brahmins speaks the truth, and which speaks falsely?"
+renunciants and brahmins speaks the truth, and which speaks falsely?"
 
 "It is right, Kālāmas, for you to doubt — right for you to be uncertain. You
 have become uncertain about something genuinely uncertain.
@@ -61,7 +61,7 @@ Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
-not go by the apparent competence of a speaker; and do not think 'This recluse
+not go by the apparent competence of a speaker; and do not think 'This renunciant
 is our teacher.'
 
 But when you know for yourselves: 'These things are unwholesome, blameworthy,
@@ -129,7 +129,7 @@ not go by lineage; do not go by hearsay; do not go by scriptural authority; do
 not go by logical argumentation; do not go by inference; do not go by thinking
 through the apparent reasons; do not go by agreeing with a view after
 reflecting on it; do not go by the apparent competence of a speaker; and do not
-think "This recluse is our teacher." But when you know for yourselves — "These
+think "This renunciant is our teacher." But when you know for yourselves — "These
 things are unwholesome, blameworthy, criticized by those with discernment; when
 taken up and undertaken they lead to harm and suffering" — then give them up.'
 That is what I said, and this is why I said it.
@@ -140,7 +140,7 @@ Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
-not go by the apparent competence of a speaker; and do not think 'This recluse
+not go by the apparent competence of a speaker; and do not think 'This renunciant
 is our teacher.'
 
 But when you know for yourselves: 'These things are wholesome, blameless,
@@ -184,7 +184,7 @@ and happiness?"
 we see it."
 
 "So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmission...
-and do not think "This recluse is our teacher." But when you know for
+and do not think "This renunciant is our teacher." But when you know for
 yourselves — "These things are wholesome, blameless, praised by those with
 discernment; when taken up and undertaken they lead to welfare and happiness"
 — then take them up and live accordingly.' That is what I said, and this is

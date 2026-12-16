@@ -59,9 +59,9 @@ This document records the source and editorial decisions for
   corrupted now, never to be corrupted — and the pile-up is the source's own
   emphasis, so it is not compressed. `adulterated` was rejected as outside
   the plain-English register.
-- **`appaṭikuṭṭha samaṇehi brāhmaṇehi viññūhi` is `recluses and brahmins who
+- **`appaṭikuṭṭha samaṇehi brāhmaṇehi viññūhi` is `renunciants and brahmins who
   have discernment do not fault them`.** `samaṇa` keeps its governed
-  `recluse`, and `viññū` is read as qualifying both groups rather than naming
+  `renunciant`, and `viññū` is read as qualifying both groups rather than naming
   a third, which is how the instrumental string reads.
 - **`abhaya avera abyābajjha` is `freedom from fear, freedom from enmity,
   freedom from affliction`.** `vera` keeps its governed `enmity`.
@@ -127,13 +127,10 @@ reordered.
   governs only the `abhayaṁ averaṁ abyābajjhaṁ` triad, not the headword. A
   headword entry would also cover MN 2 and MN 61 and is the right next lexicon
   change in this family.
-- **`samaṇa` is rendered `ascetics and brahmins` on three surfaces.** DN 2,
-  MN 99, and MN 18 use `ascetic`, which the `samaṇa` record lists as a
-  discouraged translation; MN 36, MN 11, MN 22, AN 3.65, MN 38, and now AN
-  8.39 use the governed `recluse`. Nothing catches this, because
-  `check_translation_drift.py` compares term records rather than translation
-  prose. Recorded here rather than fixed, so that the repair happens as one
-  deliberate pass across all three surfaces.
+- **Resolved: `samaṇa` is `renunciant` on every surface** (editorial ruling,
+  2026-12-16). DN 2, MN 99, and MN 18 used `ascetic`, and the other surfaces
+  used `recluse`. All of them, this one included, now use `renunciant`, which
+  the reader introductions already used.
 
 ## Practice Clarifications
 

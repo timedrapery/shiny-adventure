@@ -60,7 +60,7 @@ wished for, loved, and agreeable, to welfare and ease.
 
 There are five gifts, bhikkhus—great gifts, known to be foremost, known to be
 long-standing, known to belong to an old lineage, ancient, uncorrupted, never
-corrupted before, not corrupted now, and never to be corrupted; and recluses
+corrupted before, not corrupted now, and never to be corrupted; and renunciants
 and brahmins who have discernment do not fault them.
 
 Which five?
@@ -75,7 +75,7 @@ freedom from enmity, and freedom from affliction without limit.
 This is the first gift, bhikkhus, a great gift, known to be foremost, known to
 be long-standing, known to belong to an old lineage, ancient, uncorrupted,
 never corrupted before, not corrupted now, and never to be corrupted; and
-recluses and brahmins who have discernment do not fault it.
+renunciants and brahmins who have discernment do not fault it.
 
 And this is the fourth stream of benefit, a stream of what is wholesome, food
 for ease. It is heavenly, it ripens in ease, it leads to heaven, and it leads
@@ -107,7 +107,7 @@ affliction without limit.
 This is the fifth gift, bhikkhus, a great gift, known to be foremost, known to
 be long-standing, known to belong to an old lineage, ancient, uncorrupted,
 never corrupted before, not corrupted now, and never to be corrupted; and
-recluses and brahmins who have discernment do not fault it.
+renunciants and brahmins who have discernment do not fault it.
 
 And this is the eighth stream of benefit, a stream of what is wholesome, food
 for ease. It is heavenly, it ripens in ease, it leads to heaven, and it leads
@@ -132,10 +132,10 @@ The ninth discourse is finished.
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
-<dt><dfn>recluses</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>stream of benefit</dfn></dt>
@@ -152,7 +152,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-39-abhisanda-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `a11ba7de`
+- **Text last revised:** 2026-12-16 · body version `097655bb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.39) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -172,8 +172,8 @@ The ninth discourse is finished.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
-*[recluses]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[stream of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
 *[streams of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".

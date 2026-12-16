@@ -8,7 +8,7 @@
   [MN 39 Translation Notes](mn39-maha-assapura-sutta-notes.md)
 - Source basis: the Pali text of MN 39 as segmented in SuttaCentral's Bilara
   data.
-- House choices that most affect this sutta: `samaṇa` is rendered `recluse`;
+- House choices that most affect this sutta: `samaṇa` is rendered `renunciant`;
   `hirī-ottappa` is rendered `conscience and concern`; `sati` is rendered
   `remembering`; `sampajañña` is rendered `clear knowing`; `indriya` is
   rendered `faculty`; the five `nīvaraṇa` members follow their governed
@@ -38,11 +38,11 @@ Aṅgan town named Assapura. There the Buddha addressed the bhikkhus:
 
 The Buddha said this:
 
-### What Makes a True Recluse
+### What Makes a True Renunciant
 
-"Bhikkhus, people recognize you as recluses. And when asked what you are, you
-claim to be recluses. Given this recognition and this claim, you should train
-like this: 'We will undertake and follow the qualities expected of a recluse
+"Bhikkhus, people recognize you as renunciants. And when asked what you are, you
+claim to be renunciants. Given this recognition and this claim, you should train
+like this: 'We will undertake and follow the qualities expected of a renunciant
 and a brahmin. In this way our recognition will be accurate and our claim
 true. The services of those whose robes, alms-food, lodgings, medicines, and
 supplies for the sick we enjoy will be very fruitful and beneficial for them.
@@ -51,16 +51,16 @@ worthwhile.'
 
 So you should train, bhikkhus.
 
-And what qualities are expected of a recluse and a brahmin?
+And what qualities are expected of a renunciant and a brahmin?
 
 You should train like this: 'We will have conscience and concern.'
 
 But bhikkhus, you might think: 'We have conscience and concern. That is enough
-— enough has been done; the recluse's goal has been reached; there is nothing
+— enough has been done; the renunciant's goal has been reached; there is nothing
 more for us to do.' And you might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 And what more is there to do?
 
@@ -71,8 +71,8 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily
 conduct is pure. That is enough …' And you might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 And what more is there to do?
 
@@ -83,7 +83,7 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily
 conduct is pure; our verbal conduct is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -95,7 +95,7 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -107,7 +107,7 @@ will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -136,7 +136,7 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -152,7 +152,7 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -171,7 +171,7 @@ verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating; we are devoted to wakefulness.
 That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -187,11 +187,11 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating; we are devoted to wakefulness; we
 have remembering and clear knowing. That is enough — enough has been done; the
-recluse's goal has been reached; there is nothing more for us to do.' And you
+renunciant's goal has been reached; there is nothing more for us to do.' And you
 might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 ### Settling Into Seclusion
 
@@ -432,13 +432,13 @@ understand: 'These are the outflows … there is no more of this state of being.
 
 ### Seven Titles Explained
 
-Bhikkhus, this bhikkhu is called a recluse, a brahmin, a bathed one, a
+Bhikkhus, this bhikkhu is called a renunciant, a brahmin, a bathed one, a
 knowledge-master, one cleansed, a noble one, a perfected one.
 
-And how is a bhikkhu a recluse, bhikkhus? Their bad, unskillful qualities —
+And how is a bhikkhu a renunciant, bhikkhus? Their bad, unskillful qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — have been calmed. That
-is how a bhikkhu is a recluse.
+is how a bhikkhu is a renunciant.
 
 And how is a bhikkhu a brahmin? Those same bad, unskillful qualities have been
 expelled. That is how a bhikkhu is a brahmin.

@@ -31,7 +31,7 @@ house of a certain householder on some business.
 Then Subha said to that householder:
 
 "Householder, I have heard that Sāvatthī is not without arahants. Which
-ascetic or brahmin should we visit today?"
+renunciant or brahmin should we visit today?"
 
 "Sir, the Buddha is staying near Sāvatthī, in Jeta's Grove, in
 Anāthapiṇḍika's monastery. Visit the Buddha."
@@ -163,11 +163,11 @@ When this was said, Subha, Todeyya's son, became angry and displeased because
 the Buddha had compared the brahmins to a line of blind men. Criticizing and
 taunting the Buddha, he said:
 
-"The ascetic Gotama will be shown up!
+"The renunciant Gotama will be shown up!
 
 Master Gotama, the brahmin Pokkharasāti Opamañña of the Subhaga grove says:
 
-'This is exactly how it is with some ascetics and brahmins who claim a
+'This is exactly how it is with some renunciants and brahmins who claim a
 distinction in knowledge and vision beyond the human, worthy of the noble
 ones. Their statement turns out to be only laughable, only a name, empty and
 hollow. For how could a human being know, see, or directly realize a
@@ -175,12 +175,12 @@ distinction in knowledge and vision beyond the human, worthy of the noble
 ones? That is not possible.'"
 
 "Student, does the brahmin Pokkharasāti Opamañña of the Subhaga grove know the
-minds of all those ascetics and brahmins by encompassing them with his own
+minds of all those renunciants and brahmins by encompassing them with his own
 mind?"
 
 "Master Gotama, Pokkharasāti does not even know the mind of his own servant
 girl Puṇṇikā by encompassing it with his mind. How then could he know the
-minds of all those ascetics and brahmins?"
+minds of all those renunciants and brahmins?"
 
 "Suppose, student, a man blind from birth could not see dark and bright
 forms, nor blue forms, nor yellow forms, nor red forms, nor crimson forms. He
@@ -401,7 +401,7 @@ When this was said, Subha said to the Buddha:
 
 "Master Gotama, I have heard:
 
-'The ascetic Gotama knows the path to company with divinity.'"
+'The renunciant Gotama knows the path to company with divinity.'"
 
 "What do you think, student? Is the village of Naḷakāra near here, not far
 from here?"
@@ -430,7 +430,7 @@ divinity by practicing in that way."
 
 "Master Gotama, I have heard:
 
-'The ascetic Gotama teaches the path to company with divinity.'
+'The renunciant Gotama teaches the path to company with divinity.'
 
 May Master Gotama teach me that path to company with divinity."
 
@@ -546,21 +546,21 @@ Todeyya's son, coming in the distance and said:
 
 "Well then, where is Master Bhāradvāja coming from in the middle of the day?"
 
-"Good man, I have just come from the presence of the ascetic Gotama."
+"Good man, I have just come from the presence of the renunciant Gotama."
 
-"What do you think, Master Bhāradvāja? Do you consider the ascetic Gotama
+"What do you think, Master Bhāradvāja? Do you consider the renunciant Gotama
 wise in his clarity of understanding?"
 
-"Good man, who am I to know the clarity of the ascetic Gotama's understanding?
+"Good man, who am I to know the clarity of the renunciant Gotama's understanding?
 Anyone who knew it would have to be like him."
 
-"Master Bhāradvāja praises the ascetic Gotama with high praise indeed."
+"Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
-"Good man, who am I to praise the ascetic Gotama? He is praised by those who
+"Good man, who am I to praise the renunciant Gotama? He is praised by those who
 are praised as the best among gods and humans.
 
 And those five dhammas that the brahmins lay down for making merit and for
-succeeding in what is skillful, the ascetic Gotama says are supports of the
+succeeding in what is skillful, the renunciant Gotama says are supports of the
 mind for developing a mind free of enmity and ill will."
 
 When this was said, Jānussoṇi got down from his all-white chariot, arranged

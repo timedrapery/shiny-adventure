@@ -9,8 +9,9 @@ This workboard turns the
 handoff-ready queue. The JSON ledger remains authoritative; this page is the
 human-readable operating view.
 
-Current state: **0 of 60 newcomer sessions recorded** and **12 of 12 read-aloud
-reviews complete**. Source-fidelity review is signed off and bound to the
+Current state: **0 of 60 newcomer sessions recorded** and **11 of 12 read-aloud
+reviews complete**. AN 3.65's read-aloud gate reopened when the 2026-12-16
+`renunciant` ruling changed its wording; it needs a fresh full read. Source-fidelity review is signed off and bound to the
 published body for two of the twelve cohort texts (SN 36.6 and SN 22.59). The
 other ten gates are open again: most were edited on the same day they were
 signed off, so that sign-off could not be tied to the text now published, and
@@ -44,7 +45,7 @@ exactly what it says — nobody has read these texts under the protocol yet.
 | --- | --- | --- | ---: | ---: |
 | AN 2.9 | [What Keeps the World Human](https://timedrapery.github.io/shiny-adventure/suttas/an2-9-cariya-sutta/) | complete | 0/5 | 0/4 |
 | SN 36.6 | [One Arrow, Not Two](https://timedrapery.github.io/shiny-adventure/suttas/sn36-6-salla-sutta/) | complete | 0/5 | 0/4 |
-| AN 3.65 | [How to Test a Teaching](https://timedrapery.github.io/shiny-adventure/suttas/an3-65-kesamutta-sutta/) | complete | 0/5 | 0/4 |
+| AN 3.65 | [How to Test a Teaching](https://timedrapery.github.io/shiny-adventure/suttas/an3-65-kesamutta-sutta/) | pending | 0/5 | 0/4 |
 
 Use the [printable pilot session sheet](pilot-session-sheet.md) and the
 [facilitator guide](facilitator-guide.md), which explains how to run a session
@@ -55,7 +56,7 @@ needs one reviewer and a voice, and all three pilot texts together are about
 twenty minutes of reading. Generate a kit with
 `python scripts/read_aloud_kit.py --surface sn36_6` and follow
 [Read-aloud review](../docs/newcomer-review-protocol.md#read-aloud-review).
-All twelve read-aloud reviews are now complete. If a text's wording changes,
+Eleven of the twelve read-aloud reviews are complete. If a text's wording changes,
 its read-aloud gate reopens and needs a fresh full read.
 Evaluate this pilot before recruiting for the remaining nine texts; all three
 pilot texts already carry the reader feedback controls on the public site.

@@ -45,7 +45,7 @@ sitting upstairs in the royal palace surrounded by his ministers.
 Then King Ajātasattu spoke from the heart:
 
 "This moonlit night is so delightful, so beautiful, so glorious, so lovely.
-What ascetic or brahmin should I visit tonight, so that my mind might find
+What renunciant or brahmin should I visit tonight, so that my mind might find
 peace?"
 
 Each of the king's ministers suggested a famous teacher:
@@ -142,13 +142,13 @@ embroiderers, basket-makers, potters, accountants, tally-keepers, and many
 other crafts besides. The people who follow those occupations enjoy a fruit
 of their work visible in this very life. By that they make themselves happy,
 and they make their parents, children, partners, friends, and companions
-happy. They also establish a gift to ascetics and brahmins, a wholesome
+happy. They also establish a gift to renunciants and brahmins, a wholesome
 offering that leads to heaven and ripens in happiness.
 
-Can the Buddha point out a fruit of the ascetic life that is likewise
+Can the Buddha point out a fruit of the renunciant life that is likewise
 visible in this very life?"
 
-"Great king, do you remember asking this question of other ascetics and
+"Great king, do you remember asking this question of other renunciants and
 brahmins?"
 
 "I do, bhante."
@@ -180,12 +180,12 @@ giving and sacrificing and making others give and sacrifice, no merit would
 come of it and no result of merit. In giving, self-restraint, restraint, and
 truthfulness there is no merit and no result of merit.'
 
-So when I asked Pūraṇa Kassapa about a fruit of the ascetic life visible in
+So when I asked Pūraṇa Kassapa about a fruit of the renunciant life visible in
 this very life, he answered with the doctrine of non-action. It was like
 someone answering with breadfruit when asked about a mango.
 
 I thought:
-'How could someone like me rebuke an ascetic or brahmin living in my realm?'
+'How could someone like me rebuke a renunciant or brahmin living in my realm?'
 So I neither approved nor rejected what Pūraṇa Kassapa said. Displeased, but
 without showing displeasure, neither accepting nor contradicting his words, I
 got up from my seat and left."
@@ -214,7 +214,7 @@ decrease, no better and no worse. It is like a ball of string that rolls away
 as it unravels. In the same way, the fool and the wise wander on and finally
 make an end of dissatisfaction.'
 
-So when I asked Makkhali Gosāla about a fruit of the ascetic life visible in
+So when I asked Makkhali Gosāla about a fruit of the renunciant life visible in
 this very life, he answered with purification through wandering on. It was
 like someone answering with breadfruit when asked about a mango.
 
@@ -231,7 +231,7 @@ He said:
 'Great king, there is no meaning in giving, sacrifice, or offerings. There is
 no fruit or result of good and bad actions. There is no afterlife. There is no
 mother or father in any meaningful sense. There are no beings reborn
-spontaneously. There is no ascetic or brahmin rightly practicing who can
+spontaneously. There is no renunciant or brahmin rightly practicing who can
 describe the afterlife after realizing it directly for themselves.
 
 This person is made up of the four principal states. At death, the earth in
@@ -243,7 +243,7 @@ who affirm a positive doctrine speak only empty, false nonsense. When the
 body breaks up, both the fool and the wise are annihilated and destroyed.
 After death they do not exist.'
 
-So when I asked Ajita Kesakambalī about a fruit of the ascetic life visible
+So when I asked Ajita Kesakambalī about a fruit of the renunciant life visible
 in this very life, he answered with annihilationism. It was like someone
 answering with breadfruit when asked about a mango.
 
@@ -269,7 +269,7 @@ understands or causes understanding. If someone cuts off another's head with a
 sharp sword, no one takes a life. The sword only passes through the gap between
 the seven substances.'
 
-So when I asked Pakudha Kaccāyana about a fruit of the ascetic life visible
+So when I asked Pakudha Kaccāyana about a fruit of the renunciant life visible
 in this very life, he answered with something else entirely. It was like
 someone answering with breadfruit when asked about a mango.
 
@@ -290,7 +290,7 @@ all that should be washed, and checked in all that should be checked. When
 restrained by this fourfold restraint, they are called knotless, self-mastered,
 self-controlled, and steadfast.'
 
-So when I asked Nigaṇṭha Nātaputta about a fruit of the ascetic life visible
+So when I asked Nigaṇṭha Nātaputta about a fruit of the renunciant life visible
 in this very life, he answered with the fourfold restraint. It was like
 someone answering with breadfruit when asked about a mango.
 
@@ -319,14 +319,14 @@ or neither exists nor does not exist after death. If I thought any of these
 were so, I would say so. But I do not say it is so, otherwise, not so, or not
 not so.'
 
-So when I asked Sañjaya Belaṭṭhiputta about a fruit of the ascetic life
+So when I asked Sañjaya Belaṭṭhiputta about a fruit of the renunciant life
 visible in this very life, he answered with evasive uncertainty. It was like
 someone answering with breadfruit when asked about a mango.
 
 I thought:
-'This is the most foolish and stupid of all these ascetics and brahmins. How
+'This is the most foolish and stupid of all these renunciants and brahmins. How
 could he answer with evasive uncertainty when asked about a fruit of the
-ascetic life visible in this very life?'
+renunciant life visible in this very life?'
 
 Still, I neither approved nor rejected what he said. Displeased, but without
 showing displeasure, neither accepting nor contradicting his words, I got up
@@ -334,9 +334,9 @@ from my seat and left.
 
 So now, bhante, I ask the Buddha the same question."
 
-### The First Fruit of the Ascetic Life
+### The First Fruit of the Renunciant Life
 
-"Great king, I can point out a fruit of the ascetic life visible in this very
+"Great king, I can point out a fruit of the renunciant life visible in this very
 life.
 
 But first I will ask you a question, and answer as you think fit.
@@ -365,16 +365,16 @@ invite him to accept robes, almsfood, lodgings, and medicines and supplies
 for the sick. I would arrange for his lawful guarding and protection."
 
 "What do you think, great king? If this is so, is there a fruit of the
-ascetic life visible in this very life or not?"
+renunciant life visible in this very life or not?"
 
 "Clearly there is, bhante."
 
-"This is the first fruit of the ascetic life visible in this very life that I
+"This is the first fruit of the renunciant life visible in this very life that I
 point out to you."
 
-### The Second Fruit of the Ascetic Life
+### The Second Fruit of the Renunciant Life
 
-"Can the Buddha point out another fruit of the ascetic life visible in
+"Can the Buddha point out another fruit of the renunciant life visible in
 this very life?"
 
 "I can, great king.
@@ -402,16 +402,16 @@ and invite them to accept robes, almsfood, lodgings, and medicines and supplies
 for the sick. I would arrange lawful guarding and protection."
 
 "What do you think, great king? If this is so, is there a fruit of the
-ascetic life visible in this very life or not?"
+renunciant life visible in this very life or not?"
 
 "Clearly there is, bhante."
 
-"This is the second fruit of the ascetic life visible in this very life that
+"This is the second fruit of the renunciant life visible in this very life that
 I point out to you."
 
 ### The Higher Fruits
 
-"But, bhante, is there a fruit of the ascetic life visible in this very life
+"But, bhante, is there a fruit of the renunciant life visible in this very life
 that is better and finer than these?"
 
 "I can point that out, great king. Listen carefully, attend well, and I will
@@ -427,7 +427,7 @@ unsurpassed guide for those fit for training, teacher of gods and humans,
 awakened, blessed.
 
 He has realized with direct knowledge this world, with its gods, Māras, and
-Brahmās, this generation with its ascetics and brahmins, rulers and people, and
+Brahmās, this generation with its renunciants and brahmins, rulers and people, and
 he makes it known to others. He teaches a Dhamma that is good in the beginning,
 good in the middle, and good in the end, meaningful and well-phrased. He
 reveals a spiritual life that is completely full and pure.
@@ -654,7 +654,7 @@ dripping.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with rejoicing and satisfaction born of seclusion.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Second Mental Theme
@@ -677,7 +677,7 @@ water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with rejoicing and satisfaction born of unification.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Third Mental Theme
@@ -699,7 +699,7 @@ them remains untouched by cool water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with satisfaction free of rejoicing.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Fourth Mental Theme
@@ -718,7 +718,7 @@ that no part of the whole body remains uncovered by the white cloth.
 In the same way, a bhikkhu sits suffusing this very body with a pure and
 bright mind.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Knowledge and Seeing
@@ -742,7 +742,7 @@ thread.'
 In the same way, a bhikkhu understands this body and this knowing as they
 really are.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### A Mind-Made Body
@@ -766,7 +766,7 @@ drawn out from the other.
 In the same way, from this body they create another body, formed, mind-made,
 complete in all its larger and smaller limbs, lacking no faculty.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Psychic Powers
@@ -793,7 +793,7 @@ each could make from the material whatever kind of item they wished.
 
 In the same way, a bhikkhu wields many kinds of psychic power.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Divine Ear
@@ -813,7 +813,7 @@ sound of horns, kettledrums, and tom-toms.'
 In the same way, a bhikkhu hears both kinds of sounds, human and divine,
 whether far or near.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Knowing Others' Minds
@@ -849,7 +849,7 @@ they would know: 'There is no blemish in me.'
 In the same way, a bhikkhu understands the minds of other beings and
 individuals after encompassing them with their own mind.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Recollecting Past Lives
@@ -883,7 +883,7 @@ silent like that. From there I returned home.'
 In the same way, a bhikkhu recollects many kinds of past lives, with aspects
 and particulars.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Divine Eye
@@ -917,7 +917,7 @@ roads, and sitting in the square, and knowing exactly what they are doing.
 In the same way, a bhikkhu sees beings passing away and reappearing according
 to their kamma.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Wearing Away of the Outflows
@@ -956,9 +956,9 @@ fish swimming or staying still, and would know exactly what is there.
 In the same way, a bhikkhu directly understands the wearing away of the
 outflows.
 
-Great king, this too is a fruit of the ascetic life visible in this very life,
+Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones. And there is no other fruit of the
-ascetic life visible in this very life better or finer than this."
+renunciant life visible in this very life better or finer than this."
 
 ### Ajātasattu Takes Refuge
 
@@ -1013,7 +1013,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (55)</summary>
+<summary>Words used in this translation (56)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -1097,6 +1097,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -1133,7 +1135,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `6f6d0e6e`
+- **Text last revised:** 2026-12-16 · body version `1771bbc3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1189,6 +1191,7 @@ Buddha had said.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.

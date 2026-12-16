@@ -24,7 +24,8 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- `Sāmaññaphala` is rendered `The Fruits of the Ascetic Life`.
+- `Sāmaññaphala` is rendered `The Fruits of the Renunciant Life`. `samaṇa` is `renunciant`
+  throughout (editorial ruling, 2026-12-16; it was `ascetic`).
 - `sīla` remains `conduct`, not `morality`.
 - `pātimokkha` remains untranslated in the core going-forth formula.
 - `indriyasaṃvara` is handled through `guarding the faculties`.
@@ -68,7 +69,7 @@ source-audit calls, and edition notes that govern it.
 
 ## Practice Clarifications
 
-- DN 2 does not only answer whether ascetic life has a result. It answers that
+- DN 2 does not only answer whether the renunciant life has a result. It answers that
   question by moving from visible social fruits to conduct, sense restraint,
   clear knowing, contentment, collected practice, and final release.
 - The first two fruits matter because they answer the king in terms he can

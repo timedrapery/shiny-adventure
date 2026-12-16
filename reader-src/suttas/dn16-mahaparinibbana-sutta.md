@@ -477,13 +477,13 @@ Then Venerable Sāriputta went to the Buddha, bowed, sat down to one side, and
 said:
 
 "Bhante, I have such confidence in the Buddha that I believe this: there has
-never been, there will never be, and there is not now any other ascetic or
+never been, there will never be, and there is not now any other renunciant or
 brahmin whose awakening knowledge is greater than the Buddha's."
 
 "Sāriputta, these are grand and bold words. You have taken a definite stand
 and roared a lion's roar: 'Bhante, I have such confidence in the Buddha that
 I believe this: there has never been, there will never be, and there is not
-now any other ascetic or brahmin whose awakening knowledge is greater than
+now any other renunciant or brahmin whose awakening knowledge is greater than
 the Buddha's.'
 
 Sāriputta, what about the arahants, the fully awakened Buddhas, of the past?
@@ -512,7 +512,7 @@ Buddhas, of the past, the future, or the present. So why have you spoken
 these grand and bold words? Why have you taken a definite stand and roared a
 lion's roar: 'Bhante, I have such confidence in the Buddha that I believe
 this: there has never been, there will never be, and there is not now any
-other ascetic or brahmin whose awakening knowledge is greater than the
+other renunciant or brahmin whose awakening knowledge is greater than the
 Buddha's'?"
 
 "Bhante, it is true that I cannot read the minds of the arahants, the fully
@@ -613,7 +613,7 @@ conduct has failed.
 
 Next, a person of bad conduct, whose conduct has failed, enters any
 assembly without confidence and embarrassed. This is true whether it is an
-assembly of aristocrats, brahmins, householders, or ascetics. This is the
+assembly of aristocrats, brahmins, householders, or renunciants. This is the
 third drawback for a person of bad conduct, whose conduct has failed.
 
 Next, a person of bad conduct, whose conduct has failed, dies confused. This
@@ -644,7 +644,7 @@ conduct is accomplished.
 
 Next, a person of good conduct, whose conduct is accomplished, enters any
 assembly with confidence and without embarrassment. This is true whether it
-is an assembly of aristocrats, brahmins, householders, or ascetics. This is
+is an assembly of aristocrats, brahmins, householders, or renunciants. This is
 the third benefit for a person of good conduct, whose conduct is
 accomplished.
 
@@ -759,7 +759,7 @@ from his seat and left.
 ### Crossing the Ganges
 
 At that time Sunidha and Vassakāra were following close behind the Buddha.
-They thought: "The gate by which the ascetic Gotama leaves today will be
+They thought: "The gate by which the renunciant Gotama leaves today will be
 called Gotama's Gate. The ford by which he crosses the Ganges river will be
 called Gotama's Ford."
 
@@ -1493,7 +1493,7 @@ stands in space. There comes a time when great winds blow. The great winds
 shake the water, and the shaking water shakes the earth. This is the first
 cause, the first reason, for a great earthquake to happen.
 
-Next, Ānanda, there is an ascetic or brahmin who has power and has mastered
+Next, Ānanda, there is a renunciant or brahmin who has power and has mastered
 their mind, or a deva who is mighty and powerful. They have developed a
 limited recognition of earth and a limitless recognition of water. They make
 this earth shake, quake, tremble, and shudder. This is the second cause, the
@@ -1533,7 +1533,7 @@ to happen.
 
 Ānanda, there are these eight assemblies. What are the eight? The assembly of
 aristocrats, the assembly of brahmins, the assembly of householders, the
-assembly of ascetics, the assembly of the Four Great Kings, the assembly of
+assembly of renunciants, the assembly of the Four Great Kings, the assembly of
 the Thirty-Three, the assembly of Māras, and the assembly of Brahmās.
 
 I remember going to many hundreds of assemblies of aristocrats. There I used
@@ -1566,7 +1566,7 @@ it a deva or a human?' When I had taught them, I vanished. But when I had
 vanished, they did not know me. They wondered: 'Who was that who vanished? Was
 it a deva or a human?'
 
-I remember going to many hundreds of assemblies of ascetics. There I used to
+I remember going to many hundreds of assemblies of renunciants. There I used to
 sit with them, chat with them, and have discussions with them. Whatever their
 appearance was, my appearance became like theirs. Whatever their voice was, my
 voice became like theirs. I taught them with a Dhamma talk. I showed them the
@@ -2447,7 +2447,7 @@ Then the Buddha said to Cunda:
 
 "Cunda, bury the rest of the sūkaramaddava in a pit. Cunda, I see no one in
 this world, with its devas, Māras, and Brahmās, among this population with its
-ascetics and brahmins, its gods and humans, who could eat it and properly
+renunciants and brahmins, its gods and humans, who could eat it and properly
 digest it, except the Tathāgata."
 
 "Yes, Bhante," Cunda replied. He buried the rest of the sūkaramaddava in a
@@ -3071,9 +3071,9 @@ delighted by the sight of him. If the wheel-turning monarch speaks there, they
 are delighted by what he says. And the assembly of householders is still not
 satisfied when the wheel-turning monarch falls silent.
 
-If an assembly of ascetics goes to see the wheel-turning monarch, they are
+If an assembly of renunciants goes to see the wheel-turning monarch, they are
 delighted by the sight of him. If the wheel-turning monarch speaks there, they
-are delighted by what he says. And the assembly of ascetics is still not
+are delighted by what he says. And the assembly of renunciants is still not
 satisfied when the wheel-turning monarch falls silent.
 
 In the same way, bhikkhus, there are these four amazing and incredible
@@ -3180,14 +3180,14 @@ the Buddha in the first watch of the night.
 ### Subhadda the Wanderer
 
 At that time a wanderer named Subhadda was living in Kusinārā. He heard that
-the ascetic Gotama would reach final nibbāna that night, in the last watch of
+the renunciant Gotama would reach final nibbāna that night, in the last watch of
 the night. Then he thought:
 
 "I have heard old and senior wanderers, teachers of teachers, saying: 'Only
 rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in the world.'
-Tonight, in the last watch of the night, the ascetic Gotama will reach final
-nibbāna. And a doubt has come up in me. I have confidence in the ascetic
-Gotama. The ascetic Gotama could teach me the Dhamma in such a way that I
+Tonight, in the last watch of the night, the renunciant Gotama will reach final
+nibbāna. And a doubt has come up in me. I have confidence in the renunciant
+Gotama. The renunciant Gotama could teach me the Dhamma in such a way that I
 could give up this doubt."
 
 Then Subhadda went to Venerable Ānanda at Upavattana, the sal forest of the
@@ -3195,11 +3195,11 @@ Mallas, and said:
 
 "Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
 saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
-the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+the world.' Tonight, in the last watch of the night, the renunciant Gotama will
 reach final nibbāna. And a doubt has come up in me. I have confidence in the
-ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+renunciant Gotama. The renunciant Gotama could teach me the Dhamma in such a way
 that I could give up this doubt. Master Ānanda, may I please get to see the
-ascetic Gotama?"
+renunciant Gotama?"
 
 When he had said this, Venerable Ānanda said to Subhadda:
 
@@ -3209,11 +3209,11 @@ A second time Subhadda said to Venerable Ānanda:
 
 "Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
 saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
-the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+the world.' Tonight, in the last watch of the night, the renunciant Gotama will
 reach final nibbāna. And a doubt has come up in me. I have confidence in the
-ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+renunciant Gotama. The renunciant Gotama could teach me the Dhamma in such a way
 that I could give up this doubt. Master Ānanda, may I please get to see the
-ascetic Gotama?"
+renunciant Gotama?"
 
 A second time Venerable Ānanda said to Subhadda:
 
@@ -3223,11 +3223,11 @@ A third time Subhadda said to Venerable Ānanda:
 
 "Master Ānanda, I have heard old and senior wanderers, teachers of teachers,
 saying: 'Only rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in
-the world.' Tonight, in the last watch of the night, the ascetic Gotama will
+the world.' Tonight, in the last watch of the night, the renunciant Gotama will
 reach final nibbāna. And a doubt has come up in me. I have confidence in the
-ascetic Gotama. The ascetic Gotama could teach me the Dhamma in such a way
+renunciant Gotama. The renunciant Gotama could teach me the Dhamma in such a way
 that I could give up this doubt. Master Ānanda, may I please get to see the
-ascetic Gotama?"
+renunciant Gotama?"
 
 A third time Venerable Ānanda said to Subhadda:
 
@@ -3246,7 +3246,7 @@ giving you the chance."
 Then Subhadda went to the Buddha and exchanged greetings with him. When the
 polite and friendly talk was over, he sat down to one side and said:
 
-"Master Gotama, there are these ascetics and brahmins who lead orders and
+"Master Gotama, there are these renunciants and brahmins who lead orders and
 communities, who teach communities, who are well known and famous, founders of
 paths, highly regarded by many people. That is, Pūraṇa Kassapa, Makkhali
 Gosāla, Ajita Kesakambala, Pakudha Kaccāyana, Sañcaya Belaṭṭhaputta, and
@@ -3261,25 +3261,25 @@ speak."
 "Yes, Bhante," Subhadda replied. The Buddha said this:
 
 "Subhadda, in whatever Dhamma and training the noble eightfold path is not
-found, no first ascetic is found there, no second ascetic, no third ascetic,
-and no fourth ascetic. But in whatever Dhamma and training the noble eightfold
-path is found, a first ascetic is found there, a second ascetic, a third
-ascetic, and a fourth ascetic.
+found, no first renunciant is found there, no second renunciant, no third renunciant,
+and no fourth renunciant. But in whatever Dhamma and training the noble eightfold
+path is found, a first renunciant is found there, a second renunciant, a third
+renunciant, and a fourth renunciant.
 
 Subhadda, the noble eightfold path is found in this Dhamma and training. Only
-here is there a first ascetic, a second ascetic, a third ascetic, and a fourth
-ascetic. Other paths are empty of ascetics. And Subhadda, if these bhikkhus
+here is there a first renunciant, a second renunciant, a third renunciant, and a fourth
+renunciant. Other paths are empty of renunciants. And Subhadda, if these bhikkhus
 live rightly, the world will not be empty of arahants.
 
 > I was twenty-nine years old, Subhadda,
 > when I went forth, seeking what is wholesome.
 > It is more than fifty years, Subhadda,
 > since I went forth.
-> Outside here there is not even an ascetic
+> Outside here there is not even a renunciant
 > who acts within the true Dhamma's range.
 
-There is no second ascetic, no third ascetic, and no fourth ascetic. Other
-paths are empty of ascetics. And Subhadda, if these bhikkhus live rightly, the
+There is no second renunciant, no third renunciant, and no fourth renunciant. Other
+paths are empty of renunciants. And Subhadda, if these bhikkhus live rightly, the
 world will not be empty of arahants."
 
 When he had said this, Subhadda said to the Buddha:
@@ -3653,7 +3653,7 @@ coming in the distance, and said to him:
 
 "Friend, do you know our Teacher?"
 
-"Yes, friend, I know him. The ascetic Gotama reached final nibbāna a week ago
+"Yes, friend, I know him. The renunciant Gotama reached final nibbāna a week ago
 today. I picked up this coral-tree flower there."
 
 Then some of the bhikkhus there who were not free of passion raised their arms
@@ -3670,7 +3670,7 @@ At that time a certain Subhadda, who had gone forth in old age, was sitting in
 that group. He said to the bhikkhus:
 
 "Enough, friends. Do not grieve. Do not lament. We are well rid of that great
-ascetic. We used to be troubled by him saying: 'This is allowed for you. This
+renunciant. We used to be troubled by him saying: 'This is allowed for you. This
 is not allowed for you.' But now we can do what we like, and not do what we
 don't like."
 
@@ -3850,7 +3850,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > to the world systems beyond.
 
 <details class="reader-terms">
-<summary>Words used in this translation (75)</summary>
+<summary>Words used in this translation (76)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -3974,6 +3974,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -4010,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `51acd3f3`
+- **Text last revised:** 2026-12-16 · body version `3e7f51c1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4086,6 +4088,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.

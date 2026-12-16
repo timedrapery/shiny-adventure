@@ -483,7 +483,7 @@ wrong road, and left.
 Traveling stage by stage, I arrived at Vārāṇasī, at the deer park at Isipatana,
 and went to where the group of five bhikkhus was staying. The group of five
 bhikkhus saw me coming from a distance. Seeing me, they agreed among
-themselves: "Here comes the recluse Gotama — he gave up the struggle and turned
+themselves: "Here comes the renunciant Gotama — he gave up the struggle and turned
 to abundance. We should not bow to him or rise for him or take his bowl and
 robe. But we can set out a seat; if he wishes, he can sit."
 
@@ -561,7 +561,7 @@ by the body that are desired, agreeable, pleasing, of a pleasant nature,
 connected to sensual pleasure, arousing. These are the five strands of sensual
 pleasure.
 
-Those recluses or brahmins who indulge in these five strands of sensual
+Those renunciants or brahmins who indulge in these five strands of sensual
 pleasure, tied, infatuated, and immersed in them, not seeing the danger, without
 the discernment of escape — understand that they have met with calamity and
 disaster and are subject to the Wicked One's will.
@@ -570,12 +570,12 @@ Suppose a wild deer lies in the wilderness, caught on a heap of snares.
 Understand that it has met with calamity and disaster and is subject to the
 hunter's will. When the hunter arrives, it cannot go wherever it wishes.
 
-In the same way, those recluses or brahmins who indulge in these five strands
+In the same way, those renunciants or brahmins who indulge in these five strands
 of sensual pleasure, tied, infatuated, and immersed in them, not seeing the
 danger, without the discernment of escape — understand that they have met with
 calamity and disaster and are subject to the Wicked One's will.
 
-Those recluses or brahmins, however, who indulge in these five strands of
+Those renunciants or brahmins, however, who indulge in these five strands of
 sensual pleasure without being tied, infatuated, or immersed in them, seeing
 the danger, with the discernment of escape — understand that they have met with
 neither calamity nor disaster and are not subject to the Wicked One's will.
@@ -585,7 +585,7 @@ caught. Understand that it has met with neither calamity nor disaster and is
 not subject to the hunter's will. When the hunter arrives, it can go wherever
 it wishes.
 
-In the same way, those recluses or brahmins who indulge in these five strands
+In the same way, those renunciants or brahmins who indulge in these five strands
 of sensual pleasure without being tied, infatuated, or immersed in them, seeing
 the danger, with the discernment of escape — understand that they have met with
 neither calamity nor disaster and are not subject to the Wicked One's will.
@@ -749,14 +749,14 @@ The sixth discourse is finished.
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>recluses</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>rejoicing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>seclusion</dfn></dt>
@@ -791,7 +791,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `fad88e4b`
+- **Text last revised:** 2026-12-16 · body version `84b66ceb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -844,10 +844,10 @@ The sixth discourse is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[recluses]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[security from the yoke]: A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.

@@ -41,11 +41,11 @@ Aṅgan town named Assapura. There the Buddha addressed the bhikkhus:
 
 The Buddha said this:
 
-### What Makes a True Recluse
+### What Makes a True Renunciant
 
-"Bhikkhus, people recognize you as recluses. And when asked what you are, you
-claim to be recluses. Given this recognition and this claim, you should train
-like this: 'We will undertake and follow the qualities expected of a recluse
+"Bhikkhus, people recognize you as renunciants. And when asked what you are, you
+claim to be renunciants. Given this recognition and this claim, you should train
+like this: 'We will undertake and follow the qualities expected of a renunciant
 and a brahmin. In this way our recognition will be accurate and our claim
 true. The services of those whose robes, alms-food, lodgings, medicines, and
 supplies for the sick we enjoy will be very fruitful and beneficial for them.
@@ -54,16 +54,16 @@ worthwhile.'
 
 So you should train, bhikkhus.
 
-And what qualities are expected of a recluse and a brahmin?
+And what qualities are expected of a renunciant and a brahmin?
 
 You should train like this: 'We will have conscience and concern.'
 
 But bhikkhus, you might think: 'We have conscience and concern. That is enough
-— enough has been done; the recluse's goal has been reached; there is nothing
+— enough has been done; the renunciant's goal has been reached; there is nothing
 more for us to do.' And you might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 And what more is there to do?
 
@@ -74,8 +74,8 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily
 conduct is pure. That is enough …' And you might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 And what more is there to do?
 
@@ -86,7 +86,7 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily
 conduct is pure; our verbal conduct is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -98,7 +98,7 @@ we will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -110,7 +110,7 @@ will neither praise ourselves nor look down on others.'
 But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -139,7 +139,7 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -155,7 +155,7 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating. That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -174,7 +174,7 @@ verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating; we are devoted to wakefulness.
 That is enough …'
 
-I declare to you: do not let the recluse's goal decline while there is still
+I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
 
 And what more is there to do?
@@ -190,11 +190,11 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily,
 verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
 the faculty doors; we know measure in eating; we are devoted to wakefulness; we
 have remembering and clear knowing. That is enough — enough has been done; the
-recluse's goal has been reached; there is nothing more for us to do.' And you
+renunciant's goal has been reached; there is nothing more for us to do.' And you
 might settle for just that much.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the recluse's
-goal — do not let the recluse's goal decline while there is still more to do.'
+I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
+goal — do not let the renunciant's goal decline while there is still more to do.'
 
 ### Settling Into Seclusion
 
@@ -435,13 +435,13 @@ understand: 'These are the outflows … there is no more of this state of being.
 
 ### Seven Titles Explained
 
-Bhikkhus, this bhikkhu is called a recluse, a brahmin, a bathed one, a
+Bhikkhus, this bhikkhu is called a renunciant, a brahmin, a bathed one, a
 knowledge-master, one cleansed, a noble one, a perfected one.
 
-And how is a bhikkhu a recluse, bhikkhus? Their bad, unskillful qualities —
+And how is a bhikkhu a renunciant, bhikkhus? Their bad, unskillful qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — have been calmed. That
-is how a bhikkhu is a recluse.
+is how a bhikkhu is a renunciant.
 
 And how is a bhikkhu a brahmin? Those same bad, unskillful qualities have been
 expelled. That is how a bhikkhu is a brahmin.
@@ -533,14 +533,14 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>recluses</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>rejoicing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>restlessness and worry</dfn></dt>
 <dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
 <dt><dfn>seclusion</dfn></dt>
@@ -565,7 +565,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `7d8b7c15`
+- **Text last revised:** 2026-12-16 · body version `c5e3d193`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -611,10 +611,10 @@ The Greater Discourse at Assapura is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[recluses]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
 *[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.

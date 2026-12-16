@@ -491,7 +491,7 @@ wrong road, and left.
 Traveling stage by stage, I arrived at Vārāṇasī, at the deer park at Isipatana,
 and went to where the group of five bhikkhus was staying. The group of five
 bhikkhus saw me coming from a distance. Seeing me, they agreed among
-themselves: "Here comes the recluse Gotama — he gave up the struggle and turned
+themselves: "Here comes the renunciant Gotama — he gave up the struggle and turned
 to abundance. We should not bow to him or rise for him or take his bowl and
 robe. But we can set out a seat; if he wishes, he can sit."
 
@@ -569,7 +569,7 @@ by the body that are desired, agreeable, pleasing, of a pleasant nature,
 connected to sensual pleasure, arousing. These are the five strands of sensual
 pleasure.
 
-Those recluses or brahmins who indulge in these five strands of sensual
+Those renunciants or brahmins who indulge in these five strands of sensual
 pleasure, tied, infatuated, and immersed in them, not seeing the danger, without
 the discernment of escape — understand that they have met with calamity and
 disaster and are subject to the Wicked One's will.
@@ -578,12 +578,12 @@ Suppose a wild deer lies in the wilderness, caught on a heap of snares.
 Understand that it has met with calamity and disaster and is subject to the
 hunter's will. When the hunter arrives, it cannot go wherever it wishes.
 
-In the same way, those recluses or brahmins who indulge in these five strands
+In the same way, those renunciants or brahmins who indulge in these five strands
 of sensual pleasure, tied, infatuated, and immersed in them, not seeing the
 danger, without the discernment of escape — understand that they have met with
 calamity and disaster and are subject to the Wicked One's will.
 
-Those recluses or brahmins, however, who indulge in these five strands of
+Those renunciants or brahmins, however, who indulge in these five strands of
 sensual pleasure without being tied, infatuated, or immersed in them, seeing
 the danger, with the discernment of escape — understand that they have met with
 neither calamity nor disaster and are not subject to the Wicked One's will.
@@ -593,7 +593,7 @@ caught. Understand that it has met with neither calamity nor disaster and is
 not subject to the hunter's will. When the hunter arrives, it can go wherever
 it wishes.
 
-In the same way, those recluses or brahmins who indulge in these five strands
+In the same way, those renunciants or brahmins who indulge in these five strands
 of sensual pleasure without being tied, infatuated, or immersed in them, seeing
 the danger, with the discernment of escape — understand that they have met with
 neither calamity nor disaster and are not subject to the Wicked One's will.

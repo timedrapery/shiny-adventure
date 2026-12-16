@@ -24,24 +24,25 @@ change in `CHANGELOG.md`.
   `āyusaṅkhāra` and `jīvitasaṅkhāra` as a matched pair, in DN 16 and MN 43.
 - **`coveting and distress`** (2026-12-16) renders `abhijjhādomanassa`
   everywhere. MN 39 now matches MN 10.
+- **`renunciant`** (2026-12-16) renders `samaṇa` on every surface, replacing
+  `recluse` and `ascetic`. `ascetic practices` (dhutaṅga) and `wandering
+  ascetics` are other words and stay.
 
 ## Decisions needed
 
-1. **`samaṇa` in AN 8.39.** Its notes declare `ascetics and brahmins` against
-   the record's `recluse`.
-2. **Old GitHub records.** Pull requests #1 to #46 and the workflow runs
+1. **Old GitHub records.** Pull requests #1 to #46 and the workflow runs
    before 2026-11-10 still show commit details from before that day's history
    rewrite. GitHub does not let them be edited. Recreating the repository
    under the same name and pushing the current history is the only way to
    clear them; GitHub Pages then has to be switched back on, and stars,
    watchers, and issues are lost.
-3. **The dependent-arising chain.** Lines such as `with putting things
+2. **The dependent-arising chain.** Lines such as `with putting things
    together as condition, knowing` and the 129-word quenching chain are the
    hardest sentences left. Every link is a governed phrase record, so this
    needs a ruling, not a sentence repair. A verb version would read `When
    ignorance completely fades and quenches, putting things together
    quenches.`
-4. **The support-text standard and the translations.** The standard in
+3. **The support-text standard and the translations.** The standard in
    [`support-text-standard.md`](support-text-standard.md) is being applied
    across the repository, but the translation bodies were left out for now
    (2026-11-12). Revisit whether any of its rules should apply to them, and
@@ -49,9 +50,9 @@ change in `CHANGELOG.md`.
 
 ## Human review
 
-All 80 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 12 of
-12 read-aloud reviews, and 2 of 12 source-fidelity sign-offs (SN 36.6, SN
+All 81 surfaces are `provisional`. Against the published bodies the ledger
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 11 of
+12 read-aloud reviews (AN 3.65 reopened 2026-12-16), and 2 of 12 source-fidelity sign-offs (SN 36.6, SN
 22.59). The automated checks establish structure and consistency, not accuracy
 or comprehension.
 
