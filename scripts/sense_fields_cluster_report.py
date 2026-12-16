@@ -77,9 +77,9 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "jivha-samphassa": "tongue-contact",
     "kaya-samphassa": "body-contact",
     "mano-samphassa": "mind-contact",
-    "namarupapaccaya-salayatanam": "with name-and-form as condition, the six fields of experience",
-    "salayatanapaccaya-phasso": "with the six fields of experience as condition, contact",
-    "phassapaccaya-vedana": "with contact as condition, felt experience",
+    "namarupapaccaya-salayatanam": "name-and-form is the condition for the six fields of experience",
+    "salayatanapaccaya-phasso": "the six fields of experience are the condition for contact",
+    "phassapaccaya-vedana": "contact is the condition for felt experience",
 }
 
 

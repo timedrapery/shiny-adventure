@@ -51,6 +51,7 @@
 *[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
+*[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 
 *[calming]: A settling and quieting of the mind on the way toward full release.
 

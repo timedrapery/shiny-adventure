@@ -4,13 +4,13 @@
   "entry_type": "minor",
   "part_of_speech": "phrase",
   "literal_meaning": "with viññāṇa as condition, nāmarūpa",
-  "preferred_translation": "with knowing as condition, name-and-form",
+  "preferred_translation": "knowing is the condition for name-and-form",
   "definition": "Forward-link line connecting viññāṇa and nāmarūpa.",
   "notes": "Use this record for the full line when translating the chain. It keeps the phrase aligned with the repository's conditioned handling of viññāṇa and compact doctrinal handling of nāmarūpa. The OSF glossary supports this coordinated inheritance from viññāṇa and nāmarūpa in the formula line.",
   "context_rules": [
     {
       "context": "In standard chain translation",
-      "rendering": "with knowing as condition, name-and-form",
+      "rendering": "knowing is the condition for name-and-form",
       "notes": "Default full-line rendering."
     },
     {
@@ -28,7 +28,7 @@
   "example_phrases": [
     {
       "pali": "viññāṇapaccayā nāmarūpaṃ",
-      "translation": "with knowing as condition, name-and-form",
+      "translation": "knowing is the condition for name-and-form",
       "source": "SN 12.2"
     }
   ],

@@ -175,7 +175,7 @@ def render_translator_brief(terms: dict[str, dict[str, object]]) -> str:
         "## Cluster Defaults",
         "",
         f"- Keep `{terms['paticcasamuppada']['term']}` as `{terms['paticcasamuppada']['preferred_translation']}`.",
-        f"- Keep `{terms['paccaya']['term']}` as `{terms['paccaya']['preferred_translation']}` and preserve the standard frame `with X as condition, Y`.",
+        f"- Keep `{terms['paccaya']['term']}` as `{terms['paccaya']['preferred_translation']}` and preserve the standard frame `X is the condition for Y`.",
         f"- Keep `{terms['nirodha']['term']}` as `{terms['nirodha']['preferred_translation']}` by default in the conditionality family.",
         f"- Keep `{terms['jati']['term']}` as `{terms['jati']['preferred_translation']}` by default in the chain; use `rebirth` only when the local frame clearly requires it.",
         "",

@@ -7,7 +7,7 @@
 
 *MN 148, the Chachakka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,105 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,111 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -129,22 +129,22 @@ This is the fourth set of six.
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for felt experience.
 
 Dependent on ear and sounds, ear-knowing arises. The meeting of the three is
-contact. With contact as condition, felt experience.
+contact. Contact is the condition for felt experience.
 
-Dependent on nose and smells, nose-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on nose and smells, nose-knowing arises. The meeting of the three is
+contact. Contact is the condition for felt experience.
 
 Dependent on tongue and tastes, tongue-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for felt experience.
 
-Dependent on body and tangibles, body-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+Dependent on body and tangibles, body-knowing arises. The meeting of the three
+is contact. Contact is the condition for felt experience.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience.
 
 "'The six classes of felt experience are to be known': that was said because
 of this.
@@ -156,15 +156,15 @@ This is the fifth set of six.
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience. With felt
-experience as condition, ignorant wanting.
+three is contact. Contact is the condition for felt experience. Felt
+experience is the condition for ignorant wanting.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience. With felt experience
-as condition, ignorant wanting.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience. Felt
+experience is the condition for ignorant wanting.
 
 "'The six classes of ignorant wanting are to be known': that was said because
 of this.
@@ -408,8 +408,8 @@ is not my self.'"
 ### Pleasant, Painful, and Mixed Feeling: The Untrained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for felt experience, as pleasant,
+painful, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
@@ -433,9 +433,9 @@ dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience, as
+pleasant, painful, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
@@ -459,8 +459,8 @@ dissatisfaction in this very life."
 ### Pleasant, Painful, and Mixed Feeling: The Trained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for felt experience, as pleasant,
+painful, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 
@@ -484,9 +484,9 @@ possibility that they will make an end of dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience, as
+pleasant, painful, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 
@@ -600,7 +600,7 @@ released from the outflows through not taking anything personally.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-11-10 · body version `5774b6d5`
+- **Text last revised:** 2026-12-16 · body version `bc9efe17`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

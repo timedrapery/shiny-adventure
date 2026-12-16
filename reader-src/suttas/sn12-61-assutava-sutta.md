@@ -7,7 +7,7 @@
 
 *SN 12.61, the Assutavā Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 741 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 707 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -85,35 +85,34 @@ arising itself:
 'When this is, this comes to be; from the arising of this, this arises. When
 this is not, this does not come to be; with the quenching of this, this ceases.
 
-That is: with ignorance as condition, putting things together;
-with putting things together as condition, knowing;
-with knowing as condition, name-and-form;
-with name-and-form as condition, the six fields of experience;
-with the six fields of experience as condition, contact;
-with contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+That is: Ignorance is the condition for putting things together.
+Putting things together is the condition for knowing.
+Knowing is the condition for name-and-form.
+Name-and-form is the condition for the six fields of experience.
+The six fields of experience are the condition for contact.
+Contact is the condition for felt experience.
+Felt experience is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
-But with the complete fading and quenching of ignorance, the quenching of
-putting things together;
-with the quenching of putting things together, the quenching of knowing;
-with the quenching of knowing, the quenching of name-and-form;
-with the quenching of name-and-form, the quenching of the six fields of
-experience;
-with the quenching of the six fields of experience, the quenching of contact;
-with the quenching of contact, the quenching of felt experience;
-with the quenching of felt experience, the quenching of ignorant wanting;
-with the quenching of ignorant wanting, the quenching of taking personally;
-with the quenching of taking personally, the quenching of becoming;
-with the quenching of becoming, the quenching of birth;
-with the quenching of birth, the quenching of ageing and dying, sorrow,
-lamentation, dissatisfaction, distress, and despair.
+But when ignorance completely fades and quenches, putting things together
+quenches.
+When putting things together quenches, knowing quenches.
+When knowing quenches, name-and-form quenches.
+When name-and-form quenches, the six fields of experience quench.
+When the six fields of experience quench, contact quenches.
+When contact quenches, felt experience quenches.
+When felt experience quenches, ignorant wanting quenches.
+When ignorant wanting quenches, taking personally quenches.
+When taking personally quenches, becoming quenches.
+When becoming quenches, birth quenches.
+When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches.'
 
@@ -132,7 +131,7 @@ to be done has been done, there is no more of this state of being.'"
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (27)</summary>
 <dl>
 <dt><dfn>ageing and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -174,6 +173,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
+<dt><dfn>quenches</dfn></dt>
+<dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -194,7 +195,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-61-assutava-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `e6baa344`
+- **Text last revised:** 2026-12-16 · body version `0f72233c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.61) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -229,6 +230,7 @@ The first discourse is finished.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
+*[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".

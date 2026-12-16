@@ -4,13 +4,13 @@
   "entry_type": "minor",
   "part_of_speech": "phrase",
   "literal_meaning": "with jāti as condition, jarāmaraṇa",
-  "preferred_translation": "with birth as condition, ageing and dying",
+  "preferred_translation": "birth is the condition for ageing and dying",
   "definition": "Closing forward-link line in the dependent-arising sequence.",
   "notes": "Use this record for the whole line. It keeps the terminal link of the chain stable and aligned with the repository's updated handling of jāti as birth by default in the formula. The Buddhadasa usage profile supports keeping the terminal formula line open to practical and immediate dependent-arising readings.",
   "context_rules": [
     {
       "context": "In standard chain translation",
-      "rendering": "with birth as condition, ageing and dying",
+      "rendering": "birth is the condition for ageing and dying",
       "notes": "Default full-line rendering."
     },
     {
@@ -28,7 +28,7 @@
   "example_phrases": [
     {
       "pali": "jātipaccayā jarāmaraṇaṃ",
-      "translation": "with birth as condition, ageing and dying",
+      "translation": "birth is the condition for ageing and dying",
       "source": "SN 12.2"
     }
   ],

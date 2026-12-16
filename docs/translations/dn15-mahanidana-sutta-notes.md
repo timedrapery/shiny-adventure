@@ -27,13 +27,13 @@ source-audit calls, and edition notes that govern it.
 
 - `paṭiccasamuppāda` remains `dependent arising`.
 - `idappaccayā` and `paccaya` are kept in conditional language:
-  `because of this conditionality` and `with X as condition`.
+  `because of this conditionality` and `X is the condition for Y`.
 - `viññāṇa` remains `knowing`, including the womb-descent lines and the
   reciprocal `nāmarūpa` / `viññāṇa` hinge. The English does not shift to a
   witness-like noun.
 - `nāmarūpa` remains `name-and-form`.
-- The summary chain keeps the same forward-link voice as the existing SN 12.2
-  surface: `with X as condition, Y`.
+- The summary chain keeps the same forward-link voice as SN 12.2: full
+  sentences of the form `X is the condition for Y.` (ruling of 2026-12-16).
 - `upādāna` remains `taking personally`, and the four kinds of upādāna now
   follow the headword uniformly: `taking sensuality personally`, `taking views
   personally`, `taking habits and observances personally`, and `taking

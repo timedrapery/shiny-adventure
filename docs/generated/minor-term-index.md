@@ -153,7 +153,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [avijja-anusaya](../../terms/minor/avijja-anusaya.json) | avijjā-anusaya | underlying tendency toward ignorance | stable | core-doctrine, mental-qualities |
 | [avijja-nirodha](../../terms/minor/avijja-nirodha.json) | avijja-nirodha | quenching of ignorance | reviewed | dependent-origination, liberation |
 | [avijja-paccaya](../../terms/minor/avijja-paccaya.json) | avijja-paccaya | ignorance as condition | reviewed | dependent-origination, causality |
-| [avijjapaccaya-sankhara](../../terms/minor/avijjapaccaya-sankhara.json) | avijjāpaccayā saṅkhārā | with ignorance as condition, putting things together | reviewed | dependent-origination, causality, translation-sensitive |
+| [avijjapaccaya-sankhara](../../terms/minor/avijjapaccaya-sankhara.json) | avijjāpaccayā saṅkhārā | ignorance is the condition for putting things together | reviewed | dependent-origination, causality, translation-sensitive |
 | [avijjasava](../../terms/minor/avijjasava.json) | avijjāsava | outflow of ignorance | stable | core-doctrine, mental-qualities |
 | [avijjayoga](../../terms/minor/avijjayoga.json) | avijjāyoga | yoke of ignorance | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [avijjogha](../../terms/minor/avijjogha.json) | avijjogha | flood of ignorance | stable | core-doctrine, mental-qualities, bondage-imagery |
@@ -178,7 +178,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bhava-nirodha](../../terms/minor/bhava-nirodha.json) | bhava-nirodha | quenching of becoming | reviewed | dependent-origination, liberation |
 | [bhava-paccaya](../../terms/minor/bhava-paccaya.json) | bhava-paccaya | becoming as condition | reviewed | dependent-origination, causality |
 | [bhava-samudaya](../../terms/minor/bhava-samudaya.json) | bhavasamudaya | origin of becoming | reviewed | dependent-origination, translation-sensitive |
-| [bhavapaccaya-jati](../../terms/minor/bhavapaccaya-jati.json) | bhavapaccayā jāti | with becoming as condition, birth | reviewed | dependent-origination, causality, translation-sensitive |
+| [bhavapaccaya-jati](../../terms/minor/bhavapaccaya-jati.json) | bhavapaccayā jāti | becoming is the condition for birth | reviewed | dependent-origination, causality, translation-sensitive |
 | [bhavaraga-anusaya](../../terms/minor/bhavaraga-anusaya.json) | bhavarāga-anusaya | underlying tendency toward passion for becoming | stable | core-doctrine, mental-qualities |
 | [bhavasava](../../terms/minor/bhavasava.json) | bhavāsava | outflow of becoming | stable | core-doctrine, mental-qualities |
 | [bhavayoga](../../terms/minor/bhavayoga.json) | bhavayoga | yoke of becoming | stable | core-doctrine, mental-qualities, bondage-imagery |
@@ -379,7 +379,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [jati-nirodha](../../terms/minor/jati-nirodha.json) | jati-nirodha | quenching of birth | reviewed | dependent-origination, liberation |
 | [jati-paccaya](../../terms/minor/jati-paccaya.json) | jati-paccaya | birth as condition | reviewed | dependent-origination, causality |
 | [jati-samudaya](../../terms/minor/jati-samudaya.json) | jātisamudaya | origin of birth | reviewed | dependent-origination, translation-sensitive |
-| [jatipaccaya-jaramaranam](../../terms/minor/jatipaccaya-jaramaranam.json) | jātipaccayā jarāmaraṇaṃ | with birth as condition, ageing and dying | reviewed | dependent-origination, causality, translation-sensitive |
+| [jatipaccaya-jaramaranam](../../terms/minor/jatipaccaya-jaramaranam.json) | jātipaccayā jarāmaraṇaṃ | birth is the condition for ageing and dying | reviewed | dependent-origination, causality, translation-sensitive |
 | [jhana-paccaya](../../terms/minor/jhana-paccaya.json) | jhana-paccaya | jhana condition | reviewed | causality |
 | [jhaya](../../terms/minor/jhaya.json) | jhaya | meditator | reviewed | core-practice |
 | [jiva](../../terms/minor/jiva.json) | jīva | soul | reviewed | core-doctrine, translation-sensitive |
@@ -555,7 +555,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [namarupa-nirodha](../../terms/minor/namarupa-nirodha.json) | namarupa-nirodha | quenching of name-and-form | reviewed | dependent-origination, liberation |
 | [namarupa-paccaya](../../terms/minor/namarupa-paccaya.json) | namarupa-paccaya | name-and-form as condition | reviewed | dependent-origination, causality |
 | [namarupa-samudaya](../../terms/minor/namarupa-samudaya.json) | nāmarūpasamudaya | origin of name-and-form | reviewed | dependent-origination, translation-sensitive |
-| [namarupapaccaya-salayatanam](../../terms/minor/namarupapaccaya-salayatanam.json) | nāmarūpapaccayā saḷāyatanaṃ | with name-and-form as condition, the six fields of experience | reviewed | dependent-origination, causality, translation-sensitive |
+| [namarupapaccaya-salayatanam](../../terms/minor/namarupapaccaya-salayatanam.json) | nāmarūpapaccayā saḷāyatanaṃ | name-and-form is the condition for the six fields of experience | reviewed | dependent-origination, causality, translation-sensitive |
 | [nanadassana](../../terms/minor/nanadassana.json) | ñāṇadassana | knowing and seeing | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster |
 | [nandaka](../../terms/minor/nandaka.json) | Nandaka | Nandaka | reviewed | persons |
 | [nandi-dukkhassa-mulan](../../terms/minor/nandi-dukkhassa-mulan.json) | nandī dukkhassa mūlan | delight is the root of dissatisfaction | reviewed | core-doctrine, core-practice, translation-sensitive, four-noble-truths |
@@ -693,7 +693,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [phassa-dhatu](../../terms/minor/phassa-dhatu.json) | phassa-dhātu | contact element | reviewed | core-doctrine |
 | [phassa-nirodha](../../terms/minor/phassa-nirodha.json) | phassa-nirodha | quenching of contact | reviewed | dependent-origination, liberation |
 | [phassa-paccaya](../../terms/minor/phassa-paccaya.json) | phassa-paccaya | contact as condition | reviewed | dependent-origination, causality |
-| [phassapaccaya-vedana](../../terms/minor/phassapaccaya-vedana.json) | phassapaccayā vedanā | with contact as condition, felt experience | stable | dependent-origination, causality, translation-sensitive |
+| [phassapaccaya-vedana](../../terms/minor/phassapaccaya-vedana.json) | phassapaccayā vedanā | contact is the condition for felt experience | stable | dependent-origination, causality, translation-sensitive |
 | [phassayatana](../../terms/minor/phassayatana.json) | phassāyatana | contact field | reviewed | core-doctrine |
 | [photthabba-tanha](../../terms/minor/photthabba-tanha.json) | photthabba-tanha | craving for touches | reviewed | core-doctrine, mental-qualities |
 | [photthabbatana](../../terms/minor/photthabbatana.json) | phoṭṭhabbāyatana | tangible sense field | reviewed | sense-fields |
@@ -758,7 +758,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sakkayassa-samudayo](../../terms/minor/sakkayassa-samudayo.json) | sakkāyassa samudayo | the arising of identity | stable | aggregates, formula, self-view |
 | [salayatana-nirodha](../../terms/minor/salayatana-nirodha.json) | salayatana-nirodha | quenching of the six fields of experience | reviewed | dependent-origination, liberation |
 | [salayatana-paccaya](../../terms/minor/salayatana-paccaya.json) | salayatana-paccaya | six fields of experience as condition | reviewed | dependent-origination, causality |
-| [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | with the six fields of experience as condition, contact | reviewed | dependent-origination, causality, translation-sensitive |
+| [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | the six fields of experience are the condition for contact | reviewed | dependent-origination, causality, translation-sensitive |
 | [salla](../../terms/minor/salla.json) | salla | arrow | reviewed | simile, translation-sensitive |
 | [sallekha](../../terms/minor/sallekha.json) | sallekha | self-effacement | reviewed | mental-qualities |
 | [samadahati](../../terms/minor/samadahati.json) | samādahati | unifies | reviewed | meditative-development |
@@ -798,7 +798,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sankhara-nirodha](../../terms/minor/sankhara-nirodha.json) | sankhara-nirodha | quenching of putting things together | reviewed | dependent-origination, liberation |
 | [sankhara-paccaya](../../terms/minor/sankhara-paccaya.json) | sankhara-paccaya | putting things together as condition | reviewed | dependent-origination, causality |
 | [sankharakkhandha](../../terms/minor/sankharakkhandha.json) | saṅkhārakkhandha | heap of putting-together activities | stable | aggregates, translation-sensitive, context-sensitive |
-| [sankharapaccaya-vinnana](../../terms/minor/sankharapaccaya-vinnana.json) | saṅkhārapaccayā viññāṇaṃ | with putting things together as condition, knowing | reviewed | dependent-origination, causality, translation-sensitive |
+| [sankharapaccaya-vinnana](../../terms/minor/sankharapaccaya-vinnana.json) | saṅkhārapaccayā viññāṇaṃ | putting things together is the condition for knowing | reviewed | dependent-origination, causality, translation-sensitive |
 | [sankharupekkha-nana](../../terms/minor/sankharupekkha-nana.json) | sankharupekkha-nana | knowledge of dynamic balance toward formations | reviewed | meditative-development, liberation |
 | [sanna-dhatu](../../terms/minor/sanna-dhatu.json) | saññā-dhātu | recognition element | reviewed | core-doctrine |
 | [sanna-vibhuta](../../terms/minor/sanna-vibhuta.json) | saññā vibhūtā hoti | recognition has vanished | reviewed | formula, core-practice |
@@ -868,7 +868,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [tanha-nirodha](../../terms/minor/tanha-nirodha.json) | tanha-nirodha | quenching of ignorant wanting | reviewed | dependent-origination, liberation |
 | [tanha-paccaya](../../terms/minor/tanha-paccaya.json) | tanha-paccaya | ignorant wanting as condition | reviewed | dependent-origination, causality |
 | [tanha-samudaya](../../terms/minor/tanha-samudaya.json) | taṇhāsamudaya | origin of ignorant wanting | reviewed | dependent-origination, four-noble-truths, translation-sensitive |
-| [tanhapaccaya-upadana](../../terms/minor/tanhapaccaya-upadana.json) | taṇhāpaccayā upādānaṃ | with ignorant wanting as condition, taking personally | stable | dependent-origination, causality, translation-sensitive |
+| [tanhapaccaya-upadana](../../terms/minor/tanhapaccaya-upadana.json) | taṇhāpaccayā upādānaṃ | ignorant wanting is the condition for taking personally | stable | dependent-origination, causality, translation-sensitive |
 | [tathata](../../terms/minor/tathata.json) | tathatā | suchness | reviewed | core-doctrine, translation-sensitive |
 | [tatiya-jhana](../../terms/minor/tatiya-jhana.json) | tatiya-jhāna | third mental theme | reviewed | meditative-development, jhana-factors |
 | [tatratatrabhinandini](../../terms/minor/tatratatrabhinandini.json) | tatratatrābhinandinī | delighting here and there | reviewed | four-noble-truths, formula, translation-sensitive |
@@ -902,7 +902,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [upadana-paccaya](../../terms/minor/upadana-paccaya.json) | upadana-paccaya | taking personally as condition | reviewed | dependent-origination, causality |
 | [upadana-samudaya](../../terms/minor/upadana-samudaya.json) | upādānasamudaya | origin of taking personally | reviewed | dependent-origination, translation-sensitive |
 | [upadanakkhandha](../../terms/minor/upadanakkhandha.json) | upādānakkhandha | clung-to heap | stable | aggregates, translation-sensitive |
-| [upadanapaccaya-bhavo](../../terms/minor/upadanapaccaya-bhavo.json) | upādānapaccayā bhavo | with taking personally as condition, becoming | reviewed | dependent-origination, causality, translation-sensitive |
+| [upadanapaccaya-bhavo](../../terms/minor/upadanapaccaya-bhavo.json) | upādānapaccayā bhavo | taking personally is the condition for becoming | reviewed | dependent-origination, causality, translation-sensitive |
 | [upadhi-viveka](../../terms/minor/upadhi-viveka.json) | upadhi-viveka | seclusion from acquisitions | reviewed | meditative-development |
 | [upajjhaya](../../terms/minor/upajjhaya.json) | upajjhaya | preceptor | reviewed | persons |
 | [upakkilesehi-upakkilittha](../../terms/minor/upakkilesehi-upakkilittha.json) | upakkilesehi-upakkilittha | defiled by impurities | reviewed | core-practice |
@@ -957,7 +957,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vedana-samudaya](../../terms/minor/vedana-samudaya.json) | vedanāsamudaya | origin of felt experience | reviewed | dependent-origination, translation-sensitive |
 | [vedanakkhandha](../../terms/minor/vedanakkhandha.json) | vedanākkhandha | felt-experience heap | stable | aggregates, translation-sensitive |
 | [vedananupassana](../../terms/minor/vedananupassana.json) | vedanānupassanā | contemplation of felt experience | reviewed | core-practice |
-| [vedanapaccaya-tanha](../../terms/minor/vedanapaccaya-tanha.json) | vedanāpaccayā taṇhā | with felt experience as condition, ignorant wanting | stable | dependent-origination, causality, translation-sensitive |
+| [vedanapaccaya-tanha](../../terms/minor/vedanapaccaya-tanha.json) | vedanāpaccayā taṇhā | felt experience is the condition for ignorant wanting | stable | dependent-origination, causality, translation-sensitive |
 | [vedanaya-samudayanca-atthangamanca-assadanca-adinavanca-nissarananca-yathabhutam-pajanati](../../terms/minor/vedanaya-samudayanca-atthangamanca-assadanca-adinavanca-nissarananca-yathabhutam-pajanati.json) | vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti | they discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | reviewed | core-practice, translation-sensitive, sense-fields, knowledge-cluster |
 | [vera](../../terms/minor/vera.json) | vera | enmity | reviewed | mental-qualities |
 | [vessa](../../terms/minor/vessa.json) | vessa | merchant-householder | reviewed | persons |
@@ -982,7 +982,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vinnana-paccaya](../../terms/minor/vinnana-paccaya.json) | vinnana-paccaya | knowing as condition | reviewed | dependent-origination, causality |
 | [vinnanakkhandha](../../terms/minor/vinnanakkhandha.json) | viññāṇakkhandha | knowing heap | stable | aggregates, translation-sensitive |
 | [vinnananancayatana](../../terms/minor/vinnananancayatana.json) | viññāṇañcāyatana | sphere of boundless knowing | reviewed | meditative-development |
-| [vinnanapaccaya-namarupa](../../terms/minor/vinnanapaccaya-namarupa.json) | viññāṇapaccayā nāmarūpaṃ | with knowing as condition, name-and-form | reviewed | dependent-origination, causality, translation-sensitive |
+| [vinnanapaccaya-namarupa](../../terms/minor/vinnanapaccaya-namarupa.json) | viññāṇapaccayā nāmarūpaṃ | knowing is the condition for name-and-form | reviewed | dependent-origination, causality, translation-sensitive |
 | [vinnu](../../terms/minor/vinnu.json) | viññū | those with discernment | reviewed | ethics, epistemology |
 | [vinodana](../../terms/minor/vinodana.json) | vinodanā | dispelling | reviewed | core-practice, formula, translation-sensitive |
 | [vipacitannu](../../terms/minor/vipacitannu.json) | vipacitaññū | someone who understands after explanation | reviewed | persons |

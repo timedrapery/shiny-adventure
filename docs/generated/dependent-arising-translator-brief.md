@@ -3,7 +3,7 @@
 ## Cluster Defaults
 
 - Keep `paṭiccasamuppāda` as `dependent arising`.
-- Keep `paccaya` as `condition` and preserve the standard frame `with X as condition, Y`.
+- Keep `paccaya` as `condition` and preserve the standard frame `X is the condition for Y`.
 - Keep `nirodha` as `quenching` by default in the conditionality family.
 - Keep `jāti` as `birth` by default in the chain; use `rebirth` only when the local frame clearly requires it.
 

@@ -5,7 +5,7 @@ All 81 translations, grouped by collection. If you would rather be guided, use [
 ## Dīgha Nikāya (DN) — the long discourses
 
 - [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,955 words · Set 3. A king asks what a renunciant actually gets out of the life.
-- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,439 words · Set 4. The deepest and longest exposition of dependent arising in the set.
+- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,449 words · Set 4. The deepest and longest exposition of dependent arising in the set.
 - [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,270 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
@@ -16,12 +16,12 @@ All 81 translations, grouped by collection. If you would rather be guided, use [
 - [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,493 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
 - [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,830 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,845 words · Set 5. Who counts as a genuine practitioner?
-- [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,468 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
+- [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,470 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,774 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,189 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,426 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,330 words · Set 3. A debater says some people train the body and others the mind.
-- [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 31 min · 5,430 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
+- [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 31 min · 5,438 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 19 min · 3,343 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.
 - [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,903 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
 - [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,446 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
@@ -38,18 +38,18 @@ All 81 translations, grouped by collection. If you would rather be guided, use [
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,057 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
 - [**The Six Fields of Experience**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six fields of experience.
 - [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,494 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
-- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,105 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
+- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,111 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 
 - [**How Do You Cross the Flood?**](sn1-1-oghatara-sutta.md) — SN 1.1 · Oghataraṇa Sutta · about 1 min · 170 words · Set 2. A deity asks how the Buddha crossed a flood.
-- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 6 min · 907 words · Set 4. The standard formula of dependent arising, defined term by term.
-- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 676 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
+- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 883 words · Set 4. The standard formula of dependent arising, defined term by term.
+- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 642 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
 - [**Between 'It Exists' and 'It Doesn't'**](sn12-15-kaccanagotta-sutta.md) — SN 12.15 · Kaccānagotta Sutta · about 3 min · 432 words · Set 4. One page, defining right view as the middle between "it exists" and "it doesn't."
-- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 572 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
+- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 585 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,294 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
-- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 345 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
-- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 5 min · 741 words · Set 4. An argument that runs the opposite way from what you expect.
+- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 340 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
+- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 707 words · Set 4. An argument that runs the opposite way from what you expect.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 559 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
 - [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 3 min · 363 words · Set 4. What the five heaps actually are, stated directly.

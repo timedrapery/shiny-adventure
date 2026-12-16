@@ -23,8 +23,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - `Paṭiccasamuppāda-vibhaṅga` is rendered `Analysis of Dependent Arising`.
 - `paṭiccasamuppāda` remains `dependent arising`.
-- `paccaya` remains `condition`, and the forward-link sequence keeps the
-  stable frame `with X as condition, Y`.
+- `paccaya` remains `condition`. Each forward link is a full sentence, `X is
+  the condition for Y.`, and each reverse link is `When X quenches, Y
+  quenches.` (ruling of 2026-12-16).
 - `saṅkhārā` in the chain remains `putting things together`, not `choices` or
   `volitional formations`.
 - `viññāṇa` remains `knowing`.

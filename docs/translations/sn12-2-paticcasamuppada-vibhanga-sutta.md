@@ -44,18 +44,18 @@ The Buddha said this:
 
 "And what is dependent arising, bhikkhus?
 
-With ignorance as condition, putting things together;
-with putting things together as condition, knowing;
-with knowing as condition, name-and-form;
-with name-and-form as condition, the six fields of experience;
-with the six fields of experience as condition, contact;
-with contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+Ignorance is the condition for putting things together.
+Putting things together is the condition for knowing.
+Knowing is the condition for name-and-form.
+Name-and-form is the condition for the six fields of experience.
+The six fields of experience are the condition for contact.
+Contact is the condition for felt experience.
+Felt experience is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise."
 
@@ -220,35 +220,34 @@ This is called ignorance."
 
 ### The Forward And Reverse Summary
 
-"Bhikkhus, so with ignorance as condition, putting things together;
-with putting things together as condition, knowing;
-with knowing as condition, name-and-form;
-with name-and-form as condition, the six fields of experience;
-with the six fields of experience as condition, contact;
-with contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+"Bhikkhus, so ignorance is the condition for putting things together.
+Putting things together is the condition for knowing.
+Knowing is the condition for name-and-form.
+Name-and-form is the condition for the six fields of experience.
+The six fields of experience are the condition for contact.
+Contact is the condition for felt experience.
+Felt experience is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
-But with the complete fading and quenching of ignorance, the quenching of
-putting things together;
-with the quenching of putting things together, the quenching of knowing;
-with the quenching of knowing, the quenching of name-and-form;
-with the quenching of name-and-form, the quenching of the six fields of
-experience;
-with the quenching of the six fields of experience, the quenching of contact;
-with the quenching of contact, the quenching of felt experience;
-with the quenching of felt experience, the quenching of ignorant wanting;
-with the quenching of ignorant wanting, the quenching of taking personally;
-with the quenching of taking personally, the quenching of becoming;
-with the quenching of becoming, the quenching of birth;
-with the quenching of birth, the quenching of ageing and dying, sorrow,
-lamentation, dissatisfaction, distress, and despair.
+But when ignorance completely fades and quenches, putting things together
+quenches.
+When putting things together quenches, knowing quenches.
+When knowing quenches, name-and-form quenches.
+When name-and-form quenches, the six fields of experience quench.
+When the six fields of experience quench, contact quenches.
+When contact quenches, felt experience quenches.
+When felt experience quenches, ignorant wanting quenches.
+When ignorant wanting quenches, taking personally quenches.
+When taking personally quenches, becoming quenches.
+When becoming quenches, birth quenches.
+When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 

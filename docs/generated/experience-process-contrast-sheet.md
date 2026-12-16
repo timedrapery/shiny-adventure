@@ -16,4 +16,4 @@
 
 ## Formula Guardrail
 
-- `phassapaccayā vedanā` -> `with contact as condition, felt experience`
+- `phassapaccayā vedanā` -> `contact is the condition for felt experience`

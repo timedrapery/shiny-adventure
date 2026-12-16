@@ -124,22 +124,22 @@ This is the fourth set of six.
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for felt experience.
 
 Dependent on ear and sounds, ear-knowing arises. The meeting of the three is
-contact. With contact as condition, felt experience.
+contact. Contact is the condition for felt experience.
 
-Dependent on nose and smells, nose-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on nose and smells, nose-knowing arises. The meeting of the three is
+contact. Contact is the condition for felt experience.
 
 Dependent on tongue and tastes, tongue-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for felt experience.
 
-Dependent on body and tangibles, body-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+Dependent on body and tangibles, body-knowing arises. The meeting of the three
+is contact. Contact is the condition for felt experience.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience.
 
 "'The six classes of felt experience are to be known': that was said because
 of this.
@@ -151,15 +151,15 @@ This is the fifth set of six.
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience. With felt
-experience as condition, ignorant wanting.
+three is contact. Contact is the condition for felt experience. Felt
+experience is the condition for ignorant wanting.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience. With felt experience
-as condition, ignorant wanting.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience. Felt
+experience is the condition for ignorant wanting.
 
 "'The six classes of ignorant wanting are to be known': that was said because
 of this.
@@ -403,8 +403,8 @@ is not my self.'"
 ### Pleasant, Painful, and Mixed Feeling: The Untrained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for felt experience, as pleasant,
+painful, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
@@ -428,9 +428,9 @@ dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience, as
+pleasant, painful, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
@@ -454,8 +454,8 @@ dissatisfaction in this very life."
 ### Pleasant, Painful, and Mixed Feeling: The Trained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for felt experience, as pleasant,
+painful, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 
@@ -479,9 +479,9 @@ possibility that they will make an end of dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience, as
+pleasant, painful, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 

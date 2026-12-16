@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,439 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,449 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -57,78 +57,77 @@ state, and saṃsāra.
 "If, when asked, 'Is there ageing and dying because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'With what as condition is there ageing and dying?' they should
-answer, 'With birth as condition, ageing and dying.'
+If they ask, 'What is the condition for ageing and dying?' they should answer,
+'Birth is the condition for ageing and dying.'
 
 If, when asked, 'Is there birth because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'With what as condition is there birth?' they should answer, 'With
-becoming as condition, birth.'
+If they ask, 'What is the condition for birth?' they should answer, 'Becoming
+is the condition for birth.'
 
 If, when asked, 'Is there becoming because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'With what as condition is there becoming?' they should answer,
-'With taking personally as condition, becoming.'
+If they ask, 'What is the condition for becoming?' they should answer, 'Taking
+personally is the condition for becoming.'
 
 If, when asked, 'Is there taking personally because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'With what as condition is there taking personally?' they should
-answer, 'With ignorant wanting as condition, taking personally.'
+If they ask, 'What is the condition for taking personally?' they should
+answer, 'Ignorant wanting is the condition for taking personally.'
 
 If, when asked, 'Is there ignorant wanting because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'With what as condition is there ignorant wanting?' they should
-answer, 'With felt experience as condition, ignorant wanting.'
+If they ask, 'What is the condition for ignorant wanting?' they should answer,
+'Felt experience is the condition for ignorant wanting.'
 
 If, when asked, 'Is there felt experience because of this conditionality?' they
 should answer, 'There is.'
 
-If they ask, 'With what as condition is there felt experience?' they should
-answer, 'With contact as condition, felt experience.'
+If they ask, 'What is the condition for felt experience?' they should answer,
+'Contact is the condition for felt experience.'
 
 If, when asked, 'Is there contact because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'With what as condition is there contact?' they should answer,
-'With name-and-form as condition, contact.'
+If they ask, 'What is the condition for contact?' they should answer, 'Name-
+and-form is the condition for contact.'
 
 If, when asked, 'Is there name-and-form because of this conditionality?' they
 should answer, 'There is.'
 
-If they ask, 'With what as condition is there name-and-form?' they should
-answer, 'With knowing as condition, name-and-form.'
+If they ask, 'What is the condition for name-and-form?' they should answer,
+'Knowing is the condition for name-and-form.'
 
 If, when asked, 'Is there knowing because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'With what as condition is there knowing?' they should answer,
-'With name-and-form as condition, knowing.'
+If they ask, 'What is the condition for knowing?' they should answer, 'Name-
+and-form is the condition for knowing.'
 
 So, Ānanda:
 
-with name-and-form as condition, knowing;
-with knowing as condition, name-and-form;
-with name-and-form as condition, contact;
-with contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+Name-and-form is the condition for knowing.
+Knowing is the condition for name-and-form.
+Name-and-form is the condition for contact.
+Contact is the condition for felt experience.
+Felt experience is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 ### Birth as Condition for Ageing and Dying
 
-"It was said, 'With birth as condition, ageing and dying.'
+"It was said, 'Birth is the condition for ageing and dying.'
 
-This is the way to understand how with birth as condition there is ageing and
-dying.
+This is the way to understand how birth is the condition for ageing and dying.
 
 If there were no birth at all, in any way, of anyone anywhere, in any class of
 beings - gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
@@ -144,9 +143,9 @@ this is the condition for ageing and dying, namely birth.
 
 ### Becoming as Condition for Birth
 
-"It was said, 'With becoming as condition, birth.'
+"It was said, 'Becoming is the condition for birth.'
 
-This is the way to understand how with becoming as condition there is birth.
+This is the way to understand how becoming is the condition for birth.
 
 If there were no becoming at all, in any way, of anyone anywhere - sensual
 becoming, form becoming, or formless becoming - then with becoming wholly
@@ -159,9 +158,9 @@ this is the condition for birth, namely becoming.
 
 ### Taking Personally as Condition for Becoming
 
-"It was said, 'With taking personally as condition, becoming.'
+"It was said, 'Taking personally is the condition for becoming.'
 
-This is the way to understand how with taking personally as condition there is
+This is the way to understand how taking personally is the condition for
 becoming.
 
 If there were no taking personally at all, in any way, of anyone anywhere -
@@ -177,10 +176,10 @@ this is the condition for becoming, namely taking personally.
 
 ### Ignorant Wanting as Condition for Taking Personally
 
-"It was said, 'With ignorant wanting as condition, taking personally.'
+"It was said, 'Ignorant wanting is the condition for taking personally.'
 
-This is the way to understand how with ignorant wanting as condition there is
-taking personally.
+This is the way to understand how ignorant wanting is the condition for taking
+personally.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for forms, sounds, smells, tastes, tangibles, or dhammas -
@@ -194,9 +193,9 @@ this is the condition for taking personally, namely ignorant wanting.
 
 ### Felt Experience as Condition for Ignorant Wanting
 
-"It was said, 'With felt experience as condition, ignorant wanting.'
+"It was said, 'Felt experience is the condition for ignorant wanting.'
 
-This is the way to understand how with felt experience as condition there is
+This is the way to understand how felt experience is the condition for
 ignorant wanting.
 
 If there were no felt experience at all, in any way, of anyone anywhere -
@@ -334,9 +333,9 @@ So, Ānanda, these two dhammas meet at the two aspects of felt experience.
 
 ### Contact as Condition for Felt Experience
 
-"It was said, 'With contact as condition, felt experience.'
+"It was said, 'Contact is the condition for felt experience.'
 
-This is the way to understand how with contact as condition there is felt
+This is the way to understand how contact is the condition for felt
 experience.
 
 If there were no contact at all, in any way, of anyone anywhere - eye-contact,
@@ -351,10 +350,9 @@ this is the condition for felt experience, namely contact.
 
 ### Name-and-Form as Condition for Contact
 
-"It was said, 'With name-and-form as condition, contact.'
+"It was said, 'Name-and-form is the condition for contact.'
 
-This is the way to understand how with name-and-form as condition there is
-contact.
+This is the way to understand how name-and-form is the condition for contact.
 
 If the features, marks, signs, and indications by which the name-body is
 designated were absent, would designation-contact be found in the form-body?"
@@ -382,10 +380,9 @@ this is the condition for contact, namely name-and-form.
 
 ### Knowing as Condition for Name-and-Form
 
-"It was said, 'With knowing as condition, name-and-form.'
+"It was said, 'Knowing is the condition for name-and-form.'
 
-This is the way to understand how with knowing as condition there is
-name-and-form.
+This is the way to understand how knowing is the condition for name-and-form.
 
 If knowing did not descend into the mother's womb, would name-and-form gather
 there in the mother's womb?"
@@ -407,10 +404,9 @@ this is the condition for name-and-form, namely knowing.
 
 ### Name-and-Form as Condition for Knowing
 
-"It was said, 'With name-and-form as condition, knowing.'
+"It was said, 'Name-and-form is the condition for knowing.'
 
-This is the way to understand how with name-and-form as condition there is
-knowing.
+This is the way to understand how name-and-form is the condition for knowing.
 
 If knowing did not gain a footing in name-and-form, would the arising of future
 birth, ageing and dying, and dissatisfaction be found?"
@@ -905,7 +901,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `0770845c`
+- **Text last revised:** 2026-12-16 · body version `35587dfc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

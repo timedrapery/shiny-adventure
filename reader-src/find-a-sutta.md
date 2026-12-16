@@ -406,7 +406,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="not-self at the six sense doors mn 148 chachakka sutta a systematic, almost mechanical working-through of not-self across every sense door. dense, but by this point the pattern should be familiar. not-self · mind and senses">
 <h2><a href="../suttas/mn148-chachakka-sutta/">Not-Self at the Six Sense Doors</a></h2>
 <p class="sutta-card__reference">MN 148 · <span lang="pi">Chachakka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,105 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,111 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.</p>
 </article>
@@ -427,14 +427,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="how the world arises—and ends sn 12.44 loka sutta how the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. and how that process ends, without the senses having to disappear. dependent arising · mind and senses">
 <h2><a href="../suttas/sn12-44-loka-sutta/">How the World Arises—and Ends</a></h2>
 <p class="sutta-card__reference">SN 12.44 · <span lang="pi">Loka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 345 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 340 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="body and mind keep changing sn 12.61 assutavā sutta an argument that runs the opposite way from what you expect. if you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not. dependent arising">
 <h2><a href="../suttas/sn12-61-assutava-sutta/">Body and Mind Keep Changing</a></h2>
 <p class="sutta-card__reference">SN 12.61 · <span lang="pi">Assutavā Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 5 min · 741 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 707 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>An argument that runs the opposite way from what you expect. If you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not.</p>
 </article>
@@ -448,35 +448,35 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="what keeps a life going sn 12.11 āhāra sutta four things that keep a life going, traced back to wanting and then all the way back along the chain. it shares its name with sn 46.51, a different text. dependent arising">
 <h2><a href="../suttas/sn12-11-ahara-sutta/">What Keeps a Life Going</a></h2>
 <p class="sutta-card__reference">SN 12.11 · <span lang="pi">Āhāra Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 676 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 642 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Four things that keep a life going, traced back to wanting and then all the way back along the chain. It shares its name with SN 46.51, a different text.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="dependent arising, term by term sn 12.2 paṭiccasamuppāda-vibhaṅga sutta the standard formula of dependent arising, defined term by term. dependent arising">
 <h2><a href="../suttas/sn12-2-paticcasamuppada-vibhanga-sutta/">Dependent Arising, Term by Term</a></h2>
 <p class="sutta-card__reference">SN 12.2 · <span lang="pi">Paṭiccasamuppāda-vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 907 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 883 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The standard formula of dependent arising, defined term by term.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="discovered, not invented sn 12.20 paccaya sutta dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. and why someone who sees this stops questioning their own past and future. dependent arising">
 <h2><a href="../suttas/sn12-20-paccaya-sutta/">Discovered, Not Invented</a></h2>
 <p class="sutta-card__reference">SN 12.20 · <span lang="pi">Paccaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 572 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 585 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. And why someone who sees this stops questioning their own past and future.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 31 min · 5,430 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 31 min · 5,438 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="dependent arising in depth dn 15 mahānidāna sutta the deepest and longest exposition of dependent arising in the set. the capstone of this stage, not an entry point to it. dependent arising">
 <h2><a href="../suttas/dn15-mahanidana-sutta/">Dependent Arising in Depth</a></h2>
 <p class="sutta-card__reference">DN 15 · <span lang="pi">Mahānidāna Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,439 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,449 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The deepest and longest exposition of dependent arising in the set. The capstone of this stage, not an entry point to it.</p>
 </article>
@@ -574,7 +574,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="how thought snowballs mn 18 madhupiṇḍika sutta the honey-ball sutta, on how recognition snowballs into proliferating thought. famously dense even by this collection&#x27;s standards. mind and senses">
 <h2><a href="../suttas/mn18-madhupindika-sutta/">How Thought Snowballs</a></h2>
 <p class="sutta-card__reference">MN 18 · <span lang="pi">Madhupiṇḍika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,468 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,470 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection&#x27;s standards.</p>
 </article>

@@ -7,7 +7,7 @@
 
 *MN 18, the Madhupiṇḍika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,468 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,470 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -146,21 +146,21 @@ over a person ... here these bad unwholesome dhammas cease without remainder.'
 I understand the detailed meaning of that brief summary like this:
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience. What they feel,
-they recognize. What they recognize, they think about. What they think about,
-they proliferate about. From what they proliferate about as the source, the
-recognitions and notions of proliferation sweep over a person when it comes to
-visible forms knowable by the eye in the past, future, and present.
+three is contact. Contact is the condition for felt experience. What they
+feel, they recognize. What they recognize, they think about. What they think
+about, they proliferate about. From what they proliferate about as the source,
+the recognitions and notions of proliferation sweep over a person when it
+comes to visible forms knowable by the eye in the past, future, and present.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of
-the three is contact. With contact as condition, felt experience. What they
-feel, they recognize. What they recognize, they think about. What they think
-about, they proliferate about. From what they proliferate about as the source,
-the recognitions and notions of proliferation sweep over a person when it comes
-to dhammas knowable by the mind in the past, future, and present."
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for felt experience. What
+they feel, they recognize. What they recognize, they think about. What they
+think about, they proliferate about. From what they proliferate about as the
+source, the recognitions and notions of proliferation sweep over a person when
+it comes to dhammas knowable by the mind in the past, future, and present."
 
 ### When the Process Can Be Designated
 
@@ -325,7 +325,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `2fab0c6c`
+- **Text last revised:** 2026-12-16 · body version `49fa5205`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

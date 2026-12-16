@@ -278,6 +278,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## Q
 
 <dl class="glossary-list">
+<dt><dfn>quenches</dfn></dt>
+<dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn> <span class="glossary-pali" lang="pi">(nirodha)</span></dt>
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 </dl>

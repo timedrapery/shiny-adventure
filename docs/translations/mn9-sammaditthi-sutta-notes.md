@@ -64,7 +64,7 @@ source-audit calls, and edition notes that govern it.
   them.
 - The dependent-arising analyses use `origin` and `quenching` because MN 9 is
   asking for each item as a fourfold analysis, not reciting the forward chain
-  as a `with X as condition, Y` formula.
+  as an `X is the condition for Y` formula.
 - The final two analyses make the reciprocal pressure between ignorance and
   outflows explicit without collapsing either term into generic defilement.
 

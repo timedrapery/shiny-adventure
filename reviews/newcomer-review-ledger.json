@@ -308,17 +308,21 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
-        "body_sha256": "d96035f8601aebff22abc0d3471d2bd7c38014e0fafccf46fe07741136d206c7",
-        "reviewers": [
-          {
-            "label": "A1",
-            "reviewed_on": "2026-11-10",
-            "read_complete": true,
-            "observations": [],
-            "note": "Full text read aloud; nothing caught in delivery."
-          }
-        ]
+        "status": "pending",
+        "reviewers": [],
+        "superseded_review": {
+          "body_sha256": "d96035f8601aebff22abc0d3471d2bd7c38014e0fafccf46fe07741136d206c7",
+          "reviewers": [
+            {
+              "label": "A1",
+              "reviewed_on": "2026-11-10",
+              "read_complete": true,
+              "observations": [],
+              "note": "Full text read aloud; nothing caught in delivery."
+            }
+          ],
+          "note": "Read against an earlier body. The 2026-12-16 dependent-arising ruling rewrote the chain as full sentences, so the read no longer matches the published text. A fresh full read is needed."
+        }
       },
       "newcomer_reviews": []
     }

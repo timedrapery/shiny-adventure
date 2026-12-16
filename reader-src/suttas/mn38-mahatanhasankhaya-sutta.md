@@ -7,7 +7,7 @@
 
 *MN 38, the Mahātaṇhāsaṅkhaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,430 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,438 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -579,10 +579,10 @@ unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever felt experience he
 experiences — pleasant, painful, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of felt
-experience — that is taking personally. With taking personally as condition,
-becoming; with becoming as condition, birth; with birth as condition, ageing
-and death, sorrow, lamentation, pain, distress, and despair arise. This is how
-this entire mass of dissatisfaction originates.
+experience — that is taking personally. Taking personally is the condition for
+becoming. Becoming is the condition for birth. Birth is the condition for
+ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+This is how this entire mass of dissatisfaction originates.
 
 When he hears a sound with his ears... when he smells a smell with his nose...
 when he tastes a taste with his tongue... when he feels a touch with his
@@ -595,10 +595,10 @@ arisen bad, unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever felt experience he
 experiences — pleasant, painful, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of felt
-experience — that is taking personally. With taking personally as condition,
-becoming; with becoming as condition, birth; with birth as condition, ageing
-and death, sorrow, lamentation, pain, distress, and despair arise. This is how
-this entire mass of dissatisfaction originates.
+experience — that is taking personally. Taking personally is the condition for
+becoming. Becoming is the condition for birth. Birth is the condition for
+ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+This is how this entire mass of dissatisfaction originates.
 
 ### The Arising of the Tathāgata
 
@@ -889,7 +889,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `4815d418`
+- **Text last revised:** 2026-12-16 · body version `1e8369e3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

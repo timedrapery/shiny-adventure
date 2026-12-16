@@ -46,11 +46,12 @@ This document records the source and editorial decisions for
   `vedanā` is `felt experience`, `taṇhā` is `ignorant wanting`, `upādāna` is
   `taking personally`, `bhava` is `becoming`, and `jāti` is `birth`.
 - **Fading and quenching remain separate.** `tassāyeva taṇhāya
-  asesavirāganirodhā` is `with the complete fading and quenching of that very
-  ignorant wanting`. This keeps `virāga` and `nirodha` audible as two linked
+  asesavirāganirodhā` is `When that very ignorant wanting completely fades and
+  quenches`. This keeps `virāga` and `nirodha` audible as two linked
   movements rather than flattening both into generic cessation language.
-- **The final chain uses `quenching` consistently.** This makes the relation
-  between the quenching of ignorant wanting, the downstream links, and the
+- **The final chain uses `quenches` consistently.** Each link is a full
+  sentence, `When X quenches, Y quenches.` (ruling of 2026-12-16). This makes
+  the relation between ignorant wanting, the downstream links, and the
   whole heap of dissatisfaction visible without rotating between `ending`,
   `cessation`, and `quenching` inside one formula. `Ends` is reserved for the
   discourse's framing word `atthaṅgama`.
@@ -96,8 +97,9 @@ or removed.
   `reviews/newcomer-review-ledger.json`.
 - Automated governance review: complete; the full repository suite passed on
   2026-08-25.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-10); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The earlier read was for an
+  earlier body; the 2026-12-16 dependent-arising ruling reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

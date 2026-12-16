@@ -131,7 +131,7 @@
   {"group": "craving_appropriation", "rule": "upadana is not left as vague attachment",
    "terms": {
      "major/upadana": {"discouraged_translations includes": ["attachment"]},
-     "minor/tanhapaccaya-upadana": {"preferred_translation": "with ignorant wanting as condition, taking personally", "translation_policy.when_not_to_apply includes": ["generic attachment language"]}
+     "minor/tanhapaccaya-upadana": {"preferred_translation": "ignorant wanting is the condition for taking personally", "translation_policy.when_not_to_apply includes": ["generic attachment language"]}
    }},
   {"group": "craving_appropriation", "rule": "raga and nandi do not collapse into generic pleasure or desire",
    "terms": {
@@ -241,7 +241,7 @@
    }},
   {"group": "experience_process", "rule": "formula record preserves phassa vedana distinction",
    "terms": {
-     "minor/phassapaccaya-vedana": {"preferred_translation": "with contact as condition, felt experience", "translation_policy.when_not_to_apply includes": ["emotion"]}
+     "minor/phassapaccaya-vedana": {"preferred_translation": "contact is the condition for felt experience", "translation_policy.when_not_to_apply includes": ["emotion"]}
    }},
   {"group": "four_noble_truths_practice", "rule": "ariyasacca notes allow correct noble practice cycle",
    "terms": {

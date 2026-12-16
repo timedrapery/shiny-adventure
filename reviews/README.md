@@ -9,9 +9,9 @@ This workboard turns the
 handoff-ready queue. The JSON ledger remains authoritative; this page is the
 human-readable operating view.
 
-Current state: **0 of 60 newcomer sessions recorded** and **11 of 12 read-aloud
-reviews complete**. AN 3.65's read-aloud gate reopened when the 2026-12-16
-`renunciant` ruling changed its wording; it needs a fresh full read. Source-fidelity review is signed off and bound to the
+Current state: **0 of 60 newcomer sessions recorded** and **10 of 12 read-aloud
+reviews complete**. The read-aloud gates for AN 3.65 and SN 12.44 reopened when
+the 2026-12-16 rulings changed their wording; each needs a fresh full read. Source-fidelity review is signed off and bound to the
 published body for two of the twelve cohort texts (SN 36.6 and SN 22.59). The
 other ten gates are open again: most were edited on the same day they were
 signed off, so that sign-off could not be tied to the text now published, and
@@ -56,7 +56,7 @@ needs one reviewer and a voice, and all three pilot texts together are about
 twenty minutes of reading. Generate a kit with
 `python scripts/read_aloud_kit.py --surface sn36_6` and follow
 [Read-aloud review](../docs/newcomer-review-protocol.md#read-aloud-review).
-Eleven of the twelve read-aloud reviews are complete. If a text's wording changes,
+Ten of the twelve read-aloud reviews are complete. If a text's wording changes,
 its read-aloud gate reopens and needs a fresh full read.
 Evaluate this pilot before recruiting for the remaining nine texts; all three
 pilot texts already carry the reader feedback controls on the public site.
@@ -73,7 +73,7 @@ pilot texts already carry the reader feedback controls on the public site.
 | SN 56.11 | [The First Teaching](https://timedrapery.github.io/shiny-adventure/suttas/sn56-11-dhammacakkappavattana-sutta/) | complete | 0/5 | 0/4 |
 | SN 22.59 | [What Is Fit to Call Self?](https://timedrapery.github.io/shiny-adventure/suttas/sn22-59-anattalakkhana-sutta/) | complete | 0/5 | 0/4 |
 | MN 19 | [Two Kinds of Thinking](https://timedrapery.github.io/shiny-adventure/suttas/mn19-dvedhavitakka-sutta/) | complete | 0/5 | 0/4 |
-| SN 12.44 | [How the World Arises—and Ends](https://timedrapery.github.io/shiny-adventure/suttas/sn12-44-loka-sutta/) | complete | 0/5 | 0/4 |
+| SN 12.44 | [How the World Arises—and Ends](https://timedrapery.github.io/shiny-adventure/suttas/sn12-44-loka-sutta/) | pending | 0/5 | 0/4 |
 
 ## Recording a completed session
 

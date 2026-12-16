@@ -45,7 +45,7 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
         "sanna": "recognition",
         "cetana": "intention",
         "vinnana": "knowing",
-        "phassapaccaya-vedana": "with contact as condition, felt experience",
+        "phassapaccaya-vedana": "contact is the condition for felt experience",
         "vedanakkhandha": "felt-experience heap",
         "sannakkhandha": "recognition heap",
         "vinnanakkhandha": "knowing heap",

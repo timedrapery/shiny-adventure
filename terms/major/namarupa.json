@@ -56,13 +56,13 @@
   "example_phrases": [
     {
       "pali": "viññāṇapaccayā nāmarūpaṁ",
-      "translation": "with knowing as condition, name-and-form",
+      "translation": "knowing is the condition for name-and-form",
       "notes": "Central dependent-arising link.",
       "source": "SN 12.2"
     },
     {
       "pali": "nāmarūpapaccayā saḷāyatanaṁ",
-      "translation": "with name-and-form as condition, the six fields of experience",
+      "translation": "name-and-form is the condition for the six fields of experience",
       "notes": "Shows the downstream role of the term in the chain.",
       "source": "SN 12.2"
     }
