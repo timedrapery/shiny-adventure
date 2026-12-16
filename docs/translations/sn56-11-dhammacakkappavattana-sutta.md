@@ -181,13 +181,14 @@ knowledge arose in me, and light arose in me regarding things not heard before.
 "As long as this three-round, twelve-aspect knowledge and seeing regarding
 these four noble truths as they really are was not fully purified, I did not
 claim unsurpassed full awakening in the world with its devas, Māras, and
-Brahmās, in this generation with its samaṇas and brahmins, its rulers and its
+Brahmās, in this generation with its renunciants and brahmins, its rulers and
+its
 people.
 
 But when this three-round, twelve-aspect knowledge and seeing regarding these
 four noble truths as they really are was fully purified, then I did claim
 unsurpassed full awakening in the world with its devas, Māras, and Brahmās, in
-this generation with its samaṇas and brahmins, its rulers and its people.
+this generation with its renunciants and brahmins, its rulers and its people.
 
 Knowledge and seeing arose in me:
 
@@ -211,7 +212,8 @@ When the Buddha had set the wheel of Dhamma rolling, the earth devas cried
 out:
 
 "Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any samaṇa or
+the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
+or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
 On hearing the cry of the earth devas, the devas of the Four Great Kings took
@@ -220,7 +222,8 @@ devas, the devas delighting in creation, the devas wielding power over others'
 creations, and the Brahmā-company devas took up the same cry:
 
 "Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any samaṇa or
+the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
+or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
 At that moment the cry rose all the way to the Brahmā worlds. This ten-thousand

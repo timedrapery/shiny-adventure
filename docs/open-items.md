@@ -36,6 +36,13 @@ change in `CHANGELOG.md`.
   `painful feeling`), and `mixed feeling`: "I like it", "I don't like it",
   and "I don't know if I like it or not". `asāta` stays `unpleasant`;
   `painful` is kept for bodily pain.
+- **Plain English in the translations** (2026-12-16). The support-text rules
+  apply to the translations with care: never shorten repetition, never change
+  verse, never change house terms, and split or reorder a sentence only when
+  the meaning stays the same. A 2026-12-16 audit found 1,384 sentences over
+  25 words; almost all are stock formulas, lists, or the repeated units of a
+  sutta, and stay whole. The one-off prose sentences that split cleanly were
+  split.
 
 ## Decisions needed
 
@@ -45,18 +52,21 @@ change in `CHANGELOG.md`.
    under the same name and pushing the current history is the only way to
    clear them; GitHub Pages then has to be switched back on, and stars,
    watchers, and issues are lost.
-2. **The support-text standard and the translations.** The standard in
-   [`support-text-standard.md`](support-text-standard.md) is being applied
-   across the repository, but the translation bodies were left out for now
-   (2026-11-12). Revisit whether any of its rules should apply to them, and
-   how, without flattening repetition, verse, or the house terms.
+2. **The fourth mental theme is worded differently across texts.** MN 26 and
+   MN 38 say `neither satisfaction nor distress, with purity of equanimity
+   and remembering`; MN 39 says `neither painful nor pleasant, with pure
+   dynamic balance and remembering`; MN 43 says `neither dissatisfying nor
+   satisfying`; MN 44 says `without discomfort and without ease`. The second
+   theme varies the same way (`settling of placing and keeping the mind`
+   against `stilling of thinking and pondering`). One house wording for each
+   stage would let a reader recognise the formula.
 
 ## Human review
 
 All 81 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 8 of
-12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, and SN 22.59 reopened
-2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 7 of
+12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, and SN 56.11
+reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
 reopened 2026-12-16 for a recheck of the changed lines). The automated checks establish structure and consistency, not accuracy
 or comprehension.
 

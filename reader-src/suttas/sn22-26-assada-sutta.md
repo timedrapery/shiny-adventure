@@ -92,12 +92,13 @@ the escape from knowing.'
 these five clung-to heaps as gratification, the danger in them as danger, and
 the escape from them as escape, I did not claim unsurpassed full awakening in
 the world with its devas, Māras, and Brahmās, in this generation with its
-samaṇas and brahmins, its rulers and its people.
+renunciants and brahmins, its rulers and its people.
 
 But when I directly knew, as they really are, the gratification in these five
 clung-to heaps as gratification, the danger in them as danger, and the escape
 from them as escape, then I did claim unsurpassed full awakening in the world
-with its devas, Māras, and Brahmās, in this generation with its samaṇas and
+with its devas, Māras, and Brahmās, in this generation with its renunciants
+and
 brahmins, its rulers and its people.
 
 Knowledge and seeing arose in me:
@@ -109,7 +110,7 @@ Now there is no more renewed becoming.'"
 The fifth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (14)</summary>
+<summary>Words used in this translation (15)</summary>
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
@@ -137,6 +138,8 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) -- the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -147,7 +150,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-26-assada-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `d3fef4e4`
+- **Text last revised:** 2026-12-16 · body version `5d47c1f3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.26) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -175,4 +178,5 @@ The fifth discourse is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

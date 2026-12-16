@@ -68,7 +68,7 @@ The numbers beside the verses are the Dhammapada's own verse numbers.
 <span class="verse-number">184</span><span class="verse-line">Patience, enduring patience, is the highest austerity;</span>
 <span class="verse-line">nibbāna is the highest, the Buddhas say.</span>
 <span class="verse-line">Someone who harms another has not gone forth;</span>
-<span class="verse-line verse-line--last">someone who troubles another is no samaṇa.</span>
+<span class="verse-line verse-line--last">someone who troubles another is no renunciant.</span>
 {: .verse }
 
 <span class="verse-number">185</span><span class="verse-line">Not blaming, not harming,</span>
@@ -188,7 +188,7 @@ The fourteenth chapter, on the Buddha, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp179-196-buddhavagga-notes.md)
-- **Text last revised:** 2026-11-09 · body version `35d74b3f`
+- **Text last revised:** 2026-12-16 · body version `a05f6e98`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%20179-196) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

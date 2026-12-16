@@ -221,13 +221,14 @@ knowledge arose in me, and light arose in me regarding things not heard before.
 "As long as this three-round, twelve-aspect knowledge and seeing regarding
 these four noble truths as they really are was not fully purified, I did not
 claim unsurpassed full awakening in the world with its devas, Māras, and
-Brahmās, in this generation with its samaṇas and brahmins, its rulers and its
+Brahmās, in this generation with its renunciants and brahmins, its rulers and
+its
 people.
 
 But when this three-round, twelve-aspect knowledge and seeing regarding these
 four noble truths as they really are was fully purified, then I did claim
 unsurpassed full awakening in the world with its devas, Māras, and Brahmās, in
-this generation with its samaṇas and brahmins, its rulers and its people.
+this generation with its renunciants and brahmins, its rulers and its people.
 
 Knowledge and seeing arose in me:
 
@@ -251,7 +252,8 @@ When the Buddha had set the wheel of Dhamma rolling, the earth devas cried
 out:
 
 "Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any samaṇa or
+the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
+or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
 On hearing the cry of the earth devas, the devas of the Four Great Kings took
@@ -260,7 +262,8 @@ devas, the devas delighting in creation, the devas wielding power over others'
 creations, and the Brahmā-company devas took up the same cry:
 
 "Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any samaṇa or
+the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
+or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
 At that moment the cry rose all the way to the Brahmā worlds. This ten-thousand
@@ -274,7 +277,7 @@ Then the Buddha exclaimed:
 That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <details class="reader-terms">
-<summary>Words used in this translation (27)</summary>
+<summary>Words used in this translation (28)</summary>
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
@@ -310,6 +313,8 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 <dd>A way of practising -- something done here and now, again and again, not a journey to somewhere else.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right action</dfn></dt>
 <dd>Acting without harming -- a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
@@ -338,7 +343,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-11-dhammacakkappavattana-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `7adbfbd9`
+- **Text last revised:** 2026-12-16 · body version `a7ebed35`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -371,6 +376,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 *[noble truth]: One of four core observations this teaching rests on. It is true not because you must take it on faith, but because you can check it against direct experience.
 *[path of practice]: A way of practising -- something done here and now, again and again, not a journey to somewhere else.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right action]: Acting without harming -- a factor of the eightfold path.
 *[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
 *[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.

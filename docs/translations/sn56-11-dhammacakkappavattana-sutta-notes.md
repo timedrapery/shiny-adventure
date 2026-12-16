@@ -127,8 +127,9 @@ translation choices, source-audit calls, and edition notes that govern it.
   preserved without decorative synonym changes.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-11); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-11 read was for an
+  earlier body; replacing the leftover `samaṇa` with `renunciant` on
+  2026-12-16 reopened it. See `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

@@ -31,8 +31,8 @@ At one time the Buddha was staying near Rājagaha, in Jīvaka Komārabhacca's
 Mango Grove, together with a large Saṅgha of 1,250 bhikkhus.
 
 At that time it was the Komudī full moon, the fifteenth day of the fourth
-month, and King Ajātasattu of Magadha, son of the Videhan princess, was
-sitting upstairs in the royal palace surrounded by his ministers.
+month. King Ajātasattu of Magadha, son of the Videhan princess, was sitting
+upstairs in the royal palace surrounded by his ministers.
 
 Then King Ajātasattu spoke from the heart:
 

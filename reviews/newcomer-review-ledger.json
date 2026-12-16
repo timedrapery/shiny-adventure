@@ -184,17 +184,21 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
-        "body_sha256": "7adbfbd98c09b1f4e4f42ea15d63a382f0011e38106e04a2c54c74da430ab181",
-        "reviewers": [
-          {
-            "label": "A1",
-            "reviewed_on": "2026-11-11",
-            "read_complete": true,
-            "observations": [],
-            "note": "Full text read aloud, including the revised fourth-truth wording ('how to quench it again'); nothing caught in delivery."
-          }
-        ]
+        "status": "pending",
+        "reviewers": [],
+        "superseded_review": {
+          "body_sha256": "7adbfbd98c09b1f4e4f42ea15d63a382f0011e38106e04a2c54c74da430ab181",
+          "reviewers": [
+            {
+              "label": "A1",
+              "reviewed_on": "2026-11-11",
+              "read_complete": true,
+              "observations": [],
+              "note": "Full text read aloud, including the revised fourth-truth wording ('how to quench it again'); nothing caught in delivery."
+            }
+          ],
+          "note": "Read against an earlier body. The 2026-12-16 renunciant ruling, completed in this text on 2026-12-16, changed `samaṇa` to `renunciant`, so the read no longer matches the published text. A fresh full read is needed."
+        }
       },
       "newcomer_reviews": []
     },

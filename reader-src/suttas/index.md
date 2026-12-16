@@ -4,9 +4,9 @@ All 81 translations, grouped by collection. If you would rather be guided, use [
 
 ## Dīgha Nikāya (DN) — the long discourses
 
-- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,955 words · Set 3. A king asks what a renunciant actually gets out of the life.
+- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,954 words · Set 3. A king asks what a renunciant actually gets out of the life.
 - [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,403 words · Set 4. The deepest and longest exposition of dependent arising in the set.
-- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,261 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
+- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,255 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
 

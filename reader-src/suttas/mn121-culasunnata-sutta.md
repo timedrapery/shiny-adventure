@@ -263,15 +263,18 @@ purely, and in the highest and unsurpassed way.
 
 ### The Highest Emptiness
 
-Ānanda, whatever samaṇas or brahmins in the past entered and remained in the
+Ānanda, whatever renunciants or brahmins in the past entered and remained in
+the
 pure, highest, unsurpassed emptiness, all of them entered and remained in this
 same pure, highest, unsurpassed emptiness.
 
-Whatever samaṇas or brahmins in the future will enter and remain in the pure,
+Whatever renunciants or brahmins in the future will enter and remain in the
+pure,
 highest, unsurpassed emptiness, all of them will enter and remain in this same
 pure, highest, unsurpassed emptiness.
 
-Whatever samaṇas or brahmins at present enter and remain in the pure, highest,
+Whatever renunciants or brahmins at present enter and remain in the pure,
+highest,
 unsurpassed emptiness, all of them enter and remain in this same pure, highest,
 unsurpassed emptiness.
 
@@ -284,7 +287,7 @@ Buddha had said.
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (21)</summary>
+<summary>Words used in this translation (22)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -314,6 +317,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
@@ -336,7 +341,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn121-culasunnata-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `b85820be`
+- **Text last revised:** 2026-12-16 · body version `87aaf85d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -365,6 +370,7 @@ The first discourse is finished.
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.

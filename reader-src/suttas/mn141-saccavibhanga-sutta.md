@@ -44,7 +44,8 @@ The Buddha said this:
 
 "Bhikkhus, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
 arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any samaṇa or brahmin or deva or
+Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
+or
 Māra or Brahmā or anyone in the world. That is:
 the explaining, teaching, laying out, establishing, opening up, analyzing, and
 making clear of the four noble truths.
@@ -84,7 +85,8 @@ Venerable Sāriputta said this:
 
 "Friends, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
 arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any samaṇa or brahmin or deva or
+Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
+or
 Māra or Brahmā or anyone in the world. That is:
 the explaining, teaching, laying out, establishing, opening up, analyzing, and
 making clear of the four noble truths.
@@ -419,7 +421,7 @@ what Venerable Sāriputta had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn141-saccavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `c14004da`
+- **Text last revised:** 2026-12-16 · body version `0c4327c7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20141) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

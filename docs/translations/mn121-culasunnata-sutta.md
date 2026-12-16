@@ -244,15 +244,18 @@ purely, and in the highest and unsurpassed way.
 
 ### The Highest Emptiness
 
-Ānanda, whatever samaṇas or brahmins in the past entered and remained in the
+Ānanda, whatever renunciants or brahmins in the past entered and remained in
+the
 pure, highest, unsurpassed emptiness, all of them entered and remained in this
 same pure, highest, unsurpassed emptiness.
 
-Whatever samaṇas or brahmins in the future will enter and remain in the pure,
+Whatever renunciants or brahmins in the future will enter and remain in the
+pure,
 highest, unsurpassed emptiness, all of them will enter and remain in this same
 pure, highest, unsurpassed emptiness.
 
-Whatever samaṇas or brahmins at present enter and remain in the pure, highest,
+Whatever renunciants or brahmins at present enter and remain in the pure,
+highest,
 unsurpassed emptiness, all of them enter and remain in this same pure, highest,
 unsurpassed emptiness.
 
