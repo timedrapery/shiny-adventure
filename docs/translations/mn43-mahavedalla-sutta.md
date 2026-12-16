@@ -443,22 +443,22 @@ meaning and different only in letter.
 Friend, what is the mode of exposition by which these dhammas are different in
 meaning and different in letter?
 
-Friend, a bhikkhu remains pervading one direction with a heart imbued with
-friendliness, and likewise the second, the third, and the fourth. So above,
-below, across, everywhere, to all as to himself, he remains pervading the whole
-world with a heart imbued with friendliness, abundant, expansive, measureless,
-without hostility, without ill will.
+Friend, a bhikkhu pervades one direction with a heart filled with
+friendliness, then the second, then the third, then the fourth. In the same
+way above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with friendliness: vast,
+expansive, measureless, without enmity and without ill will.
 
-He remains pervading with a heart imbued with kindness towards
-others ...
+They pervade one direction with a heart filled with kindness towards others
+...
 
-with a heart imbued with gladness ...
+with a heart filled with gladness ...
 
-He remains pervading one direction with a heart imbued with dynamic
-balance, and likewise the second, the third, and the fourth. So above, below,
-across, everywhere, to all as to himself, he remains pervading the whole world
-with a heart imbued with dynamic balance, abundant, expansive,
-measureless, without hostility, without ill will.
+They pervade one direction with a heart filled with dynamic balance, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with dynamic balance: vast, expansive, measureless,
+without enmity and without ill will.
 
 Friend, this is called the measureless release of mind.
 

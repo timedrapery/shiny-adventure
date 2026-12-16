@@ -195,27 +195,27 @@ why I said it.
 Kālāmas, that noble disciple — free of coveting, free of ill will, unconfused,
 clearly knowing and remembering — pervades one direction with a heart filled
 with friendliness, then the second, then the third, then the fourth. In the
-same way above, below, across, everywhere, for all as for themselves, they keep
-pervading the entire world with a heart filled with friendliness: vast,
-expansive, boundless, without enmity and without ill will.
+same way above, below, across, everywhere, for all as for themselves, they
+keep pervading the entire world with a heart filled with friendliness: vast,
+expansive, measureless, without enmity and without ill will.
 
 They pervade one direction with a heart filled with kindness towards others,
-then the second, then the third, then the fourth. In the same way above, below,
-across, everywhere, for all as for themselves, they keep pervading the entire
-world with a heart filled with kindness towards others: vast, expansive,
-boundless, without enmity and without ill will.
+then the second, then the third, then the fourth. In the same way above,
+below, across, everywhere, for all as for themselves, they keep pervading the
+entire world with a heart filled with kindness towards others: vast,
+expansive, measureless, without enmity and without ill will.
 
 They pervade one direction with a heart filled with gladness, then the second,
 then the third, then the fourth. In the same way above, below, across,
 everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness: vast, expansive, boundless, without enmity
-and without ill will.
+with a heart filled with gladness: vast, expansive, measureless, without
+enmity and without ill will.
 
 They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,
 everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with dynamic balance: vast, expansive, boundless, without
-enmity and without ill will.
+with a heart filled with dynamic balance: vast, expansive, measureless,
+without enmity and without ill will.
 
 ### The Four Consolations
 

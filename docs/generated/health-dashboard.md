@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2690 |
+| Distinct surfaces | 2693 |
 | Governed surfaces | 944 |
-| Ungoverned surfaces | 1746 |
+| Ungoverned surfaces | 1749 |
 | Coverage by surface | 35.1% |
-| Coverage by occurrence | 56.7% |
+| Coverage by occurrence | 56.6% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -37,9 +37,9 @@ single row as a lead rather than a fact.
 | `compound` | 87 |
 | `exact` | 419 |
 | `inflected` | 438 |
-| `none` | 1746 |
+| `none` | 1749 |
 
-### Ungoverned surfaces by frequency (1746 total)
+### Ungoverned surfaces by frequency (1749 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -52,22 +52,22 @@ single row as a lead rather than a fact.
 | `sabbe` | 13 | an3-136-uppada-sutta-notes.md, terms/ |
 | `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
 | `bahulikata` | 11 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
+| `cetasa` | 11 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, mn39-maha-assapura-sutta-notes.md, terms/ |
 | `bhavita` | 10 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
 | `kinci` | 10 | mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/ |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
 | `titthati` | 10 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
-| `cetasa` | 9 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, mn39-maha-assapura-sutta-notes.md, terms/ |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `adinavanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
 | `assadanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
+| `catuttham` | 8 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, terms/ |
 | `nesohamasmi` | 8 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn22-59-anattalakkhana-sutta-notes.md, terms/ |
 | `nissarananca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
 | `pathamam` | 8 | an8-41-sankhittuposatha-sutta-notes.md, mn121-culasunnata-sutta-notes.md, sn22-22-bhara-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
+| `tatiyam` | 8 | an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn12-23-upanisa-sutta-notes.md, terms/ |
 | `anupadisesa` | 7 | iti44-nibbanadhatu-sutta-notes.md, iti44-nibbanadhatu-sutta.md, terms/ |
-| `apajjati` | 7 | an3-88-tatiyasikkha-sutta-notes.md, an4-113-patoda-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
-| `asmiti` | 7 | terms/ |
 
 ## Drift
 

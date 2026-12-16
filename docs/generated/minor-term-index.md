@@ -2,7 +2,7 @@
 
 Generated navigation index for the flat `terms/minor/` directory.
 
-- Entries: 922
+- Entries: 923
 - Structure decision: keep the on-disk directory flat and rely on generated navigation for human browsing.
 
 ## A
@@ -506,6 +506,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [matugama](../../terms/minor/matugama.json) | mātugāma | women | reviewed | core-doctrine |
 | [medo](../../terms/minor/medo.json) | medo | fat | reviewed | embodiment, meditative-development |
 | [metta-cetovimutti](../../terms/minor/metta-cetovimutti.json) | mettācetovimutti | liberation of mind through friendliness | reviewed | liberation, meditative-development |
+| [mettasahagatena-cetasa-pharitva-viharati](../../terms/minor/mettasahagatena-cetasa-pharitva-viharati.json) | mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati | pervades one direction with a heart filled with friendliness | reviewed | formula, meditative-development |
 | [miccha-ajiva](../../terms/minor/miccha-ajiva.json) | micchā-ājīva | wrong livelihood | reviewed | ethics |
 | [miccha-ditthi](../../terms/minor/miccha-ditthi.json) | micchā-diṭṭhi | wrong view | reviewed | core-doctrine |
 | [miccha-kammanta](../../terms/minor/miccha-kammanta.json) | micchā-kammanta | wrong action | reviewed | ethics |

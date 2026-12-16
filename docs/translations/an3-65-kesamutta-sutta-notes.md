@@ -60,13 +60,19 @@ source-audit calls, and edition notes that govern it.
 - The brahmavihāra formula — `ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ,
   tathā tatiyaṁ, tathā catutthaṁ, iti uddhamadho tiriyaṁ sabbadhi sabbattatāya
   sabbāvantaṁ lokaṁ ... cetasā vipulena mahaggatena appamāṇena averena
-  abyāpajjhena pharitvā viharati` — is rendered: "dwells pervading one
-  direction with a heart filled with [X], likewise the second, likewise
-  the third, likewise the fourth — thus above, below, across, everywhere, for
-  all as for oneself, they dwell pervading the entire world with a heart
-  filled with [X], vast, expansive, boundless, without enmity and without ill
-  will." The phrase `sabbattatāya` (for all as for oneself) is translated
-  literally rather than collapsed into "everywhere."
+  abyāpajjhena pharitvā viharati` — is rendered: "pervades one direction with
+  a heart filled with [X], then the second, then the third, then the fourth.
+  In the same way above, below, across, everywhere, for all as for themselves,
+  they keep pervading the entire world with a heart filled with [X]: vast,
+  expansive, measureless, without enmity and without ill will." The phrase
+  `sabbattatāya` (for all as for themselves) is translated literally rather
+  than collapsed into "everywhere." This is the house wording; MN 7, MN 43,
+  and MN 99 use it too, and the formula check guards it.
+- `appamāṇa` is `measureless` here (changed from `boundless` on 2026-12-16).
+  `boundless` stays reserved for `ananta` in the formless spheres
+  (`sphere of boundless space`, `sphere of boundless knowing`), and
+  `measureless` keeps the link to `appamāṇā cetovimutti`, the measureless
+  release of mind, in MN 43.
 - `assāsa` is rendered `consolation` (no standalone lexicon entry). `Assāsa`
   literally = in-breath, and metaphorically = relief, reassurance, consolation.
   `Cattāro assāsā` = four consolations. The four consolations are explicitly

@@ -7,7 +7,7 @@
 
 *MN 99, the Subha Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 22 min · 3,853 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 22 min · 3,841 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -455,11 +455,11 @@ The Buddha said this:
 
 "And what, student, is the path to company with divinity?
 
-Student, a bhikkhu remains pervading one direction with a heart accompanied by
-friendliness. So too the second, the third, and the fourth. In the same way
-above, below, across, everywhere, and in every respect, they remain pervading
-the whole world with a heart accompanied by friendliness, abundant, expansive,
-vast, immeasurable, free of enmity, and free of ill will.
+Student, a bhikkhu pervades one direction with a heart filled with
+friendliness, then the second, then the third, then the fourth. In the same
+way above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with friendliness: vast,
+expansive, measureless, without enmity and without ill will.
 
 When the liberation of mind through friendliness has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
@@ -472,12 +472,11 @@ out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu remains pervading one direction with a heart accompanied by
-kindness towards others. So too the second, the third, and the fourth. In the
-same way above, below, across, everywhere, and in every respect, they remain
-pervading the whole world with a heart accompanied by kindness towards others,
-abundant, expansive, vast, immeasurable, free of enmity, and free of ill
-will.
+Again, a bhikkhu pervades one direction with a heart filled with kindness
+towards others, then the second, then the third, then the fourth. In the same
+way above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with kindness towards others:
+vast, expansive, measureless, without enmity and without ill will.
 
 When the liberation of mind through kindness towards others has been developed
 in this way, any deed measured out in a limited way does not remain there and
@@ -491,11 +490,11 @@ there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu remains pervading one direction with a heart accompanied by
-gladness. So too the second, the third, and the fourth. In the same way above,
-below, across, everywhere, and in every respect, they remain pervading the
-whole world with a heart accompanied by gladness, abundant, expansive, vast,
-immeasurable, free of enmity, and free of ill will.
+Again, a bhikkhu pervades one direction with a heart filled with gladness,
+then the second, then the third, then the fourth. In the same way above,
+below, across, everywhere, for all as for themselves, they keep pervading the
+entire world with a heart filled with gladness: vast, expansive, measureless,
+without enmity and without ill will.
 
 When the liberation of mind through gladness has been developed in this way,
 any deed measured out in a limited way does not remain there and does not
@@ -508,12 +507,11 @@ a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu remains pervading one direction with a heart accompanied by
-dynamic balance. So too the second, the third, and the fourth. In the same
-way above, below, across, everywhere, and in every respect, they remain
-pervading the whole world with a heart accompanied by dynamic balance,
-abundant, expansive, vast, immeasurable, free of enmity, and free of ill
-will.
+Again, a bhikkhu pervades one direction with a heart filled with dynamic
+balance, then the second, then the third, then the fourth. In the same way
+above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with dynamic balance: vast,
+expansive, measureless, without enmity and without ill will.
 
 When the liberation of mind through dynamic balance has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
@@ -659,7 +657,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `b407a8fa`
+- **Text last revised:** 2026-12-16 · body version `ed01f747`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -19,6 +19,10 @@ calls, and edition notes that govern it.
 
 ## Governing Decisions
 
+- The four divine abidings use the house friendliness formula from AN 3.65
+  (`a heart filled with ...: vast, expansive, measureless, without enmity and
+  without ill will`). `abyāpajja` is `without ill will`, not `free from
+  oppression`.
 - `citta` remains `heart`.
 - `cittassa upakkilesa` is rendered `corruption of the heart`.
 - `upakkilesa` remains `corruption`, preserving the narrower surface distinct
