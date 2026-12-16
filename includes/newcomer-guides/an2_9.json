@@ -1,10 +1,17 @@
 {
   "surface_key": "an2_9",
-  "scene": "The Buddha tells a group of monks about two qualities that protect the world.",
+  "scene": "The Buddha tells a group of monks, whom the text calls bhikkhus, about two qualities that protect the world.",
   "question": "What stops people from crossing the most basic boundaries?",
-  "main_point": "Conscience and moral caution protect the human world. Conscience is the inward sense that an act would betray your own integrity. Moral caution looks outward, at the harm an act would cause.",
+  "main_point": "Two qualities protect the human world. The first is the inner sense that an act would betray your own integrity, which the text calls conscience. The second looks outward at the harm an act would cause, which the text calls moral caution.",
   "reading_cue": "This is a short teaching. Notice its two pictures: a world these qualities protect, and a world without them.",
-  "key_terms": ["bhikkhus", "conscience", "moral caution", "world"],
+  "key_terms": [
+    "bhikkhus",
+    "conscience",
+    "moral caution",
+    "world"
+  ],
   "not_saying": "The teaching does not praise guilt, shame, or fear. It names two protections that work together: one looks inward, and the other looks outward at harm.",
-  "evidence_sections": ["Two Bright Qualities"]
+  "evidence_sections": [
+    "Two Bright Qualities"
+  ]
 }

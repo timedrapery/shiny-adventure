@@ -25,7 +25,7 @@
 
 ### What happens
 
-Ānanda tells the Buddha that good friendship seems to be half of the spiritual life. The Buddha corrects him and calls it the whole.
+Ānanda tells the Buddha that good friendship seems to be half of the spiritual life. The Buddha corrects him: it is the whole of it.
 
 ### Central question
 
@@ -33,15 +33,15 @@ How much of the path depends on having good friends, companions, and examples?
 
 ### Main point
 
-Good friendship gives you what you need to develop the whole path. The Buddha then points to himself as the decisive example of a good friend: through relying on his teaching, people can practice toward freedom.
+A good friend helps you develop every part of the eight-part way of practice, which the text calls the noble eightfold path. The Buddha then names himself as the best example of a good friend. By relying on him, people find their way to freedom.
 
 ### Reading tip
 
-The long middle section names all eight parts of the path. You do not need to memorize them here. Follow the repeated point that good friendship supports the development of every part.
+The long middle section names all eight parts of the path. You do not need to memorize them here. Follow the repeated point that good friendship supports every part.
 
 ### This text is not saying
 
-The text is not saying that pleasant company by itself completes the path. Its idea of a good friend is someone whose example and guidance support the entire course of practice.
+The text does not say that pleasant company by itself completes the path. Its good friend is someone whose example and guidance support the whole course of practice.
 
 ### Key words
 

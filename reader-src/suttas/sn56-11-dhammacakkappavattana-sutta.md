@@ -29,19 +29,19 @@ At the Deer Park near Bārāṇasī, the Buddha speaks to five monks.
 
 ### Central question
 
-What is dissatisfaction, what causes it, can it end, and what practice leads to its end?
+What is the unease of life, what causes it, can it end, and what practice ends it?
 
 ### Main point
 
-The Buddha warns against two extremes: chasing sensual pleasure and punishing the body. He teaches a middle path. Each of the four noble truths comes with a task: understand dissatisfaction, give up its cause, directly know its ending, and develop the path.
+The Buddha warns against two extremes, chasing sensual pleasure and punishing the body, and teaches a middle way. Then he names four noble truths: life's unease, which the text calls dissatisfaction, and its cause, ignorant wanting. The third is its ending, quenching, and the fourth is the noble eightfold path.
 
 ### Reading tip
 
-The text first defines the middle path and the four truths. Then it turns each truth three times: naming it, the task it sets, and the task complete.
+The text first sets out the middle way and the four truths. Then it goes through each truth three times: naming it, the task it sets, and the task done.
 
 ### This text is not saying
 
-The text does not present the four truths as beliefs to memorize. The repeated section shows something to understand, give up, realize, and develop.
+The text does not present the four truths as beliefs to memorize. Each truth comes with a task: understand it, give it up, realize it, or develop it.
 
 ### Key words
 
