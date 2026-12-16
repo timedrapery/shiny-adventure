@@ -18,8 +18,8 @@ This sheet summarizes the current governed control lines for the linked MN 137 /
 | `mn137-three-establishments-of-sati` | three establishments of sati | MN 137 |
 | `sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati` | when pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally | MN 148 |
 | `mn148-pleasant-feeling-trained-response` | when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally | MN 148 |
-| `mn148-painful-feeling-untrained-response` | when painful feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings | MN 148, SN 36.6 |
-| `mn148-painful-feeling-trained-response` | when painful feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings | MN 148, SN 36.6 |
+| `mn148-painful-feeling-untrained-response` | when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings | MN 148, SN 36.6 |
+| `mn148-painful-feeling-trained-response` | when unpleasant feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings | MN 148, SN 36.6 |
 | `mn148-mixed-feeling-undiscerned-response` | when mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | MN 148 |
 | `vedanaya-samudayanca-atthangamanca-assadanca-adinavanca-nissarananca-yathabhutam-pajanati` | they discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | MN 148 |
 | `sn36-6-two-feelings-painful-feeling` | they feel it twice: once in the body and once in the mind | SN 36.6 |
@@ -31,7 +31,7 @@ This sheet summarizes the current governed control lines for the linked MN 137 /
 
 - `ayatana`: `field`
 - `phassa`: `contact`
-- `vedana`: `felt experience`
+- `vedana`: `feeling`
 - `tanha`: `ignorant wanting`
 - `anusaya`: `underlying tendency`
 - `upekkha`: `dynamic balance`
@@ -39,7 +39,7 @@ This sheet summarizes the current governed control lines for the linked MN 137 /
 - `domanassa`: `distress`
 - `manopavicara`: `mental exploration`
 - `sukha-vedana`: `pleasant feeling`
-- `dukkha-vedana`: `painful feeling`
+- `dukkha-vedana`: `unpleasant feeling`
 - `adukkhamasukha-vedana`: `mixed feeling`
 
 ## Operating Rule

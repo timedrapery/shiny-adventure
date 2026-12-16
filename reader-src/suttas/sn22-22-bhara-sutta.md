@@ -16,7 +16,7 @@
 This short text asks you to picture your whole experience as a load you are
 carrying.
 
-The load is the five *clung-to heaps*: form, felt experience, recognition,
+The load is the five *clung-to heaps*: form, feeling, recognition,
 putting-together activities and knowing, when you take them personally. The
 one carrying it is simply the person, called here by name and clan. Picking
 the load up is *ignorant wanting*, and putting it down is that wanting fading
@@ -46,7 +46,7 @@ up of the burden, and the putting down of the burden. Listen.
 Which five?
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap
@@ -98,7 +98,7 @@ on to say:
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (14)</summary>
+<summary>Words used in this translation (15)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -114,10 +114,12 @@ The first discourse is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heaps</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.</dd>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -136,7 +138,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-22-bhara-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `b7f1f96a`
+- **Text last revised:** 2026-12-16 · body version `6682771e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.22) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -159,8 +161,9 @@ The first discourse is finished.
 *[complete quenching]: The complete going out of greed, aversion, and delusion. In AN 3.69 and SN 1.1 it describes something a person reaches while alive, not death.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.
+*[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.

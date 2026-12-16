@@ -159,7 +159,7 @@ friends?
 They are:
 
 - the clung-to heap of form
-- the clung-to heap of felt experience
+- the clung-to heap of feeling
 - the clung-to heap of recognition
 - the clung-to heap of putting-together activities
 - the clung-to heap of knowing
@@ -264,7 +264,7 @@ A bhikkhu remains observing the body in relation to the body, ardent, with
 clear knowing, with remembering, and with coveting and distress about the world
 put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 

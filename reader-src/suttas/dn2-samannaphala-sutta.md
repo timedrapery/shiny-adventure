@@ -1013,7 +1013,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (56)</summary>
+<summary>Words used in this translation (57)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -1061,6 +1061,8 @@ Buddha had said.
 <dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
 <dt><dfn>flood</dfn></dt>

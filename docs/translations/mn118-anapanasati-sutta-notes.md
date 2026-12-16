@@ -26,7 +26,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   a numbered ladder of steps.
 - The tetrad headings stay in the main translation as study aids for practice.
 - `citta` remains `heart` in the training formulas.
-- `vedanā` remains `felt experience`, and the satipaṭṭhāna-fulfillment section
+- `vedanā` remains `feeling`, and the satipaṭṭhāna-fulfillment section
   keeps that wording rather than slipping back into generic feeling-language.
 - `samādhi` is now `unification of mind`, meaning the heart gathered
   together and integrated; this blocks drift toward concentration-language
@@ -87,13 +87,13 @@ translation choices, source-audit calls, and edition notes that govern it.
   goal rather than beating around the bush.
 - In the satipaṭṭhāna-fulfillment section, the breathing training is not left
   behind. The section is governed as a mapping of the same in-breath and
-  out-breath training onto body, felt experience, heart, and dhammas.
-- In the felt-experience tetrad, the trainee remembers with each breath to
+  out-breath training onto body, feeling, heart, and dhammas.
+- In the feeling tetrad, the trainee remembers with each breath to
   bring forth rejoicing and satisfaction, and to experience and calm the mind
-  conditioner, namely felt experience and recognition, including liking,
+  conditioner, namely feeling and recognition, including liking,
   disliking, or a mixed pull.
 - In the satipaṭṭhāna-fulfillment section, the in-and-out breath remains the
-  body conditioner, while felt experience and recognition remain the mind
+  body conditioner, while feeling and recognition remain the mind
   conditioner worked with through breathing.
 - In the heart tetrad, the trainee remembers with each breath to
   experience, gladden, bring the heart to unification of mind, and free

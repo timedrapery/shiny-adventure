@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `khandha` is rendered `heap`;
   `pañcakkhandhā` is rendered `five heaps`; `pañcupādānakkhandhā` is rendered
   `five clung-to heaps`; `rūpa` is rendered `form`; `vedanā` is rendered
-  `felt experience`; `saññā` is rendered `recognition`; `saṅkhārā` in heap
+  `feeling`; `saññā` is rendered `recognition`; `saṅkhārā` in heap
   contexts is rendered `putting-together activities`; `viññāṇa` is rendered
   `knowing`; `āsava` is rendered `outflow`; and `upādāniya` is rendered here
   as `fit to be taken personally`.
@@ -39,10 +39,10 @@ or subtle, inferior or superior, far or near:
 
 this is called the form heap.
 
-Whatever felt experience there is, past, future, or present, internal or
+Whatever feeling there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near:
 
-this is called the felt-experience heap.
+this is called the feeling heap.
 
 Whatever recognition there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near:
@@ -71,11 +71,11 @@ personally:
 
 this is called the form clung-to heap.
 
-Whatever felt experience there is, past, future, or present, internal or
+Whatever feeling there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near, with outflows
 and fit to be taken personally:
 
-this is called the felt-experience clung-to heap.
+this is called the feeling clung-to heap.
 
 Whatever recognition there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near, with outflows and fit to

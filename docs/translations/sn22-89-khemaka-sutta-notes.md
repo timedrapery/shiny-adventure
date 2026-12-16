@@ -25,7 +25,7 @@ source-audit calls, and edition notes that govern it.
   collective expression rather than mechanically combining the headword
   defaults.
 - The five constituent clung-to heaps are rendered with the same heap-family
-  English as SN 22.59: form, felt experience, recognition,
+  English as SN 22.59: form, feeling, recognition,
   putting-together activities, and knowing.
 - `attaṃ vā attaniyaṃ vā` is rendered `as self or as belonging to self`.
 - `asmimāna` remains `conceit 'I am'`, with the exact quoted residue kept
@@ -52,7 +52,7 @@ source-audit calls, and edition notes that govern it.
 - `āvuso` is rendered `friend`, matching the existing dialogue voice for
   peer-to-peer bhikkhu speech.
 - The illness check is rendered in plain English: `it is bearable`, `getting
-  by`, and painful felt experiences `receding` or `increasing`.
+  by`, and unpleasant feelings `receding` or `increasing`.
 - `sandhāvanikā` is rendered `running back and forth`, because the line is
   about the messenger movement between Khemaka and the senior bhikkhus.
 - The elders' inference about arahantship is left as an inference, not endorsed

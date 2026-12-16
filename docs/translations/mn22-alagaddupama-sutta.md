@@ -9,7 +9,7 @@
 - Source basis: the Pali text of MN 22 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `viññāṇa` is rendered `knowing`;
-  `vedanā` is rendered `felt experience`; `saññā` is rendered `recognition`;
+  `vedanā` is rendered `feeling`; `saññā` is rendered `recognition`;
   `saṅkhārā` is rendered `what is put together`; `nibbidā` is rendered
   `disenchantment`; `virāga` is rendered `fading`; `vimutti` is rendered
   `release`; `āsava` is rendered `outflow`; `avijjā` is rendered `ignorance`;
@@ -220,7 +220,7 @@ Bhikkhus, there are these six grounds for views. What six?
 An unlearned ordinary person who has not seen the noble ones, who is unskilled
 and untrained in the teaching of the noble ones, who has not seen true persons
 and is unskilled and untrained in their teaching — regards form as: 'This is
-mine, I am this, this is my self.' They regard felt experience as: 'This is
+mine, I am this, this is my self.' They regard feeling as: 'This is
 mine, I am this, this is my self.' They regard recognition as: 'This is mine, I
 am this, this is my self.' They regard what is put together as: 'This is mine,
 I am this, this is my self.' They regard whatever is seen, heard, sensed,
@@ -233,7 +233,7 @@ as: 'This is mine, I am this, this is my self.'
 But a learned noble disciple who has seen the noble ones, who is skilled and
 trained in their teaching, who has seen true persons and is skilled and trained
 in their teaching — regards form as: 'Not mine, I am not this, this is not my
-self.' They regard felt experience as: 'Not mine, I am not this, this is not
+self.' They regard feeling as: 'Not mine, I am not this, this is not
 my self.' They regard recognition as: 'Not mine, I am not this, this is not my
 self.' They regard what is put together as: 'Not mine, I am not this, this is
 not my self.' They regard whatever is seen, heard, sensed, known, reached,
@@ -345,7 +345,7 @@ regard it as: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
-"What do you think — is felt experience permanent or impermanent?... Is
+"What do you think — is feeling permanent or impermanent?... Is
 recognition permanent or impermanent?... Is what is put together permanent
 or impermanent?... Is knowing permanent or impermanent?"
 
@@ -367,9 +367,9 @@ internal or external; coarse or subtle; inferior or superior; far or near —
 all form is to be seen as it really is with right discernment: 'Not mine, I
 am not this, this is not my self.'
 
-Whatever felt experience there is — past, future, or present; internal or
-external; coarse or subtle; inferior or superior; far or near — all felt
-experience is to be seen as it really is with right discernment: 'Not mine, I
+Whatever feeling there is — past, future, or present; internal or
+external; coarse or subtle; inferior or superior; far or near — all feeling is
+to be seen as it really is with right discernment: 'Not mine, I
 am not this, this is not my self.'
 
 Whatever recognition there is... all recognition is to be seen: 'Not mine, I
@@ -384,7 +384,7 @@ seen as it really is with right discernment: 'Not mine, I am not this, this is
 not my self.'
 
 Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
-grows disenchanted with felt experience, grows disenchanted with recognition,
+grows disenchanted with feeling, grows disenchanted with recognition,
 grows disenchanted with what is put together, grows disenchanted with knowing.
 As they grow disenchanted, their passion fades. Through its fading, they are
 released. When it is released, there is the knowledge: 'It is released.' They
@@ -459,7 +459,7 @@ Therefore, bhikkhus, give up what is not yours. Giving it up will be for your
 long-lasting welfare and happiness.
 
 And what is not yours? Form, bhikkhus, is not yours — give it up. Giving it up
-will be for your long-lasting welfare and happiness. Felt experience is not
+will be for your long-lasting welfare and happiness. Feeling is not
 yours — give it up. Giving it up will be for your long-lasting welfare and
 happiness. Recognition is not yours — give it up. Giving it up will be for your
 long-lasting welfare and happiness. What is put together is not yours — give it
@@ -480,7 +480,7 @@ doing with us as they wish'?"
 
 "In the same way, bhikkhus, give up what is not yours. Giving it up will be
 for your long-lasting welfare and happiness. What is not yours? Form is not
-yours — give it up. Felt experience is not yours — give it up. Recognition is
+yours — give it up. Feeling is not yours — give it up. Recognition is
 not yours — give it up. What is put together is not yours — give it up.
 Knowing is not yours — give it up. Giving it up will be for your long-lasting
 welfare and happiness.

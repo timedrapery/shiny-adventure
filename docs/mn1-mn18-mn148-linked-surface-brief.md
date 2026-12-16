@@ -36,7 +36,7 @@ replacement for those sources.
 ## Shared Defaults
 
 - `phassa` -> `contact`
-- `vedana` -> `felt experience`
+- `vedana` -> `feeling`
 - `sanna` / `sanjanati` -> `recognition` / `recognizes`
 - `vitakka` -> `thinking`
 - `papanca` -> `proliferation`

@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,830 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,813 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -51,7 +51,7 @@ A bhikkhu remains observing the body in relation to the body, ardent, with
 clear knowing, with remembering, and with coveting and distress about the world
 put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -204,37 +204,37 @@ personally.
 
 That is how a bhikkhu remains observing the body in relation to the body."
 
-### Contemplation of Felt Experience
+### Contemplation of Feeling
 
-"And how does a bhikkhu remain observing felt experience in relation to felt
-experience?
+"And how does a bhikkhu remain observing feeling in relation to feeling?
 
 When a bhikkhu feels pleasant feeling, they know: 'I feel pleasant feeling.'
-When they feel painful feeling, they know: 'I feel painful feeling.' When they
+When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.'
+When they
 feel mixed feeling, they know: 'I feel mixed feeling.'
 
 When they feel worldly pleasant feeling, they know: 'I feel worldly pleasant
 feeling.' When they feel unworldly pleasant feeling, they know: 'I feel
 unworldly pleasant feeling.'
 
-When they feel worldly painful feeling, they know: 'I feel worldly painful
-feeling.' When they feel unworldly painful feeling, they know: 'I feel
-unworldly painful feeling.'
+When they feel worldly unpleasant feeling, they know: 'I feel worldly
+unpleasant
+feeling.' When they feel unworldly unpleasant feeling, they know: 'I feel
+unworldly unpleasant feeling.'
 
 When they feel worldly mixed feeling, they know: 'I feel worldly mixed
 feeling.' When they feel unworldly mixed feeling, they know: 'I feel unworldly
 mixed feeling.'
 
-Then they remain observing felt experience as internal, observing felt
-experience as external, and observing felt experience as both internal and
-external. They remain observing arising qualities in felt experience, vanishing
-qualities in felt experience, and both arising and vanishing qualities in felt
-experience. Or remembering is simply present: 'There is felt experience,' just
+Then they remain observing feeling as internal, observing feeling as external,
+and observing feeling as both internal and
+external. They remain observing arising qualities in feeling, vanishing
+qualities in feeling, and both arising and vanishing qualities in feeling. Or
+remembering is simply present: 'There is feeling,' just
 enough for knowing and for remembering. They stay without depending on anything
 and do not take anything in the world personally.
 
-That is how a bhikkhu remains observing felt experience in relation to felt
-experience."
+That is how a bhikkhu remains observing feeling in relation to feeling."
 
 ### Contemplation of the Heart
 
@@ -337,8 +337,8 @@ heaps?
 A bhikkhu discerns:
 
 - 'This is form; this is the arising of form; this is the vanishing of form.'
-- 'This is felt experience; this is the arising of felt experience; this is
-  the vanishing of felt experience.'
+- 'This is feeling; this is the arising of feeling; this is
+  the vanishing of feeling.'
 - 'This is recognition; this is the arising of recognition; this is the
   vanishing of recognition.'
 - 'These are putting-together activities; this is the arising of
@@ -476,8 +476,8 @@ Buddha had said.
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
 <dt><dfn>form</dfn></dt>
@@ -489,7 +489,7 @@ Buddha had said.
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
-<dd>A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>putting-together activities</dfn></dt>
@@ -522,7 +522,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `ec07cadd`
+- **Text last revised:** 2026-12-16 · body version `44587f87`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -552,13 +552,13 @@ Buddha had said.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
-*[mixed feeling]: A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.

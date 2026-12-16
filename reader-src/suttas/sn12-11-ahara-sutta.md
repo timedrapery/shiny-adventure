@@ -7,7 +7,7 @@
 
 *SN 12.11, the Āhāra Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 642 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 633 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -57,10 +57,10 @@ born from ignorant wanting, and ignorant wanting produces them.
 And this ignorant wanting, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
-Felt experience is its source, felt experience is its origin; it is born from
-felt experience, and felt experience produces it.
+Feeling is its source, feeling is its origin; it is born from
+feeling, and feeling produces it.
 
-And this felt experience, bhikkhus — what is its source? What is its origin?
+And this feeling, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
 Contact is its source, contact is its origin; it is born from contact, and
@@ -105,8 +105,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -121,8 +121,8 @@ When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
 When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
-When contact quenches, felt experience quenches.
-When felt experience quenches, ignorant wanting quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, taking personally quenches.
 When taking personally quenches, becoming quenches.
 When becoming quenches, birth quenches.
@@ -148,8 +148,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -174,7 +174,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-11-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `89c16dbe`
+- **Text last revised:** 2026-12-16 · body version `38f16b2a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -196,7 +196,7 @@ The first discourse is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.

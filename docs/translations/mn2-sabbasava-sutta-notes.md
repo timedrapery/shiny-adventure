@@ -69,8 +69,8 @@ source-audit calls, and edition notes that govern it.
   doubt, and grasping at habits and observances.
 - The sense-faculty restraint passage keeps the repeated distress-and-fever
   logic rather than paraphrasing it away.
-- The requisites passage uses `felt experience` where the text names `vedanā`,
-  keeping it aligned with the repo's broader felt-experience policy.
+- The requisites passage uses `feeling` where the text names `vedanā`,
+  keeping it aligned with the repo's broader feeling policy.
 - The final line keeps `ignorant wanting`, `fetter`, `conceit`, and
   `dissatisfaction` audible so the close remains coordinated with the live
   `tanha`, `samyojana`, `mana`, and `dukkha` policies.
@@ -144,7 +144,7 @@ source-audit calls, and edition notes that govern it.
   concrete English; the seven methods and their repeated consequences remain
   intact.
 - Governed wording left unchanged: `lives restrained by restraint of the eye
-  faculty` and the requisites line beginning `put down old felt experience`
+  faculty` and the requisites line beginning `put down old feeling`
   belong to shared formula families and should not be naturalized here alone.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.

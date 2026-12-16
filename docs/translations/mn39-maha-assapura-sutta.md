@@ -145,7 +145,7 @@ You should train like this: 'We will know measure in eating. Reflecting wisely,
 we will take food — not for fun, not for indulgence, not for adornment, not
 for decoration, but only to sustain this body, to keep it going, to prevent
 harm, and to support the spiritual life. In this way we will put an end to the
-old felt experience and not give rise to a new one, and we will live in health,
+old feeling and not give rise to a new one, and we will live in health,
 blamelessness, and ease.'
 
 But bhikkhus, you might think: 'We have conscience and concern; our bodily,

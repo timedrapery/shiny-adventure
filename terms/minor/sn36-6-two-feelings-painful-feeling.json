@@ -5,7 +5,7 @@
   "part_of_speech": "phrase",
   "preferred_translation": "they feel it twice: once in the body and once in the mind",
   "definition": "SN 36.6's untrained painful-feeling line for the added mental feeling produced by reaction.",
-  "notes": "Use this record for the two-feelings contrast in SN 36.6. The pronoun points back to painful feeling, while twice and the explicit bodily / mental pair make the reactive doubling easy to hear. Keep both sides explicit so the second-arrow simile does not flatten into pain in general.",
+  "notes": "Use this record for the two-feelings contrast in SN 36.6. The pronoun points back to unpleasant feeling, while twice and the explicit bodily / mental pair make the reactive doubling easy to hear. Keep both sides explicit so the second-arrow simile does not flatten into pain in general.",
   "example_phrases": [
     {
       "pali": "so dve vedanā vedayati—kāyikañca, cetasikañca",
@@ -27,7 +27,7 @@
     {
       "source": "SN 36.6",
       "kind": "context-rule",
-      "scope": "Supports the two-feelings line that names reactive doubling under painful feeling."
+      "scope": "Supports the two-feelings line that names reactive doubling under unpleasant feeling."
     }
   ],
   "translation_policy": {

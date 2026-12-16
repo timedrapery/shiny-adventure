@@ -32,7 +32,7 @@ up of the burden, and the putting down of the burden. Listen.
 Which five?
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap

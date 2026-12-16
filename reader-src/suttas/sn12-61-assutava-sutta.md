@@ -7,7 +7,7 @@
 
 *SN 12.61, the Assutavā Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 707 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 702 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -90,8 +90,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -106,8 +106,8 @@ When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
 When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
-When contact quenches, felt experience quenches.
-When felt experience quenches, ignorant wanting quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, taking personally quenches.
 When taking personally quenches, becoming quenches.
 When becoming quenches, birth quenches.
@@ -119,7 +119,7 @@ That is how this whole heap of dissatisfaction quenches.'
 ### Disenchantment, Fading, and Release
 
 Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with form,
-disenchanted with felt experience, disenchanted with recognition, disenchanted
+disenchanted with feeling, disenchanted with recognition, disenchanted
 with putting things together, disenchanted with knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
@@ -153,8 +153,8 @@ The first discourse is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -195,7 +195,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-61-assutava-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `0f72233c`
+- **Text last revised:** 2026-12-16 · body version `25a3e042`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.61) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -220,7 +220,7 @@ The first discourse is finished.
 *[dependent arising]: The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.

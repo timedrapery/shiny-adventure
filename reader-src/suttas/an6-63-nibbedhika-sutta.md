@@ -7,7 +7,7 @@
 
 *AN 6.63, the Nibbedhika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,976 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,957 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -46,8 +46,8 @@ understood; the differences among kinds of sensuality should be understood;
 the result of sensuality should be understood; the quenching of sensuality
 should be understood; and how to quench sensuality again should be understood.
 
-Felt experience should be understood, and so on through to how to quench felt
-experience again.
+Feeling should be understood, and so on through to how to quench feeling
+again.
 
 Recognition should be understood, and so on through to how to quench
 recognition again.
@@ -120,44 +120,44 @@ understand this penetrating spiritual life as the quenching of sensuality.
 'Sensuality should be understood, and so on through to how to quench sensuality
 again.' That is what was said, and this is why it was said.
 
-### Felt Experience
+### Feeling
 
-'Felt experience should be understood, and so on through to how to quench felt
-experience again.' That is what was said. Why was it said?
+'Feeling should be understood, and so on through to how to quench feeling
+again.' That is what was said. Why was it said?
 
-There are these three kinds of felt experience, bhikkhus: pleasant feeling,
-painful feeling, and mixed feeling.
+There are these three kinds of feeling, bhikkhus: pleasant feeling,
+unpleasant feeling, and mixed feeling.
 
-And where does felt experience come from?
+And where does feeling come from?
 
-Bhikkhus, contact is where felt experience comes from.
+Bhikkhus, contact is where feeling comes from.
 
-And what are the differences among kinds of felt experience?
+And what are the differences among kinds of feeling?
 
 There is worldly pleasant feeling and unworldly pleasant feeling; worldly
-painful feeling and unworldly painful feeling; worldly mixed feeling and
-unworldly mixed feeling. This is called the differences among kinds of felt
-experience.
+unpleasant feeling and unworldly unpleasant feeling; worldly mixed feeling and
+unworldly mixed feeling. This is called the differences among kinds of
+feeling.
 
-And what is the result of felt experience?
+And what is the result of feeling?
 
 When someone feels something, they bring into being a state of being that
 matches it, one that shares in benefit or one that shares in harm. This is
-called the result of felt experience.
+called the result of feeling.
 
-And what is the quenching of felt experience?
+And what is the quenching of feeling?
 
-Bhikkhus, the quenching of contact is the quenching of felt experience. And
-this noble eightfold path is how to quench felt experience again: right view,
+Bhikkhus, the quenching of contact is the quenching of feeling. And
+this noble eightfold path is how to quench feeling again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
 right remembering, right unification of mind.
 
-When a noble disciple understands felt experience this way, and so on through
+When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
-penetrating spiritual life as the quenching of felt experience.
+penetrating spiritual life as the quenching of feeling.
 
-'Felt experience should be understood, and so on through to how to quench felt
-experience again.' That is what was said, and this is why it was said.
+'Feeling should be understood, and so on through to how to quench feeling
+again.' That is what was said, and this is why it was said.
 
 ### Recognition
 
@@ -351,14 +351,14 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
-<dd>A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
@@ -399,7 +399,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `3e6b0333`
+- **Text last revised:** 2026-12-16 · body version `4f6b2c12`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -422,10 +422,10 @@ The ninth discourse is finished.
 *[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
-*[mixed feeling]: A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right unification of mind.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."

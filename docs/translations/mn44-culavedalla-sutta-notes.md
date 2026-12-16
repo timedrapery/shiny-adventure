@@ -21,7 +21,7 @@ source-audit calls, and edition notes that govern it.
   `vijjā`, and `nibbāna`.
 - Working method: the dialogue was governed as one chain of definitions rather
   than as independent doctrinal snippets, because later answers about
-  attainment, felt experience, and release depend on the opening analysis of
+  attainment, feeling, and release depend on the opening analysis of
   identity and taking personally.
 
 ## Governing Decisions
@@ -30,8 +30,8 @@ source-audit calls, and edition notes that govern it.
   abstract doctrine.
 - `sakkāyadiṭṭhi` remains `identity view`.
 - `pañcupādānakkhandhā` remains `five clung-to heaps`, and the individual
-  members are rendered as `clung-to heap of form`, `clung-to heap of felt
-  experience`, `clung-to heap of recognition`, `clung-to heap of putting
+  members are rendered as `clung-to heap of form`, `clung-to heap of feeling`,
+  `clung-to heap of recognition`, `clung-to heap of putting
   things together`, and `clung-to heap of knowing`.
 - `upādāna` remains `taking personally`, so the answer about
   `chandarāga` reads as the desire-and-passion movement inside the five
@@ -52,11 +52,11 @@ source-audit calls, and edition notes that govern it.
 - `kāyasaṅkhāra`, `vacīsaṅkhāra`, and `cittasaṅkhāra` are rendered `body
   conditioner`, `verbal conditioner`, and `mind conditioner`.
 - `saññāvedayitanirodhasamāpatti` is rendered `attainment of cessation of
-  recognition and felt experience`. This is a controlled compound-specific use
+  recognition and feeling`. This is a controlled compound-specific use
   of cessation-language and does not alter the default `nirodha` policy of
   `quenching` in the identity and path formulas.
 - `sukha-vedanā`, `dukkha-vedanā`, and `adukkhamasukha-vedanā` are rendered
-  `pleasant feeling`, `painful feeling`, and `mixed feeling`.
+  `pleasant feeling`, `unpleasant feeling`, and `mixed feeling`.
 - The release-side close keeps the live sequence `ignorance`, `clear
   knowledge`, `release`, and `nibbāna`.
 
@@ -99,7 +99,8 @@ source-audit calls, and edition notes that govern it.
   or absorption language.
 - `anuttaresu vimokkhesu pihaṁ upaṭṭhāpayato` is rendered with `longing for
   unsurpassed releases`. The line preserves the strange but important point
-  that a painful feeling can be present in a wholesome aspiration without the
+  that a unpleasant feeling can be present in a wholesome aspiration without
+  the
   underlying tendency toward resistance lying there.
 - `nibbānogadhaṁ`, `nibbānaparāyanaṁ`, and `nibbānapariyosānaṁ` are rendered
   `grounded in nibbāna`, `directed to nibbāna`, and `completed in nibbāna`.
@@ -121,16 +122,16 @@ source-audit calls, and edition notes that govern it.
   directness of the heart, signs, equipment, and development.
 - The three-conditioner section is important for breathing practice because it
   directly connects in-breathing and out-breathing with the body conditioner,
-  thinking and pondering with the verbal conditioner, and recognition and felt
-  experience with the mind conditioner.
+  thinking and pondering with the verbal conditioner, and recognition and
+  feeling with the mind conditioner.
 - The cessation-attainment section should not be read as self-command. The
   bhikkhu does not enter or emerge by narrating the state to himself; the
   heart has already been developed in such a way that it leads there.
-- The felt-experience section prevents two opposite mistakes: pleasant feeling
-  is not automatically a problem, and painful feeling is not automatically
+- The feeling section prevents two opposite mistakes: pleasant feeling
+  is not automatically a problem, and unpleasant feeling is not automatically
   resistance. The underlying tendency depends on how the feeling is met and on
   the training context.
-- The final counterpart sequence matters because it moves from felt experience
+- The final counterpart sequence matters because it moves from feeling
   through ignorance, clear knowledge, release, and nibbāna, then refuses to
   make nibbāna another term in an endless chain of opposites.
 
@@ -176,5 +177,5 @@ source-audit calls, and edition notes that govern it.
   suite passed on 2026-08-22.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
-- Governed wording retained: `attainment of cessation of recognition and felt
-  experience` remains unchanged as a controlled compound shared with MN 43.
+- Governed wording retained: `attainment of cessation of recognition and
+  feeling` remains unchanged as a controlled compound shared with MN 43.

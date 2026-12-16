@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `paṭiccasamuppāda` is rendered
   `dependent arising`; `paccaya` is rendered `condition`; `viññāṇa` is
   rendered `knowing`; `nāmarūpa` is rendered `name-and-form`; `phassa` is
-  rendered `contact`; `vedanā` is rendered `felt experience`; `taṇhā` is
+  rendered `contact`; `vedanā` is rendered `feeling`; `taṇhā` is
   rendered `ignorant wanting`; `upādāna` is rendered `taking personally`;
   `bhava` is rendered `becoming`; `jāti` is rendered `birth`;
   `jarāmaraṇa` is rendered `ageing and dying`; `paññatti` and related
@@ -84,13 +84,13 @@ If, when asked, 'Is there ignorant wanting because of this conditionality?'
 they should answer, 'There is.'
 
 If they ask, 'What is the condition for ignorant wanting?' they should answer,
-'Felt experience is the condition for ignorant wanting.'
+'Feeling is the condition for ignorant wanting.'
 
-If, when asked, 'Is there felt experience because of this conditionality?' they
+If, when asked, 'Is there feeling because of this conditionality?' they
 should answer, 'There is.'
 
-If they ask, 'What is the condition for felt experience?' they should answer,
-'Contact is the condition for felt experience.'
+If they ask, 'What is the condition for feeling?' they should answer,
+'Contact is the condition for feeling.'
 
 If, when asked, 'Is there contact because of this conditionality?' they should
 answer, 'There is.'
@@ -115,8 +115,8 @@ So, Ānanda:
 Name-and-form is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -193,28 +193,28 @@ wanting, would taking personally be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for taking personally, namely ignorant wanting.
 
-### Felt Experience as Condition for Ignorant Wanting
+### Feeling as Condition for Ignorant Wanting
 
-"It was said, 'Felt experience is the condition for ignorant wanting.'
+"It was said, 'Feeling is the condition for ignorant wanting.'
 
-This is the way to understand how felt experience is the condition for
+This is the way to understand how feeling is the condition for
 ignorant wanting.
 
-If there were no felt experience at all, in any way, of anyone anywhere -
-felt experience born of eye-contact, ear-contact, nose-contact, tongue-contact,
-body-contact, or mind-contact - then with felt experience wholly absent, with
-the quenching of felt experience, would ignorant wanting be found?"
+If there were no feeling at all, in any way, of anyone anywhere -
+feeling born of eye-contact, ear-contact, nose-contact, tongue-contact,
+body-contact, or mind-contact - then with feeling wholly absent, with
+the quenching of feeling, would ignorant wanting be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for ignorant wanting, namely felt experience.
+this is the condition for ignorant wanting, namely feeling.
 
-### From Felt Experience to Conflict
+### From Feeling to Conflict
 
 "So, Ānanda:
 
-depending on felt experience, there is ignorant wanting;
+depending on feeling, there is ignorant wanting;
 depending on ignorant wanting, searching;
 depending on searching, gain;
 depending on gain, evaluation;
@@ -331,24 +331,23 @@ quenching of ignorant wanting, would searching be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for searching, namely ignorant wanting.
 
-So, Ānanda, these two dhammas meet at the two aspects of felt experience.
+So, Ānanda, these two dhammas meet at the two aspects of feeling.
 
-### Contact as Condition for Felt Experience
+### Contact as Condition for Feeling
 
-"It was said, 'Contact is the condition for felt experience.'
+"It was said, 'Contact is the condition for feeling.'
 
-This is the way to understand how contact is the condition for felt
-experience.
+This is the way to understand how contact is the condition for feeling.
 
 If there were no contact at all, in any way, of anyone anywhere - eye-contact,
 ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact -
-then with contact wholly absent, with the quenching of contact, would felt
-experience be found?"
+then with contact wholly absent, with the quenching of contact, would feeling
+be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for felt experience, namely contact.
+this is the condition for feeling, namely contact.
 
 ### Name-and-Form as Condition for Contact
 
@@ -535,41 +534,42 @@ To this extent, Ānanda, they do not designate a self.
 
 "And to what extent does someone regard a self, Ānanda?
 
-Someone regards felt experience as self:
+Someone regards feeling as self:
 
-'Felt experience is my self.'
-
-Or they regard self in this way:
-
-'Felt experience is not my self. My self does not feel.'
+'Feeling is my self.'
 
 Or they regard self in this way:
 
-'Felt experience is not my self. Nor is my self without felt experience. My
-self feels, for my self has the nature of felt experience.'
+'Feeling is not my self. My self does not feel.'
+
+Or they regard self in this way:
+
+'Feeling is not my self. Nor is my self without feeling. My
+self feels, for my self has the nature of feeling.'
 
 "Ānanda, when someone says:
 
-'Felt experience is my self,'
+'Feeling is my self,'
 
 they should be told:
 
-'Friend, there are these three feelings: pleasant feeling, painful feeling, and
+'Friend, there are these three feelings: pleasant feeling, unpleasant feeling,
+and
 mixed feeling. Which of these three feelings do you regard as self?'
 
-When someone feels pleasant feeling, they do not at that time feel painful
+When someone feels pleasant feeling, they do not at that time feel unpleasant
 feeling or mixed feeling. At that time they feel only pleasant feeling.
 
-When someone feels painful feeling, they do not at that time feel pleasant
-feeling or mixed feeling. At that time they feel only painful feeling.
+When someone feels unpleasant feeling, they do not at that time feel pleasant
+feeling or mixed feeling. At that time they feel only unpleasant feeling.
 
 When someone feels mixed feeling, they do not at that time feel pleasant
-feeling or painful feeling. At that time they feel only mixed feeling.
+feeling or unpleasant feeling. At that time they feel only mixed feeling.
 
 Pleasant feeling, Ānanda, is impermanent, conditioned, dependently arisen,
 liable to wearing away, passing away, fading, and quenching.
 
-Painful feeling is impermanent, conditioned, dependently arisen, liable to
+Unpleasant feeling is impermanent, conditioned, dependently arisen, liable to
 wearing away, passing away, fading, and quenching.
 
 Mixed feeling is impermanent, conditioned, dependently arisen, liable to
@@ -580,9 +580,10 @@ Feeling pleasant feeling, they think, 'This is my self.'
 With the quenching of that very pleasant feeling, they think, 'My self has gone
 away.'
 
-Feeling painful feeling, they think, 'This is my self.'
+Feeling unpleasant feeling, they think, 'This is my self.'
 
-With the quenching of that very painful feeling, they think, 'My self has gone
+With the quenching of that very unpleasant feeling, they think, 'My self has
+gone
 away.'
 
 Feeling mixed feeling, they think, 'This is my self.'
@@ -590,48 +591,48 @@ Feeling mixed feeling, they think, 'This is my self.'
 With the quenching of that very mixed feeling, they think, 'My self has gone
 away.'
 
-So, in this very life, someone who says, 'Felt experience is my self,' regards
+So, in this very life, someone who says, 'Feeling is my self,' regards
 self as impermanent, mixed with pleasant and painful experience, and liable to
 arising and passing away.
 
-Therefore, Ānanda, it does not fit to regard felt experience as self.
+Therefore, Ānanda, it does not fit to regard feeling as self.
 
 "Ānanda, when someone says:
 
-'Felt experience is not my self. My self does not feel,'
+'Feeling is not my self. My self does not feel,'
 
 they should be told:
 
-'Friend, where there is no felt experience at all, could there be this:
+'Friend, where there is no feeling at all, could there be this:
 "I am this"?'
 
 "No, bhante."
 
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Felt
-experience is not my self. My self does not feel.'
+"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
+not my self. My self does not feel.'
 
 "Ānanda, when someone says:
 
-'Felt experience is not my self. Nor is my self without felt experience. My
-self feels, for my self has the nature of felt experience,'
+'Feeling is not my self. Nor is my self without feeling. My
+self feels, for my self has the nature of feeling,'
 
 they should be told:
 
-'Friend, if felt experience were wholly and completely quenched without
-remainder, then with felt experience wholly absent, with the quenching of felt
-experience, could there be this: "I am this"?'
+'Friend, if feeling were wholly and completely quenched without
+remainder, then with feeling wholly absent, with the quenching of feeling,
+could there be this: "I am this"?'
 
 "No, bhante."
 
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Felt
-experience is not my self. Nor is my self without felt experience. My self
-feels, for my self has the nature of felt experience.'
+"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
+not my self. Nor is my self without feeling. My self
+feels, for my self has the nature of feeling.'
 
 ### Released from the Self-Views
 
-"Ānanda, when a bhikkhu does not regard felt experience as self, does not
+"Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
-self feels, for my self has the nature of felt experience' - then, not
+self feels, for my self has the nature of feeling' - then, not
 regarding in this way, they do not take anything personally in the world.
 
 Not taking anything personally, they are not agitated.
@@ -788,8 +789,8 @@ the sphere of neither-recognition-nor-non-recognition.
 This is the seventh release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and felt
-experience.
+recognition, they enter and remain in the cessation of recognition and
+feeling.
 
 This is the eighth release.
 

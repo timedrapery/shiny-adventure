@@ -17,8 +17,8 @@
 - House choices that most affect this sutta: `āhāra` is rendered `nutriment`
   and the four members keep their governed compound renderings
   (`edible-food nutriment`, `contact nutriment`, `mental-intention nutriment`,
-  `knowing nutriment`); `taṇhā` is `ignorant wanting`; `vedanā` is `felt
-  experience`; `saḷāyatana` is `six fields of experience`; `saṅkhārā` is
+  `knowing nutriment`); `taṇhā` is `ignorant wanting`; `vedanā` is `feeling`;
+  `saḷāyatana` is `six fields of experience`; `saṅkhārā` is
   `putting things together`; `viññāṇa` is `knowing`; and `nidāna` takes its
   recorded source-context rendering rather than the `link` default.
 - The source abridges the dependent-arising chain with `…pe…` at both ends.
@@ -62,10 +62,10 @@ born from ignorant wanting, and ignorant wanting produces them.
 And this ignorant wanting, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
-Felt experience is its source, felt experience is its origin; it is born from
-felt experience, and felt experience produces it.
+Feeling is its source, feeling is its origin; it is born from
+feeling, and feeling produces it.
 
-And this felt experience, bhikkhus — what is its source? What is its origin?
+And this feeling, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
 Contact is its source, contact is its origin; it is born from contact, and
@@ -110,8 +110,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -126,8 +126,8 @@ When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
 When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
-When contact quenches, felt experience quenches.
-When felt experience quenches, ignorant wanting quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, taking personally quenches.
 When taking personally quenches, becoming quenches.
 When becoming quenches, birth quenches.

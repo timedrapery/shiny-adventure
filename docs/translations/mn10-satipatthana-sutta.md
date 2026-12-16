@@ -10,7 +10,7 @@
   data.
 - House choices that most affect this sutta: `satipaṭṭhāna` is rendered
   `establishment of sati`; `sati` is rendered `remembering`; `sampajañña` is
-  rendered `clear knowing`; `vedanā` is rendered `felt experience`; `citta` is
+  rendered `clear knowing`; `vedanā` is rendered `feeling`; `citta` is
   rendered `heart`; `dhamma` remains untranslated where English would
   narrow it too quickly; `nīvaraṇa` family language uses `hindrance`;
   `upādāna` remains `taking personally`; and `nibbāna` remains untranslated.
@@ -46,7 +46,7 @@ A bhikkhu remains observing the body in relation to the body, ardent, with
 clear knowing, with remembering, and with coveting and distress about the world
 put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -199,37 +199,37 @@ personally.
 
 That is how a bhikkhu remains observing the body in relation to the body."
 
-### Contemplation of Felt Experience
+### Contemplation of Feeling
 
-"And how does a bhikkhu remain observing felt experience in relation to felt
-experience?
+"And how does a bhikkhu remain observing feeling in relation to feeling?
 
 When a bhikkhu feels pleasant feeling, they know: 'I feel pleasant feeling.'
-When they feel painful feeling, they know: 'I feel painful feeling.' When they
+When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.'
+When they
 feel mixed feeling, they know: 'I feel mixed feeling.'
 
 When they feel worldly pleasant feeling, they know: 'I feel worldly pleasant
 feeling.' When they feel unworldly pleasant feeling, they know: 'I feel
 unworldly pleasant feeling.'
 
-When they feel worldly painful feeling, they know: 'I feel worldly painful
-feeling.' When they feel unworldly painful feeling, they know: 'I feel
-unworldly painful feeling.'
+When they feel worldly unpleasant feeling, they know: 'I feel worldly
+unpleasant
+feeling.' When they feel unworldly unpleasant feeling, they know: 'I feel
+unworldly unpleasant feeling.'
 
 When they feel worldly mixed feeling, they know: 'I feel worldly mixed
 feeling.' When they feel unworldly mixed feeling, they know: 'I feel unworldly
 mixed feeling.'
 
-Then they remain observing felt experience as internal, observing felt
-experience as external, and observing felt experience as both internal and
-external. They remain observing arising qualities in felt experience, vanishing
-qualities in felt experience, and both arising and vanishing qualities in felt
-experience. Or remembering is simply present: 'There is felt experience,' just
+Then they remain observing feeling as internal, observing feeling as external,
+and observing feeling as both internal and
+external. They remain observing arising qualities in feeling, vanishing
+qualities in feeling, and both arising and vanishing qualities in feeling. Or
+remembering is simply present: 'There is feeling,' just
 enough for knowing and for remembering. They stay without depending on anything
 and do not take anything in the world personally.
 
-That is how a bhikkhu remains observing felt experience in relation to felt
-experience."
+That is how a bhikkhu remains observing feeling in relation to feeling."
 
 ### Contemplation of the Heart
 
@@ -332,8 +332,8 @@ heaps?
 A bhikkhu discerns:
 
 - 'This is form; this is the arising of form; this is the vanishing of form.'
-- 'This is felt experience; this is the arising of felt experience; this is
-  the vanishing of felt experience.'
+- 'This is feeling; this is the arising of feeling; this is
+  the vanishing of feeling.'
 - 'This is recognition; this is the arising of recognition; this is the
   vanishing of recognition.'
 - 'These are putting-together activities; this is the arising of

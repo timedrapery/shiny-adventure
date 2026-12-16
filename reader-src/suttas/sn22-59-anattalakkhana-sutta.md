@@ -7,7 +7,7 @@
 
 *SN 22.59, the Anattalakkhaṇa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,016 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,001 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -49,8 +49,8 @@ This passage is not trying to prove that nobody exists. It asks whether these fi
 <dl class="reader-guide__terms">
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>putting-together activities</dfn></dt>
@@ -90,15 +90,15 @@ But because form is not-self, form leads to affliction, and it is not
 possible to say of form: 'May my form be like this; may my form not be like
 that.'
 
-Felt experience is not-self.
+Feeling is not-self.
 
-For if felt experience were self, felt experience would not lead to
-affliction, and it would be possible to say of felt experience: 'May my felt
-experience be like this; may my felt experience not be like that.'
+For if feeling were self, feeling would not lead to
+affliction, and it would be possible to say of feeling: 'May my feeling be
+like this; may my feeling not be like that.'
 
-But because felt experience is not-self, felt experience leads to affliction,
-and it is not possible to say of felt experience: 'May my felt experience be
-like this; may my felt experience not be like that.'
+But because feeling is not-self, feeling leads to affliction,
+and it is not possible to say of feeling: 'May my feeling be
+like this; may my feeling not be like that.'
 
 Recognition is not-self.
 
@@ -147,7 +147,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
 
-"Is felt experience permanent or impermanent?"
+"Is feeling permanent or impermanent?"
 
 "Impermanent, bhante."
 
@@ -206,9 +206,9 @@ internal or external, coarse or subtle, inferior or superior, far or near:
 all form should be seen with right discernment as it has come to be: 'This is
 not mine, I am not this, this is not my self.'
 
-Any kind of felt experience there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all felt
-experience should be seen with right discernment as it has come to be: 'This
+Any kind of feeling there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all feeling
+should be seen with right discernment as it has come to be: 'This
 is not mine, I am not this, this is not my self.'
 
 Any kind of recognition there is, past, future, or present, internal or
@@ -229,7 +229,7 @@ this, this is not my self.'"
 ### Disenchantment, Fading, And Release
 
 "Seeing this, bhikkhus, a learned noble disciple becomes disenchanted with
-form, felt experience, recognition, putting-together activities, and knowing.
+form, feeling, recognition, putting-together activities, and knowing.
 
 Being disenchanted, they fade. Through fading, they are released.
 
@@ -261,12 +261,12 @@ personally.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heaps</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.</dd>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -293,7 +293,7 @@ personally.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-59-anattalakkhana-sutta-notes.md)
-- **Text last revised:** 2026-08-24 · body version `5930c6f6`
+- **Text last revised:** 2026-12-16 · body version `7b535ba2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.59) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -314,7 +314,7 @@ personally.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.

@@ -34,7 +34,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `nandī` remains `relishing`. The prose is not objecting to memory or planning
   by themselves; the repeated pivot is finding something to relish in a past
   or imagined future version of the fivefold experiential field.
-- The five members remain `form`, `felt experience`, `recognition`, `putting
+- The five members remain `form`, `feeling`, `recognition`, `putting
   things together`, and `knowing`. The personal predication of `saṅkhāro` is
   verbalized as `how I put things together` in the past and future sections,
   following the plain-English rule to prefer a natural verb where the lexical
@@ -84,7 +84,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - The discourse's practical point is narrower and sharper than the modern
   slogan `live in the present`. Someone can be preoccupied with the present by
-  taking form, felt experience, recognition, putting things together, or
+  taking form, feeling, recognition, putting things together, or
   knowing as self.
 - The alternative is not passivity. The verse calls for clear seeing and work
   today, sustained without tiring through day and night.

@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,449 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,403 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -82,13 +82,13 @@ If, when asked, 'Is there ignorant wanting because of this conditionality?'
 they should answer, 'There is.'
 
 If they ask, 'What is the condition for ignorant wanting?' they should answer,
-'Felt experience is the condition for ignorant wanting.'
+'Feeling is the condition for ignorant wanting.'
 
-If, when asked, 'Is there felt experience because of this conditionality?' they
+If, when asked, 'Is there feeling because of this conditionality?' they
 should answer, 'There is.'
 
-If they ask, 'What is the condition for felt experience?' they should answer,
-'Contact is the condition for felt experience.'
+If they ask, 'What is the condition for feeling?' they should answer,
+'Contact is the condition for feeling.'
 
 If, when asked, 'Is there contact because of this conditionality?' they should
 answer, 'There is.'
@@ -113,8 +113,8 @@ So, Ānanda:
 Name-and-form is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -191,28 +191,28 @@ wanting, would taking personally be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for taking personally, namely ignorant wanting.
 
-### Felt Experience as Condition for Ignorant Wanting
+### Feeling as Condition for Ignorant Wanting
 
-"It was said, 'Felt experience is the condition for ignorant wanting.'
+"It was said, 'Feeling is the condition for ignorant wanting.'
 
-This is the way to understand how felt experience is the condition for
+This is the way to understand how feeling is the condition for
 ignorant wanting.
 
-If there were no felt experience at all, in any way, of anyone anywhere -
-felt experience born of eye-contact, ear-contact, nose-contact, tongue-contact,
-body-contact, or mind-contact - then with felt experience wholly absent, with
-the quenching of felt experience, would ignorant wanting be found?"
+If there were no feeling at all, in any way, of anyone anywhere -
+feeling born of eye-contact, ear-contact, nose-contact, tongue-contact,
+body-contact, or mind-contact - then with feeling wholly absent, with
+the quenching of feeling, would ignorant wanting be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for ignorant wanting, namely felt experience.
+this is the condition for ignorant wanting, namely feeling.
 
-### From Felt Experience to Conflict
+### From Feeling to Conflict
 
 "So, Ānanda:
 
-depending on felt experience, there is ignorant wanting;
+depending on feeling, there is ignorant wanting;
 depending on ignorant wanting, searching;
 depending on searching, gain;
 depending on gain, evaluation;
@@ -329,24 +329,23 @@ quenching of ignorant wanting, would searching be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for searching, namely ignorant wanting.
 
-So, Ānanda, these two dhammas meet at the two aspects of felt experience.
+So, Ānanda, these two dhammas meet at the two aspects of feeling.
 
-### Contact as Condition for Felt Experience
+### Contact as Condition for Feeling
 
-"It was said, 'Contact is the condition for felt experience.'
+"It was said, 'Contact is the condition for feeling.'
 
-This is the way to understand how contact is the condition for felt
-experience.
+This is the way to understand how contact is the condition for feeling.
 
 If there were no contact at all, in any way, of anyone anywhere - eye-contact,
 ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact -
-then with contact wholly absent, with the quenching of contact, would felt
-experience be found?"
+then with contact wholly absent, with the quenching of contact, would feeling
+be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for felt experience, namely contact.
+this is the condition for feeling, namely contact.
 
 ### Name-and-Form as Condition for Contact
 
@@ -533,41 +532,42 @@ To this extent, Ānanda, they do not designate a self.
 
 "And to what extent does someone regard a self, Ānanda?
 
-Someone regards felt experience as self:
+Someone regards feeling as self:
 
-'Felt experience is my self.'
-
-Or they regard self in this way:
-
-'Felt experience is not my self. My self does not feel.'
+'Feeling is my self.'
 
 Or they regard self in this way:
 
-'Felt experience is not my self. Nor is my self without felt experience. My
-self feels, for my self has the nature of felt experience.'
+'Feeling is not my self. My self does not feel.'
+
+Or they regard self in this way:
+
+'Feeling is not my self. Nor is my self without feeling. My
+self feels, for my self has the nature of feeling.'
 
 "Ānanda, when someone says:
 
-'Felt experience is my self,'
+'Feeling is my self,'
 
 they should be told:
 
-'Friend, there are these three feelings: pleasant feeling, painful feeling, and
+'Friend, there are these three feelings: pleasant feeling, unpleasant feeling,
+and
 mixed feeling. Which of these three feelings do you regard as self?'
 
-When someone feels pleasant feeling, they do not at that time feel painful
+When someone feels pleasant feeling, they do not at that time feel unpleasant
 feeling or mixed feeling. At that time they feel only pleasant feeling.
 
-When someone feels painful feeling, they do not at that time feel pleasant
-feeling or mixed feeling. At that time they feel only painful feeling.
+When someone feels unpleasant feeling, they do not at that time feel pleasant
+feeling or mixed feeling. At that time they feel only unpleasant feeling.
 
 When someone feels mixed feeling, they do not at that time feel pleasant
-feeling or painful feeling. At that time they feel only mixed feeling.
+feeling or unpleasant feeling. At that time they feel only mixed feeling.
 
 Pleasant feeling, Ānanda, is impermanent, conditioned, dependently arisen,
 liable to wearing away, passing away, fading, and quenching.
 
-Painful feeling is impermanent, conditioned, dependently arisen, liable to
+Unpleasant feeling is impermanent, conditioned, dependently arisen, liable to
 wearing away, passing away, fading, and quenching.
 
 Mixed feeling is impermanent, conditioned, dependently arisen, liable to
@@ -578,9 +578,10 @@ Feeling pleasant feeling, they think, 'This is my self.'
 With the quenching of that very pleasant feeling, they think, 'My self has gone
 away.'
 
-Feeling painful feeling, they think, 'This is my self.'
+Feeling unpleasant feeling, they think, 'This is my self.'
 
-With the quenching of that very painful feeling, they think, 'My self has gone
+With the quenching of that very unpleasant feeling, they think, 'My self has
+gone
 away.'
 
 Feeling mixed feeling, they think, 'This is my self.'
@@ -588,48 +589,48 @@ Feeling mixed feeling, they think, 'This is my self.'
 With the quenching of that very mixed feeling, they think, 'My self has gone
 away.'
 
-So, in this very life, someone who says, 'Felt experience is my self,' regards
+So, in this very life, someone who says, 'Feeling is my self,' regards
 self as impermanent, mixed with pleasant and painful experience, and liable to
 arising and passing away.
 
-Therefore, Ānanda, it does not fit to regard felt experience as self.
+Therefore, Ānanda, it does not fit to regard feeling as self.
 
 "Ānanda, when someone says:
 
-'Felt experience is not my self. My self does not feel,'
+'Feeling is not my self. My self does not feel,'
 
 they should be told:
 
-'Friend, where there is no felt experience at all, could there be this:
+'Friend, where there is no feeling at all, could there be this:
 "I am this"?'
 
 "No, bhante."
 
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Felt
-experience is not my self. My self does not feel.'
+"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
+not my self. My self does not feel.'
 
 "Ānanda, when someone says:
 
-'Felt experience is not my self. Nor is my self without felt experience. My
-self feels, for my self has the nature of felt experience,'
+'Feeling is not my self. Nor is my self without feeling. My
+self feels, for my self has the nature of feeling,'
 
 they should be told:
 
-'Friend, if felt experience were wholly and completely quenched without
-remainder, then with felt experience wholly absent, with the quenching of felt
-experience, could there be this: "I am this"?'
+'Friend, if feeling were wholly and completely quenched without
+remainder, then with feeling wholly absent, with the quenching of feeling,
+could there be this: "I am this"?'
 
 "No, bhante."
 
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Felt
-experience is not my self. Nor is my self without felt experience. My self
-feels, for my self has the nature of felt experience.'
+"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
+not my self. Nor is my self without feeling. My self
+feels, for my self has the nature of feeling.'
 
 ### Released from the Self-Views
 
-"Ānanda, when a bhikkhu does not regard felt experience as self, does not
+"Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
-self feels, for my self has the nature of felt experience' - then, not
+self feels, for my self has the nature of feeling' - then, not
 regarding in this way, they do not take anything personally in the world.
 
 Not taking anything personally, they are not agitated.
@@ -786,8 +787,8 @@ the sphere of neither-recognition-nor-non-recognition.
 This is the seventh release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and felt
-experience.
+recognition, they enter and remain in the cessation of recognition and
+feeling.
 
 This is the eighth release.
 
@@ -845,8 +846,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
@@ -860,7 +861,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
-<dd>A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>outflow</dfn></dt>
@@ -901,7 +902,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `35587dfc`
+- **Text last revised:** 2026-12-16 · body version `8fec8fe8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -933,14 +934,14 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
-*[mixed feeling]: A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

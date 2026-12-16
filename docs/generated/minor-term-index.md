@@ -299,7 +299,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [dukkha-sabbe-sankhara](../../terms/minor/dukkha-sabbe-sankhara.json) | dukkhā sabbasaṅkhārā | all that has been put together is unsatisfactory | reviewed | three-marks, formula, translation-sensitive |
 | [dukkha-samudaya](../../terms/minor/dukkha-samudaya.json) | dukkhasamudaya | origin of dissatisfaction | reviewed | four-noble-truths, core-doctrine, translation-sensitive |
 | [dukkha-sanna](../../terms/minor/dukkha-sanna.json) | dukkha-sanna | recognition of dissatisfaction | reviewed | meditative-development, liberation, three-marks |
-| [dukkha-vedana](../../terms/minor/dukkha-vedana.json) | dukkhavedanā | painful feeling | reviewed | aggregates |
+| [dukkha-vedana](../../terms/minor/dukkha-vedana.json) | dukkhavedanā | unpleasant feeling | reviewed | aggregates |
 | [dukkhanupassana](../../terms/minor/dukkhanupassana.json) | dukkhānupassanā | contemplation of dissatisfaction | reviewed | core-practice, meditative-development, three-marks |
 | [duta](../../terms/minor/duta.json) | dūta | messenger | reviewed | persons |
 | [dutiya-jhana](../../terms/minor/dutiya-jhana.json) | dutiya-jhāna | second mental theme | reviewed | meditative-development, jhana-factors |
@@ -529,8 +529,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [mn141-four-truths-analysis-opening](../../terms/minor/mn141-four-truths-analysis-opening.json) | catunnaṁ ariyasaccānaṁ ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ | the explaining, teaching, laying out, establishing, opening up, analyzing, and making clear of the four noble truths | reviewed | four-noble-truths, formula, translation-sensitive |
 | [mn141-tanha-release-tail](../../terms/minor/mn141-tanha-release-tail.json) | yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo | the complete fading and quenching of that very ignorant wanting: giving it up, relinquishing it, freedom, non-attachment | reviewed | four-noble-truths, formula, translation-sensitive, liberation |
 | [mn148-mixed-feeling-undiscerned-response](../../terms/minor/mn148-mixed-feeling-undiscerned-response.json) | adukkhamasukhāya vedanāya phuṭṭho samāno tassā vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ na pajānāti | when mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | reviewed | core-practice, sense-fields, translation-sensitive |
-| [mn148-painful-feeling-trained-response](../../terms/minor/mn148-painful-feeling-trained-response.json) | dukkhāya vedanāya phuṭṭho samāno na socati na kilamati na paridevati na uraṁtadati na sammohaṁ āpajjati | when painful feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings | reviewed | core-practice, sense-fields, translation-sensitive |
-| [mn148-painful-feeling-untrained-response](../../terms/minor/mn148-painful-feeling-untrained-response.json) | dukkhāya vedanāya phuṭṭho samāno socati kilamati paridevati uraṁtadati sammohaṁ āpajjati | when painful feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings | reviewed | core-practice, sense-fields, translation-sensitive |
+| [mn148-painful-feeling-trained-response](../../terms/minor/mn148-painful-feeling-trained-response.json) | dukkhāya vedanāya phuṭṭho samāno na socati na kilamati na paridevati na uraṁtadati na sammohaṁ āpajjati | when unpleasant feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings | reviewed | core-practice, sense-fields, translation-sensitive |
+| [mn148-painful-feeling-untrained-response](../../terms/minor/mn148-painful-feeling-untrained-response.json) | dukkhāya vedanāya phuṭṭho samāno socati kilamati paridevati uraṁtadati sammohaṁ āpajjati | when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings | reviewed | core-practice, sense-fields, translation-sensitive |
 | [mn148-pleasant-feeling-trained-response](../../terms/minor/mn148-pleasant-feeling-trained-response.json) | sukhāya vedanāya phuṭṭho samāno na abhinandati na abhivadati na ajjhosāya tiṭṭhati | when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally | reviewed | core-practice, sense-fields, translation-sensitive |
 | [moggallana](../../terms/minor/moggallana.json) | Moggallāna | Moggallāna | reviewed | persons |
 | [moghapurisa](../../terms/minor/moghapurisa.json) | moghapurisa | stupid man | reviewed | persons, translation-sensitive |
@@ -693,7 +693,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [phassa-dhatu](../../terms/minor/phassa-dhatu.json) | phassa-dhātu | contact element | reviewed | core-doctrine |
 | [phassa-nirodha](../../terms/minor/phassa-nirodha.json) | phassa-nirodha | quenching of contact | reviewed | dependent-origination, liberation |
 | [phassa-paccaya](../../terms/minor/phassa-paccaya.json) | phassa-paccaya | contact as condition | reviewed | dependent-origination, causality |
-| [phassapaccaya-vedana](../../terms/minor/phassapaccaya-vedana.json) | phassapaccayā vedanā | contact is the condition for felt experience | stable | dependent-origination, causality, translation-sensitive |
+| [phassapaccaya-vedana](../../terms/minor/phassapaccaya-vedana.json) | phassapaccayā vedanā | contact is the condition for feeling | stable | dependent-origination, causality, translation-sensitive |
 | [phassayatana](../../terms/minor/phassayatana.json) | phassāyatana | contact field | reviewed | core-doctrine |
 | [photthabba-tanha](../../terms/minor/photthabba-tanha.json) | photthabba-tanha | craving for touches | reviewed | core-doctrine, mental-qualities |
 | [photthabbatana](../../terms/minor/photthabbatana.json) | phoṭṭhabbāyatana | tangible sense field | reviewed | sense-fields |
@@ -803,7 +803,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sanna-dhatu](../../terms/minor/sanna-dhatu.json) | saññā-dhātu | recognition element | reviewed | core-doctrine |
 | [sanna-vibhuta](../../terms/minor/sanna-vibhuta.json) | saññā vibhūtā hoti | recognition has vanished | reviewed | formula, core-practice |
 | [sannakkhandha](../../terms/minor/sannakkhandha.json) | saññākkhandha | recognition heap | stable | aggregates, translation-sensitive |
-| [sannavedayitanirodha](../../terms/minor/sannavedayitanirodha.json) | saññāvedayitanirodha | cessation of recognition and felt experience | reviewed | core-practice, mental-theme |
+| [sannavedayitanirodha](../../terms/minor/sannavedayitanirodha.json) | saññāvedayitanirodha | cessation of recognition and feeling | reviewed | core-practice, mental-theme |
 | [santosa](../../terms/minor/santosa.json) | santosa | contentment | reviewed | mental-qualities |
 | [santutthi](../../terms/minor/santutthi.json) | santuṭṭhi | contentment | reviewed | core-practice |
 | [sappurisa-dhamma](../../terms/minor/sappurisa-dhamma.json) | sappurisadhamma | qualities of a good person | reviewed | ethics, persons, core-practice |
@@ -951,13 +951,13 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vayo-dhatu](../../terms/minor/vayo-dhatu.json) | vayo-dhatu | wind element | reviewed | embodiment, core-doctrine |
 | [vayo-kasina](../../terms/minor/vayo-kasina.json) | vāyo-kasiṇa | air kasina | reviewed | meditative-development |
 | [vayo](../../terms/minor/vayo.json) | vayo | wind | reviewed | embodiment, core-doctrine |
-| [vedana-dhatu](../../terms/minor/vedana-dhatu.json) | vedanā-dhātu | felt-experience element | reviewed | core-doctrine |
-| [vedana-nirodha](../../terms/minor/vedana-nirodha.json) | vedana-nirodha | quenching of felt experience | reviewed | dependent-origination, liberation |
-| [vedana-paccaya](../../terms/minor/vedana-paccaya.json) | vedana-paccaya | felt experience as condition | reviewed | dependent-origination, causality |
-| [vedana-samudaya](../../terms/minor/vedana-samudaya.json) | vedanāsamudaya | origin of felt experience | reviewed | dependent-origination, translation-sensitive |
-| [vedanakkhandha](../../terms/minor/vedanakkhandha.json) | vedanākkhandha | felt-experience heap | stable | aggregates, translation-sensitive |
-| [vedananupassana](../../terms/minor/vedananupassana.json) | vedanānupassanā | contemplation of felt experience | reviewed | core-practice |
-| [vedanapaccaya-tanha](../../terms/minor/vedanapaccaya-tanha.json) | vedanāpaccayā taṇhā | felt experience is the condition for ignorant wanting | stable | dependent-origination, causality, translation-sensitive |
+| [vedana-dhatu](../../terms/minor/vedana-dhatu.json) | vedanā-dhātu | feeling element | reviewed | core-doctrine |
+| [vedana-nirodha](../../terms/minor/vedana-nirodha.json) | vedana-nirodha | quenching of feeling | reviewed | dependent-origination, liberation |
+| [vedana-paccaya](../../terms/minor/vedana-paccaya.json) | vedana-paccaya | feeling as condition | reviewed | dependent-origination, causality |
+| [vedana-samudaya](../../terms/minor/vedana-samudaya.json) | vedanāsamudaya | origin of feeling | reviewed | dependent-origination, translation-sensitive |
+| [vedanakkhandha](../../terms/minor/vedanakkhandha.json) | vedanākkhandha | feeling heap | stable | aggregates, translation-sensitive |
+| [vedananupassana](../../terms/minor/vedananupassana.json) | vedanānupassanā | contemplation of feeling | reviewed | core-practice |
+| [vedanapaccaya-tanha](../../terms/minor/vedanapaccaya-tanha.json) | vedanāpaccayā taṇhā | feeling is the condition for ignorant wanting | stable | dependent-origination, causality, translation-sensitive |
 | [vedanaya-samudayanca-atthangamanca-assadanca-adinavanca-nissarananca-yathabhutam-pajanati](../../terms/minor/vedanaya-samudayanca-atthangamanca-assadanca-adinavanca-nissarananca-yathabhutam-pajanati.json) | vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti | they discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | reviewed | core-practice, translation-sensitive, sense-fields, knowledge-cluster |
 | [vera](../../terms/minor/vera.json) | vera | enmity | reviewed | mental-qualities |
 | [vessa](../../terms/minor/vessa.json) | vessa | merchant-householder | reviewed | persons |
@@ -1020,7 +1020,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [yakana](../../terms/minor/yakana.json) | yakana | liver | reviewed | embodiment, meditative-development |
 | [yakkha](../../terms/minor/yakkha.json) | yakkha | yakkha | reviewed | persons |
 | [yam-aniccam-tam-dukkham-yam-dukkham-tad-anatta](../../terms/minor/yam-aniccam-tam-dukkham-yam-dukkham-tad-anatta.json) | yaṃ aniccaṃ taṃ dukkhaṃ; yaṃ dukkhaṃ tad anattā | what is impermanent is dissatisfaction; what is dissatisfaction is not-self | reviewed | three-marks, formula, translation-sensitive |
-| [yam-kinci-rupam-vedana-sanna-sankhara-vinnanam](../../terms/minor/yam-kinci-rupam-vedana-sanna-sankhara-vinnanam.json) | yaṃ kiñci rūpaṃ ... vedanā ... saññā ... saṅkhārā ... viññāṇaṃ | whatever form ... felt experience ... recognition ... putting-together activities ... knowing | stable | aggregates, formula, translation-sensitive |
+| [yam-kinci-rupam-vedana-sanna-sankhara-vinnanam](../../terms/minor/yam-kinci-rupam-vedana-sanna-sankhara-vinnanam.json) | yaṃ kiñci rūpaṃ ... vedanā ... saññā ... saṅkhārā ... viññāṇaṃ | whatever form ... feeling ... recognition ... putting-together activities ... knowing | stable | aggregates, formula, translation-sensitive |
 | [yam-papanceti-tato-nidanam-purisam-papanca-sanna-sankha-samudacaranti](../../terms/minor/yam-papanceti-tato-nidanam-purisam-papanca-sanna-sankha-samudacaranti.json) | yaṁ papañceti tato nidānaṁ purisaṁ papañcasaññāsaṅkhā samudācaranti | from what they proliferate about as the source, the recognitions and notions of proliferation sweep over a person | reviewed | core-doctrine, core-practice, translation-sensitive, verbal-knowing-cluster |
 | [yam-sanjanati-tam-vitakketi](../../terms/minor/yam-sanjanati-tam-vitakketi.json) | yaṁ sañjānāti taṁ vitakketi | what they recognize, they think about | reviewed | core-practice, translation-sensitive, verbal-knowing-cluster |
 | [yam-vedeti-tam-sanjanati](../../terms/minor/yam-vedeti-tam-sanjanati.json) | yaṁ vedeti taṁ sañjānāti | what they feel, they recognize | reviewed | core-practice, translation-sensitive, verbal-knowing-cluster |

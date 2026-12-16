@@ -92,7 +92,7 @@ source-audit calls, and edition notes that govern it.
   calming of bodily heaviness`. This is a local readability choice because no
   current term record requires a broader policy change.
 - The first mental-theme analysis keeps the five experiential categories in
-  their broad process forms: form, felt experience, recognition, putting
+  their broad process forms: form, feeling, recognition, putting
   things together, and knowing.
 - The formless-sphere analyses omit form from the contemplated categories,
   following the root's shift from `rūpagataṃ ... viññāṇagataṃ` to
@@ -127,7 +127,7 @@ source-audit calls, and edition notes that govern it.
 - The mental themes and formless spheres are not treated as final destinations.
   In each case the bhikkhu turns the heart back from whatever dhammas
   are present there and brings it to the element of the deathless.
-- The analysis of form, felt experience, recognition, putting things together,
+- The analysis of form, feeling, recognition, putting things together,
   and knowing keeps refined meditative experience inside the same
   impermanence, dissatisfaction, emptiness, and not-self scrutiny as ordinary
   experience.

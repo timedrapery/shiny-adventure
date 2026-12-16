@@ -11,7 +11,7 @@
   through.
 - The twelve links keep the repository's governed renderings: `ignorance`,
   `putting things together`, `knowing`, `name-and-form`, `six fields of
-  experience`, `contact`, `felt experience`, `ignorant wanting`, `taking
+  experience`, `contact`, `feeling`, `ignorant wanting`, `taking
   personally`, `becoming`, `birth`, and `ageing and dying`.
 - `idappaccayatā` is `conditionality`, following MN 26 and DN 15.
 - The source states the full frame for the first link and again for the last,
@@ -47,8 +47,8 @@ The same holds at every other step:
 - Becoming is the condition for birth.
 - Taking personally is the condition for becoming.
 - Ignorant wanting is the condition for taking personally.
-- Felt experience is the condition for ignorant wanting.
-- Contact is the condition for felt experience.
+- Feeling is the condition for ignorant wanting.
+- Contact is the condition for feeling.
 - The six fields of experience are the condition for contact.
 - Name-and-form is the condition for the six fields of experience.
 - Knowing is the condition for name-and-form.
@@ -79,7 +79,7 @@ So is every other item in the sequence:
 - becoming
 - taking personally
 - ignorant wanting
-- felt experience
+- feeling
 - contact
 - the six fields of experience
 - name-and-form

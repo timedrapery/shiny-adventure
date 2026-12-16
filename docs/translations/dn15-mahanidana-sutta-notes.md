@@ -41,9 +41,9 @@ source-audit calls, and edition notes that govern it.
 - `taṇhā` remains `ignorant wanting`, and the threefold sequence is rendered
   `ignorant wanting for sensuality`, `ignorant wanting for becoming`, and
   `ignorant wanting for non-becoming`.
-- `vedanā` remains `felt experience` in the main process language. The three
+- `vedanā` remains `feeling` in the main process language. The three
   named feeling registers use the existing minor records: `pleasant feeling`,
-  `painful feeling`, and `mixed feeling`.
+  `unpleasant feeling`, and `mixed feeling`.
 - `dukkha` remains `dissatisfaction`, including the `whole heap of
   dissatisfaction` formula.
 - `parinibbāyati` is rendered `personally reaches final nibbāna`, preserving
@@ -68,14 +68,14 @@ source-audit calls, and edition notes that govern it.
 - The repeated proof refrain renders `hetu`, `nidāna`, `samudaya`, and
   `paccaya` as `cause`, `source`, `origin`, and `condition`. This is
   document-local but intentionally stable throughout DN 15.
-- The conflict sequence after felt experience is rendered as:
+- The conflict sequence after feeling is rendered as:
   `searching`, `gain`, `evaluation`, `desire and passion`, `fixation`,
   `possession`, `stinginess`, and `guarding`. The current lexicon already
   controls `lābha`, `chandarāga`, and `macchariya`; the other English choices
   are document-local and should be promoted to supporting entries only if they
   recur as drift risks in later surfaces.
 - `ime dve dhammā dvayena vedanāya ekasamosaraṇā bhavanti` is rendered
-  `these two dhammas meet at the two aspects of felt experience`. The line is
+  `these two dhammas meet at the two aspects of feeling`. The line is
   kept compact because the root itself is compact and the exact referent of
   `two dhammas` should not be over-explained in the main translation.
 - `adhivacanasamphassa` and `paṭighasamphassa` are rendered
@@ -113,12 +113,11 @@ source-audit calls, and edition notes that govern it.
 - The contact analysis matters because it shows contact depending on
   designation and resistance structures within name-and-form. Contact is not
   treated as a bare collision between independent things.
-- The conflict sequence shows how felt experience can branch into searching,
+- The conflict sequence shows how feeling can branch into searching,
   gain, possession, guarding, and social harm. It is not a separate moral essay
   detached from dependent arising.
-- The felt-experience self-analysis blocks three common self-views: felt
-  experience as self, a non-feeling self, and a self that owns or has felt
-  experience.
+- The feeling self-analysis blocks three common self-views: feeling as self, a
+  non-feeling self, and a self that owns or has feeling.
 - The seven stations of knowing and two fields are governed as conditioned
   places where knowing stands, not as final attainments.
 - The eight releases culminate in two-sided release only when the outflows have

@@ -22,7 +22,7 @@ source-audit calls, and edition notes that govern it.
   is kept close to the source image rather than flattened into a generic sweet
   metaphor.
 - `phassa` remains `contact`.
-- `vedanā` remains `felt experience`.
+- `vedanā` remains `feeling`.
 - `saññā` remains `recognition`, and `sañjānāti` remains `recognizes`.
 - `vitakka` remains `thinking`.
 - `papañca` remains `proliferation`.
@@ -56,7 +56,7 @@ source-audit calls, and edition notes that govern it.
 - `yatonidānaṁ ... papañcasaññāsaṅkhā samudācaranti` is governed by the new MN
   18 phrase records rather than left as a document-local improvisation.
 - The six-door sequence keeps the full repo chain visible:
-  `contact -> felt experience -> recognition -> thinking -> proliferation`.
+  `contact -> feeling -> recognition -> thinking -> proliferation`.
   This is one of the most important reasons the sutta matters in this
   repository.
 - The `paññatti` sequence is not recast as `evidence of` or `concept of`.

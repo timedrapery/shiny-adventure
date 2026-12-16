@@ -80,18 +80,15 @@ class TranslationFormulaConsistencyTests(unittest.TestCase):
             translations.mkdir(parents=True)
             (translations / "sample.md").write_text(
                 "The same is true when a bhikkhu remains observing feelings in relation to\n"
-                "feelings.\n"
-                "For, bhikkhus, I say that this is one kind of\n"
-                "feeling.\n",
+                "feelings.\n",
                 encoding="utf-8",
             )
 
             report = formula_audit.build_report(repo_root, translations)
 
-        self.assertEqual(report["summary"]["matches"], 2)
+        self.assertEqual(report["summary"]["matches"], 1)
         labels = {finding["label"] for finding in report["findings"]}
         self.assertIn("observing feelings in relation to feelings", labels)
-        self.assertIn("one kind of feeling", labels)
 
     def test_build_report_flags_tanha_definition_drift(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

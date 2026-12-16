@@ -45,13 +45,13 @@ choices, source-audit calls, and edition notes that govern it.
   `manosancetana-ahara`, and `vinnana-ahara`. The nutriment teaching is the
   hinge between the Sāti episode and the full dependent-arising exposition:
   each nutriment traces back through the chain to ignorant wanting, and
-  ignorant wanting traces back through felt experience and contact to ignorance.
+  ignorant wanting traces back through feeling and contact to ignorance.
 - `upādāna` is rendered `taking personally` (house default). The dependent-
   arising chain reads: `ignorant wanting is the condition for taking
   personally; taking personally is the condition for becoming`. The ordinary
-  person's response pattern: `The relishing of felt experience — that is taking
+  person's response pattern: `The relishing of feeling — that is taking
   personally`. This rendering captures the self-referential grip — taking the
-  felt experience as mine, as belonging to me.
+  feeling as mine, as belonging to me.
 - `nīvaraṇa` is rendered `hindrance` (house default). The five are named
   individually: coveting (`abhijjhā`), ill will and malevolence
   (`byāpādapadosa`), dullness and drowsiness (`thinamiddha`), restlessness
@@ -60,8 +60,8 @@ choices, source-audit calls, and edition notes that govern it.
   the heart that weaken discernment."
 - `nandī` is rendered `relishing` (major lexicon entry). The key pivot in
   the ordinary-course section: "From this, relishing arises. The relishing of
-  felt experience — that is taking personally." And the cessation arc: "As a
-  result, the relishing of felt experience ceases. With the cessation of
+  feeling — that is taking personally." And the cessation arc: "As a
+  result, the relishing of feeling ceases. With the cessation of
   relishing, taking personally ceases."
 - `cetovimutti` is rendered `release of mind` (major lexicon entry).
   `paññāvimutti` is rendered `release through discernment` (major lexicon
@@ -119,7 +119,7 @@ All governing terms for MN 38 are covered by existing lexicon records:
 - `cetovimutti` → `release of mind` (major)
 - `paññāvimutti` → `release through discernment` (major)
 - `gandhabba` → `gandhabba` (minor, untranslated)
-- `vedanā` → `felt experience` (major)
+- `vedanā` → `feeling` (major)
 - `phassa` → `contact` (major)
 - `saḷāyatana` → `six sense fields` (major)
 - `nāmarūpa` → `name-and-form` (major)
@@ -172,7 +172,7 @@ All governing terms for MN 38 are covered by existing lexicon records:
   rendered `favoring and opposing`. `Anurodha` = going with, favoring what
   arises; `virodha` = opposing, resisting what arises. Together they name
   the two reactive poles — desire and aversion — that characterize the ordinary
-  person's relationship to felt experience.
+  person's relationship to feeling.
 - The jhāna formulas in mn38:39.2-5 are abbreviated in the Bilara
   (`…pe…` for the second, third, and fourth mental themes). These are expanded
   in full in the translation, following the established formulas used in MN 39
@@ -192,7 +192,7 @@ All governing terms for MN 38 are covered by existing lexicon records:
   rendering the question as `what is the origin, arising, birth, and source
   of`, answering it with `have ignorant wanting as their source`, and then
   compressing the remaining seven links into a prose chain
-  (`And felt experience — from contact`). The Pali of mn38:15.1-16.16 is
+  (`And feeling — from contact`). The Pali of mn38:15.1-16.16 is
   word-for-word identical to sn12.11:1.3-2.16, so the repository held one
   passage in two renderings. The passage now follows the governed formula and
   reads as SN 12.11 reads. The compression was also inconsistent with this

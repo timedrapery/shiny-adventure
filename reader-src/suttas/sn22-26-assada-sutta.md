@@ -7,7 +7,7 @@
 
 *SN 22.26, the Assāda Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 559 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 551 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -16,7 +16,7 @@
 Here the Buddha looks back to the time before his awakening and tells you what
 he was asking.
 
-He took each of the five *clung-to heaps* in turn (form, felt experience,
+He took each of the five *clung-to heaps* in turn (form, feeling,
 recognition, putting-together activities and knowing) and asked three
 questions of it. What is its *gratification*: what real satisfaction does it
 offer? What is its *danger*: what is wrong with leaning on it? And what is the
@@ -42,7 +42,7 @@ awakening, this thought arose in me:
 ### The Question
 
 'What is the gratification in form, what is the danger in it, and what is
-the escape from it? What is the gratification in felt experience, what is the
+the escape from it? What is the gratification in feeling, what is the
 danger in it, and what is the escape from it? What is the gratification in
 recognition, what is the danger in it, and what is the escape from it? What is
 the gratification in putting-together activities, what is the danger in them,
@@ -59,12 +59,12 @@ to change: this is the danger in form. The removal of desire and passion for
 form, the abandoning of desire and passion for form: this is the escape from
 form.
 
-The satisfaction and gladness that arise dependent on felt experience: this is
-the gratification in felt experience. That felt experience is impermanent,
-dissatisfactory, and subject to change: this is the danger in felt
-experience. The removal of desire and passion for felt experience, the
-abandoning of desire and passion for felt experience: this is the escape from
-felt experience.
+The satisfaction and gladness that arise dependent on feeling: this is
+the gratification in feeling. That feeling is impermanent,
+dissatisfactory, and subject to change: this is the danger in feeling. The
+removal of desire and passion for feeling, the
+abandoning of desire and passion for feeling: this is the escape from
+feeling.
 
 The satisfaction and gladness that arise dependent on recognition: this is the
 gratification in recognition. That recognition is impermanent,
@@ -123,8 +123,8 @@ The fifth discourse is finished.
 <dd>The five categories experience gets sorted into and then grasped as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.</dd>
 <dt><dfn>escape</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -147,7 +147,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-26-assada-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `ac14ba83`
+- **Text last revised:** 2026-12-16 · body version `d3fef4e4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.26) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -168,7 +168,7 @@ The fifth discourse is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.

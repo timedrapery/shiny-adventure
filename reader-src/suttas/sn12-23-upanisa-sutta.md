@@ -7,7 +7,7 @@
 
 *SN 12.23, the Upanisa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,294 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,284 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -41,8 +41,7 @@ And for someone who knows and sees what?
 
 This is form. This is how form arises. This is how form ends.
 
-This is felt experience. This is how felt experience arises. This is how felt
-experience ends.
+This is feeling. This is how feeling arises. This is how feeling ends.
 
 This is recognition. This is how recognition arises. This is how recognition
 ends.
@@ -139,10 +138,10 @@ Bhikkhus, I say that ignorant wanting has a vital condition — it does not lack
 a vital condition. And what is the vital condition for ignorant wanting,
 bhikkhus?
 
-You should say: 'Felt experience.'
+You should say: 'Feeling.'
 
-Bhikkhus, I say that felt experience has a vital condition — it does not lack a
-vital condition. And what is the vital condition for felt experience, bhikkhus?
+Bhikkhus, I say that feeling has a vital condition — it does not lack a
+vital condition. And what is the vital condition for feeling, bhikkhus?
 
 You should say: 'Contact.'
 
@@ -182,8 +181,8 @@ Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
 Name-and-form is the vital condition for the six sense fields.
 The six sense fields are the vital condition for contact.
-Contact is the vital condition for felt experience.
-Felt experience is the vital condition for ignorant wanting.
+Contact is the vital condition for feeling.
+Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
 Appropriation is the vital condition for becoming.
 Becoming is the vital condition for birth.
@@ -217,8 +216,8 @@ Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
 Name-and-form is the vital condition for the six sense fields.
 The six sense fields are the vital condition for contact.
-Contact is the vital condition for felt experience.
-Felt experience is the vital condition for ignorant wanting.
+Contact is the vital condition for feeling.
+Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
 Appropriation is the vital condition for becoming.
 Becoming is the vital condition for birth.
@@ -255,8 +254,8 @@ The third discourse is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -291,7 +290,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-23-upanisa-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `8ca128e1`
+- **Text last revised:** 2026-12-16 · body version `5cf2102a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.23) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -314,7 +313,7 @@ The third discourse is finished.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.

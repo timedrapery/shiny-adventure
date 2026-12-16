@@ -3,16 +3,16 @@
   "normalized_term": "vedana-nirodha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "quenching of felt experience",
+  "preferred_translation": "quenching of feeling",
   "definition": "A dependent-origination link named on the side of cessation and quenching.",
   "notes": "Use this record when the reverse dependent-arising link is named compactly as vedana-nirodha rather than quoted as the fuller reverse-line sentence. Keep the family aligned with the repository's quenching default for nirodha and prefer fuller reverse-sequence wording when the canonical sentence itself is present.",
   "related_terms": [],
   "status": "reviewed",
-  "literal_meaning": "quenching of felt experience",
+  "literal_meaning": "quenching of feeling",
   "example_phrases": [
     {
       "pali": "vedanānirodhā taṇhānirodho",
-      "translation": "when felt experience quenches, ignorant wanting quenches",
+      "translation": "when feeling quenches, ignorant wanting quenches",
       "notes": "Shows the reverse-chain usage.",
       "source": "SN 12.2"
     }

@@ -394,7 +394,7 @@ Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a good person, going completely beyond the sphere of
 neither-recognition-nor-non-recognition, enters and remains in the cessation of
-recognition and felt experience. When they see this with discernment, their
+recognition and feeling. When they see this with discernment, their
 outflows are exhausted.
 
 This bhikkhu does not think of anything, anywhere, or in any way."

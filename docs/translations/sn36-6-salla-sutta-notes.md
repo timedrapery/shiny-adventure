@@ -19,15 +19,19 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- `vedanā` remains `felt experience` at the headword level.
+- `vedanā` remains `feeling` at the headword level.
 - The explicit three-register opening coordinates the three governed labels as
-  `pleasant, painful, and mixed feelings`. The full labels `pleasant feeling`,
-  `painful feeling`, and `mixed feeling` remain explicit in the repeated prose.
+  `pleasant, unpleasant, and mixed feelings`. The full labels `pleasant
+  feeling`,
+  `unpleasant feeling`, and `mixed feeling` remain explicit in the repeated
+  prose.
 - `assutavā puthujjano` remains `unlearned ordinary person`.
 - `sutavā ariyasāvaka` remains `learned noble disciple`.
-- `dukkhāya vedanāya phuṭṭho samāno ...` reuses the existing MN 148 painful
+- `dukkhāya vedanāya phuṭṭho samāno ...` reuses the existing MN 148 unpleasant
   feeling response lines:
-  `when painful feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings`, and the
+  `when unpleasant feeling touches them, they grieve, they wear themselves
+  out, they wail, they beat their chest and cry, and they lose their
+  bearings`, and the
   inverse trained line.
 - `paṭigha` remains `resistance`, and the latent compound remains `underlying
   tendency toward resistance`.
@@ -58,7 +62,7 @@ alone.
   keeps the trained case precise: painful bodily feeling can still be present,
   but the added mental feeling is not.
 - `kāmasukha` is rendered `sensual pleasure` in this passage because the line
-  names the ordinary person's attempted escape from painful feeling through
+  names the ordinary person's attempted escape from unpleasant feeling through
   pleasurable sensuality.
 - `saññutto` and `visaññutto` are rendered `bound` and `unbound` here. The
   wording stays local to the discourse's summary contrast and is not promoted
@@ -92,7 +96,7 @@ alone.
 - The ordinary person's second arrow includes sorrow, exhaustion, lamentation,
   chest-beating grief, and confusion.
 - The ordinary pattern then turns toward sensual pleasure as the imagined
-  escape from painful feeling, which leaves the passion tendency in place.
+  escape from unpleasant feeling, which leaves the passion tendency in place.
 - The mixed-feeling line remains important: without discerning the arising,
   vanishing, gratification, danger, and escape in feelings, the ignorance
   tendency remains.
@@ -111,12 +115,15 @@ alone.
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
-- Source-fidelity review: completed against the cached segmented Pali for
-  SN 36.6; the shared MN 148 grief-response formulas remain unchanged.
+- Source-fidelity review: pending. The 2026-08-24 sign-off was for an earlier
+  body; the 2026-12-16 `feeling` ruling changed `felt experience` and
+  `painful feeling`, so those lines need rechecking.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-09-17); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-09-17 read was for an
+  earlier body; the 2026-12-16 `feeling` ruling reopened it. That reviewer
+  raised `unpleasant feeling` against `painful feeling`, which the ruling
+  adopts. See `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending; target is at least four of five
   readers accurately stating both what happens and the practical point.
 

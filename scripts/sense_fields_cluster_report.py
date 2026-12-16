@@ -79,7 +79,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "mano-samphassa": "mind-contact",
     "namarupapaccaya-salayatanam": "name-and-form is the condition for the six fields of experience",
     "salayatanapaccaya-phasso": "the six fields of experience are the condition for contact",
-    "phassapaccaya-vedana": "contact is the condition for felt experience",
+    "phassapaccaya-vedana": "contact is the condition for feeling",
 }
 
 
@@ -123,7 +123,7 @@ def contact_chain_identity_missing(terms: dict[str, dict[str, object]]) -> list[
         "phassa": ["sense field", "earliest practical pivot"],
         "namarupapaccaya-salayatanam": ["six fields of experience"],
         "salayatanapaccaya-phasso": ["six fields of experience", "contact"],
-        "phassapaccaya-vedana": ["contact", "felt experience"],
+        "phassapaccaya-vedana": ["contact", "feeling"],
     }
     for stem, tokens in expectations.items():
         data = terms.get(stem)
@@ -219,7 +219,7 @@ def render_contact_interface_sheet(terms: dict[str, dict[str, object]]) -> str:
         f"- `{terms['salayatana']['term']}` stays `{terms['salayatana']['preferred_translation']}` and should remain readable as the experiential field structure from which contact can arise.",
         f"- `{terms['phassa']['term']}` stays `{terms['phassa']['preferred_translation']}` as the event-term, not the feeling that follows and not mere physical touch.",
         f"- `{terms['salayatanapaccaya-phasso']['term']}` -> `{terms['salayatanapaccaya-phasso']['preferred_translation']}` keeps the family linked at the chain level.",
-        f"- `{terms['phassapaccaya-vedana']['term']}` -> `{terms['phassapaccaya-vedana']['preferred_translation']}` keeps contact distinct from felt experience.",
+        f"- `{terms['phassapaccaya-vedana']['term']}` -> `{terms['phassapaccaya-vedana']['preferred_translation']}` keeps contact distinct from feeling.",
     ]
     return "\n".join(lines)
 

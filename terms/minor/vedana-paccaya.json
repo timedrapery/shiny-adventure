@@ -3,16 +3,16 @@
   "normalized_term": "vedana-paccaya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "felt experience as condition",
+  "preferred_translation": "feeling as condition",
   "definition": "A standard dependent-origination link expressed as a conditional relation.",
   "notes": "Use this record when the dependent-arising link is named compactly as vedana-paccaya rather than quoted as the full vedanapaccaya-tanha line. Keep the relation aligned with the repository's stable condition-language and prefer the dedicated full-line formula record when the canonical line itself is present.",
   "related_terms": [],
   "status": "reviewed",
-  "literal_meaning": "felt experience as condition",
+  "literal_meaning": "feeling as condition",
   "example_phrases": [
     {
       "pali": "vedanāpaccayā taṇhā",
-      "translation": "felt experience is the condition for ignorant wanting",
+      "translation": "feeling is the condition for ignorant wanting",
       "notes": "Shows the forward-chain usage.",
       "source": "SN 12.2"
     }

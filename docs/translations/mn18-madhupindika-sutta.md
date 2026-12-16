@@ -9,7 +9,7 @@
 - Source basis: the Pali text of MN 18 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
-  `phassa` is rendered `contact`; `vedanā` is rendered `felt experience`;
+  `phassa` is rendered `contact`; `vedanā` is rendered `feeling`;
   `saññā` is rendered `recognition`; `sañjānāti` is rendered `recognizes`;
   `vitakka` is rendered `thinking`; `papañca` is rendered `proliferation`;
   `papañcasaññāsaṅkhā` is rendered `recognitions and notions of
@@ -135,7 +135,7 @@ over a person ... here these bad unwholesome dhammas cease without remainder.'
 I understand the detailed meaning of that brief summary like this:
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for felt experience. What they
+three is contact. Contact is the condition for feeling. What they
 feel, they recognize. What they recognize, they think about. What they think
 about, they proliferate about. From what they proliferate about as the source,
 the recognitions and notions of proliferation sweep over a person when it
@@ -145,7 +145,7 @@ The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
 Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for felt experience. What
+of the three is contact. Contact is the condition for feeling. What
 they feel, they recognize. What they recognize, they think about. What they
 think about, they proliferate about. From what they proliferate about as the
 source, the recognitions and notions of proliferation sweep over a person when
@@ -156,9 +156,9 @@ it comes to dhammas knowable by the mind in the past, future, and present."
 "Friends, where there are eye, visible forms, and eye-knowing, it is possible to
 designate contact.
 
-Where contact can be designated, it is possible to designate felt experience.
+Where contact can be designated, it is possible to designate feeling.
 
-Where felt experience can be designated, it is possible to designate
+Where feeling can be designated, it is possible to designate
 recognition.
 
 Where recognition can be designated, it is possible to designate thinking.
@@ -172,9 +172,9 @@ tastes, and body and tangibles.
 Where there are mind, dhammas, and mind-knowing, it is possible to designate
 contact.
 
-Where contact can be designated, it is possible to designate felt experience.
+Where contact can be designated, it is possible to designate feeling.
 
-Where felt experience can be designated, it is possible to designate
+Where feeling can be designated, it is possible to designate
 recognition.
 
 Where recognition can be designated, it is possible to designate thinking.
@@ -187,10 +187,9 @@ of the recognitions and notions of proliferation."
 "Friends, where there are no eye, no visible forms, and no eye-knowing, it is not
 possible to designate contact.
 
-Where contact cannot be designated, it is not possible to designate felt
-experience.
+Where contact cannot be designated, it is not possible to designate feeling.
 
-Where felt experience cannot be designated, it is not possible to designate
+Where feeling cannot be designated, it is not possible to designate
 recognition.
 
 Where recognition cannot be designated, it is not possible to designate
@@ -205,10 +204,9 @@ tastes, and body and tangibles.
 Where there are no mind, no dhammas, and no mind-knowing, it is not possible
 to designate contact.
 
-Where contact cannot be designated, it is not possible to designate felt
-experience.
+Where contact cannot be designated, it is not possible to designate feeling.
 
-Where felt experience cannot be designated, it is not possible to designate
+Where feeling cannot be designated, it is not possible to designate
 recognition.
 
 Where recognition cannot be designated, it is not possible to designate

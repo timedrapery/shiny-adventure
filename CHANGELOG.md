@@ -79,6 +79,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   quenches.` The phrase records for each link carry the same wording, and the
   glossary has a new entry for `quenches`. The SN 12.44 read-aloud review is
   reopened because its body changed.
+- `vedanā` is now `feeling` everywhere, replacing `felt experience`, and
+  `dukkhā vedanā` is `unpleasant feeling`, replacing `painful feeling`. The
+  three kinds now read pleasant, unpleasant, and mixed. The glossary explains
+  them as "I like it", "I don't like it", and "I don't know if I like it or
+  not".
 - `samaṇa` is `renunciant` everywhere, `āyusaṅkhāra` is `force of vitality`
   (paired with `force of life`), and MN 39 renders `abhijjhā` as `coveting`,
   matching MN 10. The AN 3.65 read-aloud review is reopened.

@@ -137,7 +137,7 @@ listener:
 
 Avoid:
 
-> When one is touched by painful feeling, one sorrows and laments.
+> When one is touched by unpleasant feeling, one sorrows and laments.
 
 English has `you`, `they`, `a person`, `someone`, and the plural. Pāli has no
 equivalent of the English generic `one`; it is an artifact of translation, not

@@ -74,7 +74,7 @@ have sufficient lexicon coverage:
 - `pīti` → `rejoicing` (major)
 - `citta` → `heart` (major)
 - `mano` → `thinking mind` (major)
-- `vedanā` → `felt experience` (major) — in the five-heaps reflection
+- `vedanā` → `feeling` (major) — in the five-heaps reflection
 
 ## Re-audit Calls
 

@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,270 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,261 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -1044,7 +1044,7 @@ And how, bhikkhus, does a bhikkhu remember? Here a bhikkhu remains observing
 the body in relation to the body, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -1233,7 +1233,7 @@ straps. In the same way, Ānanda, I think the Tathāgata's body keeps going only
 by being strapped together.
 
 Ānanda, there are times when the Tathāgata gives no attention to any signs,
-and certain felt experiences are quenched. Then he enters and lives in the
+and certain feelings are quenched. Then he enters and lives in the
 signless unification of mind. At those times the Tathāgata's body is more
 comfortable.
 
@@ -1251,7 +1251,7 @@ Here, Ānanda, a bhikkhu remains observing the body in relation to the body,
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -1705,8 +1705,8 @@ the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and felt
-experience. This is the eighth release.
+recognition, they enter and remain in the cessation of recognition and
+feeling. This is the eighth release.
 
 These, Ānanda, are the eight releases.
 
@@ -3426,15 +3426,15 @@ boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
 from the sphere of nothingness, he entered the sphere of neither-recognition-
 nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
-recognition, he entered the cessation of recognition and felt experience.
+recognition, he entered the cessation of recognition and feeling.
 
 Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
 Buddha has reached final nibbāna."
 
 "No, friend Ānanda, the Buddha has not reached final nibbāna. He has entered
-the cessation of recognition and felt experience."
+the cessation of recognition and feeling."
 
-Then, emerging from the cessation of recognition and felt experience, the
+Then, emerging from the cessation of recognition and feeling, the
 Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
 from the sphere of neither-recognition-nor-non-recognition, he entered the
 sphere of nothingness. Emerging from the sphere of nothingness, he entered the
@@ -3900,8 +3900,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>five hindrances</dfn></dt>
@@ -3917,7 +3917,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>heaps</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.</dd>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>heedful</dfn></dt>
@@ -4012,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `3e7f51c1`
+- **Text last revised:** 2026-12-16 · body version `08636a33`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4051,7 +4051,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
@@ -4059,7 +4059,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[going forth]: Leaving household life to live as a monastic.
-*[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.
+*[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedfulness]: This project's rendering of "appamāda" -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated "diligence" or "vigilance."

@@ -87,8 +87,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -103,8 +103,8 @@ When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
 When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
-When contact quenches, felt experience quenches.
-When felt experience quenches, ignorant wanting quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, taking personally quenches.
 When taking personally quenches, becoming quenches.
 When becoming quenches, birth quenches.
@@ -116,7 +116,7 @@ That is how this whole heap of dissatisfaction quenches.'
 ### Disenchantment, Fading, and Release
 
 Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with form,
-disenchanted with felt experience, disenchanted with recognition, disenchanted
+disenchanted with feeling, disenchanted with recognition, disenchanted
 with putting things together, disenchanted with knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are

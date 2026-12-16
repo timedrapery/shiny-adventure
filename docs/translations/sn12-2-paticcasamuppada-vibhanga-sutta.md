@@ -12,7 +12,7 @@
   `dependent arising`; `paccaya` remains `condition`; `saṅkhārā` in the chain
   is rendered `putting things together`; `viññāṇa` is rendered `knowing`;
   `nāmarūpa` is rendered `name-and-form`; `saḷāyatana` is rendered `six fields
-  of experience`; `vedanā` is rendered `felt experience`; `taṇhā` is rendered
+  of experience`; `vedanā` is rendered `feeling`; `taṇhā` is rendered
   `ignorant wanting`; `upādāna` is rendered `taking personally`; `jāti` is
   rendered `birth`; `dukkha` is rendered `dissatisfaction`; and `nirodha` is
   rendered `quenching`.
@@ -49,8 +49,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -121,20 +121,20 @@ There are these six classes of ignorant wanting:
 
 This is called ignorant wanting."
 
-### Felt Experience
+### Feeling
 
-"And what is felt experience, bhikkhus?
+"And what is feeling, bhikkhus?
 
-There are these six classes of felt experience:
+There are these six classes of feeling:
 
-- felt experience born of eye-contact
-- felt experience born of ear-contact
-- felt experience born of nose-contact
-- felt experience born of tongue-contact
-- felt experience born of body-contact
-- felt experience born of mind-contact
+- feeling born of eye-contact
+- feeling born of ear-contact
+- feeling born of nose-contact
+- feeling born of tongue-contact
+- feeling born of body-contact
+- feeling born of mind-contact
 
-This is called felt experience."
+This is called feeling."
 
 ### Contact
 
@@ -168,7 +168,7 @@ These are called the six fields of experience."
 
 "And what is name-and-form, bhikkhus?
 
-- felt experience
+- feeling
 - recognition
 - intention
 - contact
@@ -225,8 +225,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -241,8 +241,8 @@ When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
 When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
-When contact quenches, felt experience quenches.
-When felt experience quenches, ignorant wanting quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, taking personally quenches.
 When taking personally quenches, becoming quenches.
 When becoming quenches, birth quenches.

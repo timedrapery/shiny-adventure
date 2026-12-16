@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `sakkāya` is rendered
   `identity`; `sakkāyadiṭṭhi` is rendered `identity view`; `upādāna` is
   rendered `taking personally`; `pañcupādānakkhandhā` is rendered `five
-  clung-to heaps`; `vedanā` is rendered `felt experience`; `saññā` is rendered
+  clung-to heaps`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `viññāṇa` is rendered `knowing`; `samādhi` is rendered
   `unification of mind`; `ekaggatā` is rendered `directness`; `sati` is rendered
   `remembering`; `taṇhā` is rendered `ignorant wanting`; and `nirodha` is
@@ -19,7 +19,7 @@
   of cessation`.
 - This edition treats MN 44 as a control passage for the relation between
   identity, the five clung-to heaps, the path factors, the three training
-  heaps, unification of mind, cessation attainment, felt experience, and release.
+  heaps, unification of mind, cessation attainment, feeling, and release.
 - This is the first stable study edition of the repository's MN 44 translation
   surface.
 
@@ -44,7 +44,7 @@ What does the Buddha call identity, Ayye?"
 "Friend Visākha, the Buddha calls these five clung-to heaps identity:
 
 - the clung-to heap of form
-- the clung-to heap of felt experience
+- the clung-to heap of feeling
 - the clung-to heap of recognition
 - the clung-to heap of putting things together
 - the clung-to heap of knowing
@@ -121,8 +121,8 @@ not seen true persons, who is unskilled and untrained in the true person's
 Dhamma, regards form as self, or self as having form, or form as in self, or
 self as in form.
 
-That person regards felt experience as self, or self as having felt
-experience, or felt experience as in self, or self as in felt experience.
+That person regards feeling as self, or self as having feeling, or feeling as
+in self, or self as in feeling.
 
 That person regards recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.
@@ -144,8 +144,8 @@ persons, who is skilled and trained in the true person's Dhamma, does not
 regard form as self, or self as having form, or form as in self, or self as in
 form.
 
-That disciple does not regard felt experience as self, or self as having felt
-experience, or felt experience as in self, or self as in felt experience.
+That disciple does not regard feeling as self, or self as having feeling, or
+feeling as in self, or self as in feeling.
 
 That disciple does not regard recognition as self, or self as having
 recognition, or recognition as in self, or self as in recognition.
@@ -224,11 +224,11 @@ the mind conditioner?"
 
 Thinking and pondering are the verbal conditioner.
 
-Recognition and felt experience are the mind conditioner."
+Recognition and feeling are the mind conditioner."
 
 "Ayye, why are in-breathing and out-breathing the body conditioner? Why are
-thinking and pondering the verbal conditioner? Why are recognition and felt
-experience the mind conditioner?"
+thinking and pondering the verbal conditioner? Why are recognition and feeling
+the mind conditioner?"
 
 "Friend Visākha, in-breathing and out-breathing are bodily dhammas, bound up
 with the body. That is why in-breathing and out-breathing are the body
@@ -237,153 +237,159 @@ conditioner.
 First a person thinks and ponders, and afterward they break into speech. That
 is why thinking and pondering are the verbal conditioner.
 
-Recognition and felt experience are mental dhammas, bound up with the heart.
-That is why recognition and felt experience are the mind conditioner."
+Recognition and feeling are mental dhammas, bound up with the heart.
+That is why recognition and feeling are the mind conditioner."
 
 ### Attainment of Cessation
 
-"Ayye, how does the attainment of cessation of recognition and felt experience
+"Ayye, how does the attainment of cessation of recognition and feeling
 come to be?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of cessation of
-recognition and felt experience, it does not occur:
+recognition and feeling, it does not occur:
 
-'I will enter the attainment of cessation of recognition and felt experience,'
-or 'I am entering the attainment of cessation of recognition and felt
-experience,' or 'I have entered the attainment of cessation of recognition and
-felt experience.'
+'I will enter the attainment of cessation of recognition and feeling,'
+or 'I am entering the attainment of cessation of recognition and feeling,' or
+'I have entered the attainment of cessation of recognition and
+feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu entering the attainment of cessation of recognition and
-felt experience, which dhammas are quenched first: the body conditioner, the
+feeling, which dhammas are quenched first: the body conditioner, the
 verbal conditioner, or the mind conditioner?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of cessation of
-recognition and felt experience, the verbal conditioner is quenched first, then
+recognition and feeling, the verbal conditioner is quenched first, then
 the body conditioner, then the mind conditioner."
 
 "Ayye, how does emergence from the attainment of cessation of recognition and
-felt experience come to be?"
+feeling come to be?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
-recognition and felt experience, it does not occur:
+recognition and feeling, it does not occur:
 
-'I will emerge from the attainment of cessation of recognition and felt
-experience,' or 'I am emerging from the attainment of cessation of recognition
-and felt experience,' or 'I have emerged from the attainment of cessation of
-recognition and felt experience.'
+'I will emerge from the attainment of cessation of recognition and feeling,'
+or 'I am emerging from the attainment of cessation of recognition
+and feeling,' or 'I have emerged from the attainment of cessation of
+recognition and feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu emerging from the attainment of cessation of recognition
-and felt experience, which dhammas arise first: the body conditioner, the
+and feeling, which dhammas arise first: the body conditioner, the
 verbal conditioner, or the mind conditioner?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
-recognition and felt experience, the mind conditioner arises first, then the
+recognition and feeling, the mind conditioner arises first, then the
 body conditioner, then the verbal conditioner."
 
 "Ayye, how many contacts touch a bhikkhu who has emerged from the attainment
-of cessation of recognition and felt experience?"
+of cessation of recognition and feeling?"
 
 "Friend Visākha, three contacts touch a bhikkhu who has emerged from the
-attainment of cessation of recognition and felt experience:
+attainment of cessation of recognition and feeling:
 
 - emptiness contact
 - signless contact
 - wishless contact"
 
 "Ayye, for a bhikkhu who has emerged from the attainment of cessation of
-recognition and felt experience, toward what is the heart inclined,
+recognition and feeling, toward what is the heart inclined,
 sloping, and leaning?"
 
 "Friend Visākha, for a bhikkhu who has emerged from the attainment of
-cessation of recognition and felt experience, the heart is inclined to
+cessation of recognition and feeling, the heart is inclined to
 seclusion, slopes to seclusion, and leans to seclusion."
 
-### Three Kinds of Felt Experience
+### Three Kinds of Feeling
 
-"Ayye, how many kinds of felt experience are there?"
+"Ayye, how many kinds of feeling are there?"
 
-"Friend Visākha, there are these three kinds of felt experience:
+"Friend Visākha, there are these three kinds of feeling:
 
 - pleasant feeling
-- painful feeling
+- unpleasant feeling
 - mixed feeling"
 
-"Ayye, what is pleasant feeling? What is painful feeling? What is mixed
+"Ayye, what is pleasant feeling? What is unpleasant feeling? What is mixed
 feeling?"
 
 "Friend Visākha, whatever bodily or mental satisfaction, whatever agreeable
-felt experience is felt: this is pleasant feeling.
+feeling is felt: this is pleasant feeling.
 
-Whatever bodily or mental dissatisfaction, whatever disagreeable felt
-experience is felt: this is painful feeling.
+Whatever bodily or mental dissatisfaction, whatever disagreeable feeling is
+felt: this is unpleasant feeling.
 
-Whatever bodily or mental felt experience is neither agreeable nor
+Whatever bodily or mental feeling is neither agreeable nor
 disagreeable: this is mixed feeling."
 
 "Ayye, in what way is pleasant feeling satisfying, and in what way is it
-dissatisfying? In what way is painful feeling satisfying, and in what way is
+dissatisfying? In what way is unpleasant feeling satisfying, and in what way
+is
 it dissatisfying? In what way is mixed feeling satisfying, and in what way is
 it dissatisfying?"
 
 "Friend Visākha, pleasant feeling is satisfying while it stays and
 dissatisfying when it changes.
 
-Painful feeling is dissatisfying while it stays and satisfying when it
+Unpleasant feeling is dissatisfying while it stays and satisfying when it
 changes.
 
 Mixed feeling is satisfying when there is knowledge and dissatisfying when
 there is no knowledge."
 
-### Felt Experience and Underlying Tendencies
+### Feeling and Underlying Tendencies
 
 "Ayye, what underlying tendency lies underneath pleasant feeling? What
-underlying tendency lies underneath painful feeling? What underlying tendency
+underlying tendency lies underneath unpleasant feeling? What underlying
+tendency
 lies underneath mixed feeling?"
 
 "Friend Visākha, the underlying tendency toward passion lies underneath
 pleasant feeling.
 
-The underlying tendency toward resistance lies underneath painful feeling.
+The underlying tendency toward resistance lies underneath unpleasant feeling.
 
 The underlying tendency toward ignorance lies underneath mixed feeling."
 
 "Ayye, does the underlying tendency toward passion lie underneath every
 pleasant feeling? Does the underlying tendency toward resistance lie underneath
-every painful feeling? Does the underlying tendency toward ignorance lie
+every unpleasant feeling? Does the underlying tendency toward ignorance lie
 underneath every mixed feeling?"
 
 "No, friend Visākha. The underlying tendency toward passion does not lie
 underneath every pleasant feeling. The underlying tendency toward resistance
-does not lie underneath every painful feeling. The underlying tendency toward
+does not lie underneath every unpleasant feeling. The underlying tendency
+toward
 ignorance does not lie underneath every mixed feeling."
 
 "Ayye, what should be abandoned in relation to pleasant feeling? What should be
-abandoned in relation to painful feeling? What should be abandoned in relation
+abandoned in relation to unpleasant feeling? What should be abandoned in
+relation
 to mixed feeling?"
 
 "Friend Visākha, the underlying tendency toward passion should be abandoned in
 relation to pleasant feeling.
 
 The underlying tendency toward resistance should be abandoned in relation to
-painful feeling.
+unpleasant feeling.
 
 The underlying tendency toward ignorance should be abandoned in relation to
 mixed feeling."
 
 "Ayye, should the underlying tendency toward passion be abandoned in relation
 to every pleasant feeling? Should the underlying tendency toward resistance be
-abandoned in relation to every painful feeling? Should the underlying tendency
+abandoned in relation to every unpleasant feeling? Should the underlying
+tendency
 toward ignorance be abandoned in relation to every mixed feeling?"
 
 "No, friend Visākha. The underlying tendency toward passion should not be
 abandoned in relation to every pleasant feeling. The underlying tendency toward
-resistance should not be abandoned in relation to every painful feeling. The
+resistance should not be abandoned in relation to every unpleasant feeling.
+The
 underlying tendency toward ignorance should not be abandoned in relation to
 every mixed feeling.
 
@@ -417,11 +423,11 @@ ignorance does not lie there."
 
 "Ayye, what is the counterpart of pleasant feeling?"
 
-"Friend Visākha, painful feeling is the counterpart of pleasant feeling."
+"Friend Visākha, unpleasant feeling is the counterpart of pleasant feeling."
 
-"Ayye, what is the counterpart of painful feeling?"
+"Ayye, what is the counterpart of unpleasant feeling?"
 
-"Friend Visākha, pleasant feeling is the counterpart of painful feeling."
+"Friend Visākha, pleasant feeling is the counterpart of unpleasant feeling."
 
 "Ayye, what is the counterpart of mixed feeling?"
 

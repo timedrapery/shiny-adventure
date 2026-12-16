@@ -7,7 +7,7 @@
 
 *MN 18, the Madhupiṇḍika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,470 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,460 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -146,7 +146,7 @@ over a person ... here these bad unwholesome dhammas cease without remainder.'
 I understand the detailed meaning of that brief summary like this:
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for felt experience. What they
+three is contact. Contact is the condition for feeling. What they
 feel, they recognize. What they recognize, they think about. What they think
 about, they proliferate about. From what they proliferate about as the source,
 the recognitions and notions of proliferation sweep over a person when it
@@ -156,7 +156,7 @@ The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
 Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for felt experience. What
+of the three is contact. Contact is the condition for feeling. What
 they feel, they recognize. What they recognize, they think about. What they
 think about, they proliferate about. From what they proliferate about as the
 source, the recognitions and notions of proliferation sweep over a person when
@@ -167,9 +167,9 @@ it comes to dhammas knowable by the mind in the past, future, and present."
 "Friends, where there are eye, visible forms, and eye-knowing, it is possible to
 designate contact.
 
-Where contact can be designated, it is possible to designate felt experience.
+Where contact can be designated, it is possible to designate feeling.
 
-Where felt experience can be designated, it is possible to designate
+Where feeling can be designated, it is possible to designate
 recognition.
 
 Where recognition can be designated, it is possible to designate thinking.
@@ -183,9 +183,9 @@ tastes, and body and tangibles.
 Where there are mind, dhammas, and mind-knowing, it is possible to designate
 contact.
 
-Where contact can be designated, it is possible to designate felt experience.
+Where contact can be designated, it is possible to designate feeling.
 
-Where felt experience can be designated, it is possible to designate
+Where feeling can be designated, it is possible to designate
 recognition.
 
 Where recognition can be designated, it is possible to designate thinking.
@@ -198,10 +198,9 @@ of the recognitions and notions of proliferation."
 "Friends, where there are no eye, no visible forms, and no eye-knowing, it is not
 possible to designate contact.
 
-Where contact cannot be designated, it is not possible to designate felt
-experience.
+Where contact cannot be designated, it is not possible to designate feeling.
 
-Where felt experience cannot be designated, it is not possible to designate
+Where feeling cannot be designated, it is not possible to designate
 recognition.
 
 Where recognition cannot be designated, it is not possible to designate
@@ -216,10 +215,9 @@ tastes, and body and tangibles.
 Where there are no mind, no dhammas, and no mind-knowing, it is not possible
 to designate contact.
 
-Where contact cannot be designated, it is not possible to designate felt
-experience.
+Where contact cannot be designated, it is not possible to designate feeling.
 
-Where felt experience cannot be designated, it is not possible to designate
+Where feeling cannot be designated, it is not possible to designate
 recognition.
 
 Where recognition cannot be designated, it is not possible to designate
@@ -293,8 +291,8 @@ Buddha had said.
 <dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -325,7 +323,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `49fa5205`
+- **Text last revised:** 2026-12-16 · body version `63eeeef6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -353,7 +351,7 @@ Buddha had said.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.

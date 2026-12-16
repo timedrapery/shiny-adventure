@@ -23,7 +23,7 @@ source-audit calls, and edition notes that govern it.
   `establishment of sati` in the body.
 - `sati` remains `remembering`.
 - `sampajañña` remains `clear knowing`.
-- `vedanā` remains `felt experience`, and the third register is rendered
+- `vedanā` remains `feeling`, and the third register is rendered
   `mixed feeling`.
 - `citta` remains `heart`.
 - `dhamma` remains untranslated in `dhammānupassanā`.
@@ -67,7 +67,7 @@ source-audit calls, and edition notes that govern it.
 - This edition does not treat MN 10 as a discourse about bare attention,
   passive noting, or technique collection.
 - It is handled as a structured training in remembering and clear knowing
-  across body, felt experience, heart, and dhammas.
+  across body, feeling, heart, and dhammas.
 - The body branch is not isolated from MN 118. The breathing subsection is
   translated so the family relation remains visible.
 - The dhamma branch is not reduced to doctrinal study. The discourse keeps the
@@ -127,7 +127,7 @@ source-audit calls, and edition notes that govern it.
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
-- Review result: the felt-experience examples and dhamma-subsection questions
+- Review result: the feeling examples and dhamma-subsection questions
   now keep one clear subject from action to action; the four establishments,
   internal/external contrasts, and recurring observation refrains remain
   intact.

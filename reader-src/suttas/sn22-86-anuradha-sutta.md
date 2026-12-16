@@ -7,7 +7,7 @@
 
 *SN 22.86, the Anurādha Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,218 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,209 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -104,7 +104,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
-"Is felt experience permanent or impermanent?"
+"Is feeling permanent or impermanent?"
 
 "Impermanent, Bhante."
 
@@ -163,9 +163,9 @@ internal or external, coarse or subtle, inferior or superior, far or near:
 all form should be seen with right discernment as it has come to be: 'This is
 not mine, I am not this, this is not my self.'
 
-Any kind of felt experience there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all felt
-experience should be seen with right discernment as it has come to be: 'This
+Any kind of feeling there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all feeling
+should be seen with right discernment as it has come to be: 'This
 is not mine, I am not this, this is not my self.'
 
 Any kind of recognition there is, past, future, or present, internal or
@@ -184,7 +184,7 @@ seen with right discernment as it has come to be: 'This is not mine, I am not
 this, this is not my self.'
 
 Anurādha, seeing this, a learned noble disciple becomes disenchanted with form,
-felt experience, recognition, putting-together activities, and knowing.
+feeling, recognition, putting-together activities, and knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.
@@ -200,7 +200,7 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"Do you regard felt experience as the Tathāgata?"
+"Do you regard feeling as the Tathāgata?"
 
 "No, Bhante."
 
@@ -224,11 +224,11 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"Do you regard the Tathāgata as being in felt experience?"
+"Do you regard the Tathāgata as being in feeling?"
 
 "No, Bhante."
 
-"Do you regard the Tathāgata as apart from felt experience?"
+"Do you regard the Tathāgata as apart from feeling?"
 
 "No, Bhante."
 
@@ -256,14 +256,14 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"What do you think, Anurādha? Do you regard form, felt experience,
+"What do you think, Anurādha? Do you regard form, feeling,
 recognition, putting-together activities, and knowing taken together as the
 Tathāgata?"
 
 "No, Bhante."
 
 "What do you think, Anurādha? Do you regard the Tathāgata as someone who has
-no form, no felt experience, no recognition, no putting-together activities,
+no form, no feeling, no recognition, no putting-together activities,
 and no knowing?"
 
 "No, Bhante."
@@ -301,12 +301,12 @@ The fourth discourse is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heaps</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, felt experience, recognition, putting-together activities, and knowing.</dd>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -331,7 +331,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-86-anuradha-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `35d9b785`
+- **Text last revised:** 2026-12-16 · body version `fdd9a69a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.86) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -352,7 +352,7 @@ The fourth discourse is finished.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.

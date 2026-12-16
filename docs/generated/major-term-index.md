@@ -325,7 +325,7 @@ Generated navigation index for the flat `terms/major/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [vedana](../../terms/major/vedana.json) | vedanā | felt experience | stable | core-doctrine, dependent-origination, aggregates, context-sensitive, translation-sensitive |
+| [vedana](../../terms/major/vedana.json) | vedanā | feeling | stable | core-doctrine, dependent-origination, aggregates, context-sensitive, translation-sensitive |
 | [vibhava-tanha](../../terms/major/vibhava-tanha.json) | vibhavataṇhā | ignorant wanting for non-becoming | reviewed | core-doctrine, four-noble-truths |
 | [vicara](../../terms/major/vicara.json) | vicāra | pondering | stable | core-practice, meditative-development, jhana-factors, context-sensitive |
 | [vicikiccha](../../terms/major/vicikiccha.json) | vicikicchā | doubt | stable | core-practice, meditative-development, mental-qualities |

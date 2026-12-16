@@ -9,7 +9,7 @@
   it develops through seeing, hearing, smelling, tasting, touching, and
   thinking—not the creation or destruction of a planet.
 - The sense-contact wording follows MN 148, and the dependent-arising tail
-  follows the repository's governed renderings: `felt experience`, `ignorant
+  follows the repository's governed renderings: `feeling`, `ignorant
   wanting`, `taking personally`, `becoming`, `birth`, and `quenching`.
 - The source writes the eye and mind cases and abbreviates the four between
   them. This edition names all six sense doors, then prints their shared
@@ -43,8 +43,8 @@ The same sequence begins at each of the other sense doors:
 
 In every case, the meeting of the three is contact.
 
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -70,7 +70,7 @@ The same sequence begins at each of the other sense doors:
 
 In every case, the meeting of the three is contact.
 
-Contact is the condition for felt experience. Felt experience is the condition
+Contact is the condition for feeling. Feeling is the condition
 for ignorant wanting.
 
 When that very ignorant wanting completely fades and quenches, taking

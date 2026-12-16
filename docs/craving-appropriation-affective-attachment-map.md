@@ -35,7 +35,7 @@ These terms can overlap in a live passage, but translators should not erase thei
 ## Formula Guidance
 
 - `vedanāpaccayā taṇhā`
-  Use `with felt experience as condition, ignorant wanting`.
+  Use `with feeling as condition, ignorant wanting`.
   Keep the line practical and immediate.
 - `taṇhāpaccayā upādānaṃ`
   Use `with ignorant wanting as condition, taking personally`.

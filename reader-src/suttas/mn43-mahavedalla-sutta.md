@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,903 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,889 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -121,20 +121,20 @@ discernment is to be developed, and knowing is to be fully understood.
 
 That is the difference between them."
 
-### Felt Experience
+### Feeling
 
-"Friend, people say, 'felt experience, felt experience.'
+"Friend, people say, 'feeling, feeling.'
 
-In what way is it said to be felt experience, friend?"
+In what way is it said to be feeling, friend?"
 
-"'It feels, it feels,' friend: that is why it is said to be felt experience.
+"'It feels, it feels,' friend: that is why it is said to be feeling.
 
 And what does it feel?
 
 It feels what is satisfying, it feels what is dissatisfying, and it feels what
 is neither dissatisfying nor satisfying.
 
-'It feels, it feels,' friend: that is why it is said to be felt experience."
+'It feels, it feels,' friend: that is why it is said to be feeling."
 
 ### Recognition
 
@@ -153,13 +153,13 @@ recognizes white.
 'It recognizes, it recognizes,' friend: that is why it is said to be
 recognition."
 
-### Felt Experience, Recognition, and Knowing
+### Feeling, Recognition, and Knowing
 
-"Friend, felt experience, recognition, and knowing: are these dhammas mixed
+"Friend, feeling, recognition, and knowing: are these dhammas mixed
 together or separate? And is it possible to take them apart, again and again,
 and describe the difference between them?"
 
-"Friend, felt experience, recognition, and knowing are mixed together, not
+"Friend, feeling, recognition, and knowing are mixed together, not
 separate. It is not possible to take them apart, again and again, and describe
 the difference between them.
 
@@ -348,11 +348,11 @@ are felt.
 
 For if the forces of vitality were the very same as the dhammas that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
-the cessation of recognition and felt experience.
+the cessation of recognition and feeling.
 
 It is because the forces of vitality are one thing and the dhammas that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
-entered the cessation of recognition and felt experience."
+entered the cessation of recognition and feeling."
 
 ### When the Body Is Left Behind
 
@@ -363,22 +363,21 @@ cast aside like an unfeeling log?"
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
-and a bhikkhu who has entered the cessation of recognition and felt
-experience?"
+and a bhikkhu who has entered the cessation of recognition and feeling?"
 
 "Friend, for someone who has died and passed away, the body conditioner has
 ceased and subsided, the verbal conditioner has ceased and subsided, the mind
 conditioner has ceased and subsided, vitality is exhausted, warmth is stilled,
 and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and felt
-experience, the body conditioner has ceased and subsided, the verbal
+For a bhikkhu who has entered the cessation of recognition and feeling, the
+body conditioner has ceased and subsided, the verbal
 conditioner has ceased and subsided, the mind conditioner has ceased and
 subsided, but vitality is not exhausted, warmth is not stilled, and the
 faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
-a bhikkhu who has entered the cessation of recognition and felt experience."
+a bhikkhu who has entered the cessation of recognition and feeling."
 
 ### The Neither-Dissatisfying-Nor-Satisfying Release of Mind
 
@@ -574,8 +573,8 @@ had said.
 <dd>This project&#x27;s rendering of &quot;suññatā&quot;. In MN 122 it is a way of dwelling, entered by not attending to any signs.</dd>
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -644,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `4f0f54f0`
+- **Text last revised:** 2026-12-16 · body version `4f8f45fc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -674,7 +673,7 @@ had said.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.

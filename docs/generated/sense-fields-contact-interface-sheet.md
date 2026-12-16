@@ -4,4 +4,4 @@
 - `saḷāyatana` stays `six fields of experience` and should remain readable as the experiential field structure from which contact can arise.
 - `phassa` stays `contact` as the event-term, not the feeling that follows and not mere physical touch.
 - `saḷāyatanapaccayā phasso` -> `the six fields of experience are the condition for contact` keeps the family linked at the chain level.
-- `phassapaccayā vedanā` -> `contact is the condition for felt experience` keeps contact distinct from felt experience.
+- `phassapaccayā vedanā` -> `contact is the condition for feeling` keeps contact distinct from feeling.

@@ -10,7 +10,7 @@
   Bilara data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `khandha` is rendered `heap`; `rūpa` is rendered `form`; `vedanā` is
-  rendered `felt experience`; `saññā` is rendered `recognition`; `saṅkhārā`
+  rendered `feeling`; `saññā` is rendered `recognition`; `saṅkhārā`
   in heap contexts is rendered `putting-together activities`; `viññāṇa` is
   rendered `knowing`; `anicca` is rendered `impermanent`; `anattā` is
   rendered `not-self`; and the standard de-appropriation formula remains
@@ -45,15 +45,15 @@ But because form is not-self, form leads to affliction, and it is not
 possible to say of form: 'May my form be like this; may my form not be like
 that.'
 
-Felt experience is not-self.
+Feeling is not-self.
 
-For if felt experience were self, felt experience would not lead to
-affliction, and it would be possible to say of felt experience: 'May my felt
-experience be like this; may my felt experience not be like that.'
+For if feeling were self, feeling would not lead to
+affliction, and it would be possible to say of feeling: 'May my feeling be
+like this; may my feeling not be like that.'
 
-But because felt experience is not-self, felt experience leads to affliction,
-and it is not possible to say of felt experience: 'May my felt experience be
-like this; may my felt experience not be like that.'
+But because feeling is not-self, feeling leads to affliction,
+and it is not possible to say of feeling: 'May my feeling be
+like this; may my feeling not be like that.'
 
 Recognition is not-self.
 
@@ -102,7 +102,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
 
-"Is felt experience permanent or impermanent?"
+"Is feeling permanent or impermanent?"
 
 "Impermanent, bhante."
 
@@ -161,9 +161,9 @@ internal or external, coarse or subtle, inferior or superior, far or near:
 all form should be seen with right discernment as it has come to be: 'This is
 not mine, I am not this, this is not my self.'
 
-Any kind of felt experience there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all felt
-experience should be seen with right discernment as it has come to be: 'This
+Any kind of feeling there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all feeling
+should be seen with right discernment as it has come to be: 'This
 is not mine, I am not this, this is not my self.'
 
 Any kind of recognition there is, past, future, or present, internal or
@@ -184,7 +184,7 @@ this, this is not my self.'"
 ### Disenchantment, Fading, And Release
 
 "Seeing this, bhikkhus, a learned noble disciple becomes disenchanted with
-form, felt experience, recognition, putting-together activities, and knowing.
+form, feeling, recognition, putting-together activities, and knowing.
 
 Being disenchanted, they fade. Through fading, they are released.
 

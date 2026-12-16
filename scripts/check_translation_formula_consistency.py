@@ -29,7 +29,6 @@ FLAGGED_PATTERNS: dict[str, re.Pattern[str]] = {
     "observing feelings in relation to feelings": re.compile(
         r"observing\s+feelings\s+in\s+relation\s+to\s+feelings"
     ),
-    "one kind of feeling": re.compile(r"\bone\s+kind\s+of\s+feeling\b"),
     "tanha formula desire wording": re.compile(
         r"\bthat desire that (?:leads to renewed becoming|causes rebirth)\b",
         re.IGNORECASE,
@@ -65,8 +64,7 @@ PATTERN_GUIDANCE: dict[str, str] = {
     "forms knowable by the eye": "Use `visible forms knowable by the eye` in eye-door sequence explanation.",
     "right knowing": "Use `right knowledge` for `sammā-ñāṇa` in translation surfaces.",
     "neutral third-register wording": "Use `mixed feeling` for the third vedanā register.",
-    "observing feelings in relation to feelings": "Use `observing felt experience in relation to felt experience` in satipaṭṭhāna formulas.",
-    "one kind of feeling": "Use `one kind of felt experience` in the satipaṭṭhāna fulfillment formula.",
+    "observing feelings in relation to feelings": "Use `observing feeling in relation to feeling` in satipaṭṭhāna formulas.",
     "tanha formula desire wording": "Use `that ignorant wanting that leads to renewed becoming` in the SN 56.11 taṇhā-definition line.",
     "tanha formula rebirth shorthand": "Keep `ponobbhavikā` in renewed-becoming language in the governed taṇhā-definition formula; do not flatten it to `causes rebirth`.",
     "tanha formula craving collapse": "Keep `nandī` and `rāga` distinct as `relishing and passion` in the governed taṇhā-definition formula.",

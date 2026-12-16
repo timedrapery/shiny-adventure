@@ -108,7 +108,7 @@ and `cetanā`.
   wanting.
 - The definition of action as intention is doing real work in this structure.
   It is what allows action to have a source, a set of differences, a result,
-  and a quenching, in the same way that felt experience and recognition do.
+  and a quenching, in the same way that feeling and recognition do.
 - The result of dissatisfaction is unusual in being a fork rather than a
   single outcome: bewilderment or searching. The discourse does not treat
   dissatisfaction as automatically productive; it says it goes one of two

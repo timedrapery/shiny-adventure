@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | khandha | heap | aggregate | bundle, collection |
 | rūpa | form | material form, visible form, sights | body, matter |
-| vedanā | felt experience | feeling, feeling tone, sensation | emotion, mood, affect |
+| vedanā | feeling | felt experience, feeling tone, sensation | emotion, mood, affect |
 | saññā | recognition | perception | concept, thought, memory |
 | saṅkhārā | putting things together | what has been put together, what is put together, conditioned thing, construction, fabrication, putting-together activities | choices, volitional formations |
 | viññāṇa | knowing | consciousness, awareness | pure awareness, witness consciousness, self, soul, sentience |

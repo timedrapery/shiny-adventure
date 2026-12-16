@@ -21,7 +21,7 @@ This document records the source and editorial decisions for
 
 - **`loka` is `world`.** The term keeps its stable headword rendering rather
   than `universe`. In this discourse the world arises through a sense organ,
-  its object, the corresponding knowing, contact, felt experience, and the
+  its object, the corresponding knowing, contact, feeling, and the
   dependent-arising sequence. The translation therefore treats it as the
   lived field of conditioned experience, not as a cosmological creation or
   the physical destruction of a planet.
@@ -43,7 +43,7 @@ This document records the source and editorial decisions for
   The wording stays concrete and reuses the existing sense-contact control
   passage rather than replacing contact with a vague mental event.
 - **The causal tail keeps the governed dependent-arising vocabulary.**
-  `vedanā` is `felt experience`, `taṇhā` is `ignorant wanting`, `upādāna` is
+  `vedanā` is `feeling`, `taṇhā` is `ignorant wanting`, `upādāna` is
   `taking personally`, `bhava` is `becoming`, and `jāti` is `birth`.
 - **Fading and quenching remain separate.** `tassāyeva taṇhāya
   asesavirāganirodhā` is `When that very ignorant wanting completely fades and
@@ -78,8 +78,8 @@ or removed.
 
 - The discourse begins at live sensory contact. It does not claim that a
   single sensory event mechanically produces a universe. It shows how a world
-  of involvement and dissatisfaction develops when contact conditions felt
-  experience, wanting, taking personally, and the rest of the chain.
+  of involvement and dissatisfaction develops when contact conditions feeling,
+  wanting, taking personally, and the rest of the chain.
 - The ending side does not require the senses or their objects to disappear.
   The same eye, visible forms, and eye-knowing are stated again. The change
   occurs when ignorant wanting completely fades and quenches, so the links

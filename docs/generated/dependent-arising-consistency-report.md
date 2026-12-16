@@ -8,7 +8,7 @@
 - `nāmarūpa`: default `name-and-form`; alternates `naming and materiality, mental and physical phenomena, mental and physical objects of consciousness, mind and body`; discouraged `body and mind`
 - `saḷāyatana`: default `six fields of experience`; alternates `six sense fields, sense field, six sense bases, six sense domains`; discouraged `sense organs`
 - `phassa`: default `contact`; alternates `touch`; discouraged `sensation, touching, encounter`
-- `vedanā`: default `felt experience`; alternates `feeling, feeling tone, sensation`; discouraged `emotion, mood, affect`
+- `vedanā`: default `feeling`; alternates `felt experience, feeling tone, sensation`; discouraged `emotion, mood, affect`
 - `taṇhā`: default `ignorant wanting`; alternates `craving, thirst, excitement about getting things, wanting something you can't have right now`; discouraged `desire, attachment`
 - `upādāna`: default `taking personally`; alternates `ignorantly holding, clinging, grasping, fuel, appropriation`; discouraged `attachment, desire`
 - `bhava`: default `becoming`; alternates `being, existence, state of existence, form of becoming, development, well-being, prosperity`; discouraged `life`
@@ -26,8 +26,8 @@
 - `viññāṇapaccayā nāmarūpaṃ`: `knowing is the condition for name-and-form`
 - `nāmarūpapaccayā saḷāyatanaṃ`: `name-and-form is the condition for the six fields of experience`
 - `saḷāyatanapaccayā phasso`: `the six fields of experience are the condition for contact`
-- `phassapaccayā vedanā`: `contact is the condition for felt experience`
-- `vedanāpaccayā taṇhā`: `felt experience is the condition for ignorant wanting`
+- `phassapaccayā vedanā`: `contact is the condition for feeling`
+- `vedanāpaccayā taṇhā`: `feeling is the condition for ignorant wanting`
 - `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for taking personally`
 - `upādānapaccayā bhavo`: `taking personally is the condition for becoming`
 - `bhavapaccayā jāti`: `becoming is the condition for birth`

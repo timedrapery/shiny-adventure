@@ -1,22 +1,22 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "0199c3d1f32f78ce1cf5ca14669a237ca25c5088053fb3b8d67c7eeda9f64085",
+  "body_sha256": "b83217f3d164b9d9fc28309b21ec7a399a5790dbfd41911067e2d05a3e28f13c",
   "next_id": 39,
   "passages": [
     {
       "id": "p001",
-      "fingerprint": "63ed37e14c4e2c24",
+      "fingerprint": "0223c49fa8bc556f",
       "section": "The Difference",
-      "preview": "\"Bhikkhus, an unlearned ordinary person feels pleasant, painful, and mi…",
+      "preview": "\"Bhikkhus, an unlearned ordinary person feels pleasant, unpleasant, and…",
       "previous_fingerprints": [
         "63ed37e14c4e2c24"
       ]
     },
     {
       "id": "p002",
-      "fingerprint": "503d21adefec8eef",
+      "fingerprint": "e83c7d67fb92a3c0",
       "section": "The Difference",
-      "preview": "A learned noble disciple feels pleasant, painful, and mixed feelings to…",
+      "preview": "A learned noble disciple feels pleasant, unpleasant, and mixed feelings…",
       "previous_fingerprints": [
         "503d21adefec8eef"
       ]
@@ -58,10 +58,12 @@
     },
     {
       "id": "p008",
-      "fingerprint": "dbb40ff420ffb49b",
+      "fingerprint": "cb9680c3a3ab9040",
       "section": "Two Arrows",
-      "preview": "\"Bhikkhus, when an unlearned ordinary person is touched by painful feel…",
-      "previous_fingerprints": []
+      "preview": "\"Bhikkhus, when an unlearned ordinary person is touched by unpleasant f…",
+      "previous_fingerprints": [
+        "dbb40ff420ffb49b"
+      ]
     },
     {
       "id": "p009",
@@ -79,10 +81,12 @@
     },
     {
       "id": "p011",
-      "fingerprint": "04588827e281d413",
+      "fingerprint": "79910701c07fcde6",
       "section": "Two Arrows",
-      "preview": "It is the same for an unlearned ordinary person. When painful feeling t…",
-      "previous_fingerprints": []
+      "preview": "It is the same for an unlearned ordinary person. When unpleasant feelin…",
+      "previous_fingerprints": [
+        "04588827e281d413"
+      ]
     },
     {
       "id": "p012",
@@ -93,17 +97,21 @@
     },
     {
       "id": "p013",
-      "fingerprint": "23f27470284f1c8e",
+      "fingerprint": "187041697add21ab",
       "section": "Two Arrows",
-      "preview": "When that same painful feeling touches them, they resist it. The underl…",
-      "previous_fingerprints": []
+      "preview": "When that same unpleasant feeling touches them, they resist it. The und…",
+      "previous_fingerprints": [
+        "23f27470284f1c8e"
+      ]
     },
     {
       "id": "p014",
-      "fingerprint": "169d5121ca520378",
+      "fingerprint": "1c0e03aa9c7b83dd",
       "section": "Two Arrows",
-      "preview": "When painful feeling touches them, they turn to sensual pleasure.",
-      "previous_fingerprints": []
+      "preview": "When unpleasant feeling touches them, they turn to sensual pleasure.",
+      "previous_fingerprints": [
+        "169d5121ca520378"
+      ]
     },
     {
       "id": "p015",
@@ -114,10 +122,12 @@
     },
     {
       "id": "p016",
-      "fingerprint": "37dffb3608c46f3e",
+      "fingerprint": "7e5cc1b94a5215d3",
       "section": "Two Arrows",
-      "preview": "Because sensual pleasure is the only escape from painful feeling they k…",
-      "previous_fingerprints": []
+      "preview": "Because sensual pleasure is the only escape from unpleasant feeling the…",
+      "previous_fingerprints": [
+        "37dffb3608c46f3e"
+      ]
     },
     {
       "id": "p017",
@@ -130,7 +140,7 @@
     },
     {
       "id": "p018",
-      "fingerprint": "b497c082401c72e3",
+      "fingerprint": "f0f41eaa9a0e3169",
       "section": "Two Arrows",
       "preview": "If they feel a pleasant feeling, they feel it while bound. If they feel…",
       "previous_fingerprints": [
@@ -146,10 +156,12 @@
     },
     {
       "id": "p020",
-      "fingerprint": "5463ec345f6cdc26",
+      "fingerprint": "1f8f78a283bd199d",
       "section": "One Arrow",
-      "preview": "\"But when a learned noble disciple is touched by painful feeling, bhikk…",
-      "previous_fingerprints": []
+      "preview": "\"But when a learned noble disciple is touched by unpleasant feeling, bh…",
+      "previous_fingerprints": [
+        "5463ec345f6cdc26"
+      ]
     },
     {
       "id": "p021",
@@ -167,10 +179,12 @@
     },
     {
       "id": "p023",
-      "fingerprint": "870c81a2efc4f96a",
+      "fingerprint": "76d37de5993df5f6",
       "section": "One Arrow",
-      "preview": "It is the same for a learned noble disciple. When painful feeling touch…",
-      "previous_fingerprints": []
+      "preview": "It is the same for a learned noble disciple. When unpleasant feeling to…",
+      "previous_fingerprints": [
+        "870c81a2efc4f96a"
+      ]
     },
     {
       "id": "p024",
@@ -181,17 +195,21 @@
     },
     {
       "id": "p025",
-      "fingerprint": "2e67ab8b9634d507",
+      "fingerprint": "58c7c353072fd135",
       "section": "One Arrow",
-      "preview": "When that same painful feeling touches them, they do not resist it. No…",
-      "previous_fingerprints": []
+      "preview": "When that same unpleasant feeling touches them, they do not resist it.…",
+      "previous_fingerprints": [
+        "2e67ab8b9634d507"
+      ]
     },
     {
       "id": "p026",
-      "fingerprint": "b5ea443ce3bb7f61",
+      "fingerprint": "f5f5f4c33eb2a7a3",
       "section": "One Arrow",
-      "preview": "When painful feeling touches them, they do not turn to sensual pleasure.",
-      "previous_fingerprints": []
+      "preview": "When unpleasant feeling touches them, they do not turn to sensual pleas…",
+      "previous_fingerprints": [
+        "b5ea443ce3bb7f61"
+      ]
     },
     {
       "id": "p027",
@@ -202,10 +220,12 @@
     },
     {
       "id": "p028",
-      "fingerprint": "8039243e8e85ce02",
+      "fingerprint": "3baefab28af8f5a6",
       "section": "One Arrow",
-      "preview": "Because they know an escape from painful feeling other than sensual ple…",
-      "previous_fingerprints": []
+      "preview": "Because they know an escape from unpleasant feeling other than sensual…",
+      "previous_fingerprints": [
+        "8039243e8e85ce02"
+      ]
     },
     {
       "id": "p029",
@@ -218,7 +238,7 @@
     },
     {
       "id": "p030",
-      "fingerprint": "f16dde2f51b04d41",
+      "fingerprint": "246174f2ceea6dd2",
       "section": "One Arrow",
       "preview": "If they feel a pleasant feeling, they feel it while unbound. If they fe…",
       "previous_fingerprints": [

@@ -3,7 +3,7 @@
 ## Headwords
 
 - `rūpa`: `form`
-- `vedanā`: `felt experience`
+- `vedanā`: `feeling`
 - `saññā`: `recognition`
 - `saṅkhārā`: `putting things together`
 - `viññāṇa`: `knowing`
@@ -11,7 +11,7 @@
 ## Constituent Heap Compounds
 
 - `rūpakkhandha`: `form heap`
-- `vedanākkhandha`: `felt-experience heap`
+- `vedanākkhandha`: `feeling heap`
 - `saññākkhandha`: `recognition heap`
 - `saṅkhārakkhandha`: `heap of putting-together activities`
 - `viññāṇakkhandha`: `knowing heap`

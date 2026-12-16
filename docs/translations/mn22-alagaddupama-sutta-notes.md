@@ -128,7 +128,7 @@ source-audit calls, and edition notes that govern it.
 ## Existing Control Records Reused
 
 - `viññāṇa` → `knowing` (major)
-- `vedanā` → `felt experience` (major)
+- `vedanā` → `feeling` (major)
 - `saññā` → `recognition` (major, via heap and perception-family records)
 - `saṅkhārā` → `what is put together` (major; note: in the heap context the
   standard rendering is "what is put together" not "putting things together")
@@ -169,7 +169,7 @@ source-audit calls, and edition notes that govern it.
   chopping board; swords and spears; and a snake's head" in subsequent
   repetitions rather than spelling out each in full.
 - The Bilara abbreviates the five-heap formula across the six-grounds section
-  and the full-sweep section with `…pe…` for felt experience, recognition,
+  and the full-sweep section with `…pe…` for feeling, recognition,
   and what is put together. These are expanded in the translation consistent
   with the repository's policy of preserving repetition for study readability.
 

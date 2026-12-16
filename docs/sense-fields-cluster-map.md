@@ -12,7 +12,7 @@ experience-talk.
 | --- | --- | --- | --- |
 | `āyatana` | `field` | Governing family headword for the twelvefold field structure | base, domain, organ |
 | `saḷāyatana` | `six fields of experience` | Sixfold experiential field structure in lived-process language | six sense bases, sense organs |
-| `phassa` | `contact` | Earliest practical pivot where the family meets felt experience | sensation, feeling, encounter |
+| `phassa` | `contact` | Earliest practical pivot where the family meets feeling | sensation, feeling, encounter |
 
 ## Operational Reading Order
 
@@ -41,7 +41,7 @@ experience-talk.
 - `saḷāyatanapaccayā phasso` ->
   `with the six fields of experience as condition, contact`
 - `phassapaccayā vedanā` ->
-  `with contact as condition, felt experience`
+  `with contact as condition, feeling`
 
 Keep those formula surfaces coordinated so the family remains intelligible as a
 single process-layer.
@@ -60,7 +60,7 @@ single process-layer.
   the family sits inside the lived-process sequence and must remain readable at
   the chain level.
 - Experience-process interface:
-  `phassa` meets `vedanā`, but `contact` is not itself `felt experience`.
+  `phassa` meets `vedanā`, but `contact` is not itself `feeling`.
 - Practice interface:
   sense-field language should remain concrete and usable, not scholastic jargon
   detached from lived process.
