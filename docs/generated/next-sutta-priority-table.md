@@ -7,7 +7,7 @@ The corpus has 1,162 term records and 81 translation surfaces. Of 649 cited
 records, 581 are anchored by a translated surface and 68 are orphaned; 7 of
 those orphans are major terms.
 
-Use the [Wave 13 execution plan](../archive/wave-13-execution-plan.md) for the
+Use the [Wave 14 execution plan](../archive/wave-14-execution-plan.md) for the
 active queue, validation, and handoff gates, and the
 [roadmap history](../archive/translation-roadmap-history.md) for historical method notes.
 
@@ -32,17 +32,22 @@ active queue, validation, and handoff gates, and the
 | wave 13 | `AN 8.41` Saṅkhittūposatha | 337 words | — | published 2026-11-09; the eight factors of the observance day; anchors `uposatha` |
 | wave 13 | `AN 8.54` Dīghajāṇu | 626 words | — | published 2026-11-09; welfare here and now and in the future, for a householder; anchors `pāpamitta` |
 | wave 13 | `MN 113` Sappurisa | 1448 words | — | published 2026-11-09; the good person and the bad person; anchors `asappurisadhamma`; replaced AN 1.49-52 |
+| wave 14 | `MN 20` Vitakkasaṇṭhāna | 876 words | — | five ways to deal with unwanted thoughts; the companion to MN 19 |
+| wave 14 | `MN 21` Kakacūpama | 1965 words | — | the saw simile; friendliness under attack, in the house friendliness formula |
+| wave 14 | `AN 5.57` Upajjhatthabba | 802 words | — | the five things to reflect on often |
+| wave 14 | `SN 56.31` Siṁsapā | 146 words | — | the handful of leaves |
+| wave 14 | `SN 47.19` Sedaka | 193 words | — | the acrobats; guarding oneself guards others |
+| wave 14 | `AN 4.41` Samādhibhāvanā | 231 words | — | four developments of unification of mind, in the house mental-theme wording |
+| wave 14 | `SN 15.3` Assu | 183 words | — | tears and the oceans; anchors `saṁsāra` |
+| wave 14 | `AN 8.51` Gotamī | 893 words | — | the founding of the nuns' order; anchors `bhikkhunī` |
 
-**Every item in this queue is published, and there is no next item.**
-The next translation task is to run a fresh audit and build a new
-queue from it. Do not extend this ranking: it was computed against a
-61-surface corpus, and every wave so far has found leverage signals
-that were wrong until they were checked against the source.
+After the last queue item, run a fresh audit rather than extending
+this ranking. Every wave so far has found leverage signals that were
+wrong until they were checked against the source.
 
-- Every Wave 13 signal was checked against the root text before the item was given a position, including every orphan record's headword against the texts it cites. That found `paritta` citing two protection texts that never use the word; it now cites AN 4.67.
-- The orphan-major ranking is still spent for short prose, so this queue is ranked on reader value plus a verified anchor.
-- The three unification records now read as one family: emptiness, signless, and wishless unification.
-- MN 113, AN 8.51, and MN 123 are verified anchors held for the next wave.
+- The orphan ranking is spent: its top signals are bare enumerations (SN 45.171-174, SN 43.4, AN 7.11), and the substantive texts with an orphan major are 3,216 to 7,727 words. Wave 14 is ranked on reader value.
+- Every claimed anchor was checked against the VRI root text before the item was given a position.
+- MN 21 and AN 4.41 test the house friendliness and mental-theme wording settled on 2026-12-16.
 
 Reproduce the numbers:
 

@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Wave 13, as committed in docs/archive/wave-13-execution-plan.md. Keep the two in step.
+# Wave 14, as committed in docs/archive/wave-14-execution-plan.md. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -161,18 +161,48 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-11-09; the good person and the bad person; anchors `asappurisadhamma`; replaced AN 1.49-52",
         published=True,
     ),
+    QueueItem(
+        "wave 14", "MN 20", "Vitakkasaṇṭhāna", 876, "—",
+        "five ways to deal with unwanted thoughts; the companion to MN 19",
+    ),
+    QueueItem(
+        "wave 14", "MN 21", "Kakacūpama", 1965, "—",
+        "the saw simile; friendliness under attack, in the house friendliness formula",
+    ),
+    QueueItem(
+        "wave 14", "AN 5.57", "Upajjhatthabba", 802, "—",
+        "the five things to reflect on often",
+    ),
+    QueueItem(
+        "wave 14", "SN 56.31", "Siṁsapā", 146, "—",
+        "the handful of leaves",
+    ),
+    QueueItem(
+        "wave 14", "SN 47.19", "Sedaka", 193, "—",
+        "the acrobats; guarding oneself guards others",
+    ),
+    QueueItem(
+        "wave 14", "AN 4.41", "Samādhibhāvanā", 231, "—",
+        "four developments of unification of mind, in the house mental-theme wording",
+    ),
+    QueueItem(
+        "wave 14", "SN 15.3", "Assu", 183, "—",
+        "tears and the oceans; anchors `saṁsāra`",
+    ),
+    QueueItem(
+        "wave 14", "AN 8.51", "Gotamī", 893, "—",
+        "the founding of the nuns' order; anchors `bhikkhunī`",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Every Wave 13 signal was checked against the root text before the item "
-    "was given a position, including every orphan record's headword against "
-    "the texts it cites. That found `paritta` citing two protection texts "
-    "that never use the word; it now cites AN 4.67.",
-    "The orphan-major ranking is still spent for short prose, so this queue "
-    "is ranked on reader value plus a verified anchor.",
-    "The three unification records now read as one family: emptiness, "
-    "signless, and wishless unification.",
-    "MN 113, AN 8.51, and MN 123 are verified anchors held for the next wave.",
+    "The orphan ranking is spent: its top signals are bare enumerations "
+    "(SN 45.171-174, SN 43.4, AN 7.11), and the substantive texts with an "
+    "orphan major are 3,216 to 7,727 words. Wave 14 is ranked on reader value.",
+    "Every claimed anchor was checked against the VRI root text before the "
+    "item was given a position.",
+    "MN 21 and AN 4.41 test the house friendliness and mental-theme wording "
+    "settled on 2026-12-16.",
 )
 
 
@@ -228,7 +258,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 13 execution plan](../archive/wave-13-execution-plan.md) for the",
+        "Use the [Wave 14 execution plan](../archive/wave-14-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",
