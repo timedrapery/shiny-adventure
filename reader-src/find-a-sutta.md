@@ -497,7 +497,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the longer questions and answers mn 43 mahāvedalla sutta the longer companion to mn 44, and the same format: two senior disciples working through the vocabulary point by point. read it second — it assumes more. mind and senses">
 <h2><a href="../suttas/mn43-mahavedalla-sutta/">The Longer Questions and Answers</a></h2>
 <p class="sutta-card__reference">MN 43 · <span lang="pi">Mahāvedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,897 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,903 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.</p>
 </article>
@@ -609,7 +609,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,266 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,270 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

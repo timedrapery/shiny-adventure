@@ -115,7 +115,7 @@ The harder doctrinal core. Everything here assumes the practical vocabulary from
 Technical material that rewards already knowing the vocabulary cold. These are texts people return to rather than read straight through.
 
 - [**Questions and Answers on the Teaching**](suttas/mn44-culavedalla-sutta.md) (MN 44, Cūḷavedalla Sutta) — about 14 min · 2,446 words. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
-- [**The Longer Questions and Answers**](suttas/mn43-mahavedalla-sutta.md) (MN 43, Mahāvedalla Sutta) — about 17 min · 2,897 words. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.
+- [**The Longer Questions and Answers**](suttas/mn43-mahavedalla-sutta.md) (MN 43, Mahāvedalla Sutta) — about 17 min · 2,903 words. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.
 - [**The Four Bases of Power**](suttas/sn51-13-chandasamadhi-sutta.md) (SN 51.13, Chandasamādhi Sutta) — about 3 min · 493 words. One short formula, stated four times, defining the four bases of power. Useful mainly as a reference for how the effort formula is built.
 - [**The Five Faculties**](suttas/sn48-10-dutiyavibhanga-sutta.md) (SN 48.10, Dutiyavibhaṅga Sutta) — about 4 min · 643 words. Five definitions, one per faculty, each written as something a person does rather than something they have. The shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set.
 - [**The Five Strengths**](suttas/an5-14-vitthata-sutta.md) (AN 5.14, Vitthata Sutta) — about 3 min · 403 words. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
@@ -131,7 +131,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**The Root of All Things**](suttas/mn1-mulapariyaya-sutta.md) (MN 1, Mūlapariyāya Sutta) — about 22 min · 3,939 words. "The root of all things." Traditionally regarded as one of the most difficult texts in the collection. Deliberately last: it rewards everything that came before it and rewards very little read cold.
 - [**The Two Nibbāna Elements**](suttas/iti44-nibbanadhatu-sutta.md) (Iti 44, Nibbānadhātu Sutta) — about 2 min · 345 words. A short reference text defining the two nibbāna elements. Read it for one distinction: what has already happened to a living arahant's mind, and what happens to everything they feel.
 - [**Why There Is a Way Out**](suttas/ud8-3-tatiyanibbanapatisamyutta-sutta.md) (Ud 8.3, Tatiyanibbānapaṭisaṁyutta Sutta) — about 1 min · 139 words. One minute, and one argument: there would be no way out of what is born, made and conditioned unless there were something that is not. It says that there is, and nothing more about it.
-- [**The Buddha's Last Days**](suttas/dn16-mahaparinibbana-sutta.md) (DN 16, Mahāparinibbāna Sutta) — about 174 min · 31,266 words. The longest text in the set: the Buddha's last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.
+- [**The Buddha's Last Days**](suttas/dn16-mahaparinibbana-sutta.md) (DN 16, Mahāparinibbāna Sutta) — about 174 min · 31,270 words. The longest text in the set: the Buddha's last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.
 
 ## If you only read five
 

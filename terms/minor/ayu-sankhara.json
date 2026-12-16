@@ -3,18 +3,17 @@
   "normalized_term": "ayu-sankhara",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "vitality conditioner",
+  "preferred_translation": "force of vitality",
   "alternative_translations": [
-    "life-sustaining conditioner",
-    "vital conditioner"
+    "vitality conditioner",
+    "life-sustaining force"
   ],
   "discouraged_translations": [
-    "life force",
     "life formation"
   ],
-  "definition": "The conditioner that sustains vitality, distinguished in MN 43 from the dhammas that are felt.",
+  "definition": "The force that sustains vitality. In MN 43 it is distinguished from the dhammas that are felt. In DN 16 the Buddha lets it go three months before his final nibbāna.",
   "literal_meaning": "life formation",
-  "notes": "Use vitality conditioner so the compound stays inside the governed saṅkhāra family alongside kāyasaṅkhāra, vacīsaṅkhāra and cittasaṅkhāra, rather than being rendered as a free-standing life force. The distinction MN 43 draws is load-bearing: if the vitality conditioners were the same as the dhammas that are felt, no one could emerge from the cessation of recognition and felt experience. Keep the compound audible as a conditioner so that argument stays legible in English.",
+  "notes": "Editorial ruling (2026-12-16): use force of vitality, paired with force of life for jīvitasaṅkhāra in DN 16, so that the two close compounds read as a pair in plain English. The earlier rendering, vitality conditioner, kept the compound inside the conditioner family (body conditioner, speech conditioner, mind conditioner). That audible link is given up for readability. The MN 43 distinction stays load-bearing: if the forces of vitality were the same as the dhammas that are felt, no one could emerge from the cessation of recognition and felt experience.",
   "related_terms": [
     "ayu",
     "citta-sankhara",
@@ -25,13 +24,20 @@
   "example_phrases": [
     {
       "pali": "aññe āyusaṅkhārā aññe vedaniyā dhammā",
-      "translation": "the vitality conditioners are one thing and the dhammas that are felt another",
+      "translation": "the forces of vitality are one thing and the dhammas that are felt another",
       "notes": "The distinction that makes emergence from cessation possible.",
       "source": "MN 43"
+    },
+    {
+      "pali": "āyusaṅkhāraṃ ossaji",
+      "translation": "let go of the force of vitality",
+      "notes": "The Buddha's decision at the Cāpāla shrine.",
+      "source": "DN 16"
     }
   ],
   "sutta_references": [
-    "MN 43"
+    "MN 43",
+    "DN 16"
   ],
   "tags": [
     "embodiment",
@@ -39,11 +45,11 @@
     "translation-sensitive"
   ],
   "status": "reviewed",
-  "version_notes": "Created from MN 43 and aligned with the threefold conditioner family.",
+  "version_notes": "Created from MN 43 as vitality conditioner. Changed to force of vitality by editorial ruling on 2026-12-16, when DN 16 was aligned.",
   "translation_policy": {
-    "default_scope": "Use 'vitality conditioner' so the compound stays inside the governed conditioner family.",
-    "when_not_to_apply": "Do not render it as a free-standing life force, which loses the conditioning sense the cessation argument depends on.",
+    "default_scope": "Use 'force of vitality'. In DN 16 it pairs with 'force of life' for jīvitasaṅkhāra.",
+    "when_not_to_apply": "Do not shorten it to 'life force', which hides which of the two compounds is meant.",
     "compound_inheritance": "case-by-case",
-    "drift_risk": "Prevents the compound drifting out of the saṅkhāra family into vitalist language."
+    "drift_risk": "Keeps āyusaṅkhāra and jīvitasaṅkhāra distinct while showing they are close."
   }
 }

@@ -54,10 +54,10 @@ source-audit calls, and edition notes that govern it.
   headwords. The distinction carries weight at 21.6, where `mano` is what the
   five faculties resort to.
 - `āyu` and `usmā` are rendered `vitality` and `warmth`, and `āyusaṅkhārā` is
-  rendered `vitality conditioners`, keeping the governed `conditioner` family
-  audible rather than introducing `life-formations`. All three were ungoverned
-  when this surface was drafted and were given records in the same pass; see
-  Re-audit Calls.
+  rendered `forces of vitality` (editorial ruling, 2026-12-16; it was
+  `vitality conditioners`), rather than introducing `life-formations`. All
+  three were ungoverned when this surface was drafted and were given records
+  in the same pass; see Re-audit Calls.
 - `saññāvedayitanirodha` keeps the governed `cessation of recognition and felt
   experience`, matching MN 44.
 - The threefold set at 25.2 and 25.3 is rendered `body conditioner`, `verbal
@@ -95,8 +95,8 @@ source-audit calls, and edition notes that govern it.
   dhammas that leave the body are vitality, warmth, and knowing. Minor entries
   were written in the same pass as this surface: `āyu` is `vitality` with
   `lifespan` as the alternate for duration contexts, `usmā` is `warmth`, and
-  `āyusaṅkhāra` is `vitality conditioner`, kept inside the governed conditioner
-  family so the cessation argument stays legible. `āyu` and `usmā` are governed
+  `āyusaṅkhāra` is now `force of vitality`, by the 2026-12-16 ruling that pairs
+  it with DN 16's `force of life`; the cessation argument stays legible. `āyu` and `usmā` are governed
   as a pair, because the formula is reciprocal and solving either alone invites
   the other to drift.
 - **`pamāṇakaraṇa`, `kiñcana`, and `nimittakaraṇa` were ungoverned as a set.

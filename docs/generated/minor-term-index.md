@@ -161,7 +161,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [avyakata](../../terms/minor/avyakata.json) | avyākata | undeclared | reviewed | core-doctrine, epistemology, translation-sensitive |
 | [ayasa](../../terms/minor/ayasa.json) | ayasa | disrepute | reviewed | worldly-conditions |
 | [ayonisomanasikara](../../terms/minor/ayonisomanasikara.json) | ayonisomanasikara | unwise attention | reviewed | core-practice |
-| [ayu-sankhara](../../terms/minor/ayu-sankhara.json) | āyusaṅkhāra | vitality conditioner | reviewed | embodiment, meditative-development, translation-sensitive |
+| [ayu-sankhara](../../terms/minor/ayu-sankhara.json) | āyusaṅkhāra | force of vitality | reviewed | embodiment, meditative-development, translation-sensitive |
 | [ayu](../../terms/minor/ayu.json) | āyu | vitality | reviewed | embodiment, translation-sensitive |
 
 ## B
