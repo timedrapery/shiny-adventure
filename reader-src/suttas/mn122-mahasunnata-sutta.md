@@ -114,20 +114,20 @@ unify it?
 
 Ānanda, quite secluded from sensuality, secluded from unwholesome dhammas, a
 bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, with rejoicing and satisfaction born of seclusion.
+pondering, and with rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
 thinking and pondering, with rejoicing and satisfaction born of unification.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
-clearly knowing, and they experience ease in the body. They enter and remain
-in the third mental theme, of which the noble ones say: 'One of dynamic
-balance and remembering stays at ease.'
+clearly knowing, and they experience satisfaction in the body. They enter and
+remain in the third mental theme, of which the noble ones say: 'Someone with
+dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of ease and discomfort, and with the earlier ending of
-gladness and sadness, they enter and remain in the fourth mental theme,
-without discomfort and without ease, purified by dynamic balance and
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, they enter and remain in the fourth mental
+theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 Ānanda, this is how a bhikkhu steadies the heart within, settles it, makes it
@@ -522,7 +522,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `0f10a2f4`
+- **Text last revised:** 2026-12-16 · body version `534c4f33`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

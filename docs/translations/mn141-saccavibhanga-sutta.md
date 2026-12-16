@@ -284,21 +284,22 @@ This is called right remembering.
 And what is right unification of mind, friends?
 
 A bhikkhu, quite secluded from sensuality, secluded from unwholesome dhammas,
-enters and remains in the first mental theme, with thinking and pondering, with
-rejoicing and satisfaction born of seclusion.
+enters and remains in the first mental theme, with thinking and pondering, and
+with rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
 thinking and pondering, with rejoicing and satisfaction born of unification.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
-clearly knowing, and experience ease in the body. They enter and remain in the
-third mental theme, of which the noble ones say: 'One of dynamic balance and
-remembering stays at ease.'
+clearly knowing, and experience satisfaction in the body. They enter and
+remain in the third mental theme, of which the noble ones say: 'Someone with
+dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of ease and discomfort, and with the earlier ending of
-gladness and sadness, they enter and remain in the fourth mental theme, without
-discomfort and without ease, purified by dynamic balance and remembering.
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, they enter and remain in the fourth mental
+theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 This is called right unification of mind.
 

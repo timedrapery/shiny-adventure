@@ -236,8 +236,8 @@ quenched, renewed becoming does not arise in the future."
 "Friend, what is the first mental theme?"
 
 "Friend, quite secluded from sensuality, secluded from unwholesome dhammas, a
-bhikkhu enters and remains in the first mental theme, which has thinking and
-pondering, and the rejoicing and satisfaction born of seclusion.
+bhikkhu enters and remains in the first mental theme, with thinking and
+pondering, and with rejoicing and satisfaction born of seclusion.
 
 Friend, this is called the first mental theme."
 
@@ -387,10 +387,10 @@ is neither dissatisfying nor satisfying?"
 "Friend, there are four conditions for entering the release of mind that is
 neither dissatisfying nor satisfying.
 
-Friend, with the abandoning of satisfaction and the abandoning of
-dissatisfaction, and with the earlier ending of gladness and sadness, a bhikkhu
-enters and remains in the fourth mental theme, which is neither dissatisfying
-nor satisfying and has the purity of dynamic balance and remembering.
+Friend, with the abandoning of satisfaction and dissatisfaction, and with the
+earlier ending of gladness and distress, a bhikkhu
+enters and remains in the fourth mental theme, neither unpleasant nor
+pleasant, purified by dynamic balance and remembering.
 
 Friend, these are the four conditions for entering the release of mind that is
 neither dissatisfying nor satisfying."

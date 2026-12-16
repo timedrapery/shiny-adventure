@@ -182,14 +182,11 @@ fixed.
   the reflection about the teacher. That is an omission in a governed surface,
   not a matter of wording. It is not fixed here because it changes MN 26's
   body and needs its own readability pass and hash update.
-- **The mental-theme formula has drifted across the corpus.** DN 2, MN 19,
-  MN 141, and MN 119 use `ease` for `sukha`; SN 45.8 uses `satisfaction`;
-  MN 26 and MN 38 use `equanimity` and `gladness and grief`; MN 43 and MN 44
-  have further variants, and SN 45.8 has `joy and sadness` where the others
-  have `gladness and sadness`. No formula record governs the sequence, so the
-  consistency checker cannot see it. It wants a formula record, decided once
-  and applied to every surface together, the same way the fourfold source
-  question was settled.
+- **The mental-theme formula is one house wording** (ruling of 2026-12-16),
+  applied to every text together. The earlier drift (`ease`, `equanimity`,
+  `gladness and grief`, `joy and sadness`, and others) is gone, and
+  `check_translation_formula_consistency.py` now flags the old variants. See
+  the standing ruling in `docs/open-items.md`.
 
 ## Practice Clarifications
 

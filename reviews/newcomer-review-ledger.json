@@ -299,17 +299,21 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
-        "body_sha256": "be7796b474bcf43063c6a539ea646197db7a2b2f95006b9ad0eb9922c86b7227",
-        "reviewers": [
-          {
-            "label": "A1",
-            "reviewed_on": "2026-11-11",
-            "read_complete": true,
-            "observations": [],
-            "note": "Full text read aloud; nothing caught in delivery."
-          }
-        ]
+        "status": "pending",
+        "reviewers": [],
+        "superseded_review": {
+          "body_sha256": "be7796b474bcf43063c6a539ea646197db7a2b2f95006b9ad0eb9922c86b7227",
+          "reviewers": [
+            {
+              "label": "A1",
+              "reviewed_on": "2026-11-11",
+              "read_complete": true,
+              "observations": [],
+              "note": "Full text read aloud; nothing caught in delivery."
+            }
+          ],
+          "note": "Read against an earlier body. The 2026-12-16 mental-theme ruling gave the four mental themes one house wording, so the read no longer matches the published text. A fresh full read is needed."
+        }
       },
       "newcomer_reviews": []
     },

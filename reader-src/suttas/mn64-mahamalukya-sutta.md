@@ -7,7 +7,7 @@
 
 *MN 64, the Mahāmālukya Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,396 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,397 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -276,10 +276,10 @@ person.
 lower fetters?
 
 Ānanda, with seclusion from supports, with the abandoning of unwholesome
-dhammas, and with the complete calming of bodily heaviness, quite secluded from
-sensuality, secluded from unwholesome dhammas, a bhikkhu enters and remains in
-the first mental theme, with thinking and pondering, with rejoicing and
-satisfaction born of seclusion.
+dhammas, and with the complete calming of bodily heaviness, quite secluded
+from sensuality, secluded from unwholesome dhammas, a bhikkhu enters and
+remains in the first mental theme, with thinking and pondering, and with
+rejoicing and satisfaction born of seclusion.
 
 Whatever is there connected with form, feeling, recognition, putting
 things together, and knowing: that bhikkhu observes those dhammas as
@@ -508,7 +508,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `fd212f1c`
+- **Text last revised:** 2026-12-16 · body version `c5055779`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

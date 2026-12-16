@@ -175,12 +175,8 @@ All governing terms for MN 38 are covered by existing lexicon records:
   person's relationship to feeling.
 - The jhāna formulas in mn38:39.2-5 are abbreviated in the Bilara
   (`…pe…` for the second, third, and fourth mental themes). These are expanded
-  in full in the translation, following the established formulas used in MN 39
-  and DN 2. The first mental theme: with placing the mind, keeping it there,
-  rejoicing and satisfaction born of seclusion. Second: rejoicing and
-  satisfaction born of unification. Third: the equanimous satisfaction
-  with the body. Fourth: neither satisfaction nor distress, with purity of
-  equanimity and remembering.
+  in full in the translation, using the house wording for the four mental
+  themes (ruling of 2026-12-16; see `docs/open-items.md`).
 - The five senses of the ordinary person (mn38:30.7-10) and trained
   practitioner (mn38:41.1-4) are abbreviated in the Bilara as `…pe…` for
   ear through body. These are preserved as abbreviated sequences in the

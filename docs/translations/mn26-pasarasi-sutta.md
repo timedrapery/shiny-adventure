@@ -602,34 +602,34 @@ lying down in confidence. Why? Because it is beyond the hunter's range.
 
 ### Blinding Māra: The Mental Themes and Beyond
 
-In the same way, bhikkhus, a bhikkhu — secluded from sense pleasures, secluded
-from unwholesome qualities — enters and remains in the first mental theme, with
-placing the mind, keeping it there, with rejoicing and satisfaction born of
-seclusion.
+In the same way, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded
+from unwholesome dhammas, enters and remains in the first mental theme, with
+thinking and pondering, and with rejoicing and satisfaction born of seclusion.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the settling of placing and keeping the mind,
-internally confident, with singleness of heart, without placing and keeping
-the mind, a bhikkhu enters and remains in the second mental theme with
-rejoicing and satisfaction born of unification.
+Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
+inner clarity and singleness of mind, a bhikkhu enters and remains in the
+second mental theme, without thinking and pondering, with rejoicing and
+satisfaction born of unification.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains
-equanimous, remembering and clearly knowing, and experiences satisfaction with
-the body — what the noble ones speak of as 'equanimous, remembering, living
-well' — and enters and remains in the third mental theme.
+Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
+dynamic balance, remembering and clearly knowing, and experiences satisfaction
+in the body, and enters and remains in the third mental theme, of which the
+noble ones say: 'Someone with dynamic balance and remembering lives in
+satisfaction.'
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and distress, and
-with the prior ending of gladness and grief, a bhikkhu enters and remains in
-the fourth mental theme — neither satisfaction nor distress, with purity of
-equanimity and remembering.
+Furthermore, bhikkhus, with the abandoning of satisfaction and
+dissatisfaction, and with the earlier ending of gladness and distress, a
+bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
+pleasant, purified by dynamic balance and remembering.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.

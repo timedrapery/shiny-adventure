@@ -90,6 +90,14 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   DN 16 (`which you should learn them well`) is fixed; and two long narrative
   sentences in DN 16 and DN 2 are split. The support-text standard now covers
   the translations, with care for repetition, verse, and house terms.
+- The four mental themes now use one house wording in all 17 texts that give
+  them (AN 5.14, DN 2, MN 19, MN 26, MN 36, MN 38, MN 39, MN 43, MN 44,
+  MN 64, MN 99, MN 113, MN 119, MN 122, MN 141, SN 45.8, SN 48.10). The
+  fourth reads `With the abandoning of satisfaction and dissatisfaction, and
+  with the earlier ending of gladness and distress, ... neither unpleasant
+  nor pleasant, purified by dynamic balance and remembering.` The formula
+  check flags the old variants. MN 19's read-aloud review is reopened.
+- Decided to keep the old GitHub records rather than recreate the repository.
 - `samaṇa` is `renunciant` everywhere, `āyusaṅkhāra` is `force of vitality`
   (paired with `force of life`), and MN 39 renders `abhijjhā` as `coveting`,
   matching MN 10. The AN 3.65 read-aloud review is reopened.

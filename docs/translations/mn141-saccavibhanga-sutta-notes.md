@@ -100,9 +100,9 @@ translation choices, source-audit calls, and edition notes that govern it.
   summary so its spoken meaning is unambiguous. It preserved the four-truth
   definitions, eightfold-path headwords, and mental-theme formulas.
 - Governed wording left unchanged: the analytical `That is: the explaining,
-  teaching ...` sequence and the third-theme saying `One of dynamic balance and
-  remembering stays at ease` remain source-facing pending any policy-level
-  revision.
+  teaching ...` sequence remains source-facing pending any policy-level revision. The
+  third-theme saying now reads `Someone with dynamic balance and remembering
+  lives in satisfaction.` under the 2026-12-16 mental-theme ruling.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
 - Human read-aloud usability review: pending.

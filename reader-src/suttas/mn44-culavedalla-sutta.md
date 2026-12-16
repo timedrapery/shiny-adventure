@@ -7,7 +7,7 @@
 
 *MN 44, the Cūḷavedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,408 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,407 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -398,7 +398,7 @@ every mixed feeling.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
 dhammas, a bhikkhu enters and remains in the first mental theme, with thinking
-and pondering, with rejoicing and satisfaction born of seclusion.
+and pondering, and with rejoicing and satisfaction born of seclusion.
 
 Through that, they abandon passion, and the underlying tendency toward passion
 does not lie there.
@@ -414,10 +414,10 @@ as condition.
 Through that, they abandon resistance, and the underlying tendency toward
 resistance does not lie there.
 
-Friend Visākha, with the abandoning of ease and discomfort, and with the
-earlier ending of gladness and distress, a bhikkhu enters and remains in the
-fourth mental theme, without discomfort and without ease, with purity of
-remembering through dynamic balance.
+Friend Visākha, with the abandoning of satisfaction and dissatisfaction, and
+with the earlier ending of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 Through that, they abandon ignorance, and the underlying tendency toward
 ignorance does not lie there."
@@ -596,7 +596,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `bfc6e2a8`
+- **Text last revised:** 2026-12-16 · body version `c5921b87`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

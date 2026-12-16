@@ -396,7 +396,7 @@ unification of mind. As long as the bhikkhus share such conduct with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
-There is a view that is noble and leads out. It leads the one who acts on it
+There is a view that is noble and leads out. It leads whoever acts on it
 to the complete ending of dissatisfaction. As long as the bhikkhus share
 such a view with their companions in the spiritual life, both in public and
 in private, they can expect only growth, not decline.
@@ -940,7 +940,7 @@ awakening.
 ### The Mirror of the Dhamma
 
 Ānanda, it is not surprising that a human being should die. But if you come to
-the Tathāgata and ask about each one who dies, that is tiresome for the
+the Tathāgata and ask about each person who dies, that is tiresome for the
 Tathāgata.
 
 So, Ānanda, I will teach you a way of teaching called the mirror of the

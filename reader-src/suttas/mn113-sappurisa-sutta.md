@@ -295,10 +295,11 @@ good person.
 
 Furthermore, bhikkhus, a bad person, quite secluded from sensuality, secluded
 from unwholesome dhammas, enters and remains in the first mental theme, with
-thinking and pondering, with rejoicing and satisfaction born of seclusion. They
-reflect: 'I have attained the first mental theme, but these other bhikkhus have
-not.' Because of attaining the first mental theme, they praise themselves and
-put others down. Bhikkhus, this too is a quality of a bad person.
+thinking and pondering, and with rejoicing and satisfaction born of seclusion.
+They reflect: 'I have attained the first mental theme, but these other
+bhikkhus have not.' Because of attaining the first mental theme, they praise
+themselves and put others down. Bhikkhus, this too is a quality of a bad
+person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the first mental theme. For whatever they think it is,
@@ -307,12 +308,12 @@ themselves or put others down because of attaining the first mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
-pondering, with inner clarity and singleness of mind, enters and remains in the
-second mental theme, without thinking and pondering, with rejoicing and
+pondering, with inner clarity and singleness of mind, enters and remains in
+the second mental theme, without thinking and pondering, with rejoicing and
 satisfaction born of unification. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the
-second mental theme, they praise themselves and put others down. Bhikkhus, this
-too is a quality of a bad person.
+second mental theme, they praise themselves and put others down. Bhikkhus,
+this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the second mental theme. For whatever they think it is,
@@ -321,12 +322,13 @@ themselves or put others down because of attaining the second mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the fading of rejoicing, remains in
-dynamic balance, remembering and clearly knowing, experiences ease in the body,
-and enters and remains in the third mental theme, of which the noble ones say:
-"One of dynamic balance and remembering stays at ease". They reflect: 'I have
-attained the third mental theme, but these other bhikkhus have not.' Because of
-attaining the third mental theme, they praise themselves and put others down.
-Bhikkhus, this too is a quality of a bad person.
+dynamic balance, remembering and clearly knowing, experiences satisfaction in
+the body, and enters and remains in the third mental theme, of which the noble
+ones say: 'Someone with dynamic balance and remembering lives in
+satisfaction.' They reflect: 'I have attained the third mental theme, but
+these other bhikkhus have not.' Because of attaining the third mental theme,
+they praise themselves and put others down. Bhikkhus, this too is a quality of
+a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the third mental theme. For whatever they think it is,
@@ -334,13 +336,13 @@ it turns out otherwise.' Putting non-identification first, they do not praise
 themselves or put others down because of attaining the third mental theme.
 Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, with the abandoning of ease and
-discomfort, and with the earlier ending of gladness and sadness, enters and
-remains in the fourth mental theme, without discomfort and without ease,
-purified by dynamic balance and remembering. They reflect: 'I have attained the
-fourth mental theme, but these other bhikkhus have not.' Because of attaining
-the fourth mental theme, they praise themselves and put others down. Bhikkhus,
-this too is a quality of a bad person.
+Furthermore, bhikkhus, a bad person, with the abandoning of satisfaction and
+dissatisfaction, and with the earlier ending of gladness and distress, enters
+and remains in the fourth mental theme, neither unpleasant nor pleasant,
+purified by dynamic balance and remembering. They reflect: 'I have attained
+the fourth mental theme, but these other bhikkhus have not.' Because of
+attaining the fourth mental theme, they praise themselves and put others down.
+Bhikkhus, this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the fourth mental theme. For whatever they think it is,
@@ -418,7 +420,7 @@ Buddha had said.
 The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (30)</summary>
+<summary>Words used in this translation (31)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -442,6 +444,8 @@ The third discourse is finished.
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dt><dfn>dissatisfaction</dfn></dt>
+<dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>fading</dfn></dt>
@@ -488,7 +492,7 @@ The third discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn113-sappurisa-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `1934e618`
+- **Text last revised:** 2026-12-16 · body version `4bb44e24`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20113) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -515,6 +519,7 @@ The third discourse is finished.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.

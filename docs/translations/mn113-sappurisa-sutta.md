@@ -282,10 +282,11 @@ good person.
 
 Furthermore, bhikkhus, a bad person, quite secluded from sensuality, secluded
 from unwholesome dhammas, enters and remains in the first mental theme, with
-thinking and pondering, with rejoicing and satisfaction born of seclusion. They
-reflect: 'I have attained the first mental theme, but these other bhikkhus have
-not.' Because of attaining the first mental theme, they praise themselves and
-put others down. Bhikkhus, this too is a quality of a bad person.
+thinking and pondering, and with rejoicing and satisfaction born of seclusion.
+They reflect: 'I have attained the first mental theme, but these other
+bhikkhus have not.' Because of attaining the first mental theme, they praise
+themselves and put others down. Bhikkhus, this too is a quality of a bad
+person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the first mental theme. For whatever they think it is,
@@ -294,12 +295,12 @@ themselves or put others down because of attaining the first mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
-pondering, with inner clarity and singleness of mind, enters and remains in the
-second mental theme, without thinking and pondering, with rejoicing and
+pondering, with inner clarity and singleness of mind, enters and remains in
+the second mental theme, without thinking and pondering, with rejoicing and
 satisfaction born of unification. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the
-second mental theme, they praise themselves and put others down. Bhikkhus, this
-too is a quality of a bad person.
+second mental theme, they praise themselves and put others down. Bhikkhus,
+this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the second mental theme. For whatever they think it is,
@@ -308,12 +309,13 @@ themselves or put others down because of attaining the second mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the fading of rejoicing, remains in
-dynamic balance, remembering and clearly knowing, experiences ease in the body,
-and enters and remains in the third mental theme, of which the noble ones say:
-"One of dynamic balance and remembering stays at ease". They reflect: 'I have
-attained the third mental theme, but these other bhikkhus have not.' Because of
-attaining the third mental theme, they praise themselves and put others down.
-Bhikkhus, this too is a quality of a bad person.
+dynamic balance, remembering and clearly knowing, experiences satisfaction in
+the body, and enters and remains in the third mental theme, of which the noble
+ones say: 'Someone with dynamic balance and remembering lives in
+satisfaction.' They reflect: 'I have attained the third mental theme, but
+these other bhikkhus have not.' Because of attaining the third mental theme,
+they praise themselves and put others down. Bhikkhus, this too is a quality of
+a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the third mental theme. For whatever they think it is,
@@ -321,13 +323,13 @@ it turns out otherwise.' Putting non-identification first, they do not praise
 themselves or put others down because of attaining the third mental theme.
 Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, with the abandoning of ease and
-discomfort, and with the earlier ending of gladness and sadness, enters and
-remains in the fourth mental theme, without discomfort and without ease,
-purified by dynamic balance and remembering. They reflect: 'I have attained the
-fourth mental theme, but these other bhikkhus have not.' Because of attaining
-the fourth mental theme, they praise themselves and put others down. Bhikkhus,
-this too is a quality of a bad person.
+Furthermore, bhikkhus, a bad person, with the abandoning of satisfaction and
+dissatisfaction, and with the earlier ending of gladness and distress, enters
+and remains in the fourth mental theme, neither unpleasant nor pleasant,
+purified by dynamic balance and remembering. They reflect: 'I have attained
+the fourth mental theme, but these other bhikkhus have not.' Because of
+attaining the fourth mental theme, they praise themselves and put others down.
+Bhikkhus, this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the fourth mental theme. For whatever they think it is,
