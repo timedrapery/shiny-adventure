@@ -40,7 +40,7 @@ source-audit calls, and edition notes that govern it.
 - `paññā bhāvetabbā, viññāṇaṁ pariññeyyaṁ` is rendered `discernment is to be
   developed, and knowing is to be fully understood`, keeping the governed
   `pariññā` default rather than softening it to `understood`.
-- `vedanā` keeps `felt experience` and the verb `vedeti` is rendered `it
+- `vedanā` keeps `feeling` and the verb `vedeti` is rendered `it
   feels`. The three-term series is `satisfying`, `dissatisfying`, and
   `neither dissatisfying nor satisfying`, matching the governed `sukha` and
   `dukkha` defaults rather than importing `pleasant` and `painful`.
@@ -58,8 +58,8 @@ source-audit calls, and edition notes that govern it.
   `vitality conditioners`), rather than introducing `life-formations`. All
   three were ungoverned when this surface was drafted and were given records
   in the same pass; see Re-audit Calls.
-- `saññāvedayitanirodha` keeps the governed `cessation of recognition and felt
-  experience`, matching MN 44.
+- `saññāvedayitanirodha` keeps the governed `cessation of recognition and
+  feeling`, matching MN 44.
 - The threefold set at 25.2 and 25.3 is rendered `body conditioner`, `verbal
   conditioner`, and `mind conditioner`. The middle member previously rendered
   as `verbal process`; the record was harmonised with its two siblings in the

@@ -30,8 +30,7 @@
   his own journey from the ignoble search through the two teachers,
   awakening, hesitation, and first teaching. The sutta is also the control
   surface for the "blinding Māra" formula across the full meditative arc from
-  the first mental theme through the cessation of recognition and felt
-  experience.
+  the first mental theme through the cessation of recognition and feeling.
 - This is the first stable study edition of the repository's MN 26 translation
   surface.
 
@@ -665,7 +664,7 @@ a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, going completely beyond the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu enters and remains in the
-cessation of recognition and felt experience. When they see this with
+cessation of recognition and feeling. When they see this with
 discernment, their outflows are exhausted.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without a

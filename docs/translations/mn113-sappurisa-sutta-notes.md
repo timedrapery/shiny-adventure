@@ -11,7 +11,7 @@ source-audit calls, and edition notes that govern it.
   Bilara data (`mn113:1.1` to `mn113:29.5`), fetched from the upstream Bilara
   root and matching its hash in `reviews/source-pins.json`.
 - Control surfaces: MN 19 for the four mental themes; MN 26 for the formless
-  spheres and the cessation of recognition and felt experience; MN 1 for
+  spheres and the cessation of recognition and feeling; MN 1 for
   `maññati`; MN 122 for the secluded lodgings; MN 11 and MN 117 for the
   setting.
 - Working method: one pattern applied to twenty-six grounds for pride. For
@@ -63,7 +63,7 @@ source-audit calls, and edition notes that govern it.
 ## Re-audit Calls
 
 - The last case changes subject: it is the good person (`sappuriso`), not the
-  bad person, who enters the cessation of recognition and felt experience, and
+  bad person, who enters the cessation of recognition and feeling, and
   the passage ends with `this bhikkhu`. The translation keeps that shift.
 - `Sappurisasuttaṁ niṭṭhitaṁ tatiyaṁ` is rendered `The third discourse is
   finished.`

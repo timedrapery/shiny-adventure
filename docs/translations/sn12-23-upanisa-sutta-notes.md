@@ -51,10 +51,10 @@ source-audit calls, and edition notes that govern it.
   uses the established house renderings: `avijjā` → `ignorance`;
   `saṅkhārā` → `putting things together`; `viññāṇa` → `knowing`;
   `nāmarūpa` → `name-and-form`; `saḷāyatana` → `six sense fields`;
-  `phassa` → `contact`; `vedanā` → `felt experience`; `taṇhā` →
+  `phassa` → `contact`; `vedanā` → `feeling`; `taṇhā` →
   `ignorant wanting`; `upādāna` → `appropriation`; `bhava` → `becoming`;
   `jāti` → `birth`; `dukkha` → `dissatisfaction`.
-- The five heaps in the opening use `form`, `felt experience`, `recognition`,
+- The five heaps in the opening use `form`, `feeling`, `recognition`,
   `what is put together`, and `knowing`. The result-oriented saṅkhāra wording
   is a governed context alternate rather than a competing default.
 

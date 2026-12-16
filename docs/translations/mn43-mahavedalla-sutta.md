@@ -9,8 +9,8 @@
 - Source basis: the Pali text of MN 43 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `paññā` is rendered
-  `discernment`; `viññāṇa` is rendered `knowing`; `vedanā` is rendered `felt
-  experience`; `saññā` is rendered `recognition`; `cetovimutti` is rendered
+  `discernment`; `viññāṇa` is rendered `knowing`; `vedanā` is rendered
+  `feeling`; `saññā` is rendered `recognition`; `cetovimutti` is rendered
   `release of mind`; `paññāvimutti` is rendered `release through discernment`;
   `suññatā` is rendered `emptiness`; `animitta` is rendered `signless`;
   `nimitta` is rendered `sign`; `jhāna` is rendered `mental theme`; `saṅkhāra`
@@ -121,20 +121,20 @@ discernment is to be developed, and knowing is to be fully understood.
 
 That is the difference between them."
 
-### Felt Experience
+### Feeling
 
-"Friend, people say, 'felt experience, felt experience.'
+"Friend, people say, 'feeling, feeling.'
 
-In what way is it said to be felt experience, friend?"
+In what way is it said to be feeling, friend?"
 
-"'It feels, it feels,' friend: that is why it is said to be felt experience.
+"'It feels, it feels,' friend: that is why it is said to be feeling.
 
 And what does it feel?
 
 It feels what is satisfying, it feels what is dissatisfying, and it feels what
 is neither dissatisfying nor satisfying.
 
-'It feels, it feels,' friend: that is why it is said to be felt experience."
+'It feels, it feels,' friend: that is why it is said to be feeling."
 
 ### Recognition
 
@@ -153,13 +153,13 @@ recognizes white.
 'It recognizes, it recognizes,' friend: that is why it is said to be
 recognition."
 
-### Felt Experience, Recognition, and Knowing
+### Feeling, Recognition, and Knowing
 
-"Friend, felt experience, recognition, and knowing: are these dhammas mixed
+"Friend, feeling, recognition, and knowing: are these dhammas mixed
 together or separate? And is it possible to take them apart, again and again,
 and describe the difference between them?"
 
-"Friend, felt experience, recognition, and knowing are mixed together, not
+"Friend, feeling, recognition, and knowing are mixed together, not
 separate. It is not possible to take them apart, again and again, and describe
 the difference between them.
 
@@ -348,11 +348,11 @@ are felt.
 
 For if the forces of vitality were the very same as the dhammas that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
-the cessation of recognition and felt experience.
+the cessation of recognition and feeling.
 
 It is because the forces of vitality are one thing and the dhammas that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
-entered the cessation of recognition and felt experience."
+entered the cessation of recognition and feeling."
 
 ### When the Body Is Left Behind
 
@@ -363,22 +363,21 @@ cast aside like an unfeeling log?"
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
-and a bhikkhu who has entered the cessation of recognition and felt
-experience?"
+and a bhikkhu who has entered the cessation of recognition and feeling?"
 
 "Friend, for someone who has died and passed away, the body conditioner has
 ceased and subsided, the verbal conditioner has ceased and subsided, the mind
 conditioner has ceased and subsided, vitality is exhausted, warmth is stilled,
 and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and felt
-experience, the body conditioner has ceased and subsided, the verbal
+For a bhikkhu who has entered the cessation of recognition and feeling, the
+body conditioner has ceased and subsided, the verbal
 conditioner has ceased and subsided, the mind conditioner has ceased and
 subsided, but vitality is not exhausted, warmth is not stilled, and the
 faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
-a bhikkhu who has entered the cessation of recognition and felt experience."
+a bhikkhu who has entered the cessation of recognition and feeling."
 
 ### The Neither-Dissatisfying-Nor-Satisfying Release of Mind
 

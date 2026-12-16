@@ -261,8 +261,8 @@ observing arising and passing away:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-Such is felt experience. Such is the arising of felt experience. Such is the
-vanishing of felt experience.
+Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling.
 
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.

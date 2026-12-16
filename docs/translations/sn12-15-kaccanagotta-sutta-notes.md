@@ -82,7 +82,7 @@ choices, source-audit calls, and edition notes that govern it.
 - `nāmarūpa` → `name-and-form` (major)
 - `saḷāyatana` → `six sense fields` (major)
 - `phassa` → `contact` (major)
-- `vedanā` → `felt experience` (major)
+- `vedanā` → `feeling` (major)
 - `taṇhā` → `ignorant wanting` (major)
 - `upādāna` → `taking personally` (major)
 - `bhava` → `becoming` (major)

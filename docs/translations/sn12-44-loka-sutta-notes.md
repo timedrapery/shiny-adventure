@@ -21,7 +21,7 @@ This document records the source and editorial decisions for
 
 - **`loka` is `world`.** The term keeps its stable headword rendering rather
   than `universe`. In this discourse the world arises through a sense organ,
-  its object, the corresponding knowing, contact, felt experience, and the
+  its object, the corresponding knowing, contact, feeling, and the
   dependent-arising sequence. The translation therefore treats it as the
   lived field of conditioned experience, not as a cosmological creation or
   the physical destruction of a planet.
@@ -43,14 +43,15 @@ This document records the source and editorial decisions for
   The wording stays concrete and reuses the existing sense-contact control
   passage rather than replacing contact with a vague mental event.
 - **The causal tail keeps the governed dependent-arising vocabulary.**
-  `vedanā` is `felt experience`, `taṇhā` is `ignorant wanting`, `upādāna` is
+  `vedanā` is `feeling`, `taṇhā` is `ignorant wanting`, `upādāna` is
   `taking personally`, `bhava` is `becoming`, and `jāti` is `birth`.
 - **Fading and quenching remain separate.** `tassāyeva taṇhāya
-  asesavirāganirodhā` is `with the complete fading and quenching of that very
-  ignorant wanting`. This keeps `virāga` and `nirodha` audible as two linked
+  asesavirāganirodhā` is `When that very ignorant wanting completely fades and
+  quenches`. This keeps `virāga` and `nirodha` audible as two linked
   movements rather than flattening both into generic cessation language.
-- **The final chain uses `quenching` consistently.** This makes the relation
-  between the quenching of ignorant wanting, the downstream links, and the
+- **The final chain uses `quenches` consistently.** Each link is a full
+  sentence, `When X quenches, Y quenches.` (ruling of 2026-12-16). This makes
+  the relation between ignorant wanting, the downstream links, and the
   whole heap of dissatisfaction visible without rotating between `ending`,
   `cessation`, and `quenching` inside one formula. `Ends` is reserved for the
   discourse's framing word `atthaṅgama`.
@@ -77,8 +78,8 @@ or removed.
 
 - The discourse begins at live sensory contact. It does not claim that a
   single sensory event mechanically produces a universe. It shows how a world
-  of involvement and dissatisfaction develops when contact conditions felt
-  experience, wanting, taking personally, and the rest of the chain.
+  of involvement and dissatisfaction develops when contact conditions feeling,
+  wanting, taking personally, and the rest of the chain.
 - The ending side does not require the senses or their objects to disappear.
   The same eye, visible forms, and eye-knowing are stated again. The change
   occurs when ignorant wanting completely fades and quenches, so the links
@@ -96,8 +97,9 @@ or removed.
   `reviews/newcomer-review-ledger.json`.
 - Automated governance review: complete; the full repository suite passed on
   2026-08-25.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-10); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The earlier read was for an
+  earlier body; the 2026-12-16 dependent-arising ruling reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

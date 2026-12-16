@@ -309,7 +309,7 @@ carries the same passage, in Pali word-for-word identical to SN 12.11, and had
 solved it a third way**: the question became `what is the origin, arising,
 birth, and source of`, the answer became `have ignorant wanting as their
 source`, and the remaining seven links were compressed into a prose chain
-(`And felt experience — from contact. And contact — from the six sense
+(`And feeling — from contact. And contact — from the six sense
 fields.`). MN 38 now reads as SN 12.11 reads.
 
 Three further things fell out of the same block, all of them compliance with

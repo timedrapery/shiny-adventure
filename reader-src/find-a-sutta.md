@@ -70,7 +70,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="the two searches mn 26 pāsarāsi sutta the buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. a narrative, not a doctrine — a human anchor before the vocabulary gets technical. getting started">
 <h2><a href="../suttas/mn26-pasarasi-sutta/">The Two Searches</a></h2>
 <p class="sutta-card__reference">MN 26 · <span lang="pi">Pāsarāsi Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,426 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,425 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>The Buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.</p>
 </article>
@@ -98,7 +98,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="analysis" data-length="short" data-search="what the eightfold path means sn 45.8 vibhaṅga sutta the eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart. four truths and path">
 <h2><a href="../suttas/sn45-8-vibhanga-sutta/">What the Eightfold Path Means</a></h2>
 <p class="sutta-card__reference">SN 45.8 · <span lang="pi">Vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Analysis · Short · about 3 min · 532 words</p>
+<p class="sutta-card__meta">Introductory · Analysis · Short · about 3 min · 530 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.</p>
 </article>
@@ -189,7 +189,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="four horses an 4.113 patoda sutta four kinds of horses, four kinds of people, and what it takes to move someone to practice. a jolt of urgency after three fairly calm texts. ethics and conduct">
 <h2><a href="../suttas/an4-113-patoda-sutta/">Four Horses</a></h2>
 <p class="sutta-card__reference">AN 4.113 · <span lang="pi">Patoda Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 799 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 798 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Four kinds of horses, four kinds of people, and what it takes to move someone to practice. A jolt of urgency after three fairly calm texts.</p>
 </article>
@@ -252,7 +252,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="seven ways to handle what erodes the mind mn 2 sabbāsava sutta seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development. a toolkit, not a theory. meditation">
 <h2><a href="../suttas/mn2-sabbasava-sutta/">Seven Ways to Handle What Erodes the Mind</a></h2>
 <p class="sutta-card__reference">MN 2 · <span lang="pi">Sabbāsava Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 13 min · 2,188 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 13 min · 2,184 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development. A toolkit, not a theory.</p>
 </article>
@@ -266,14 +266,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering the dhamma while breathing in and out mn 118 ānāpānasati sutta step-by-step instructions for remembering the dhamma while breathing in and out. the first text on this list that is a practice manual rather than a teaching about practice. meditation">
 <h2><a href="../suttas/mn118-anapanasati-sutta/">Remembering the Dhamma While Breathing In and Out</a></h2>
 <p class="sutta-card__reference">MN 118 · <span lang="pi">Ānāpānasati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,029 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,022 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="the four foundations of remembering mn 10 satipaṭṭhāna sutta the four foundations of remembering, and the longest, densest text so far. not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing. meditation">
 <h2><a href="../suttas/mn10-satipatthana-sutta/">The Four Foundations of Remembering</a></h2>
 <p class="sutta-card__reference">MN 10 · <span lang="pi">Satipaṭṭhāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,830 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,813 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.</p>
 </article>
@@ -287,7 +287,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="dwelling in emptiness mn 122 mahāsuññata sutta the buddha&#x27;s own way of dwelling in emptiness. how to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend. meditation">
 <h2><a href="../suttas/mn122-mahasunnata-sutta/">Dwelling in Emptiness</a></h2>
 <p class="sutta-card__reference">MN 122 · <span lang="pi">Mahāsuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,242 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 18 min · 3,239 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha&#x27;s own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.</p>
 </article>
@@ -308,7 +308,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="ten recognitions for a sick monk an 10.60 girimānanda sutta ten recognitions taught to a sick monk. practical and, unusually for this stage, comforting. meditation">
 <h2><a href="../suttas/an10-60-giriminanda-sutta/">Ten Recognitions for a Sick Monk</a></h2>
 <p class="sutta-card__reference">AN 10.60 · <span lang="pi">Girimānanda Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,456 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,455 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Ten recognitions taught to a sick monk. Practical and, unusually for this stage, comforting.</p>
 </article>
@@ -322,14 +322,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="what makes a genuine renunciant? mn 39 mahā-assapura sutta what actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. ethics and practice fused. ethics and conduct · meditation">
 <h2><a href="../suttas/mn39-maha-assapura-sutta/">What Makes a Genuine Renunciant?</a></h2>
 <p class="sutta-card__reference">MN 39 · <span lang="pi">Mahā-Assapura Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,343 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,342 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="long" data-search="the good person and the bad person mn 113 sappurisa sutta twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them. ethics and conduct">
 <h2><a href="../suttas/mn113-sappurisa-sutta/">The Good Person and the Bad Person</a></h2>
 <p class="sutta-card__reference">MN 113 · <span lang="pi">Sappurisa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,699 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,698 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.</p>
 </article>
@@ -350,21 +350,21 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="what is fit to call self? sn 22.59 anattalakkhaṇa sutta the second sermon. not-self laid out as a clean, followable argument rather than an assertion. not-self">
 <h2><a href="../suttas/sn22-59-anattalakkhana-sutta/">What Is Fit to Call Self?</a></h2>
 <p class="sutta-card__reference">SN 22.59 · <span lang="pi">Anattalakkhaṇa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,016 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,001 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="long" data-search="the snake and the raft mn 22 alagaddūpama sutta the snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable. not-self">
 <h2><a href="../suttas/mn22-alagaddupama-sutta/">The Snake and the Raft</a></h2>
 <p class="sutta-card__reference">MN 22 · <span lang="pi">Alagaddūpama Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,189 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,181 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="the five heaps sn 22.48 khandha sutta what the five heaps actually are, stated directly. not-self">
 <h2><a href="../suttas/sn22-48-khandha-sutta/">The Five Heaps</a></h2>
 <p class="sutta-card__reference">SN 22.48 · <span lang="pi">Khandha Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 363 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 361 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>What the five heaps actually are, stated directly.</p>
 </article>
@@ -378,42 +378,42 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="what the heaps offer, and the way out sn 22.26 assāda sutta before awakening, the buddha asks three things of each of the five heaps: its appeal, its danger, and the way out. not-self">
 <h2><a href="../suttas/sn22-26-assada-sutta/">What the Heaps Offer, and the Way Out</a></h2>
 <p class="sutta-card__reference">SN 22.26 · <span lang="pi">Assāda Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 559 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 551 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="can you pin down the tathāgata? sn 22.86 anurādha sutta anurādha tries to place the tathāgata outside four claims about what happens after death. the buddha asks whether you can pin down the tathāgata through the five heaps even here and now. not-self">
 <h2><a href="../suttas/sn22-86-anuradha-sutta/">Can You Pin Down the Tathāgata?</a></h2>
 <p class="sutta-card__reference">SN 22.86 · <span lang="pi">Anurādha Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 7 min · 1,218 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 7 min · 1,209 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Anurādha tries to place the Tathāgata outside four claims about what happens after death. The Buddha asks whether you can pin down the Tathāgata through the five heaps even here and now.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="the lingering sense of &#x27;i am&#x27; sn 22.89 khemaka sutta a subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of &quot;i am.&quot; not-self">
 <h2><a href="../suttas/sn22-89-khemaka-sutta/">The Lingering Sense of &#x27;I Am&#x27;</a></h2>
 <p class="sutta-card__reference">SN 22.89 · <span lang="pi">Khemaka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 12 min · 2,062 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 12 min · 2,042 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of &quot;I am.&quot;</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="don&#x27;t chase the past or long for the future mn 131 bhaddekaratta sutta do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. the explanation asks whether you are turning any part of present experience into self. not-self">
 <h2><a href="../suttas/mn131-bhaddekaratta-sutta/">Don&#x27;t Chase the Past or Long for the Future</a></h2>
 <p class="sutta-card__reference">MN 131 · <span lang="pi">Bhaddekaratta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 6 min · 1,057 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 6 min · 1,045 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. The explanation asks whether you are turning any part of present experience into self.</p>
 </article>
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="not-self at the six sense doors mn 148 chachakka sutta a systematic, almost mechanical working-through of not-self across every sense door. dense, but by this point the pattern should be familiar. not-self · mind and senses">
 <h2><a href="../suttas/mn148-chachakka-sutta/">Not-Self at the Six Sense Doors</a></h2>
 <p class="sutta-card__reference">MN 148 · <span lang="pi">Chachakka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,105 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 17 min · 3,060 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="dialogue" data-length="short" data-search="between &#x27;it exists&#x27; and &#x27;it doesn&#x27;t&#x27; sn 12.15 kaccānagotta sutta one page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; the clearest, shortest bridge into dependent arising. dependent arising">
 <h2><a href="../suttas/sn12-15-kaccanagotta-sutta/">Between &#x27;It Exists&#x27; and &#x27;It Doesn&#x27;t&#x27;</a></h2>
 <p class="sutta-card__reference">SN 12.15 · <span lang="pi">Kaccānagotta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 432 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 428 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>One page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; The clearest, shortest bridge into dependent arising.</p>
 </article>
@@ -427,77 +427,77 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="how the world arises—and ends sn 12.44 loka sutta how the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. and how that process ends, without the senses having to disappear. dependent arising · mind and senses">
 <h2><a href="../suttas/sn12-44-loka-sutta/">How the World Arises—and Ends</a></h2>
 <p class="sutta-card__reference">SN 12.44 · <span lang="pi">Loka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 345 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 336 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="body and mind keep changing sn 12.61 assutavā sutta an argument that runs the opposite way from what you expect. if you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not. dependent arising">
 <h2><a href="../suttas/sn12-61-assutava-sutta/">Body and Mind Keep Changing</a></h2>
 <p class="sutta-card__reference">SN 12.61 · <span lang="pi">Assutavā Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 5 min · 741 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 702 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>An argument that runs the opposite way from what you expect. If you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="from dissatisfaction to freedom sn 12.23 upanisa sutta the positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain. dependent arising">
 <h2><a href="../suttas/sn12-23-upanisa-sutta/">From Dissatisfaction to Freedom</a></h2>
 <p class="sutta-card__reference">SN 12.23 · <span lang="pi">Upanisa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 8 min · 1,294 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 8 min · 1,284 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="what keeps a life going sn 12.11 āhāra sutta four things that keep a life going, traced back to wanting and then all the way back along the chain. it shares its name with sn 46.51, a different text. dependent arising">
 <h2><a href="../suttas/sn12-11-ahara-sutta/">What Keeps a Life Going</a></h2>
 <p class="sutta-card__reference">SN 12.11 · <span lang="pi">Āhāra Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 676 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 633 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Four things that keep a life going, traced back to wanting and then all the way back along the chain. It shares its name with SN 46.51, a different text.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="dependent arising, term by term sn 12.2 paṭiccasamuppāda-vibhaṅga sutta the standard formula of dependent arising, defined term by term. dependent arising">
 <h2><a href="../suttas/sn12-2-paticcasamuppada-vibhanga-sutta/">Dependent Arising, Term by Term</a></h2>
 <p class="sutta-card__reference">SN 12.2 · <span lang="pi">Paṭiccasamuppāda-vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 907 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 866 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The standard formula of dependent arising, defined term by term.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="discovered, not invented sn 12.20 paccaya sutta dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. and why someone who sees this stops questioning their own past and future. dependent arising">
 <h2><a href="../suttas/sn12-20-paccaya-sutta/">Discovered, Not Invented</a></h2>
 <p class="sutta-card__reference">SN 12.20 · <span lang="pi">Paccaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 572 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 582 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. And why someone who sees this stops questioning their own past and future.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 31 min · 5,430 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 31 min · 5,405 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="dependent arising in depth dn 15 mahānidāna sutta the deepest and longest exposition of dependent arising in the set. the capstone of this stage, not an entry point to it. dependent arising">
 <h2><a href="../suttas/dn15-mahanidana-sutta/">Dependent Arising in Depth</a></h2>
 <p class="sutta-card__reference">DN 15 · <span lang="pi">Mahānidāna Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,439 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,403 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The deepest and longest exposition of dependent arising in the set. The capstone of this stage, not an entry point to it.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="right view from many angles mn 9 sammādiṭṭhi sutta right view examined through more than a dozen different doctrinal lenses in one text. reads best as a review once the pieces it is reviewing are already familiar. four truths and path · dependent arising">
 <h2><a href="../suttas/mn9-sammaditthi-sutta/">Right View from Many Angles</a></h2>
 <p class="sutta-card__reference">MN 9 · <span lang="pi">Sammādiṭṭhi Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 14 min · 2,493 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 14 min · 2,477 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Dependent arising</p>
 <p>Right view examined through more than a dozen different doctrinal lenses in one text. Reads best as a review once the pieces it is reviewing are already familiar.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="questions and answers on the teaching mn 44 cūḷavedalla sutta a systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently. mind and senses">
 <h2><a href="../suttas/mn44-culavedalla-sutta/">Questions and Answers on the Teaching</a></h2>
 <p class="sutta-card__reference">MN 44 · <span lang="pi">Cūḷavedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,446 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,408 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the longer questions and answers mn 43 mahāvedalla sutta the longer companion to mn 44, and the same format: two senior disciples working through the vocabulary point by point. read it second — it assumes more. mind and senses">
 <h2><a href="../suttas/mn43-mahavedalla-sutta/">The Longer Questions and Answers</a></h2>
 <p class="sutta-card__reference">MN 43 · <span lang="pi">Mahāvedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,903 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,889 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.</p>
 </article>
@@ -511,7 +511,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the five faculties sn 48.10 dutiyavibhaṅga sutta five definitions, one per faculty, each written as something a person does rather than something they have. the shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set. meditation">
 <h2><a href="../suttas/sn48-10-dutiyavibhanga-sutta/">The Five Faculties</a></h2>
 <p class="sutta-card__reference">SN 48.10 · <span lang="pi">Dutiyavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 643 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 642 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Five definitions, one per faculty, each written as something a person does rather than something they have. The shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set.</p>
 </article>
@@ -525,14 +525,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the five lower fetters mn 64 mahāmālukya sutta the five lower fetters, and the companion piece to mn 63 — same disciple, later in his practice. mind and senses">
 <h2><a href="../suttas/mn64-mahamalukya-sutta/">The Five Lower Fetters</a></h2>
 <p class="sutta-card__reference">MN 64 · <span lang="pi">Mahāmālukya Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,401 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,396 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="who counts as a genuine practitioner? mn 11 cūḷasīhanāda sutta who counts as a genuine practitioner? the answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally. ethics and conduct">
 <h2><a href="../suttas/mn11-culasihanada-sutta/">Who Counts as a Genuine Practitioner?</a></h2>
 <p class="sutta-card__reference">MN 11 · <span lang="pi">Cūḷasīhanāda Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Medium · about 11 min · 1,845 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 11 min · 1,840 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Who counts as a genuine practitioner? The answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally.</p>
 </article>
@@ -546,7 +546,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the four truths in detail mn 141 saccavibhaṅga sutta the four noble truths again, now in full analytical detail rather than the compressed form from stage 2. four truths and path">
 <h2><a href="../suttas/mn141-saccavibhanga-sutta/">The Four Truths in Detail</a></h2>
 <p class="sutta-card__reference">MN 141 · <span lang="pi">Saccavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,494 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,491 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.</p>
 </article>
@@ -560,21 +560,21 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="six things examined an 6.63 nibbedhika sutta one analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. includes the line that defines action as intention. four truths and path">
 <h2><a href="../suttas/an6-63-nibbedhika-sutta/">Six Things Examined</a></h2>
 <p class="sutta-card__reference">AN 6.63 · <span lang="pi">Nibbedhika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 11 min · 1,976 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 11 min · 1,957 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. Includes the line that defines action as intention.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="teaching" data-length="short" data-search="the fire sermon sn 35.28 āditta sutta the fire sermon. iconic imagery carrying a genuinely abstract point about the senses. mind and senses">
 <h2><a href="../suttas/sn35-28-aditta-sutta/">The Fire Sermon</a></h2>
 <p class="sutta-card__reference">SN 35.28 · <span lang="pi">Āditta Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Short · about 4 min · 689 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Short · about 4 min · 677 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The fire sermon. Iconic imagery carrying a genuinely abstract point about the senses.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="how thought snowballs mn 18 madhupiṇḍika sutta the honey-ball sutta, on how recognition snowballs into proliferating thought. famously dense even by this collection&#x27;s standards. mind and senses">
 <h2><a href="../suttas/mn18-madhupindika-sutta/">How Thought Snowballs</a></h2>
 <p class="sutta-card__reference">MN 18 · <span lang="pi">Madhupiṇḍika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,468 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,460 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection&#x27;s standards.</p>
 </article>
@@ -609,7 +609,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,270 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,261 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

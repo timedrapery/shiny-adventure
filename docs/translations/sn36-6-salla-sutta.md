@@ -8,9 +8,10 @@
   [SN 36.6 Translation Notes](sn36-6-salla-sutta-notes.md)
 - Source basis: the Pali text of SN 36.6 as segmented in SuttaCentral's Bilara
   data.
-- House choices that most affect this sutta: `vedanā` is rendered `felt
-  experience`; the three feeling registers are rendered `pleasant feeling`,
-  `painful feeling`, and `mixed feeling`; `puthujjana` is rendered `ordinary
+- House choices that most affect this sutta: `vedanā` is rendered `feeling`;
+  the three feeling registers are rendered `pleasant feeling`,
+  `unpleasant feeling`, and `mixed feeling`; `puthujjana` is rendered
+  `ordinary
   person`; `ariyasāvaka` is rendered `noble disciple`; `paṭigha` is rendered
   `resistance`; `anusaya` is rendered `underlying tendency`; `rāga` is
   rendered `passion`; and `nissaraṇa` is rendered `escape`.
@@ -22,17 +23,18 @@
   `as they have come to be` for the processive `yathābhūta` language recorded
   in the MN 64 notes.
 - This edition treats SN 36.6 as the repository's control surface for the
-  one-arrow / two-arrows contrast and for distinguishing bodily painful feeling
+  one-arrow / two-arrows contrast and for distinguishing bodily unpleasant
+  feeling
   from added mental reaction.
 
 ## Translation
 
 ### The Difference
 
-"Bhikkhus, an unlearned ordinary person feels pleasant, painful, and mixed
+"Bhikkhus, an unlearned ordinary person feels pleasant, unpleasant, and mixed
 feelings.
 
-A learned noble disciple feels pleasant, painful, and mixed feelings too.
+A learned noble disciple feels pleasant, unpleasant, and mixed feelings too.
 
 So what's the difference, bhikkhus? What sets them apart?"
 
@@ -47,7 +49,7 @@ The Buddha said this:
 
 ### Two Arrows
 
-"Bhikkhus, when an unlearned ordinary person is touched by painful feeling,
+"Bhikkhus, when an unlearned ordinary person is touched by unpleasant feeling,
 they grieve, they wear themselves out, they wail, they beat their chest and
 cry, and they lose their bearings.
 
@@ -56,20 +58,21 @@ They feel it twice: once in the body and once in the mind.
 Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again
 with a second arrow. They would feel both arrows.
 
-It is the same for an unlearned ordinary person. When painful feeling touches
+It is the same for an unlearned ordinary person. When unpleasant feeling
+touches
 them, they grieve, they wear themselves out, they wail, they beat their chest
 and cry, and they lose their bearings.
 
 They feel it twice: once in the body and once in the mind.
 
-When that same painful feeling touches them, they resist it. The underlying
-tendency toward resistance in painful feeling remains.
+When that same unpleasant feeling touches them, they resist it. The underlying
+tendency toward resistance in unpleasant feeling remains.
 
-When painful feeling touches them, they turn to sensual pleasure.
+When unpleasant feeling touches them, they turn to sensual pleasure.
 
 Why?
 
-Because sensual pleasure is the only escape from painful feeling they know.
+Because sensual pleasure is the only escape from unpleasant feeling they know.
 When they delight in sensual pleasure, the underlying tendency toward passion
 in pleasant feeling remains.
 
@@ -79,7 +82,8 @@ escape there is from them. Because they do not understand all this, the
 underlying tendency toward ignorance in mixed feeling remains.
 
 If they feel a pleasant feeling, they feel it while bound. If they feel a
-painful feeling, they feel it while bound. If they feel a mixed feeling, they
+unpleasant feeling, they feel it while bound. If they feel a mixed feeling,
+they
 feel it while bound.
 
 Bhikkhus, this is what it means to call someone an unlearned ordinary person.
@@ -89,7 +93,7 @@ dissatisfaction."
 
 ### One Arrow
 
-"But when a learned noble disciple is touched by painful feeling, bhikkhus,
+"But when a learned noble disciple is touched by unpleasant feeling, bhikkhus,
 they do not grieve, they do not wear themselves out, they do not wail, they do
 not beat their chest and cry, and they do not lose their bearings.
 
@@ -98,20 +102,21 @@ They feel it once: in the body, not in the mind.
 Suppose, bhikkhus, someone is shot with an arrow but not with a second arrow.
 They would feel only one arrow.
 
-It is the same for a learned noble disciple. When painful feeling touches
+It is the same for a learned noble disciple. When unpleasant feeling touches
 them, they do not grieve, do not wear themselves out, do not wail, do not beat
 their chest and cry, and do not lose their bearings.
 
 They feel it once: in the body, not in the mind.
 
-When that same painful feeling touches them, they do not resist it. No
-underlying tendency toward resistance in painful feeling remains.
+When that same unpleasant feeling touches them, they do not resist it. No
+underlying tendency toward resistance in unpleasant feeling remains.
 
-When painful feeling touches them, they do not turn to sensual pleasure.
+When unpleasant feeling touches them, they do not turn to sensual pleasure.
 
 Why?
 
-Because they know an escape from painful feeling other than sensual pleasure.
+Because they know an escape from unpleasant feeling other than sensual
+pleasure.
 Since they do not delight in sensual pleasure, no underlying tendency toward
 passion in pleasant feeling remains.
 
@@ -121,7 +126,7 @@ there is from them. Because they understand all this, no underlying tendency
 toward ignorance in mixed feeling remains.
 
 If they feel a pleasant feeling, they feel it while unbound. If they feel a
-painful feeling, they feel it while unbound. If they feel a mixed feeling,
+unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
 they feel it while unbound.
 
 Bhikkhus, this is what it means to call someone a learned noble disciple.

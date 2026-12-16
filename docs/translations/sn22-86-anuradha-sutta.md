@@ -9,7 +9,7 @@
 - Source basis: the Pali text of SN 22.86 as segmented in SuttaCentral's
   Bilara data.
 - House choices that most affect this sutta: `tathāgata` remains
-  `Tathāgata`; `rūpa` is `form`; `vedanā` is `felt experience`; `saññā` is
+  `Tathāgata`; `rūpa` is `form`; `vedanā` is `feeling`; `saññā` is
   `recognition`; `saṅkhārā` in the heap sequence is `putting-together
   activities`; `viññāṇa` is `knowing`; `anicca` is `impermanent`; `dukkha` is
   `dissatisfaction`; `attā` is `self`; and the closing `nirodha` is the
@@ -95,7 +95,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
-"Is felt experience permanent or impermanent?"
+"Is feeling permanent or impermanent?"
 
 "Impermanent, Bhante."
 
@@ -154,9 +154,9 @@ internal or external, coarse or subtle, inferior or superior, far or near:
 all form should be seen with right discernment as it has come to be: 'This is
 not mine, I am not this, this is not my self.'
 
-Any kind of felt experience there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all felt
-experience should be seen with right discernment as it has come to be: 'This
+Any kind of feeling there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all feeling
+should be seen with right discernment as it has come to be: 'This
 is not mine, I am not this, this is not my self.'
 
 Any kind of recognition there is, past, future, or present, internal or
@@ -175,7 +175,7 @@ seen with right discernment as it has come to be: 'This is not mine, I am not
 this, this is not my self.'
 
 Anurādha, seeing this, a learned noble disciple becomes disenchanted with form,
-felt experience, recognition, putting-together activities, and knowing.
+feeling, recognition, putting-together activities, and knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.
@@ -191,7 +191,7 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"Do you regard felt experience as the Tathāgata?"
+"Do you regard feeling as the Tathāgata?"
 
 "No, Bhante."
 
@@ -215,11 +215,11 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"Do you regard the Tathāgata as being in felt experience?"
+"Do you regard the Tathāgata as being in feeling?"
 
 "No, Bhante."
 
-"Do you regard the Tathāgata as apart from felt experience?"
+"Do you regard the Tathāgata as apart from feeling?"
 
 "No, Bhante."
 
@@ -247,14 +247,14 @@ to be done has been done, there is no more of this state of being.'"
 
 "No, Bhante."
 
-"What do you think, Anurādha? Do you regard form, felt experience,
+"What do you think, Anurādha? Do you regard form, feeling,
 recognition, putting-together activities, and knowing taken together as the
 Tathāgata?"
 
 "No, Bhante."
 
 "What do you think, Anurādha? Do you regard the Tathāgata as someone who has
-no form, no felt experience, no recognition, no putting-together activities,
+no form, no feeling, no recognition, no putting-together activities,
 and no knowing?"
 
 "No, Bhante."

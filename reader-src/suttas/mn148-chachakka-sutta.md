@@ -7,7 +7,7 @@
 
 *MN 148, the Chachakka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,105 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 3,060 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -53,7 +53,7 @@ The Buddha said this:
 
 "The six internal sense fields are to be known. The six external sense fields are to be
 known. The six classes of knowing are to be known. The six classes of contact
-are to be known. The six classes of felt experience are to be known. The six
+are to be known. The six classes of feeling are to be known. The six
 classes of ignorant wanting are to be known.
 
 "'The six internal sense fields are to be known': that was said.
@@ -124,29 +124,29 @@ is contact.
 
 This is the fourth set of six.
 
-"'The six classes of felt experience are to be known': that was said.
+"'The six classes of feeling are to be known': that was said.
 
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for feeling.
 
 Dependent on ear and sounds, ear-knowing arises. The meeting of the three is
-contact. With contact as condition, felt experience.
+contact. Contact is the condition for feeling.
 
-Dependent on nose and smells, nose-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on nose and smells, nose-knowing arises. The meeting of the three is
+contact. Contact is the condition for feeling.
 
 Dependent on tongue and tastes, tongue-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+three is contact. Contact is the condition for feeling.
 
-Dependent on body and tangibles, body-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience.
+Dependent on body and tangibles, body-knowing arises. The meeting of the three
+is contact. Contact is the condition for feeling.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for feeling.
 
-"'The six classes of felt experience are to be known': that was said because
+"'The six classes of feeling are to be known': that was said because
 of this.
 
 This is the fifth set of six.
@@ -156,15 +156,15 @@ This is the fifth set of six.
 What did that refer to?
 
 Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, felt experience. With felt
-experience as condition, ignorant wanting.
+three is contact. Contact is the condition for feeling. Feeling is the
+condition for ignorant wanting.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, felt experience. With felt experience
-as condition, ignorant wanting.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for feeling. Feeling is the
+condition for ignorant wanting.
 
 "'The six classes of ignorant wanting are to be known': that was said because
 of this.
@@ -219,17 +219,17 @@ So it would not hold to say: 'eye-contact is self.'
 So the eye is not-self; visible forms are not-self; eye-knowing is
 not-self; eye-contact is not-self.
 
-If anyone were to say, 'felt experience is self,' that would not hold.
+If anyone were to say, 'feeling is self,' that would not hold.
 
-The arising and vanishing of felt experience are evident.
+The arising and vanishing of feeling are evident.
 
-If the arising and vanishing of felt experience are evident to someone, it
+If the arising and vanishing of feeling are evident to someone, it
 would follow: 'My self arises and vanishes.'
 
-So it would not hold to say: 'felt experience is self.'
+So it would not hold to say: 'feeling is self.'
 
 So the eye is not-self; visible forms are not-self; eye-knowing is
-not-self; eye-contact is not-self; felt experience is not-self.
+not-self; eye-contact is not-self; feeling is not-self.
 
 If anyone were to say, 'ignorant wanting is self,' that would not hold.
 
@@ -241,14 +241,14 @@ would follow: 'My self arises and vanishes.'
 So it would not hold to say: 'ignorant wanting is self.'
 
 So the eye is not-self; visible forms are not-self; eye-knowing is
-not-self; eye-contact is not-self; felt experience is not-self; ignorant
+not-self; eye-contact is not-self; feeling is not-self; ignorant
 wanting is not-self.
 
-The same pattern applies for ear, sounds, ear-knowing, ear-contact, felt
-experience, and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
-felt experience, and ignorant wanting; for tongue, tastes, tongue-knowing,
-tongue-contact, felt experience, and ignorant wanting; and for body,
-tangibles, body-knowing, body-contact, felt experience, and ignorant wanting.
+The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
+and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
+feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
+tongue-contact, feeling, and ignorant wanting; and for body,
+tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 If anyone were to say, 'mind is self,' that would not hold.
 
@@ -295,17 +295,17 @@ So it would not hold to say: 'mind-contact is self.'
 So mind is not-self; dhammas are not-self; mind-knowing is not-self;
 mind-contact is not-self.
 
-If anyone were to say, 'felt experience is self,' that would not hold.
+If anyone were to say, 'feeling is self,' that would not hold.
 
-The arising and vanishing of felt experience are evident.
+The arising and vanishing of feeling are evident.
 
-If the arising and vanishing of felt experience are evident to someone, it
+If the arising and vanishing of feeling are evident to someone, it
 would follow: 'My self arises and vanishes.'
 
-So it would not hold to say: 'felt experience is self.'
+So it would not hold to say: 'feeling is self.'
 
 So mind is not-self; dhammas are not-self; mind-knowing is not-self;
-mind-contact is not-self; felt experience is not-self.
+mind-contact is not-self; feeling is not-self.
 
 If anyone were to say, 'ignorant wanting is self,' that would not hold.
 
@@ -317,7 +317,7 @@ would follow: 'My self arises and vanishes.'
 So it would not hold to say: 'ignorant wanting is self.'
 
 So mind is not-self; dhammas are not-self; mind-knowing is not-self;
-mind-contact is not-self; felt experience is not-self; ignorant wanting is
+mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
 ### The Way Leading to the Arising of Identity
@@ -333,17 +333,17 @@ They regard eye-knowing like this: 'This is mine, I am this, this is my self.'
 
 They regard eye-contact like this: 'This is mine, I am this, this is my self.'
 
-They regard felt experience like this: 'This is mine, I am this, this is my
+They regard feeling like this: 'This is mine, I am this, this is my
 self.'
 
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
 self.'
 
-The same pattern applies for ear, sounds, ear-knowing, ear-contact, felt
-experience, and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
-felt experience, and ignorant wanting; for tongue, tastes, tongue-knowing,
-tongue-contact, felt experience, and ignorant wanting; and for body,
-tangibles, body-knowing, body-contact, felt experience, and ignorant wanting.
+The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
+and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
+feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
+tongue-contact, feeling, and ignorant wanting; and for body,
+tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 They regard mind like this: 'This is mine, I am this, this is my self.'
 
@@ -353,7 +353,7 @@ They regard mind-knowing like this: 'This is mine, I am this, this is my self.'
 
 They regard mind-contact like this: 'This is mine, I am this, this is my self.'
 
-They regard felt experience like this: 'This is mine, I am this, this is my
+They regard feeling like this: 'This is mine, I am this, this is my
 self.'
 
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
@@ -375,17 +375,17 @@ not my self.'
 They regard eye-contact like this: 'This is not mine, I am not this, this is
 not my self.'
 
-They regard felt experience like this: 'This is not mine, I am not this, this
+They regard feeling like this: 'This is not mine, I am not this, this
 is not my self.'
 
 They regard ignorant wanting like this: 'This is not mine, I am not this, this
 is not my self.'
 
-The same pattern applies for ear, sounds, ear-knowing, ear-contact, felt
-experience, and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
-felt experience, and ignorant wanting; for tongue, tastes, tongue-knowing,
-tongue-contact, felt experience, and ignorant wanting; and for body,
-tangibles, body-knowing, body-contact, felt experience, and ignorant wanting.
+The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
+and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
+feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
+tongue-contact, feeling, and ignorant wanting; and for body,
+tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 They regard mind like this: 'This is not mine, I am not this, this is not my
 self.'
@@ -399,7 +399,7 @@ not my self.'
 They regard mind-contact like this: 'This is not mine, I am not this, this is
 not my self.'
 
-They regard felt experience like this: 'This is not mine, I am not this, this
+They regard feeling like this: 'This is not mine, I am not this, this
 is not my self.'
 
 They regard ignorant wanting like this: 'This is not mine, I am not this, this
@@ -408,14 +408,15 @@ is not my self.'"
 ### Pleasant, Painful, and Mixed Feeling: The Untrained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for feeling, as pleasant,
+unpleasant, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
 The underlying tendency toward passion lies underneath that.
 
-When painful feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings.
+When unpleasant feeling touches them, they grieve, they wear themselves out,
+they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
@@ -425,7 +426,8 @@ The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
-in painful feeling, have not uprooted the underlying tendency toward ignorance
+in unpleasant feeling, have not uprooted the underlying tendency toward
+ignorance
 in mixed feeling, have not abandoned ignorance, and have not brought up
 knowledge, there is no possibility that they will make an end of
 dissatisfaction in this very life.
@@ -433,15 +435,16 @@ dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for feeling, as
+pleasant, unpleasant, or mixed.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
 
 The underlying tendency toward passion lies underneath that.
 
-When painful feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings.
+When unpleasant feeling touches them, they grieve, they wear themselves out,
+they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
@@ -451,7 +454,8 @@ The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
-in painful feeling, have not uprooted the underlying tendency toward ignorance
+in unpleasant feeling, have not uprooted the underlying tendency toward
+ignorance
 in mixed feeling, have not abandoned ignorance, and have not brought up
 knowledge, there is no possibility that they will make an end of
 dissatisfaction in this very life."
@@ -459,14 +463,16 @@ dissatisfaction in this very life."
 ### Pleasant, Painful, and Mixed Feeling: The Trained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. With contact as condition, there is felt experience as
-pleasant, painful, or mixed.
+three is contact. Contact is the condition for feeling, as pleasant,
+unpleasant, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 
 The underlying tendency toward passion does not lie underneath that.
 
-When painful feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings.
+When unpleasant feeling touches them, they do not grieve, do not wear
+themselves out, do not wail, do not beat their chest and cry, and do not lose
+their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
@@ -477,22 +483,25 @@ The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
-painful feeling, have uprooted the underlying tendency toward ignorance in mixed
+unpleasant feeling, have uprooted the underlying tendency toward ignorance in
+mixed
 feeling, have abandoned ignorance, and have brought up knowledge, there is the
 possibility that they will make an end of dissatisfaction in this very life.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact. With contact as condition, there is felt experience as pleasant,
-painful, or mixed.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+of the three is contact. Contact is the condition for feeling, as
+pleasant, unpleasant, or mixed.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
 
 The underlying tendency toward passion does not lie underneath that.
 
-When painful feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings.
+When unpleasant feeling touches them, they do not grieve, do not wear
+themselves out, do not wail, do not beat their chest and cry, and do not lose
+their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
@@ -503,24 +512,25 @@ The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
-painful feeling, have uprooted the underlying tendency toward ignorance in mixed
+unpleasant feeling, have uprooted the underlying tendency toward ignorance in
+mixed
 feeling, have abandoned ignorance, and have brought up knowledge, there is the
 possibility that they will make an end of dissatisfaction in this very life."
 
 ### Disenchantment, Fading, and Release
 
 "Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with the
-eye, with visible forms, with eye-knowing, with eye-contact, with felt
-experience, and with ignorant wanting.
+eye, with visible forms, with eye-knowing, with eye-contact, with feeling, and
+with ignorant wanting.
 
-The same pattern applies for ear, sounds, ear-knowing, ear-contact, felt
-experience, and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
-felt experience, and ignorant wanting; for tongue, tastes, tongue-knowing,
-tongue-contact, felt experience, and ignorant wanting; and for body,
-tangibles, body-knowing, body-contact, felt experience, and ignorant wanting.
+The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
+and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
+feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
+tongue-contact, feeling, and ignorant wanting; and for body,
+tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 They become disenchanted with mind, with dhammas, with mind-knowing, with mind-
-contact, with felt experience, and with ignorant wanting.
+contact, with feeling, and with ignorant wanting.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.
@@ -560,8 +570,8 @@ released from the outflows through not taking anything personally.
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gratification</dfn></dt>
@@ -573,7 +583,7 @@ released from the outflows through not taking anything personally.
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
-<dd>A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>not-self</dfn></dt>
@@ -600,7 +610,7 @@ released from the outflows through not taking anything personally.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-11-10 · body version `5774b6d5`
+- **Text last revised:** 2026-12-16 · body version `cbceeb85`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -625,13 +635,13 @@ released from the outflows through not taking anything personally.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
-*[mixed feeling]: A felt experience that is neither clearly pleasant nor clearly unpleasant. Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

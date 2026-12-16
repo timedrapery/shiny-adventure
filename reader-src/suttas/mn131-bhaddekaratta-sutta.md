@@ -7,7 +7,7 @@
 
 *MN 131, the Bhaddekaratta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,057 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,045 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -79,7 +79,7 @@ someone who has lived one fine night."
 
 You think, 'This was what my form was like in the past,' and you relish that.
 
-You think, 'This was what my felt experience was like in the past,' and you
+You think, 'This was what my feeling was like in the past,' and you
 relish that.
 
 You think, 'This was what my recognition was like in the past,' and you
@@ -100,7 +100,7 @@ This is how you chase after the past.
 You think, 'This was what my form was like in the past,' without relishing
 that.
 
-You think, 'This was what my felt experience was like in the past,' without
+You think, 'This was what my feeling was like in the past,' without
 relishing that.
 
 You think, 'This was what my recognition was like in the past,' without
@@ -121,7 +121,7 @@ This is how you do not chase after the past.
 You think, 'My form may be like this in the future,' and you relish
 that.
 
-You think, 'My felt experience may be like this in the future,' and
+You think, 'My feeling may be like this in the future,' and
 you relish that.
 
 You think, 'My recognition may be like this in the future,' and you
@@ -142,7 +142,7 @@ This is how you long for the future.
 You think, 'My form may be like this in the future,' without
 relishing that.
 
-You think, 'My felt experience may be like this in the future,'
+You think, 'My feeling may be like this in the future,'
 without relishing that.
 
 You think, 'My recognition may be like this in the future,' without
@@ -167,8 +167,8 @@ unskilled and untrained in the true person's Dhamma.
 They regard form as self, or self as having form, or form as in self, or self
 as in form.
 
-They regard felt experience as self, or self as having felt experience, or
-felt experience as in self, or self as in felt experience.
+They regard feeling as self, or self as having feeling, or
+feeling as in self, or self as in feeling.
 
 They regard recognition as self, or self as having recognition, or recognition
 as in self, or self as in recognition.
@@ -193,8 +193,8 @@ the true person's Dhamma.
 They do not regard form as self, or self as having form, or form as in self,
 or self as in form.
 
-They do not regard felt experience as self, or self as having felt experience,
-or felt experience as in self, or self as in felt experience.
+They do not regard feeling as self, or self as having feeling,
+or feeling as in self, or self as in feeling.
 
 They do not regard recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.
@@ -247,8 +247,8 @@ The first discourse is finished.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -271,7 +271,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn131-bhaddekaratta-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `67d01f74`
+- **Text last revised:** 2026-12-16 · body version `8f306066`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20131) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -290,7 +290,7 @@ The first discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.

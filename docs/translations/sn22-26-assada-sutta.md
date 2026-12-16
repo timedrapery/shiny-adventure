@@ -29,7 +29,7 @@ awakening, this thought arose in me:
 ### The Question
 
 'What is the gratification in form, what is the danger in it, and what is
-the escape from it? What is the gratification in felt experience, what is the
+the escape from it? What is the gratification in feeling, what is the
 danger in it, and what is the escape from it? What is the gratification in
 recognition, what is the danger in it, and what is the escape from it? What is
 the gratification in putting-together activities, what is the danger in them,
@@ -46,12 +46,12 @@ to change: this is the danger in form. The removal of desire and passion for
 form, the abandoning of desire and passion for form: this is the escape from
 form.
 
-The satisfaction and gladness that arise dependent on felt experience: this is
-the gratification in felt experience. That felt experience is impermanent,
-dissatisfactory, and subject to change: this is the danger in felt
-experience. The removal of desire and passion for felt experience, the
-abandoning of desire and passion for felt experience: this is the escape from
-felt experience.
+The satisfaction and gladness that arise dependent on feeling: this is
+the gratification in feeling. That feeling is impermanent,
+dissatisfactory, and subject to change: this is the danger in feeling. The
+removal of desire and passion for feeling, the
+abandoning of desire and passion for feeling: this is the escape from
+feeling.
 
 The satisfaction and gladness that arise dependent on recognition: this is the
 gratification in recognition. That recognition is impermanent,

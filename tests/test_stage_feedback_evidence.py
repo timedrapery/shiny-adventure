@@ -20,6 +20,9 @@ CURRENT_HASH = readability.translation_body_sha256(SN36_6.main_path)
 OLDER_HASH = "b" * 64
 # Synthetic publication history: the current body, and one earlier version.
 VERSIONS = {CURRENT_HASH: "2026-08-23", OLDER_HASH: "2026-04-22"}
+# A review date no earlier than the real first publication of the current
+# body, so the fixture stays valid when the text is revised.
+REVIEWED_ON = max("2026-09-12", stage_evidence.published_body_versions(SN36_6.main_path)[CURRENT_HASH])
 
 
 def export_fixture(**overrides) -> dict:
@@ -28,7 +31,7 @@ def export_fixture(**overrides) -> dict:
         "participant": "R1",
         "participant_kind": "fresh",
         "returning_from": None,
-        "reviewed_on": "2026-09-12",
+        "reviewed_on": REVIEWED_ON,
         "independent": True,
         "what_happened": "Two people both feel pain; one also gets upset about it.",
         "practical_point": "The first arrow is the pain and the second is the fuss on top.",

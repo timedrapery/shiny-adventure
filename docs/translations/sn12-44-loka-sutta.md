@@ -9,7 +9,7 @@
   it develops through seeing, hearing, smelling, tasting, touching, and
   thinking—not the creation or destruction of a planet.
 - The sense-contact wording follows MN 148, and the dependent-arising tail
-  follows the repository's governed renderings: `felt experience`, `ignorant
+  follows the repository's governed renderings: `feeling`, `ignorant
   wanting`, `taking personally`, `becoming`, `birth`, and `quenching`.
 - The source writes the eye and mind cases and abbreviates the four between
   them. This edition names all six sense doors, then prints their shared
@@ -43,13 +43,13 @@ The same sequence begins at each of the other sense doors:
 
 In every case, the meeting of the three is contact.
 
-With contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 This is how the world arises.
 
@@ -70,15 +70,15 @@ The same sequence begins at each of the other sense doors:
 
 In every case, the meeting of the three is contact.
 
-With contact as condition, felt experience;
-with felt experience as condition, ignorant wanting.
+Contact is the condition for feeling. Feeling is the condition
+for ignorant wanting.
 
-With the complete fading and quenching of that very ignorant wanting,
-taking personally is quenched;
-with the quenching of taking personally, becoming is quenched;
-with the quenching of becoming, birth is quenched;
-with the quenching of birth, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair are quenched.
+When that very ignorant wanting completely fades and quenches, taking
+personally quenches.
+When taking personally quenches, becoming quenches.
+When becoming quenches, birth quenches.
+When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches.
 

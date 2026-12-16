@@ -8,7 +8,7 @@ change in `CHANGELOG.md`.
 
 - **House terms stay.** Plain-English work changes the sentences around the
   OSF glossary terms, not the terms. `ignorant wanting`, `taking personally`,
-  `quenching`, `felt experience`, `unification of mind`, `putting things
+  `quenching`, `feeling`, `unification of mind`, `putting things
   together`, `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
   translations.
 - **`mixed feeling` stays** for `adukkhamasukhā vedanā`. `neutral feeling` is
@@ -27,6 +27,15 @@ change in `CHANGELOG.md`.
 - **`renunciant`** (2026-12-16) renders `samaṇa` on every surface, replacing
   `recluse` and `ascetic`. `ascetic practices` (dhutaṅga) and `wandering
   ascetics` are other words and stay.
+- **The dependent-arising chain is full sentences** (2026-12-16). Forward
+  links read `X is the condition for Y.`; reverse links read `When X
+  quenches, Y quenches.` The term records for each link carry the same
+  wording.
+- **`feeling`** (2026-12-16) renders `vedanā`, replacing `felt experience`.
+  The three kinds are `pleasant feeling`, `unpleasant feeling` (replacing
+  `painful feeling`), and `mixed feeling`: "I like it", "I don't like it",
+  and "I don't know if I like it or not". `asāta` stays `unpleasant`;
+  `painful` is kept for bodily pain.
 
 ## Decisions needed
 
@@ -36,13 +45,7 @@ change in `CHANGELOG.md`.
    under the same name and pushing the current history is the only way to
    clear them; GitHub Pages then has to be switched back on, and stars,
    watchers, and issues are lost.
-2. **The dependent-arising chain.** Lines such as `with putting things
-   together as condition, knowing` and the 129-word quenching chain are the
-   hardest sentences left. Every link is a governed phrase record, so this
-   needs a ruling, not a sentence repair. A verb version would read `When
-   ignorance completely fades and quenches, putting things together
-   quenches.`
-3. **The support-text standard and the translations.** The standard in
+2. **The support-text standard and the translations.** The standard in
    [`support-text-standard.md`](support-text-standard.md) is being applied
    across the repository, but the translation bodies were left out for now
    (2026-11-12). Revisit whether any of its rules should apply to them, and
@@ -51,9 +54,10 @@ change in `CHANGELOG.md`.
 ## Human review
 
 All 81 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 11 of
-12 read-aloud reviews (AN 3.65 reopened 2026-12-16), and 2 of 12 source-fidelity sign-offs (SN 36.6, SN
-22.59). The automated checks establish structure and consistency, not accuracy
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 8 of
+12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, and SN 22.59 reopened
+2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
+reopened 2026-12-16 for a recheck of the changed lines). The automated checks establish structure and consistency, not accuracy
 or comprehension.
 
 - Run the three-text newcomer pilot in [`reviews/README.md`](../reviews/README.md).

@@ -129,7 +129,7 @@ Body-related trainings:
 - They train: 'Breathing in, I will calm the body conditioner.' They train:
   'Breathing out, I will calm the body conditioner.'
 
-Felt-experience trainings:
+Feeling trainings:
 - They train: 'Breathing in, I will experience rejoicing.' They train:
   'Breathing out, I will experience rejoicing.'
 - They train: 'Breathing in, I will experience ease.' They train:
@@ -176,11 +176,11 @@ about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing rejoicing, or ease, or the mind
 conditioner, or in calming the mind conditioner, then they remain observing
-felt experience in relation to felt experience, ardent, with clear knowing,
+feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 Bhikkhus, this is because I say that careful attention to the in-breaths and
-out-breaths is one kind of felt experience. Therefore they remain observing
-felt experience in relation to felt experience, ardent, with clear knowing,
+out-breaths is one kind of feeling. Therefore they remain observing
+feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing the heart, or gladdening the heart,
@@ -240,8 +240,8 @@ They develop it, and it comes to fulfillment through development.
 Then the dynamic balance awakening factor is aroused. They develop it,
 and it comes to fulfillment through development.
 
-"The same is true when a bhikkhu remains observing felt experience in relation
-to felt experience, the heart in relation to the heart, or dhammas among
+"The same is true when a bhikkhu remains observing feeling in relation
+to feeling, the heart in relation to the heart, or dhammas among
 dhammas, ardent, with clear knowing, with remembering, and with coveting and
 distress about the world put aside.
 

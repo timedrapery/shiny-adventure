@@ -10,7 +10,7 @@
   Bilara data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `pañcupādānakkhandhā` is rendered `five clung-to heaps`; `rūpa` is rendered
-  `form`; `vedanā` is rendered `felt experience`; `saññā` is rendered
+  `form`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `saṅkhārā` in heap contexts is rendered
   `putting-together activities`; `viññāṇa` is rendered `knowing`; `atta` is
   rendered `self`; `attaniya` is rendered `belonging to self`; `asmimāna` is
@@ -43,7 +43,7 @@ say this:
 'Friend Khemaka, the senior bhikkhus say this:
 
 "We hope it is bearable for you, friend. We hope you are getting by. We hope
-your painful felt experiences are receding, not increasing, and that their
+your unpleasant feelings are receding, not increasing, and that their
 receding is evident, not their increasing."'"
 
 "Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
@@ -53,11 +53,11 @@ He went to Venerable Khemaka and said this:
 "Friend Khemaka, the senior bhikkhus say this:
 
 'We hope it is bearable for you. We hope you are getting by. We hope your
-painful felt experiences are receding, not increasing, and that their receding
+unpleasant feelings are receding, not increasing, and that their receding
 is evident, not their increasing.'"
 
-"Friend, it is not bearable for me. I am not getting by. My painful felt
-experiences are increasing, not receding, and their increasing is evident, not
+"Friend, it is not bearable for me. I am not getting by. My unpleasant
+feelings are increasing, not receding, and their increasing is evident, not
 their receding."
 
 ### The Question About Self
@@ -66,7 +66,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 
 "Friends, the bhikkhu Khemaka says this:
 
-'It is not bearable for me. I am not getting by. My painful felt experiences
+'It is not bearable for me. I am not getting by. My unpleasant feelings
 are increasing, not receding, and their increasing is evident, not their
 receding.'"
 
@@ -78,7 +78,7 @@ say this:
 "Friend, the Buddha has taught these five clung-to heaps:
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap
@@ -95,7 +95,7 @@ Venerable Khemaka replied:
 "Friend, the Buddha has taught these five clung-to heaps:
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap
@@ -108,7 +108,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 "Friends, the bhikkhu Khemaka says this:
 
 'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-felt-experience clung-to heap, the recognition clung-to heap, the
+feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -122,7 +122,7 @@ say this:
 'Friend Khemaka, the senior bhikkhus say this:
 
 "Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the felt-experience clung-to heap, the recognition clung-to heap, the
+heap, the feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 If Venerable Khemaka does not regard anything among these five clung-to heaps
@@ -136,7 +136,7 @@ He went to Venerable Khemaka and relayed the message.
 Venerable Khemaka replied:
 
 "Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the felt-experience clung-to heap, the recognition clung-to heap, the
+heap, the feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -150,7 +150,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 "Friends, the bhikkhu Khemaka says this:
 
 'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-felt-experience clung-to heap, the recognition clung-to heap, the
+feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -170,7 +170,7 @@ say this:
 
 Do you say form is 'I am,' or apart from form is 'I am'?
 
-Do you say felt experience is 'I am,' or apart from felt experience is 'I am'?
+Do you say feeling is 'I am,' or apart from feeling is 'I am'?
 
 Do you say recognition is 'I am,' or apart from recognition is 'I am'?
 
@@ -191,7 +191,7 @@ He went to Venerable Khemaka and said:
 
 Do you say form is "I am," or apart from form is "I am"?
 
-Do you say felt experience is "I am," or apart from felt experience is
+Do you say feeling is "I am," or apart from feeling is
 "I am"?
 
 Do you say recognition is "I am," or apart from recognition is "I am"?
@@ -219,7 +219,7 @@ Sitting to one side, the senior bhikkhus said this to Venerable Khemaka:
 
 Do you say form is 'I am,' or apart from form is 'I am'?
 
-Do you say felt experience is 'I am,' or apart from felt experience is 'I am'?
+Do you say feeling is 'I am,' or apart from feeling is 'I am'?
 
 Do you say recognition is 'I am,' or apart from recognition is 'I am'?
 
@@ -232,8 +232,7 @@ When you say this, 'I am,' what do you say is 'I am'?"
 
 "Friends, I do not say form is 'I am,' nor do I say apart from form is 'I am.'
 
-I do not say felt experience is 'I am,' nor do I say apart from felt
-experience is 'I am.'
+I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
 
 I do not say recognition is 'I am,' nor do I say apart from recognition is
 'I am.'
@@ -265,8 +264,7 @@ flower.'"
 "In the same way, friends, I do not say form is 'I am,' nor do I say apart from
 form is 'I am.'
 
-I do not say felt experience is 'I am,' nor do I say apart from felt
-experience is 'I am.'
+I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
 
 I do not say recognition is 'I am,' nor do I say apart from recognition is
 'I am.'
@@ -291,8 +289,8 @@ clung-to heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-Such is felt experience. Such is the arising of felt experience. Such is the
-vanishing of felt experience.
+Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling.
 
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
@@ -335,8 +333,8 @@ clung-to heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-Such is felt experience. Such is the arising of felt experience. Such is the
-vanishing of felt experience.
+Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling.
 
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.

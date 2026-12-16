@@ -3,26 +3,26 @@
   "normalized_term": "vedanakkhandha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "heap of felt experience",
-  "preferred_translation": "felt-experience heap",
+  "literal_meaning": "heap of feeling",
+  "preferred_translation": "feeling heap",
   "alternative_translations": [
-    "feeling heap"
+    "felt-experience heap"
   ],
   "discouraged_translations": [
     "emotion heap"
   ],
-  "definition": "The second of the five heaps: felt experience considered as one member of the coordinated heap family.",
-  "notes": "This compound inherits the headword policy for vedanā while keeping the coordinated heap-family voice explicit. The project prefers felt-experience heap because it stays aligned with the headword default and blocks drift back toward emotion-language. Feeling heap remains a tolerated alternate for brief explanatory prose. SN 22.48 supports this canonical constituent-compound usage.",
+  "definition": "The second of the five heaps: feeling considered as one member of the coordinated heap family.",
+  "notes": "This compound inherits the headword policy for vedanā while keeping the coordinated heap-family voice explicit. The project prefers feeling heap because it stays aligned with the headword default and blocks drift back toward emotion-language. Felt-experience heap was the default before 2026-12-16 and remains a tolerated alternate. SN 22.48 supports this canonical constituent-compound usage.",
   "context_rules": [
     {
       "context": "In direct heap analysis",
-      "rendering": "felt-experience heap",
+      "rendering": "feeling heap",
       "notes": "Use this by default."
     },
     {
       "context": "In brief explanatory prose where the headword has already been explained",
       "rendering": "feeling heap",
-      "notes": "Use this in explanatory prose only when a more compact line helps."
+      "notes": "Same rendering as the default; the compact form is already short."
     }
   ],
   "related_terms": [
@@ -34,7 +34,7 @@
   "example_phrases": [
     {
       "pali": "vedanākkhandho",
-      "translation": "the felt-experience heap",
+      "translation": "the feeling heap",
       "notes": "Shows the canonical constituent-heap expression.",
       "source": "SN 22.48"
     }
@@ -56,7 +56,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'felt-experience heap' as the default rendering for the compound unless a recorded context rule overrides it.",
+    "default_scope": "Use 'feeling heap' as the default rendering for the compound unless a recorded context rule overrides it.",
     "when_not_to_apply": "Do not let the compound slip back into emotion-language or break alignment with the headword default for vedanā.",
     "compound_inheritance": "blocked",
     "drift_risk": "Prevents the constituent heap compound from drifting away from the repository's governed vedanā policy."

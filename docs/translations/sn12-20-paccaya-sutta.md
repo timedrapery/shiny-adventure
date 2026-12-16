@@ -11,7 +11,7 @@
   through.
 - The twelve links keep the repository's governed renderings: `ignorance`,
   `putting things together`, `knowing`, `name-and-form`, `six fields of
-  experience`, `contact`, `felt experience`, `ignorant wanting`, `taking
+  experience`, `contact`, `feeling`, `ignorant wanting`, `taking
   personally`, `becoming`, `birth`, and `ageing and dying`.
 - `idappaccayatā` is `conditionality`, following MN 26 and DN 15.
 - The source states the full frame for the first link and again for the last,
@@ -34,33 +34,33 @@ The Buddha said this:
 
 "And what is dependent arising?
 
-With birth as condition, bhikkhus, ageing and dying.
+Birth, bhikkhus, is the condition for ageing and dying.
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern, conditionality. A Tathāgata
 awakens to this and breaks through to it. Once he has, he tells it, teaches
 it, makes it known, sets it out, reveals it, breaks it down, and makes it
-plain. And he says: 'Look—with birth as condition, ageing and dying.'
+plain. And he says: 'Look—birth is the condition for ageing and dying.'
 
 The same holds at every other step:
 
-- with becoming as condition, birth
-- with taking personally as condition, becoming
-- with ignorant wanting as condition, taking personally
-- with felt experience as condition, ignorant wanting
-- with contact as condition, felt experience
-- with the six fields of experience as condition, contact
-- with name-and-form as condition, the six fields of experience
-- with knowing as condition, name-and-form
-- with putting things together as condition, knowing
-- with ignorance as condition, putting things together
+- Becoming is the condition for birth.
+- Taking personally is the condition for becoming.
+- Ignorant wanting is the condition for taking personally.
+- Feeling is the condition for ignorant wanting.
+- Contact is the condition for feeling.
+- The six fields of experience are the condition for contact.
+- Name-and-form is the condition for the six fields of experience.
+- Knowing is the condition for name-and-form.
+- Putting things together is the condition for knowing.
+- Ignorance is the condition for putting things together.
 
 Of each one of these it is the same. Whether Tathāgatas arise or not, that
 element still stands: the stability of the pattern, the regularity of the
 pattern, conditionality. A Tathāgata awakens to it and breaks through to it.
 Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
-breaks it down, and makes it plain. And he says: 'Look—with ignorance as
-condition, putting things together.'
+breaks it down, and makes it plain. And he says: 'Look—ignorance is the
+condition for putting things together.'
 
 So, bhikkhus: the suchness of it, that it is not otherwise, that it does not
 become something else, this conditionality—this is what is called dependent
@@ -79,7 +79,7 @@ So is every other item in the sequence:
 - becoming
 - taking personally
 - ignorant wanting
-- felt experience
+- feeling
 - contact
 - the six fields of experience
 - name-and-form

@@ -113,7 +113,7 @@ def translation_payload(**overrides) -> dict:
         "passage_text": "They feel it twice: once in the body and once in the mind.",
         "terms": [{"id": "sn36-6-two-feelings-painful-feeling", "basis": "explicit"}],
         "mapping": "mapped",
-        "glossary_versions": {"felt experience": "abcdefabcdef"},
+        "glossary_versions": {"feeling": "abcdefabcdef"},
         "category": "sentence",
         "comment": "Twice? I thought there was only one arrow so far.",
         "website": "",
@@ -176,7 +176,7 @@ class PublicApiTests(unittest.TestCase):
         terms = self.app.storage.terms_for(row["id"])
         self.assertEqual([(t["term_id"], t["basis"]) for t in terms],
                          [("sn36-6-two-feelings-painful-feeling", "explicit")])
-        self.assertEqual(json.loads(row["glossary_versions_json"]), {"felt experience": "abcdefabcdef"})
+        self.assertEqual(json.loads(row["glossary_versions_json"]), {"feeling": "abcdefabcdef"})
 
     def test_retry_with_the_same_client_id_does_not_duplicate(self) -> None:
         first = call(self.app, "POST", "/api/submissions", translation_payload())

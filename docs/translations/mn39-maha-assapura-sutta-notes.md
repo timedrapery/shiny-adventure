@@ -74,7 +74,7 @@ sufficient lexicon coverage:
 - `citta` → `heart` (major)
 - `paññā` → `discernment` (major)
 - `samādhi` → `unification of mind` (major)
-- `vedanā` → `felt experience` (major) — in the eating section
+- `vedanā` → `feeling` (major) — in the eating section
 
 ## Re-audit Calls
 

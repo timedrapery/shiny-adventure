@@ -7,7 +7,7 @@
 
 *MN 118, the Ānāpānasati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,029 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,022 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -136,7 +136,7 @@ Body-related trainings:
 - They train: 'Breathing in, I will calm the body conditioner.' They train:
   'Breathing out, I will calm the body conditioner.'
 
-Felt-experience trainings:
+Feeling trainings:
 - They train: 'Breathing in, I will experience rejoicing.' They train:
   'Breathing out, I will experience rejoicing.'
 - They train: 'Breathing in, I will experience ease.' They train:
@@ -183,11 +183,11 @@ about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing rejoicing, or ease, or the mind
 conditioner, or in calming the mind conditioner, then they remain observing
-felt experience in relation to felt experience, ardent, with clear knowing,
+feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 Bhikkhus, this is because I say that careful attention to the in-breaths and
-out-breaths is one kind of felt experience. Therefore they remain observing
-felt experience in relation to felt experience, ardent, with clear knowing,
+out-breaths is one kind of feeling. Therefore they remain observing
+feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing the heart, or gladdening the heart,
@@ -247,8 +247,8 @@ They develop it, and it comes to fulfillment through development.
 Then the dynamic balance awakening factor is aroused. They develop it,
 and it comes to fulfillment through development.
 
-"The same is true when a bhikkhu remains observing felt experience in relation
-to felt experience, the heart in relation to the heart, or dhammas among
+"The same is true when a bhikkhu remains observing feeling in relation
+to feeling, the heart in relation to the heart, or dhammas among
 dhammas, ardent, with clear knowing, with remembering, and with coveting and
 distress about the world put aside.
 
@@ -320,8 +320,8 @@ Buddha had said.
 <dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -368,7 +368,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn118-anapanasati-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `1f765b04`
+- **Text last revised:** 2026-12-16 · body version `b66b1d67`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20118) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -401,7 +401,7 @@ Buddha had said.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.

@@ -35,8 +35,8 @@ source-audit calls, and edition notes that govern it.
   that precedes or accompanies penetrating seeing. `Sacchikaroti` is rendered
   `witness` to keep the direct-contact sense without importing later attainment
   jargon.
-- `sārīrikāhi vedanāhi` in the fourth type is rendered `bodily felt
-  experiences`. The house term for `vedanā` is `felt experience`; the
+- `sārīrikāhi vedanāhi` in the fourth type is rendered `bodily feelings`. The
+  house term for `vedanā` is `feeling`; the
   qualifier `sārīrika` (bodily) is prefixed directly.
 
 ## Existing Control Records Reused
@@ -48,7 +48,7 @@ have sufficient lexicon coverage:
 - `yoniso` → `thoroughly` (minor, reviewed)
 - `paññā` → `discernment` (major, stable)
 - `kāya` → `body` (major, stable)
-- `vedanā` → `felt experience` (major, stable)
+- `vedanā` → `feeling` (major, stable)
 
 ## Re-audit Calls
 

@@ -4,18 +4,18 @@
   "entry_type": "minor",
   "part_of_speech": "phrase",
   "literal_meaning": "with saḷāyatana as condition, phassa",
-  "preferred_translation": "with the six fields of experience as condition, contact",
+  "preferred_translation": "the six fields of experience are the condition for contact",
   "definition": "Forward-link line connecting saḷāyatana and phassa.",
   "notes": "Use this record for the full line when the dependent-arising chain itself is in view. It keeps the formula aligned with the repository's distinction between the sixfold experiential fields and the contact event that follows. The OSF glossary supports this coordinated inheritance from saḷāyatana and phassa in the formula line.",
   "context_rules": [
     {
       "context": "In standard chain translation",
-      "rendering": "with the six fields of experience as condition, contact",
+      "rendering": "the six fields of experience are the condition for contact",
       "notes": "Default full-line rendering."
     },
     {
       "context": "When a controlled alternate for saḷāyatana is already in use",
-      "rendering": "with the six sense fields as condition, contact",
+      "rendering": "the six sense fields are the condition for contact",
       "notes": "Use only when the surrounding frame already governs saḷāyatana that way."
     }
   ],
@@ -28,7 +28,7 @@
   "example_phrases": [
     {
       "pali": "saḷāyatanapaccayā phasso",
-      "translation": "with the six fields of experience as condition, contact",
+      "translation": "the six fields of experience are the condition for contact",
       "source": "SN 12.2"
     }
   ],

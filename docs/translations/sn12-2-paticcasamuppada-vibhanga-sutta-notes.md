@@ -23,14 +23,15 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - `Paṭiccasamuppāda-vibhaṅga` is rendered `Analysis of Dependent Arising`.
 - `paṭiccasamuppāda` remains `dependent arising`.
-- `paccaya` remains `condition`, and the forward-link sequence keeps the
-  stable frame `with X as condition, Y`.
+- `paccaya` remains `condition`. Each forward link is a full sentence, `X is
+  the condition for Y.`, and each reverse link is `When X quenches, Y
+  quenches.` (ruling of 2026-12-16).
 - `saṅkhārā` in the chain remains `putting things together`, not `choices` or
   `volitional formations`.
 - `viññāṇa` remains `knowing`.
 - `nāmarūpa` remains `name-and-form`.
 - `saḷāyatana` remains `six fields of experience`.
-- `vedanā` remains `felt experience`.
+- `vedanā` remains `feeling`.
 - `taṇhā` remains `ignorant wanting`.
 - `upādāna` remains `taking personally`.
 - `jāti` remains `birth`.
@@ -53,7 +54,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   personally`, and `taking self-doctrine personally`.
 - The `taṇhākāyā` list keeps the headword audible as `ignorant wanting` rather
   than reverting to generic craving-language by habit.
-- `nāma` is rendered as `felt experience, recognition, intention, contact, and
+- `nāma` is rendered as `feeling, recognition, intention, contact, and
   attention` so the line stays aligned with the current `vedana`, `sanna`,
   `cetana`, `phassa`, and `manasikara` entries.
 - `cattāro mahābhūtā` is rendered `the four great elements`, using the current

@@ -10,7 +10,7 @@
   data.
 - House choices that most affect this sutta: `kamma` is rendered `action`;
   `cetanā` is `intention`; `vipāka` is `result`; `kāma` is `sensuality`;
-  `vedanā` is `felt experience`; `saññā` is `recognition`; `āsava` is
+  `vedanā` is `feeling`; `saññā` is `recognition`; `āsava` is
   `outflow`; `dukkha` is `dissatisfaction`; `nirodha` is `quenching`;
   `paṭipadā` is `path of practice`; and `nidāna` takes its recorded
   source-context rendering rather than the `link` default.
@@ -42,8 +42,8 @@ understood; the differences among kinds of sensuality should be understood;
 the result of sensuality should be understood; the quenching of sensuality
 should be understood; and how to quench sensuality again should be understood.
 
-Felt experience should be understood, and so on through to how to quench felt
-experience again.
+Feeling should be understood, and so on through to how to quench feeling
+again.
 
 Recognition should be understood, and so on through to how to quench
 recognition again.
@@ -116,44 +116,44 @@ understand this penetrating spiritual life as the quenching of sensuality.
 'Sensuality should be understood, and so on through to how to quench sensuality
 again.' That is what was said, and this is why it was said.
 
-### Felt Experience
+### Feeling
 
-'Felt experience should be understood, and so on through to how to quench felt
-experience again.' That is what was said. Why was it said?
+'Feeling should be understood, and so on through to how to quench feeling
+again.' That is what was said. Why was it said?
 
-There are these three kinds of felt experience, bhikkhus: pleasant feeling,
-painful feeling, and mixed feeling.
+There are these three kinds of feeling, bhikkhus: pleasant feeling,
+unpleasant feeling, and mixed feeling.
 
-And where does felt experience come from?
+And where does feeling come from?
 
-Bhikkhus, contact is where felt experience comes from.
+Bhikkhus, contact is where feeling comes from.
 
-And what are the differences among kinds of felt experience?
+And what are the differences among kinds of feeling?
 
 There is worldly pleasant feeling and unworldly pleasant feeling; worldly
-painful feeling and unworldly painful feeling; worldly mixed feeling and
-unworldly mixed feeling. This is called the differences among kinds of felt
-experience.
+unpleasant feeling and unworldly unpleasant feeling; worldly mixed feeling and
+unworldly mixed feeling. This is called the differences among kinds of
+feeling.
 
-And what is the result of felt experience?
+And what is the result of feeling?
 
 When someone feels something, they bring into being a state of being that
 matches it, one that shares in benefit or one that shares in harm. This is
-called the result of felt experience.
+called the result of feeling.
 
-And what is the quenching of felt experience?
+And what is the quenching of feeling?
 
-Bhikkhus, the quenching of contact is the quenching of felt experience. And
-this noble eightfold path is how to quench felt experience again: right view,
+Bhikkhus, the quenching of contact is the quenching of feeling. And
+this noble eightfold path is how to quench feeling again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
 right remembering, right unification of mind.
 
-When a noble disciple understands felt experience this way, and so on through
+When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
-penetrating spiritual life as the quenching of felt experience.
+penetrating spiritual life as the quenching of feeling.
 
-'Felt experience should be understood, and so on through to how to quench felt
-experience again.' That is what was said, and this is why it was said.
+'Feeling should be understood, and so on through to how to quench feeling
+again.' That is what was said, and this is why it was said.
 
 ### Recognition
 

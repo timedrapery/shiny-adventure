@@ -60,8 +60,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -73,8 +73,8 @@ With the remainderless fading and cessation of ignorance, putting things
 together ceases. With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
-fields, contact ceases. With the cessation of contact, felt experience ceases.
-With the cessation of felt experience, ignorant wanting ceases. With the
+fields, contact ceases. With the cessation of contact, feeling ceases.
+With the cessation of feeling, ignorant wanting ceases. With the
 cessation of ignorant wanting, taking personally ceases. With the cessation of
 taking personally, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,

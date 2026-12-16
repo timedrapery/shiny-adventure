@@ -37,8 +37,7 @@ And for someone who knows and sees what?
 
 This is form. This is how form arises. This is how form ends.
 
-This is felt experience. This is how felt experience arises. This is how felt
-experience ends.
+This is feeling. This is how feeling arises. This is how feeling ends.
 
 This is recognition. This is how recognition arises. This is how recognition
 ends.
@@ -135,10 +134,10 @@ Bhikkhus, I say that ignorant wanting has a vital condition — it does not lack
 a vital condition. And what is the vital condition for ignorant wanting,
 bhikkhus?
 
-You should say: 'Felt experience.'
+You should say: 'Feeling.'
 
-Bhikkhus, I say that felt experience has a vital condition — it does not lack a
-vital condition. And what is the vital condition for felt experience, bhikkhus?
+Bhikkhus, I say that feeling has a vital condition — it does not lack a
+vital condition. And what is the vital condition for feeling, bhikkhus?
 
 You should say: 'Contact.'
 
@@ -178,8 +177,8 @@ Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
 Name-and-form is the vital condition for the six sense fields.
 The six sense fields are the vital condition for contact.
-Contact is the vital condition for felt experience.
-Felt experience is the vital condition for ignorant wanting.
+Contact is the vital condition for feeling.
+Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
 Appropriation is the vital condition for becoming.
 Becoming is the vital condition for birth.
@@ -213,8 +212,8 @@ Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
 Name-and-form is the vital condition for the six sense fields.
 The six sense fields are the vital condition for contact.
-Contact is the vital condition for felt experience.
-Felt experience is the vital condition for ignorant wanting.
+Contact is the vital condition for feeling.
+Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
 Appropriation is the vital condition for becoming.
 Becoming is the vital condition for birth.

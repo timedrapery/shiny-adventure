@@ -7,7 +7,7 @@
 
 *MN 22, the Alagaddūpama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 24 min · 4,189 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 24 min · 4,181 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -222,7 +222,7 @@ Bhikkhus, there are these six grounds for views. What six?
 An unlearned ordinary person who has not seen the noble ones, who is unskilled
 and untrained in the teaching of the noble ones, who has not seen true persons
 and is unskilled and untrained in their teaching — regards form as: 'This is
-mine, I am this, this is my self.' They regard felt experience as: 'This is
+mine, I am this, this is my self.' They regard feeling as: 'This is
 mine, I am this, this is my self.' They regard recognition as: 'This is mine, I
 am this, this is my self.' They regard what is put together as: 'This is mine,
 I am this, this is my self.' They regard whatever is seen, heard, sensed,
@@ -235,7 +235,7 @@ as: 'This is mine, I am this, this is my self.'
 But a learned noble disciple who has seen the noble ones, who is skilled and
 trained in their teaching, who has seen true persons and is skilled and trained
 in their teaching — regards form as: 'Not mine, I am not this, this is not my
-self.' They regard felt experience as: 'Not mine, I am not this, this is not
+self.' They regard feeling as: 'Not mine, I am not this, this is not
 my self.' They regard recognition as: 'Not mine, I am not this, this is not my
 self.' They regard what is put together as: 'Not mine, I am not this, this is
 not my self.' They regard whatever is seen, heard, sensed, known, reached,
@@ -347,7 +347,7 @@ regard it as: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
-"What do you think — is felt experience permanent or impermanent?... Is
+"What do you think — is feeling permanent or impermanent?... Is
 recognition permanent or impermanent?... Is what is put together permanent
 or impermanent?... Is knowing permanent or impermanent?"
 
@@ -369,9 +369,9 @@ internal or external; coarse or subtle; inferior or superior; far or near —
 all form is to be seen as it really is with right discernment: 'Not mine, I
 am not this, this is not my self.'
 
-Whatever felt experience there is — past, future, or present; internal or
-external; coarse or subtle; inferior or superior; far or near — all felt
-experience is to be seen as it really is with right discernment: 'Not mine, I
+Whatever feeling there is — past, future, or present; internal or
+external; coarse or subtle; inferior or superior; far or near — all feeling is
+to be seen as it really is with right discernment: 'Not mine, I
 am not this, this is not my self.'
 
 Whatever recognition there is... all recognition is to be seen: 'Not mine, I
@@ -386,7 +386,7 @@ seen as it really is with right discernment: 'Not mine, I am not this, this is
 not my self.'
 
 Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
-grows disenchanted with felt experience, grows disenchanted with recognition,
+grows disenchanted with feeling, grows disenchanted with recognition,
 grows disenchanted with what is put together, grows disenchanted with knowing.
 As they grow disenchanted, their passion fades. Through its fading, they are
 released. When it is released, there is the knowledge: 'It is released.' They
@@ -461,7 +461,7 @@ Therefore, bhikkhus, give up what is not yours. Giving it up will be for your
 long-lasting welfare and happiness.
 
 And what is not yours? Form, bhikkhus, is not yours — give it up. Giving it up
-will be for your long-lasting welfare and happiness. Felt experience is not
+will be for your long-lasting welfare and happiness. Feeling is not
 yours — give it up. Giving it up will be for your long-lasting welfare and
 happiness. Recognition is not yours — give it up. Giving it up will be for your
 long-lasting welfare and happiness. What is put together is not yours — give it
@@ -482,7 +482,7 @@ doing with us as they wish'?"
 
 "In the same way, bhikkhus, give up what is not yours. Giving it up will be
 for your long-lasting welfare and happiness. What is not yours? Form is not
-yours — give it up. Felt experience is not yours — give it up. Recognition is
+yours — give it up. Feeling is not yours — give it up. Recognition is
 not yours — give it up. What is put together is not yours — give it up.
 Knowing is not yours — give it up. Giving it up will be for your long-lasting
 welfare and happiness.
@@ -551,8 +551,8 @@ The second discourse is finished.
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -609,7 +609,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn22-alagaddupama-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `21cfc4d9`
+- **Text last revised:** 2026-12-16 · body version `9862cac2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2022) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -639,7 +639,7 @@ The second discourse is finished.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.

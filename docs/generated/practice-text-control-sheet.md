@@ -23,7 +23,7 @@ This sheet summarizes the current governed control lines for the shared MN 10 / 
 - `sati`: `remembering`
 - `sampajanna`: `clear knowing`
 - `kaya-sankhara`: `body conditioner`
-- `vedananupassana`: `contemplation of felt experience`
+- `vedananupassana`: `contemplation of feeling`
 
 ## Operating Rule
 

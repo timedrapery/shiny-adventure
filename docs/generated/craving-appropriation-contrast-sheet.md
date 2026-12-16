@@ -16,8 +16,8 @@
 
 ## Formula Guardrails
 
-- `vedanāpaccayā taṇhā` -> `with felt experience as condition, ignorant wanting`
-- `taṇhāpaccayā upādānaṃ` -> `with ignorant wanting as condition, taking personally`
+- `vedanāpaccayā taṇhā` -> `feeling is the condition for ignorant wanting`
+- `taṇhāpaccayā upādānaṃ` -> `ignorant wanting is the condition for taking personally`
 - `nandirāgasahagatā` -> `accompanied by relishing and passion`
 - `yāyaṃ taṇhā ponobbhavikā` -> `that ignorant wanting that leads to renewed becoming`
 

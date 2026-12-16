@@ -3,9 +3,9 @@
   "normalized_term": "mn148-painful-feeling-trained-response",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "preferred_translation": "when painful feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings",
+  "preferred_translation": "when unpleasant feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings",
   "alternative_translations": [
-    "when painful feeling touches them, they does not sorrow, does not become exhausted, does not lament, does not beat their chest and cry, and does not fall into confusion"
+    "when unpleasant feeling touches them, they does not sorrow, does not become exhausted, does not lament, does not beat their chest and cry, and does not fall into confusion"
   ],
   "discouraged_translations": [
     "one stays calm when in pain"
@@ -15,7 +15,7 @@
   "example_phrases": [
     {
       "pali": "Dukkhāya vedanāya phuṭṭho samāno na socati na kilamati na paridevati na urattāḷiṁ kandati na sammohaṁ āpajjati",
-      "translation": "Touched by painful feeling, they do not sorrow, grieve, lament, beat their breast, wail, or fall into confusion.",
+      "translation": "Touched by unpleasant feeling, they do not sorrow, grieve, lament, beat their breast, wail, or fall into confusion.",
       "notes": "Trained painful-feeling response in MN 148. MN 148 reads `urattāḷiṁ kandati` -- beating the breast and wailing. The record carried `uraṁtadati`, which is not a Pali word; a garbled transcription rather than a wrong citation. Repaired 2026-08-21 in the inflected/inconclusive sweep.",
       "source": "MN 148"
     }

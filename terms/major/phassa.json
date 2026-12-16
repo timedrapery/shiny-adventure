@@ -14,8 +14,8 @@
     "encounter"
   ],
   "untranslated_preferred": false,
-  "definition": "The contact event in which sense field, object, and corresponding knowing meet, conditioning felt experience.",
-  "notes": "The project keeps contact as the default because it is readable and precise enough for dependent-arising, sense-field, and experience-analysis contexts. Phassa should be heard as a conditioned event in the sense process, not as a vague encounter, not as mere physical touch, and not as the felt experience that follows from it. Touch remains a controlled alternate only when tightly literal explanatory prose needs the tactile image, but it must not become the unmarked default because phassa is broader than bodily touch. In this repository, phassa must stay distinct from vedanā, which is felt experience; from saññā, which is recognition; from cetanā, which is intention; and from viññāṇa, which is knowing. In live OSF practice explanation this is also the earliest practical pivot: if contact is known at the sense door, felt experience can be known as felt experience and the movement into taṇhā need not simply roll forward. The Idappaccayatā practical talk profile strongly reinforces that gate-guarding emphasis and ties the quenching of dukkha directly to not going wrong at the moment of contact. That early-interception emphasis should guide translator-facing practice prose without being overstated into a denial of the repo's separate residue-family terms. The OSF glossary supports keeping phassa as the event-term and preventing collapse into sensation-language, while MN 148 supports the conjunctive sense-process analysis directly.",
+  "definition": "The contact event in which sense field, object, and corresponding knowing meet, conditioning feeling.",
+  "notes": "The project keeps contact as the default because it is readable and precise enough for dependent-arising, sense-field, and experience-analysis contexts. Phassa should be heard as a conditioned event in the sense process, not as a vague encounter, not as mere physical touch, and not as the feeling that follows from it. Touch remains a controlled alternate only when tightly literal explanatory prose needs the tactile image, but it must not become the unmarked default because phassa is broader than bodily touch. In this repository, phassa must stay distinct from vedanā, which is feeling; from saññā, which is recognition; from cetanā, which is intention; and from viññāṇa, which is knowing. In live OSF practice explanation this is also the earliest practical pivot: if contact is known at the sense door, feeling can be known as feeling and the movement into taṇhā need not simply roll forward. The Idappaccayatā practical talk profile strongly reinforces that gate-guarding emphasis and ties the quenching of dukkha directly to not going wrong at the moment of contact. That early-interception emphasis should guide translator-facing practice prose without being overstated into a denial of the repo's separate residue-family terms. The OSF glossary supports keeping phassa as the event-term and preventing collapse into sensation-language, while MN 148 supports the conjunctive sense-process analysis directly.",
   "context_rules": [
     {
       "context": "In most doctrinal and dependent-arising contexts",
@@ -65,7 +65,7 @@
   "example_phrases": [
     {
       "pali": "phassapaccayā vedanā",
-      "translation": "with contact as condition, felt experience",
+      "translation": "contact is the condition for feeling",
       "notes": "Shows the key dependent-arising link. Keep contact distinct from what follows from it.",
       "source": "SN 12.2"
     },

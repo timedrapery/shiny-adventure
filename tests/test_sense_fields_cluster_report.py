@@ -21,7 +21,7 @@ def make_record(stem: str, **overrides: object) -> dict[str, object]:
         notes_map = {
             "namarupapaccaya-salayatanam": "note with six fields of experience",
             "salayatanapaccaya-phasso": "note with six fields of experience and contact",
-            "phassapaccaya-vedana": "note with contact and felt experience",
+            "phassapaccaya-vedana": "note with contact and feeling",
         }
         data: dict[str, object] = {
             "term": stem,

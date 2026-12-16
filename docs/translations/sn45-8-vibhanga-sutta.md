@@ -108,7 +108,7 @@ And what is right remembering?
 A bhikkhu remains observing the body in relation to the body—ardent, clearly
 knowing, remembering, and with coveting and distress about the world put aside.
 
-They remain observing felt experience in relation to felt experience—ardent,
+They remain observing feeling in relation to feeling—ardent,
 clearly knowing, remembering, and with coveting and distress about the world
 put aside.
 

@@ -336,28 +336,28 @@ There are these six classes of ignorant wanting:
 
 This is called ignorant wanting.
 
-With the origin of felt experience, the origin of ignorant wanting comes to be.
-With the quenching of felt experience, the quenching of ignorant wanting comes
+With the origin of feeling, the origin of ignorant wanting comes to be.
+With the quenching of feeling, the quenching of ignorant wanting comes
 to be. This same noble eightfold path is how to quench ignorant wanting again.
 
-### Felt Experience
+### Feeling
 
-What is felt experience?
+What is feeling?
 
-There are these six classes of felt experience:
+There are these six classes of feeling:
 
-- felt experience born of eye-contact
-- felt experience born of ear-contact
-- felt experience born of nose-contact
-- felt experience born of tongue-contact
-- felt experience born of body-contact
-- felt experience born of mind-contact
+- feeling born of eye-contact
+- feeling born of ear-contact
+- feeling born of nose-contact
+- feeling born of tongue-contact
+- feeling born of body-contact
+- feeling born of mind-contact
 
-This is called felt experience.
+This is called feeling.
 
-With the origin of contact, the origin of felt experience comes to be. With the
-quenching of contact, the quenching of felt experience comes to be. This same
-noble eightfold path is how to quench felt experience again.
+With the origin of contact, the origin of feeling comes to be. With the
+quenching of contact, the quenching of feeling comes to be. This same
+noble eightfold path is how to quench feeling again.
 
 ### Contact
 
@@ -403,7 +403,7 @@ quench the six fields of experience again.
 
 What is name-and-form?
 
-- felt experience
+- feeling
 - recognition
 - intention
 - contact

@@ -7,7 +7,7 @@
 
 *MN 64, the Mahāmālukya Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,401 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,396 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -281,7 +281,7 @@ sensuality, secluded from unwholesome dhammas, a bhikkhu enters and remains in
 the first mental theme, with thinking and pondering, with rejoicing and
 satisfaction born of seclusion.
 
-Whatever is there connected with form, felt experience, recognition, putting
+Whatever is there connected with form, feeling, recognition, putting
 things together, and knowing: that bhikkhu observes those dhammas as
 impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
 as affliction, as alien, as disintegrating, as empty, as not-self.
@@ -314,7 +314,7 @@ Again, a bhikkhu enters and remains in the third mental theme.
 
 Again, a bhikkhu enters and remains in the fourth mental theme.
 
-In each case, whatever is there connected with form, felt experience,
+In each case, whatever is there connected with form, feeling,
 recognition, putting things together, and knowing, they observe those dhammas
 as impermanent, as dissatisfaction, as disease, as a boil, as a dart, as
 misery, as affliction, as alien, as disintegrating, as empty, as not-self.
@@ -342,7 +342,7 @@ ending of recognitions of resistance, and not attending to recognitions of
 diversity, a bhikkhu enters and remains in the sphere of boundless space,
 aware that 'space is boundless.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas as impermanent, as
 dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
 alien, as disintegrating, as empty, as not-self.
@@ -363,7 +363,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of boundless knowing, aware that
 'knowing is boundless.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas in the same way, turn the
 heart back from those dhammas, and bring it to the element of the
 deathless.
@@ -381,7 +381,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
 nothing.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas in the same way, turn the
 heart back from those dhammas, and bring it to the element of the
 deathless.
@@ -438,8 +438,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>form</dfn></dt>
@@ -508,7 +508,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `5dc4fca5`
+- **Text last revised:** 2026-12-16 · body version `fd212f1c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -537,7 +537,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.

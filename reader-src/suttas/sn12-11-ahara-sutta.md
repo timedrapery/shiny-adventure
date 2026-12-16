@@ -7,7 +7,7 @@
 
 *SN 12.11, the Āhāra Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 676 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 633 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -57,10 +57,10 @@ born from ignorant wanting, and ignorant wanting produces them.
 And this ignorant wanting, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
-Felt experience is its source, felt experience is its origin; it is born from
-felt experience, and felt experience produces it.
+Feeling is its source, feeling is its origin; it is born from
+feeling, and feeling produces it.
 
-And this felt experience, bhikkhus — what is its source? What is its origin?
+And this feeling, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
 Contact is its source, contact is its origin; it is born from contact, and
@@ -100,42 +100,41 @@ and ignorance produces it.
 
 ### The Chain
 
-"Bhikkhus, so with ignorance as condition, putting things together;
-with putting things together as condition, knowing;
-with knowing as condition, name-and-form;
-with name-and-form as condition, the six fields of experience;
-with the six fields of experience as condition, contact;
-with contact as condition, felt experience;
-with felt experience as condition, ignorant wanting;
-with ignorant wanting as condition, taking personally;
-with taking personally as condition, becoming;
-with becoming as condition, birth;
-with birth as condition, ageing and dying, sorrow, lamentation,
-dissatisfaction, distress, and despair come to be.
+"Bhikkhus, so ignorance is the condition for putting things together.
+Putting things together is the condition for knowing.
+Knowing is the condition for name-and-form.
+Name-and-form is the condition for the six fields of experience.
+The six fields of experience are the condition for contact.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
+Ignorant wanting is the condition for taking personally.
+Taking personally is the condition for becoming.
+Becoming is the condition for birth.
+Birth is the condition for ageing and dying, and for sorrow, lamentation,
+dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
-But with the complete fading and quenching of ignorance, the quenching of
-putting things together;
-with the quenching of putting things together, the quenching of knowing;
-with the quenching of knowing, the quenching of name-and-form;
-with the quenching of name-and-form, the quenching of the six fields of
-experience;
-with the quenching of the six fields of experience, the quenching of contact;
-with the quenching of contact, the quenching of felt experience;
-with the quenching of felt experience, the quenching of ignorant wanting;
-with the quenching of ignorant wanting, the quenching of taking personally;
-with the quenching of taking personally, the quenching of becoming;
-with the quenching of becoming, the quenching of birth;
-with the quenching of birth, the quenching of ageing and dying, sorrow,
-lamentation, dissatisfaction, distress, and despair.
+But when ignorance completely fades and quenches, putting things together
+quenches.
+When putting things together quenches, knowing quenches.
+When knowing quenches, name-and-form quenches.
+When name-and-form quenches, the six fields of experience quench.
+When the six fields of experience quench, contact quenches.
+When contact quenches, feeling quenches.
+When feeling quenches, ignorant wanting quenches.
+When ignorant wanting quenches, taking personally quenches.
+When taking personally quenches, becoming quenches.
+When becoming quenches, birth quenches.
+When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (16)</summary>
+<summary>Words used in this translation (15)</summary>
 <dl>
 <dt><dfn>ageing and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -149,10 +148,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>fading</dfn></dt>
-<dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -163,8 +160,8 @@ The first discourse is finished.
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
-<dt><dfn>quenching</dfn></dt>
-<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
+<dt><dfn>quenches</dfn></dt>
+<dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>taking personally</dfn></dt>
@@ -177,7 +174,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-11-ahara-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `5c398557`
+- **Text last revised:** 2026-12-16 · body version `38f16b2a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -199,14 +196,13 @@ The first discourse is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
-*[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
-*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
+*[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."

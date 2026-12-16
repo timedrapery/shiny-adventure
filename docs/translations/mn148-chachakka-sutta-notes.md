@@ -28,9 +28,9 @@ source-audit calls, and edition notes that govern it.
 - `viññāṇa` remains `knowing`, including `eye-knowing`, `ear-knowing`, and
   `mind-knowing`.
 - `phassa` remains `contact`.
-- `vedanā` remains `felt experience` in the main contact chain, but the
-  explicit three-register lines use `pleasant feeling`, `painful feeling`, and
-  `mixed feeling`.
+- `vedanā` is `feeling` in the main contact chain and in the explicit
+  three-register lines: `pleasant feeling`, `unpleasant feeling`, and `mixed
+  feeling`.
 - `mixed` is deliberate. This edition uses `mixed feeling` for the third
   register in MN 148.
 - `taṇhā` remains `ignorant wanting`, including in the sixfold list and the
@@ -75,11 +75,11 @@ source-audit calls, and edition notes that govern it.
 
 - This edition does not treat MN 148 as a cold doctrinal taxonomy. It is a
   practical discourse about how the sixfold sense process becomes contact,
-  felt experience, ignorant wanting, identity-taking, and either continued
+  feeling, ignorant wanting, identity-taking, and either continued
   dissatisfaction or release.
 - The not-self section matters because it spreads the analysis across the
-  whole live chain: field, object-side field, knowing, contact, felt
-  experience, and ignorant wanting.
+  whole live chain: field, object-side field, knowing, contact, feeling, and
+  ignorant wanting.
 - The identity section matters because the discourse does not leave
   appropriation abstract. It shows identity arising as taking each part of the
   process as mine, I am this, this is my self.

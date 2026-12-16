@@ -7,7 +7,7 @@
 
 *SN 22.89, the Khemaka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,062 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,042 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -46,7 +46,7 @@ say this:
 'Friend Khemaka, the senior bhikkhus say this:
 
 "We hope it is bearable for you, friend. We hope you are getting by. We hope
-your painful felt experiences are receding, not increasing, and that their
+your unpleasant feelings are receding, not increasing, and that their
 receding is evident, not their increasing."'"
 
 "Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
@@ -56,11 +56,11 @@ He went to Venerable Khemaka and said this:
 "Friend Khemaka, the senior bhikkhus say this:
 
 'We hope it is bearable for you. We hope you are getting by. We hope your
-painful felt experiences are receding, not increasing, and that their receding
+unpleasant feelings are receding, not increasing, and that their receding
 is evident, not their increasing.'"
 
-"Friend, it is not bearable for me. I am not getting by. My painful felt
-experiences are increasing, not receding, and their increasing is evident, not
+"Friend, it is not bearable for me. I am not getting by. My unpleasant
+feelings are increasing, not receding, and their increasing is evident, not
 their receding."
 
 ### The Question About Self
@@ -69,7 +69,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 
 "Friends, the bhikkhu Khemaka says this:
 
-'It is not bearable for me. I am not getting by. My painful felt experiences
+'It is not bearable for me. I am not getting by. My unpleasant feelings
 are increasing, not receding, and their increasing is evident, not their
 receding.'"
 
@@ -81,7 +81,7 @@ say this:
 "Friend, the Buddha has taught these five clung-to heaps:
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap
@@ -98,7 +98,7 @@ Venerable Khemaka replied:
 "Friend, the Buddha has taught these five clung-to heaps:
 
 - the form clung-to heap
-- the felt-experience clung-to heap
+- the feeling clung-to heap
 - the recognition clung-to heap
 - the putting-together-activities clung-to heap
 - the knowing clung-to heap
@@ -111,7 +111,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 "Friends, the bhikkhu Khemaka says this:
 
 'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-felt-experience clung-to heap, the recognition clung-to heap, the
+feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -125,7 +125,7 @@ say this:
 'Friend Khemaka, the senior bhikkhus say this:
 
 "Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the felt-experience clung-to heap, the recognition clung-to heap, the
+heap, the feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 If Venerable Khemaka does not regard anything among these five clung-to heaps
@@ -139,7 +139,7 @@ He went to Venerable Khemaka and relayed the message.
 Venerable Khemaka replied:
 
 "Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the felt-experience clung-to heap, the recognition clung-to heap, the
+heap, the feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -153,7 +153,7 @@ Then Venerable Dāsaka went to the senior bhikkhus and said this:
 "Friends, the bhikkhu Khemaka says this:
 
 'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-felt-experience clung-to heap, the recognition clung-to heap, the
+feeling clung-to heap, the recognition clung-to heap, the
 putting-together-activities clung-to heap, and the knowing clung-to heap.
 
 I do not regard anything among these five clung-to heaps as self or as
@@ -173,7 +173,7 @@ say this:
 
 Do you say form is 'I am,' or apart from form is 'I am'?
 
-Do you say felt experience is 'I am,' or apart from felt experience is 'I am'?
+Do you say feeling is 'I am,' or apart from feeling is 'I am'?
 
 Do you say recognition is 'I am,' or apart from recognition is 'I am'?
 
@@ -194,7 +194,7 @@ He went to Venerable Khemaka and said:
 
 Do you say form is "I am," or apart from form is "I am"?
 
-Do you say felt experience is "I am," or apart from felt experience is
+Do you say feeling is "I am," or apart from feeling is
 "I am"?
 
 Do you say recognition is "I am," or apart from recognition is "I am"?
@@ -222,7 +222,7 @@ Sitting to one side, the senior bhikkhus said this to Venerable Khemaka:
 
 Do you say form is 'I am,' or apart from form is 'I am'?
 
-Do you say felt experience is 'I am,' or apart from felt experience is 'I am'?
+Do you say feeling is 'I am,' or apart from feeling is 'I am'?
 
 Do you say recognition is 'I am,' or apart from recognition is 'I am'?
 
@@ -235,8 +235,7 @@ When you say this, 'I am,' what do you say is 'I am'?"
 
 "Friends, I do not say form is 'I am,' nor do I say apart from form is 'I am.'
 
-I do not say felt experience is 'I am,' nor do I say apart from felt
-experience is 'I am.'
+I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
 
 I do not say recognition is 'I am,' nor do I say apart from recognition is
 'I am.'
@@ -268,8 +267,7 @@ flower.'"
 "In the same way, friends, I do not say form is 'I am,' nor do I say apart from
 form is 'I am.'
 
-I do not say felt experience is 'I am,' nor do I say apart from felt
-experience is 'I am.'
+I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
 
 I do not say recognition is 'I am,' nor do I say apart from recognition is
 'I am.'
@@ -294,8 +292,8 @@ clung-to heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-Such is felt experience. Such is the arising of felt experience. Such is the
-vanishing of felt experience.
+Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling.
 
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
@@ -338,8 +336,8 @@ clung-to heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-Such is felt experience. Such is the arising of felt experience. Such is the
-vanishing of felt experience.
+Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling.
 
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
@@ -387,8 +385,8 @@ through not taking anything personally.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>clung-to heaps</dfn></dt>
 <dd>The five categories experience gets sorted into and then grasped as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>form</dfn></dt>
@@ -413,7 +411,7 @@ through not taking anything personally.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-89-khemaka-sutta-notes.md)
-- **Text last revised:** 2026-08-24 · body version `5576eb92`
+- **Text last revised:** 2026-12-16 · body version `fdd8c3b4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.89) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -433,7 +431,7 @@ through not taking anything personally.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.

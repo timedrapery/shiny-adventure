@@ -8,7 +8,7 @@
 - `nāmarūpa`: default `name-and-form`; alternates `naming and materiality, mental and physical phenomena, mental and physical objects of consciousness, mind and body`; discouraged `body and mind`
 - `saḷāyatana`: default `six fields of experience`; alternates `six sense fields, sense field, six sense bases, six sense domains`; discouraged `sense organs`
 - `phassa`: default `contact`; alternates `touch`; discouraged `sensation, touching, encounter`
-- `vedanā`: default `felt experience`; alternates `feeling, feeling tone, sensation`; discouraged `emotion, mood, affect`
+- `vedanā`: default `feeling`; alternates `felt experience, feeling tone, sensation`; discouraged `emotion, mood, affect`
 - `taṇhā`: default `ignorant wanting`; alternates `craving, thirst, excitement about getting things, wanting something you can't have right now`; discouraged `desire, attachment`
 - `upādāna`: default `taking personally`; alternates `ignorantly holding, clinging, grasping, fuel, appropriation`; discouraged `attachment, desire`
 - `bhava`: default `becoming`; alternates `being, existence, state of existence, form of becoming, development, well-being, prosperity`; discouraged `life`
@@ -21,17 +21,17 @@
 
 ## Formula Overrides
 
-- `avijjāpaccayā saṅkhārā`: `with ignorance as condition, putting things together`
-- `saṅkhārapaccayā viññāṇaṃ`: `with putting things together as condition, knowing`
-- `viññāṇapaccayā nāmarūpaṃ`: `with knowing as condition, name-and-form`
-- `nāmarūpapaccayā saḷāyatanaṃ`: `with name-and-form as condition, the six fields of experience`
-- `saḷāyatanapaccayā phasso`: `with the six fields of experience as condition, contact`
-- `phassapaccayā vedanā`: `with contact as condition, felt experience`
-- `vedanāpaccayā taṇhā`: `with felt experience as condition, ignorant wanting`
-- `taṇhāpaccayā upādānaṃ`: `with ignorant wanting as condition, taking personally`
-- `upādānapaccayā bhavo`: `with taking personally as condition, becoming`
-- `bhavapaccayā jāti`: `with becoming as condition, birth`
-- `jātipaccayā jarāmaraṇaṃ`: `with birth as condition, ageing and dying`
+- `avijjāpaccayā saṅkhārā`: `ignorance is the condition for putting things together`
+- `saṅkhārapaccayā viññāṇaṃ`: `putting things together is the condition for knowing`
+- `viññāṇapaccayā nāmarūpaṃ`: `knowing is the condition for name-and-form`
+- `nāmarūpapaccayā saḷāyatanaṃ`: `name-and-form is the condition for the six fields of experience`
+- `saḷāyatanapaccayā phasso`: `the six fields of experience are the condition for contact`
+- `phassapaccayā vedanā`: `contact is the condition for feeling`
+- `vedanāpaccayā taṇhā`: `feeling is the condition for ignorant wanting`
+- `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for taking personally`
+- `upādānapaccayā bhavo`: `taking personally is the condition for becoming`
+- `bhavapaccayā jāti`: `becoming is the condition for birth`
+- `jātipaccayā jarāmaraṇaṃ`: `birth is the condition for ageing and dying`
 - `imasmiṃ sati idaṃ hoti`: `when this is, this comes to be`
 - `imassuppādā idaṃ uppajjati`: `from the arising of this, this arises`
 - `imasmiṃ asati idaṃ na hoti`: `when this is not, this does not come to be`

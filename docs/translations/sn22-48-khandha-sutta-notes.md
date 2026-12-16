@@ -23,10 +23,10 @@ source-audit calls, and edition notes that govern it.
 - `pañcupādānakkhandhā` remains `five clung-to heaps`, following the fixed
   whole-expression record rather than mechanically expanding `upādāna`.
 - The five plain constituent heaps are rendered as `form heap`,
-  `felt-experience heap`, `recognition heap`,
+  `feeling heap`, `recognition heap`,
   `putting-together-activities heap`, and `knowing heap`.
 - The five appropriated constituent heaps are rendered as `form clung-to heap`,
-  `felt-experience clung-to heap`, `recognition clung-to heap`,
+  `feeling clung-to heap`, `recognition clung-to heap`,
   `putting-together-activities clung-to heap`, and `knowing clung-to heap`.
 - `sāsavaṃ upādāniyaṃ` is rendered `with outflows and fit to be taken
   personally`. This is document-local wording that keeps both `āsava` and

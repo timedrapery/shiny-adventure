@@ -72,6 +72,22 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- The dependent-arising chain now reads as full sentences in DN 15, MN 18,
+  MN 38, MN 148, SN 12.2, SN 12.11, SN 12.20, SN 12.44, and SN 12.61:
+  `Ignorance is the condition for putting things together.` and `When
+  ignorance completely fades and quenches, putting things together
+  quenches.` The phrase records for each link carry the same wording, and the
+  glossary has a new entry for `quenches`. The SN 12.44 read-aloud review is
+  reopened because its body changed.
+- `vedanā` is now `feeling` everywhere, replacing `felt experience`, and
+  `dukkhā vedanā` is `unpleasant feeling`, replacing `painful feeling`. The
+  three kinds now read pleasant, unpleasant, and mixed. The glossary explains
+  them as "I like it", "I don't like it", and "I don't know if I like it or
+  not".
+- `samaṇa` is `renunciant` everywhere, `āyusaṅkhāra` is `force of vitality`
+  (paired with `force of life`), and MN 39 renders `abhijjhā` as `coveting`,
+  matching MN 10. The AN 3.65 read-aloud review is reopened.
+
 - CI and the reader deploy install the test browser alone when the Ubuntu
   archive is unreachable, instead of failing on the optional fonts that
   `--with-deps` also fetches.

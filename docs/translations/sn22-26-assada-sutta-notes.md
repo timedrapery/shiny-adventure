@@ -30,7 +30,7 @@ source-audit calls, and edition notes that govern it.
   recognition` stacks two abstract nouns, which the plain-English standard
   flags, and `in` reads as ordinary English for what a thing offers. It is
   also the long-standing English wording of this formula.
-- The five heaps keep their governed names: `form`, `felt experience`,
+- The five heaps keep their governed names: `form`, `feeling`,
   `recognition`, `putting-together activities` (the heap context rule for
   `saṅkhārā`), and `knowing`. `pañcupādānakkhandhā` is `five clung-to heaps`.
 - `sukhaṁ somanassaṁ` is `satisfaction and gladness`, keeping the governed

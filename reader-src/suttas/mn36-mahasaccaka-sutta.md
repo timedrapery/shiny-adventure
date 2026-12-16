@@ -140,15 +140,16 @@ The Buddha said this:
 "Take an unlearned ordinary person in whom pleasant feeling arises. When
 pleasant feeling touches them, they are infatuated with pleasure and give
 themselves over to that infatuation. That pleasant feeling ends. When it
-ends, painful feeling arises. When painful feeling touches them, they
+ends, unpleasant feeling arises. When unpleasant feeling touches them, they
 grieve, they wear themselves out, they wail, they beat their chest and cry,
 and they lose their bearings.
 
 "Aggivessana, for them, pleasant feeling that has arisen takes over the heart
-because the body is undeveloped, and painful feeling that has arisen takes over
+because the body is undeveloped, and unpleasant feeling that has arisen takes
+over
 the heart because the mind is undeveloped. Whenever anyone has it both ways
 like this, with pleasant feeling taking over the heart because the body is
-undeveloped and painful feeling taking over the heart because the mind is
+undeveloped and unpleasant feeling taking over the heart because the mind is
 undeveloped, that is how someone is undeveloped in body and undeveloped in
 mind.
 
@@ -157,15 +158,17 @@ mind.
 "Take a learned noble disciple in whom pleasant feeling arises. When
 pleasant feeling touches them, they are not infatuated with pleasure and do
 not give themselves over to that infatuation. That pleasant feeling ends.
-When it ends, painful feeling arises. When painful feeling touches them,
+When it ends, unpleasant feeling arises. When unpleasant feeling touches them,
 they do not grieve, they do not wear themselves out, they do not wail, they
 do not beat their chest and cry, and they do not lose their bearings.
 
 "Aggivessana, for them, pleasant feeling that has arisen does not take over the
-heart because the body is developed, and painful feeling that has arisen does
+heart because the body is developed, and unpleasant feeling that has arisen
+does
 not take over the heart because the mind is developed. Whenever anyone has it
 both ways like this, with pleasant feeling not taking over the heart because
-the body is developed and painful feeling not taking over the heart because the
+the body is developed and unpleasant feeling not taking over the heart because
+the
 mind is developed, that is how someone is developed in body and developed in
 mind."
 
@@ -179,12 +182,12 @@ I will answer you.
 
 "Ever since I shaved off my hair and beard, put on ochre robes, and went
 forth from home into homelessness, it has been impossible for pleasant
-feeling that arose to take over my heart, or for painful feeling that arose
+feeling that arose to take over my heart, or for unpleasant feeling that arose
 to take over my heart."
 
 "Surely, then, Master Gotama never has pleasant feeling of the kind that
 could take over the heart once it arose. Surely Master Gotama never has
-painful feeling of the kind that could take over the heart once it arose."
+unpleasant feeling of the kind that could take over the heart once it arose."
 
 "How could I not have, Aggivessana?
 
@@ -442,7 +445,7 @@ my armpits.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 ### Holding a Mental Theme Without Breathing
@@ -458,7 +461,7 @@ tremendous noise of winds coming out through my ears.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "Then I thought: 'What if I were to hold a mental theme without breathing at
@@ -472,7 +475,7 @@ pounded against my head.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "Then I thought: 'What if I were to hold a mental theme without breathing at
@@ -486,7 +489,7 @@ in my head.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "Then I thought: 'What if I were to hold a mental theme without breathing at
@@ -500,7 +503,7 @@ ears, tremendous winds carved through my belly.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "Then I thought: 'What if I were to hold a mental theme without breathing at
@@ -514,7 +517,7 @@ through my mouth, nose, and ears, there was a tremendous burning in my body.
 
 "My energy was roused and did not flag, and remembering was established and
 did not slip. But my body was strained and not at rest, because I was worn
-down by that painful exertion. Even painful feeling like that, once it
+down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "And some deities who saw me said: 'The renunciant Gotama is dead.' Other
@@ -777,7 +780,7 @@ his seat, and left.
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (48)</summary>
+<summary>Words used in this translation (49)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -815,6 +818,8 @@ The sixth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>going forth</dfn></dt>
@@ -883,7 +888,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `3bc02b1b`
+- **Text last revised:** 2026-12-16 · body version `c99cc11c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -917,6 +922,7 @@ The sixth discourse is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.

@@ -123,7 +123,7 @@ Preferred patterns:
 
 Examples:
 
-- `with contact as condition, felt experience`
+- `with contact as condition, feeling`
 - `what one recognizes, one thinks about`
 - `Use 'discernment' here. Do not switch to 'wisdom' just to sound elevated.`
 

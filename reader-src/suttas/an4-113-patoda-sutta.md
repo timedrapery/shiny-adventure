@@ -7,7 +7,7 @@
 
 *AN 4.113, the Patoda Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 799 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 798 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -102,7 +102,7 @@ Bhikkhus, another fine thoroughbred individual does not hear that in
 such-and-such village or town a woman or man has come to suffering or has
 died, nor do they see it themselves — a woman or man who has come to suffering
 or has died — nor does it happen to their own relative or blood relation, but
-they themselves are afflicted by bodily felt experiences that are painful,
+they themselves are afflicted by bodily feelings that are painful,
 sharp, severe, acute, unpleasant, disagreeable, and life-threatening. They are
 stirred by this and come to urgency. Gripped by urgency, they strive
 thoroughly. Applying themselves, they witness the ultimate truth with the body
@@ -134,7 +134,7 @@ The third discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-113-patoda-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `5b174ac0`
+- **Text last revised:** 2026-12-16 · body version `e555abcf`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.113) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

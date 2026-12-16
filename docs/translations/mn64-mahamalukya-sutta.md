@@ -279,7 +279,7 @@ sensuality, secluded from unwholesome dhammas, a bhikkhu enters and remains in
 the first mental theme, with thinking and pondering, with rejoicing and
 satisfaction born of seclusion.
 
-Whatever is there connected with form, felt experience, recognition, putting
+Whatever is there connected with form, feeling, recognition, putting
 things together, and knowing: that bhikkhu observes those dhammas as
 impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
 as affliction, as alien, as disintegrating, as empty, as not-self.
@@ -312,7 +312,7 @@ Again, a bhikkhu enters and remains in the third mental theme.
 
 Again, a bhikkhu enters and remains in the fourth mental theme.
 
-In each case, whatever is there connected with form, felt experience,
+In each case, whatever is there connected with form, feeling,
 recognition, putting things together, and knowing, they observe those dhammas
 as impermanent, as dissatisfaction, as disease, as a boil, as a dart, as
 misery, as affliction, as alien, as disintegrating, as empty, as not-self.
@@ -340,7 +340,7 @@ ending of recognitions of resistance, and not attending to recognitions of
 diversity, a bhikkhu enters and remains in the sphere of boundless space,
 aware that 'space is boundless.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas as impermanent, as
 dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
 alien, as disintegrating, as empty, as not-self.
@@ -361,7 +361,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of boundless knowing, aware that
 'knowing is boundless.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas in the same way, turn the
 heart back from those dhammas, and bring it to the element of the
 deathless.
@@ -379,7 +379,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
 nothing.'
 
-Whatever is there connected with felt experience, recognition, putting things
+Whatever is there connected with feeling, recognition, putting things
 together, and knowing, they observe those dhammas in the same way, turn the
 heart back from those dhammas, and bring it to the element of the
 deathless.

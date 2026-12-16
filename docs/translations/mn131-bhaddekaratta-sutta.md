@@ -10,7 +10,7 @@
   data.
 - House choices that most affect this sutta: `bhaddekaratta` is rendered `one
   fine night`; `nandī` is rendered `relishing`; `rūpa` is `form`; `vedanā` is
-  `felt experience`; `saññā` is `recognition`; `saṅkhārā` is `putting things
+  `feeling`; `saññā` is `recognition`; `saṅkhārā` is `putting things
   together`; `viññāṇa` is `knowing`; and `attā` is `self`.
 - This edition treats MN 131 as the repository's control surface for the
   relationship between time and self-identification: the past and future
@@ -69,7 +69,7 @@ someone who has lived one fine night."
 
 You think, 'This was what my form was like in the past,' and you relish that.
 
-You think, 'This was what my felt experience was like in the past,' and you
+You think, 'This was what my feeling was like in the past,' and you
 relish that.
 
 You think, 'This was what my recognition was like in the past,' and you
@@ -90,7 +90,7 @@ This is how you chase after the past.
 You think, 'This was what my form was like in the past,' without relishing
 that.
 
-You think, 'This was what my felt experience was like in the past,' without
+You think, 'This was what my feeling was like in the past,' without
 relishing that.
 
 You think, 'This was what my recognition was like in the past,' without
@@ -111,7 +111,7 @@ This is how you do not chase after the past.
 You think, 'My form may be like this in the future,' and you relish
 that.
 
-You think, 'My felt experience may be like this in the future,' and
+You think, 'My feeling may be like this in the future,' and
 you relish that.
 
 You think, 'My recognition may be like this in the future,' and you
@@ -132,7 +132,7 @@ This is how you long for the future.
 You think, 'My form may be like this in the future,' without
 relishing that.
 
-You think, 'My felt experience may be like this in the future,'
+You think, 'My feeling may be like this in the future,'
 without relishing that.
 
 You think, 'My recognition may be like this in the future,' without
@@ -157,8 +157,8 @@ unskilled and untrained in the true person's Dhamma.
 They regard form as self, or self as having form, or form as in self, or self
 as in form.
 
-They regard felt experience as self, or self as having felt experience, or
-felt experience as in self, or self as in felt experience.
+They regard feeling as self, or self as having feeling, or
+feeling as in self, or self as in feeling.
 
 They regard recognition as self, or self as having recognition, or recognition
 as in self, or self as in recognition.
@@ -183,8 +183,8 @@ the true person's Dhamma.
 They do not regard form as self, or self as having form, or form as in self,
 or self as in form.
 
-They do not regard felt experience as self, or self as having felt experience,
-or felt experience as in self, or self as in felt experience.
+They do not regard feeling as self, or self as having feeling,
+or feeling as in self, or self as in feeling.
 
 They do not regard recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.

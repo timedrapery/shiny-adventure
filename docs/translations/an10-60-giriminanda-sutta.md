@@ -61,7 +61,7 @@ And what is the recognition of impermanence, Ānanda?
 Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
 empty dwelling, and reflects like this:
 
-'Form is impermanent, felt experience is impermanent, recognition is
+'Form is impermanent, feeling is impermanent, recognition is
 impermanent, what is put together is impermanent, knowing is impermanent.'
 
 They remain observing impermanence in the five clung-to heaps.

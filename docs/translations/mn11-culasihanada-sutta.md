@@ -238,10 +238,10 @@ born from ignorant wanting, and ignorant wanting produces them.
 And this ignorant wanting, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
-Felt experience is its source, felt experience is its origin; it is born from
-felt experience, and felt experience produces it.
+Feeling is its source, feeling is its origin; it is born from
+feeling, and feeling produces it.
 
-And this felt experience, bhikkhus — what is its source? What is its origin?
+And this feeling, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
 Contact is its source, contact is its origin; it is born from contact, and

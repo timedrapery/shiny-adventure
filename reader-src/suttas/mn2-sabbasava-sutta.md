@@ -7,7 +7,7 @@
 
 *MN 2, the Sabbāsava Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,188 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,184 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -270,15 +270,15 @@ not for adornment, and not for beautification, but only for the maintenance and
 continuance of this body, for ending harm, and for supporting the spiritual
 life, thinking:
 
-"In this way I will put down old felt experience and not give rise to new felt
-experience. I will have maintenance, blamelessness, and easeful living."
+"In this way I will put down old feeling and not give rise to new feeling. I
+will have maintenance, blamelessness, and easeful living."
 
 Reflecting wisely, he uses lodging only for warding off cold, warding off heat,
 warding off the contact of flies, mosquitoes, wind, sun, and reptiles, and only
 for dispelling weather dangers and enjoying retreat.
 
 Reflecting wisely, he uses medicines and supplies for the sick only for
-countering arisen painful illness-related felt experiences, and for the highest
+countering arisen painful illness-related feelings, and for the highest
 freedom from affliction.
 
 If he did not use these things, outflows, distress, and fever might arise. When
@@ -293,7 +293,7 @@ And what are the outflows to be abandoned by enduring, bhikkhus?
 Bhikkhus, reflecting wisely, a bhikkhu endures cold and heat, hunger and
 thirst, and the contact of flies, mosquitoes, wind, sun, and reptiles. He
 endures rude and unwelcome speech. He is the kind of person who endures arisen
-bodily felt experiences that are painful, sharp, severe, bitter, unpleasant,
+bodily feelings that are painful, sharp, severe, bitter, unpleasant,
 disagreeable, and life-threatening.
 
 If he did not endure them, outflows, distress, and fever might arise. When he
@@ -417,8 +417,8 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -463,7 +463,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn2-sabbasava-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `c0c99d57`
+- **Text last revised:** 2026-12-16 · body version `a991bcae`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -493,7 +493,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.

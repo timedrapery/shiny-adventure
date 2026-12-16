@@ -17,7 +17,7 @@ source-audit calls, and edition notes that govern it.
 - Working method: the discourse was governed as the repository's control
   surface for the two searches (ignoble and noble), the autobiographical
   awakening account, and the full meditative arc from the first mental theme
-  through the cessation of recognition and felt experience — the "blinding
+  through the cessation of recognition and feeling — the "blinding
   Māra" sequence.
 
 ## Governing Decisions
@@ -62,10 +62,10 @@ source-audit calls, and edition notes that govern it.
   `Saññā` → `recognition` is consistent with the heap rendering
   (`sannakkhandha` = recognition heap) and the perception-of-impermanence
   family (`aniccasaññā` etc.).
-- `saññāvedayitanirodha` is rendered `cessation of recognition and felt
-  experience` (no standalone lexicon entry). The compound: `saññā` (recognition)
+- `saññāvedayitanirodha` is rendered `cessation of recognition and feeling`
+  (no standalone lexicon entry). The compound: `saññā` (recognition)
   + `vedayita` (felt, from `vedanā`) + `nirodha` (cessation). This is the
-  deepest meditative attainment, where both recognition and felt experience
+  deepest meditative attainment, where both recognition and feeling
   cease. `Āsavā parikkhīṇā honti` = "their outflows are exhausted" — since
   `āsava` → `outflow`, this renders as "their outflows are exhausted."
 - The `ālaya` motif (mn26:19.3-4) — `ālayarāmā ālayaratā ālayasammuditā` — is

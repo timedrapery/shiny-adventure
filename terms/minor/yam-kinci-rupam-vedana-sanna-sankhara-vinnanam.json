@@ -3,8 +3,8 @@
   "normalized_term": "yam-kinci-rupam-vedana-sanna-sankhara-vinnanam",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "literal_meaning": "whatever form ... felt experience ... recognition ... putting-together activities ... knowing",
-  "preferred_translation": "whatever form ... felt experience ... recognition ... putting-together activities ... knowing",
+  "literal_meaning": "whatever form ... feeling ... recognition ... putting-together activities ... knowing",
+  "preferred_translation": "whatever form ... feeling ... recognition ... putting-together activities ... knowing",
   "alternative_translations": [
     "whatever form ... feeling ... perception ... formations ... consciousness"
   ],
@@ -16,7 +16,7 @@
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the canonical five-heap pattern",
-      "rendering": "whatever form ... felt experience ... recognition ... putting-together activities ... knowing",
+      "rendering": "whatever form ... feeling ... recognition ... putting-together activities ... knowing",
       "notes": "Use this by default."
     },
     {

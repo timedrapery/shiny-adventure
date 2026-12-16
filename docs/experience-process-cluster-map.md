@@ -17,7 +17,7 @@ unless a governed record explicitly allows those English words in a specific way
 | Pali | Default | Functional role | Do not collapse into |
 | --- | --- | --- | --- |
 | `phassa` | `contact` | the contact event in the sense process | mere physical touch, vague encounter, sensation |
-| `vedanā` | `felt experience` | immediate felt tone, pleasant/painful/mixed | emotion, mood, affect |
+| `vedanā` | `feeling` | immediate felt tone, pleasant/unpleasant/mixed | emotion, mood, affect |
 | `saññā` | `recognition` | marking and identifying | thought, concept, memory |
 | `cetanā` | `intention` | directing / intending factor shaping action | desire, willpower, free will |
 | `viññāṇa` | `knowing` | conditioned knowing tied to sense process | self, soul, pure awareness, generic sentience |
@@ -25,7 +25,7 @@ unless a governed record explicitly allows those English words in a specific way
 ## Working Relation
 
 - `phassa` is the contact event.
-- `vedanā` is the felt experience conditioned by that contact.
+- `vedanā` is the feeling conditioned by that contact.
 - `saññā` is the recognizing or marking function.
 - `cetanā` is the intending or directing factor.
 - `viññāṇa` is conditioned knowing.
@@ -43,7 +43,7 @@ These can be closely related in one passage without becoming interchangeable.
 ## Formula Guardrails
 
 - `phassapaccayā vedanā`
-  Use `with contact as condition, felt experience`.
+  Use `with contact as condition, feeling`.
   Keep the pivot stable and do not collapse the two terms.
 
 ## Cluster Relations

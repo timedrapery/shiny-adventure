@@ -39,7 +39,7 @@ source-audit calls, and edition notes that govern it.
 - `rāga` is rendered `passion` (house default).
 - `dosa` is rendered `aversion` (house default).
 - `moha` is rendered `delusion` (house default).
-- `vedanā` is rendered `felt experience` (house default).
+- `vedanā` is rendered `feeling` (house default).
 - `nibbindati` is rendered `grows disenchanted` (house default).
 - `virāga` is rendered `fading` (house default).
 - `vimutti` is rendered `release` (house default).
@@ -61,7 +61,7 @@ records:
 - `rāga` → `passion` (major)
 - `dosa` → `aversion` (major)
 - `moha` → `delusion` (major)
-- `vedanā` → `felt experience` (major)
+- `vedanā` → `feeling` (major)
 - The noun `nibbidā` uses `disenchantment`; its verb `nibbindati` uses
   `grows disenchanted` (major).
 - `virāga` → `fading` (major)
@@ -103,7 +103,7 @@ records:
   `Disenchantment and Release`.
 - The burning formula for each of the six sense fields repeats the full
   structure: sense base is burning → its object is burning → its knowing is
-  burning → its contact is burning → whatever felt experience arises from
+  burning → its contact is burning → whatever feeling arises from
   that contact is burning. The repetition is preserved in full for the first
   section, consistent with the repository's policy of preserving the Pali
   repetition structure for study readability.

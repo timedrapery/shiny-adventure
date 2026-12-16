@@ -7,7 +7,7 @@
 
 *MN 38, the Mahātaṇhāsaṅkhaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,430 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,405 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -252,10 +252,10 @@ born from ignorant wanting, and ignorant wanting produces them.
 And this ignorant wanting, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
-Felt experience is its source, felt experience is its origin; it is born from
-felt experience, and felt experience produces it.
+Feeling is its source, feeling is its origin; it is born from
+feeling, and feeling produces it.
 
-And this felt experience, bhikkhus — what is its source? What is its origin?
+And this feeling, bhikkhus — what is its source? What is its origin?
 What is it born from? What produces it?
 
 Contact is its source, contact is its origin; it is born from contact, and
@@ -299,8 +299,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -332,16 +332,16 @@ indeed the condition for taking personally, or not?"
 "Ignorant wanting is the condition for taking personally, Bhante. That is how
 it stands here."
 
-"'Felt experience is the condition for ignorant wanting.' Is felt experience
+"'Feeling is the condition for ignorant wanting.' Is feeling
 indeed the condition for ignorant wanting, or not?"
 
-"Felt experience is the condition for ignorant wanting, Bhante. That is how it
+"Feeling is the condition for ignorant wanting, Bhante. That is how it
 stands here."
 
-"'Contact is the condition for felt experience.' Is contact indeed the condition
-for felt experience, or not?"
+"'Contact is the condition for feeling.' Is contact indeed the condition
+for feeling, or not?"
 
-"Contact is the condition for felt experience, Bhante. That is how it stands
+"Contact is the condition for feeling, Bhante. That is how it stands
 here."
 
 "'The six sense fields are the condition for contact.' Are the six sense fields
@@ -382,8 +382,8 @@ Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
 Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
-Contact is the condition for felt experience.
-Felt experience is the condition for ignorant wanting.
+Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for taking personally.
 Taking personally is the condition for becoming.
 Becoming is the condition for birth.
@@ -398,8 +398,8 @@ With the remainderless fading and cessation of ignorance, putting things
 together ceases. With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
-fields, contact ceases. With the cessation of contact, felt experience ceases.
-With the cessation of felt experience, ignorant wanting ceases. With the
+fields, contact ceases. With the cessation of contact, feeling ceases.
+With the cessation of feeling, ignorant wanting ceases. With the
 cessation of ignorant wanting, taking personally ceases. With the cessation of
 taking personally, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
@@ -430,16 +430,16 @@ wanting ceases, does taking personally cease, or not?"
 "When ignorant wanting ceases, taking personally ceases, Bhante. That is how
 it stands here."
 
-"'When felt experience ceases, ignorant wanting ceases.' When felt experience
+"'When feeling ceases, ignorant wanting ceases.' When feeling
 ceases, does ignorant wanting cease, or not?"
 
-"When felt experience ceases, ignorant wanting ceases, Bhante. That is how it
+"When feeling ceases, ignorant wanting ceases, Bhante. That is how it
 stands here."
 
-"'When contact ceases, felt experience ceases.' When contact ceases, does felt
-experience cease, or not?"
+"'When contact ceases, feeling ceases.' When contact ceases, does feeling
+cease, or not?"
 
-"When contact ceases, felt experience ceases, Bhante. That is how it stands
+"When contact ceases, feeling ceases, Bhante. That is how it stands
 here."
 
 "'When the six sense fields cease, contact ceases.' When the six sense fields
@@ -480,8 +480,8 @@ With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases.
 With the cessation of name-and-form, the six sense fields cease.
 With the cessation of the six sense fields, contact ceases.
-With the cessation of contact, felt experience ceases.
-With the cessation of felt experience, ignorant wanting ceases.
+With the cessation of contact, feeling ceases.
+With the cessation of feeling, ignorant wanting ceases.
 With the cessation of ignorant wanting, taking personally ceases.
 With the cessation of taking personally, becoming ceases.
 With the cessation of becoming, birth ceases.
@@ -576,13 +576,13 @@ unestablished, with a diminished heart. He does not truly understand
 that release of mind and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever felt experience he
-experiences — pleasant, painful, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of felt
-experience — that is taking personally. With taking personally as condition,
-becoming; with becoming as condition, birth; with birth as condition, ageing
-and death, sorrow, lamentation, pain, distress, and despair arise. This is how
-this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he
+experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
+keeps clinging to it. From this, relishing arises. The relishing of feeling —
+that is taking personally. Taking personally is the condition for
+becoming. Becoming is the condition for birth. Birth is the condition for
+ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+This is how this entire mass of dissatisfaction originates.
 
 When he hears a sound with his ears... when he smells a smell with his nose...
 when he tastes a taste with his tongue... when he feels a touch with his
@@ -592,13 +592,13 @@ of the body unestablished, with a diminished heart. He does not truly
 understand that release of mind and release through discernment where those
 arisen bad, unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever felt experience he
-experiences — pleasant, painful, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of felt
-experience — that is taking personally. With taking personally as condition,
-becoming; with becoming as condition, birth; with birth as condition, ageing
-and death, sorrow, lamentation, pain, distress, and despair arise. This is how
-this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he
+experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
+keeps clinging to it. From this, relishing arises. The relishing of feeling —
+that is taking personally. Taking personally is the condition for
+becoming. Becoming is the condition for birth. Birth is the condition for
+ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+This is how this entire mass of dissatisfaction originates.
 
 ### The Arising of the Tathāgata
 
@@ -745,10 +745,10 @@ of the body established, with a boundless heart. They truly understand
 that release of mind and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
-Once they have given up favoring and opposing in this way, whatever felt
-experience they experience — pleasant, painful, or mixed — they do not approve
+Once they have given up favoring and opposing in this way, whatever feeling
+they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of felt experience ceases. With the cessation of relishing, taking
+relishing of feeling ceases. With the cessation of relishing, taking
 personally ceases; with the cessation of taking personally, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
@@ -762,10 +762,10 @@ live with remembering of the body established, with a boundless heart.
 They truly understand that release of mind and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
-Once they have given up favoring and opposing in this way, whatever felt
-experience they experience — pleasant, painful, or mixed — they do not approve
+Once they have given up favoring and opposing in this way, whatever feeling
+they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of felt experience ceases. With the cessation of relishing, taking
+relishing of feeling ceases. With the cessation of relishing, taking
 personally ceases; with the cessation of taking personally, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
@@ -823,8 +823,8 @@ The eighth discourse is finished.
 <dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -889,7 +889,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `4815d418`
+- **Text last revised:** 2026-12-16 · body version `debcd5b7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -925,7 +925,7 @@ The eighth discourse is finished.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.

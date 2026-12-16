@@ -3,18 +3,18 @@
   "normalized_term": "vedananupassana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "contemplation of felt experience",
-  "preferred_translation": "contemplation of felt experience",
+  "literal_meaning": "contemplation of feeling",
+  "preferred_translation": "contemplation of feeling",
   "alternative_translations": [
-    "felt-experience contemplation",
-    "contemplation of feeling"
+    "feeling contemplation",
+    "contemplation of felt experience"
   ],
   "discouraged_translations": [
     "emotion work"
   ],
   "untranslated_preferred": false,
-  "definition": "Contemplation of felt experience in the satipaṭṭhāna framework.",
-  "notes": "Use this record for the felt-experience branch of satipaṭṭhāna. Keep it aligned with the stable vedanā headword policy and avoid slipping back into generic feeling-language when the immediate affective tone is what matters.",
+  "definition": "Contemplation of feeling in the satipaṭṭhāna framework.",
+  "notes": "Use this record for the feeling branch of satipaṭṭhāna. Keep it aligned with the stable vedanā headword policy: feeling here is the immediate pleasant, unpleasant, or mixed tone, not emotion or mood.",
   "related_terms": [
     "vedana",
     "satipatthana",
@@ -23,7 +23,7 @@
   "example_phrases": [
     {
       "pali": "vedanāsu vedanānupassī viharati",
-      "translation": "one remains observing felt experience in relation to felt experience",
+      "translation": "one remains observing feeling in relation to feeling",
       "notes": "Standard satipaṭṭhāna formula aligned with the repo's vedanā policy.",
       "source": "DN 22"
     }
@@ -38,7 +38,7 @@
   ],
   "status": "reviewed",
   "translation_policy": {
-    "default_scope": "Use for the felt-experience branch of satipaṭṭhāna in governed practice contexts.",
+    "default_scope": "Use for the feeling branch of satipaṭṭhāna in governed practice contexts.",
     "when_not_to_apply": "Do not let emotion-language or generic neutrality language take over when the entry is being used to govern direct vedanā practice."
   }
 }

@@ -7,7 +7,7 @@
 
 *SN 35.28, the Āditta Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 689 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 677 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -39,48 +39,48 @@ There the Buddha addressed the bhikkhus:
 "Bhikkhus, all is burning. And what is the all that is burning, bhikkhus?
 
 The eye is burning. Sights are burning. Eye-knowing is burning. Eye-contact
-is burning. And whatever felt experience arises conditioned by eye-contact —
-whether pleasant, painful, or mixed — that too is burning.
+is burning. And whatever feeling arises conditioned by eye-contact —
+whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The ear is burning. Sounds are burning. Ear-knowing is burning. Ear-contact
-is burning. And whatever felt experience arises conditioned by ear-contact —
-whether pleasant, painful, or mixed — that too is burning.
+is burning. And whatever feeling arises conditioned by ear-contact —
+whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The nose is burning. Smells are burning. Nose-knowing is burning. Nose-contact
-is burning. And whatever felt experience arises conditioned by nose-contact —
-whether pleasant, painful, or mixed — that too is burning.
+is burning. And whatever feeling arises conditioned by nose-contact —
+whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The tongue is burning. Tastes are burning. Tongue-knowing is burning.
-Tongue-contact is burning. And whatever felt experience arises conditioned by
-tongue-contact — whether pleasant, painful, or mixed — that too is burning.
+Tongue-contact is burning. And whatever feeling arises conditioned by
+tongue-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The body is burning. Touches are burning. Body-knowing is burning.
-Body-contact is burning. And whatever felt experience arises conditioned by
-body-contact — whether pleasant, painful, or mixed — that too is burning.
+Body-contact is burning. And whatever feeling arises conditioned by
+body-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The thinking mind is burning. Ideas are burning. Mind-knowing is burning.
-Mind-contact is burning. And whatever felt experience arises conditioned by
-mind-contact — whether pleasant, painful, or mixed — that too is burning.
+Mind-contact is burning. And whatever feeling arises conditioned by
+mind-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
 the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
@@ -90,29 +90,31 @@ pain, distress, and despair — so I say.
 
 Bhikkhus, seeing this, a learned noble disciple grows disenchanted with the
 eye, grows disenchanted with sights, grows disenchanted with eye-knowing, grows
-disenchanted with eye-contact. And with whatever felt experience arises
-conditioned by eye-contact — whether pleasant, painful, or mixed — with that
+disenchanted with eye-contact. And with whatever feeling arises
+conditioned by eye-contact — whether pleasant, unpleasant, or mixed — with
+that
 too they grow disenchanted.
 
 They grow disenchanted with the ear, with sounds, with ear-knowing, with
-ear-contact, and with whatever felt experience arises conditioned by
-ear-contact — whether pleasant, painful, or mixed.
+ear-contact, and with whatever feeling arises conditioned by
+ear-contact — whether pleasant, unpleasant, or mixed.
 
 They grow disenchanted with the nose, with smells, with nose-knowing, with
-nose-contact, and with whatever felt experience arises conditioned by
-nose-contact — whether pleasant, painful, or mixed.
+nose-contact, and with whatever feeling arises conditioned by
+nose-contact — whether pleasant, unpleasant, or mixed.
 
 They grow disenchanted with the tongue, with tastes, with tongue-knowing,
-with tongue-contact, and with whatever felt experience arises conditioned by
-tongue-contact — whether pleasant, painful, or mixed.
+with tongue-contact, and with whatever feeling arises conditioned by
+tongue-contact — whether pleasant, unpleasant, or mixed.
 
 They grow disenchanted with the body, with touches, with body-knowing, with
-body-contact, and with whatever felt experience arises conditioned by
-body-contact — whether pleasant, painful, or mixed.
+body-contact, and with whatever feeling arises conditioned by
+body-contact — whether pleasant, unpleasant, or mixed.
 
 They grow disenchanted with the thinking mind, with ideas, with mind-knowing,
-with mind-contact. And with whatever felt experience arises conditioned by
-mind-contact — whether pleasant, painful, or mixed — with that too they grow
+with mind-contact. And with whatever feeling arises conditioned by
+mind-contact — whether pleasant, unpleasant, or mixed — with that too they
+grow
 disenchanted.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
@@ -147,8 +149,8 @@ The sixth discourse is finished.
 <dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
-<dt><dfn>felt experience</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;, often translated &quot;feeling&quot;. It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -167,7 +169,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-28-aditta-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `ff791a92`
+- **Text last revised:** 2026-12-16 · body version `865592f0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.28) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -191,7 +193,7 @@ The sixth discourse is finished.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[felt experience]: This project's rendering of "vedanā", often translated "feeling". It is the immediate pleasant, painful, or mixed tone of an experience, before any story we build on top of it.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

@@ -8,7 +8,7 @@
 | nāmarūpa | name-and-form | naming and materiality, mental and physical phenomena, mental and physical objects of consciousness, mind and body | body and mind |
 | saḷāyatana | six fields of experience | six sense fields, sense field, six sense bases, six sense domains | sense organs |
 | phassa | contact | touch | sensation, touching, encounter |
-| vedanā | felt experience | feeling, feeling tone, sensation | emotion, mood, affect |
+| vedanā | feeling | felt experience, feeling tone, sensation | emotion, mood, affect |
 | taṇhā | ignorant wanting | craving, thirst, excitement about getting things, wanting something you can't have right now | desire, attachment |
 | upādāna | taking personally | ignorantly holding, clinging, grasping, fuel, appropriation | attachment, desire |
 | bhava | becoming | being, existence, state of existence, form of becoming, development, well-being, prosperity | life |

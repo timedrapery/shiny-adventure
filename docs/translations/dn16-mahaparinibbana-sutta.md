@@ -1020,7 +1020,7 @@ And how, bhikkhus, does a bhikkhu remember? Here a bhikkhu remains observing
 the body in relation to the body, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -1209,7 +1209,7 @@ straps. In the same way, Ānanda, I think the Tathāgata's body keeps going only
 by being strapped together.
 
 Ānanda, there are times when the Tathāgata gives no attention to any signs,
-and certain felt experiences are quenched. Then he enters and lives in the
+and certain feelings are quenched. Then he enters and lives in the
 signless unification of mind. At those times the Tathāgata's body is more
 comfortable.
 
@@ -1227,7 +1227,7 @@ Here, Ānanda, a bhikkhu remains observing the body in relation to the body,
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-They remain observing felt experience in relation to felt experience, ardent,
+They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
@@ -1681,8 +1681,8 @@ the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and felt
-experience. This is the eighth release.
+recognition, they enter and remain in the cessation of recognition and
+feeling. This is the eighth release.
 
 These, Ānanda, are the eight releases.
 
@@ -3402,15 +3402,15 @@ boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
 from the sphere of nothingness, he entered the sphere of neither-recognition-
 nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
-recognition, he entered the cessation of recognition and felt experience.
+recognition, he entered the cessation of recognition and feeling.
 
 Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
 Buddha has reached final nibbāna."
 
 "No, friend Ānanda, the Buddha has not reached final nibbāna. He has entered
-the cessation of recognition and felt experience."
+the cessation of recognition and feeling."
 
-Then, emerging from the cessation of recognition and felt experience, the
+Then, emerging from the cessation of recognition and feeling, the
 Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
 from the sphere of neither-recognition-nor-non-recognition, he entered the
 sphere of nothingness. Emerging from the sphere of nothingness, he entered the

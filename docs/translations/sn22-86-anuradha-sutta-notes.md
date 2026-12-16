@@ -41,8 +41,8 @@ source-audit calls, and edition notes that govern it.
 - The stock accuracy question is recast as three speakable questions: repeat
   what the Buddha said, do not falsely misrepresent him, and explain in line
   with the Dhamma without giving sound grounds for criticism.
-- The heap sequence reuses SN 22.59's governed wording: `form`, `felt
-  experience`, `recognition`, `putting-together activities`, and `knowing`;
+- The heap sequence reuses SN 22.59's governed wording: `form`, `feeling`,
+  `recognition`, `putting-together activities`, and `knowing`;
   `impermanent`; `dissatisfaction`; `subject to change`; and `This is mine, I
   am this, this is my self`.
 - The de-appropriation and release sequence likewise reuses SN 22.59. The
@@ -100,8 +100,8 @@ source-audit calls, and edition notes that govern it.
 - Nor does it teach that the Tathāgata is a separate essence outside the five
   heaps. That is Anurādha's attempted answer, and the Buddha tells him it is
   not a sound declaration.
-- The questioning moves from appropriation to description. Once form, felt
-  experience, recognition, putting-together activities, and knowing are not
+- The questioning moves from appropriation to description. Once form, feeling,
+  recognition, putting-together activities, and knowing are not
   fit to be treated as self, none of them supplies a fixed basis for pinning
   down the Tathāgata.
 - The closing turn to dissatisfaction and its ending keeps the exchange

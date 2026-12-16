@@ -25,7 +25,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   so the heading stays analytic rather than sermonic or polemical.
 - `khandha` family language remains `heap` throughout.
 - `rūpa` remains `form`.
-- `vedanā` remains `felt experience`.
+- `vedanā` remains `feeling`.
 - `saññā` remains `recognition`.
 - `saṅkhārā` remains `putting-together activities` in the heap-family context.
 - `viññāṇa` remains `knowing`.
@@ -105,8 +105,9 @@ translation choices, source-audit calls, and edition notes that govern it.
   remain unchanged.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-11); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-11 read was for an
+  earlier body; the 2026-12-16 `feeling` ruling reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

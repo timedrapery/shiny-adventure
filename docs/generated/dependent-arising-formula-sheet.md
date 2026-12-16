@@ -9,17 +9,17 @@
 
 ## Forward Chain
 
-- `avijjāpaccayā saṅkhārā` -> with ignorance as condition, putting things together
-- `saṅkhārapaccayā viññāṇaṃ` -> with putting things together as condition, knowing
-- `viññāṇapaccayā nāmarūpaṃ` -> with knowing as condition, name-and-form
-- `nāmarūpapaccayā saḷāyatanaṃ` -> with name-and-form as condition, the six fields of experience
-- `saḷāyatanapaccayā phasso` -> with the six fields of experience as condition, contact
-- `phassapaccayā vedanā` -> with contact as condition, felt experience
-- `vedanāpaccayā taṇhā` -> with felt experience as condition, ignorant wanting
-- `taṇhāpaccayā upādānaṃ` -> with ignorant wanting as condition, taking personally
-- `upādānapaccayā bhavo` -> with taking personally as condition, becoming
-- `bhavapaccayā jāti` -> with becoming as condition, birth
-- `jātipaccayā jarāmaraṇaṃ` -> with birth as condition, ageing and dying
+- `avijjāpaccayā saṅkhārā` -> ignorance is the condition for putting things together
+- `saṅkhārapaccayā viññāṇaṃ` -> putting things together is the condition for knowing
+- `viññāṇapaccayā nāmarūpaṃ` -> knowing is the condition for name-and-form
+- `nāmarūpapaccayā saḷāyatanaṃ` -> name-and-form is the condition for the six fields of experience
+- `saḷāyatanapaccayā phasso` -> the six fields of experience are the condition for contact
+- `phassapaccayā vedanā` -> contact is the condition for feeling
+- `vedanāpaccayā taṇhā` -> feeling is the condition for ignorant wanting
+- `taṇhāpaccayā upādānaṃ` -> ignorant wanting is the condition for taking personally
+- `upādānapaccayā bhavo` -> taking personally is the condition for becoming
+- `bhavapaccayā jāti` -> becoming is the condition for birth
+- `jātipaccayā jarāmaraṇaṃ` -> birth is the condition for ageing and dying
 
 ## Reverse Quenching Guide
 

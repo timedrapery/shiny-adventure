@@ -264,15 +264,15 @@ not for adornment, and not for beautification, but only for the maintenance and
 continuance of this body, for ending harm, and for supporting the spiritual
 life, thinking:
 
-"In this way I will put down old felt experience and not give rise to new felt
-experience. I will have maintenance, blamelessness, and easeful living."
+"In this way I will put down old feeling and not give rise to new feeling. I
+will have maintenance, blamelessness, and easeful living."
 
 Reflecting wisely, he uses lodging only for warding off cold, warding off heat,
 warding off the contact of flies, mosquitoes, wind, sun, and reptiles, and only
 for dispelling weather dangers and enjoying retreat.
 
 Reflecting wisely, he uses medicines and supplies for the sick only for
-countering arisen painful illness-related felt experiences, and for the highest
+countering arisen painful illness-related feelings, and for the highest
 freedom from affliction.
 
 If he did not use these things, outflows, distress, and fever might arise. When
@@ -287,7 +287,7 @@ And what are the outflows to be abandoned by enduring, bhikkhus?
 Bhikkhus, reflecting wisely, a bhikkhu endures cold and heat, hunger and
 thirst, and the contact of flies, mosquitoes, wind, sun, and reptiles. He
 endures rude and unwelcome speech. He is the kind of person who endures arisen
-bodily felt experiences that are painful, sharp, severe, bitter, unpleasant,
+bodily feelings that are painful, sharp, severe, bitter, unpleasant,
 disagreeable, and life-threatening.
 
 If he did not endure them, outflows, distress, and fever might arise. When he

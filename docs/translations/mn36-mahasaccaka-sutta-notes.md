@@ -19,13 +19,13 @@ This document records the source and editorial decisions for
   arrival at Uruvelā; MN 19 for the four mental themes and the three
   knowledges in the first person; AN 8.6 for `cittaṁ pariyādāya tiṭṭhati`;
   SN 36.6 and the MN 148 phrase records for the untrained and trained
-  responses to painful feeling; DN 2 for the going-forth reflection and the
+  responses to unpleasant feeling; DN 2 for the going-forth reflection and the
   six rival teachers.
 
 ## Governing Decisions
 
 - **The refrain is the discourse, and it is kept every time.** After each
-  breath-stopping episode the source says painful feeling `cittaṁ na
+  breath-stopping episode the source says unpleasant feeling `cittaṁ na
   pariyādāya tiṭṭhati`; after each mental theme and each knowledge it says
   the same of pleasant feeling. That is the Buddha's answer to Saccaka's
   question, told as a story rather than stated as a claim. It appears here as
@@ -37,17 +37,17 @@ This document records the source and editorial decisions for
   (`cittabhāvanā`, `bhāvitacitta`, `abhāvitattā cittassa`), it follows the
   governed `development of mind`, so that `body` and `mind` stay a pair
   through the whole development argument. The result reads naturally:
-  painful feeling takes over the heart because the mind is undeveloped. The
+  unpleasant feeling takes over the heart because the mind is undeveloped. The
   split is deliberate and applies only to this surface's two families; it is
   not a proposal to change either record. `cetasā cittaṁ abhiniggaṇheyyaṁ` is
   `subdue ... my mind with my mind`, which uses the `mind` alternate on the
   `citta` record because `heart with heart` would obscure a plain physical
   description of forcing thought down.
-- **`vedanā` is `feeling` inside `pleasant feeling` and `painful feeling`.**
+- **`vedanā` is `feeling`, inside `pleasant feeling` and `unpleasant
+  feeling`.**
   These two phrases have their own minor records and are the corpus norm in
-  SN 36.6 and AN 8.6. The headword default `felt experience` is not used
-  because this discourse never names vedanā in the abstract; it always names
-  a pleasant or a painful one.
+  SN 36.6 and AN 8.6. This discourse never names vedanā in the abstract; it
+  always names a pleasant or an unpleasant one.
 - **`sukhasārāgī` is `infatuated with pleasure`.** In a sentence about
   pleasant feeling, `pleasure` is the plain English and is an alternate on the
   `sukha` record. Inside the mental themes, and in the Buddha's question
@@ -195,7 +195,7 @@ fixed.
 
 - Saccaka's picture is that some people train the body and others train the
   mind. The Buddha does not answer by picking a side. He redefines both
-  terms around one test: whether pleasant or painful feeling, once it has
+  terms around one test: whether pleasant or unpleasant feeling, once it has
   arisen, takes over the heart.
 - The austerities are not told as a failure of effort. The refrain after each
   one says the opposite: energy did not flag, remembering did not slip, and
