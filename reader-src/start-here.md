@@ -19,7 +19,7 @@ If the complete collection feels like too much choice, follow this shorter route
 7. [**How to Test a Teaching**](suttas/an3-65-kesamutta-sutta.md) — AN 3.65 · about 10 min · 1,790 words. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own. Examine what happens when a teaching is put into practice.
 8. [**The Man Struck by a Poisoned Arrow**](suttas/mn63-culamalukya-sutta.md) — MN 63 · about 11 min · 1,801 words. Why the teaching refuses to answer certain metaphysical questions. Directly answers the objection a skeptical reader will already be forming after the first text.
 9. [**The First Teaching**](suttas/sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · about 7 min · 1,206 words. The first sermon: the four noble truths and the eightfold path, stated directly. It is foundational, but it reads better after Stage 1 sets the frame. Taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize.
-10. [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) — SN 22.59 · about 6 min · 1,001 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
+10. [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) — SN 22.59 · about 6 min · 1,005 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
 11. [**Two Kinds of Thinking**](suttas/mn19-dvedhavitakka-sutta.md) — MN 19 · about 10 min · 1,774 words. Sorting thoughts into two bins and learning what to do with each. The simplest possible entry point into mind-training.
 12. [**How the World Arises—and Ends**](suttas/sn12-44-loka-sutta.md) — SN 12.44 · about 2 min · 336 words. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.
 
@@ -89,7 +89,7 @@ Practical method. This is where the material stops being about ideas and starts 
 
 The harder doctrinal core. Everything here assumes the practical vocabulary from the earlier stages, and tests it against the two hardest ideas in the material.
 
-- [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) (SN 22.59, Anattalakkhaṇa Sutta) — about 6 min · 1,001 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
+- [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) (SN 22.59, Anattalakkhaṇa Sutta) — about 6 min · 1,005 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
 - [**The Snake and the Raft**](suttas/mn22-alagaddupama-sutta.md) (MN 22, Alagaddūpama Sutta) — about 24 min · 4,181 words. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**The Five Heaps**](suttas/sn22-48-khandha-sutta.md) (SN 22.48, Khandha Sutta) — about 3 min · 361 words. What the five heaps actually are, stated directly.
 - [**Putting Down the Burden**](suttas/sn22-22-bhara-sutta.md) (SN 22.22, Bhāra Sutta) — about 2 min · 303 words. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down. The second and third truths in one image.

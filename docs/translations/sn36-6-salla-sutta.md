@@ -59,9 +59,8 @@ Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again
 with a second arrow. They would feel both arrows.
 
 It is the same for an unlearned ordinary person. When unpleasant feeling
-touches
-them, they grieve, they wear themselves out, they wail, they beat their chest
-and cry, and they lose their bearings.
+touches them, they grieve, they wear themselves out, they wail, they beat
+their chest and cry, and they lose their bearings.
 
 They feel it twice: once in the body and once in the mind.
 
@@ -81,10 +80,9 @@ and vanish, what is gratifying about them, what danger they hold, and what
 escape there is from them. Because they do not understand all this, the
 underlying tendency toward ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while bound. If they feel a
+If they feel a pleasant feeling, they feel it while bound. If they feel an
 unpleasant feeling, they feel it while bound. If they feel a mixed feeling,
-they
-feel it while bound.
+they feel it while bound.
 
 Bhikkhus, this is what it means to call someone an unlearned ordinary person.
 They are bound to birth, ageing, and death. They are bound to sorrow,
@@ -93,9 +91,10 @@ dissatisfaction."
 
 ### One Arrow
 
-"But when a learned noble disciple is touched by unpleasant feeling, bhikkhus,
-they do not grieve, they do not wear themselves out, they do not wail, they do
-not beat their chest and cry, and they do not lose their bearings.
+"But, bhikkhus, when a learned noble disciple is touched by unpleasant
+feeling, they do not grieve, they do not wear themselves out, they do not
+wail, they do not beat their chest and cry, and they do not lose their
+bearings.
 
 They feel it once: in the body, not in the mind.
 
@@ -116,16 +115,15 @@ When unpleasant feeling touches them, they do not turn to sensual pleasure.
 Why?
 
 Because they know an escape from unpleasant feeling other than sensual
-pleasure.
-Since they do not delight in sensual pleasure, no underlying tendency toward
-passion in pleasant feeling remains.
+pleasure. Since they do not delight in sensual pleasure, no underlying
+tendency toward passion in pleasant feeling remains.
 
 They understand those feelings as they have come to be: how they arise and
 vanish, what is gratifying about them, what danger they hold, and what escape
 there is from them. Because they understand all this, no underlying tendency
 toward ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while unbound. If they feel a
+If they feel a pleasant feeling, they feel it while unbound. If they feel an
 unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
 they feel it while unbound.
 
@@ -156,9 +154,7 @@ Favoring and opposing
 have been blown away.
 They are finished. They are gone.
 
-That person knows the dustless,
-sorrowless state.
-They have gone beyond becoming
-and discern rightly."
+That person knows the dustless, sorrowless state. They have gone beyond
+becoming and discern rightly."
 
 The sixth discourse is finished.

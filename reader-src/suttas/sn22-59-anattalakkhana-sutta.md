@@ -7,7 +7,7 @@
 
 *SN 22.59, the Anattalakkhaṇa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,001 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,005 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -228,10 +228,11 @@ this, this is not my self.'"
 
 ### Disenchantment, Fading, And Release
 
-"Seeing this, bhikkhus, a learned noble disciple becomes disenchanted with
+"Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with
 form, feeling, recognition, putting-together activities, and knowing.
 
-Being disenchanted, they fade. Through fading, they are released.
+As they grow disenchanted, their passion fades. Through its fading, they are
+released.
 
 When it is released, there is the knowledge: 'It is released.'
 
@@ -293,7 +294,7 @@ personally.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-59-anattalakkhana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `7b535ba2`
+- **Text last revised:** 2026-12-16 · body version `61e58049`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.59) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

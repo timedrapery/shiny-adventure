@@ -350,7 +350,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="what is fit to call self? sn 22.59 anattalakkhaṇa sutta the second sermon. not-self laid out as a clean, followable argument rather than an assertion. not-self">
 <h2><a href="../suttas/sn22-59-anattalakkhana-sutta/">What Is Fit to Call Self?</a></h2>
 <p class="sutta-card__reference">SN 22.59 · <span lang="pi">Anattalakkhaṇa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,001 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,005 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.</p>
 </article>

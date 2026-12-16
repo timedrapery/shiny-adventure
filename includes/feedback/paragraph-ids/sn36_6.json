@@ -1,6 +1,6 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "b83217f3d164b9d9fc28309b21ec7a399a5790dbfd41911067e2d05a3e28f13c",
+  "body_sha256": "a3b15e5cb11624955d1ed28b8aaab6bdb4b184de9a57af553ed907d6f1aaa61c",
   "next_id": 39,
   "passages": [
     {
@@ -140,11 +140,12 @@
     },
     {
       "id": "p018",
-      "fingerprint": "f0f41eaa9a0e3169",
+      "fingerprint": "432ae707c0cc2d98",
       "section": "Two Arrows",
       "preview": "If they feel a pleasant feeling, they feel it while bound. If they feel…",
       "previous_fingerprints": [
-        "b497c082401c72e3"
+        "b497c082401c72e3",
+        "f0f41eaa9a0e3169"
       ]
     },
     {
@@ -156,11 +157,12 @@
     },
     {
       "id": "p020",
-      "fingerprint": "1f8f78a283bd199d",
+      "fingerprint": "b73ec11dbb6ddd18",
       "section": "One Arrow",
-      "preview": "\"But when a learned noble disciple is touched by unpleasant feeling, bh…",
+      "preview": "\"But, bhikkhus, when a learned noble disciple is touched by unpleasant…",
       "previous_fingerprints": [
-        "5463ec345f6cdc26"
+        "5463ec345f6cdc26",
+        "1f8f78a283bd199d"
       ]
     },
     {
@@ -238,11 +240,12 @@
     },
     {
       "id": "p030",
-      "fingerprint": "246174f2ceea6dd2",
+      "fingerprint": "a5955bf4cf5123dd",
       "section": "One Arrow",
       "preview": "If they feel a pleasant feeling, they feel it while unbound. If they fe…",
       "previous_fingerprints": [
-        "f16dde2f51b04d41"
+        "f16dde2f51b04d41",
+        "246174f2ceea6dd2"
       ]
     },
     {
