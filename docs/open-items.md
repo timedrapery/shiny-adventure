@@ -88,9 +88,7 @@ or comprehension.
 
 ### Translations and reader
 
-1. Make the `Before you read` guides plainer, using the taṇhā definition as the
-   model: the plain thing first, the house term second.
-2. Choose the next translation queue; it needs a fresh audit before any sutta
+1. Choose the next translation queue; it needs a fresh audit before any sutta
    is given a position.
 
 ### Tooling

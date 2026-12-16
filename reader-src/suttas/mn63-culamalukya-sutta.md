@@ -25,23 +25,23 @@
 
 ### What happens
 
-While alone, Mālukyaputta becomes upset that the Buddha has not answered ten questions about the world, the soul and body, and the Tathāgata after death. He decides to leave the training unless the Buddha answers them.
+Mālukyaputta, a monk, is upset. The Buddha has not answered ten big questions about the world, the soul and the body, and a Tathāgata after death. Mālukyaputta decides to leave the training unless the Buddha answers them.
 
 ### Central question
 
-Must you settle questions about the world, body and soul, and the Tathāgata after death before you practice?
+Must you settle the big questions about the world and life after death before you start to practice?
 
 ### Main point
 
-The poisoned-arrow story shows the danger of delaying urgent treatment until someone answers every background question. The Buddha leaves the ten questions unanswered because answers to them do not help end dissatisfaction. Instead, he declares what dissatisfaction is, where it comes from, that it can end, and the way to its end.
+A man shot with a poisoned arrow would die if he refused treatment until someone answered every question about the arrow. The Buddha leaves the ten questions undeclared because their answers do not help end the unease and pain of life, which the text calls dissatisfaction. Instead, he teaches what dissatisfaction is, where it comes from, that it can end, and the way to its end.
 
 ### Reading tip
 
-The ten questions appear several times. Follow how the text moves: Mālukyaputta's demand, the Buddha's reply, and the poisoned arrow. Then notice what he leaves unanswered and what he does teach.
+The ten questions appear several times. Follow the order: Mālukyaputta's demand, the Buddha's reply, and the poisoned arrow. Then notice what the Buddha leaves undeclared and what he does teach.
 
 ### This text is not saying
 
-The text is not rejecting every kind of question. It separates questions that do not help end dissatisfaction from the practical teaching that does.
+The text does not reject every kind of question. It separates questions that do not help end dissatisfaction from the practical teaching that does.
 
 ### Key words
 

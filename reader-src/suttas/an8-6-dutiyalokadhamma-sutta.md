@@ -25,23 +25,23 @@
 
 ### What happens
 
-The Buddha compares two ways people respond to gain and loss, fame and disrepute, blame and praise, and pleasure and pain.
+Everyone meets gain and loss, fame and disrepute, blame and praise, and pleasure and pain. The text calls these the eight conditions that turn the world. The Buddha compares two ways of meeting them.
 
 ### Central question
 
-Since changing circumstances happen to everyone, what makes one person get carried away by them while another remains free?
+These changes happen to everyone, so why do they carry one person away and leave another free?
 
 ### Main point
 
-The difference is not whether pleasant and painful things happen. It is whether the heart welcomes one side and resists the other until they take it over, or sees that every condition will change.
+The difference is not whether pleasant or painful things happen. Someone untrained welcomes one side and pushes against the other, which the text calls resistance, until the conditions take over the heart. A noble disciple sees that every condition is impermanent and will change.
 
 ### Reading tip
 
-The two long middle sections mirror each other. Learn the pattern from gain and loss. Then notice the same response to status, other people's judgments, and bodily feeling.
+The two long middle sections mirror each other. Learn the pattern from gain and loss. Then watch for the same response to status, other people's judgments, and bodily feeling.
 
 ### This text is not saying
 
-The text does not promise a life without loss, blame, or pain, and it does not recommend suppressing them. It contrasts two responses to changing conditions: letting them take you over, and understanding them as they happen.
+The text does not promise a life without loss, blame, or pain, and it does not tell you to suppress them. It contrasts two responses: letting conditions take you over, and understanding them as they happen.
 
 ### Key words
 

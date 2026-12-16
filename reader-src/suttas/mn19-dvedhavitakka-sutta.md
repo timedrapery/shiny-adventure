@@ -25,23 +25,23 @@
 
 ### What happens
 
-The Buddha describes how, before awakening, he divided his own thinking into two groups and watched where each group led.
+The Buddha tells how, before his awakening, he sorted his own thoughts into two groups. Then he watched where each group led.
 
 ### Central question
 
-How does thinking along one line, again and again, shape the heart? And what can you do when a line of thought leads toward harm or distress?
+How does thinking the same way, again and again, shape the heart? What can you do when a thought leads toward harm?
 
 ### Main point
 
-Repeated thinking inclines the heart in the same direction. Before his awakening, the Buddha examines thoughts of sensuality, ill will, and harming for their consequences and lets them subside. He develops thoughts of letting go, non-ill-will, and non-harming without straining the heart.
+Whatever you keep thinking about, the heart leans that way. The Buddha saw that thoughts of sensuality, ill will, and harming led to harm, which the text calls unwholesome, and they subsided. He developed thoughts of letting go, non-ill-will, and non-harming, which it calls wholesome, without straining the heart.
 
 ### Reading tip
 
-The most usable teaching is in the first two classes of thought and the two cowherd comparisons. The later account of deep practice and awakening shows where this training led. You do not need to master it on a first reading.
+The most useful part is the two groups of thought and the two cowherd comparisons. The later account of deep practice and awakening shows where this training led. You do not need to master it on a first reading.
 
 ### This text is not saying
 
-The text is not telling you to fight every unwanted thought or to keep thinking without rest. It judges thoughts by where they lead and what they reinforce. It even says that helpful thinking can strain the heart if it goes on too long.
+The text does not tell you to fight every unwanted thought or to think without rest. It judges thoughts by where they lead. It even says that helpful thinking can strain the heart if it goes on too long.
 
 ### Key words
 

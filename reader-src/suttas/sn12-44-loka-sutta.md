@@ -25,23 +25,23 @@
 
 ### What happens
 
-The Buddha traces the experienced world through seeing, hearing, smelling, tasting, touching, and thinking, then traces how the same process can end.
+The Buddha shows how the world we live in is built from moment to moment through seeing, hearing, smelling, tasting, touching, and thinking. Then he shows how that same process can end.
 
 ### Central question
 
-How does an experienced world become a chain of dissatisfaction, and where can that chain stop?
+How does everyday experience turn into a chain of unease and pain, and where can that chain stop?
 
 ### Main point
 
-Sense experience conditions feeling; feeling can condition ignorant wanting; wanting can lead to taking experience personally and to the rest of the chain of dissatisfaction. When that wanting fades and quenches, the dependent chain no longer continues in the same way.
+A sense meeting its object, which the text calls contact, brings feeling. Feeling can bring wanting something you can't have right now: ignorant wanting, which leads to taking experience personally and to dissatisfaction. When that wanting fades and quenches, the chain stops.
 
 ### Reading tip
 
-The arising and ending halves deliberately mirror one another. First follow the eye example, then treat the other five senses as parallel starting points for the same sequence.
+The arising half and the ending half mirror each other. Follow the eye example first. Then read the other five senses as the same sequence with a different starting point.
 
 ### This text is not saying
 
-The text is not describing the physical creation or destruction of a planet. Here, world means the lived world that forms through the senses, the mind, and the responses that follow.
+The text is not describing the creation or destruction of a planet. Here, world means the lived world that forms through the senses, the mind, and the responses that follow.
 
 ### Key words
 

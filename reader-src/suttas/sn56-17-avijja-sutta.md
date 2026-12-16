@@ -25,7 +25,7 @@
 
 ### What happens
 
-A monk asks the Buddha for a precise explanation of what people mean when they speak about ignorance.
+A monk, whom the text calls a bhikkhu, asks the Buddha what people mean when they talk about ignorance.
 
 ### Central question
 
@@ -33,15 +33,15 @@ In this teaching, what exactly is a person failing to see when they are caught i
 
 ### Main point
 
-Ignorance is not a lack of education or intelligence. It is not seeing dissatisfaction, where it comes from, when it ends, and how to end it again.
+Here ignorance is not a lack of schooling or intelligence. It is not seeing life's unease, which the text calls dissatisfaction. It is also not seeing where dissatisfaction comes from, that it can end, and the way to end it.
 
 ### Reading tip
 
-The answer comes in a four-part pattern. Read the final list as four things to look into, not four claims to accept without checking.
+The answer comes in four parts. Read the final list as four things to look into, not four claims to accept without checking.
 
 ### This text is not saying
 
-The text is not using ignorance to mean stupidity or a general lack of facts. It gives the word a specific practical meaning tied to dissatisfaction and its ending.
+The text does not use ignorance to mean stupidity or a lack of general facts. It gives the word a specific, practical meaning tied to dissatisfaction and its ending.
 
 ### Key words
 

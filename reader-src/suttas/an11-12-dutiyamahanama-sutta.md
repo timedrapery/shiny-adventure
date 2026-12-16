@@ -25,23 +25,23 @@
 
 ### What happens
 
-Mahānāma expects the Buddha to travel away and asks how to keep practicing while living an ordinary household life.
+Mahānāma, a lay follower, hears that the Buddha will soon travel away. He asks how someone living an ordinary household life should keep practicing.
 
 ### Central question
 
-What can someone remember and develop while working, moving around, and living at home?
+What can you keep in mind and develop while working, moving around, and living at home?
 
 ### Main point
 
-Stand on confidence, energy, remembering, unification of mind, and discernment. Then repeatedly remember examples of awakening, teaching, community, conduct, generosity, and good qualities until the heart straightens, brightens, relaxes, and becomes composed.
+First, stand on five qualities, among them remembering and a steady, collected mind, which the text calls unification of mind. Then call to mind six good things again and again: the Buddha, the Dhamma, the Saṅgha, your conduct, your generosity, and the devas. Each one points the heart straight, and the heart grows glad, relaxed, and unified.
 
 ### Reading tip
 
-The six recollections contain traditional formulas and unfamiliar names. Notice what the practice does to the heart. The last instruction says to use it anywhere, even at work and around family.
+The six recollections contain old formulas and unfamiliar names. Watch what each one does to the heart. The last instruction says to practice anywhere, even at work and with family.
 
 ### This text is not saying
 
-The text does not restrict practice to formal meditation, solitude, or monastic life. Its closing instruction explicitly places these recollections in movement, work, and family life.
+The text does not limit practice to formal meditation, solitude, or monastic life. Its closing instruction places these recollections in movement, work, and family life.
 
 ### Key words
 
