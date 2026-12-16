@@ -115,7 +115,7 @@ And what more is there to do?
 You should train like this: 'We will be guarded at the faculty doors. On
 seeing a sight with the eye, we will not grasp at the overall sign or at its
 details. Since living with the eye-faculty unguarded would let bad, unskillful
-qualities of covetousness and displeasure overwhelm us, we will practice
+qualities of coveting and distress overwhelm us, we will practice
 restraint, guard the eye-faculty, and reach restraint of the eye-faculty.
 
 On hearing a sound with the ear …
@@ -128,7 +128,7 @@ On touching a contact with the body …
 
 On knowing an idea with the mind, we will not grasp at the overall sign or at
 its details. Since living with the mind-faculty unguarded would let bad,
-unskillful qualities of covetousness and displeasure overwhelm us, we will
+unskillful qualities of coveting and distress overwhelm us, we will
 practice restraint, guard the mind-faculty, and reach restraint of the
 mind-faculty.'
 
@@ -206,8 +206,8 @@ their legs, set their body upright, and establish remembering before them.
 
 ### Abandoning the Five Hindrances
 
-Giving up covetousness for the world, they remain with a heart free of
-covetousness, and purify the heart of covetousness.
+Giving up coveting for the world, they remain with a heart free of coveting,
+and purify the heart of coveting.
 
 Giving up ill will and malice, they remain with a heart free of ill
 will, full of compassion toward all living beings, and purify the heart
