@@ -39,7 +39,8 @@ The Buddha said this:
 
 "Bhikkhus, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
 arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any samaṇa or brahmin or deva or
+Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
+or
 Māra or Brahmā or anyone in the world. That is:
 the explaining, teaching, laying out, establishing, opening up, analyzing, and
 making clear of the four noble truths.
@@ -79,7 +80,8 @@ Venerable Sāriputta said this:
 
 "Friends, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
 arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any samaṇa or brahmin or deva or
+Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
+or
 Māra or Brahmā or anyone in the world. That is:
 the explaining, teaching, laying out, establishing, opening up, analyzing, and
 making clear of the four noble truths.

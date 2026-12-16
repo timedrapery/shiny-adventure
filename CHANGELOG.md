@@ -84,6 +84,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   three kinds now read pleasant, unpleasant, and mixed. The glossary explains
   them as "I like it", "I don't like it", and "I don't know if I like it or
   not".
+- Plain-English pass on the translations: the leftover untranslated `samaṇa`
+  is now `renunciant` in Dhp 179-196, MN 117, MN 121, MN 141, SN 22.26, and
+  SN 56.11 (SN 56.11's read-aloud review is reopened); a grammar slip in
+  DN 16 (`which you should learn them well`) is fixed; and two long narrative
+  sentences in DN 16 and DN 2 are split. The support-text standard now covers
+  the translations, with care for repetition, verse, and house terms.
 - `samaṇa` is `renunciant` everywhere, `āyusaṅkhāra` is `force of vitality`
   (paired with `force of life`), and MN 39 renders `abhijjhā` as `coveting`,
   matching MN 10. The AN 3.65 read-aloud review is reopened.

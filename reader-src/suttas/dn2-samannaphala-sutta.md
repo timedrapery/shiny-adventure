@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,955 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,954 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -39,8 +39,8 @@ At one time the Buddha was staying near Rājagaha, in Jīvaka Komārabhacca's
 Mango Grove, together with a large Saṅgha of 1,250 bhikkhus.
 
 At that time it was the Komudī full moon, the fifteenth day of the fourth
-month, and King Ajātasattu of Magadha, son of the Videhan princess, was
-sitting upstairs in the royal palace surrounded by his ministers.
+month. King Ajātasattu of Magadha, son of the Videhan princess, was sitting
+upstairs in the royal palace surrounded by his ministers.
 
 Then King Ajātasattu spoke from the heart:
 
@@ -1137,7 +1137,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `1771bbc3`
+- **Text last revised:** 2026-12-16 · body version `a073faa4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

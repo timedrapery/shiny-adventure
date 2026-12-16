@@ -66,7 +66,7 @@ and right view as 'right view'; that is their right view.
 
 "'There is no meaning in giving, sacrifice, or offerings. There is no fruit or
 result of good and bad actions. There is no this world, no other world, no
-mother, no father, no beings who arise spontaneously, and no samaṇas or
+mother, no father, no beings who arise spontaneously, and no renunciants or
 brahmins in the world who are rightly gone and rightly practicing and who have
 directly known and realized this world and the other world for themselves and
 make them known.'
@@ -87,7 +87,8 @@ acquisitions?
 "'There is meaning in giving, sacrifice, and offerings. There is fruit and
 result of good and bad actions. There is this world and the other world. There
 is mother and father. There are beings who arise spontaneously. And there are
-samaṇas and brahmins in the world who are rightly gone and rightly practicing
+renunciants and brahmins in the world who are rightly gone and rightly
+practicing
 and who have directly known and realized this world and the other world for
 themselves and make them known.'
 
@@ -354,50 +355,59 @@ side.
 ### The Great Forty Cannot Be Rolled Back
 
 "This dhamma exposition called 'The Great Forty' has been set rolling, and it
-cannot be rolled back by any samaṇa or brahmin, any god, Māra, Brahmā, or
+cannot be rolled back by any renunciant or brahmin, any god, Māra, Brahmā, or
 anyone at all in the world.
 
-"If any samaṇa or brahmin should imagine that this dhamma exposition called
+"If any renunciant or brahmin should imagine that this dhamma exposition
+called
 'The Great Forty' ought to be criticized and rejected, then already in this
 very life ten legitimate grounds for rebuttal and criticism would come upon
 them.
 
-"If they criticize right view, then they honor and praise samaṇas and brahmins
+"If they criticize right view, then they honor and praise renunciants and
+brahmins
 of wrong view.
 
-"If they criticize right attitude, then they honor and praise samaṇas and
+"If they criticize right attitude, then they honor and praise renunciants and
 brahmins of wrong attitude.
 
-"If they criticize right speech, then they honor and praise samaṇas and brahmins
+"If they criticize right speech, then they honor and praise renunciants and
+brahmins
 of wrong speech.
 
-"If they criticize right action, then they honor and praise samaṇas and brahmins
+"If they criticize right action, then they honor and praise renunciants and
+brahmins
 of wrong action.
 
-"If they criticize right livelihood, then they honor and praise samaṇas and
+"If they criticize right livelihood, then they honor and praise renunciants
+and
 brahmins of wrong livelihood.
 
-"If they criticize right effort, then they honor and praise samaṇas and
+"If they criticize right effort, then they honor and praise renunciants and
 brahmins of wrong effort.
 
-"If they criticize right remembering, then they honor and praise samaṇas and
+"If they criticize right remembering, then they honor and praise renunciants
+and
 brahmins of wrong remembering.
 
-"If they criticize right unification of mind, then they honor and praise samaṇas
+"If they criticize right unification of mind, then they honor and praise
+renunciants
 and brahmins of wrong unification of mind.
 
-"If they criticize right knowledge, then they honor and praise samaṇas and
+"If they criticize right knowledge, then they honor and praise renunciants and
 brahmins of wrong knowledge.
 
-"If they criticize right release, then they honor and praise samaṇas and
+"If they criticize right release, then they honor and praise renunciants and
 brahmins of wrong release.
 
-"If any samaṇa or brahmin should think that this dhamma exposition called 'The
+"If any renunciant or brahmin should think that this dhamma exposition called
+'The
 Great Forty' ought to be criticized and rejected, then already in this very
 life these ten legitimate grounds of rebuttal and criticism would come upon
 them.
 
-"Even those samaṇas and brahmins who loudly and boldly proclaimed no-cause,
+"Even those renunciants and brahmins who loudly and boldly proclaimed
+no-cause,
 no-action, and nothingness did not imagine that The Great Forty should be
 criticized or rejected.
 
@@ -409,7 +419,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (25)</summary>
+<summary>Words used in this translation (26)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -433,6 +443,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right action</dfn></dt>
 <dd>Acting without harming -- a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
@@ -469,7 +481,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn117-mahacattarisaka-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `bff129d9`
+- **Text last revised:** 2026-12-16 · body version `86db9ead`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20117) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -497,6 +509,7 @@ Buddha had said.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right action]: Acting without harming -- a factor of the eightfold path.
 *[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
 *[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.

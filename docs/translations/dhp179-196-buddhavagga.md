@@ -50,7 +50,7 @@ this is the teaching of the Buddhas.
 **184** Patience, enduring patience, is the highest austerity;
 nibbāna is the highest, the Buddhas say.
 Someone who harms another has not gone forth;
-someone who troubles another is no samaṇa.
+someone who troubles another is no renunciant.
 
 **185** Not blaming, not harming,
 restraint in the pāṭimokkha,

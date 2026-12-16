@@ -58,7 +58,7 @@ and right view as 'right view'; that is their right view.
 
 "'There is no meaning in giving, sacrifice, or offerings. There is no fruit or
 result of good and bad actions. There is no this world, no other world, no
-mother, no father, no beings who arise spontaneously, and no samaṇas or
+mother, no father, no beings who arise spontaneously, and no renunciants or
 brahmins in the world who are rightly gone and rightly practicing and who have
 directly known and realized this world and the other world for themselves and
 make them known.'
@@ -79,7 +79,8 @@ acquisitions?
 "'There is meaning in giving, sacrifice, and offerings. There is fruit and
 result of good and bad actions. There is this world and the other world. There
 is mother and father. There are beings who arise spontaneously. And there are
-samaṇas and brahmins in the world who are rightly gone and rightly practicing
+renunciants and brahmins in the world who are rightly gone and rightly
+practicing
 and who have directly known and realized this world and the other world for
 themselves and make them known.'
 
@@ -346,50 +347,59 @@ side.
 ### The Great Forty Cannot Be Rolled Back
 
 "This dhamma exposition called 'The Great Forty' has been set rolling, and it
-cannot be rolled back by any samaṇa or brahmin, any god, Māra, Brahmā, or
+cannot be rolled back by any renunciant or brahmin, any god, Māra, Brahmā, or
 anyone at all in the world.
 
-"If any samaṇa or brahmin should imagine that this dhamma exposition called
+"If any renunciant or brahmin should imagine that this dhamma exposition
+called
 'The Great Forty' ought to be criticized and rejected, then already in this
 very life ten legitimate grounds for rebuttal and criticism would come upon
 them.
 
-"If they criticize right view, then they honor and praise samaṇas and brahmins
+"If they criticize right view, then they honor and praise renunciants and
+brahmins
 of wrong view.
 
-"If they criticize right attitude, then they honor and praise samaṇas and
+"If they criticize right attitude, then they honor and praise renunciants and
 brahmins of wrong attitude.
 
-"If they criticize right speech, then they honor and praise samaṇas and brahmins
+"If they criticize right speech, then they honor and praise renunciants and
+brahmins
 of wrong speech.
 
-"If they criticize right action, then they honor and praise samaṇas and brahmins
+"If they criticize right action, then they honor and praise renunciants and
+brahmins
 of wrong action.
 
-"If they criticize right livelihood, then they honor and praise samaṇas and
+"If they criticize right livelihood, then they honor and praise renunciants
+and
 brahmins of wrong livelihood.
 
-"If they criticize right effort, then they honor and praise samaṇas and
+"If they criticize right effort, then they honor and praise renunciants and
 brahmins of wrong effort.
 
-"If they criticize right remembering, then they honor and praise samaṇas and
+"If they criticize right remembering, then they honor and praise renunciants
+and
 brahmins of wrong remembering.
 
-"If they criticize right unification of mind, then they honor and praise samaṇas
+"If they criticize right unification of mind, then they honor and praise
+renunciants
 and brahmins of wrong unification of mind.
 
-"If they criticize right knowledge, then they honor and praise samaṇas and
+"If they criticize right knowledge, then they honor and praise renunciants and
 brahmins of wrong knowledge.
 
-"If they criticize right release, then they honor and praise samaṇas and
+"If they criticize right release, then they honor and praise renunciants and
 brahmins of wrong release.
 
-"If any samaṇa or brahmin should think that this dhamma exposition called 'The
+"If any renunciant or brahmin should think that this dhamma exposition called
+'The
 Great Forty' ought to be criticized and rejected, then already in this very
 life these ten legitimate grounds of rebuttal and criticism would come upon
 them.
 
-"Even those samaṇas and brahmins who loudly and boldly proclaimed no-cause,
+"Even those renunciants and brahmins who loudly and boldly proclaimed
+no-cause,
 no-action, and nothingness did not imagine that The Great Forty should be
 criticized or rejected.
 

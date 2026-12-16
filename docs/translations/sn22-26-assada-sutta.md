@@ -79,12 +79,13 @@ the escape from knowing.'
 these five clung-to heaps as gratification, the danger in them as danger, and
 the escape from them as escape, I did not claim unsurpassed full awakening in
 the world with its devas, Māras, and Brahmās, in this generation with its
-samaṇas and brahmins, its rulers and its people.
+renunciants and brahmins, its rulers and its people.
 
 But when I directly knew, as they really are, the gratification in these five
 clung-to heaps as gratification, the danger in them as danger, and the escape
 from them as escape, then I did claim unsurpassed full awakening in the world
-with its devas, Māras, and Brahmās, in this generation with its samaṇas and
+with its devas, Māras, and Brahmās, in this generation with its renunciants
+and
 brahmins, its rulers and its people.
 
 Knowledge and seeing arose in me:

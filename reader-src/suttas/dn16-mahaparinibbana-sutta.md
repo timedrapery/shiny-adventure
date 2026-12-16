@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,261 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,255 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -2191,7 +2191,7 @@ happiness of many people, out of compassion for the world, for the good,
 welfare, and happiness of gods and humans.
 
 And what are the teachings I have taught from my own direct knowing, which you
-should learn them well, practice them, develop them, and cultivate them, so
+should learn well, practice, develop, and cultivate, so
 that this spiritual life may last long and endure. That will be for the
 welfare and happiness of many people, out of compassion for the world, for the
 good, welfare, and happiness of gods and humans?
@@ -2201,8 +2201,8 @@ bases of power, the five faculties, the five strengths, the seven awakening
 factors, and the noble eightfold path.
 
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
-which you should learn them well, practice them, develop them, and cultivate
-them, so that this spiritual life may last long and endure. That will be for
+which you should learn well, practice, develop, and cultivate, so that this
+spiritual life may last long and endure. That will be for
 the welfare and happiness of many people, out of compassion for the world, for
 the good, welfare, and happiness of gods and humans."
 
@@ -3301,11 +3301,11 @@ probation for four months. After four months, if the bhikkhus are satisfied,
 they give the going forth and full ordination into the state of a bhikkhu. But
 I know that people differ in this."
 
-"Bhante, if those who were formerly followers of another path and want the
-going forth and full ordination in this Dhamma and training must live on
-probation for four months, and after four months, if the bhikkhus are
-satisfied, they give the going forth and full ordination into the state of a
-bhikkhu, then I will live on probation for four years. After four years, if
+"Bhante, those who were formerly followers of another path and want the going
+forth and full ordination in this Dhamma and training must live on probation
+for four months. After four months, if the bhikkhus are satisfied, they give
+the going forth and full ordination into the state of a bhikkhu. If that is
+so, then I will live on probation for four years. After four years, if
 the bhikkhus are satisfied, let them give me the going forth and full
 ordination into the state of a bhikkhu."
 
@@ -4012,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `08636a33`
+- **Text last revised:** 2026-12-16 · body version `41588a67`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
