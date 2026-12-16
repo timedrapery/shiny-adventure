@@ -1,6 +1,6 @@
 # All Suttas
 
-All 81 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 82 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -18,6 +18,7 @@ All 81 translations, grouped by collection. If you would rather be guided, use [
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,840 words · Set 5. Who counts as a genuine practitioner?
 - [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,460 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,774 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
+- [**Five Ways to Still a Thought**](mn20-vitakkasanthana-sutta.md) — MN 20 · Vitakkasaṇṭhāna Sutta · about 10 min · 1,658 words · Set 3. Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,181 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,426 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,331 words · Set 3. A debater says some people train the body and others the mind.

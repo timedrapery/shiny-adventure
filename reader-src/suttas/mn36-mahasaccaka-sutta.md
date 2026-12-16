@@ -898,7 +898,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Two Kinds of Thinking](mn19-dvedhavitakka-sutta.md)
+- [← Five Ways to Still a Thought](mn20-vitakkasanthana-sutta.md)
 - [All suttas](index.md)
 - [The Water Vessel →](mn61-ambalatthikarahulovada-sutta.md)
 

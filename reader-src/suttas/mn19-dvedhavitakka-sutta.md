@@ -424,7 +424,7 @@ Buddha had said.
 
 - [← The Teaching of the Buddhas](dhp179-196-buddhavagga.md)
 - [All suttas](index.md)
-- [Could This Be the Path to Awakening? →](mn36-mahasaccaka-sutta.md)
+- [Five Ways to Still a Thought →](mn20-vitakkasanthana-sutta.md)
 
 </nav>
 

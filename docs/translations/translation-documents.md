@@ -57,6 +57,11 @@ Current MN 19 surfaces:
 - [mn19-dvedhavitakka-sutta.md](mn19-dvedhavitakka-sutta.md): main shareable translation text
 - [mn19-dvedhavitakka-sutta-notes.md](mn19-dvedhavitakka-sutta-notes.md): companion translator notes and rationale
 
+Current MN 20 surfaces:
+
+- [mn20-vitakkasanthana-sutta.md](mn20-vitakkasanthana-sutta.md): main shareable translation text
+- [mn20-vitakkasanthana-sutta-notes.md](mn20-vitakkasanthana-sutta-notes.md): companion translator notes and rationale
+
 Current MN 22 surfaces:
 
 - [mn22-alagaddupama-sutta.md](mn22-alagaddupama-sutta.md): main shareable translation text

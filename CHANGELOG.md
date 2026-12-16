@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 20, the Vitakkasaṇṭhāna Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "Five Ways to Still a Thought", with an
+  introduction, in set 3 after MN 19. It uses MN 19's settling refrain and the
+  house wording for desire, aversion, and delusion. The corpus is now 82
+  texts. Wave 14 item 1 is complete.
 - Ran the Wave 14 audit and wrote the [Wave 14 execution plan](docs/archive/wave-14-execution-plan.md):
   MN 20, MN 21, AN 5.57, SN 56.31, SN 47.19, AN 4.41, SN 15.3, and AN 8.51,
   ranked on reader value with every anchor checked against the VRI text.
@@ -662,7 +667,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 81 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 82 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
