@@ -214,9 +214,8 @@ standard applied across all of them. A program builds the public reading
 edition from that corpus and publishes it to GitHub Pages; see
 [docs/reader-architecture.md](docs/reader-architecture.md).
 
-Wave 13 is complete: Dhp 179-196, Snp 1.8, AN 8.41, AN 8.54, and MN 113 are
-all published (see the [Wave 13 execution plan](docs/archive/wave-13-execution-plan.md)).
-The next queue needs a fresh audit before any sutta gets a place in it.
+Wave 14 is under way: eight texts, starting with MN 20 (see the
+[Wave 14 execution plan](docs/archive/wave-14-execution-plan.md)).
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

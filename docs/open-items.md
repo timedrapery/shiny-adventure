@@ -88,8 +88,8 @@ or comprehension.
 
 ### Translations and reader
 
-1. Choose the next translation queue; it needs a fresh audit before any sutta
-   is given a position.
+1. Translate the Wave 14 queue in order, starting with MN 20; see the
+   [Wave 14 execution plan](archive/wave-14-execution-plan.md).
 
 ### Tooling
 

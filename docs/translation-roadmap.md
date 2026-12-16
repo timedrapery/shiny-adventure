@@ -6,9 +6,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 13 is complete.** The next queue needs a fresh audit. Each wave since
-Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 13 execution plan](archive/wave-13-execution-plan.md) is the latest.
+**Wave 14 is under way.** Its eight-text queue starts with MN 20. Each wave
+since Wave 9 has its own execution plan in [the archive](archive/), and the
+[Wave 14 execution plan](archive/wave-14-execution-plan.md) is the latest.
 
 ## How we choose the next texts
 

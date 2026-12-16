@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Ran the Wave 14 audit and wrote the [Wave 14 execution plan](docs/archive/wave-14-execution-plan.md):
+  MN 20, MN 21, AN 5.57, SN 56.31, SN 47.19, AN 4.41, SN 15.3, and AN 8.51,
+  ranked on reader value with every anchor checked against the VRI text.
 - DN 16, the Mahāparinibbāna Sutta, translated from the Chaṭṭha Saṅgāyana
   text in six recitation sections and published on the reader as "The
   Buddha's Last Days", with an introduction, at the end of set 5. The
