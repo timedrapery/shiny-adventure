@@ -75,7 +75,7 @@ None open.
 
 ## Human review
 
-All 83 surfaces are `provisional`. Against the published bodies the ledger
+All 84 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of
 12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and
 MN 19 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
@@ -88,7 +88,7 @@ or comprehension.
 
 ### Translations and reader
 
-1. Translate the Wave 14 queue in order. MN 20 and MN 21 are published; AN 5.57 is next. See the
+1. Translate the Wave 14 queue in order. MN 20, MN 21, and AN 5.57 are published; SN 56.31 is next. See the
    [Wave 14 execution plan](archive/wave-14-execution-plan.md).
 
 ### Tooling

@@ -49,6 +49,7 @@ python scripts/verify_example_sources.py --strict --top 30
 3. **AN 5.57, Upajjhatthabba Sutta.** 802 Pali words. The five things to
    reflect on often: aging, illness, death, separation, and ownership of
    one's actions.
+   **Published 2026-12-16** as "Five Things to Reflect On Often".
 4. **SN 56.31, Siṁsapā Sutta.** 146 Pali words. The handful of leaves.
 5. **SN 47.19, Sedaka Sutta.** 193 Pali words. The acrobats: guarding
    oneself guards others.

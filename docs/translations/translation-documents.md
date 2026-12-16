@@ -342,6 +342,11 @@ Current AN 4.113 surfaces:
 - [an4-113-patoda-sutta.md](an4-113-patoda-sutta.md): main shareable translation text
 - [an4-113-patoda-sutta-notes.md](an4-113-patoda-sutta-notes.md): companion translator notes and rationale
 
+Current AN 5.57 surfaces:
+
+- [an5-57-upajjhatthabba-sutta.md](an5-57-upajjhatthabba-sutta.md): main shareable translation text
+- [an5-57-upajjhatthabba-sutta-notes.md](an5-57-upajjhatthabba-sutta-notes.md): companion translator notes and rationale
+
 Current AN 6.63 surfaces:
 
 - [an6-63-nibbedhika-sutta.md](an6-63-nibbedhika-sutta.md): main shareable translation text
