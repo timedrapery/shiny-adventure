@@ -20,6 +20,10 @@ change in `CHANGELOG.md`.
   [`terms/major/tanha.json`](../terms/major/tanha.json). It is not used inside
   a translated sutta, because it cannot carry the compounds or the
   dependent-arising chain.
+- **`force of vitality` and `force of life`** (2026-12-16) render
+  `āyusaṅkhāra` and `jīvitasaṅkhāra` as a matched pair, in DN 16 and MN 43.
+- **`coveting and distress`** (2026-12-16) renders `abhijjhādomanassa`
+  everywhere. MN 39 now matches MN 10.
 
 ## Decisions needed
 
@@ -42,10 +46,6 @@ change in `CHANGELOG.md`.
    across the repository, but the translation bodies were left out for now
    (2026-11-12). Revisit whether any of its rules should apply to them, and
    how, without flattening repetition, verse, or the house terms.
-5. **`abhijjhā` in MN 39.** MN 39 renders `abhijjhādomanassa` as
-   `covetousness and displeasure`, while the `abhijjhā` record and MN 10 use
-   `coveting` (MN 10: `coveting and distress`). Decide whether MN 39 should
-   follow, which would change about five sentences.
 
 ## Human review
 

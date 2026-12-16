@@ -107,10 +107,12 @@ sufficient lexicon coverage:
 - `bhojane mattaññū` is rendered `knowing measure in eating`. `Mattaññū`
   (one who knows the measure/amount) is rendered as `knowing measure`, a
   plain functional description.
-- `abhijjhādomanassa` is rendered `covetousness and displeasure`. `Abhijjhā`
-  (covetousness, wanting what belongs to the world) and `domanassa`
-  (displeasure) name the two bad qualities that flood in through unguarded
-  faculties.
+- `abhijjhādomanassa` is rendered `coveting and distress`, matching MN 10 and
+  the `abhijjhā` and `domanassa` records (editorial ruling, 2026-12-16; it was
+  `covetousness and displeasure`). `Abhijjhā` (coveting, wanting what belongs
+  to the world) and `domanassa` (distress) name the two bad qualities that
+  flood in through unguarded faculties. The first hindrance follows DN 2:
+  `Giving up coveting for the world`.
 - Resolved: `abhisandeti parisandeti paripūreti parippharati` now has a
   formula record,
   `terms/minor/abhisandeti-parisandeti-paripureti-parippharati.json`. It is
