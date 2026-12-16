@@ -72,6 +72,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- SN 22.59 and SN 36.6 now use the current sentence patterns: the vocative
+  comes first ("Bhikkhus, seeing this, ..."; "But, bhikkhus, when ..."), and
+  SN 22.59 closes as SN 22.86 does ("As they grow disenchanted, their passion
+  fades. Through its fading, they are released."). Fixed "a unpleasant" to
+  "an unpleasant" in SN 36.6 and the MN 44 notes. Both texts' read-aloud and
+  source-fidelity gates were already open for a recheck.
 - The dependent-arising chain now reads as full sentences in DN 15, MN 18,
   MN 38, MN 148, SN 12.2, SN 12.11, SN 12.20, SN 12.44, and SN 12.61:
   `Ignorance is the condition for putting things together.` and `When

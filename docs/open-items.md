@@ -78,11 +78,6 @@ reopened 2026-12-16 for a recheck of the changed lines). The automated checks es
 or comprehension.
 
 - Run the three-text newcomer pilot in [`reviews/README.md`](../reviews/README.md).
-- SN 22.59 and SN 36.6 still carry older sentence patterns
-  (`Seeing this, bhikkhus, a learned noble disciple ...`,
-  `Being disenchanted, they fade.`) because their bodies hold bound review
-  evidence. Bring them into line when their sign-offs are redone, in the same
-  sitting.
 
 ## Next work
 

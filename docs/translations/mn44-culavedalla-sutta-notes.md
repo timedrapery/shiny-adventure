@@ -99,7 +99,7 @@ source-audit calls, and edition notes that govern it.
   or absorption language.
 - `anuttaresu vimokkhesu pihaṁ upaṭṭhāpayato` is rendered with `longing for
   unsurpassed releases`. The line preserves the strange but important point
-  that a unpleasant feeling can be present in a wholesome aspiration without
+  that an unpleasant feeling can be present in a wholesome aspiration without
   the
   underlying tendency toward resistance lying there.
 - `nibbānogadhaṁ`, `nibbānaparāyanaṁ`, and `nibbānapariyosānaṁ` are rendered
