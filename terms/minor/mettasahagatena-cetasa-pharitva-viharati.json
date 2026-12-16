@@ -1,0 +1,44 @@
+{
+  "term": "mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati",
+  "normalized_term": "mettasahagatena-cetasa-pharitva-viharati",
+  "entry_type": "minor",
+  "part_of_speech": "phrase",
+  "preferred_translation": "pervades one direction with a heart filled with friendliness",
+  "literal_meaning": "dwells having pervaded one direction with a heart accompanied by friendliness",
+  "definition": "The stock formula for spreading friendliness, kindness towards others, gladness, and dynamic balance through every direction until the whole world is pervaded.",
+  "notes": "House wording, taken from AN 3.65 and used in MN 7, MN 43, and MN 99: \"pervades one direction with a heart filled with [X], then the second, then the third, then the fourth. In the same way above, below, across, everywhere, for all as for themselves, they keep pervading the entire world with a heart filled with [X]: vast, expansive, measureless, without enmity and without ill will.\" The five qualities answer the five Pali words `vipulena mahaggatena appamāṇena averena abyāpajjena` one for one; do not add a sixth. `appamāṇa` is `measureless`, not `boundless`: `boundless` belongs to `ananta` in the formless spheres, and `measureless` keeps the link to the measureless release of mind (MN 43) and to the deed `measured out in a limited way` (MN 99). `sabbattatāya` is `for all as for themselves`. `vera` keeps its governed `enmity`; `abyāpajja`/`abyābajjha` is `without ill will` in this formula. Where a text abbreviates the middle members, keep its abbreviation and use the same wording for what remains. The formula check flags the older variants (`a heart accompanied by`, `a heart imbued with`, `grown great`, `expansive, boundless`).",
+  "related_terms": [
+    "metta",
+    "karuna",
+    "mudita",
+    "upekkha",
+    "appamana",
+    "vera",
+    "brahmavihara"
+  ],
+  "example_phrases": [
+    {
+      "pali": "mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.",
+      "translation": "pervades one direction with a heart filled with friendliness, then the second, then the third, then the fourth. In the same way above, below, across, everywhere, for all as for themselves, they keep pervading the entire world with a heart filled with friendliness: vast, expansive, measureless, without enmity and without ill will.",
+      "notes": "Repeated in full for kindness towards others, gladness, and dynamic balance.",
+      "source": "AN 3.65"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.65",
+    "MN 7",
+    "MN 43",
+    "MN 99"
+  ],
+  "translation_policy": {
+    "default_scope": "Use wherever the four-directions pervading formula appears, for any of the four divine abidings.",
+    "when_not_to_apply": "Not for single mentions of mettā outside the formula, and not for the Snp 1.8 verses, which have their own wording.",
+    "compound_inheritance": "blocked",
+    "drift_risk": "Prevents the formula from splitting into per-text variants and keeps appamāṇa apart from ananta."
+  },
+  "tags": [
+    "formula",
+    "meditative-development"
+  ],
+  "status": "reviewed"
+}

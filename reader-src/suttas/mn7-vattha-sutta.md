@@ -7,7 +7,7 @@
 
 *MN 7, the Vattha Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,911 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,899 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -212,31 +212,29 @@ many soups and many curries, and that will not be an obstacle.
 
 ### The Four Divine Abidings
 
-"With a heart accompanied by friendliness, they pervade one direction,
-then the second, then the third, then the fourth. In the same way above, below,
-across, everywhere, and to all as to themselves, they remain pervading the
-whole world with a heart accompanied by friendliness: expansive, grown
-great, measureless, free from enmity, and free from oppression.
+"They pervade one direction with a heart filled with friendliness, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with friendliness: vast, expansive, measureless, without
+enmity and without ill will.
 
-"With a heart accompanied by kindness towards others, they pervade one
-direction, then the second, then the third, then the fourth. In the same way
-above, below, across, everywhere, and to all as to themselves, they remain
-pervading the whole world with a heart accompanied by kindness towards
-others: expansive, grown great, measureless, free from enmity, and free from
-oppression.
+"They pervade one direction with a heart filled with kindness towards others,
+then the second, then the third, then the fourth. In the same way above,
+below, across, everywhere, for all as for themselves, they keep pervading the
+entire world with a heart filled with kindness towards others: vast,
+expansive, measureless, without enmity and without ill will.
 
-"With a heart accompanied by gladness, they pervade one direction, then
-the second, then the third, then the fourth. In the same way above, below,
-across, everywhere, and to all as to themselves, they remain pervading the
-whole world with a heart accompanied by gladness: expansive, grown
-great, measureless, free from enmity, and free from oppression.
+"They pervade one direction with a heart filled with gladness, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with gladness: vast, expansive, measureless, without
+enmity and without ill will.
 
-"With a heart accompanied by dynamic balance, they pervade one
-direction, then the second, then the third, then the fourth. In the same way
-above, below, across, everywhere, and to all as to themselves, they remain
-pervading the whole world with a heart accompanied by dynamic balance:
-expansive, grown great, measureless, free from enmity, and free from
-oppression.
+"They pervade one direction with a heart filled with dynamic balance, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with dynamic balance: vast, expansive, measureless,
+without enmity and without ill will.
 
 ### Release Through Knowing
 
@@ -416,7 +414,7 @@ The seventh discourse, the Vattha Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn7-vattha-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `e33d4501`
+- **Text last revised:** 2026-12-16 · body version `c5ae97da`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%207) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

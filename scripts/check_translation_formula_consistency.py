@@ -30,6 +30,8 @@ FLAGGED_PATTERNS: dict[str, re.Pattern[str]] = {
     "mental theme equanimous wording": re.compile(r"\bequanimous,\s+remembering\b|\bpurity\s+of\s+equanimity\b"),
     "mental theme third saying": re.compile(r"dynamic\s+balance\s+and\s+remembering\s+stays\s+(?:at\s+ease|satisfied)"),
     "mental theme fourth wording": re.compile(r"fourth\s+mental\s+theme,?\s+(?:—\s+|:\s+)?(?:without\s+discomfort|neither\s+satisfaction\s+nor\s+distress|neither\s+painful\s+nor\s+pleasant|which\s+is\s+neither)"),
+    "friendliness formula heart wording": re.compile(r"\bheart\s+(?:accompanied\s+by|imbued\s+with)\s+(?:friendliness|kindness\s+towards\s+others|gladness|dynamic\s+balance)\b"),
+    "friendliness formula qualities": re.compile(r"expansive,\s+boundless,\s+without\s+enmity|grown\s+great,\s+measureless|immeasurable,\s+free\s+of\s+enmity"),
     "observing feelings in relation to feelings": re.compile(
         r"observing\s+feelings\s+in\s+relation\s+to\s+feelings"
     ),
@@ -72,6 +74,8 @@ PATTERN_GUIDANCE: dict[str, str] = {
     "mental theme equanimous wording": "Use `dynamic balance` for upekkhā in the mental-theme formulas.",
     "mental theme third saying": "Use `Someone with dynamic balance and remembering lives in satisfaction.` in the third mental theme.",
     "mental theme fourth wording": "Use `neither unpleasant nor pleasant, purified by dynamic balance and remembering` in the fourth mental theme.",
+    "friendliness formula heart wording": "Use `a heart filled with ...` in the friendliness (brahmavihāra) pervading formula, as in AN 3.65.",
+    "friendliness formula qualities": "Use `vast, expansive, measureless, without enmity and without ill will` in the friendliness (brahmavihāra) pervading formula.",
     "observing feelings in relation to feelings": "Use `observing feeling in relation to feeling` in satipaṭṭhāna formulas.",
     "tanha formula desire wording": "Use `that ignorant wanting that leads to renewed becoming` in the SN 56.11 taṇhā-definition line.",
     "tanha formula rebirth shorthand": "Keep `ponobbhavikā` in renewed-becoming language in the governed taṇhā-definition formula; do not flatten it to `causes rebirth`.",

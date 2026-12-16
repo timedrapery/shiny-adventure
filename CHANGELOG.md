@@ -72,6 +72,14 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- One wording for the friendliness (brahmavihāra) pervading formula in AN 3.65,
+  MN 7, MN 43, and MN 99: "pervades one direction with a heart filled with
+  [X] ... vast, expansive, measureless, without enmity and without ill will".
+  `appamāṇa` is now `measureless` in AN 3.65 (was `boundless`, which belongs
+  to `ananta`). MN 99 had six qualities for five Pali words; it now has five.
+  MN 7's `free from oppression` is now `without ill will`. New phrase record
+  `mettasahagatena-cetasa-pharitva-viharati`, and the formula check flags the
+  old variants.
 - SN 22.59 and SN 36.6 now use the current sentence patterns: the vocative
   comes first ("Bhikkhus, seeing this, ..."; "But, bhikkhus, when ..."), and
   SN 22.59 closes as SN 22.86 does ("As they grow disenchanted, their passion

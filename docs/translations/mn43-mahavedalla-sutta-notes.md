@@ -25,6 +25,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
+- The measureless release of mind is described with the house friendliness
+  formula from AN 3.65. Its `appamāṇena` is `measureless`, so the formula and
+  the name `measureless release of mind` share one English word.
 - The catechism frame `'X X'ti vuccati. Kittāvatā nu kho ... vuccatī`ti?` is
   rendered `people say, 'X, X.' In what way is ... said to be X?` throughout.
   The doubling is kept because it is how the question is posed, not an

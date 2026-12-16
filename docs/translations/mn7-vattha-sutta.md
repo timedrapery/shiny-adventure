@@ -205,31 +205,29 @@ many soups and many curries, and that will not be an obstacle.
 
 ### The Four Divine Abidings
 
-"With a heart accompanied by friendliness, they pervade one direction,
-then the second, then the third, then the fourth. In the same way above, below,
-across, everywhere, and to all as to themselves, they remain pervading the
-whole world with a heart accompanied by friendliness: expansive, grown
-great, measureless, free from enmity, and free from oppression.
+"They pervade one direction with a heart filled with friendliness, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with friendliness: vast, expansive, measureless, without
+enmity and without ill will.
 
-"With a heart accompanied by kindness towards others, they pervade one
-direction, then the second, then the third, then the fourth. In the same way
-above, below, across, everywhere, and to all as to themselves, they remain
-pervading the whole world with a heart accompanied by kindness towards
-others: expansive, grown great, measureless, free from enmity, and free from
-oppression.
+"They pervade one direction with a heart filled with kindness towards others,
+then the second, then the third, then the fourth. In the same way above,
+below, across, everywhere, for all as for themselves, they keep pervading the
+entire world with a heart filled with kindness towards others: vast,
+expansive, measureless, without enmity and without ill will.
 
-"With a heart accompanied by gladness, they pervade one direction, then
-the second, then the third, then the fourth. In the same way above, below,
-across, everywhere, and to all as to themselves, they remain pervading the
-whole world with a heart accompanied by gladness: expansive, grown
-great, measureless, free from enmity, and free from oppression.
+"They pervade one direction with a heart filled with gladness, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with gladness: vast, expansive, measureless, without
+enmity and without ill will.
 
-"With a heart accompanied by dynamic balance, they pervade one
-direction, then the second, then the third, then the fourth. In the same way
-above, below, across, everywhere, and to all as to themselves, they remain
-pervading the whole world with a heart accompanied by dynamic balance:
-expansive, grown great, measureless, free from enmity, and free from
-oppression.
+"They pervade one direction with a heart filled with dynamic balance, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with dynamic balance: vast, expansive, measureless,
+without enmity and without ill will.
 
 ### Release Through Knowing
 

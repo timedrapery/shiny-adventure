@@ -38,6 +38,27 @@ class TranslationFormulaConsistencyTests(unittest.TestCase):
         self.assertIn("venerable sir", labels)
         self.assertIn("eye and forms formula", labels)
 
+    def test_build_report_flags_old_friendliness_formula_wording(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            repo_root = Path(tmpdir)
+            translations = repo_root / "docs" / "translations"
+            translations.mkdir(parents=True)
+            (translations / "sample.md").write_text(
+                "With a heart accompanied by friendliness, they pervade one direction.\n"
+                "A heart filled with gladness: vast, expansive, boundless, without enmity.\n"
+                "A heart filled with gladness: vast, expansive, measureless, without enmity\n"
+                "and without ill will.\n",
+                encoding="utf-8",
+            )
+
+            report = formula_audit.build_report(repo_root, translations)
+
+        labels = [finding["label"] for finding in report["findings"]]
+        self.assertEqual(
+            sorted(labels),
+            ["friendliness formula heart wording", "friendliness formula qualities"],
+        )
+
     def test_build_report_skips_notes_and_index_files(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             repo_root = Path(tmpdir)

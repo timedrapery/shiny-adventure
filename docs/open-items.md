@@ -27,6 +27,11 @@ change in `CHANGELOG.md`.
 - **`renunciant`** (2026-12-16) renders `samaṇa` on every surface, replacing
   `recluse` and `ascetic`. `ascetic practices` (dhutaṅga) and `wandering
   ascetics` are other words and stay.
+- **The friendliness formula has one wording** (2026-12-16): "pervades one
+  direction with a heart filled with [X] ... vast, expansive, measureless,
+  without enmity and without ill will", from AN 3.65, in AN 3.65, MN 7, MN 43,
+  and MN 99. `appamāṇa` is `measureless`; `boundless` stays with `ananta`.
+  Record: `terms/minor/mettasahagatena-cetasa-pharitva-viharati.json`.
 - **The dependent-arising chain is full sentences** (2026-12-16). Forward
   links read `X is the condition for Y.`; reverse links read `When X
   quenches, Y quenches.` The term records for each link carry the same
@@ -85,9 +90,7 @@ or comprehension.
 
 1. Make the `Before you read` guides plainer, using the taṇhā definition as the
    model: the plain thing first, the house term second.
-2. Write a phrase record for the four-directions friendliness formula and unify
-   AN 3.65, MN 7, MN 43, and MN 99 on the AN 3.65 wording.
-3. Choose the next translation queue; it needs a fresh audit before any sutta
+2. Choose the next translation queue; it needs a fresh audit before any sutta
    is given a position.
 
 ### Tooling

@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,880 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,887 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -443,22 +443,22 @@ meaning and different only in letter.
 Friend, what is the mode of exposition by which these dhammas are different in
 meaning and different in letter?
 
-Friend, a bhikkhu remains pervading one direction with a heart imbued with
-friendliness, and likewise the second, the third, and the fourth. So above,
-below, across, everywhere, to all as to himself, he remains pervading the whole
-world with a heart imbued with friendliness, abundant, expansive, measureless,
-without hostility, without ill will.
+Friend, a bhikkhu pervades one direction with a heart filled with
+friendliness, then the second, then the third, then the fourth. In the same
+way above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with friendliness: vast,
+expansive, measureless, without enmity and without ill will.
 
-He remains pervading with a heart imbued with kindness towards
-others ...
+They pervade one direction with a heart filled with kindness towards others
+...
 
-with a heart imbued with gladness ...
+with a heart filled with gladness ...
 
-He remains pervading one direction with a heart imbued with dynamic
-balance, and likewise the second, the third, and the fourth. So above, below,
-across, everywhere, to all as to himself, he remains pervading the whole world
-with a heart imbued with dynamic balance, abundant, expansive,
-measureless, without hostility, without ill will.
+They pervade one direction with a heart filled with dynamic balance, then the
+second, then the third, then the fourth. In the same way above, below, across,
+everywhere, for all as for themselves, they keep pervading the entire world
+with a heart filled with dynamic balance: vast, expansive, measureless,
+without enmity and without ill will.
 
 Friend, this is called the measureless release of mind.
 
@@ -643,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `d2e60033`
+- **Text last revised:** 2026-12-16 · body version `4788a366`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

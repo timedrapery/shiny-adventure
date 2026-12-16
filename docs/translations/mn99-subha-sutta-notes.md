@@ -20,6 +20,11 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
+- The path to company with divinity uses the house friendliness formula from
+  AN 3.65. The earlier draft gave six adjectives for the five Pali words
+  `vipulena mahaggatena appamāṇena averena abyābajjhena`; it now gives five:
+  `vast, expansive, measureless, without enmity and without ill will`.
+  `measureless` also answers the `deed measured out in a limited way`.
 - `gahaṭṭha` remains `householder` and `pabbajita` remains `renunciant`.
 - The five `nīvaraṇa` members use the repository's
   governed names: `sensual desire`, `ill will`,

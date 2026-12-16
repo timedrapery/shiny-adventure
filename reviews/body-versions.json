@@ -10,8 +10,8 @@
       "revised_on": "2026-12-16"
     },
     "mn7": {
-      "body_sha256": "e33d4501cc5764c896080a626a057bbce557c36e3a5d2e81e801839690d34ec2",
-      "revised_on": "2026-11-09"
+      "body_sha256": "c5ae97dad0c6a0dc97fa7973e8ac679decd3a88de0c1cf13dc64e5a42004a22a",
+      "revised_on": "2026-12-16"
     },
     "mn9": {
       "body_sha256": "1460091093af9a9fffd0f0daaf605c35b37460dd2c0312bdb03531def44efd58",
@@ -54,7 +54,7 @@
       "revised_on": "2026-12-16"
     },
     "mn43": {
-      "body_sha256": "d2e600333caa5ad16248e8f5bf32dcd54edee0751821cd7fa2366ed929ff6e94",
+      "body_sha256": "4788a366fe09dda6b8a5fe04f9141aed99fa090a2a90000c42f886f4ad6cba24",
       "revised_on": "2026-12-16"
     },
     "mn44": {
@@ -74,7 +74,7 @@
       "revised_on": "2026-12-16"
     },
     "mn99": {
-      "body_sha256": "b407a8fa4342ceeacfe5d08084bc47efa6a9e948e5fe642d3996c4bd83600747",
+      "body_sha256": "ed01f747e36aa6adbd5cc56100ff7d54a685ea8e38607fef206e7462b925e21b",
       "revised_on": "2026-12-16"
     },
     "mn113": {
@@ -222,7 +222,7 @@
       "revised_on": "2026-08-24"
     },
     "an3_65": {
-      "body_sha256": "203e69023d6426a0de035a91980894c67b8d26edfa9c0ad389da82fc940212b6",
+      "body_sha256": "f9cd465b6d8262014cf9b7134ed8b97217e09966b91f8ab5fb165a0f4a6d15d4",
       "revised_on": "2026-12-16"
     },
     "an6_19": {
