@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 83 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 84 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -122,6 +122,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 5 min · 824 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>Gain and loss, praise and blame, pleasure and pain happen to everyone. The difference is whether they take over the heart.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="five things to reflect on often an 5.57 upajjhatthabba sutta five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions. ethics and conduct">
+<h2><a href="../suttas/an5-57-upajjhatthabba-sutta/">Five Things to Reflect On Often</a></h2>
+<p class="sutta-card__reference">AN 5.57 · <span lang="pi">Upajjhatthabba Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 9 min · 1,491 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.</p>
 </article>
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="what keeps the world human an 2.9 cariya sutta two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences. getting started · ethics and conduct">
 <h2><a href="../suttas/an2-9-cariya-sutta/">What Keeps the World Human</a></h2>

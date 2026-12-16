@@ -248,7 +248,7 @@ The sixth discourse is finished.
 
 - [← One Arrow, Not Two](sn36-6-salla-sutta.md)
 - [All suttas](index.md)
-- [What Keeps the World Human →](an2-9-cariya-sutta.md)
+- [Five Things to Reflect On Often →](an5-57-upajjhatthabba-sutta.md)
 
 </nav>
 

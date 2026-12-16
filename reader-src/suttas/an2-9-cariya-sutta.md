@@ -143,7 +143,7 @@ The ninth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← When Life Goes Up and Down](an8-6-dutiyalokadhamma-sutta.md)
+- [← Five Things to Reflect On Often](an5-57-upajjhatthabba-sutta.md)
 - [All suttas](index.md)
 - [Eight Streams of Benefit →](an8-39-abhisanda-sutta.md)
 
