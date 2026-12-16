@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2688 |
-| Governed surfaces | 943 |
-| Ungoverned surfaces | 1745 |
+| Distinct surfaces | 2690 |
+| Governed surfaces | 944 |
+| Ungoverned surfaces | 1746 |
 | Coverage by surface | 35.1% |
 | Coverage by occurrence | 56.7% |
 
@@ -36,10 +36,10 @@ single row as a lead rather than a fact.
 | --- | --- |
 | `compound` | 87 |
 | `exact` | 419 |
-| `inflected` | 437 |
-| `none` | 1745 |
+| `inflected` | 438 |
+| `none` | 1746 |
 
-### Ungoverned surfaces by frequency (1745 total)
+### Ungoverned surfaces by frequency (1746 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ That was measured and abandoned — see the note in
 | Document | Headword | Kind | Declared | Preferred |
 | --- | --- | --- | --- | --- |
 | an8-39-abhisanda-sutta-notes.md | `samaṇa` | unlisted | ascetics and brahmins | recluse |
-| dn16-mahaparinibbana-sutta-notes.md | `āyusaṅkhāra` | unlisted | the vitality conditioner | vitality conditioner |
+| dn16-mahaparinibbana-sutta-notes.md | `āyusaṅkhāra` | unlisted | the force of vitality | force of vitality |
 
 ## Review queue
 

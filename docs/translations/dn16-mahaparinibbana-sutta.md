@@ -1435,7 +1435,7 @@ months from now, the Tathāgata will reach final nibbāna."
 ### The Buddha Lets Go of the Vitality Conditioner
 
 Then at the Cāpāla shrine the Buddha, with remembering and clear knowing, let
-go of the vitality conditioner. When he had let it go, there was a great
+go of the force of vitality. When he had let it go, there was a great
 earthquake, terrifying and hair-raising, and the thunder of the heavens burst
 out. Then, understanding what this meant, the Buddha expressed this inspired
 saying at that time:
@@ -1493,8 +1493,8 @@ Next, Ānanda, when the Tathāgata sets rolling the unsurpassed wheel of the
 Dhamma, this earth shakes, quakes, trembles, and shudders. This is the sixth
 cause, the sixth reason, for a great earthquake to happen.
 
-Next, Ānanda, when the Tathāgata, with remembering and clear knowing, lets go
-of the vitality conditioner, this earth shakes, quakes, trembles, and
+Next, Ānanda, when the Tathāgata, with remembering and clear knowing, lets go of
+the force of vitality, this earth shakes, quakes, trembles, and
 shudders. This is the seventh cause, the seventh reason, for a great
 earthquake to happen.
 
@@ -1779,7 +1779,7 @@ When he had said this, I said to Māra the Wicked One: 'Relax, Wicked One. The
 Tathāgata's final nibbāna will not be long. Three months from now, the
 Tathāgata will reach final nibbāna.' And just now, Ānanda, today at the Cāpāla
 shrine, the Tathāgata, with remembering and clear knowing, let go of the
-vitality conditioner."
+force of vitality."
 
 ### Ānanda's Request
 
@@ -2134,7 +2134,7 @@ that what is born, has come to be, is conditioned, and is liable to fall apart
 should not fall apart? That is not possible.
 
 The Tathāgata has given up, spat out, freed, abandoned, and let go of the
-vitality conditioner. He has spoken with certainty: 'The Tathāgata's final
+force of vitality. He has spoken with certainty: 'The Tathāgata's final
 nibbāna will not be long. Three months from now, the Tathāgata will reach
 final nibbāna.' It is not possible that the Tathāgata would take that back for
 the sake of staying alive.

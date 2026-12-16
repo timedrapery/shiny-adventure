@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,897 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,903 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -337,20 +337,20 @@ flame, and its flame appears depending on its light.
 Friend, in just the same way, vitality remains depending on warmth, and warmth
 remains depending on vitality."
 
-### Vitality Conditioners and Felt Dhammas
+### Forces of Vitality and Felt Dhammas
 
-"Friend, are the vitality conditioners the very same as the dhammas that are
-felt, or are the vitality conditioners one thing and the dhammas that are felt
+"Friend, are the forces of vitality the very same as the dhammas that are
+felt, or are the forces of vitality one thing and the dhammas that are felt
 another?"
 
-"Friend, the vitality conditioners are not the very same as the dhammas that
+"Friend, the forces of vitality are not the very same as the dhammas that
 are felt.
 
-For if the vitality conditioners were the very same as the dhammas that are
+For if the forces of vitality were the very same as the dhammas that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
 the cessation of recognition and felt experience.
 
-It is because the vitality conditioners are one thing and the dhammas that are
+It is because the forces of vitality are one thing and the dhammas that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
 entered the cessation of recognition and felt experience."
 
@@ -644,7 +644,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `56766e66`
+- **Text last revised:** 2026-12-16 · body version `4f0f54f0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

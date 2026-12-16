@@ -87,11 +87,11 @@ choices, source calls, and edition notes that govern it.
   as your refuge`. `dīpa` can mean `island` or `lamp`. `Island` fits the
   pairing with `refuge`, a place of safety.
 - `tamatagge` is rendered `will be my very best`.
-- `āyusaṅkhāra` is rendered `the vitality conditioner`, per the
-  `ayu-sankhara` record. Section 2's `jīvitasaṅkhāra` stays `the force of
-  life`, because there is no record for it and `jīvita` (life) is not `āyu`
-  (vitality). This pair is flagged for a ruling: the two could share one
-  rendering if the records are aligned.
+- `āyusaṅkhāra` is rendered `the force of vitality`, and section 2's
+  `jīvitasaṅkhāra` is `the force of life`. By editorial ruling (2026-12-16)
+  the two are a matched pair: close in meaning, but not the same word, because
+  `jīvita` (life) is not `āyu` (vitality). The `ayu-sankhara` record and MN 43
+  were changed to match.
 - `kappa` in `kappaṃ vā tiṭṭheyya kappāvasesaṃ vā` is rendered `an eon or the
   rest of an eon`. The word can also mean a full lifespan. The translation
   keeps the plain sense and does not settle the debate.
@@ -107,7 +107,7 @@ choices, source calls, and edition notes that govern it.
   example, `sappāṭihāriyaṃ dhammaṃ desessanti` is `teach the Dhamma
   convincingly`. The Pali double negative `na tāva … yāva … na` is rendered
   `until`.
-- The udāna after the vitality conditioner is let go is rendered closely. Its
+- The udāna after the force of vitality is let go is rendered closely. Its
   `tulam atulañca` is `the measured and the unmeasured`, and `kavacam iva
   attasambhavaṃ` is `the shell of self-existence like armor`.
 - `abhibhāyatana` is rendered `dimension of mastery`. The colour similes keep

@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,266 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,270 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -1459,7 +1459,7 @@ months from now, the Tathāgata will reach final nibbāna."
 ### The Buddha Lets Go of the Vitality Conditioner
 
 Then at the Cāpāla shrine the Buddha, with remembering and clear knowing, let
-go of the vitality conditioner. When he had let it go, there was a great
+go of the force of vitality. When he had let it go, there was a great
 earthquake, terrifying and hair-raising, and the thunder of the heavens burst
 out. Then, understanding what this meant, the Buddha expressed this inspired
 saying at that time:
@@ -1517,8 +1517,8 @@ Next, Ānanda, when the Tathāgata sets rolling the unsurpassed wheel of the
 Dhamma, this earth shakes, quakes, trembles, and shudders. This is the sixth
 cause, the sixth reason, for a great earthquake to happen.
 
-Next, Ānanda, when the Tathāgata, with remembering and clear knowing, lets go
-of the vitality conditioner, this earth shakes, quakes, trembles, and
+Next, Ānanda, when the Tathāgata, with remembering and clear knowing, lets go of
+the force of vitality, this earth shakes, quakes, trembles, and
 shudders. This is the seventh cause, the seventh reason, for a great
 earthquake to happen.
 
@@ -1803,7 +1803,7 @@ When he had said this, I said to Māra the Wicked One: 'Relax, Wicked One. The
 Tathāgata's final nibbāna will not be long. Three months from now, the
 Tathāgata will reach final nibbāna.' And just now, Ānanda, today at the Cāpāla
 shrine, the Tathāgata, with remembering and clear knowing, let go of the
-vitality conditioner."
+force of vitality."
 
 ### Ānanda's Request
 
@@ -2158,7 +2158,7 @@ that what is born, has come to be, is conditioned, and is liable to fall apart
 should not fall apart? That is not possible.
 
 The Tathāgata has given up, spat out, freed, abandoned, and let go of the
-vitality conditioner. He has spoken with certainty: 'The Tathāgata's final
+force of vitality. He has spoken with certainty: 'The Tathāgata's final
 nibbāna will not be long. Three months from now, the Tathāgata will reach
 final nibbāna.' It is not possible that the Tathāgata would take that back for
 the sake of staying alive.
@@ -4010,7 +4010,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-15 · body version `5c016b12`
+- **Text last revised:** 2026-12-16 · body version `51acd3f3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
