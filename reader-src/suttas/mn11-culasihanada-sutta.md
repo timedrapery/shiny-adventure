@@ -43,9 +43,9 @@ The Buddha said this:
 
 ### The Lion's Roar
 
-"Bhikkhus, only here is there a recluse; only here a second recluse; only here
-a third recluse; only here a fourth recluse. Other schools are empty of
-recluses.
+"Bhikkhus, only here is there a renunciant; only here a second renunciant; only here
+a third renunciant; only here a fourth renunciant. Other schools are empty of
+renunciants.
 
 Bhikkhus, that is how you should rightly roar your lion's roar.
 
@@ -53,8 +53,8 @@ Bhikkhus, that is how you should rightly roar your lion's roar.
 
 Bhikkhus, wanderers of other schools may say: 'And on
 what confidence, on what strength, do the venerable ones say this — that only
-here is there a recluse, only here a second, only here a third, only here a
-fourth, and that other schools are empty of recluses?'
+here is there a renunciant, only here a second, only here a third, only here a
+fourth, and that other schools are empty of renunciants?'
 
 Wanderers of other schools who speak that way should be told: 'Friends, four
 things have been declared by the Buddha, who knows and sees, the arahant, the
@@ -137,13 +137,13 @@ delights in proliferation.'
 There are these two views, bhikkhus: the view of becoming and the view of
 non-becoming.
 
-Any recluses or brahmins who cleave to the view of becoming, who have gone
+Any renunciants or brahmins who cleave to the view of becoming, who have gone
 over to it and hold to it, are opposed to the view of non-becoming.
 
-Any recluses or brahmins who cleave to the view of non-becoming, who have gone
+Any renunciants or brahmins who cleave to the view of non-becoming, who have gone
 over to it and hold to it, are opposed to the view of becoming.
 
-Any recluses or brahmins who do not discern, as they have come to be, the
+Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they have passion, they have aversion, they have delusion, they
 have ignorant wanting, they take things personally, they do not understand,
@@ -151,7 +151,7 @@ they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
 
-Any recluses or brahmins who do discern, as they have come to be, the arising,
+Any renunciants or brahmins who do discern, as they have come to be, the arising,
 the vanishing, the gratification, the danger, and the escape of these two
 views — they are free of passion, free of aversion, free of delusion, free of
 ignorant wanting, they do not take things personally, they understand, they
@@ -169,7 +169,7 @@ What four?
 Taking sensuality personally, taking views personally, taking habits and
 observances personally, and taking self-doctrine personally.
 
-There are some recluses and brahmins, bhikkhus, who claim to teach the full
+There are some renunciants and brahmins, bhikkhus, who claim to teach the full
 understanding of all taking personally. They do not rightly describe the
 full understanding of all taking personally: they describe the full
 understanding of taking sensuality personally, but not of taking views
@@ -178,28 +178,28 @@ self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern three of these as they
+Because those good renunciants and brahmins do not discern three of these as they
 have come to be. So although they claim to teach the full understanding of all
 taking personally, they do not rightly describe it.
 
-There are some recluses and brahmins who claim to teach the full understanding
+There are some renunciants and brahmins who claim to teach the full understanding
 of all taking personally. They describe the full understanding of taking
 sensuality personally and of taking views personally, but not of taking habits
 and observances personally, not of taking self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern two of these as they
+Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
-There are some recluses and brahmins who claim to teach the full understanding
+There are some renunciants and brahmins who claim to teach the full understanding
 of all taking personally. They describe the full understanding of taking
 sensuality personally, of taking views personally, and of taking habits and
 observances personally, but not of taking self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern one of these as it has
+Because those good renunciants and brahmins do not discern one of these as it has
 come to be.
 
 ### Why Confidence There Does Not Lead Anywhere
@@ -347,7 +347,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
-<dt><dfn>recluses</dfn></dt>
+<dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
@@ -365,7 +365,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `0cdf7860`
+- **Text last revised:** 2026-12-16 · body version `ef09471c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -402,7 +402,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
-*[recluses]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."

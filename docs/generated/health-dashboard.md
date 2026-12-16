@@ -82,13 +82,12 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 120 |
-| Declared renderings | 864 |
-| Findings | 2 |
+| Documents declaring renderings | 119 |
+| Declared renderings | 863 |
+| Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |
 | --- | --- | --- | --- | --- |
-| an8-39-abhisanda-sutta-notes.md | `samaṇa` | unlisted | ascetics and brahmins | recluse |
 | dn16-mahaparinibbana-sutta-notes.md | `āyusaṅkhāra` | unlisted | the force of vitality | force of vitality |
 
 ## Review queue
@@ -145,7 +144,7 @@ state is visible rather than inferred from silence.
 | --- | --- |
 | Surfaces in the cohort | 12 |
 | Source fidelity signed off | 2 |
-| Human read-aloud complete | 12 |
+| Human read-aloud complete | 11 |
 | Newcomer reviews recorded | 0 |
 | Newcomer reviews counting for the current body | 0 |
 | Surfaces validated | 0 |

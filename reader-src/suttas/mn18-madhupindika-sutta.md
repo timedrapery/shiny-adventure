@@ -54,11 +54,11 @@ with him.
 After they had exchanged greetings and polite conversation, he stood to one
 side, leaned on his staff, and said to the Buddha:
 
-"What does the ascetic say? What does he declare?"
+"What does the renunciant say? What does he declare?"
 
 "Friend, I speak in such a way that a person does not quarrel with anyone in
 the world with its gods, Māras, and Brahmās, among this population with its
-ascetics and brahmins, its gods and humans. And I speak in such a way that
+renunciants and brahmins, its gods and humans. And I speak in such a way that
 recognitions do not underlie that brahmin living detached from sensuality, free
 from doubt, with uncertainty cut off, with ignorant wanting worn away in every
 kind of becoming.
@@ -78,7 +78,7 @@ Then one bhikkhu said to him:
 
 "But, bhante, how does the Buddha speak without quarreling with anyone in the
 world with its gods, Māras, and Brahmās, among this population with its
-ascetics and brahmins, its gods and humans?
+renunciants and brahmins, its gods and humans?
 
 And how is it that recognitions do not underlie the Buddha, that brahmin living
 detached from sensuality, free from doubt, with uncertainty cut off,
@@ -269,7 +269,7 @@ That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (22)</summary>
+<summary>Words used in this translation (23)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -305,6 +305,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -323,7 +325,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-11-10 · body version `b82f8425`
+- **Text last revised:** 2026-12-16 · body version `2fab0c6c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -357,6 +359,7 @@ Buddha had said.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[underlying tendency]: A reactive pattern that isn't necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.

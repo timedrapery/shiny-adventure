@@ -25,7 +25,7 @@ source-audit calls, and edition notes that govern it.
   argumentation (`takka`), inference (`naya`), thinking through the apparent
   reasons (`ākāraparivitakka`), agreeing with a view after reflecting on it
   (`diṭṭhinijjhānakkhanti`), the apparent competence of a speaker
-  (`bhabbarūpatā`), and 'this recluse is our teacher' (`samaṇo no garū`).
+  (`bhabbarūpatā`), and 'this renunciant is our teacher' (`samaṇo no garū`).
   The instruction does not say these are wrong in themselves — it says they
   are each insufficient alone as grounds for accepting or rejecting a
   teaching. The criterion that does count: knowing for oneself whether these
@@ -167,8 +167,9 @@ source-audit calls, and edition notes that govern it.
   ten criteria and four consolations retain their intentional repetition.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-11); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-11 read was for an
+  earlier body; the 2026-12-16 `renunciant` ruling reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

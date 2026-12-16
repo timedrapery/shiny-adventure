@@ -43,11 +43,11 @@ with him.
 After they had exchanged greetings and polite conversation, he stood to one
 side, leaned on his staff, and said to the Buddha:
 
-"What does the ascetic say? What does he declare?"
+"What does the renunciant say? What does he declare?"
 
 "Friend, I speak in such a way that a person does not quarrel with anyone in
 the world with its gods, Māras, and Brahmās, among this population with its
-ascetics and brahmins, its gods and humans. And I speak in such a way that
+renunciants and brahmins, its gods and humans. And I speak in such a way that
 recognitions do not underlie that brahmin living detached from sensuality, free
 from doubt, with uncertainty cut off, with ignorant wanting worn away in every
 kind of becoming.
@@ -67,7 +67,7 @@ Then one bhikkhu said to him:
 
 "But, bhante, how does the Buddha speak without quarreling with anyone in the
 world with its gods, Māras, and Brahmās, among this population with its
-ascetics and brahmins, its gods and humans?
+renunciants and brahmins, its gods and humans?
 
 And how is it that recognitions do not underlie the Buddha, that brahmin living
 detached from sensuality, free from doubt, with uncertainty cut off,

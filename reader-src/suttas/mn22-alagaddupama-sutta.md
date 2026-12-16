@@ -435,11 +435,11 @@ very life, bhikkhus, I say the Tathāgata is not to be traced.
 
 ### What I Describe Is Suffering and Its Cessation
 
-Although I state and assert this, some recluses and brahmins misrepresent me
-with a false and untrue claim: 'The recluse Gotama is an annihilationist — he
+Although I state and assert this, some renunciants and brahmins misrepresent me
+with a false and untrue claim: 'The renunciant Gotama is an annihilationist — he
 describes the cutting off, destruction, and non-existence of an existing
 being.' That is not what I am, and not what I say — yet those venerable
-recluses and brahmins misrepresent me in this way. In the past, as today,
+renunciants and brahmins misrepresent me in this way. In the past, as today,
 bhikkhus, what I describe is suffering and the cessation of suffering.
 
 If others abuse, attack, harass, and trouble the Tathāgata because of this,
@@ -581,10 +581,10 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
-<dt><dfn>recluses</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>sensual desire</dfn></dt>
@@ -609,7 +609,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn22-alagaddupama-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `f7326795`
+- **Text last revised:** 2026-12-16 · body version `21cfc4d9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2022) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -654,8 +654,8 @@ The second discourse is finished.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
-*[recluses]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.

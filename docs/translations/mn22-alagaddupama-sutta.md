@@ -433,11 +433,11 @@ very life, bhikkhus, I say the Tathāgata is not to be traced.
 
 ### What I Describe Is Suffering and Its Cessation
 
-Although I state and assert this, some recluses and brahmins misrepresent me
-with a false and untrue claim: 'The recluse Gotama is an annihilationist — he
+Although I state and assert this, some renunciants and brahmins misrepresent me
+with a false and untrue claim: 'The renunciant Gotama is an annihilationist — he
 describes the cutting off, destruction, and non-existence of an existing
 being.' That is not what I am, and not what I say — yet those venerable
-recluses and brahmins misrepresent me in this way. In the past, as today,
+renunciants and brahmins misrepresent me in this way. In the past, as today,
 bhikkhus, what I describe is suffering and the cessation of suffering.
 
 If others abuse, attack, harass, and trouble the Tathāgata because of this,

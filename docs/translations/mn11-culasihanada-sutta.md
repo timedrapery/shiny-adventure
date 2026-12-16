@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: the four `upādāna` types keep
   their governed compound renderings, which are not currently consistent with
   each other; see the re-audit call in the notes. `upādāna` itself is `taking
-  personally`; `samaṇa` is `recluse`; `paribbājaka` is `wanderer`; `papañca` is
+  personally`; `samaṇa` is `renunciant`; `paribbājaka` is `wanderer`; `papañca` is
   `proliferation`; `pariññā` is `full understanding`; `pasāda` takes its
   recorded alternate `confidence` rather than the `clarity` default; and the
   fourfold source question reuses the wording established in
@@ -37,9 +37,9 @@ The Buddha said this:
 
 ### The Lion's Roar
 
-"Bhikkhus, only here is there a recluse; only here a second recluse; only here
-a third recluse; only here a fourth recluse. Other schools are empty of
-recluses.
+"Bhikkhus, only here is there a renunciant; only here a second renunciant; only here
+a third renunciant; only here a fourth renunciant. Other schools are empty of
+renunciants.
 
 Bhikkhus, that is how you should rightly roar your lion's roar.
 
@@ -47,8 +47,8 @@ Bhikkhus, that is how you should rightly roar your lion's roar.
 
 Bhikkhus, wanderers of other schools may say: 'And on
 what confidence, on what strength, do the venerable ones say this — that only
-here is there a recluse, only here a second, only here a third, only here a
-fourth, and that other schools are empty of recluses?'
+here is there a renunciant, only here a second, only here a third, only here a
+fourth, and that other schools are empty of renunciants?'
 
 Wanderers of other schools who speak that way should be told: 'Friends, four
 things have been declared by the Buddha, who knows and sees, the arahant, the
@@ -131,13 +131,13 @@ delights in proliferation.'
 There are these two views, bhikkhus: the view of becoming and the view of
 non-becoming.
 
-Any recluses or brahmins who cleave to the view of becoming, who have gone
+Any renunciants or brahmins who cleave to the view of becoming, who have gone
 over to it and hold to it, are opposed to the view of non-becoming.
 
-Any recluses or brahmins who cleave to the view of non-becoming, who have gone
+Any renunciants or brahmins who cleave to the view of non-becoming, who have gone
 over to it and hold to it, are opposed to the view of becoming.
 
-Any recluses or brahmins who do not discern, as they have come to be, the
+Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they have passion, they have aversion, they have delusion, they
 have ignorant wanting, they take things personally, they do not understand,
@@ -145,7 +145,7 @@ they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
 
-Any recluses or brahmins who do discern, as they have come to be, the arising,
+Any renunciants or brahmins who do discern, as they have come to be, the arising,
 the vanishing, the gratification, the danger, and the escape of these two
 views — they are free of passion, free of aversion, free of delusion, free of
 ignorant wanting, they do not take things personally, they understand, they
@@ -163,7 +163,7 @@ What four?
 Taking sensuality personally, taking views personally, taking habits and
 observances personally, and taking self-doctrine personally.
 
-There are some recluses and brahmins, bhikkhus, who claim to teach the full
+There are some renunciants and brahmins, bhikkhus, who claim to teach the full
 understanding of all taking personally. They do not rightly describe the
 full understanding of all taking personally: they describe the full
 understanding of taking sensuality personally, but not of taking views
@@ -172,28 +172,28 @@ self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern three of these as they
+Because those good renunciants and brahmins do not discern three of these as they
 have come to be. So although they claim to teach the full understanding of all
 taking personally, they do not rightly describe it.
 
-There are some recluses and brahmins who claim to teach the full understanding
+There are some renunciants and brahmins who claim to teach the full understanding
 of all taking personally. They describe the full understanding of taking
 sensuality personally and of taking views personally, but not of taking habits
 and observances personally, not of taking self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern two of these as they
+Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
-There are some recluses and brahmins who claim to teach the full understanding
+There are some renunciants and brahmins who claim to teach the full understanding
 of all taking personally. They describe the full understanding of taking
 sensuality personally, of taking views personally, and of taking habits and
 observances personally, but not of taking self-doctrine personally.
 
 Why is that?
 
-Because those good recluses and brahmins do not discern one of these as it has
+Because those good renunciants and brahmins do not discern one of these as it has
 come to be.
 
 ### Why Confidence There Does Not Lead Anywhere

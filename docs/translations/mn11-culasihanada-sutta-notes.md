@@ -14,7 +14,7 @@ source-audit calls, and edition notes that govern it.
   `pasāda`, `rāga`, `dosa`, `moha`, `taṇhā`, `vijjā`, and `avijjā`, together
   with the fourfold source question established in SN 12.11.
 - Working method: the discourse was governed as one argument that starts from a
-  claim about who counts as a recluse and ends by grounding that claim in the
+  claim about who counts as a renunciant and ends by grounding that claim in the
   full understanding of taking personally, rather than as a polemic with a
   doctrinal appendix.
 
@@ -28,7 +28,7 @@ source-audit calls, and edition notes that govern it.
 - `pasāda` takes its recorded alternate `confidence` rather than the `clarity`
   default. The passage is about confidence in a teacher and a teaching, and
   `clarity about the Teacher` does not say that.
-- `samaṇa` is `recluse` and `paribbājaka` is `wanderer`, both governed, which
+- `samaṇa` is `renunciant` and `paribbājaka` is `wanderer`, both governed, which
   keeps the two groups distinct throughout the exchange.
 - `niṭṭhā` is rendered `goal`. Ungoverned. The question the discourse turns on
   is whether there is one goal or many, and `culmination` or `consummation`

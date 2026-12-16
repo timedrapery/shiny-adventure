@@ -45,7 +45,7 @@ wished for, loved, and agreeable, to welfare and ease.
 
 There are five gifts, bhikkhus—great gifts, known to be foremost, known to be
 long-standing, known to belong to an old lineage, ancient, uncorrupted, never
-corrupted before, not corrupted now, and never to be corrupted; and recluses
+corrupted before, not corrupted now, and never to be corrupted; and renunciants
 and brahmins who have discernment do not fault them.
 
 Which five?
@@ -60,7 +60,7 @@ freedom from enmity, and freedom from affliction without limit.
 This is the first gift, bhikkhus, a great gift, known to be foremost, known to
 be long-standing, known to belong to an old lineage, ancient, uncorrupted,
 never corrupted before, not corrupted now, and never to be corrupted; and
-recluses and brahmins who have discernment do not fault it.
+renunciants and brahmins who have discernment do not fault it.
 
 And this is the fourth stream of benefit, a stream of what is wholesome, food
 for ease. It is heavenly, it ripens in ease, it leads to heaven, and it leads
@@ -92,7 +92,7 @@ affliction without limit.
 This is the fifth gift, bhikkhus, a great gift, known to be foremost, known to
 be long-standing, known to belong to an old lineage, ancient, uncorrupted,
 never corrupted before, not corrupted now, and never to be corrupted; and
-recluses and brahmins who have discernment do not fault it.
+renunciants and brahmins who have discernment do not fault it.
 
 And this is the eighth stream of benefit, a stream of what is wholesome, food
 for ease. It is heavenly, it ripens in ease, it leads to heaven, and it leads
