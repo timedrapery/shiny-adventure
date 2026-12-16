@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,255 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,253 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -420,7 +420,7 @@ unification of mind. As long as the bhikkhus share such conduct with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
-There is a view that is noble and leads out. It leads the one who acts on it
+There is a view that is noble and leads out. It leads whoever acts on it
 to the complete ending of dissatisfaction. As long as the bhikkhus share
 such a view with their companions in the spiritual life, both in public and
 in private, they can expect only growth, not decline.
@@ -964,7 +964,7 @@ awakening.
 ### The Mirror of the Dhamma
 
 Ānanda, it is not surprising that a human being should die. But if you come to
-the Tathāgata and ask about each one who dies, that is tiresome for the
+the Tathāgata and ask about each person who dies, that is tiresome for the
 Tathāgata.
 
 So, Ānanda, I will teach you a way of teaching called the mirror of the
@@ -4012,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `41588a67`
+- **Text last revised:** 2026-12-16 · body version `2b793605`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

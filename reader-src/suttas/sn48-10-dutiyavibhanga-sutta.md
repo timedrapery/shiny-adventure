@@ -7,7 +7,7 @@
 
 *SN 48.10, the Dutiyavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 642 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 639 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -102,23 +102,22 @@ A noble disciple makes relinquishment the object, gains unification of mind,
 gains directness of heart.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, they enter
-and remain in the first mental theme, which has thinking and pondering, and
-the rejoicing and satisfaction born of seclusion.
+and remain in the first mental theme, with thinking and pondering, and with
+rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of the heart, they enter and remain in the second mental
-theme, without thinking and pondering, with the rejoicing and satisfaction
-born of unification.
+singleness of mind, they enter and remain in the second mental theme, without
+thinking and pondering, with rejoicing and satisfaction born of unification.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body. They enter and
-remain in the third mental theme, of which the noble ones say: 'One of dynamic
-balance and remembering stays satisfied.'
+remain in the third mental theme, of which the noble ones say: 'Someone with
+dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and discomfort, and with the earlier
-ending of gladness and sadness, they enter and remain in the fourth mental
-theme, without discomfort and without satisfaction, purified by dynamic
-balance and remembering.
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, they enter and remain in the fourth mental
+theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 Bhikkhus, this is called the faculty of unification.
 
@@ -141,7 +140,7 @@ Bhikkhus, this is called the faculty of discernment.
 Bhikkhus, these are the five faculties."
 
 <details class="reader-terms">
-<summary>Words used in this translation (30)</summary>
+<summary>Words used in this translation (31)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -189,6 +188,8 @@ Bhikkhus, these are the five faculties."
 <dd>This project&#x27;s rendering of &quot;vossagga&quot; -- letting go, in the sense of releasing a hold rather than pushing something away.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dt><dfn>singleness of mind</dfn></dt>
+<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unification</dfn></dt>
@@ -211,7 +212,7 @@ Bhikkhus, these are the five faculties."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn48-10-dutiyavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `d0210cd9`
+- **Text last revised:** 2026-12-16 · body version `77bfe356`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2048.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -250,6 +251,7 @@ Bhikkhus, these are the five faculties."
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[relinquishment]: This project's rendering of "vossagga" -- letting go, in the sense of releasing a hold rather than pushing something away.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
 *[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.

@@ -721,24 +721,23 @@ longer undecided about wholesome qualities, and they cleanse the heart
 of doubt.
 
 They have abandoned these five hindrances, the corruptions of the heart
-that weaken discernment. Then, secluded from sense pleasures, secluded
-from unwholesome qualities, they enter and remain in the first mental theme —
-with placing the mind, keeping it there — with rejoicing and satisfaction born
-of seclusion.
+that weaken discernment. Then, quite secluded from sensuality, secluded from
+unwholesome dhammas, they enter and remain in the first mental theme, with
+thinking and pondering, and with rejoicing and satisfaction born of seclusion.
 
-With the settling of placing and keeping the mind, internally confident, with
-singleness of heart, without placing and keeping the mind, they enter and
-remain in the second mental theme with rejoicing and satisfaction born of
-unification.
+With the subsiding of thinking and pondering, with inner clarity and
+singleness of mind, they enter and remain in the second mental theme, without
+thinking and pondering, with rejoicing and satisfaction born of unification.
 
-With the fading of rejoicing they remain equanimous, remembering and clearly
-knowing, and experience satisfaction with the body — what the noble ones
-describe as 'equanimous, remembering, living well' — and they enter and remain
-in the third mental theme.
+With the fading of rejoicing they remain in dynamic balance, remembering and
+clearly knowing, and experience satisfaction in the body, and they enter and
+remain in the third mental theme, of which the noble ones say: 'Someone with
+dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and distress, and with the prior ending of
-gladness and grief, they enter and remain in the fourth mental theme — neither
-satisfaction nor distress, with purity of equanimity and remembering.
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, they enter and remain in the fourth mental
+theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 ### Freedom Through the Ending of Craving
 

@@ -192,21 +192,22 @@ slip, the body was tranquil and undisturbed, and the heart was
 well-unified and direct.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, I entered
-and remained in the first mental theme, with thinking and pondering, with
+and remained in the first mental theme, with thinking and pondering, and with
 rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, I entered and remained in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+singleness of mind, I entered and remained in the second mental theme,
+without thinking and pondering, with rejoicing and satisfaction born of
+unification.
 
 With the fading of rejoicing, I remained in dynamic balance, remembering and
-clearly knowing, and I experienced ease in the body. I entered and remained in
-the third mental theme, of which the noble ones say: 'One of dynamic balance
-and remembering stays at ease.'
+clearly knowing, and I experienced satisfaction in the body. I entered and
+remained in the third mental theme, of which the noble ones say: 'Someone with
+dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of ease and discomfort, and with the earlier ending of
-gladness and sadness, I entered and remained in the fourth mental theme,
-without discomfort and without ease, purified by dynamic balance and
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, I entered and remained in the fourth mental
+theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 With the heart well-unified, purified, bright, stainless, free
@@ -412,7 +413,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn19-dvedhavitakka-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `be7796b4`
+- **Text last revised:** 2026-12-16 · body version `35fae2a6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2019) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

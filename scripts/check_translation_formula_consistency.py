@@ -26,6 +26,10 @@ FLAGGED_PATTERNS: dict[str, re.Pattern[str]] = {
     "forms knowable by the eye": re.compile(r"(?<![Vv]isible )forms knowable by the eye\b"),
     "right knowing": re.compile(r"\bright knowing\b"),
     "neutral third-register wording": re.compile(r"\bneutral\s+feeling\b"),
+    "mental theme placing wording": re.compile(r"placing\s+and\s+keeping\s+the\s+mind|placing\s+the\s+mind,\s+keeping\s+it\s+there"),
+    "mental theme equanimous wording": re.compile(r"\bequanimous,\s+remembering\b|\bpurity\s+of\s+equanimity\b"),
+    "mental theme third saying": re.compile(r"dynamic\s+balance\s+and\s+remembering\s+stays\s+(?:at\s+ease|satisfied)"),
+    "mental theme fourth wording": re.compile(r"fourth\s+mental\s+theme,?\s+(?:—\s+|:\s+)?(?:without\s+discomfort|neither\s+satisfaction\s+nor\s+distress|neither\s+painful\s+nor\s+pleasant|which\s+is\s+neither)"),
     "observing feelings in relation to feelings": re.compile(
         r"observing\s+feelings\s+in\s+relation\s+to\s+feelings"
     ),
@@ -64,6 +68,10 @@ PATTERN_GUIDANCE: dict[str, str] = {
     "forms knowable by the eye": "Use `visible forms knowable by the eye` in eye-door sequence explanation.",
     "right knowing": "Use `right knowledge` for `sammā-ñāṇa` in translation surfaces.",
     "neutral third-register wording": "Use `mixed feeling` for the third vedanā register.",
+    "mental theme placing wording": "Use `thinking and pondering` for vitakka and vicāra in the mental-theme formulas.",
+    "mental theme equanimous wording": "Use `dynamic balance` for upekkhā in the mental-theme formulas.",
+    "mental theme third saying": "Use `Someone with dynamic balance and remembering lives in satisfaction.` in the third mental theme.",
+    "mental theme fourth wording": "Use `neither unpleasant nor pleasant, purified by dynamic balance and remembering` in the fourth mental theme.",
     "observing feelings in relation to feelings": "Use `observing feeling in relation to feeling` in satipaṭṭhāna formulas.",
     "tanha formula desire wording": "Use `that ignorant wanting that leads to renewed becoming` in the SN 56.11 taṇhā-definition line.",
     "tanha formula rebirth shorthand": "Keep `ponobbhavikā` in renewed-becoming language in the governed taṇhā-definition formula; do not flatten it to `causes rebirth`.",

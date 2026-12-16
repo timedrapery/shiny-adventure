@@ -114,9 +114,10 @@ source-audit calls, and edition notes that govern it.
   preserved the rival-teacher sequence, gradual training, hindrance clearing,
   four mental themes, higher knowings, and outflow-ending formulas.
 - Governed wording left unchanged: `for someone living at home` and `restrained by
-  restraint in the pātimokkha` in the going-forth formula, and `One of dynamic
-  balance and remembering stays at ease` in the third-theme formula, remain
-  source-facing pending any policy-level revision.
+  restraint in the pātimokkha` in the going-forth formula, remain
+  source-facing pending any policy-level revision. The third-theme saying now
+  reads `Someone with dynamic balance and remembering lives in satisfaction.`
+  under the 2026-12-16 mental-theme ruling.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
 - Human read-aloud usability review: pending.

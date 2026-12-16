@@ -7,7 +7,7 @@
 
 *MN 119, the Kāyagatāsati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,083 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,093 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -156,9 +156,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality and unwholesome dhammas, a bhikkhu enters and
-remains in the first mental theme, with thinking and pondering, and with
-rejoicing and satisfaction born of seclusion.
+Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+enters and remains in the first mental theme, with thinking and pondering, and
+with rejoicing and satisfaction born of seclusion.
 
 They drench, steep, fill, and suffuse this very body with rejoicing and
 satisfaction born of seclusion, so no part of the whole body remains untouched.
@@ -174,9 +174,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Second Mental Theme
 
-With thinking and pondering stilled, with inner clarity and singleness of
-mind, a bhikkhu enters and remains in the second mental theme, with rejoicing
-and satisfaction born of unification.
+With the subsiding of thinking and pondering, with inner clarity and
+singleness of mind, a bhikkhu enters and remains in the second mental theme,
+without thinking and pondering, with rejoicing and satisfaction born of
+unification.
 
 They fill and suffuse this very body with rejoicing and satisfaction born of
 unification, so no part remains untouched.
@@ -193,9 +194,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 ### The Third Mental Theme
 
 With the fading of rejoicing, a bhikkhu remains in dynamic balance,
-remembering and clearly knowing, and experiences ease in the body. They enter
-and remain in the third mental theme, of which the noble ones say: 'A person of
-dynamic balance and remembering stays at ease.'
+remembering and clearly knowing, and experiences satisfaction in the body.
+They enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
 
 They fill and suffuse this very body with satisfaction free of rejoicing, so no
 part remains untouched.
@@ -211,9 +212,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Fourth Mental Theme
 
-With ease and discomfort abandoned, and with gladness and sadness already
-ended, a bhikkhu enters and remains in the fourth mental theme, without
-discomfort or ease, purified by dynamic balance and remembering.
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, a bhikkhu enters and remains in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 They sit suffusing this very body with a pure and bright mind, so no part of the
 whole body remains untouched.
@@ -313,7 +315,7 @@ words.
 The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (27)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -339,6 +341,8 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dt><dfn>dissatisfaction</dfn></dt>
+<dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>fading</dfn></dt>
@@ -375,7 +379,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-11-08 · body version `dfdbf65a`
+- **Text last revised:** 2026-12-16 · body version `9a353904`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -403,6 +407,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.

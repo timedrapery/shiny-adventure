@@ -9,9 +9,9 @@ This workboard turns the
 handoff-ready queue. The JSON ledger remains authoritative; this page is the
 human-readable operating view.
 
-Current state: **0 of 60 newcomer sessions recorded** and **7 of 12 read-aloud
+Current state: **0 of 60 newcomer sessions recorded** and **6 of 12 read-aloud
 reviews complete**. The read-aloud gates for AN 3.65, SN 12.44, SN 36.6,
-SN 22.59, and SN 56.11 reopened when the 2026-12-16 rulings changed their wording; each
+SN 22.59, SN 56.11, and MN 19 reopened when the 2026-12-16 rulings changed their wording; each
 needs a fresh full read. Source-fidelity review is signed off for none of the
 twelve cohort texts. SN 36.6 and SN 22.59 were signed off, but the 2026-12-16
 `feeling` ruling changed their wording; only the changed lines need
@@ -58,7 +58,7 @@ needs one reviewer and a voice, and all three pilot texts together are about
 twenty minutes of reading. Generate a kit with
 `python scripts/read_aloud_kit.py --surface sn36_6` and follow
 [Read-aloud review](../docs/newcomer-review-protocol.md#read-aloud-review).
-Seven of the twelve read-aloud reviews are complete. If a text's wording changes,
+Six of the twelve read-aloud reviews are complete. If a text's wording changes,
 its read-aloud gate reopens and needs a fresh full read.
 Evaluate this pilot before recruiting for the remaining nine texts; all three
 pilot texts already carry the reader feedback controls on the public site.
@@ -74,7 +74,7 @@ pilot texts already carry the reader feedback controls on the public site.
 | MN 63 | [The Man Struck by a Poisoned Arrow](https://timedrapery.github.io/shiny-adventure/suttas/mn63-culamalukya-sutta/) | complete | 0/5 | 0/4 |
 | SN 56.11 | [The First Teaching](https://timedrapery.github.io/shiny-adventure/suttas/sn56-11-dhammacakkappavattana-sutta/) | pending | 0/5 | 0/4 |
 | SN 22.59 | [What Is Fit to Call Self?](https://timedrapery.github.io/shiny-adventure/suttas/sn22-59-anattalakkhana-sutta/) | pending | 0/5 | 0/4 |
-| MN 19 | [Two Kinds of Thinking](https://timedrapery.github.io/shiny-adventure/suttas/mn19-dvedhavitakka-sutta/) | complete | 0/5 | 0/4 |
+| MN 19 | [Two Kinds of Thinking](https://timedrapery.github.io/shiny-adventure/suttas/mn19-dvedhavitakka-sutta/) | pending | 0/5 | 0/4 |
 | SN 12.44 | [How the World Arises—and Ends](https://timedrapery.github.io/shiny-adventure/suttas/sn12-44-loka-sutta/) | pending | 0/5 | 0/4 |
 
 ## Recording a completed session

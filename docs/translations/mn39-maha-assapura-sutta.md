@@ -286,9 +286,9 @@ freedom, and safe ground.
 ### The Four Mental Themes
 
 Giving up these five hindrances — corruptions of the heart that
-weaken discernment — secluded from sensual pleasures, secluded from
-unskillful qualities, they enter and remain in the first mental theme: with
-thinking and pondering, with rejoicing and satisfaction born of seclusion.
+weaken discernment — quite secluded from sensuality, secluded from unwholesome
+dhammas, they enter and remain in the first mental theme, with thinking and
+pondering, and with rejoicing and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with rejoicing and
 satisfaction born of seclusion, so that no part of the whole body goes
@@ -303,9 +303,9 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with rejoicing and satisfaction born of seclusion, so that no part
 of the whole body goes undrenched with rejoicing and satisfaction born of seclusion.
 
-Furthermore, bhikkhus, with the stilling of thinking and pondering, with
-internal clarity, the heart single, without thinking and pondering, a
-bhikkhu enters and remains in the second mental theme: with rejoicing and
+Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
+inner clarity and singleness of mind, a bhikkhu enters and remains in the
+second mental theme, without thinking and pondering, with rejoicing and
 satisfaction born of unification.
 
 They drench, saturate, fill, and spread this very body with rejoicing and
@@ -324,10 +324,10 @@ part of the whole body goes undrenched with rejoicing and satisfaction born of
 unification.
 
 Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
-dynamic balance, with remembering and clear knowing, and experiences with the
-body the satisfaction of which the noble ones say: 'Someone with dynamic
-balance and remembering lives in satisfaction.' They enter and remain in the
-third mental theme.
+dynamic balance, remembering and clearly knowing, and experiences satisfaction
+in the body. They enter and remain in the third mental theme, of which the
+noble ones say: 'Someone with dynamic balance and remembering lives in
+satisfaction.'
 
 They drench, saturate, fill, and spread this very body with satisfaction free
 of rejoicing, so that no part of the whole body goes undrenched with
@@ -343,10 +343,10 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with satisfaction free of rejoicing, so that no part of the whole
 body goes undrenched with satisfaction free of rejoicing.
 
-Furthermore, bhikkhus, with the abandoning of pleasure and pain, and with the
-earlier disappearance of gladness and sadness, a bhikkhu enters and remains in
-the fourth mental theme: neither painful nor pleasant, with pure dynamic
-balance and remembering.
+Furthermore, bhikkhus, with the abandoning of satisfaction and
+dissatisfaction, and with the earlier ending of gladness and distress, a
+bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
+pleasant, purified by dynamic balance and remembering.
 
 They sit suffusing this very body with a pure, bright heart, so that no
 part of the whole body goes unsuffused with a pure, bright heart.

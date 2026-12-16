@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,889 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,880 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -236,8 +236,8 @@ quenched, renewed becoming does not arise in the future."
 "Friend, what is the first mental theme?"
 
 "Friend, quite secluded from sensuality, secluded from unwholesome dhammas, a
-bhikkhu enters and remains in the first mental theme, which has thinking and
-pondering, and the rejoicing and satisfaction born of seclusion.
+bhikkhu enters and remains in the first mental theme, with thinking and
+pondering, and with rejoicing and satisfaction born of seclusion.
 
 Friend, this is called the first mental theme."
 
@@ -387,10 +387,10 @@ is neither dissatisfying nor satisfying?"
 "Friend, there are four conditions for entering the release of mind that is
 neither dissatisfying nor satisfying.
 
-Friend, with the abandoning of satisfaction and the abandoning of
-dissatisfaction, and with the earlier ending of gladness and sadness, a bhikkhu
-enters and remains in the fourth mental theme, which is neither dissatisfying
-nor satisfying and has the purity of dynamic balance and remembering.
+Friend, with the abandoning of satisfaction and dissatisfaction, and with the
+earlier ending of gladness and distress, a bhikkhu
+enters and remains in the fourth mental theme, neither unpleasant nor
+pleasant, purified by dynamic balance and remembering.
 
 Friend, these are the four conditions for entering the release of mind that is
 neither dissatisfying nor satisfying."
@@ -643,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `4f8f45fc`
+- **Text last revised:** 2026-12-16 · body version `d2e60033`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

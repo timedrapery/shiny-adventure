@@ -43,30 +43,37 @@ change in `CHANGELOG.md`.
   25 words; almost all are stock formulas, lists, or the repeated units of a
   sutta, and stay whole. The one-off prose sentences that split cleanly were
   split.
+- **The four mental themes have one house wording** (2026-12-16), used the
+  same way in every text:
+  1. `quite secluded from sensuality, secluded from unwholesome dhammas, ...
+     the first mental theme, with thinking and pondering, and with rejoicing
+     and satisfaction born of seclusion.`
+  2. `With the subsiding of thinking and pondering, with inner clarity and
+     singleness of mind, ... the second mental theme, without thinking and
+     pondering, with rejoicing and satisfaction born of unification.`
+  3. `With the fading of rejoicing, ... remain in dynamic balance, remembering
+     and clearly knowing, and experience satisfaction in the body. ... the
+     third mental theme, of which the noble ones say: 'Someone with dynamic
+     balance and remembering lives in satisfaction.'`
+  4. `With the abandoning of satisfaction and dissatisfaction, and with the
+     earlier ending of gladness and distress, ... the fourth mental theme,
+     neither unpleasant nor pleasant, purified by dynamic balance and
+     remembering.`
+  `check_translation_formula_consistency.py` flags the old variants.
+- **Old GitHub records stay** (2026-12-16). Pull requests #1 to #46 and the
+  early workflow runs keep their pre-rewrite details. Recreating the
+  repository to clear them is not worth losing Pages, stars, and issues.
 
 ## Decisions needed
 
-1. **Old GitHub records.** Pull requests #1 to #46 and the workflow runs
-   before 2026-11-10 still show commit details from before that day's history
-   rewrite. GitHub does not let them be edited. Recreating the repository
-   under the same name and pushing the current history is the only way to
-   clear them; GitHub Pages then has to be switched back on, and stars,
-   watchers, and issues are lost.
-2. **The fourth mental theme is worded differently across texts.** MN 26 and
-   MN 38 say `neither satisfaction nor distress, with purity of equanimity
-   and remembering`; MN 39 says `neither painful nor pleasant, with pure
-   dynamic balance and remembering`; MN 43 says `neither dissatisfying nor
-   satisfying`; MN 44 says `without discomfort and without ease`. The second
-   theme varies the same way (`settling of placing and keeping the mind`
-   against `stilling of thinking and pondering`). One house wording for each
-   stage would let a reader recognise the formula.
+None open.
 
 ## Human review
 
 All 81 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 7 of
-12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, and SN 56.11
-reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of
+12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and
+MN 19 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
 reopened 2026-12-16 for a recheck of the changed lines). The automated checks establish structure and consistency, not accuracy
 or comprehension.
 

@@ -289,9 +289,9 @@ freedom, and safe ground.
 ### The Four Mental Themes
 
 Giving up these five hindrances — corruptions of the heart that
-weaken discernment — secluded from sensual pleasures, secluded from
-unskillful qualities, they enter and remain in the first mental theme: with
-thinking and pondering, with rejoicing and satisfaction born of seclusion.
+weaken discernment — quite secluded from sensuality, secluded from unwholesome
+dhammas, they enter and remain in the first mental theme, with thinking and
+pondering, and with rejoicing and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with rejoicing and
 satisfaction born of seclusion, so that no part of the whole body goes
@@ -306,9 +306,9 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with rejoicing and satisfaction born of seclusion, so that no part
 of the whole body goes undrenched with rejoicing and satisfaction born of seclusion.
 
-Furthermore, bhikkhus, with the stilling of thinking and pondering, with
-internal clarity, the heart single, without thinking and pondering, a
-bhikkhu enters and remains in the second mental theme: with rejoicing and
+Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
+inner clarity and singleness of mind, a bhikkhu enters and remains in the
+second mental theme, without thinking and pondering, with rejoicing and
 satisfaction born of unification.
 
 They drench, saturate, fill, and spread this very body with rejoicing and
@@ -327,10 +327,10 @@ part of the whole body goes undrenched with rejoicing and satisfaction born of
 unification.
 
 Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
-dynamic balance, with remembering and clear knowing, and experiences with the
-body the satisfaction of which the noble ones say: 'Someone with dynamic
-balance and remembering lives in satisfaction.' They enter and remain in the
-third mental theme.
+dynamic balance, remembering and clearly knowing, and experiences satisfaction
+in the body. They enter and remain in the third mental theme, of which the
+noble ones say: 'Someone with dynamic balance and remembering lives in
+satisfaction.'
 
 They drench, saturate, fill, and spread this very body with satisfaction free
 of rejoicing, so that no part of the whole body goes undrenched with
@@ -346,10 +346,10 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with satisfaction free of rejoicing, so that no part of the whole
 body goes undrenched with satisfaction free of rejoicing.
 
-Furthermore, bhikkhus, with the abandoning of pleasure and pain, and with the
-earlier disappearance of gladness and sadness, a bhikkhu enters and remains in
-the fourth mental theme: neither painful nor pleasant, with pure dynamic
-balance and remembering.
+Furthermore, bhikkhus, with the abandoning of satisfaction and
+dissatisfaction, and with the earlier ending of gladness and distress, a
+bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
+pleasant, purified by dynamic balance and remembering.
 
 They sit suffusing this very body with a pure, bright heart, so that no
 part of the whole body goes unsuffused with a pure, bright heart.
@@ -469,7 +469,7 @@ Buddha's words.
 The Greater Discourse at Assapura is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (43)</summary>
+<summary>Words used in this translation (45)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -493,6 +493,8 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
+<dt><dfn>clearly knowing</dfn></dt>
+<dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
 <dt><dfn>conscience</dfn></dt>
@@ -547,14 +549,16 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>sensual desire</dfn></dt>
 <dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>sensual pleasures</dfn></dt>
-<dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
+<dt><dfn>singleness of mind</dfn></dt>
+<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
 <dt><dfn>sloth and torpor</dfn></dt>
 <dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>unification</dfn></dt>
 <dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
+<dt><dfn>unwholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -565,7 +569,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `1f0c718b`
+- **Text last revised:** 2026-12-16 · body version `8ad549bd`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -592,6 +596,7 @@ The Greater Discourse at Assapura is finished.
 *[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
+*[clearly knowing]: Acting while plainly aware of what you are doing.
 *[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
 *[conscience]: This project's rendering of "hiri" -- the inward ethical sense that recoils from an action because it would violate one's integrity. It does not mean guilt or toxic shame.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
@@ -617,8 +622,9 @@ The Greater Discourse at Assapura is finished.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
 *[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
-*[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
+*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
 *[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
+*[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

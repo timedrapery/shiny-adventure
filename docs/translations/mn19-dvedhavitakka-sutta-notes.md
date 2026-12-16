@@ -128,8 +128,9 @@ translation choices, source-audit calls, and edition notes that govern it.
   and were not replaced with more familiar meditation language.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-11); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The earlier read was for an
+  earlier body; the 2026-12-16 mental-theme ruling reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

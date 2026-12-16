@@ -149,9 +149,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality and unwholesome dhammas, a bhikkhu enters and
-remains in the first mental theme, with thinking and pondering, and with
-rejoicing and satisfaction born of seclusion.
+Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+enters and remains in the first mental theme, with thinking and pondering, and
+with rejoicing and satisfaction born of seclusion.
 
 They drench, steep, fill, and suffuse this very body with rejoicing and
 satisfaction born of seclusion, so no part of the whole body remains untouched.
@@ -167,9 +167,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Second Mental Theme
 
-With thinking and pondering stilled, with inner clarity and singleness of
-mind, a bhikkhu enters and remains in the second mental theme, with rejoicing
-and satisfaction born of unification.
+With the subsiding of thinking and pondering, with inner clarity and
+singleness of mind, a bhikkhu enters and remains in the second mental theme,
+without thinking and pondering, with rejoicing and satisfaction born of
+unification.
 
 They fill and suffuse this very body with rejoicing and satisfaction born of
 unification, so no part remains untouched.
@@ -186,9 +187,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 ### The Third Mental Theme
 
 With the fading of rejoicing, a bhikkhu remains in dynamic balance,
-remembering and clearly knowing, and experiences ease in the body. They enter
-and remain in the third mental theme, of which the noble ones say: 'A person of
-dynamic balance and remembering stays at ease.'
+remembering and clearly knowing, and experiences satisfaction in the body.
+They enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
 
 They fill and suffuse this very body with satisfaction free of rejoicing, so no
 part remains untouched.
@@ -204,9 +205,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Fourth Mental Theme
 
-With ease and discomfort abandoned, and with gladness and sadness already
-ended, a bhikkhu enters and remains in the fourth mental theme, without
-discomfort or ease, purified by dynamic balance and remembering.
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, a bhikkhu enters and remains in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 They sit suffusing this very body with a pure and bright mind, so no part of the
 whole body remains untouched.

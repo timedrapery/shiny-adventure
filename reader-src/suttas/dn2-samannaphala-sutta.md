@@ -639,8 +639,8 @@ mentally unified.
 ### The First Mental Theme
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
-enters and remains in the first mental theme, with thinking and pondering, with
-rejoicing and satisfaction born of seclusion.
+enters and remains in the first mental theme, with thinking and pondering, and
+with rejoicing and satisfaction born of seclusion.
 
 They drench, steep, fill, and suffuse this very body with rejoicing and
 satisfaction born of seclusion, so that no part of the whole body remains
@@ -682,10 +682,10 @@ better and finer than the former ones.
 
 ### The Third Mental Theme
 
-With the fading of rejoicing, a bhikkhu remains in dynamic balance, remembering
-and clearly knowing, and experiences ease in the body. They enter and remain in
-the third mental theme, of which the noble ones say: 'One of dynamic balance
-and remembering stays at ease.'
+With the fading of rejoicing, a bhikkhu remains in dynamic balance,
+remembering and clearly knowing, and experiences satisfaction in the body.
+They enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
 
 They drench, steep, fill, and suffuse this very body with satisfaction free of
 rejoicing, so that no part of the whole body remains untouched by satisfaction
@@ -704,9 +704,9 @@ better and finer than the former ones.
 
 ### The Fourth Mental Theme
 
-With the abandoning of ease and discomfort, and with the earlier ending of
-gladness and sadness, a bhikkhu enters and remains in the fourth mental theme,
-without discomfort and without ease, purified by dynamic balance and
+With the abandoning of satisfaction and dissatisfaction, and with the earlier
+ending of gladness and distress, a bhikkhu enters and remains in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 They sit suffusing this very body with a pure and bright mind, so that no part
@@ -1137,7 +1137,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `a073faa4`
+- **Text last revised:** 2026-12-16 · body version `6a45dd88`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

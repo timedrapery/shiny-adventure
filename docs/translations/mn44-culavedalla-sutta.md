@@ -395,7 +395,7 @@ every mixed feeling.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
 dhammas, a bhikkhu enters and remains in the first mental theme, with thinking
-and pondering, with rejoicing and satisfaction born of seclusion.
+and pondering, and with rejoicing and satisfaction born of seclusion.
 
 Through that, they abandon passion, and the underlying tendency toward passion
 does not lie there.
@@ -411,10 +411,10 @@ as condition.
 Through that, they abandon resistance, and the underlying tendency toward
 resistance does not lie there.
 
-Friend Visākha, with the abandoning of ease and discomfort, and with the
-earlier ending of gladness and distress, a bhikkhu enters and remains in the
-fourth mental theme, without discomfort and without ease, with purity of
-remembering through dynamic balance.
+Friend Visākha, with the abandoning of satisfaction and dissatisfaction, and
+with the earlier ending of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 Through that, they abandon ignorance, and the underlying tendency toward
 ignorance does not lie there."
