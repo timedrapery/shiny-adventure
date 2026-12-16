@@ -25,23 +25,23 @@
 
 ### What happens
 
-At the Deer Park near Bārāṇasī, the Buddha asks five monks about five categories of experience.
+At the Deer Park near Bārāṇasī, the Buddha teaches five monks about the five parts of a person's experience. The text calls them the five heaps: form, feeling, recognition, putting-together activities, and knowing.
 
 ### Central question
 
-Is any of these five changing parts of experience fit to call 'mine,' 'I am this,' or 'my self'?
+Is any part of your experience something you can rightly call 'mine,' 'I am this,' or 'my self'?
 
 ### Main point
 
-Each of the five can cause trouble, changes over time, and does not obey your wishes. So the text says none is fit to call 'mine,' 'I am this,' or 'my self.' It connects seeing this clearly with release.
+Each of the five changes, cannot satisfy for good, and does not obey your wishes. The text's words for this are impermanent, dissatisfactory, and not-self. Seeing it clearly, a person grows disenchanted with the five, their passion fades, and release comes.
 
 ### Reading tip
 
-The text repeats the same argument for all five. Use the first one to learn the pattern. Later, watch for the repeated line: 'This is not mine, I am not this, this is not my self.'
+The same argument repeats for all five heaps, so learn it on form. Then watch for the refrain: 'This is not mine, I am not this, this is not my self.'
 
 ### This text is not saying
 
-This passage is not trying to prove that nobody exists. It asks whether these five changing parts of experience are fit to call 'mine,' 'I am this,' or 'my self.'
+The text does not try to prove that nobody exists. It asks only whether these five changing parts are fit to call 'mine,' 'I am this,' or 'my self.'
 
 ### Key words
 
