@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 21, the Kakacūpama Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "The Simile of the Saw", with an introduction, in
+  set 2 after Snp 1.8. Its pervading passages use the house friendliness
+  formula, with one person first and then the whole world. The corpus is now
+  83 texts. Wave 14 item 2 is complete.
 - MN 20, the Vitakkasaṇṭhāna Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "Five Ways to Still a Thought", with an
   introduction, in set 3 after MN 19. It uses MN 19's settling refrain and the
@@ -667,7 +672,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 82 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 83 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

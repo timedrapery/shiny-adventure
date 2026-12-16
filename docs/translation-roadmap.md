@@ -6,8 +6,8 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 14 is under way.** MN 20, the first of its eight texts, is published;
-MN 21 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
+**Wave 14 is under way.** MN 20 and MN 21, the first two of its eight texts,
+are published; AN 5.57 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 14 execution plan](archive/wave-14-execution-plan.md) is the latest.
 
 ## How we choose the next texts
@@ -50,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (82 texts)
+## Done so far (83 texts)
 
 ### Before the roadmap
 
@@ -169,6 +169,7 @@ Then apply these lessons from earlier waves:
 ### Wave 14
 
 - `MN 20` Vitakkasaṇṭhāna Sutta (Five Ways to Still a Thought)
+- `MN 21` Kakacūpama Sutta (The Simile of the Saw)
 
 ### Requested directly
 

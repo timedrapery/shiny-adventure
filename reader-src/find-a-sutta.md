@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 82 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 83 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -150,6 +150,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 267 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother&#x27;s care for her only child.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching" data-length="long" data-search="the simile of the saw mn 21 kakacūpama sutta how to keep friendliness when people criticize you, or even hurt you. five similes, ending with bandits and a saw. ethics and conduct · meditation">
+<h2><a href="../suttas/mn21-kakacupama-sutta/">The Simile of the Saw</a></h2>
+<p class="sutta-card__reference">MN 21 · <span lang="pi">Kakacūpama Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching · Long · about 20 min · 3,478 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
+<p>How to keep friendliness when people criticize you, or even hurt you. Five similes, ending with bandits and a saw.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="practice instructions" data-length="short" data-search="living like an arahant for a day an 8.41 saṅkhittūposatha sutta the eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life. ethics and conduct">
 <h2><a href="../suttas/an8-41-sankhittuposatha-sutta/">Living Like an Arahant for a Day</a></h2>

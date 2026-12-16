@@ -62,6 +62,11 @@ Current MN 20 surfaces:
 - [mn20-vitakkasanthana-sutta.md](mn20-vitakkasanthana-sutta.md): main shareable translation text
 - [mn20-vitakkasanthana-sutta-notes.md](mn20-vitakkasanthana-sutta-notes.md): companion translator notes and rationale
 
+Current MN 21 surfaces:
+
+- [mn21-kakacupama-sutta.md](mn21-kakacupama-sutta.md): main shareable translation text
+- [mn21-kakacupama-sutta-notes.md](mn21-kakacupama-sutta-notes.md): companion translator notes and rationale
+
 Current MN 22 surfaces:
 
 - [mn22-alagaddupama-sutta.md](mn22-alagaddupama-sutta.md): main shareable translation text
