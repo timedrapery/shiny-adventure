@@ -41,6 +41,7 @@ python scripts/verify_example_sources.py --strict --top 30
 
 1. **MN 20, Vitakkasaṇṭhāna Sutta.** 876 Pali words. Five ways to deal with
    unwanted thoughts. The companion to MN 19, which is in the First 12.
+   **Published 2026-12-16** as "Five Ways to Still a Thought".
 2. **MN 21, Kakacūpama Sutta.** 1,965 Pali words. The saw simile: keeping
    friendliness under attack. Contains `mettāsahagatena` (verified), so it
    must use the house friendliness formula.

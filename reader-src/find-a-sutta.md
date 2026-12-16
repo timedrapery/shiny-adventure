@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 81 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 82 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -234,6 +234,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Medium · about 10 min · 1,774 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Sorting thoughts into two bins and learning what to do with each. The simplest possible entry point into mind-training.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="teaching" data-length="medium" data-search="five ways to still a thought mn 20 vitakkasaṇṭhāna sutta five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. the practical sequel to mn 19. meditation">
+<h2><a href="../suttas/mn20-vitakkasanthana-sutta/">Five Ways to Still a Thought</a></h2>
+<p class="sutta-card__reference">MN 20 · <span lang="pi">Vitakkasaṇṭhāna Sutta</span></p>
+<p class="sutta-card__meta">Practical · Teaching · Medium · about 10 min · 1,658 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. The practical sequel to MN 19.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="could this be the path to awakening? mn 36 mahāsaccaka sutta a debater says some people train the body and others the mind. the buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. through all of it, neither pain nor pleasure took over his heart. meditation">
 <h2><a href="../suttas/mn36-mahasaccaka-sutta/">Could This Be the Path to Awakening?</a></h2>
