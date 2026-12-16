@@ -126,7 +126,7 @@ The eighth discourse, on friendliness, is finished.
 
 - [← The Dirty Cloth](mn7-vattha-sutta.md)
 - [All suttas](index.md)
-- [Living Like an Arahant for a Day →](an8-41-sankhittuposatha-sutta.md)
+- [The Simile of the Saw →](mn21-kakacupama-sutta.md)
 
 </nav>
 

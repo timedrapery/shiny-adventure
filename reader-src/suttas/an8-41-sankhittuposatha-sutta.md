@@ -178,7 +178,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← May All Beings Be Happy](snp1-8-metta-sutta.md)
+- [← The Simile of the Saw](mn21-kakacupama-sutta.md)
 - [All suttas](index.md)
 - [A Good Life Now and Later →](an8-54-dighajanu-sutta.md)
 

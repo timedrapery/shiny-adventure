@@ -44,7 +44,8 @@ python scripts/verify_example_sources.py --strict --top 30
    **Published 2026-12-16** as "Five Ways to Still a Thought".
 2. **MN 21, Kakacūpama Sutta.** 1,965 Pali words. The saw simile: keeping
    friendliness under attack. Contains `mettāsahagatena` (verified), so it
-   must use the house friendliness formula.
+   must use the house friendliness formula. **Published 2026-12-16** as
+   "The Simile of the Saw".
 3. **AN 5.57, Upajjhatthabba Sutta.** 802 Pali words. The five things to
    reflect on often: aging, illness, death, separation, and ownership of
    one's actions.
