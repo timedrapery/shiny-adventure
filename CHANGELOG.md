@@ -72,6 +72,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Trial rewrite of the "Before you read" guides for SN 22.59, SN 36.6, and
+  AN 3.65 under rule 6 of the support-text standard: the plain idea comes
+  first, then the house term ("the five parts of a person's experience ...
+  the text calls them the five heaps"; "a second arrow"; "which the text
+  calls unwholesome").
 - One wording for the friendliness (brahmavihāra) pervading formula in AN 3.65,
   MN 7, MN 43, and MN 99: "pervades one direction with a heart filled with
   [X] ... vast, expansive, measureless, without enmity and without ill will".
