@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3073 |
-| Governed surfaces | 994 |
-| Ungoverned surfaces | 2079 |
-| Coverage by surface | 32.3% |
-| Coverage by occurrence | 54.4% |
+| Distinct surfaces | 3112 |
+| Governed surfaces | 998 |
+| Ungoverned surfaces | 2114 |
+| Coverage by surface | 32.1% |
+| Coverage by occurrence | 54.1% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 96 |
-| `exact` | 437 |
-| `inflected` | 461 |
-| `none` | 2079 |
+| `compound` | 97 |
+| `exact` | 439 |
+| `inflected` | 462 |
+| `none` | 2114 |
 
-### Ungoverned surfaces by frequency (2079 total)
+### Ungoverned surfaces by frequency (2114 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -60,14 +60,14 @@ single row as a lead rather than a fact.
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
 | `titthati` | 10 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `catuttham` | 9 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
+| `final` | 9 | an4-5-anusota-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md, mn43-mahavedalla-sutta-notes.md |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `tatiyam` | 9 | an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn12-23-upanisa-sutta-notes.md, sn15-3-assu-sutta-notes.md |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `adinavanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
 | `apajjati` | 8 | an3-88-tatiyasikkha-sutta-notes.md, an4-113-patoda-sutta-notes.md, mn21-kakacupama-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `assadanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
-| `nesohamasmi` | 8 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn22-59-anattalakkhana-sutta-notes.md, terms/ |
-| `nissarananca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
+| `loke` | 8 | an4-41-samadhibhavana-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn26-pasarasi-sutta-notes.md, sn1-1-oghatara-sutta-notes.md, terms/ |
 
 ## Drift
 

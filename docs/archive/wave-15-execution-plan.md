@@ -58,6 +58,8 @@ python scripts/verify_example_sources.py --strict --top 30
    the seen" (`diṭṭhamatta` verified twice). The `atammayatā` record cites it
    but the word does not occur, so it anchors nothing; it is here for reader
    value.
+   **Published 2026-12-17** as "In the Seen, Only the Seen". The
+   `atammayatā` citation was removed.
 4. **SN 35.95, Mālukyaputta Sutta.** 807 Pali words. The same instruction
    given to an older monk, followed by his verses (`diṭṭhamatta` verified
    twice). The companion to Ud 1.10.

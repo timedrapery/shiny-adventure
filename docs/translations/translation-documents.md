@@ -427,6 +427,11 @@ Current Ud 8.3 surfaces:
 - [ud8-3-tatiyanibbanapatisamyutta-sutta.md](ud8-3-tatiyanibbanapatisamyutta-sutta.md): main shareable translation text
 - [ud8-3-tatiyanibbanapatisamyutta-sutta-notes.md](ud8-3-tatiyanibbanapatisamyutta-sutta-notes.md): companion translator notes and rationale
 
+Current Ud 1.10 surfaces:
+
+- [ud1-10-bahiya-sutta.md](ud1-10-bahiya-sutta.md): main shareable translation text
+- [ud1-10-bahiya-sutta-notes.md](ud1-10-bahiya-sutta-notes.md): companion translator notes and rationale
+
 Current Iti 49 surfaces:
 
 - [iti49-ditthigata-sutta.md](iti49-ditthigata-sutta.md): main shareable translation text

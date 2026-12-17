@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Ud 1.10, the Bāhiya Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "In the Seen, Only the Seen", with an
+  introduction, in set 4 after MN 148. The `atammayatā` record no longer
+  cites it, because the word does not occur there. The corpus is now 93
+  texts. Wave 15 item 3 is complete.
 - Dhp 197-208, the Sukhavagga, the Dhammapada's chapter on happiness,
   translated from the Chaṭṭha Saṅgāyana text and published on the reader as
   "We Live Very Happily", with an introduction, in set 2 after Dhp 179-196.
@@ -714,7 +719,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 92 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 93 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

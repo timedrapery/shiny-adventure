@@ -75,7 +75,7 @@ None open.
 
 ## Human review
 
-All 92 surfaces are `provisional`. Against the published bodies the ledger
+All 93 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of
 12 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and
 MN 19 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN 22.59
@@ -90,7 +90,7 @@ or comprehension.
 
 1. Wave 15 is under way: the owner approved the
    [Wave 15 execution plan](archive/wave-15-execution-plan.md) on 2026-12-17.
-   Dhp 1-20 and Dhp 197-208 are published; Ud 1.10 is next.
+   Dhp 1-20, Dhp 197-208, and Ud 1.10 are published; SN 35.95 is next.
 
 ### Tooling
 
