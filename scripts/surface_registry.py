@@ -555,6 +555,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dhp21-32-appamadavagga-notes.md",
     ),
     TranslationSurface(
+        key="an8_51",
+        label="AN 8.51",
+        main_relpath="docs/translations/an8-51-gotami-sutta.md",
+        notes_relpath="docs/translations/an8-51-gotami-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an8_54",
         label="AN 8.54",
         main_relpath="docs/translations/an8-54-dighajanu-sutta.md",
@@ -1364,6 +1370,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "are already familiar.",
         reader_title="The Buddha's Last Days",
     ),
+    "an8_51": ReaderMeta(
+        "Gotamī Sutta", 5, 19,
+        "Mahāpajāpatī Gotamī asks for women to go forth, and the order of "
+        "bhikkhunīs begins under eight rules of respect. A much-discussed "
+        "text, best read with its notes.",
+        reader_title="How the Order of Nuns Began",
+    ),
 }
 
 
@@ -1377,7 +1390,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "mn113",
+        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn118", "mn10", "sn47_19", "dn2", "an10_60", "mn39",

@@ -4023,6 +4023,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - [← Why There Is a Way Out](ud8-3-tatiyanibbanapatisamyutta-sutta.md)
 - [All suttas](index.md)
+- [How the Order of Nuns Began →](an8-51-gotami-sutta.md)
 
 </nav>
 

@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2898 |
-| Governed surfaces | 974 |
-| Ungoverned surfaces | 1924 |
-| Coverage by surface | 33.6% |
-| Coverage by occurrence | 55.2% |
+| Distinct surfaces | 2941 |
+| Governed surfaces | 980 |
+| Ungoverned surfaces | 1961 |
+| Coverage by surface | 33.3% |
+| Coverage by occurrence | 55.0% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 93 |
-| `exact` | 430 |
-| `inflected` | 451 |
-| `none` | 1924 |
+| `compound` | 94 |
+| `exact` | 434 |
+| `inflected` | 452 |
+| `none` | 1961 |
 
-### Ungoverned surfaces by frequency (1924 total)
+### Ungoverned surfaces by frequency (1961 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -53,8 +53,8 @@ single row as a lead rather than a fact.
 | `mama` | 13 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn12-61-assutava-sutta-notes.md, sn22-59-anattalakkhana-sutta-notes.md |
 | `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
 | `bahulikata` | 12 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
+| `pathamam` | 12 | an4-41-samadhibhavana-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md, an8-51-gotami-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn21-kakacupama-sutta-notes.md |
 | `bhavita` | 11 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
-| `pathamam` | 11 | an4-41-samadhibhavana-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn21-kakacupama-sutta-notes.md, sn22-22-bhara-sutta-notes.md |
 | `kinci` | 10 | mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/ |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
