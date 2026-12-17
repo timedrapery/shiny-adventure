@@ -67,6 +67,7 @@ python scripts/verify_example_sources.py --strict --top 30
 5. **SN 22.95, Pheṇapiṇḍūpama Sutta.** 465 Pali words. The five heaps as foam,
    a bubble, a mirage, a plantain trunk, and a magic trick (`pheṇapiṇḍa`
    verified three times). Joins the not-self texts in set 4.
+   **Published 2026-12-17** as "Like a Lump of Foam".
 6. **AN 4.170, Yuganaddha Sutta.** 211 Pali words. Four ways calm and
    insight work together (`vipassanā` verified six times, `yuganaddha` three
    times). Tests the `samatha` and `vipassanā` records.

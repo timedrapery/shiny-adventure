@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 94 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 95 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -423,6 +423,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,005 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="short" data-search="like a lump of foam sn 22.95 pheṇapiṇḍūpama sutta five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. look closely and none has a core. not-self">
+<h2><a href="../suttas/sn22-95-phenapindupama-sutta/">Like a Lump of Foam</a></h2>
+<p class="sutta-card__reference">SN 22.95 · <span lang="pi">Pheṇapiṇḍūpama Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 6 min · 976 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. Look closely and none has a core.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="long" data-search="the snake and the raft mn 22 alagaddūpama sutta the snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable. not-self">
 <h2><a href="../suttas/mn22-alagaddupama-sutta/">The Snake and the Raft</a></h2>

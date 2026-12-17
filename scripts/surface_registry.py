@@ -333,6 +333,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn22-59-anattalakkhana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn22_95",
+        label="SN 22.95",
+        main_relpath="docs/translations/sn22-95-phenapindupama-sutta.md",
+        notes_relpath="docs/translations/sn22-95-phenapindupama-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="sn22_48",
         label="SN 22.48",
         main_relpath="docs/translations/sn22-48-khandha-sutta.md",
@@ -1177,115 +1183,121 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "rather than an assertion.",
         reader_title="What Is Fit to Call Self?",
     ),
+    "sn22_95": ReaderMeta(
+        "Pheṇapiṇḍūpama Sutta", 4, 2,
+        "Five pictures for the five heaps: foam, a bubble, a mirage, a "
+        "plantain tree, and a magic show. Look closely and none has a core.",
+        reader_title="Like a Lump of Foam",
+    ),
     "mn22": ReaderMeta(
-        "Alagaddūpama Sutta", 4, 2,
+        "Alagaddūpama Sutta", 4, 3,
         "The snake simile and the raft simile carry genuinely difficult "
         "not-self doctrine on strong enough imagery that it stays followable.",
         reader_title="The Snake and the Raft",
     ),
     "sn22_48": ReaderMeta(
-        "Khandha Sutta", 4, 3,
+        "Khandha Sutta", 4, 4,
         "What the five heaps actually are, stated directly.",
         reader_title="The Five Heaps",
     ),
     "sn22_22": ReaderMeta(
-        "Bhāra Sutta", 4, 4,
+        "Bhāra Sutta", 4, 5,
         "The five heaps as a burden, ignorant wanting as picking it up, and its "
         "fading as putting it down. The second and third truths in one image.",
         reader_title="Putting Down the Burden",
     ),
     "sn22_26": ReaderMeta(
-        "Assāda Sutta", 4, 5,
+        "Assāda Sutta", 4, 6,
         "Before awakening, the Buddha asks three things of each of the "
         "five heaps: its appeal, its danger, and the way out.",
         reader_title="What the Heaps Offer, and the Way Out",
     ),
     "sn22_86": ReaderMeta(
-        "Anurādha Sutta", 4, 6,
+        "Anurādha Sutta", 4, 7,
         "Anurādha tries to place the Tathāgata outside four claims about "
         "what happens after death. The Buddha asks whether you can pin "
         "down the Tathāgata through the five heaps even here and now.",
         reader_title="Can You Pin Down the Tathāgata?",
     ),
     "sn22_89": ReaderMeta(
-        "Khemaka Sutta", 4, 7,
+        "Khemaka Sutta", 4, 8,
         "A subtler point: even someone who has genuinely seen not-self can "
         "still carry a faint, hard-to-locate sense of \"I am.\"",
         reader_title="The Lingering Sense of 'I Am'",
     ),
     "mn131": ReaderMeta(
-        "Bhaddekaratta Sutta", 4, 8,
+        "Bhaddekaratta Sutta", 4, 9,
         "Do not chase the past or long for the future — but do not mistake "
         "that for a slogan about living in the moment. The explanation asks "
         "whether you are turning any part of present experience into self.",
         reader_title="Don't Chase the Past or Long for the Future",
     ),
     "mn148": ReaderMeta(
-        "Chachakka Sutta", 4, 9,
+        "Chachakka Sutta", 4, 10,
         "A systematic, almost mechanical working-through of not-self across "
         "every sense door. Dense, but by this point the pattern should be "
         "familiar.",
         reader_title="Not-Self at the Six Sense Doors",
     ),
     "ud1_10": ReaderMeta(
-        "Bāhiya Sutta", 4, 10,
+        "Bāhiya Sutta", 4, 11,
         "The shortest teaching that ever freed anyone: in the seen, only the "
         "seen. A man travels far, asks three times, and understands at once.",
         reader_title="In the Seen, Only the Seen",
     ),
     "sn35_95": ReaderMeta(
-        "Mālukyaputta Sutta", 4, 11,
+        "Mālukyaputta Sutta", 4, 12,
         "The Bāhiya teaching given to an old monk, who then explains it in "
         "his own verses, sense by sense. Read it after the Bāhiya Sutta.",
         reader_title="An Old Monk Asks for a Short Teaching",
     ),
     "sn12_15": ReaderMeta(
-        "Kaccānagotta Sutta", 4, 12,
+        "Kaccānagotta Sutta", 4, 13,
         "One page, defining right view as the middle between \"it exists\" and "
         "\"it doesn't.\" The clearest, shortest bridge into dependent arising.",
         reader_title="Between 'It Exists' and 'It Doesn't'",
     ),
     "iti49": ReaderMeta(
-        "Diṭṭhigata Sutta", 4, 13,
+        "Diṭṭhigata Sutta", 4, 14,
         "Two views can take over: clinging to continued becoming, or treating "
         "annihilation as peace. The alternative is to see what has come to be "
         "without turning it into something permanent.",
         reader_title="Taken Over by Views",
     ),
     "sn12_44": ReaderMeta(
-        "Loka Sutta", 4, 14,
+        "Loka Sutta", 4, 15,
         "How the lived world grows through the six senses into wanting, "
         "taking experience personally, and dissatisfaction. And how that "
         "process ends, without the senses having to disappear.",
         reader_title="How the World Arises—and Ends",
     ),
     "sn12_61": ReaderMeta(
-        "Assutavā Sutta", 4, 15,
+        "Assutavā Sutta", 4, 16,
         "An argument that runs the opposite way from what you expect. If "
         "you must identify with something, the body is the safer choice, "
         "because its changes are easy to see and the mind's are not.",
         reader_title="Body and Mind Keep Changing",
     ),
     "sn12_23": ReaderMeta(
-        "Upanisa Sutta", 4, 16,
+        "Upanisa Sutta", 4, 17,
         "The positive chain, dissatisfaction leading step by step to freedom, "
         "mirroring the well-known negative chain.",
         reader_title="From Dissatisfaction to Freedom",
     ),
     "sn12_11": ReaderMeta(
-        "Āhāra Sutta", 4, 17,
+        "Āhāra Sutta", 4, 18,
         "Four things that keep a life going, traced back to wanting and "
         "then all the way back along the chain. It shares its name with "
         "SN 46.51, a different text.",
         reader_title="What Keeps a Life Going",
     ),
     "sn12_2": ReaderMeta(
-        "Paṭiccasamuppāda-vibhaṅga Sutta", 4, 18,
+        "Paṭiccasamuppāda-vibhaṅga Sutta", 4, 19,
         "The standard formula of dependent arising, defined term by term.",
         reader_title="Dependent Arising, Term by Term",
     ),
     "sn12_20": ReaderMeta(
-        "Paccaya Sutta", 4, 19,
+        "Paccaya Sutta", 4, 20,
         "Dependent arising as a pattern that holds whether or not anyone "
         "discovers it, kept apart from the changing things it runs "
         "through. And why someone who sees this stops questioning their "
@@ -1293,20 +1305,20 @@ READER_METADATA: dict[str, ReaderMeta] = {
         reader_title="Discovered, Not Invented",
     ),
     "mn38": ReaderMeta(
-        "Mahātaṇhāsaṅkhaya Sutta", 4, 20,
+        "Mahātaṇhāsaṅkhaya Sutta", 4, 21,
         "A monk holds a wrong view: that the same consciousness travels "
         "on unchanged. The Buddha corrects it and restates dependent "
         "arising as a reasoned story, not a bare formula.",
         reader_title="Does the Same Consciousness Continue?",
     ),
     "dn15": ReaderMeta(
-        "Mahānidāna Sutta", 4, 21,
+        "Mahānidāna Sutta", 4, 22,
         "The deepest and longest exposition of dependent arising in the set. "
         "The capstone of this stage, not an entry point to it.",
         reader_title="Dependent Arising in Depth",
     ),
     "mn9": ReaderMeta(
-        "Sammādiṭṭhi Sutta", 4, 22,
+        "Sammādiṭṭhi Sutta", 4, 23,
         "Right view examined through more than a dozen different doctrinal "
         "lenses in one text. Reads best as a review once the pieces it is "
         "reviewing are already familiar.",
@@ -1465,7 +1477,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
         "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208",
     ),
     "Not-self": (
-        "sn22_59", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
+        "sn22_59", "sn22_95", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
         "sn22_89", "an3_136",
         "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49",
     ),
@@ -1496,7 +1508,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8", "sn35_95",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8", "sn35_95", "sn22_95",
     ),
 }
 
