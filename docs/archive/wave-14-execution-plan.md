@@ -54,6 +54,7 @@ python scripts/verify_example_sources.py --strict --top 30
    **Published 2026-12-17** as "The Handful of Leaves".
 5. **SN 47.19, Sedaka Sutta.** 193 Pali words. The acrobats: guarding
    oneself guards others.
+   **Published 2026-12-17** as "The Acrobats".
 6. **AN 4.41, Samādhibhāvanā Sutta.** 231 Pali words. Four developments of
    unification of mind; `samādhibhāvanā` verified 14 times. Uses the house
    mental-theme wording.

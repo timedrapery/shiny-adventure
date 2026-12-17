@@ -388,7 +388,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Four Foundations of Remembering](mn10-satipatthana-sutta.md)
+- [← The Acrobats](sn47-19-sedaka-sutta.md)
 - [All suttas](index.md)
 - [Dwelling in Emptiness →](mn122-mahasunnata-sutta.md)
 

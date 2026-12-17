@@ -393,6 +393,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn46-51-ahara-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn47_19",
+        label="SN 47.19",
+        main_relpath="docs/translations/sn47-19-sedaka-sutta.md",
+        notes_relpath="docs/translations/sn47-19-sedaka-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="sn48_10",
         label="SN 48.10",
         main_relpath="docs/translations/sn48-10-dutiyavibhanga-sutta.md",
@@ -1011,8 +1017,14 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "the pieces above, worth returning to rather than finishing.",
         reader_title="The Four Foundations of Remembering",
     ),
+    "sn47_19": ReaderMeta(
+        "Sedaka Sutta", 3, 9,
+        "Two acrobats on a bamboo pole: looking after yourself looks after "
+        "others, and looking after others looks after yourself.",
+        reader_title="The Acrobats",
+    ),
     "mn119": ReaderMeta(
-        "Kāyagatāsati Sutta", 3, 9,
+        "Kāyagatāsati Sutta", 3, 10,
         "A long practice sequence directing remembering to breathing, movement, "
         "the body's contents and fate, deep unification of mind, resilience, "
         "and ten "
@@ -1020,57 +1032,57 @@ READER_METADATA: dict[str, ReaderMeta] = {
         reader_title="Remembering Directed to the Body",
     ),
     "mn122": ReaderMeta(
-        "Mahāsuññata Sutta", 3, 10,
+        "Mahāsuññata Sutta", 3, 11,
         "The Buddha's own way of dwelling in emptiness. How to train "
         "toward it when the heart will not go there, and why a teacher "
         "who keeps correcting you is a friend.",
         reader_title="Dwelling in Emptiness",
     ),
     "mn121": ReaderMeta(
-        "Cūḷasuññata Sutta", 3, 11,
+        "Cūḷasuññata Sutta", 3, 12,
         "Emptiness, step by step: each time, notice what has dropped away"
         " and what remains, until only this living body remains.",
         reader_title="Emptiness, Step by Step",
     ),
     "dn2": ReaderMeta(
-        "Sāmaññaphala Sutta", 3, 12,
+        "Sāmaññaphala Sutta", 3, 13,
         "A king asks what a renunciant actually gets out of the life. A full "
         "narrative walk through the gradual path from an outsider's curious, "
         "slightly skeptical point of view.",
         reader_title="What Does a Renunciant Gain?",
     ),
     "an10_60": ReaderMeta(
-        "Girimānanda Sutta", 3, 13,
+        "Girimānanda Sutta", 3, 14,
         "Ten recognitions taught to a sick monk. Practical and, unusually for "
         "this stage, comforting.",
         reader_title="Ten Recognitions for a Sick Monk",
     ),
     "an6_19": ReaderMeta(
-        "Maraṇassati Sutta", 3, 14,
+        "Maraṇassati Sutta", 3, 15,
         "Six monks say how they recollect death, each with less time than the "
         "last. The Buddha sorts the heedless from the heedful.",
         reader_title="Recollecting Death, One Breath at a Time",
     ),
     "mn39": ReaderMeta(
-        "Mahā-Assapura Sutta", 3, 15,
+        "Mahā-Assapura Sutta", 3, 16,
         "What actually makes someone a genuine renunciant, as opposed to "
         "someone who merely looks like one. Ethics and practice fused.",
         reader_title="What Makes a Genuine Renunciant?",
     ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 16,
+        "Sappurisa Sutta", 3, 17,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 17,
+        "Āhāra Sutta", 3, 18,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 18,
+        "Himavanta Sutta", 3, 19,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1339,10 +1351,10 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "mn113",
+        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "mn113",
     ),
     "Meditation": (
-        "mn19", "mn20", "mn2", "mn118", "mn10", "dn2", "an10_60", "mn39",
+        "mn19", "mn20", "mn2", "mn118", "mn10", "sn47_19", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an11_12",
         "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "mn21",
     ),

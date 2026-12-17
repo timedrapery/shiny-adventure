@@ -533,7 +533,7 @@ Buddha had said.
 
 - [← Remembering the Dhamma While Breathing In and Out](mn118-anapanasati-sutta.md)
 - [All suttas](index.md)
-- [Remembering Directed to the Body →](mn119-kayagatasati-sutta.md)
+- [The Acrobats →](sn47-19-sedaka-sutta.md)
 
 </nav>
 

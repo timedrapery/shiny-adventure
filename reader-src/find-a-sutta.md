@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 85 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 86 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -304,6 +304,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,813 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="teaching" data-length="short" data-search="the acrobats sn 47.19 sedaka sutta two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself. ethics and conduct · meditation">
+<h2><a href="../suttas/sn47-19-sedaka-sutta/">The Acrobats</a></h2>
+<p class="sutta-card__reference">SN 47.19 · <span lang="pi">Sedaka Sutta</span></p>
+<p class="sutta-card__meta">Practical · Teaching · Short · about 3 min · 364 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
+<p>Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering directed to the body mn 119 kāyagatāsati sutta a long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results. meditation">
 <h2><a href="../suttas/mn119-kayagatasati-sutta/">Remembering Directed to the Body</a></h2>
