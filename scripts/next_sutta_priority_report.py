@@ -188,7 +188,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 14", "AN 4.41", "Samādhibhāvanā", 231, "—",
-        "four developments of unification of mind, in the house mental-theme wording",
+        "published 2026-12-17; four developments of unification of mind, in the house mental-theme wording",
+        published=True,
     ),
     QueueItem(
         "wave 14", "SN 15.3", "Assu", 183, "—",

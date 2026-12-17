@@ -390,7 +390,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - [← The Acrobats](sn47-19-sedaka-sutta.md)
 - [All suttas](index.md)
-- [Dwelling in Emptiness →](mn122-mahasunnata-sutta.md)
+- [Four Ways to Develop Unification of Mind →](an4-41-samadhibhavana-sutta.md)
 
 </nav>
 
