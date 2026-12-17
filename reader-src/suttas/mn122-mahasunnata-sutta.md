@@ -531,7 +531,7 @@ The second discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Remembering Directed to the Body](mn119-kayagatasati-sutta.md)
+- [← Four Ways to Develop Unification of Mind](an4-41-samadhibhavana-sutta.md)
 - [All suttas](index.md)
 - [Emptiness, Step by Step →](mn121-culasunnata-sutta.md)
 

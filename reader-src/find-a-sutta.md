@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 86 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 87 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -318,6 +318,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,093 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="four ways to develop unification of mind an 4.41 samādhibhāvanā sutta four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom. a short map of what meditation is for. meditation">
+<h2><a href="../suttas/an4-41-samadhibhavana-sutta/">Four Ways to Develop Unification of Mind</a></h2>
+<p class="sutta-card__reference">AN 4.41 · <span lang="pi">Samādhibhāvanā Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 722 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom. A short map of what meditation is for.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="dwelling in emptiness mn 122 mahāsuññata sutta the buddha&#x27;s own way of dwelling in emptiness. how to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend. meditation">
 <h2><a href="../suttas/mn122-mahasunnata-sutta/">Dwelling in Emptiness</a></h2>

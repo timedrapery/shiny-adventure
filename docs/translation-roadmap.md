@@ -6,8 +6,8 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 14 is under way.** Five of its eight texts are published: MN 20, MN 21,
-AN 5.57, SN 56.31, and SN 47.19. AN 4.41 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
+**Wave 14 is under way.** Six of its eight texts are published: MN 20, MN 21,
+AN 5.57, SN 56.31, SN 47.19, and AN 4.41. SN 15.3 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 14 execution plan](archive/wave-14-execution-plan.md) is the latest.
 
 ## How we choose the next texts
@@ -50,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (86 texts)
+## Done so far (87 texts)
 
 ### Before the roadmap
 
@@ -173,6 +173,7 @@ Then apply these lessons from earlier waves:
 - `AN 5.57` Upajjhatthabba Sutta (Five Things to Reflect On Often)
 - `SN 56.31` Siṁsapā Sutta (The Handful of Leaves)
 - `SN 47.19` Sedaka Sutta (The Acrobats)
+- `AN 4.41` Samādhibhāvanā Sutta (Four Ways to Develop Unification of Mind)
 
 ### Requested directly
 

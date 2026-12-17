@@ -1,6 +1,6 @@
 # All Suttas
 
-All 86 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 87 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -80,6 +80,7 @@ All 86 translations, grouped by collection. If you would rather be guided, use [
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 367 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
 - [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 416 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
+- [**Four Ways to Develop Unification of Mind**](an4-41-samadhibhavana-sutta.md) — AN 4.41 · Samādhibhāvanā Sutta · about 5 min · 722 words · Set 3. Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom.
 - [**Four Horses**](an4-113-patoda-sutta.md) — AN 4.113 · Patoda Sutta · about 5 min · 798 words · Set 2. Four kinds of horses, four kinds of people, and what it takes to move someone to practice.
 - [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 3 min · 400 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.

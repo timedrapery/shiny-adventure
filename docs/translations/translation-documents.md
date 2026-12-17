@@ -347,6 +347,11 @@ Current AN 4.5 surfaces:
 - [an4-5-anusota-sutta.md](an4-5-anusota-sutta.md): main shareable translation text
 - [an4-5-anusota-sutta-notes.md](an4-5-anusota-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.41 surfaces:
+
+- [an4-41-samadhibhavana-sutta.md](an4-41-samadhibhavana-sutta.md): main shareable translation text
+- [an4-41-samadhibhavana-sutta-notes.md](an4-41-samadhibhavana-sutta-notes.md): companion translator notes and rationale
+
 Current AN 4.113 surfaces:
 
 - [an4-113-patoda-sutta.md](an4-113-patoda-sutta.md): main shareable translation text

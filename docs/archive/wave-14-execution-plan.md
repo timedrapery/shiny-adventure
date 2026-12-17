@@ -58,6 +58,7 @@ python scripts/verify_example_sources.py --strict --top 30
 6. **AN 4.41, Samādhibhāvanā Sutta.** 231 Pali words. Four developments of
    unification of mind; `samādhibhāvanā` verified 14 times. Uses the house
    mental-theme wording.
+   **Published 2026-12-17** as "Four Ways to Develop Unification of Mind".
 7. **SN 15.3, Assu Sutta.** 183 Pali words. Tears and the oceans. First
    running-text anchor for `saṁsāra` in this queue (`saṁsāro` verified).
 8. **AN 8.51, Gotamī Sutta.** 893 Pali words. The founding of the nuns'
