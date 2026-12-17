@@ -79,8 +79,7 @@
     "sampajanna",
     "samma-sati",
     "samma-vayama",
-    "satipatthana"
-    ,
+    "satipatthana",
     "vitakka",
     "yoniso-manasikara"
   ],
@@ -99,8 +98,9 @@
     }
   ],
   "sutta_references": [
+    "DN 22",
     "MN 10",
-    "DN 22"
+    "SN 35.95"
   ],
   "tags": [
     "core-practice",

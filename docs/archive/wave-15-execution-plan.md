@@ -63,6 +63,7 @@ python scripts/verify_example_sources.py --strict --top 30
 4. **SN 35.95, Mālukyaputta Sutta.** 807 Pali words. The same instruction
    given to an older monk, followed by his verses (`diṭṭhamatta` verified
    twice). The companion to Ud 1.10.
+   **Published 2026-12-17** as "An Old Monk Asks for a Short Teaching".
 5. **SN 22.95, Pheṇapiṇḍūpama Sutta.** 465 Pali words. The five heaps as foam,
    a bubble, a mirage, a plantain trunk, and a magic trick (`pheṇapiṇḍa`
    verified three times). Joins the not-self texts in set 4.

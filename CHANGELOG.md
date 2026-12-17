@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 35.95, the Mālukyaputta Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "An Old Monk Asks for a Short
+  Teaching", with an introduction, in set 4 after Ud 1.10. The corpus is now
+  94 texts. Wave 15 item 4 is complete.
 - Ud 1.10, the Bāhiya Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "In the Seen, Only the Seen", with an
   introduction, in set 4 after MN 148. The `atammayatā` record no longer
@@ -719,7 +723,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 93 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 94 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

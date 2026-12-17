@@ -1,6 +1,6 @@
 # All Suttas
 
-All 93 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 94 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -61,6 +61,7 @@ All 93 translations, grouped by collection. If you would rather be guided, use [
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
 - [**The Lingering Sense of 'I Am'**](sn22-89-khemaka-sutta.md) — SN 22.89 · Khemaka Sutta · about 12 min · 2,042 words · Set 4. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."
 - [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
+- [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
 - [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 331 words · Set 1. Ānanda calls good friendship half the spiritual life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 531 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.

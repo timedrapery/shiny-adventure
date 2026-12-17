@@ -7,7 +7,7 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 ## Where we are
 
 **Wave 15 is under way.** The owner approved its queue on 2026-12-17. Dhp 1-20,
-Dhp 197-208, and Ud 1.10 are published, and SN 35.95 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
+Dhp 197-208, Ud 1.10, and SN 35.95 are published, and SN 22.95 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest.
 
 ## How we choose the next texts
@@ -50,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (93 texts)
+## Done so far (94 texts)
 
 ### Before the roadmap
 
@@ -182,6 +182,7 @@ Then apply these lessons from earlier waves:
 - `Dhp 1-20` Yamakavagga (The Mind Goes First)
 - `Dhp 197-208` Sukhavagga (We Live Very Happily)
 - `Ud 1.10` Bāhiya Sutta (In the Seen, Only the Seen)
+- `SN 35.95` Mālukyaputta Sutta (An Old Monk Asks for a Short Teaching)
 
 ### Requested directly
 

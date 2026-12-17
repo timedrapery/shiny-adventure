@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 93 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 94 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -486,6 +486,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Teaching · Short · about 6 min · 953 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>The shortest teaching that ever freed anyone: in the seen, only the seen. A man travels far, asks three times, and understands at once.</p>
+</article>
+<article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="an old monk asks for a short teaching sn 35.95 mālukyaputta sutta the bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. read it after the bāhiya sutta. not-self · mind and senses">
+<h2><a href="../suttas/sn35-95-malukyaputta-sutta/">An Old Monk Asks for a Short Teaching</a></h2>
+<p class="sutta-card__reference">SN 35.95 · <span lang="pi">Mālukyaputta Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 10 min · 1,625 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
+<p>The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. Read it after the Bāhiya Sutta.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="dialogue" data-length="short" data-search="between &#x27;it exists&#x27; and &#x27;it doesn&#x27;t&#x27; sn 12.15 kaccānagotta sutta one page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; the clearest, shortest bridge into dependent arising. dependent arising">
 <h2><a href="../suttas/sn12-15-kaccanagotta-sutta/">Between &#x27;It Exists&#x27; and &#x27;It Doesn&#x27;t&#x27;</a></h2>
