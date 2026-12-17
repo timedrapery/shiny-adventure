@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 88 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 89 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -661,6 +661,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,253 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="how the order of nuns began an 8.51 gotamī sutta mahāpajāpatī gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. a much-discussed text, best read with its notes. ethics and conduct">
+<h2><a href="../suttas/an8-51-gotami-sutta/">How the Order of Nuns Began</a></h2>
+<p class="sutta-card__reference">AN 8.51 · <span lang="pi">Gotamī Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,071 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.</p>
 </article>
 </div>
 

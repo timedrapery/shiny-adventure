@@ -64,6 +64,7 @@ python scripts/verify_example_sources.py --strict --top 30
    **Published 2026-12-17** as "Tears".
 8. **AN 8.51, Gotamī Sutta.** 893 Pali words. The founding of the nuns'
    order. Anchors `bhikkhunī` (verified 14 times).
+   **Published 2026-12-17** as "How the Order of Nuns Began".
 
 ## Off The Queue, And Why
 

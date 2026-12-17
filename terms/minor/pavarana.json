@@ -10,5 +10,8 @@
   "tags": [
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "sutta_references": [
+    "AN 8.51"
+  ]
 }

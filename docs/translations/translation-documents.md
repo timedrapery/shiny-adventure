@@ -432,6 +432,11 @@ Current Dhp 21-32 surfaces:
 - [dhp21-32-appamadavagga.md](dhp21-32-appamadavagga.md): main shareable translation text
 - [dhp21-32-appamadavagga-notes.md](dhp21-32-appamadavagga-notes.md): companion translator notes and rationale
 
+Current AN 8.51 surfaces:
+
+- [an8-51-gotami-sutta.md](an8-51-gotami-sutta.md): main shareable translation text
+- [an8-51-gotami-sutta-notes.md](an8-51-gotami-sutta-notes.md): companion translator notes and rationale
+
 Current AN 8.54 surfaces:
 
 - [an8-54-dighajanu-sutta.md](an8-54-dighajanu-sutta.md): main shareable translation text
