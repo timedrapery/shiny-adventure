@@ -207,7 +207,7 @@ The tenth discourse is finished.
 
 - [← Not-Self at the Six Sense Doors](mn148-chachakka-sutta.md)
 - [All suttas](index.md)
-- [Between 'It Exists' and 'It Doesn't' →](sn12-15-kaccanagotta-sutta.md)
+- [An Old Monk Asks for a Short Teaching →](sn35-95-malukyaputta-sutta.md)
 
 </nav>
 

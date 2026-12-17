@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 93 translations in this collection, for someone new to this material.
+A suggested order for reading the 94 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -109,6 +109,7 @@ The harder doctrinal core. Everything here assumes the practical vocabulary from
 - [**Don't Chase the Past or Long for the Future**](suttas/mn131-bhaddekaratta-sutta.md) (MN 131, Bhaddekaratta Sutta) — about 6 min · 1,045 words. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. The explanation asks whether you are turning any part of present experience into self.
 - [**Not-Self at the Six Sense Doors**](suttas/mn148-chachakka-sutta.md) (MN 148, Chachakka Sutta) — about 17 min · 3,060 words. A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.
 - [**In the Seen, Only the Seen**](suttas/ud1-10-bahiya-sutta.md) (Ud 1.10, Bāhiya Sutta) — about 6 min · 953 words. The shortest teaching that ever freed anyone: in the seen, only the seen. A man travels far, asks three times, and understands at once.
+- [**An Old Monk Asks for a Short Teaching**](suttas/sn35-95-malukyaputta-sutta.md) (SN 35.95, Mālukyaputta Sutta) — about 10 min · 1,625 words. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. Read it after the Bāhiya Sutta.
 - [**Between 'It Exists' and 'It Doesn't'**](suttas/sn12-15-kaccanagotta-sutta.md) (SN 12.15, Kaccānagotta Sutta) — about 3 min · 428 words. One page, defining right view as the middle between "it exists" and "it doesn't." The clearest, shortest bridge into dependent arising.
 - [**Taken Over by Views**](suttas/iti49-ditthigata-sutta.md) (Iti 49, Diṭṭhigata Sutta) — about 2 min · 309 words. Two views can take over: clinging to continued becoming, or treating annihilation as peace. The alternative is to see what has come to be without turning it into something permanent.
 - [**How the World Arises—and Ends**](suttas/sn12-44-loka-sutta.md) (SN 12.44, Loka Sutta) — about 2 min · 336 words. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.

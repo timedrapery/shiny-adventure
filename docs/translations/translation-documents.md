@@ -432,6 +432,11 @@ Current Ud 1.10 surfaces:
 - [ud1-10-bahiya-sutta.md](ud1-10-bahiya-sutta.md): main shareable translation text
 - [ud1-10-bahiya-sutta-notes.md](ud1-10-bahiya-sutta-notes.md): companion translator notes and rationale
 
+Current SN 35.95 surfaces:
+
+- [sn35-95-malukyaputta-sutta.md](sn35-95-malukyaputta-sutta.md): main shareable translation text
+- [sn35-95-malukyaputta-sutta-notes.md](sn35-95-malukyaputta-sutta-notes.md): companion translator notes and rationale
+
 Current Iti 49 surfaces:
 
 - [iti49-ditthigata-sutta.md](iti49-ditthigata-sutta.md): main shareable translation text
