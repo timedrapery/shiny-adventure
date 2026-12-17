@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 89 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 90 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -381,6 +381,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,698 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="medium" data-search="the bandit who stopped mn 86 aṅgulimāla sutta a murderous bandit meets the buddha, stops, and becomes a monk and then an arahant. a story about how far a person can change, and what they still carry. ethics and conduct">
+<h2><a href="../suttas/mn86-angulimala-sutta/">The Bandit Who Stopped</a></h2>
+<p class="sutta-card__reference">MN 86 · <span lang="pi">Aṅgulimāla Sutta</span></p>
+<p class="sutta-card__meta">Practical · Teaching · Medium · about 14 min · 2,483 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="what feeds and starves the hindrances sn 46.51 āhāra sutta what feeds the hindrances that block practice, and what starves them. a closing, practical text for this stage. meditation">
 <h2><a href="../suttas/sn46-51-ahara-sutta/">What Feeds and Starves the Hindrances</a></h2>

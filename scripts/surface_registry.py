@@ -177,6 +177,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/mn64-mahamalukya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn86",
+        label="MN 86",
+        main_relpath="docs/translations/mn86-angulimala-sutta.md",
+        notes_relpath="docs/translations/mn86-angulimala-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn99",
         label="MN 99",
         main_relpath="docs/translations/mn99-subha-sutta.md",
@@ -1107,14 +1113,21 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
+    "mn86": ReaderMeta(
+        "Aṅgulimāla Sutta", 3, 19,
+        "A murderous bandit meets the Buddha, stops, and becomes a monk and "
+        "then an arahant. A story about how far a person can change, and "
+        "what they still carry.",
+        reader_title="The Bandit Who Stopped",
+    ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 19,
+        "Āhāra Sutta", 3, 20,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 20,
+        "Himavanta Sutta", 3, 21,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1390,7 +1403,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113",
+        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113", "mn86",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn118", "mn10", "sn47_19", "dn2", "an10_60", "mn39",

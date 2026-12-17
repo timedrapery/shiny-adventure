@@ -50,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (89 texts)
+## Done so far (90 texts)
 
 ### Before the roadmap
 
@@ -192,3 +192,4 @@ Then apply these lessons from earlier waves:
 - `SN 1.1` Oghataraṇa Sutta
 - `MN 36` Mahāsaccaka Sutta
 - `DN 16` Mahāparinibbāna Sutta (The Buddha's Last Days)
+- `MN 86` Aṅgulimāla Sutta (The Bandit Who Stopped)
