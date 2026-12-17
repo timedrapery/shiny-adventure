@@ -38,7 +38,7 @@ the road to where the bandit Aṅgulimāla was.
 Cowherds, shepherds, farmers, and travelers saw the Buddha walking on that
 road, and said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -50,7 +50,7 @@ When they said this, the Buddha kept walking in silence.
 
 A second time the cowherds, shepherds, farmers, and travelers said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -62,7 +62,7 @@ A second time the Buddha kept walking in silence.
 
 A third time the cowherds, shepherds, farmers, and travelers said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -72,13 +72,13 @@ into the bandit Aṅgulimāla's hands."
 
 And the Buddha kept walking in silence.
 
-### Stop, Ascetic
+### Stop, Renunciant
 
 The bandit Aṅgulimāla saw the Buddha coming in the distance. Seeing him, he
 thought: "How amazing, how astonishing! Ten, twenty, thirty, forty, even
 fifty men band together to travel this road, and even they fall into my
-hands. Yet this ascetic comes alone, without a companion, as if by force.
-Why don't I take this ascetic's life?"
+hands. Yet this renunciant comes alone, without a companion, as if by force.
+Why don't I take this renunciant's life?"
 
 Then the bandit Aṅgulimāla took up his sword and shield, strapped on his bow
 and quiver, and followed close behind the Buddha. Then the Buddha worked a
@@ -89,23 +89,24 @@ pace.
 Then the bandit Aṅgulimāla thought: "How amazing, how astonishing! Before, I
 could run down and catch an elephant at full speed, a horse at full speed, a
 chariot at full speed, or a deer at full speed. Yet now, running with all my
-strength, I cannot catch up with this ascetic, who is walking at his normal
-pace."
+strength, I cannot catch up with this renunciant, who is walking at his
+normal pace."
 
-He stopped and called out to the Buddha: "Stop, ascetic! Stop, ascetic!"
+He stopped and called out to the Buddha: "Stop, renunciant! Stop,
+renunciant!"
 
 "I have stopped, Aṅgulimāla. You stop too."
 
-Then the bandit Aṅgulimāla thought: "These ascetics, the sons of the
-Sakyans, speak the truth and keep their word. Yet this ascetic, while he is
-walking, says, 'I have stopped, Aṅgulimāla. You stop too.' Why don't I ask
-him about it?"
+Then the bandit Aṅgulimāla thought: "These renunciants, the sons of the
+Sakyans, speak the truth and keep their word. Yet this renunciant, while he
+is walking, says, 'I have stopped, Aṅgulimāla. You stop too.' Why don't I
+ask him about it?"
 
 Then the bandit Aṅgulimāla addressed the Buddha in verse:
 
-> "Ascetic, while you are walking, you say, 'I have stopped.'
+> "Renunciant, while you are walking, you say, 'I have stopped.'
 > And to me, who has stopped, you say I have not stopped.
-> I ask you this, ascetic:
+> I ask you this, renunciant:
 > how have you stopped, and how have I not?"
 
 > "Aṅgulimāla, I have stopped for good:

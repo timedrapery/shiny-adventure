@@ -8,7 +8,7 @@ It follows the [Wave 14 execution plan](wave-14-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-17, not by
 extending Wave 14's ranking.
 
-Status: proposed. The queue starts when the owner approves it.
+Status: approved by the owner on 2026-12-17. The queue is under way.
 
 ## Baseline
 
@@ -44,11 +44,12 @@ python scripts/verify_example_sources.py --strict --top 30
   nothing new. They are here because newcomers ask for them. Every claimed
   word below was counted in the VRI root text on 2026-12-17.
 
-## Proposed Queue
+## Queue
 
 1. **Dhp 1-20, Yamakavagga.** 274 Pali words. The Pairs: the mind goes
    first, and enmity does not end through enmity (`verāni` verified). The
    best-known chapter of the Dhammapada; the corpus has three other chapters.
+   **Published 2026-12-17** as "The Mind Goes First".
 2. **Dhp 197-208, Sukhavagga.** 133 Pali words. The Happiness chapter.
    Adds chapter context for `santi` (`santiparaṁ` verified in verse 202) and
    for Dhp 203 (`nibbānaṁ` verified twice).

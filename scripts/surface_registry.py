@@ -555,6 +555,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/iti49-ditthigata-sutta-notes.md",
     ),
     TranslationSurface(
+        key="dhp1_20",
+        label="Dhp 1-20",
+        main_relpath="docs/translations/dhp1-20-yamakavagga.md",
+        notes_relpath="docs/translations/dhp1-20-yamakavagga-notes.md",
+    ),
+    TranslationSurface(
         key="dhp21_32",
         label="Dhp 21-32",
         main_relpath="docs/translations/dhp21-32-appamadavagga.md",
@@ -972,20 +978,27 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "two ways of sitting down to meditate.",
         reader_title="Think Like a Thoroughbred",
     ),
+    "dhp1_20": ReaderMeta(
+        "Yamakavagga", 2, 24,
+        "Twenty verses in pairs, a bad way and a good way side by side. "
+        "Everything starts in the mind, and enmity ends only through "
+        "non-enmity.",
+        reader_title="The Mind Goes First",
+    ),
     "dhp21_32": ReaderMeta(
-        "Appamādavagga", 2, 24,
+        "Appamādavagga", 2, 25,
         "Twelve verses on one quality: heedfulness, the path to the "
         "deathless. Short, memorable, and the first verse page in the set.",
         reader_title="Heedfulness Is the Path to the Deathless",
     ),
     "dhp273_289": ReaderMeta(
-        "Maggavagga", 2, 25,
+        "Maggavagga", 2, 26,
         "Seventeen verses on the path: you must make the effort yourself, and "
         "seeing impermanence, unsatisfactoriness, and not-self is the way.",
         reader_title="The Path",
     ),
     "dhp179_196": ReaderMeta(
-        "Buddhavagga", 2, 26,
+        "Buddhavagga", 2, 27,
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
@@ -1413,7 +1426,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dn16", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
+        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
     ),
     "Not-self": (
         "sn22_59", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -1447,7 +1460,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp21_32", "dhp273_289", "dhp179_196", "snp1_8",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "snp1_8",
     ),
 }
 

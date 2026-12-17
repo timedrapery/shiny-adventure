@@ -48,7 +48,7 @@ the road to where the bandit Aṅgulimāla was.
 Cowherds, shepherds, farmers, and travelers saw the Buddha walking on that
 road, and said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -60,7 +60,7 @@ When they said this, the Buddha kept walking in silence.
 
 A second time the cowherds, shepherds, farmers, and travelers said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -72,7 +72,7 @@ A second time the Buddha kept walking in silence.
 
 A third time the cowherds, shepherds, farmers, and travelers said to him:
 
-"Ascetic, do not take this road. On this road is the bandit Aṅgulimāla,
+"Renunciant, do not take this road. On this road is the bandit Aṅgulimāla,
 brutal, with blood on his hands, given to killing and violence, and without
 mercy for living beings. Because of him, villages became empty of villagers,
 towns empty of townsfolk, and whole districts empty of people. He kept
@@ -82,13 +82,13 @@ into the bandit Aṅgulimāla's hands."
 
 And the Buddha kept walking in silence.
 
-### Stop, Ascetic
+### Stop, Renunciant
 
 The bandit Aṅgulimāla saw the Buddha coming in the distance. Seeing him, he
 thought: "How amazing, how astonishing! Ten, twenty, thirty, forty, even
 fifty men band together to travel this road, and even they fall into my
-hands. Yet this ascetic comes alone, without a companion, as if by force.
-Why don't I take this ascetic's life?"
+hands. Yet this renunciant comes alone, without a companion, as if by force.
+Why don't I take this renunciant's life?"
 
 Then the bandit Aṅgulimāla took up his sword and shield, strapped on his bow
 and quiver, and followed close behind the Buddha. Then the Buddha worked a
@@ -99,23 +99,24 @@ pace.
 Then the bandit Aṅgulimāla thought: "How amazing, how astonishing! Before, I
 could run down and catch an elephant at full speed, a horse at full speed, a
 chariot at full speed, or a deer at full speed. Yet now, running with all my
-strength, I cannot catch up with this ascetic, who is walking at his normal
-pace."
+strength, I cannot catch up with this renunciant, who is walking at his
+normal pace."
 
-He stopped and called out to the Buddha: "Stop, ascetic! Stop, ascetic!"
+He stopped and called out to the Buddha: "Stop, renunciant! Stop,
+renunciant!"
 
 "I have stopped, Aṅgulimāla. You stop too."
 
-Then the bandit Aṅgulimāla thought: "These ascetics, the sons of the
-Sakyans, speak the truth and keep their word. Yet this ascetic, while he is
-walking, says, 'I have stopped, Aṅgulimāla. You stop too.' Why don't I ask
-him about it?"
+Then the bandit Aṅgulimāla thought: "These renunciants, the sons of the
+Sakyans, speak the truth and keep their word. Yet this renunciant, while he
+is walking, says, 'I have stopped, Aṅgulimāla. You stop too.' Why don't I
+ask him about it?"
 
 Then the bandit Aṅgulimāla addressed the Buddha in verse:
 
-> "Ascetic, while you are walking, you say, 'I have stopped.'
+> "Renunciant, while you are walking, you say, 'I have stopped.'
 > And to me, who has stopped, you say I have not stopped.
-> I ask you this, ascetic:
+> I ask you this, renunciant:
 > how have you stopped, and how have I not?"
 
 > "Aṅgulimāla, I have stopped for good:
@@ -368,7 +369,7 @@ of release. At that time he spoke these inspired words:
 The Aṅgulimāla Sutta, the sixth, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (19)</summary>
+<summary>Words used in this translation (20)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -400,6 +401,8 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
+<dt><dfn>renunciants</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>spiritual life</dfn></dt>
@@ -416,7 +419,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn86-angulimala-sutta-notes.md)
-- **Text last revised:** 2026-12-17 · body version `ed486dae`
+- **Text last revised:** 2026-12-17 · body version `288c10d1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2086) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -446,6 +449,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

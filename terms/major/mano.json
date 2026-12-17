@@ -82,10 +82,11 @@
     }
   ],
   "sutta_references": [
-    "MN 148",
-    "MN 137",
     "AN 6.63",
-    "DN 33"
+    "DN 33",
+    "Dhp 1",
+    "MN 137",
+    "MN 148"
   ],
   "tags": [
     "core-doctrine",

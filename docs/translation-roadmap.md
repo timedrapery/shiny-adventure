@@ -6,9 +6,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 14 is complete.** All eight of its texts are published: MN 20, MN 21,
-AN 5.57, SN 56.31, SN 47.19, AN 4.41, SN 15.3, and AN 8.51. A fresh audit and a new plan come next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 14 execution plan](archive/wave-14-execution-plan.md) is the latest.
+**Wave 15 is under way.** The owner approved its queue on 2026-12-17. Dhp 1-20
+is published, and Dhp 197-208 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
+[Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest.
 
 ## How we choose the next texts
 
@@ -50,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (90 texts)
+## Done so far (91 texts)
 
 ### Before the roadmap
 
@@ -176,6 +176,10 @@ Then apply these lessons from earlier waves:
 - `AN 4.41` Samādhibhāvanā Sutta (Four Ways to Develop Unification of Mind)
 - `SN 15.3` Assu Sutta (Tears)
 - `AN 8.51` Gotamī Sutta (How the Order of Nuns Began)
+
+### Wave 15
+
+- `Dhp 1-20` Yamakavagga (The Mind Goes First)
 
 ### Requested directly
 

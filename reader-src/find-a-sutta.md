@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 90 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 91 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -234,6 +234,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 7 min · 1,252 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A wild colt tied to its trough can think of nothing but &quot;Fodder, fodder!&quot; The contrast with a trained horse becomes a contrast between two ways of sitting down to meditate.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="the mind goes first dhp 1-20 yamakavagga twenty verses in pairs, a bad way and a good way side by side. everything starts in the mind, and enmity ends only through non-enmity. four truths and path">
+<h2><a href="../suttas/dhp1-20-yamakavagga/">The Mind Goes First</a></h2>
+<p class="sutta-card__reference">Dhp 1-20 · <span lang="pi">Yamakavagga</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 625 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Twenty verses in pairs, a bad way and a good way side by side. Everything starts in the mind, and enmity ends only through non-enmity.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="heedfulness is the path to the deathless dhp 21-32 appamādavagga twelve verses on one quality: heedfulness, the path to the deathless. short, memorable, and the first verse page in the set. four truths and path">
 <h2><a href="../suttas/dhp21-32-appamadavagga/">Heedfulness Is the Path to the Deathless</a></h2>

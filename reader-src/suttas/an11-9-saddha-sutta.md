@@ -241,7 +241,7 @@ The ninth discourse is finished.
 
 - [← Four Steps That Lead to the Path](sn55-5-dutiyasariputta-sutta.md)
 - [All suttas](index.md)
-- [Heedfulness Is the Path to the Deathless →](dhp21-32-appamadavagga.md)
+- [The Mind Goes First →](dhp1-20-yamakavagga.md)
 
 </nav>
 
