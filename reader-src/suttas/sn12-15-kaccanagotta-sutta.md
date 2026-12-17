@@ -149,7 +149,7 @@ The fifth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Not-Self at the Six Sense Doors](mn148-chachakka-sutta.md)
+- [← In the Seen, Only the Seen](ud1-10-bahiya-sutta.md)
 - [All suttas](index.md)
 - [Taken Over by Views →](iti49-ditthigata-sutta.md)
 

@@ -621,7 +621,7 @@ released from the outflows through not taking anything personally.
 
 - [← Don't Chase the Past or Long for the Future](mn131-bhaddekaratta-sutta.md)
 - [All suttas](index.md)
-- [Between 'It Exists' and 'It Doesn't' →](sn12-15-kaccanagotta-sutta.md)
+- [In the Seen, Only the Seen →](ud1-10-bahiya-sutta.md)
 
 </nav>
 
