@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 84 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 85 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -87,6 +87,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Short · about 1 min · 99 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A bhikkhu asks what ignorance means. The answer is precise: not seeing dissatisfaction, where it comes from, when it ends, and how to end it again.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="the handful of leaves sn 56.31 siṁsapā sutta a handful of leaves against a forest: the buddha teaches only what leads to the end of dissatisfaction, and that is the four truths. four truths and path">
+<h2><a href="../suttas/sn56-31-simsapa-sutta/">The Handful of Leaves</a></h2>
+<p class="sutta-card__reference">SN 56.31 · <span lang="pi">Siṁsapā Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 298 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|not-self" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="true whether or not a buddha appears an 3.136 uppāda sutta three short claims about everything that has been put together, and a frame that says they hold whether or not a buddha ever appears. four truths and path · not-self">
 <h2><a href="../suttas/an3-136-uppada-sutta/">True Whether or Not a Buddha Appears</a></h2>

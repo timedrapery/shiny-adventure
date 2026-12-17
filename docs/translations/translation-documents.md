@@ -232,6 +232,11 @@ Current SN 56.17 surfaces:
 - [sn56-17-avijja-sutta.md](sn56-17-avijja-sutta.md): main shareable translation text
 - [sn56-17-avijja-sutta-notes.md](sn56-17-avijja-sutta-notes.md): companion translator notes and rationale
 
+Current SN 56.31 surfaces:
+
+- [sn56-31-simsapa-sutta.md](sn56-31-simsapa-sutta.md): main shareable translation text
+- [sn56-31-simsapa-sutta-notes.md](sn56-31-simsapa-sutta-notes.md): companion translator notes and rationale
+
 Current SN 22.59 surfaces:
 
 - [sn22-59-anattalakkhana-sutta.md](sn22-59-anattalakkhana-sutta.md): main shareable translation text

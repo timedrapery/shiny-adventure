@@ -111,7 +111,7 @@ The seventh discourse is finished.
 
 - [← The First Teaching](sn56-11-dhammacakkappavattana-sutta.md)
 - [All suttas](index.md)
-- [True Whether or Not a Buddha Appears →](an3-136-uppada-sutta.md)
+- [The Handful of Leaves →](sn56-31-simsapa-sutta.md)
 
 </nav>
 
