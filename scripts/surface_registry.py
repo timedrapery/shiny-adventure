@@ -333,6 +333,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn22-48-khandha-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn15_3",
+        label="SN 15.3",
+        main_relpath="docs/translations/sn15-3-assu-sutta.md",
+        notes_relpath="docs/translations/sn15-3-assu-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="sn22_22",
         label="SN 22.22",
         main_relpath="docs/translations/sn22-22-bhara-sutta.md",
@@ -826,141 +832,148 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "leads to the end of dissatisfaction, and that is the four truths.",
         reader_title="The Handful of Leaves",
     ),
+    "sn15_3": ReaderMeta(
+        "Assu Sutta", 2, 4,
+        "The tears shed over countless lives are more than the water in the "
+        "four oceans. A short, vivid text about how long saṃsāra has gone on, "
+        "and why that is reason enough to seek release.",
+        reader_title="Tears",
+    ),
     "an3_136": ReaderMeta(
-        "Uppāda Sutta", 2, 4,
+        "Uppāda Sutta", 2, 5,
         "Three short claims about everything that has been put together, and "
         "a frame that says they hold whether or not a Buddha ever appears.",
         reader_title="True Whether or Not a Buddha Appears",
     ),
     "sn45_8": ReaderMeta(
-        "Vibhaṅga Sutta", 2, 5,
+        "Vibhaṅga Sutta", 2, 6,
         "The eightfold path unpacked one factor at a time: how to understand, "
         "speak, act, work, train, remember, and unify the heart.",
         reader_title="What the Eightfold Path Means",
     ),
     "an3_88": ReaderMeta(
-        "Tatiyasikkhā Sutta", 2, 6,
+        "Tatiyasikkhā Sutta", 2, 7,
         "More than 150 monastic rules, gathered into three trainings: "
         "conduct, the mind, and discernment. You can repair minor "
         "mistakes, and even partial training still bears fruit.",
         reader_title="Three Trainings Cover Everything",
     ),
     "sn36_6": ReaderMeta(
-        "Salla Sutta", 2, 7,
+        "Salla Sutta", 2, 8,
         "The one-arrow/two-arrows teaching: physical pain versus the added "
         "mental suffering piled on top of it. Concrete, bodily, and "
         "immediately recognizable.",
         reader_title="One Arrow, Not Two",
     ),
     "an8_6": ReaderMeta(
-        "Dutiyalokadhamma Sutta", 2, 8,
+        "Dutiyalokadhamma Sutta", 2, 9,
         "Gain and loss, praise and blame, pleasure and pain happen to everyone. "
         "The difference is whether they take over the heart.",
         reader_title="When Life Goes Up and Down",
     ),
     "an5_57": ReaderMeta(
-        "Upajjhatthabba Sutta", 2, 9,
+        "Upajjhatthabba Sutta", 2, 10,
         "Five facts to reflect on often: ageing, illness, death, separation "
         "from loved ones, and owning your actions.",
         reader_title="Five Things to Reflect On Often",
     ),
     "an2_9": ReaderMeta(
-        "Cariya Sutta", 2, 10,
+        "Cariya Sutta", 2, 11,
         "Two bright qualities protect the human world: conscience, the inward "
         "sense of integrity, and moral caution about harm and consequences.",
         reader_title="What Keeps the World Human",
     ),
     "an8_39": ReaderMeta(
-        "Abhisanda Sutta", 2, 11,
+        "Abhisanda Sutta", 2, 12,
         "The five precepts seen from the other side. Keeping them gives "
         "every being you might have harmed freedom from fear, and you "
         "come to share in that freedom.",
         reader_title="Eight Streams of Benefit",
     ),
     "mn7": ReaderMeta(
-        "Vattha Sutta", 2, 12,
+        "Vattha Sutta", 2, 13,
         "A mind is like cloth: dye it while it is dirty and the colour comes "
         "out wrong. Ethics introduced through a simile instead of a rule list.",
         reader_title="The Dirty Cloth",
     ),
     "snp1_8": ReaderMeta(
-        "Metta Sutta", 2, 13,
+        "Metta Sutta", 2, 14,
         "Ten verses on friendliness: the character it starts from, the wish "
         "for all beings to be happy, and a mother's care for her only child.",
         reader_title="May All Beings Be Happy",
     ),
     "mn21": ReaderMeta(
-        "Kakacūpama Sutta", 2, 14,
+        "Kakacūpama Sutta", 2, 15,
         "How to keep friendliness when people criticize you, or even hurt "
         "you. Five similes, ending with bandits and a saw.",
         reader_title="The Simile of the Saw",
     ),
     "an8_41": ReaderMeta(
-        "Saṅkhittūposatha Sutta", 2, 15,
+        "Saṅkhittūposatha Sutta", 2, 16,
         "The eight factors of the observance day: for one night and day, a lay "
         "disciple lives as the arahants live for life.",
         reader_title="Living Like an Arahant for a Day",
     ),
     "an8_54": ReaderMeta(
-        "Dīghajāṇu Sutta", 2, 16,
+        "Dīghajāṇu Sutta", 2, 17,
         "A householder asks how to live well now and later. Four things for "
         "this life, four drains on wealth, and four things for the life to come.",
         reader_title="A Good Life Now and Later",
     ),
     "an3_69": ReaderMeta(
-        "Akusalamūla Sutta", 2, 17,
+        "Akusalamūla Sutta", 2, 18,
         "The text traces greed, aversion, and delusion from their roots "
         "to their effects on action, speech, power, and the heart. Then "
         "it contrasts them with non-greed, non-aversion, and clarity.",
         reader_title="What Drives Harm—and What Ends It",
     ),
     "an4_5": ReaderMeta(
-        "Anusota Sutta", 2, 18,
+        "Anusota Sutta", 2, 19,
         "Four ways of meeting the current: drifting with it, struggling "
         "against it, standing firm, and completing the crossing to dry land.",
         reader_title="Going With the Stream—or Against It",
     ),
     "sn1_1": ReaderMeta(
-        "Oghataraṇa Sutta", 2, 19,
+        "Oghataraṇa Sutta", 2, 20,
         "A deity asks how the Buddha crossed a flood. The answer refuses both "
         "standing still and forceful struggle, preserving a compact paradox.",
         reader_title="How Do You Cross the Flood?",
     ),
     "an4_113": ReaderMeta(
-        "Patoda Sutta", 2, 20,
+        "Patoda Sutta", 2, 21,
         "Four kinds of horses, four kinds of people, and what it takes to"
         " move someone to practice. A jolt of urgency after three fairly "
         "calm texts.",
         reader_title="Four Horses",
     ),
     "sn55_5": ReaderMeta(
-        "Dutiyasāriputta Sutta", 2, 21,
+        "Dutiyasāriputta Sutta", 2, 22,
         "What leads to the path, in four ordinary steps: find good "
         "company, hear the teaching, attend to it carefully, then "
         "practise in line with it. The first step is social, not inward.",
         reader_title="Four Steps That Lead to the Path",
     ),
     "an11_9": ReaderMeta(
-        "Saddha Sutta", 2, 22,
+        "Saddha Sutta", 2, 23,
         "A wild colt tied to its trough can think of nothing but \"Fodder, "
         "fodder!\" The contrast with a trained horse becomes a contrast between "
         "two ways of sitting down to meditate.",
         reader_title="Think Like a Thoroughbred",
     ),
     "dhp21_32": ReaderMeta(
-        "Appamādavagga", 2, 23,
+        "Appamādavagga", 2, 24,
         "Twelve verses on one quality: heedfulness, the path to the "
         "deathless. Short, memorable, and the first verse page in the set.",
         reader_title="Heedfulness Is the Path to the Deathless",
     ),
     "dhp273_289": ReaderMeta(
-        "Maggavagga", 2, 24,
+        "Maggavagga", 2, 25,
         "Seventeen verses on the path: you must make the effort yourself, and "
         "seeing impermanence, unsatisfactoriness, and not-self is the way.",
         reader_title="The Path",
     ),
     "dhp179_196": ReaderMeta(
-        "Buddhavagga", 2, 25,
+        "Buddhavagga", 2, 26,
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
@@ -1372,7 +1385,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
         "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "mn21",
     ),
     "Four truths and path": (
-        "sn56_11", "sn56_17", "sn56_31", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
+        "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
         "an3_88", "ud8_3", "dn16", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
     ),

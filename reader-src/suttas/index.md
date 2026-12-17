@@ -1,6 +1,6 @@
 # All Suttas
 
-All 87 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 88 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -52,6 +52,7 @@ All 87 translations, grouped by collection. If you would rather be guided, use [
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,284 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
 - [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 336 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
 - [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 702 words · Set 4. An argument that runs the opposite way from what you expect.
+- [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
 - [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 3 min · 361 words · Set 4. What the five heaps actually are, stated directly.

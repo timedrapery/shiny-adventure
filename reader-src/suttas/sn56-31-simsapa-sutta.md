@@ -114,7 +114,7 @@ The first discourse is finished.
 
 - [← What Ignorance Means](sn56-17-avijja-sutta.md)
 - [All suttas](index.md)
-- [True Whether or Not a Buddha Appears →](an3-136-uppada-sutta.md)
+- [Tears →](sn15-3-assu-sutta.md)
 
 </nav>
 

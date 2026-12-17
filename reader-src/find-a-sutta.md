@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 87 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 88 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -94,6 +94,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 298 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="tears sn 15.3 assu sutta the tears shed over countless lives are more than the water in the four oceans. a short, vivid text about how long saṃsāra has gone on, and why that is reason enough to seek release. four truths and path">
+<h2><a href="../suttas/sn15-3-assu-sutta/">Tears</a></h2>
+<p class="sutta-card__reference">SN 15.3 · <span lang="pi">Assu Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 4 min · 685 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>The tears shed over countless lives are more than the water in the four oceans. A short, vivid text about how long saṃsāra has gone on, and why that is reason enough to seek release.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|not-self" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="true whether or not a buddha appears an 3.136 uppāda sutta three short claims about everything that has been put together, and a frame that says they hold whether or not a buddha ever appears. four truths and path · not-self">
 <h2><a href="../suttas/an3-136-uppada-sutta/">True Whether or Not a Buddha Appears</a></h2>

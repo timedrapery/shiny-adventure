@@ -247,6 +247,11 @@ Current SN 22.48 surfaces:
 - [sn22-48-khandha-sutta.md](sn22-48-khandha-sutta.md): main shareable translation text
 - [sn22-48-khandha-sutta-notes.md](sn22-48-khandha-sutta-notes.md): companion translator notes and rationale
 
+Current SN 15.3 surfaces:
+
+- [sn15-3-assu-sutta.md](sn15-3-assu-sutta.md): main shareable translation text
+- [sn15-3-assu-sutta-notes.md](sn15-3-assu-sutta-notes.md): companion translator notes and rationale
+
 Current SN 22.22 surfaces:
 
 - [sn22-22-bhara-sutta.md](sn22-22-bhara-sutta.md): main shareable translation text
