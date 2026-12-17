@@ -88,8 +88,9 @@ or comprehension.
 
 ### Translations and reader
 
-1. Wave 14 is complete. Run a fresh audit and write the next wave plan from it, as the
-   [Wave 14 execution plan](archive/wave-14-execution-plan.md) directs.
+1. Wave 14 is complete. The fresh audit produced the proposed
+   [Wave 15 execution plan](archive/wave-15-execution-plan.md), which waits for
+   the owner's approval.
 
 ### Tooling
 
