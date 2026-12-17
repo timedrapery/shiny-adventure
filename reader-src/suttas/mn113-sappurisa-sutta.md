@@ -503,7 +503,7 @@ The third discourse is finished.
 
 - [← What Makes a Genuine Renunciant?](mn39-maha-assapura-sutta.md)
 - [All suttas](index.md)
-- [What Feeds and Starves the Hindrances →](sn46-51-ahara-sutta.md)
+- [The Bandit Who Stopped →](mn86-angulimala-sutta.md)
 
 </nav>
 

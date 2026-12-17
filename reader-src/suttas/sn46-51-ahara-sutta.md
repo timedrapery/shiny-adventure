@@ -286,7 +286,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Good Person and the Bad Person](mn113-sappurisa-sutta.md)
+- [← The Bandit Who Stopped](mn86-angulimala-sutta.md)
 - [All suttas](index.md)
 - [Conduct Is Where Practice Grows →](sn46-1-himavanta-sutta.md)
 

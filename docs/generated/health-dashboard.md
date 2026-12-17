@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2941 |
-| Governed surfaces | 980 |
-| Ungoverned surfaces | 1961 |
-| Coverage by surface | 33.3% |
-| Coverage by occurrence | 55.0% |
+| Distinct surfaces | 3014 |
+| Governed surfaces | 983 |
+| Ungoverned surfaces | 2031 |
+| Coverage by surface | 32.6% |
+| Coverage by occurrence | 54.5% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 94 |
+| `compound` | 95 |
 | `exact` | 434 |
-| `inflected` | 452 |
-| `none` | 1961 |
+| `inflected` | 454 |
+| `none` | 2031 |
 
-### Ungoverned surfaces by frequency (1961 total)
+### Ungoverned surfaces by frequency (2031 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
