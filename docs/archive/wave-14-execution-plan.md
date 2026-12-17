@@ -61,6 +61,7 @@ python scripts/verify_example_sources.py --strict --top 30
    **Published 2026-12-17** as "Four Ways to Develop Unification of Mind".
 7. **SN 15.3, Assu Sutta.** 183 Pali words. Tears and the oceans. First
    running-text anchor for `saṁsāra` in this queue (`saṁsāro` verified).
+   **Published 2026-12-17** as "Tears".
 8. **AN 8.51, Gotamī Sutta.** 893 Pali words. The founding of the nuns'
    order. Anchors `bhikkhunī` (verified 14 times).
 

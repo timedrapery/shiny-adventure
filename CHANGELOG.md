@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 15.3, the Assu Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Tears", with an introduction, in set 2 after
+  SN 56.31. It is the first running-text anchor for `saṃsāra`. The corpus is
+  now 88 texts. Wave 14 item 7 is complete.
 - AN 4.41, the Samādhibhāvanā Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "Four Ways to Develop Unification of
   Mind", with an introduction, in set 3 after MN 119. It writes out the four
@@ -688,7 +692,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 87 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 88 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
