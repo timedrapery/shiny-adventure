@@ -20,10 +20,10 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3045 |
-| Governed surfaces | 987 |
-| Ungoverned surfaces | 2058 |
-| Coverage by surface | 32.4% |
+| Distinct surfaces | 3073 |
+| Governed surfaces | 994 |
+| Ungoverned surfaces | 2079 |
+| Coverage by surface | 32.3% |
 | Coverage by occurrence | 54.4% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 95 |
-| `exact` | 436 |
-| `inflected` | 456 |
-| `none` | 2058 |
+| `compound` | 96 |
+| `exact` | 437 |
+| `inflected` | 461 |
+| `none` | 2079 |
 
-### Ungoverned surfaces by frequency (2058 total)
+### Ungoverned surfaces by frequency (2079 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 121 |
-| Declared renderings | 865 |
+| Documents declaring renderings | 122 |
+| Declared renderings | 866 |
 | Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |
