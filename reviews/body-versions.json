@@ -82,7 +82,7 @@
       "revised_on": "2026-12-16"
     },
     "mn86": {
-      "body_sha256": "ed486daef5bed62d9b489ec0b681e9b6d4e47e984a3e1c8d1ff98dc00679e6be",
+      "body_sha256": "288c10d1b7693181c3b9d89b0575ad3970a449bfefbc1c20491ca0c143d81e93",
       "revised_on": "2026-12-17"
     },
     "mn99": {
@@ -332,6 +332,10 @@
     "iti49": {
       "body_sha256": "d848f1253c59708156f051c256560ec8f67148a0939867d26e8feebdba5814ca",
       "revised_on": "2026-11-09"
+    },
+    "dhp1_20": {
+      "body_sha256": "d0f811a18a25ca0de6928cff051f006e57fda1f30912d46509fab2cf410bbd5c",
+      "revised_on": "2026-12-17"
     },
     "dhp21_32": {
       "body_sha256": "49f334a4480939df786153a07bdb084f5a2143934d772516c66baba38fe807c4",

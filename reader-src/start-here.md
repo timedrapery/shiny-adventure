@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 90 translations in this collection, for someone new to this material.
+A suggested order for reading the 91 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -63,6 +63,7 @@ The core claim and the practical response to it, kept concrete.
 - [**Four Horses**](suttas/an4-113-patoda-sutta.md) (AN 4.113, Patoda Sutta) — about 5 min · 798 words. Four kinds of horses, four kinds of people, and what it takes to move someone to practice. A jolt of urgency after three fairly calm texts.
 - [**Four Steps That Lead to the Path**](suttas/sn55-5-dutiyasariputta-sutta.md) (SN 55.5, Dutiyasāriputta Sutta) — about 2 min · 256 words. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it. The first step is social, not inward.
 - [**Think Like a Thoroughbred**](suttas/an11-9-saddha-sutta.md) (AN 11.9, Saddha Sutta) — about 7 min · 1,252 words. A wild colt tied to its trough can think of nothing but "Fodder, fodder!" The contrast with a trained horse becomes a contrast between two ways of sitting down to meditate.
+- [**The Mind Goes First**](suttas/dhp1-20-yamakavagga.md) (Dhp 1-20, Yamakavagga) — about 4 min · 625 words. Twenty verses in pairs, a bad way and a good way side by side. Everything starts in the mind, and enmity ends only through non-enmity.
 - [**Heedfulness Is the Path to the Deathless**](suttas/dhp21-32-appamadavagga.md) (Dhp 21-32, Appamādavagga) — about 2 min · 303 words. Twelve verses on one quality: heedfulness, the path to the deathless. Short, memorable, and the first verse page in the set.
 - [**The Path**](suttas/dhp273-289-maggavagga.md) (Dhp 273-289, Maggavagga) — about 3 min · 461 words. Seventeen verses on the path: you must make the effort yourself, and seeing impermanence, unsatisfactoriness, and not-self is the way.
 - [**The Teaching of the Buddhas**](suttas/dhp179-196-buddhavagga.md) (Dhp 179-196, Buddhavagga) — about 3 min · 459 words. Eighteen verses on the Buddha, including the four-line summary of the whole teaching and what a real refuge is.

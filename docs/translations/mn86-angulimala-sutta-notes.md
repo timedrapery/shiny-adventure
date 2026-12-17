@@ -41,6 +41,9 @@ readability status that govern the
 - `sugata` stays `Sugata`, per its record.
 - `Ehi bhikkhū` is `Come, bhikkhu`, the oldest form of ordination: the
   Buddha's word alone.
+- `samaṇa` is `renunciant`, the house rendering on every surface (its
+  record). The bandit and the travelers use it as a form of address:
+  `Stop, renunciant!`
 - `pacchāsamaṇa` is `attendant monk`.
 - `ayyo` is `Sir`; `deva` addressed to the king is `Your Majesty`.
 - `ekabhattika, brahmacārī, sīlavanta, kalyāṇadhamma` is `ate one meal a
@@ -72,7 +75,7 @@ readability status that govern the
 ## The Verses
 
 - The first exchange keeps the riddle: `Gacchaṁ vadesi samaṇa ṭhitomhi` is
-  `Ascetic, while you are walking, you say, "I have stopped."`
+  `Renunciant, while you are walking, you say, "I have stopped."`
 - `Somaṁ lokaṁ pabhāseti, abbhā muttova candimā` is `lights up this world
   like the moon freed from a cloud`.
 - `kusalena pidhīyati` is `covers over ... with a wholesome one`; `kusala` is

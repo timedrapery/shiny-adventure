@@ -10,5 +10,8 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "sutta_references": [
+    "Dhp 18"
+  ]
 }

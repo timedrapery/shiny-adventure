@@ -201,16 +201,48 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-17; the founding of the nuns' order; anchors `bhikkhunī`",
         published=True,
     ),
+    QueueItem(
+        "wave 15", "Dhp 1-20", "Yamakavagga", 274, "—",
+        "published 2026-12-17; the Pairs: the mind goes first, and enmity ends only through non-enmity",
+        published=True,
+    ),
+    QueueItem(
+        "wave 15", "Dhp 197-208", "Sukhavagga", 133, "—",
+        "the Happiness chapter; chapter context for `santi` and Dhp 203",
+    ),
+    QueueItem(
+        "wave 15", "Ud 1.10", "Bāhiya", 592, "—",
+        "in the seen only the seen; reader value",
+    ),
+    QueueItem(
+        "wave 15", "SN 35.95", "Mālukyaputta", 807, "—",
+        "the same instruction for an older monk; the companion to Ud 1.10",
+    ),
+    QueueItem(
+        "wave 15", "SN 22.95", "Pheṇapiṇḍūpama", 465, "—",
+        "the five heaps as foam, bubble, mirage, plantain, and magic trick",
+    ),
+    QueueItem(
+        "wave 15", "AN 4.170", "Yuganaddha", 211, "—",
+        "four ways calm and insight work together; tests `samatha` and `vipassanā`",
+    ),
+    QueueItem(
+        "wave 15", "Snp 1.1", "Uraga", 242, "—",
+        "letting go like a snake sheds its skin; the second Sutta Nipāta surface",
+    ),
+    QueueItem(
+        "wave 15", "DN 21", "Sakkapañha", 3216, "—",
+        "Sakka's questions; anchors `issā`",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
     "The orphan ranking is spent: its top signals are bare enumerations "
     "(SN 45.171-174, SN 43.4, AN 7.11), and the substantive texts with an "
-    "orphan major are 3,216 to 7,727 words. Wave 14 is ranked on reader value.",
-    "Every claimed anchor was checked against the VRI root text before the "
-    "item was given a position.",
-    "MN 21 and AN 4.41 test the house friendliness and mental-theme wording "
-    "settled on 2026-12-16.",
+    "orphan major are 3,216 to 8,574 words. Wave 15 mixes one anchor "
+    "(DN 21, `issā`) with reader value.",
+    "Every claimed word was counted in the VRI root text on 2026-12-17 "
+    "before the item was given a position.",
 )
 
 
@@ -266,7 +298,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 14 execution plan](../archive/wave-14-execution-plan.md) for the",
+        "Use the [Wave 15 execution plan](../archive/wave-15-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

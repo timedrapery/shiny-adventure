@@ -8,6 +8,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Dhp 1-20, the Yamakavagga, the first chapter of the Dhammapada, translated
+  from the Chaṭṭha Saṅgāyana text and published on the reader as "The Mind
+  Goes First", with an introduction, in set 2 before Dhp 21-32. The corpus is
+  now 91 texts. The owner approved the Wave 15 queue, and this is its first
+  item.
+
 - MN 86, the Aṅgulimāla Sutta, translated at the owner's request from the
   Chaṭṭha Saṅgāyana text and published on the reader as "The Bandit Who
   Stopped", with an introduction, in set 3 after MN 113. The corpus is now
@@ -84,6 +90,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   caught). All twelve First 12 read-aloud reviews are now complete.
 
 ### Fixed
+
+- MN 86 now renders `samaṇa` as `renunciant`, the house rendering settled on
+  2026-12-16, in place of `ascetic`.
 
 - Fourteen translation notes files described a source-fidelity review as
   complete with no review record behind it. They now say what was done: a
@@ -700,7 +709,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 90 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 91 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

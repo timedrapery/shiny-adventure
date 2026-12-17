@@ -151,7 +151,7 @@ The second chapter, on heedfulness, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Think Like a Thoroughbred](an11-9-saddha-sutta.md)
+- [← The Mind Goes First](dhp1-20-yamakavagga.md)
 - [All suttas](index.md)
 - [The Path →](dhp273-289-maggavagga.md)
 
