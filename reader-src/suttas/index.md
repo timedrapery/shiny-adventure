@@ -1,6 +1,6 @@
 # All Suttas
 
-All 85 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 86 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -64,6 +64,7 @@ All 85 translations, grouped by collection. If you would rather be guided, use [
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 531 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 306 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
 - [**What Feeds and Starves the Hindrances**](sn46-51-ahara-sutta.md) — SN 46.51 · Āhāra Sutta · about 9 min · 1,522 words · Set 3. What feeds the hindrances that block practice, and what starves them.
+- [**The Acrobats**](sn47-19-sedaka-sutta.md) — SN 47.19 · Sedaka Sutta · about 3 min · 364 words · Set 3. Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.
 - [**The Five Faculties**](sn48-10-dutiyavibhanga-sutta.md) — SN 48.10 · Dutiyavibhaṅga Sutta · about 4 min · 639 words · Set 5. Five definitions, one per faculty, each written as something a person does rather than something they have.
 - [**The Four Bases of Power**](sn51-13-chandasamadhi-sutta.md) — SN 51.13 · Chandasamādhi Sutta · about 3 min · 493 words · Set 5. One short formula, stated four times, defining the four bases of power.
 - [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 256 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it.

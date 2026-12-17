@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 85 translations in this collection, for someone new to this material.
+A suggested order for reading the 86 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -78,6 +78,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**Six Things to Remember Anywhere**](suttas/an11-12-dutiyamahanama-sutta.md) (AN 11.12, Dutiyamahānāma Sutta) — about 4 min · 552 words. Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.
 - [**Remembering the Dhamma While Breathing In and Out**](suttas/mn118-anapanasati-sutta.md) (MN 118, Ānāpānasati Sutta) — about 12 min · 2,022 words. Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.
 - [**The Four Foundations of Remembering**](suttas/mn10-satipatthana-sutta.md) (MN 10, Satipaṭṭhāna Sutta) — about 16 min · 2,813 words. The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.
+- [**The Acrobats**](suttas/sn47-19-sedaka-sutta.md) (SN 47.19, Sedaka Sutta) — about 3 min · 364 words. Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.
 - [**Remembering Directed to the Body**](suttas/mn119-kayagatasati-sutta.md) (MN 119, Kāyagatāsati Sutta) — about 12 min · 2,093 words. A long practice sequence directing remembering to breathing, movement, the body's contents and fate, deep unification of mind, resilience, and ten claimed results.
 - [**Dwelling in Emptiness**](suttas/mn122-mahasunnata-sutta.md) (MN 122, Mahāsuññata Sutta) — about 18 min · 3,239 words. The Buddha's own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.
 - [**Emptiness, Step by Step**](suttas/mn121-culasunnata-sutta.md) (MN 121, Cūḷasuññata Sutta) — about 12 min · 2,069 words. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.

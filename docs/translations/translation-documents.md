@@ -297,6 +297,11 @@ Current SN 46.51 surfaces:
 - [sn46-51-ahara-sutta.md](sn46-51-ahara-sutta.md): main shareable translation text
 - [sn46-51-ahara-sutta-notes.md](sn46-51-ahara-sutta-notes.md): companion translator notes and rationale
 
+Current SN 47.19 surfaces:
+
+- [sn47-19-sedaka-sutta.md](sn47-19-sedaka-sutta.md): main shareable translation text
+- [sn47-19-sedaka-sutta-notes.md](sn47-19-sedaka-sutta-notes.md): companion translator notes and rationale
+
 Current SN 48.10 surfaces:
 
 - [sn48-10-dutiyavibhanga-sutta.md](sn48-10-dutiyavibhanga-sutta.md): main shareable translation text
