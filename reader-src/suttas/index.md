@@ -1,6 +1,6 @@
 # All Suttas
 
-All 84 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 85 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -69,6 +69,7 @@ All 84 translations, grouped by collection. If you would rather be guided, use [
 - [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 256 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it.
 - [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 7 min · 1,206 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.
 - [**What Ignorance Means**](sn56-17-avijja-sutta.md) — SN 56.17 · Avijjā Sutta · about 1 min · 99 words · Set 2. A bhikkhu asks what ignorance means.
+- [**The Handful of Leaves**](sn56-31-simsapa-sutta.md) — SN 56.31 · Siṁsapā Sutta · about 2 min · 298 words · Set 2. A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.
 
 ## Aṅguttara Nikāya (AN) — the numbered discourses
 

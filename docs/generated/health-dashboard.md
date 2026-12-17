@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 2814 |
+| Distinct surfaces | 2825 |
 | Governed surfaces | 963 |
-| Ungoverned surfaces | 1851 |
-| Coverage by surface | 34.2% |
-| Coverage by occurrence | 55.8% |
+| Ungoverned surfaces | 1862 |
+| Coverage by surface | 34.1% |
+| Coverage by occurrence | 55.6% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -37,9 +37,9 @@ single row as a lead rather than a fact.
 | `compound` | 89 |
 | `exact` | 424 |
 | `inflected` | 450 |
-| `none` | 1851 |
+| `none` | 1862 |
 
-### Ungoverned surfaces by frequency (1851 total)
+### Ungoverned surfaces by frequency (1862 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -56,9 +56,9 @@ single row as a lead rather than a fact.
 | `bhavita` | 10 | an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md, terms/ |
 | `kinci` | 10 | mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/ |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
+| `pathamam` | 10 | an8-41-sankhittuposatha-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn21-kakacupama-sutta-notes.md, sn22-22-bhara-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
 | `titthati` | 10 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
-| `pathamam` | 9 | an8-41-sankhittuposatha-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn21-kakacupama-sutta-notes.md, sn22-22-bhara-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `adinavanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
