@@ -422,7 +422,7 @@ Buddha had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Teaching of the Buddhas](dhp179-196-buddhavagga.md)
+- [← We Live Very Happily](dhp197-208-sukhavagga.md)
 - [All suttas](index.md)
 - [Five Ways to Still a Thought →](mn20-vitakkasanthana-sutta.md)
 

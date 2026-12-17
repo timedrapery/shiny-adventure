@@ -199,7 +199,7 @@ The fourteenth chapter, on the Buddha, is finished.
 
 - [← The Path](dhp273-289-maggavagga.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [We Live Very Happily →](dhp197-208-sukhavagga.md)
 
 </nav>
 

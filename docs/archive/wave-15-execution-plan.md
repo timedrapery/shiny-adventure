@@ -53,6 +53,7 @@ python scripts/verify_example_sources.py --strict --top 30
 2. **Dhp 197-208, Sukhavagga.** 133 Pali words. The Happiness chapter.
    Adds chapter context for `santi` (`santiparaṁ` verified in verse 202) and
    for Dhp 203 (`nibbānaṁ` verified twice).
+   **Published 2026-12-17** as "We Live Very Happily".
 3. **Ud 1.10, Bāhiya Sutta.** 592 Pali words. "In the seen there will be only
    the seen" (`diṭṭhamatta` verified twice). The `atammayatā` record cites it
    but the word does not occur, so it anchors nothing; it is here for reader

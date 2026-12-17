@@ -597,6 +597,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dhp179-196-buddhavagga-notes.md",
     ),
     TranslationSurface(
+        key="dhp197_208",
+        label="Dhp 197-208",
+        main_relpath="docs/translations/dhp197-208-sukhavagga.md",
+        notes_relpath="docs/translations/dhp197-208-sukhavagga-notes.md",
+    ),
+    TranslationSurface(
         key="dhp273_289",
         label="Dhp 273-289",
         main_relpath="docs/translations/dhp273-289-maggavagga.md",
@@ -1002,6 +1008,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
+    ),
+    "dhp197_208": ReaderMeta(
+        "Sukhavagga", 2, 28,
+        "Twelve verses on happiness: living without enmity among the "
+        "hostile, and nibbāna as the highest satisfaction.",
+        reader_title="We Live Very Happily",
     ),
     # Stage 3 -- Learning to Look at Your Own Mind
     "mn19": ReaderMeta(
@@ -1426,7 +1438,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196",
+        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208",
     ),
     "Not-self": (
         "sn22_59", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -1460,7 +1472,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "snp1_8",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8",
     ),
 }
 
