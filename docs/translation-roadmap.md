@@ -6,9 +6,8 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 15 is under way.** The owner approved its queue on 2026-12-17. Dhp 1-20,
-Dhp 197-208, Ud 1.10, SN 35.95, SN 22.95, and AN 4.170 are published, and
-Snp 1.1 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
+**Wave 15 is under way.** The owner approved its queue on 2026-12-17. Seven of
+its eight texts are published, and DN 21 is next. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest.
 
 ## How we choose the next texts
@@ -51,7 +50,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (96 texts)
+## Done so far (97 texts)
 
 ### Before the roadmap
 
@@ -186,6 +185,7 @@ Then apply these lessons from earlier waves:
 - `SN 35.95` Mālukyaputta Sutta (An Old Monk Asks for a Short Teaching)
 - `SN 22.95` Pheṇapiṇḍūpama Sutta (Like a Lump of Foam)
 - `AN 4.170` Yuganaddha Sutta (Tranquility and Insight, Yoked Together)
+- `Snp 1.1` Uraga Sutta (Like a Snake Shedding Its Skin)
 
 ### Requested directly
 

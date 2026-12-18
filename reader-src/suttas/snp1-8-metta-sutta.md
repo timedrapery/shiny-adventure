@@ -126,7 +126,7 @@ The eighth discourse, on friendliness, is finished.
 
 - [← The Dirty Cloth](mn7-vattha-sutta.md)
 - [All suttas](index.md)
-- [The Simile of the Saw →](mn21-kakacupama-sutta.md)
+- [Like a Snake Shedding Its Skin →](snp1-1-uraga-sutta.md)
 
 </nav>
 

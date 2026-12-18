@@ -615,6 +615,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/snp1-8-metta-sutta-notes.md",
     ),
     TranslationSurface(
+        key="snp1_1",
+        label="Snp 1.1",
+        main_relpath="docs/translations/snp1-1-uraga-sutta.md",
+        notes_relpath="docs/translations/snp1-1-uraga-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="dhp179_196",
         label="Dhp 179-196",
         main_relpath="docs/translations/dhp179-196-buddhavagga.md",
@@ -950,91 +956,97 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "for all beings to be happy, and a mother's care for her only child.",
         reader_title="May All Beings Be Happy",
     ),
+    "snp1_1": ReaderMeta(
+        "Uraga Sutta", 2, 15,
+        "Seventeen verses on letting go, each ending with the same refrain: "
+        "as a snake sheds its old, worn-out skin.",
+        reader_title="Like a Snake Shedding Its Skin",
+    ),
     "mn21": ReaderMeta(
-        "Kakacūpama Sutta", 2, 15,
+        "Kakacūpama Sutta", 2, 16,
         "How to keep friendliness when people criticize you, or even hurt "
         "you. Five similes, ending with bandits and a saw.",
         reader_title="The Simile of the Saw",
     ),
     "an8_41": ReaderMeta(
-        "Saṅkhittūposatha Sutta", 2, 16,
+        "Saṅkhittūposatha Sutta", 2, 17,
         "The eight factors of the observance day: for one night and day, a lay "
         "disciple lives as the arahants live for life.",
         reader_title="Living Like an Arahant for a Day",
     ),
     "an8_54": ReaderMeta(
-        "Dīghajāṇu Sutta", 2, 17,
+        "Dīghajāṇu Sutta", 2, 18,
         "A householder asks how to live well now and later. Four things for "
         "this life, four drains on wealth, and four things for the life to come.",
         reader_title="A Good Life Now and Later",
     ),
     "an3_69": ReaderMeta(
-        "Akusalamūla Sutta", 2, 18,
+        "Akusalamūla Sutta", 2, 19,
         "The text traces greed, aversion, and delusion from their roots "
         "to their effects on action, speech, power, and the heart. Then "
         "it contrasts them with non-greed, non-aversion, and clarity.",
         reader_title="What Drives Harm—and What Ends It",
     ),
     "an4_5": ReaderMeta(
-        "Anusota Sutta", 2, 19,
+        "Anusota Sutta", 2, 20,
         "Four ways of meeting the current: drifting with it, struggling "
         "against it, standing firm, and completing the crossing to dry land.",
         reader_title="Going With the Stream—or Against It",
     ),
     "sn1_1": ReaderMeta(
-        "Oghataraṇa Sutta", 2, 20,
+        "Oghataraṇa Sutta", 2, 21,
         "A deity asks how the Buddha crossed a flood. The answer refuses both "
         "standing still and forceful struggle, preserving a compact paradox.",
         reader_title="How Do You Cross the Flood?",
     ),
     "an4_113": ReaderMeta(
-        "Patoda Sutta", 2, 21,
+        "Patoda Sutta", 2, 22,
         "Four kinds of horses, four kinds of people, and what it takes to"
         " move someone to practice. A jolt of urgency after three fairly "
         "calm texts.",
         reader_title="Four Horses",
     ),
     "sn55_5": ReaderMeta(
-        "Dutiyasāriputta Sutta", 2, 22,
+        "Dutiyasāriputta Sutta", 2, 23,
         "What leads to the path, in four ordinary steps: find good "
         "company, hear the teaching, attend to it carefully, then "
         "practise in line with it. The first step is social, not inward.",
         reader_title="Four Steps That Lead to the Path",
     ),
     "an11_9": ReaderMeta(
-        "Saddha Sutta", 2, 23,
+        "Saddha Sutta", 2, 24,
         "A wild colt tied to its trough can think of nothing but \"Fodder, "
         "fodder!\" The contrast with a trained horse becomes a contrast between "
         "two ways of sitting down to meditate.",
         reader_title="Think Like a Thoroughbred",
     ),
     "dhp1_20": ReaderMeta(
-        "Yamakavagga", 2, 24,
+        "Yamakavagga", 2, 25,
         "Twenty verses in pairs, a bad way and a good way side by side. "
         "Everything starts in the mind, and enmity ends only through "
         "non-enmity.",
         reader_title="The Mind Goes First",
     ),
     "dhp21_32": ReaderMeta(
-        "Appamādavagga", 2, 25,
+        "Appamādavagga", 2, 26,
         "Twelve verses on one quality: heedfulness, the path to the "
         "deathless. Short, memorable, and the first verse page in the set.",
         reader_title="Heedfulness Is the Path to the Deathless",
     ),
     "dhp273_289": ReaderMeta(
-        "Maggavagga", 2, 26,
+        "Maggavagga", 2, 27,
         "Seventeen verses on the path: you must make the effort yourself, and "
         "seeing impermanence, unsatisfactoriness, and not-self is the way.",
         reader_title="The Path",
     ),
     "dhp179_196": ReaderMeta(
-        "Buddhavagga", 2, 27,
+        "Buddhavagga", 2, 28,
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
     ),
     "dhp197_208": ReaderMeta(
-        "Sukhavagga", 2, 28,
+        "Sukhavagga", 2, 29,
         "Twelve verses on happiness: living without enmity among the "
         "hostile, and nibbāna as the highest satisfaction.",
         reader_title="We Live Very Happily",
@@ -1486,7 +1498,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208",
+        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_1",
     ),
     "Not-self": (
         "sn22_59", "sn22_95", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -1520,7 +1532,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8", "sn35_95", "sn22_95",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8", "snp1_1", "sn35_95", "sn22_95",
     ),
 }
 
