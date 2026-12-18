@@ -305,7 +305,7 @@ personally.
 
 - [← Conduct Is Where Practice Grows](sn46-1-himavanta-sutta.md)
 - [All suttas](index.md)
-- [The Snake and the Raft →](mn22-alagaddupama-sutta.md)
+- [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 
 </nav>
 

@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 94 translations in this collection, for someone new to this material.
+A suggested order for reading the 95 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -100,6 +100,7 @@ Practical method. This is where the material stops being about ideas and starts 
 The harder doctrinal core. Everything here assumes the practical vocabulary from the earlier stages, and tests it against the two hardest ideas in the material.
 
 - [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) (SN 22.59, Anattalakkhaṇa Sutta) — about 6 min · 1,005 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
+- [**Like a Lump of Foam**](suttas/sn22-95-phenapindupama-sutta.md) (SN 22.95, Pheṇapiṇḍūpama Sutta) — about 6 min · 976 words. Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. Look closely and none has a core.
 - [**The Snake and the Raft**](suttas/mn22-alagaddupama-sutta.md) (MN 22, Alagaddūpama Sutta) — about 24 min · 4,181 words. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**The Five Heaps**](suttas/sn22-48-khandha-sutta.md) (SN 22.48, Khandha Sutta) — about 3 min · 361 words. What the five heaps actually are, stated directly.
 - [**Putting Down the Burden**](suttas/sn22-22-bhara-sutta.md) (SN 22.22, Bhāra Sutta) — about 2 min · 303 words. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down. The second and third truths in one image.

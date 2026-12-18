@@ -618,7 +618,7 @@ The second discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What Is Fit to Call Self?](sn22-59-anattalakkhana-sutta.md)
+- [← Like a Lump of Foam](sn22-95-phenapindupama-sutta.md)
 - [All suttas](index.md)
 - [The Five Heaps →](sn22-48-khandha-sutta.md)
 

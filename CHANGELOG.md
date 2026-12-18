@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 22.95, the Pheṇapiṇḍūpama Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "Like a Lump of Foam", with an
+  introduction, in set 4 after SN 22.59. The corpus is now 95 texts. Wave 15
+  item 5 is complete.
 - SN 35.95, the Mālukyaputta Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "An Old Monk Asks for a Short
   Teaching", with an introduction, in set 4 after Ud 1.10. The corpus is now
@@ -723,7 +727,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 94 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 95 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
