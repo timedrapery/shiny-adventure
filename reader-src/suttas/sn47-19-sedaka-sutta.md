@@ -105,7 +105,7 @@ The ninth discourse is finished.
 
 - [← The Four Foundations of Remembering](mn10-satipatthana-sutta.md)
 - [All suttas](index.md)
-- [Remembering Directed to the Body →](mn119-kayagatasati-sutta.md)
+- [The Bowl of Oil →](sn47-20-janapadakalyani-sutta.md)
 
 </nav>
 

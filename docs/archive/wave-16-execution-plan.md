@@ -65,6 +65,7 @@ Majjhima texts.
    bowl of oil through a crowd watching a beauty queen dance, with a swordsman
    behind him (`janapadakalyāṇī` verified four times, `kāyagatā sati` twice).
    Tests `sati` as `remembering` under pressure.
+   **Published 2026-12-18** as "The Bowl of Oil".
 4. **Iti 27, Mettābhāvanā Sutta.** 255 Pali words. All other kinds of benefit
    are not worth a sixteenth part of friendliness (`soḷasiṁ` verified six
    times, `mettā` nine). Tests `puñña` as `benefit` against `mettā`.

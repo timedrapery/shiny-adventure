@@ -388,7 +388,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Acrobats](sn47-19-sedaka-sutta.md)
+- [← The Bowl of Oil](sn47-20-janapadakalyani-sutta.md)
 - [All suttas](index.md)
 - [Four Ways to Develop Unification of Mind →](an4-41-samadhibhavana-sutta.md)
 
