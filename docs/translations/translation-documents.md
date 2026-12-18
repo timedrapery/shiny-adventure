@@ -502,6 +502,11 @@ Current Dhp 197-208 surfaces:
 - [dhp197-208-sukhavagga.md](dhp197-208-sukhavagga.md): main shareable translation text
 - [dhp197-208-sukhavagga-notes.md](dhp197-208-sukhavagga-notes.md): companion translator notes and rationale
 
+Current Dhp 221-234 surfaces:
+
+- [dhp221-234-kodhavagga.md](dhp221-234-kodhavagga.md): main shareable translation text
+- [dhp221-234-kodhavagga-notes.md](dhp221-234-kodhavagga-notes.md): companion translator notes and rationale
+
 Current Dhp 273-289 surfaces:
 
 - [dhp273-289-maggavagga.md](dhp273-289-maggavagga.md): main shareable translation text

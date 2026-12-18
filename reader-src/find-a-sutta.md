@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 98 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 99 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -276,6 +276,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 298 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Twelve verses on happiness: living without enmity among the hostile, and nibbāna as the highest satisfaction.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="win over anger with non-anger dhp 221-234 kodhavagga fourteen verses on anger: hold it back as it flares up, win it over with non-anger, and guard body, speech, and mind. ethics and conduct">
+<h2><a href="../suttas/dhp221-234-kodhavagga/">Win Over Anger with Non-Anger</a></h2>
+<p class="sutta-card__reference">Dhp 221-234 · <span lang="pi">Kodhavagga</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 355 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>Fourteen verses on anger: hold it back as it flares up, win it over with non-anger, and guard body, speech, and mind.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>

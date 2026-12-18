@@ -422,7 +422,7 @@ Buddha had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← We Live Very Happily](dhp197-208-sukhavagga.md)
+- [← Win Over Anger with Non-Anger](dhp221-234-kodhavagga.md)
 - [All suttas](index.md)
 - [Five Ways to Still a Thought →](mn20-vitakkasanthana-sutta.md)
 

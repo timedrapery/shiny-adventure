@@ -56,6 +56,7 @@ Majjhima texts.
 1. **Dhp 221-234, Kodhavagga.** 160 Pali words. The Anger chapter. Anger
    words (`kodh-`) verified four times, and `akkodha` once. It pairs with
    DN 21 and MN 21 and tests the `kodha` record in verse.
+   **Published 2026-12-18** as "Win Over Anger with Non-Anger".
 2. **Snp 2.4, Maṅgala Sutta.** 162 Pali words. The highest blessings
    (`maṅgalamuttamaṁ` verified eleven times). One of the best-known texts in
    the canon; the third Sutta Nipāta surface.

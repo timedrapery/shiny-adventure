@@ -11,7 +11,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in [t
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
 completed one. **Wave 16 is under way.** The owner approved the
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) on 2026-12-18.
-None of its eight texts is published yet, and Dhp 221-234 is next.
+One of its eight texts is published, and Snp 2.4 is next.
 
 ## How we choose the next texts
 
@@ -53,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (98 texts)
+## Done so far (99 texts)
 
 ### Before the roadmap
 
@@ -190,6 +190,10 @@ Then apply these lessons from earlier waves:
 - `AN 4.170` Yuganaddha Sutta (Tranquility and Insight, Yoked Together)
 - `Snp 1.1` Uraga Sutta (Like a Snake Shedding Its Skin)
 - `DN 21` Sakkapañha Sutta (Where Enmity Comes From)
+
+### Wave 16
+
+- `Dhp 221-234` Kodhavagga (Win Over Anger with Non-Anger)
 
 ### Requested directly
 
