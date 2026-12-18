@@ -7,7 +7,7 @@ The corpus has 1,162 term records and 98 translation surfaces. Of 681 cited
 records, 618 are anchored by a translated surface and 63 are orphaned; 4 of
 those orphans are major terms.
 
-Use the [Wave 15 execution plan](../archive/wave-15-execution-plan.md) for the
+Use the [Wave 16 execution plan](../archive/wave-16-execution-plan.md) for the
 active queue, validation, and handoff gates, and the
 [roadmap history](../archive/translation-roadmap-history.md) for historical method notes.
 
@@ -48,15 +48,21 @@ active queue, validation, and handoff gates, and the
 | wave 15 | `AN 4.170` Yuganaddha | 211 words | — | published 2026-12-18; four ways calm and insight work together; tests `samatha` and `vipassanā` |
 | wave 15 | `Snp 1.1` Uraga | 242 words | — | published 2026-12-18; letting go like a snake sheds its skin; the second Sutta Nipāta surface |
 | wave 15 | `DN 21` Sakkapañha | 3216 words | — | published 2026-12-18; Sakka's questions; anchors `issā` |
+| wave 16 | `Dhp 221-234` Kodhavagga | 160 words | — | the Anger chapter; pairs with DN 21 and MN 21 |
+| wave 16 | `Snp 2.4` Maṅgala | 162 words | — | the highest blessings; the third Sutta Nipāta surface |
+| wave 16 | `SN 47.20` Janapadakalyāṇī | 163 words | — | the bowl of oil; remembering under pressure |
+| wave 16 | `Iti 27` Mettābhāvanā | 255 words | — | friendliness outshines every other benefit |
+| wave 16 | `SN 12.65` Nagara | 546 words | — | the ancient path to a lost city; how the Buddha found dependent arising |
+| wave 16 | `MN 62` Mahārāhulovāda | 1169 words | — | advice to Rāhula: the elements, the five meditations, and the breath |
+| wave 16 | `MN 41` Sāleyyaka | 1295 words | — | the ten wholesome and ten unwholesome courses of action |
+| wave 16 | `MN 135` Cūḷakammavibhaṅga | 1450 words | — | why people's lives differ; the kamma text newcomers ask for |
 
-**Every item in this queue is published, and there is no next item.**
-The next translation task is to run a fresh audit and build a new
-queue from it. Do not extend this ranking: it was computed against a
-61-surface corpus, and every wave so far has found leverage signals
-that were wrong until they were checked against the source.
+After the last queue item, run a fresh audit rather than extending
+this ranking. Every wave so far has found leverage signals that were
+wrong until they were checked against the source.
 
-- The orphan ranking is spent: its top signals are bare enumerations (SN 45.171-174, SN 43.4, AN 7.11), and the substantive texts with an orphan major are 3,216 to 8,574 words. Wave 15 mixes one anchor (DN 21, `issā`) with reader value.
-- Every claimed word was counted in the VRI root text on 2026-12-17 before the item was given a position.
+- The orphan ranking is spent: no orphan major is in reach. Three sit in bare enumerations (SN 45.174, SN 43.4, AN 8.59), and `asaññā` is in DN 1 at 7,727 words. Wave 16 is chosen for reader value.
+- Every claimed word was counted in the VRI root text on 2026-12-18 before the item was given a position.
 
 Reproduce the numbers:
 

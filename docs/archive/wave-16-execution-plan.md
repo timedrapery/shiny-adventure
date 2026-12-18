@@ -8,7 +8,7 @@ It follows the [Wave 15 execution plan](wave-15-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-18, not by
 extending Wave 15's ranking.
 
-Status: proposed on 2026-12-18. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-18. The queue is under way.
 
 ## Baseline
 

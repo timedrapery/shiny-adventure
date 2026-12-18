@@ -98,7 +98,7 @@ do not override live term records or normative policy docs.
 - [`translations/translation-documents.md`](translations/translation-documents.md): index of shareable translation pairs
 - [`translation-roadmap.md`](translation-roadmap.md): which suttas to translate next, how to choose them, and what is done
 - [`archive/translation-roadmap-history.md`](archive/translation-roadmap-history.md): the full audit history of earlier waves
-- [`wave-16-execution-plan.md`](archive/wave-16-execution-plan.md): Wave 16 queue and validation gates (proposed)
+- [`wave-16-execution-plan.md`](archive/wave-16-execution-plan.md): Wave 16 queue and validation gates (active)
 - [`wave-15-execution-plan.md`](archive/wave-15-execution-plan.md), [`wave-14-execution-plan.md`](archive/wave-14-execution-plan.md), [`wave-13-execution-plan.md`](archive/wave-13-execution-plan.md), [`wave-12-execution-plan.md`](archive/wave-12-execution-plan.md), [`wave-11-execution-plan.md`](archive/wave-11-execution-plan.md), [`wave-10-execution-plan.md`](archive/wave-10-execution-plan.md), and [`wave-9-execution-plan.md`](archive/wave-9-execution-plan.md): superseded records of completed waves, kept for their source findings
 - [`first-wave-sutta-translation-prep.md`](first-wave-sutta-translation-prep.md): operational prep packet for completed first-wave translation surfaces
 - [`asava-method-sequence-sheet.md`](asava-method-sequence-sheet.md): control sheet for the `MN 2` outflow-method sequence
