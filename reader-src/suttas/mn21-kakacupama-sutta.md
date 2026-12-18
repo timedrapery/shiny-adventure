@@ -470,7 +470,7 @@ The Kakacūpama Sutta, the first, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Like a Snake Shedding Its Skin](snp1-1-uraga-sutta.md)
+- [← The Highest Blessings](snp2-4-mangala-sutta.md)
 - [All suttas](index.md)
 - [Living Like an Arahant for a Day →](an8-41-sankhittuposatha-sutta.md)
 

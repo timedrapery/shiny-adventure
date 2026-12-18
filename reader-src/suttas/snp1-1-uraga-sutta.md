@@ -184,7 +184,7 @@ The first discourse, on the snake, is finished.
 
 - [← May All Beings Be Happy](snp1-8-metta-sutta.md)
 - [All suttas](index.md)
-- [The Simile of the Saw →](mn21-kakacupama-sutta.md)
+- [The Highest Blessings →](snp2-4-mangala-sutta.md)
 
 </nav>
 
