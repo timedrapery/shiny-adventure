@@ -8,7 +8,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 **Wave 15 is complete.** The owner approved its queue on 2026-12-17. All eight of
 its texts are published. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest.
+[Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
+completed one. The [Wave 16 execution plan](archive/wave-16-execution-plan.md)
+is proposed and waits for approval.
 
 ## How we choose the next texts
 

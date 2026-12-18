@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Wave 14, as committed in docs/archive/wave-14-execution-plan.md. Keep the two in step.
+# Waves 10 to 15, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
