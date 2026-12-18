@@ -248,7 +248,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 16", "Snp 2.4", "Maṅgala", 162, "—",
-        "the highest blessings; the third Sutta Nipāta surface",
+        "published 2026-12-18; the highest blessings; the third Sutta Nipāta surface",
+        published=True,
     ),
     QueueItem(
         "wave 16", "SN 47.20", "Janapadakalyāṇī", 163, "—",

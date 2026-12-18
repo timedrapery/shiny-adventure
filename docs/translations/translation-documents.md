@@ -492,6 +492,11 @@ Current Snp 1.1 surfaces:
 - [snp1-1-uraga-sutta.md](snp1-1-uraga-sutta.md): main shareable translation text
 - [snp1-1-uraga-sutta-notes.md](snp1-1-uraga-sutta-notes.md): companion translator notes and rationale
 
+Current Snp 2.4 surfaces:
+
+- [snp2-4-mangala-sutta.md](snp2-4-mangala-sutta.md): main shareable translation text
+- [snp2-4-mangala-sutta-notes.md](snp2-4-mangala-sutta-notes.md): companion translator notes and rationale
+
 Current Dhp 179-196 surfaces:
 
 - [dhp179-196-buddhavagga.md](dhp179-196-buddhavagga.md): main shareable translation text

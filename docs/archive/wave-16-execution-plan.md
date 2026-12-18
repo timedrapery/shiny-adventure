@@ -60,6 +60,7 @@ Majjhima texts.
 2. **Snp 2.4, Maṅgala Sutta.** 162 Pali words. The highest blessings
    (`maṅgalamuttamaṁ` verified eleven times). One of the best-known texts in
    the canon; the third Sutta Nipāta surface.
+   **Published 2026-12-18** as "The Highest Blessings".
 3. **SN 47.20, Janapadakalyāṇī Sutta.** 163 Pali words. A man carries a full
    bowl of oil through a crowd watching a beauty queen dance, with a swordsman
    behind him (`janapadakalyāṇī` verified four times, `kāyagatā sati` twice).

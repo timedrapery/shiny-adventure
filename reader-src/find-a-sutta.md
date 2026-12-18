@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 99 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 100 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -178,6 +178,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 606 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="the highest blessings snp 2.4 maṅgala sutta a deity asks for the highest blessing. the buddha answers with a list of ways to live, from good company to a heart that does not shake. ethics and conduct">
+<h2><a href="../suttas/snp2-4-mangala-sutta/">The Highest Blessings</a></h2>
+<p class="sutta-card__reference">Snp 2.4 · <span lang="pi">Maṅgala Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 302 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching" data-length="long" data-search="the simile of the saw mn 21 kakacūpama sutta how to keep friendliness when people criticize you, or even hurt you. five similes, ending with bandits and a saw. ethics and conduct · meditation">
 <h2><a href="../suttas/mn21-kakacupama-sutta/">The Simile of the Saw</a></h2>
