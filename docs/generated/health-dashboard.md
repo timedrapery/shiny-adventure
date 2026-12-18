@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3337 |
-| Governed surfaces | 1026 |
-| Ungoverned surfaces | 2311 |
-| Coverage by surface | 30.7% |
-| Coverage by occurrence | 53.3% |
+| Distinct surfaces | 3357 |
+| Governed surfaces | 1028 |
+| Ungoverned surfaces | 2329 |
+| Coverage by surface | 30.6% |
+| Coverage by occurrence | 53.2% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 101 |
+| `compound` | 102 |
 | `exact` | 448 |
-| `inflected` | 477 |
-| `none` | 2311 |
+| `inflected` | 478 |
+| `none` | 2329 |
 
-### Ungoverned surfaces by frequency (2311 total)
+### Ungoverned surfaces by frequency (2329 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -50,11 +50,11 @@ single row as a lead rather than a fact.
 | `panca` | 15 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `sabbe` | 15 | an3-136-uppada-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, terms/ |
 | `cetasa` | 14 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, mn20-vitakkasanthana-sutta-notes.md, mn21-kakacupama-sutta-notes.md |
+| `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `mama` | 13 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn12-61-assutava-sutta-notes.md, sn22-59-anattalakkhana-sutta-notes.md |
 | `pathamam` | 13 | an4-41-samadhibhavana-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md, an8-51-gotami-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn21-kakacupama-sutta-notes.md |
 | `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
-| `bahulikata` | 12 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
-| `bhavita` | 11 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
+| `bhavita` | 12 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `kinci` | 11 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/ |
 | `titthati` | 11 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn35-95-malukyaputta-sutta-notes.md, terms/ |
 | `catuttham` | 10 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 123 |
-| Declared renderings | 877 |
+| Documents declaring renderings | 124 |
+| Declared renderings | 878 |
 | Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |

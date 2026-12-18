@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 100 translations in this collection, for someone new to this material.
+A suggested order for reading the 101 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -85,6 +85,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**Remembering the Dhamma While Breathing In and Out**](suttas/mn118-anapanasati-sutta.md) (MN 118, Ānāpānasati Sutta) — about 12 min · 2,022 words. Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.
 - [**The Four Foundations of Remembering**](suttas/mn10-satipatthana-sutta.md) (MN 10, Satipaṭṭhāna Sutta) — about 16 min · 2,813 words. The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.
 - [**The Acrobats**](suttas/sn47-19-sedaka-sutta.md) (SN 47.19, Sedaka Sutta) — about 3 min · 364 words. Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.
+- [**The Bowl of Oil**](suttas/sn47-20-janapadakalyani-sutta.md) (SN 47.20, Janapadakalyāṇī Sutta) — about 2 min · 276 words. A man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him.
 - [**Remembering Directed to the Body**](suttas/mn119-kayagatasati-sutta.md) (MN 119, Kāyagatāsati Sutta) — about 12 min · 2,093 words. A long practice sequence directing remembering to breathing, movement, the body's contents and fate, deep unification of mind, resilience, and ten claimed results.
 - [**Four Ways to Develop Unification of Mind**](suttas/an4-41-samadhibhavana-sutta.md) (AN 4.41, Samādhibhāvanā Sutta) — about 5 min · 722 words. Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom. A short map of what meditation is for.
 - [**Tranquility and Insight, Yoked Together**](suttas/an4-170-yuganaddha-sutta.md) (AN 4.170, Yuganaddha Sutta) — about 2 min · 319 words. Four ways to the end of the path: tranquility first, insight first, both yoked together, or a restless mind that finally settles.
