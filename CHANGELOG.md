@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.170, the Yuganaddha Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "Tranquility and Insight, Yoked Together",
+  with an introduction, in set 3 after AN 4.41. The `samatha` and
+  `vipassanā` records read plainly in running text and are unchanged. The
+  corpus is now 96 texts. Wave 15 item 6 is complete.
 - SN 22.95, the Pheṇapiṇḍūpama Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "Like a Lump of Foam", with an
   introduction, in set 4 after SN 22.59. The corpus is now 95 texts. Wave 15
@@ -727,7 +732,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 95 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 96 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

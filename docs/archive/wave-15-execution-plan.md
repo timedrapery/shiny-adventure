@@ -71,6 +71,8 @@ python scripts/verify_example_sources.py --strict --top 30
 6. **AN 4.170, Yuganaddha Sutta.** 211 Pali words. Four ways calm and
    insight work together (`vipassanā` verified six times, `yuganaddha` three
    times). Tests the `samatha` and `vipassanā` records.
+   **Published 2026-12-18** as "Tranquility and Insight, Yoked Together".
+   Both records read plainly; neither needed a change.
 7. **Snp 1.1, Uraga Sutta.** 242 Pali words. Letting go like a snake sheds its
    old skin (`urago` and `jiṇṇamiva` verified 17 times each). The second
    Sutta Nipāta surface.

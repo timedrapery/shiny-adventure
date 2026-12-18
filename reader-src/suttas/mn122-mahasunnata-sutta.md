@@ -531,7 +531,7 @@ The second discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Four Ways to Develop Unification of Mind](an4-41-samadhibhavana-sutta.md)
+- [← Tranquility and Insight, Yoked Together](an4-170-yuganaddha-sutta.md)
 - [All suttas](index.md)
 - [Emptiness, Step by Step →](mn121-culasunnata-sutta.md)
 

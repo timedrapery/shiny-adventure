@@ -367,6 +367,11 @@ Current AN 4.41 surfaces:
 - [an4-41-samadhibhavana-sutta.md](an4-41-samadhibhavana-sutta.md): main shareable translation text
 - [an4-41-samadhibhavana-sutta-notes.md](an4-41-samadhibhavana-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.170 surfaces:
+
+- [an4-170-yuganaddha-sutta.md](an4-170-yuganaddha-sutta.md): main shareable translation text
+- [an4-170-yuganaddha-sutta-notes.md](an4-170-yuganaddha-sutta-notes.md): companion translator notes and rationale
+
 Current AN 4.113 surfaces:
 
 - [an4-113-patoda-sutta.md](an4-113-patoda-sutta.md): main shareable translation text
