@@ -182,7 +182,7 @@ The first discourse, on the snake, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← May All Beings Be Happy](snp1-8-metta-sutta.md)
+- [← Brighter Than All the Stars](iti27-mettabhavana-sutta.md)
 - [All suttas](index.md)
 - [The Highest Blessings →](snp2-4-mangala-sutta.md)
 
