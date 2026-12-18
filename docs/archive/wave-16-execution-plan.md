@@ -74,6 +74,7 @@ Majjhima texts.
    dependent arising, like a man who finds an ancient path to a lost city
    (`purāṇaṁ maggaṁ` verified three times, `nagaraṁ` five). Joins the
    dependent-arising texts in set 4.
+   **Published 2026-12-18** as "The Ancient City".
 6. **MN 62, Mahārāhulovāda Sutta.** 1,169 Pali words. The Buddha teaches his
    son Rāhula to make his mind like earth, water, fire, air, and space, and
    then gives the breath meditation (`ānāpānassati` verified eight times).

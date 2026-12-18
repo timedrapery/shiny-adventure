@@ -157,6 +157,10 @@
       "body_sha256": "5cb83de3361fbd34b2796e15b6caf99e94ddaac74dfe52988c389a172454d9c9",
       "revised_on": "2026-12-16"
     },
+    "sn12_65": {
+      "body_sha256": "685735336f7a893ebc7e8635ab559787797f542ef1c077667e212e5b585ddc91",
+      "revised_on": "2026-12-18"
+    },
     "sn51_13": {
       "body_sha256": "bcc9fa51a7c154ddb0b8116bff6eb71e19c74ff2c527402b53a9c855c9822048",
       "revised_on": "2026-11-09"

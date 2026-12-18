@@ -291,6 +291,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn12-20-paccaya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn12_65",
+        label="SN 12.65",
+        main_relpath="docs/translations/sn12-65-nagara-sutta.md",
+        notes_relpath="docs/translations/sn12-65-nagara-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="sn51_13",
         label="SN 51.13",
         main_relpath="docs/translations/sn51-13-chandasamadhi-sutta.md",
@@ -1388,21 +1394,28 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "own past and future.",
         reader_title="Discovered, Not Invented",
     ),
+    "sn12_65": ReaderMeta(
+        "Nagara Sutta", 4, 21,
+        "How the Buddha found dependent arising, told in his own words. "
+        "He compares the path to an old road that leads a man to a lost "
+        "city.",
+        reader_title="The Ancient City",
+    ),
     "mn38": ReaderMeta(
-        "Mahātaṇhāsaṅkhaya Sutta", 4, 21,
+        "Mahātaṇhāsaṅkhaya Sutta", 4, 22,
         "A monk holds a wrong view: that the same consciousness travels "
         "on unchanged. The Buddha corrects it and restates dependent "
         "arising as a reasoned story, not a bare formula.",
         reader_title="Does the Same Consciousness Continue?",
     ),
     "dn15": ReaderMeta(
-        "Mahānidāna Sutta", 4, 22,
+        "Mahānidāna Sutta", 4, 23,
         "The deepest and longest exposition of dependent arising in the set. "
         "The capstone of this stage, not an entry point to it.",
         reader_title="Dependent Arising in Depth",
     ),
     "mn9": ReaderMeta(
-        "Sammādiṭṭhi Sutta", 4, 23,
+        "Sammādiṭṭhi Sutta", 4, 24,
         "Right view examined through more than a dozen different doctrinal "
         "lenses in one text. Reads best as a review once the pieces it is "
         "reviewing are already familiar.",
@@ -1567,7 +1580,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Dependent arising": (
         "sn12_15", "sn12_44", "sn12_61", "sn12_23", "sn12_11",
-        "sn12_2", "sn12_20", "mn38", "dn15", "mn9", "iti49",
+        "sn12_2", "sn12_20", "sn12_65", "mn38", "dn15", "mn9", "iti49",
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
@@ -1588,7 +1601,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

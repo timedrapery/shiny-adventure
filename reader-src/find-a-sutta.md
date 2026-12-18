@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 102 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 103 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -605,6 +605,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 582 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. And why someone who sees this stops questioning their own past and future.</p>
+</article>
+<article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="the ancient city sn 12.65 nagara sutta how the buddha found dependent arising, told in his own words. he compares the path to an old road that leads a man to a lost city. dependent arising">
+<h2><a href="../suttas/sn12-65-nagara-sutta/">The Ancient City</a></h2>
+<p class="sutta-card__reference">SN 12.65 · <span lang="pi">Nagara Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,029 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
+<p>How the Buddha found dependent arising, told in his own words. He compares the path to an old road that leads a man to a lost city.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
