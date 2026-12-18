@@ -81,6 +81,7 @@ python scripts/verify_example_sources.py --strict --top 30
    beings live with hostility, traced back to envy and stinginess. Anchors
    `issā` (verified 12 times) and adds `macchariya` (verified 7 times). Last
    on the queue because of its length.
+   **Published 2026-12-18** as "Where Enmity Comes From".
 
 ## Off The Queue, And Why
 

@@ -549,6 +549,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dn16-mahaparinibbana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="dn21",
+        label="DN 21",
+        main_relpath="docs/translations/dn21-sakkapanha-sutta.md",
+        notes_relpath="docs/translations/dn21-sakkapanha-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="iti44",
         label="Iti 44",
         main_relpath="docs/translations/iti44-nibbanadhatu-sutta.md",
@@ -1156,45 +1162,51 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "slightly skeptical point of view.",
         reader_title="What Does a Renunciant Gain?",
     ),
+    "dn21": ReaderMeta(
+        "Sakkapañha Sutta", 3, 16,
+        "Sakka, king of the devas, asks why beings live with enmity. The "
+        "Buddha traces it back through envy and stinginess to thinking.",
+        reader_title="Where Enmity Comes From",
+    ),
     "an10_60": ReaderMeta(
-        "Girimānanda Sutta", 3, 16,
+        "Girimānanda Sutta", 3, 17,
         "Ten recognitions taught to a sick monk. Practical and, unusually for "
         "this stage, comforting.",
         reader_title="Ten Recognitions for a Sick Monk",
     ),
     "an6_19": ReaderMeta(
-        "Maraṇassati Sutta", 3, 17,
+        "Maraṇassati Sutta", 3, 18,
         "Six monks say how they recollect death, each with less time than the "
         "last. The Buddha sorts the heedless from the heedful.",
         reader_title="Recollecting Death, One Breath at a Time",
     ),
     "mn39": ReaderMeta(
-        "Mahā-Assapura Sutta", 3, 18,
+        "Mahā-Assapura Sutta", 3, 19,
         "What actually makes someone a genuine renunciant, as opposed to "
         "someone who merely looks like one. Ethics and practice fused.",
         reader_title="What Makes a Genuine Renunciant?",
     ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 19,
+        "Sappurisa Sutta", 3, 20,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "mn86": ReaderMeta(
-        "Aṅgulimāla Sutta", 3, 20,
+        "Aṅgulimāla Sutta", 3, 21,
         "A murderous bandit meets the Buddha, stops, and becomes a monk and "
         "then an arahant. A story about how far a person can change, and "
         "what they still carry.",
         reader_title="The Bandit Who Stopped",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 21,
+        "Āhāra Sutta", 3, 22,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 22,
+        "Himavanta Sutta", 3, 23,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1487,7 +1499,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
         "an3_65", "sn45_2", "mn63", "mn26", "an2_9",
     ),
     "Ethics and conduct": (
-        "mn61", "mn7", "mn39", "dn2", "mn99", "an4_113", "mn11",
+        "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
         "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113", "mn86",
     ),
     "Meditation": (
@@ -1511,13 +1523,13 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
-        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95",
+        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21",
     ),
 }
 
 FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
-        "an3_65", "mn63", "mn26", "mn61", "dn2", "mn44", "mn43",
+        "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
         "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16",
     ),
