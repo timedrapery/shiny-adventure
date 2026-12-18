@@ -11,5 +11,8 @@
     "liberation",
     "core-doctrine",
     "translation-sensitive"
+  ],
+  "sutta_references": [
+    "DN 21"
   ]
 }

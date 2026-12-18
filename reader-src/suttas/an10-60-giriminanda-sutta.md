@@ -322,7 +322,7 @@ The tenth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What Does a Renunciant Gain?](dn2-samannaphala-sutta.md)
+- [← Where Enmity Comes From](dn21-sakkapanha-sutta.md)
 - [All suttas](index.md)
 - [Recollecting Death, One Breath at a Time →](an6-19-maranassati-sutta.md)
 

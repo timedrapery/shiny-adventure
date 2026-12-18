@@ -427,6 +427,11 @@ Current DN 16 surfaces:
 - [dn16-mahaparinibbana-sutta.md](dn16-mahaparinibbana-sutta.md): main shareable translation text
 - [dn16-mahaparinibbana-sutta-notes.md](dn16-mahaparinibbana-sutta-notes.md): companion translator notes and rationale
 
+Current DN 21 surfaces:
+
+- [dn21-sakkapanha-sutta.md](dn21-sakkapanha-sutta.md): main shareable translation text
+- [dn21-sakkapanha-sutta-notes.md](dn21-sakkapanha-sutta-notes.md): companion translator notes and rationale
+
 Current Iti 44 surfaces:
 
 - [iti44-nibbanadhatu-sutta.md](iti44-nibbanadhatu-sutta.md): main shareable translation text

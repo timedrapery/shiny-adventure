@@ -1148,7 +1148,7 @@ Buddha had said.
 
 - [← Emptiness, Step by Step](mn121-culasunnata-sutta.md)
 - [All suttas](index.md)
-- [Ten Recognitions for a Sick Monk →](an10-60-giriminanda-sutta.md)
+- [Where Enmity Comes From →](dn21-sakkapanha-sutta.md)
 
 </nav>
 

@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- DN 21, the Sakkapañha Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Where Enmity Comes From", with an introduction,
+  in set 3 after DN 2. It anchors `issā` (envy) and adds a second citation for
+  `macchariya` (stinginess). The corpus is now 98 texts. Wave 15 is complete.
 - Snp 1.1, the Uraga Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Like a Snake Shedding Its Skin", with an
   introduction, in set 2 after Snp 1.8. It is the second Sutta Nipāta
@@ -736,7 +740,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 97 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 98 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

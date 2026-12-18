@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 97 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 98 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -381,6 +381,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Long · about 39 min · 6,954 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="where enmity comes from dn 21 sakkapañha sutta sakka, king of the devas, asks why beings live with enmity. the buddha traces it back through envy and stinginess to thinking. ethics and conduct · mind and senses">
+<h2><a href="../suttas/dn21-sakkapanha-sutta/">Where Enmity Comes From</a></h2>
+<p class="sutta-card__reference">DN 21 · <span lang="pi">Sakkapañha Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,027 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Mind and senses</p>
+<p>Sakka, king of the devas, asks why beings live with enmity. The Buddha traces it back through envy and stinginess to thinking.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="ten recognitions for a sick monk an 10.60 girimānanda sutta ten recognitions taught to a sick monk. practical and, unusually for this stage, comforting. meditation">
 <h2><a href="../suttas/an10-60-giriminanda-sutta/">Ten Recognitions for a Sick Monk</a></h2>
