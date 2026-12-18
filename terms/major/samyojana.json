@@ -83,9 +83,10 @@
     }
   ],
   "sutta_references": [
+    "AN 4.170",
+    "AN 10.13",
     "MN 64",
-    "SN 22.89",
-    "AN 10.13"
+    "SN 22.89"
   ],
   "tags": [
     "core-doctrine",

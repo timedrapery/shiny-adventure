@@ -226,7 +226,7 @@ The first discourse is finished.
 
 - [← Remembering Directed to the Body](mn119-kayagatasati-sutta.md)
 - [All suttas](index.md)
-- [Dwelling in Emptiness →](mn122-mahasunnata-sutta.md)
+- [Tranquility and Insight, Yoked Together →](an4-170-yuganaddha-sutta.md)
 
 </nav>
 
