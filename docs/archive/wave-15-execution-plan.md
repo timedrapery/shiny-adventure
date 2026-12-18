@@ -76,6 +76,7 @@ python scripts/verify_example_sources.py --strict --top 30
 7. **Snp 1.1, Uraga Sutta.** 242 Pali words. Letting go like a snake sheds its
    old skin (`urago` and `jiṇṇamiva` verified 17 times each). The second
    Sutta Nipāta surface.
+   **Published 2026-12-18** as "Like a Snake Shedding Its Skin".
 8. **DN 21, Sakkapañha Sutta.** 3,216 Pali words. Sakka's questions: why
    beings live with hostility, traced back to envy and stinginess. Anchors
    `issā` (verified 12 times) and adds `macchariya` (verified 7 times). Last

@@ -233,7 +233,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 15", "Snp 1.1", "Uraga", 242, "—",
-        "letting go like a snake sheds its skin; the second Sutta Nipāta surface",
+        "published 2026-12-18; letting go like a snake sheds its skin; the second Sutta Nipāta surface",
+        published=True,
     ),
     QueueItem(
         "wave 15", "DN 21", "Sakkapañha", 3216, "—",

@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Snp 1.1, the Uraga Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Like a Snake Shedding Its Skin", with an
+  introduction, in set 2 after Snp 1.8. It is the second Sutta Nipāta
+  surface. The corpus is now 97 texts. Wave 15 item 7 is complete.
 - AN 4.170, the Yuganaddha Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Tranquility and Insight, Yoked Together",
   with an introduction, in set 3 after AN 4.41. The `samatha` and
@@ -732,7 +736,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 96 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 97 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

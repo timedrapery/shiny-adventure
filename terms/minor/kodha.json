@@ -10,5 +10,8 @@
   "tags": [
     "mental-qualities"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "sutta_references": [
+    "Snp 1.1"
+  ]
 }

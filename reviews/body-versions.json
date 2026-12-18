@@ -373,6 +373,10 @@
       "body_sha256": "41bc1fb2b97f5db229624a6716c1d27b8d27808d9f55f7b7bc940aa3fcabf763",
       "revised_on": "2026-11-09"
     },
+    "snp1_1": {
+      "body_sha256": "532b589dc581150855dd3eaf8e9e225024413ca96abbbae03fba7befa9cd2d41",
+      "revised_on": "2026-12-18"
+    },
     "dhp179_196": {
       "body_sha256": "a05f6e98d069d4a4390d7d7b496f94ec866929aefa443f3f5a2f7e5eb997dc18",
       "revised_on": "2026-12-16"
