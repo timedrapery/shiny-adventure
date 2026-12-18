@@ -1,6 +1,6 @@
 # All Suttas
 
-All 101 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 102 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -104,6 +104,7 @@ All 101 translations, grouped by collection. If you would rather be guided, use 
 
 ## Itivuttaka (Iti) — the short sayings, in the Khuddaka Nikāya
 
+- [**Brighter Than All the Stars**](iti27-mettabhavana-sutta.md) — Iti 27 · Mettābhāvanā Sutta · about 3 min · 456 words · Set 2. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
 - [**The Two Nibbāna Elements**](iti44-nibbanadhatu-sutta.md) — Iti 44 · Nibbānadhātu Sutta · about 2 min · 345 words · Set 5. A short reference text defining the two nibbāna elements.
 - [**Taken Over by Views**](iti49-ditthigata-sutta.md) — Iti 49 · Diṭṭhigata Sutta · about 2 min · 309 words · Set 4. Two views can take over: clinging to continued becoming, or treating annihilation as peace.
 

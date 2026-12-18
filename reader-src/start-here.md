@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 101 translations in this collection, for someone new to this material.
+A suggested order for reading the 102 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -54,6 +54,7 @@ The core claim and the practical response to it, kept concrete.
 - [**Eight Streams of Benefit**](suttas/an8-39-abhisanda-sutta.md) (AN 8.39, Abhisanda Sutta) — about 5 min · 732 words. The five precepts seen from the other side. Keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom.
 - [**The Dirty Cloth**](suttas/mn7-vattha-sutta.md) (MN 7, Vattha Sutta) — about 11 min · 1,899 words. A mind is like cloth: dye it while it is dirty and the colour comes out wrong. Ethics introduced through a simile instead of a rule list.
 - [**May All Beings Be Happy**](suttas/snp1-8-metta-sutta.md) (Snp 1.8, Metta Sutta) — about 2 min · 267 words. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
+- [**Brighter Than All the Stars**](suttas/iti27-mettabhavana-sutta.md) (Iti 27, Mettābhāvanā Sutta) — about 3 min · 456 words. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
 - [**Like a Snake Shedding Its Skin**](suttas/snp1-1-uraga-sutta.md) (Snp 1.1, Uraga Sutta) — about 4 min · 606 words. Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.
 - [**The Highest Blessings**](suttas/snp2-4-mangala-sutta.md) (Snp 2.4, Maṅgala Sutta) — about 2 min · 302 words. A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.
 - [**The Simile of the Saw**](suttas/mn21-kakacupama-sutta.md) (MN 21, Kakacūpama Sutta) — about 20 min · 3,478 words. How to keep friendliness when people criticize you, or even hurt you. Five similes, ending with bandits and a saw.

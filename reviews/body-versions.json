@@ -357,6 +357,10 @@
       "body_sha256": "d848f1253c59708156f051c256560ec8f67148a0939867d26e8feebdba5814ca",
       "revised_on": "2026-11-09"
     },
+    "iti27": {
+      "body_sha256": "7d019dbf266fe3af2f2d72ba3ef47040bbe9cc1cd2c2d6648ab2213feb097652",
+      "revised_on": "2026-12-18"
+    },
     "dhp1_20": {
       "body_sha256": "d0f811a18a25ca0de6928cff051f006e57fda1f30912d46509fab2cf410bbd5c",
       "revised_on": "2026-12-17"

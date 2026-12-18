@@ -126,7 +126,7 @@ The eighth discourse, on friendliness, is finished.
 
 - [← The Dirty Cloth](mn7-vattha-sutta.md)
 - [All suttas](index.md)
-- [Like a Snake Shedding Its Skin →](snp1-1-uraga-sutta.md)
+- [Brighter Than All the Stars →](iti27-mettabhavana-sutta.md)
 
 </nav>
 

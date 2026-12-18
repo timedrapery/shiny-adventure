@@ -69,6 +69,7 @@ Majjhima texts.
 4. **Iti 27, Mettābhāvanā Sutta.** 255 Pali words. All other kinds of benefit
    are not worth a sixteenth part of friendliness (`soḷasiṁ` verified six
    times, `mettā` nine). Tests `puñña` as `benefit` against `mettā`.
+   **Published 2026-12-18** as "Brighter Than All the Stars".
 5. **SN 12.65, Nagara Sutta.** 546 Pali words. The Buddha tells how he found
    dependent arising, like a man who finds an ancient path to a lost city
    (`purāṇaṁ maggaṁ` verified three times, `nagaraṁ` five). Joins the
