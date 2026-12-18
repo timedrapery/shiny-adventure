@@ -639,6 +639,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dhp197-208-sukhavagga-notes.md",
     ),
     TranslationSurface(
+        key="dhp221_234",
+        label="Dhp 221-234",
+        main_relpath="docs/translations/dhp221-234-kodhavagga.md",
+        notes_relpath="docs/translations/dhp221-234-kodhavagga-notes.md",
+    ),
+    TranslationSurface(
         key="dhp273_289",
         label="Dhp 273-289",
         main_relpath="docs/translations/dhp273-289-maggavagga.md",
@@ -1056,6 +1062,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Twelve verses on happiness: living without enmity among the "
         "hostile, and nibbāna as the highest satisfaction.",
         reader_title="We Live Very Happily",
+    ),
+    "dhp221_234": ReaderMeta(
+        "Kodhavagga", 2, 30,
+        "Fourteen verses on anger: hold it back as it flares up, win it over "
+        "with non-anger, and guard body, speech, and mind.",
+        reader_title="Win Over Anger with Non-Anger",
     ),
     # Stage 3 -- Learning to Look at Your Own Mind
     "mn19": ReaderMeta(
@@ -1500,7 +1512,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113", "mn86",
+        "an2_9", "an3_69", "an4_5", "an8_39", "an5_57", "sn47_19", "sn46_1", "snp1_8", "mn21", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn118", "mn10", "sn47_19", "dn2", "an10_60", "mn39",
@@ -1544,7 +1556,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_8", "snp1_1", "sn35_95", "sn22_95",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "snp1_1", "sn35_95", "sn22_95",
     ),
 }
 

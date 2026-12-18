@@ -243,7 +243,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 16", "Dhp 221-234", "Kodhavagga", 160, "—",
-        "the Anger chapter; pairs with DN 21 and MN 21",
+        "published 2026-12-18; the Anger chapter; pairs with DN 21 and MN 21",
+        published=True,
     ),
     QueueItem(
         "wave 16", "Snp 2.4", "Maṅgala", 162, "—",

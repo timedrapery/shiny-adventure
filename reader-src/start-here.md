@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 98 translations in this collection, for someone new to this material.
+A suggested order for reading the 99 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -69,6 +69,7 @@ The core claim and the practical response to it, kept concrete.
 - [**The Path**](suttas/dhp273-289-maggavagga.md) (Dhp 273-289, Maggavagga) — about 3 min · 461 words. Seventeen verses on the path: you must make the effort yourself, and seeing impermanence, unsatisfactoriness, and not-self is the way.
 - [**The Teaching of the Buddhas**](suttas/dhp179-196-buddhavagga.md) (Dhp 179-196, Buddhavagga) — about 3 min · 459 words. Eighteen verses on the Buddha, including the four-line summary of the whole teaching and what a real refuge is.
 - [**We Live Very Happily**](suttas/dhp197-208-sukhavagga.md) (Dhp 197-208, Sukhavagga) — about 2 min · 298 words. Twelve verses on happiness: living without enmity among the hostile, and nibbāna as the highest satisfaction.
+- [**Win Over Anger with Non-Anger**](suttas/dhp221-234-kodhavagga.md) (Dhp 221-234, Kodhavagga) — about 2 min · 355 words. Fourteen verses on anger: hold it back as it flares up, win it over with non-anger, and guard body, speech, and mind.
 
 ## Set 3 — Learning to Look at Your Own Mind
 

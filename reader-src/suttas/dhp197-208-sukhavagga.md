@@ -155,7 +155,7 @@ The fifteenth chapter, on happiness, is finished.
 
 - [← The Teaching of the Buddhas](dhp179-196-buddhavagga.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [Win Over Anger with Non-Anger →](dhp221-234-kodhavagga.md)
 
 </nav>
 

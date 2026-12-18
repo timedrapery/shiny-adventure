@@ -1,6 +1,6 @@
 # All Suttas
 
-All 98 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 99 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -117,6 +117,7 @@ All 98 translations, grouped by collection. If you would rather be guided, use [
 - [**Heedfulness Is the Path to the Deathless**](dhp21-32-appamadavagga.md) — Dhp 21-32 · Appamādavagga · about 2 min · 303 words · Set 2. Twelve verses on one quality: heedfulness, the path to the deathless.
 - [**The Teaching of the Buddhas**](dhp179-196-buddhavagga.md) — Dhp 179-196 · Buddhavagga · about 3 min · 459 words · Set 2. Eighteen verses on the Buddha, including the four-line summary of the whole teaching and what a real refuge is.
 - [**We Live Very Happily**](dhp197-208-sukhavagga.md) — Dhp 197-208 · Sukhavagga · about 2 min · 298 words · Set 2. Twelve verses on happiness: living without enmity among the hostile, and nibbāna as the highest satisfaction.
+- [**Win Over Anger with Non-Anger**](dhp221-234-kodhavagga.md) — Dhp 221-234 · Kodhavagga · about 2 min · 355 words · Set 2. Fourteen verses on anger: hold it back as it flares up, win it over with non-anger, and guard body, speech, and mind.
 - [**The Path**](dhp273-289-maggavagga.md) — Dhp 273-289 · Maggavagga · about 3 min · 461 words · Set 2. Seventeen verses on the path: you must make the effort yourself, and seeing impermanence, unsatisfactoriness, and not-self is the way.
 
 ## Sutta Nipāta (Snp) — the collection of discourses, in the Khuddaka Nikāya

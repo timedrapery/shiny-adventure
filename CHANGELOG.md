@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Dhp 221-234, the Anger chapter of the Dhammapada, translated from the
+  Chaṭṭha Saṅgāyana text and published on the reader as "Win Over Anger with
+  Non-Anger", with an introduction, in set 2 after Dhp 197-208. The corpus is
+  now 99 texts. Wave 16 item 1 is complete.
 - DN 21, the Sakkapañha Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Where Enmity Comes From", with an introduction,
   in set 3 after DN 2. It anchors `issā` (envy) and adds a second citation for
@@ -740,7 +744,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 98 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 99 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
