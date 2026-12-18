@@ -90,7 +90,9 @@ or comprehension.
 
 1. Wave 15 is complete: the owner approved the
    [Wave 15 execution plan](archive/wave-15-execution-plan.md) on 2026-12-17.
-   All eight of its texts are published; a fresh audit and a new plan are next.
+   All eight of its texts are published. The fresh audit is done, and the
+   [Wave 16 execution plan](archive/wave-16-execution-plan.md) is approved
+   (2026-12-18). Dhp 221-234 is next.
 
 ### Tooling
 

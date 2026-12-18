@@ -215,7 +215,9 @@ edition from that corpus and publishes it to GitHub Pages; see
 [docs/reader-architecture.md](docs/reader-architecture.md).
 
 Wave 15 is complete: all eight of its texts are published (see the
-[Wave 15 execution plan](docs/archive/wave-15-execution-plan.md)).
+[Wave 15 execution plan](docs/archive/wave-15-execution-plan.md)). Wave 16 is under way: the owner approved the
+[Wave 16 execution plan](docs/archive/wave-16-execution-plan.md) on
+2026-12-18, and Dhp 221-234 is next.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are
