@@ -212,6 +212,11 @@ Current SN 12.20 surfaces:
 - [sn12-20-paccaya-sutta.md](sn12-20-paccaya-sutta.md): main shareable translation text
 - [sn12-20-paccaya-sutta-notes.md](sn12-20-paccaya-sutta-notes.md): companion translator notes and rationale
 
+Current SN 12.65 surfaces:
+
+- [sn12-65-nagara-sutta.md](sn12-65-nagara-sutta.md): main shareable translation text
+- [sn12-65-nagara-sutta-notes.md](sn12-65-nagara-sutta-notes.md): companion translator notes and rationale
+
 Current SN 51.13 surfaces:
 
 - [sn51-13-chandasamadhi-sutta.md](sn51-13-chandasamadhi-sutta.md): main shareable translation text

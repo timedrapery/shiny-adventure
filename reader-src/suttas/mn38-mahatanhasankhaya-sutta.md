@@ -903,7 +903,7 @@ The eighth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Discovered, Not Invented](sn12-20-paccaya-sutta.md)
+- [← The Ancient City](sn12-65-nagara-sutta.md)
 - [All suttas](index.md)
 - [Dependent Arising in Depth →](dn15-mahanidana-sutta.md)
 

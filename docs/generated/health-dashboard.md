@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3381 |
-| Governed surfaces | 1030 |
-| Ungoverned surfaces | 2351 |
-| Coverage by surface | 30.5% |
-| Coverage by occurrence | 53.1% |
+| Distinct surfaces | 3408 |
+| Governed surfaces | 1031 |
+| Ungoverned surfaces | 2377 |
+| Coverage by surface | 30.3% |
+| Coverage by occurrence | 53.0% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -36,10 +36,10 @@ single row as a lead rather than a fact.
 | --- | --- |
 | `compound` | 102 |
 | `exact` | 448 |
-| `inflected` | 480 |
-| `none` | 2351 |
+| `inflected` | 481 |
+| `none` | 2377 |
 
-### Ungoverned surfaces by frequency (2351 total)
+### Ungoverned surfaces by frequency (2377 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -63,11 +63,11 @@ single row as a lead rather than a fact.
 | `tatiyam` | 10 | an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn12-23-upanisa-sutta-notes.md, sn15-3-assu-sutta-notes.md |
 | `apajjati` | 9 | an3-88-tatiyasikkha-sutta-notes.md, an4-113-patoda-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn21-kakacupama-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md |
 | `final` | 9 | an4-5-anusota-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md, mn43-mahavedalla-sutta-notes.md |
+| `loko` | 9 | an2-9-cariya-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn63-culamalukya-sutta-notes.md, sn12-65-nagara-sutta-notes.md, terms/ |
 | `padam` | 9 | dhp1-20-yamakavagga-notes.md, dhp21-32-appamadavagga-notes.md, iti44-nibbanadhatu-sutta-notes.md, sn22-95-phenapindupama-sutta-notes.md, sn36-6-salla-sutta-notes.md |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
 | `adinavanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
-| `assadanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
 
 ## Drift
 
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 125 |
-| Declared renderings | 879 |
+| Documents declaring renderings | 126 |
+| Declared renderings | 880 |
 | Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |

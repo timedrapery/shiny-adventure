@@ -40,8 +40,9 @@
     "path-family"
   ],
   "sutta_references": [
-    "SN 45.8",
-    "MN 117"
+    "MN 117",
+    "SN 12.65",
+    "SN 45.8"
   ],
   "translation_policy": {
     "default_scope": "Use this as the standard collective label for the eight-factor path when the whole ariya-atthangika-magga expression is present.",

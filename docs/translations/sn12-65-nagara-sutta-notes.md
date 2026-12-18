@@ -1,0 +1,89 @@
+# SN 12.65 Translation Notes
+
+This document is the companion rationale for
+[SN 12.65: Nagara Sutta](sn12-65-nagara-sutta.md). The main translation is
+the primary study surface; this file records debated translation choices,
+source-audit calls, and edition notes that govern it.
+
+## Source Base
+
+- Primary source: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana edition
+  (VRI, Saṁyuttanikāya, Nidānavaggapāḷi), read through `scripts/vri_source.py`.
+  546 Pali words.
+- The edition opens with `Sāvatthinidānaṁ`, the abbreviation for the
+  standard Sāvatthī setting. The English writes the setting out in the SN 12.2
+  form.
+- The edition abbreviates the middle links of the chain with `…pe…` and with
+  bare lists of terms. The English keeps each abbreviation as an ellipsis and
+  does not fill in text the edition does not print.
+- `Pañcamaṁ` is rendered `The fifth discourse is finished.`
+- Control surfaces: SN 12.2 for the chain's terms and its arising and
+  quenching lines; MN 19 for the opening `before my awakening` formula;
+  SN 56.11 for the five-part `vision arose in me` formula; the
+  `yoniso-manasikara`, `abhisamaya`, `nirodha`, and `abhinna` records.
+
+## Governing Decisions
+
+- **The chain follows SN 12.2 exactly.** `jarāmaraṇa` is `ageing and dying`,
+  `upādāna` `taking personally`, `taṇhā` `ignorant wanting`, `saḷāyatana`
+  `the six fields of experience`, `nāmarūpa` `name-and-form`, `viññāṇa`
+  `knowing`, and `saṅkhārā` `putting things together`.
+- `kicchaṁ vatāyaṁ loko āpanno` is `This world has fallen into trouble`.
+- `jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca` is `It is born,
+  ages, dies, passes away, and is reborn`.
+- **`yoniso manasikārā ahu paññāya abhisamayo` is `through wise attention,
+  there came the penetration by discernment`.** `yoniso manasikāra` is
+  `wise attention`, its record; `abhisamaya` is `penetration`; `paññā` is
+  `discernment`.
+- **`paccudāvattati kho idaṁ viññāṇaṁ nāmarūpamhā, nāparaṁ gacchati` is
+  `This knowing turns back from name-and-form. It does not go further.`**
+  This is the discourse's distinctive move: the search stops at knowing and
+  name-and-form, which condition each other. Ignorance and putting things
+  together are not reached in the reflection itself. They return only at the
+  end, when the Buddha names what he directly knew by following the path.
+- `adhigato kho myāyaṁ maggo bodhāya` is `I have found this path to
+  awakening`.
+- `Samudayo, samudayo` and `Nirodho, nirodho` are `'Arising, arising'` and
+  `'Quenching, quenching'`. The five-part formula that follows them uses the
+  SN 56.11 wording.
+- **The simile keeps its doubled phrases.** `purāṇaṁ maggaṁ purāṇañjasaṁ` is
+  `an ancient path, an ancient road`, and `purāṇaṁ nagaraṁ purāṇaṁ
+  rājadhāniṁ` `an ancient city, an ancient royal capital`.
+  `uddhāpavantaṁ` is `with walls`.
+- The man addresses the king or minister as `bhante`. The English gives it as
+  `sir`, since the person addressed is a ruler, not a monk.
+- `iddhañceva phītañca bāhujaññaṁ ākiṇṇamanussaṁ vuddhivepullappattaṁ` is
+  `successful and prosperous, well populated, crowded with people, grown and
+  expanded`. The closing description of the spiritual life reuses
+  `iddha`, `phīta`, and `bāhujañña` with the same English.
+- `sammādiṭṭhi…pe… sammāsamādhi` is `right view … right unification of mind`.
+- `abbhaññāsiṁ` is `I directly knew`, matching the `abhinna` record.
+- `ācikkhiṁ` is `I explained it`. The four listeners are `the bhikkhus, the
+  bhikkhunīs, the men lay followers, and the women lay followers`.
+
+## Practice Clarifications
+
+- The Buddha does not claim to have invented the path. He found it, as the
+  man found the overgrown road. Others had walked it before him.
+- The rebuilding of the city is the teaching shared with others. The city
+  thrives only once people live in it again.
+- The reflection stops at knowing and name-and-form. This shows how close to
+  hand the circle of experience is. Each one leans on the other, and the
+  search goes no further back.
+
+## Readability Review
+
+- Standard: `plain-english-v1`
+- Status: `provisional`
+- Source check: drafted against the VRI text; every sentence of the
+  discourse is rendered, keeping the edition's abbreviations.
+- Automated governance review: complete; the full repository suite passed on
+  2026-12-18.
+- Human read-aloud usability review: optional, not recorded.
+- Newcomer comprehension review: optional, not recorded.
+
+## Wave 16 Role
+
+SN 12.65 is the fifth Wave 16 queue item. It joins the dependent-arising
+texts in reading set 4, after SN 12.20. It shows how the Buddha himself
+found dependent arising, and it gives the chain its best-known image.

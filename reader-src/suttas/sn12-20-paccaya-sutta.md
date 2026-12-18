@@ -203,7 +203,7 @@ The tenth discourse is finished.
 
 - [← Dependent Arising, Term by Term](sn12-2-paticcasamuppada-vibhanga-sutta.md)
 - [All suttas](index.md)
-- [Does the Same Consciousness Continue? →](mn38-mahatanhasankhaya-sutta.md)
+- [The Ancient City →](sn12-65-nagara-sutta.md)
 
 </nav>
 

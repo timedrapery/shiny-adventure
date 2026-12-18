@@ -263,7 +263,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 16", "SN 12.65", "Nagara", 546, "—",
-        "the ancient path to a lost city; how the Buddha found dependent arising",
+        "published 2026-12-18; the ancient path to a lost city; how the Buddha found dependent arising",
+        published=True,
     ),
     QueueItem(
         "wave 16", "MN 62", "Mahārāhulovāda", 1169, "—",
