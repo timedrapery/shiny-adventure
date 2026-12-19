@@ -107,6 +107,11 @@ Current MN 61 surfaces:
 - [mn61-ambalatthikarahulovada-sutta.md](mn61-ambalatthikarahulovada-sutta.md): main shareable translation text
 - [mn61-ambalatthikarahulovada-sutta-notes.md](mn61-ambalatthikarahulovada-sutta-notes.md): companion translator notes and rationale
 
+Current MN 62 surfaces:
+
+- [mn62-maharahulovada-sutta.md](mn62-maharahulovada-sutta.md): main shareable translation text
+- [mn62-maharahulovada-sutta-notes.md](mn62-maharahulovada-sutta-notes.md): companion translator notes and rationale
+
 Current MN 63 surfaces:
 
 - [mn63-culamalukya-sutta.md](mn63-culamalukya-sutta.md): main shareable translation text

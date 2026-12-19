@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 103 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 104 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -325,6 +325,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Medium · about 13 min · 2,169 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant. His point: someone who feels no shame in lying has nothing left to hold them back. Then comes a nine-part check for any action of body, speech, or mind, before, during, and after it.</p>
+</article>
+<article class="sutta-card" data-topic="meditation|not-self" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="a mind like the earth mn 62 mahārāhulovāda sutta the longer advice to rāhula. the buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation. meditation · not-self">
+<h2><a href="../suttas/mn62-maharahulovada-sutta/">A Mind Like the Earth</a></h2>
+<p class="sutta-card__reference">MN 62 · <span lang="pi">Mahārāhulovāda Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,027 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Not-self</p>
+<p>The longer advice to Rāhula. The Buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="seven ways to handle what erodes the mind mn 2 sabbāsava sutta seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development. a toolkit, not a theory. meditation">
 <h2><a href="../suttas/mn2-sabbasava-sutta/">Seven Ways to Handle What Erodes the Mind</a></h2>

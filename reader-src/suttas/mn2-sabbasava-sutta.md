@@ -472,7 +472,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Water Vessel](mn61-ambalatthikarahulovada-sutta.md)
+- [← A Mind Like the Earth](mn62-maharahulovada-sutta.md)
 - [All suttas](index.md)
 - [Six Things to Remember Anywhere →](an11-12-dutiyamahanama-sutta.md)
 

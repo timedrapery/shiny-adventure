@@ -303,7 +303,7 @@ The first discourse is finished.
 
 - [← Could This Be the Path to Awakening?](mn36-mahasaccaka-sutta.md)
 - [All suttas](index.md)
-- [Seven Ways to Handle What Erodes the Mind →](mn2-sabbasava-sutta.md)
+- [A Mind Like the Earth →](mn62-maharahulovada-sutta.md)
 
 </nav>
 

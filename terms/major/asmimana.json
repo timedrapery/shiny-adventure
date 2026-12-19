@@ -44,8 +44,7 @@
     "mana-anusaya",
     "mannati",
     "sakkaya",
-    "sakkaya-ditthi"
-    ,
+    "sakkaya-ditthi",
     "upadana"
   ],
   "example_phrases": [
@@ -63,6 +62,7 @@
     }
   ],
   "sutta_references": [
+    "MN 62",
     "SN 22.89"
   ],
   "tags": [
