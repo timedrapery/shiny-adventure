@@ -20,10 +20,10 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3408 |
-| Governed surfaces | 1031 |
-| Ungoverned surfaces | 2377 |
-| Coverage by surface | 30.3% |
+| Distinct surfaces | 3430 |
+| Governed surfaces | 1035 |
+| Ungoverned surfaces | 2395 |
+| Coverage by surface | 30.2% |
 | Coverage by occurrence | 53.0% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
@@ -35,11 +35,11 @@ single row as a lead rather than a fact.
 | Route | Surfaces |
 | --- | --- |
 | `compound` | 102 |
-| `exact` | 448 |
-| `inflected` | 481 |
-| `none` | 2377 |
+| `exact` | 449 |
+| `inflected` | 484 |
+| `none` | 2395 |
 
-### Ungoverned surfaces by frequency (2377 total)
+### Ungoverned surfaces by frequency (2395 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -64,10 +64,10 @@ single row as a lead rather than a fact.
 | `apajjati` | 9 | an3-88-tatiyasikkha-sutta-notes.md, an4-113-patoda-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn21-kakacupama-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md |
 | `final` | 9 | an4-5-anusota-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md, mn43-mahavedalla-sutta-notes.md |
 | `loko` | 9 | an2-9-cariya-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn63-culamalukya-sutta-notes.md, sn12-65-nagara-sutta-notes.md, terms/ |
+| `nitthitam` | 9 | mn113-sappurisa-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn20-vitakkasanthana-sutta-notes.md, mn21-kakacupama-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md |
 | `padam` | 9 | dhp1-20-yamakavagga-notes.md, dhp21-32-appamadavagga-notes.md, iti44-nibbanadhatu-sutta-notes.md, sn22-95-phenapindupama-sutta-notes.md, sn36-6-salla-sutta-notes.md |
 | `satova` | 9 | mn118-anapanasati-sutta-notes.md, terms/ |
 | `upasampajja` | 9 | mn26-pasarasi-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, terms/ |
-| `adinavanca` | 8 | mn148-chachakka-sutta-notes.md, terms/ |
 
 ## Drift
 
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 126 |
-| Declared renderings | 880 |
+| Documents declaring renderings | 127 |
+| Declared renderings | 881 |
 | Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |

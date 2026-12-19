@@ -1,6 +1,6 @@
 # All Suttas
 
-All 103 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 104 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -29,6 +29,7 @@ All 103 translations, grouped by collection. If you would rather be guided, use 
 - [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,887 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
 - [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,407 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
+- [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,027 words · Set 3. The longer advice to Rāhula.
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,801 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
 - [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,397 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
 - [**The Bandit Who Stopped**](mn86-angulimala-sutta.md) — MN 86 · Aṅgulimāla Sutta · about 14 min · 2,483 words · Set 3. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant.

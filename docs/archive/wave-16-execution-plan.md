@@ -78,6 +78,7 @@ Majjhima texts.
 6. **MN 62, Mahārāhulovāda Sutta.** 1,169 Pali words. The Buddha teaches his
    son Rāhula to make his mind like earth, water, fire, air, and space, and
    then gives the breath meditation (`ānāpānassati` verified eight times).
+   **Published 2026-12-19** as "A Mind Like the Earth".
 7. **MN 41, Sāleyyaka Sutta.** 1,295 Pali words. The ten unwholesome and ten
    wholesome courses of action, for householders (`dhammacariyā` verified 22
    times, `visamacariyā` 11). Already cited by the six bodily, verbal, and
