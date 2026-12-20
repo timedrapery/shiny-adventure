@@ -437,6 +437,11 @@ Current AN 3.33 surfaces:
 - [an3-33-sariputta-sutta.md](an3-33-sariputta-sutta.md): main shareable translation text
 - [an3-33-sariputta-sutta-notes.md](an3-33-sariputta-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.67 surfaces:
+
+- [an4-67-ahiraja-sutta.md](an4-67-ahiraja-sutta.md): main shareable translation text
+- [an4-67-ahiraja-sutta-notes.md](an4-67-ahiraja-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text

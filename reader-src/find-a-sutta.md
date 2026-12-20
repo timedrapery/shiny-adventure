@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 109 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 110 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -192,6 +192,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 456 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="friendliness for the snakes an 4.67 ahirāja sutta after a monk dies of a snakebite, the buddha teaches friendliness toward snakes and all creatures, with a protection chant. ethics and conduct · meditation">
+<h2><a href="../suttas/an4-67-ahiraja-sutta/">Friendliness for the Snakes</a></h2>
+<p class="sutta-card__reference">AN 4.67 · <span lang="pi">Ahirāja Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 364 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
+<p>After a monk dies of a snakebite, the Buddha teaches friendliness toward snakes and all creatures, with a protection chant.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="like a snake shedding its skin snp 1.1 uraga sutta seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin. four truths and path">
 <h2><a href="../suttas/snp1-1-uraga-sutta/">Like a Snake Shedding Its Skin</a></h2>

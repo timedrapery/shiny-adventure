@@ -73,6 +73,7 @@ Majjhima texts.
    snakebite, the Buddha teaches friendliness toward the four royal families
    of snakes, and a protection verse (`mett-` verified 13 times, `paritt-`
    twice). Anchors the orphan `paritta` record.
+   **Published 2026-12-20** as "Friendliness for the Snakes".
 5. **SN 48.43, Sāketa Sutta.** 308 Pali words. The five faculties are the five
    strengths, like one river seen as one stream or two (`indriy-` verified 27
    times, `bal-` 26). Anchors the orphan `indriyabala` record and tests the

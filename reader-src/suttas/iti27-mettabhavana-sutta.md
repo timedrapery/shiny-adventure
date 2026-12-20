@@ -144,7 +144,7 @@ The seventh discourse is finished.
 
 - [← May All Beings Be Happy](snp1-8-metta-sutta.md)
 - [All suttas](index.md)
-- [Like a Snake Shedding Its Skin →](snp1-1-uraga-sutta.md)
+- [Friendliness for the Snakes →](an4-67-ahiraja-sutta.md)
 
 </nav>
 

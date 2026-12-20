@@ -561,6 +561,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/an3-33-sariputta-sutta-notes.md",
     ),
     TranslationSurface(
+        key="an4_67",
+        label="AN 4.67",
+        main_relpath="docs/translations/an4-67-ahiraja-sutta.md",
+        notes_relpath="docs/translations/an4-67-ahiraja-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an10_60",
         label="AN 10.60",
         main_relpath="docs/translations/an10-60-giriminanda-sutta.md",
@@ -1048,116 +1054,123 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "that frees the mind, as the moon outshines the stars.",
         reader_title="Brighter Than All the Stars",
     ),
+    "an4_67": ReaderMeta(
+        "Ahirāja Sutta", 2, 18,
+        "After a monk dies of a snakebite, the Buddha teaches "
+        "friendliness toward snakes and all creatures, with a "
+        "protection chant.",
+        reader_title="Friendliness for the Snakes",
+    ),
     "snp1_1": ReaderMeta(
-        "Uraga Sutta", 2, 18,
+        "Uraga Sutta", 2, 19,
         "Seventeen verses on letting go, each ending with the same refrain: "
         "as a snake sheds its old, worn-out skin.",
         reader_title="Like a Snake Shedding Its Skin",
     ),
     "snp2_4": ReaderMeta(
-        "Maṅgala Sutta", 2, 19,
+        "Maṅgala Sutta", 2, 20,
         "A deity asks for the highest blessing. The Buddha answers with a "
         "list of ways to live, from good company to a heart that does not shake.",
         reader_title="The Highest Blessings",
     ),
     "mn21": ReaderMeta(
-        "Kakacūpama Sutta", 2, 20,
+        "Kakacūpama Sutta", 2, 21,
         "How to keep friendliness when people criticize you, or even hurt "
         "you. Five similes, ending with bandits and a saw.",
         reader_title="The Simile of the Saw",
     ),
     "an5_161": ReaderMeta(
-        "Āghātapaṭivinaya Sutta", 2, 21,
+        "Āghātapaṭivinaya Sutta", 2, 22,
         "Five ways to remove animosity toward a person: friendliness, kindness, "
         "balance, letting the person go from mind, and seeing that they own "
         "their actions.",
         reader_title="Five Ways to Let Go of Animosity",
     ),
     "an8_41": ReaderMeta(
-        "Saṅkhittūposatha Sutta", 2, 22,
+        "Saṅkhittūposatha Sutta", 2, 23,
         "The eight factors of the observance day: for one night and day, a lay "
         "disciple lives as the arahants live for life.",
         reader_title="Living Like an Arahant for a Day",
     ),
     "an8_54": ReaderMeta(
-        "Dīghajāṇu Sutta", 2, 23,
+        "Dīghajāṇu Sutta", 2, 24,
         "A householder asks how to live well now and later. Four things for "
         "this life, four drains on wealth, and four things for the life to come.",
         reader_title="A Good Life Now and Later",
     ),
     "an3_69": ReaderMeta(
-        "Akusalamūla Sutta", 2, 24,
+        "Akusalamūla Sutta", 2, 25,
         "The text traces greed, aversion, and delusion from their roots "
         "to their effects on action, speech, power, and the heart. Then "
         "it contrasts them with non-greed, non-aversion, and clarity.",
         reader_title="What Drives Harm—and What Ends It",
     ),
     "an4_5": ReaderMeta(
-        "Anusota Sutta", 2, 25,
+        "Anusota Sutta", 2, 26,
         "Four ways of meeting the current: drifting with it, struggling "
         "against it, standing firm, and completing the crossing to dry land.",
         reader_title="Going With the Stream—or Against It",
     ),
     "sn1_1": ReaderMeta(
-        "Oghataraṇa Sutta", 2, 26,
+        "Oghataraṇa Sutta", 2, 27,
         "A deity asks how the Buddha crossed a flood. The answer refuses both "
         "standing still and forceful struggle, preserving a compact paradox.",
         reader_title="How Do You Cross the Flood?",
     ),
     "an4_113": ReaderMeta(
-        "Patoda Sutta", 2, 27,
+        "Patoda Sutta", 2, 28,
         "Four kinds of horses, four kinds of people, and what it takes to"
         " move someone to practice. A jolt of urgency after three fairly "
         "calm texts.",
         reader_title="Four Horses",
     ),
     "sn55_5": ReaderMeta(
-        "Dutiyasāriputta Sutta", 2, 28,
+        "Dutiyasāriputta Sutta", 2, 29,
         "What leads to the path, in four ordinary steps: find good "
         "company, hear the teaching, attend to it carefully, then "
         "practise in line with it. The first step is social, not inward.",
         reader_title="Four Steps That Lead to the Path",
     ),
     "an11_9": ReaderMeta(
-        "Saddha Sutta", 2, 29,
+        "Saddha Sutta", 2, 30,
         "A wild colt tied to its trough can think of nothing but \"Fodder, "
         "fodder!\" The contrast with a trained horse becomes a contrast between "
         "two ways of sitting down to meditate.",
         reader_title="Think Like a Thoroughbred",
     ),
     "dhp1_20": ReaderMeta(
-        "Yamakavagga", 2, 30,
+        "Yamakavagga", 2, 31,
         "Twenty verses in pairs, a bad way and a good way side by side. "
         "Everything starts in the mind, and enmity ends only through "
         "non-enmity.",
         reader_title="The Mind Goes First",
     ),
     "dhp21_32": ReaderMeta(
-        "Appamādavagga", 2, 31,
+        "Appamādavagga", 2, 32,
         "Twelve verses on one quality: heedfulness, the path to the "
         "deathless. Short, memorable, and the first verse page in the set.",
         reader_title="Heedfulness Is the Path to the Deathless",
     ),
     "dhp273_289": ReaderMeta(
-        "Maggavagga", 2, 32,
+        "Maggavagga", 2, 33,
         "Seventeen verses on the path: you must make the effort yourself, and "
         "seeing impermanence, unsatisfactoriness, and not-self is the way.",
         reader_title="The Path",
     ),
     "dhp179_196": ReaderMeta(
-        "Buddhavagga", 2, 33,
+        "Buddhavagga", 2, 34,
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
     ),
     "dhp197_208": ReaderMeta(
-        "Sukhavagga", 2, 34,
+        "Sukhavagga", 2, 35,
         "Twelve verses on happiness: living without enmity among the "
         "hostile, and nibbāna as the highest satisfaction.",
         reader_title="We Live Very Happily",
     ),
     "dhp221_234": ReaderMeta(
-        "Kodhavagga", 2, 35,
+        "Kodhavagga", 2, 36,
         "Fourteen verses on anger: hold it back as it flares up, win it over "
         "with non-anger, and guard body, speech, and mind.",
         reader_title="Win Over Anger with Non-Anger",
@@ -1639,12 +1652,12 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -1683,7 +1696,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67",
     ),
 }
 
