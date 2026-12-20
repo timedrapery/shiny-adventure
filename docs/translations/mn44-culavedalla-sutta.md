@@ -185,7 +185,7 @@ noble eightfold path included within the three heaps?"
 path. Rather, the noble eightfold path is included within the three heaps.
 
 Right speech, right action, and right livelihood are included within the
-conduct heap.
+habits heap.
 
 Right effort, right remembering, and right collectedness are included
 within the collectedness heap.

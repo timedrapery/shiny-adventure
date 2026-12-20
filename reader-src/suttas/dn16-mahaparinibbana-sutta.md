@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,194 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,211 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -411,12 +411,12 @@ expect only growth, not decline.
 
 Bhikkhus may receive things by proper means, even just the food in their
 bowls. As long as they do not keep such things for themselves, but share
-them with their companions in the spiritual life who have good conduct, they
+them with their companions in the spiritual life who have good habits, they
 can expect only growth, not decline.
 
-Some conduct is unbroken, untorn, unspotted, and unblemished. It frees a
-person. Wise people praise it. It is not held onto wrongly, and it leads to
-collectedness. As long as the bhikkhus share such conduct with their
+Some habits are unbroken, untorn, unspotted, and unblemished. They free a
+person. Wise people praise them. They are not held onto wrongly, and they lead to
+collectedness. As long as the bhikkhus share such habits with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
@@ -434,8 +434,8 @@ expect only growth, not decline."
 While the Buddha was staying near Rājagaha on the Vulture's Peak, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -454,8 +454,8 @@ Then the Buddha went to Ambalaṭṭhikā together with a large bhikkhu sangha.
 There he stayed in the royal rest house. While he was staying there, he
 often gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -553,8 +553,8 @@ he has awoken to the unsurpassed full awakening."
 While the Buddha was staying at Nāḷandā in Pāvārika's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -596,69 +596,69 @@ Buddha in front of them. The lay followers of Pāṭali Village also washed
 their feet, went in, and sat against the eastern wall, facing west, with the
 Buddha in front of them.
 
-### Five Drawbacks of Failed Conduct
+### Five Drawbacks of Failed Habits
 
 Then the Buddha said to the lay followers of Pāṭali Village:
 
-"Householders, there are five drawbacks for a person of bad conduct, whose
-conduct has failed. What are the five?
+"Householders, there are five drawbacks for a person of bad habits, whose
+habits have failed. What are the five?
 
-First, householders, a person of bad conduct, whose conduct has failed,
+First, householders, a person of bad habits, whose habits have failed,
 loses a great deal of wealth because of heedlessness. This is the first
-drawback for a person of bad conduct, whose conduct has failed.
+drawback for a person of bad habits, whose habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, gets a bad
-reputation. This is the second drawback for a person of bad conduct, whose
-conduct has failed.
+Next, a person of bad habits, whose habits have failed, gets a bad
+reputation. This is the second drawback for a person of bad habits, whose
+habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, enters any
+Next, a person of bad habits, whose habits have failed, enters any
 assembly without confidence and embarrassed. This is true whether it is an
 assembly of aristocrats, brahmins, householders, or renunciants. This is the
-third drawback for a person of bad conduct, whose conduct has failed.
+third drawback for a person of bad habits, whose habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, dies confused. This
-is the fourth drawback for a person of bad conduct, whose conduct has
+Next, a person of bad habits, whose habits have failed, dies confused. This
+is the fourth drawback for a person of bad habits, whose habits have
 failed.
 
-Next, a person of bad conduct, whose conduct has failed, is reborn after
+Next, a person of bad habits, whose habits have failed, is reborn after
 death, when the body breaks up, in a woeful state, a bad destination, a
 downfall state, a hell realm. This is the fifth drawback for a person of bad
-conduct, whose conduct has failed.
+habits, whose habits have failed.
 
-Householders, these are the five drawbacks for a person of bad conduct,
-whose conduct has failed.
+Householders, these are the five drawbacks for a person of bad habits,
+whose habits have failed.
 
-### Five Benefits of Accomplished Conduct
+### Five Benefits of Accomplished Habits
 
-Householders, there are five benefits for a person of good conduct, whose
-conduct is accomplished. What are the five?
+Householders, there are five benefits for a person of good habits, whose
+habits are accomplished. What are the five?
 
-First, householders, a person of good conduct, whose conduct is
+First, householders, a person of good habits, whose habits are
 accomplished, gains a great mass of wealth because of heedfulness. This is
-the first benefit for a person of good conduct, whose conduct is
+the first benefit for a person of good habits, whose habits are
 accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, gets a good
-reputation. This is the second benefit for a person of good conduct, whose
-conduct is accomplished.
+Next, a person of good habits, whose habits are accomplished, gets a good
+reputation. This is the second benefit for a person of good habits, whose
+habits are accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, enters any
+Next, a person of good habits, whose habits are accomplished, enters any
 assembly with confidence and without embarrassment. This is true whether it
 is an assembly of aristocrats, brahmins, householders, or renunciants. This is
-the third benefit for a person of good conduct, whose conduct is
+the third benefit for a person of good habits, whose habits are
 accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, dies without
-confusion. This is the fourth benefit for a person of good conduct, whose
-conduct is accomplished.
+Next, a person of good habits, whose habits are accomplished, dies without
+confusion. This is the fourth benefit for a person of good habits, whose
+habits are accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, is reborn
+Next, a person of good habits, whose habits are accomplished, is reborn
 after death, when the body breaks up, in a good destination, a heavenly
-world. This is the fifth benefit for a person of good conduct, whose conduct
-is accomplished.
+world. This is the fifth benefit for a person of good habits, whose habits
+are accomplished.
 
-Householders, these are the five benefits for a person of good conduct,
-whose conduct is accomplished."
+Householders, these are the five benefits for a person of good habits,
+whose habits are accomplished."
 
 The Buddha spent much of the night teaching the lay followers of Pāṭali
 Village with a Dhamma talk. He showed them the Dhamma, encouraged them,
@@ -839,8 +839,8 @@ on to say:
 While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -1003,9 +1003,9 @@ They have verified confidence in the Saṅgha:
 > individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
 > reverential greeting. It is the unsurpassed field of merit for the world.'
 
-They have the conduct that the noble ones love. That conduct is unbroken,
-untorn, unspotted, and unblemished. It frees a person. Wise people praise it.
-It is not held onto wrongly, and it leads to collectedness.
+They have the good habits that the noble ones love. Those habits are
+unbroken, untorn, unspotted, and unblemished. They free a person. Wise people praise
+them. They are not held onto wrongly, and they lead to collectedness.
 
 This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
 disciple who has it could, if they wished, declare of themselves:
@@ -1018,8 +1018,8 @@ bound for awakening.'"
 While the Buddha was staying at Nātika in the brick house, he often gave this
 Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -1165,8 +1165,8 @@ up from his seat and left.
 While the Buddha was staying at Vesālī in Ambapālī's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -2253,7 +2253,7 @@ and stayed there. There the Buddha said to the bhikkhus:
 "Bhikkhus, because we did not understand and penetrate four things, you and I
 have wandered and roamed for such a long time. Which four?
 
-Bhikkhus, because we did not understand and penetrate noble conduct, you and I
+Bhikkhus, because we did not understand and penetrate noble habits, you and I
 have wandered and roamed for such a long time.
 
 Because we did not understand and penetrate noble collectedness, you and
@@ -2265,7 +2265,7 @@ wandered and roamed for such a long time.
 Because we did not understand and penetrate noble release, you and I have
 wandered and roamed for such a long time.
 
-But now, bhikkhus, noble conduct has been understood and penetrated. Noble
+But now, bhikkhus, noble habits have been understood and penetrated. Noble
 collectedness has been understood and penetrated. Noble discernment has
 been understood and penetrated. Noble release has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
@@ -2274,7 +2274,7 @@ becoming is worn away. Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Conduct, collectedness, discernment,
+> "Habits, collectedness, discernment,
 > and unsurpassed release:
 > these things were understood
 > by Gotama the renowned.
@@ -2287,8 +2287,8 @@ on to say:
 While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -2396,8 +2396,8 @@ Bhikkhus, you should remember these four great references."
 While the Buddha was staying at Bhoganagara at the Ānanda shrine, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -3850,7 +3850,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > to the world systems beyond.
 
 <details class="reader-terms">
-<summary>Words used in this translation (75)</summary>
+<summary>Words used in this translation (77)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -3885,7 +3885,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>conditioned</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
 <dt><dfn>conduct</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>conscience</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;hiri&quot; -- the inward ethical sense that recoils from an action because it would violate one&#x27;s integrity. It does not mean guilt or toxic shame.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -3918,6 +3918,10 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;) -- an intentionally cultivated goodwill extended outward, including to people you don&#x27;t know.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
+<dt><dfn>good habits</dfn></dt>
+<dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
+<dt><dfn>habits</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -3929,7 +3933,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>heedlessness</dfn></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.</dd>
+<dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -4010,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7821b56c`
+- **Text last revised:** 2026-12-20 · body version `a7c2bae3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4042,7 +4046,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
-*[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
 *[conscience]: This project's rendering of "hiri" -- the inward ethical sense that recoils from an action because it would violate one's integrity. It does not mean guilt or toxic shame.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
@@ -4059,12 +4063,14 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[going forth]: Leaving household life to live as a monastic.
+*[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
+*[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedfulness]: This project's rendering of "appamāda" -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated "diligence" or "vigilance."
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
-*[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
+*[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.

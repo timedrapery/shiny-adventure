@@ -22,7 +22,7 @@ is the teaching of the Buddhas.”*
 
 The verses around it fill in the daily shape of that teaching. They name
 patience, not harming anyone, moderation in eating, a quiet place to sit, and
-devotion to the higher mind.
+devotion to the higher heart.
 
 Later verses ask what a real refuge is. Frightened people take refuge in
 mountains, forests, and shrines. The refuge that works is the Buddha, the
@@ -75,7 +75,7 @@ The numbers beside the verses are the Dhammapada's own verse numbers.
 <span class="verse-line">restraint in the pāṭimokkha,</span>
 <span class="verse-line">moderation in eating,</span>
 <span class="verse-line">a secluded place to sleep and sit,</span>
-<span class="verse-line">and devotion to the higher mind:</span>
+<span class="verse-line">and devotion to the higher heart:</span>
 <span class="verse-line verse-line--last">this is the teaching of the Buddhas.</span>
 {: .verse }
 
@@ -148,7 +148,7 @@ The numbers beside the verses are the Dhammapada's own verse numbers.
 The fourteenth chapter, on the Buddha, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (15)</summary>
+<summary>Words used in this translation (16)</summary>
 <dl>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
@@ -160,6 +160,8 @@ The fourteenth chapter, on the Buddha, is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -188,7 +190,7 @@ The fourteenth chapter, on the Buddha, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp179-196-buddhavagga-notes.md)
-- **Text last revised:** 2026-12-16 · body version `a05f6e98`
+- **Text last revised:** 2026-12-20 · body version `26b92df8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%20179-196) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -209,6 +211,7 @@ The fourteenth chapter, on the Buddha, is finished.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
+*[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.

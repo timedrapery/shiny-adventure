@@ -8,7 +8,7 @@
   [DN 2 Translation Notes](dn2-samannaphala-sutta-notes.md)
 - Source basis: the Pali text of DN 2 as segmented in SuttaCentral's Bilara
   data.
-- House choices that most affect this sutta: `sīla` is rendered `conduct`;
+- House choices that most affect this sutta: `sīla` is rendered `good habits`;
   `pāṭimokkha` remains `pāṭimokkha`; `indriyasaṃvara` is rendered `guarding
   the faculties`; `sampajañña` is rendered `clear knowing`; `nīvaraṇa` is
   rendered `hindrance`; `jhāna` is rendered `mental theme`; `samādhi` is
@@ -199,7 +199,7 @@ They experience pleasure and pain through the six classes of rebirth.
 The fool and the wise alike wander on through fixed rounds of births, deeds,
 realms, and great eons before they make an end of dissatisfaction. There is
 no such thing as:
-'By this conduct, observance, austerity, or spiritual practice I will ripen
+'By these habits, observances, austerity, or spiritual practice I will ripen
 unripened kamma or wear away old kamma little by little.'
 That cannot be. Pleasure and pain are allotted. There is no increase and no
 decrease, no better and no worse. It is like a ball of string that rolls away
@@ -439,12 +439,12 @@ forth from the lay life to homelessness.
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
 undertaking the training rules. They act skillfully by body and speech, are
-purified in livelihood, are accomplished in conduct, guard the faculties, have
+purified in livelihood, are accomplished in good habits, guard the faculties, have
 remembering and clear knowing, and are content.
 
-### Conduct
+### Good Habits
 
-And how is a bhikkhu accomplished in conduct, great king?
+And how is a bhikkhu accomplished in good habits, great king?
 
 They live like this:
 
@@ -484,7 +484,7 @@ They refrain from:
 - bribery, fraud, cheating, and trickery
 - mutilation, killing, capture, banditry, plunder, and violence
 
-This is the shorter section on conduct.
+This is the shorter section on good habits.
 
 A bhikkhu also refrains from further kinds of behavior that others still
 engage in while living on food given in faith:
@@ -509,7 +509,7 @@ engage in while living on food given in faith:
 - fawning, flattering, hinting, belittling, and using material things to
   pursue more material things
 
-This is the middle section on conduct.
+This is the middle section on good habits.
 
 A bhikkhu also refrains from wrong livelihood through low arts and low lore,
 such as:
@@ -533,7 +533,7 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless satisfaction within. That is how a bhikkhu is accomplished in conduct.
+blameless satisfaction within. That is how a bhikkhu is accomplished in good habits.
 
 ### Guarding the Faculties
 
@@ -580,7 +580,7 @@ That is how a bhikkhu is content.
 
 ### Clearing the Five Hindrances
 
-When a bhikkhu has this full range of noble conduct, this noble guarding of the
+When a bhikkhu has this whole noble heap of habits, this noble guarding of the
 faculties, this noble remembering and clear knowing, and this noble
 contentment, they resort to a secluded lodging: the wilderness, the root of a
 tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest

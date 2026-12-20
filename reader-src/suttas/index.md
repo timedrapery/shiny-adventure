@@ -4,9 +4,9 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 
 ## Dīgha Nikāya (DN) — the long discourses
 
-- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,940 words · Set 3. A king asks what a renunciant actually gets out of the life.
+- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,946 words · Set 3. A king asks what a renunciant actually gets out of the life.
 - [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,384 words · Set 4. The deepest and longest exposition of dependent arising in the set.
-- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,194 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
+- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,211 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,021 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
@@ -26,7 +26,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,319 words · Set 3. A debater says some people train the body and others the mind.
 - [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 30 min · 5,377 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 19 min · 3,339 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.
-- [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,909 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
+- [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,910 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
 - [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,431 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,035 words · Set 3. The longer advice to Rāhula.
@@ -39,7 +39,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Remembering the Dhamma While Breathing In and Out**](mn118-anapanasati-sutta.md) — MN 118 · Ānāpānasati Sutta · about 12 min · 2,033 words · Set 3. Step-by-step instructions for remembering the Dhamma while breathing in and out.
 - [**Remembering Directed to the Body**](mn119-kayagatasati-sutta.md) — MN 119 · Kāyagatāsati Sutta · about 12 min · 2,087 words · Set 3. A long practice sequence directing remembering to breathing, movement, the body's contents and fate, deep unification of mind, resilience, and ten claimed results.
 - [**Emptiness, Step by Step**](mn121-culasunnata-sutta.md) — MN 121 · Cūḷasuññata Sutta · about 12 min · 2,057 words · Set 3. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
-- [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 18 min · 3,239 words · Set 3. The Buddha's own way of dwelling in emptiness.
+- [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,241 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
 - [**The Six Fields of Experience**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six fields of experience.
 - [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,483 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
@@ -69,7 +69,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
 - [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the spiritual life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 523 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
-- [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 306 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
+- [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
 - [**What Feeds and Starves the Hindrances**](sn46-51-ahara-sutta.md) — SN 46.51 · Āhāra Sutta · about 9 min · 1,533 words · Set 3. What feeds the hindrances that block practice, and what starves them.
 - [**The Acrobats**](sn47-19-sedaka-sutta.md) — SN 47.19 · Sedaka Sutta · about 3 min · 364 words · Set 3. Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.
 - [**The Bowl of Oil**](sn47-20-janapadakalyani-sutta.md) — SN 47.20 · Janapadakalyāṇī Sutta · about 2 min · 276 words · Set 3. A man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him.
@@ -85,7 +85,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**What Keeps the World Human**](an2-9-cariya-sutta.md) — AN 2.9 · Cariya Sutta · about 1 min · 109 words · Set 2. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.
 - [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 10 min · 1,790 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
 - [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 7 min · 1,217 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
-- [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 365 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
+- [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 366 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
 - [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 416 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
 - [**Four Ways to Develop Unification of Mind**](an4-41-samadhibhavana-sutta.md) — AN 4.41 · Samādhibhāvanā Sutta · about 4 min · 694 words · Set 3. Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom.
@@ -99,10 +99,10 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Eight Streams of Benefit**](an8-39-abhisanda-sutta.md) — AN 8.39 · Abhisanda Sutta · about 5 min · 732 words · Set 2. The five precepts seen from the other side.
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,071 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
-- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,147 words · Set 2. A householder asks how to live well now and later.
+- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,155 words · Set 2. A householder asks how to live well now and later.
 - [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,456 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 8 min · 1,262 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
-- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 550 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
+- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 552 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
 
 ## Itivuttaka (Iti) — the short sayings, in the Khuddaka Nikāya
 

@@ -668,7 +668,7 @@ wherever it goes bearing only its wings as its burden — in the same way, a
 bhikkhu is content with robes to protect the body and almsfood to protect the
 belly, and wherever they go they set out taking only these.
 
-Possessed of this entire noble aggregate of conduct, they experience within
+Possessed of this entire noble heap of habits, they experience within
 themselves a blameless satisfaction.
 
 ### Guarding the Faculties and Clear Knowing
@@ -696,7 +696,7 @@ robe, bowl, and robes; when eating, drinking, chewing, and tasting; when
 urinating and defecating; when walking, standing, sitting, sleeping, waking,
 speaking, and keeping silent.
 
-Possessed of this entire noble aggregate of conduct, this noble contentment,
+Possessed of this entire noble heap of habits, this noble contentment,
 this noble restraint of the sense faculties, and this noble remembering and
 clear knowing, they resort to a secluded dwelling — a wilderness, the foot of
 a tree, a hill, a ravine, a mountain cave, a charnel ground, a forest, the

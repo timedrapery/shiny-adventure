@@ -10,7 +10,7 @@
   Bilara data. The passages the source abbreviates are written out in full.
 - House choices that most affect this sutta: `kalyāṇamittatā` is `good
   friendship`, as in SN 45.2, and `pāpamitta` is `bad friend`; `saddhā` is
-  `confidence`, `sīla` `conduct`, `cāga` `generosity`, and `paññā`
+  `confidence`, `sīla` `good habits`, `cāga` `generosity`, and `paññā`
   `discernment`; `kulaputta` is `a son of good family`; and the definitions
   of confidence and discernment follow SN 48.10 and AN 5.14.
 - This is the first stable study edition of the repository's AN 8.54
@@ -51,10 +51,10 @@ heirs from taking it?' This is called accomplishment in protection.
 
 And what is good friendship? Here, Byagghapajja, in whatever village or town
 a son of good family lives, he spends time with the householders or their
-children there, young or old, who are mature in conduct and accomplished in
-confidence, conduct, generosity, and discernment. He talks and discusses
+children there, young or old, who are mature in good habits and accomplished
+in confidence, good habits, generosity, and discernment. He talks and discusses
 things with them. He learns from the confidence of those accomplished in
-confidence, from the conduct of those accomplished in conduct, from the
+confidence, from the good habits of those accomplished in good habits, from the
 generosity of those accomplished in generosity, and from the discernment of
 those accomplished in discernment. This is called good friendship.
 
@@ -102,7 +102,7 @@ in this life of a son of good family.
 
 Byagghapajja, four things lead to the welfare and happiness in the life to come
 of a son of good family. What four? Accomplishment in confidence,
-accomplishment in conduct, accomplishment in generosity, and accomplishment in
+accomplishment in good habits, accomplishment in generosity, and accomplishment in
 discernment.
 
 And what is accomplishment in confidence? Byagghapajja, a son of good family
@@ -112,10 +112,10 @@ in knowledge and conduct, well-departed, knower of the world, unsurpassed guide
 for those to be tamed, teacher of gods and humans, awakened, blessed.' This is
 called accomplishment in confidence.
 
-And what is accomplishment in conduct? Byagghapajja, a son of good family
+And what is accomplishment in good habits? Byagghapajja, a son of good family
 refrains from taking life, from taking what is not given, from sexual
 misconduct, from false speech, and from intoxicants that lead to heedlessness.
-This is called accomplishment in conduct.
+This is called accomplishment in good habits.
 
 And what is accomplishment in generosity? Byagghapajja, a son of good family
 lives at home with a heart free from the stain of stinginess. He is openhanded,
@@ -137,7 +137,7 @@ heedful and capable,
 he lives in balance
 and guards what he has gathered.
 
-With confidence, accomplished in conduct,
+With confidence, accomplished in good habits,
 openhanded, free of stinginess,
 he keeps clearing the path
 to well-being in the life to come.

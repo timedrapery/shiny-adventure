@@ -209,7 +209,7 @@ and benefit?"
 as its fruit and benefit, and release through discernment as its fruit and
 benefit.
 
-Friend, right view is supported by conduct, supported by learning, supported by
+Friend, right view is supported by good habits, supported by learning, supported by
 discussion, supported by tranquility, and supported by insight.
 
 By these five factors, friend, right view is supported when it has release of

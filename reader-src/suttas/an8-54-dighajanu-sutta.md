@@ -7,7 +7,7 @@
 
 *AN 8.54, the Dīghajāṇu Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,147 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,155 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -25,7 +25,7 @@ neither extravagantly nor stingily.
 He adds four drains that empty a household's wealth: chasing women, drinking,
 gambling, and bad friends.
 
-Then come four things for the life to come: confidence, good conduct,
+Then come four things for the life to come: confidence, good habits,
 generosity, and discernment. It is one of the most practical texts in the
 collection for anyone living an ordinary life.
 
@@ -64,10 +64,10 @@ heirs from taking it?' This is called accomplishment in protection.
 
 And what is good friendship? Here, Byagghapajja, in whatever village or town
 a son of good family lives, he spends time with the householders or their
-children there, young or old, who are mature in conduct and accomplished in
-confidence, conduct, generosity, and discernment. He talks and discusses
+children there, young or old, who are mature in good habits and accomplished
+in confidence, good habits, generosity, and discernment. He talks and discusses
 things with them. He learns from the confidence of those accomplished in
-confidence, from the conduct of those accomplished in conduct, from the
+confidence, from the good habits of those accomplished in good habits, from the
 generosity of those accomplished in generosity, and from the discernment of
 those accomplished in discernment. This is called good friendship.
 
@@ -115,7 +115,7 @@ in this life of a son of good family.
 
 Byagghapajja, four things lead to the welfare and happiness in the life to come
 of a son of good family. What four? Accomplishment in confidence,
-accomplishment in conduct, accomplishment in generosity, and accomplishment in
+accomplishment in good habits, accomplishment in generosity, and accomplishment in
 discernment.
 
 And what is accomplishment in confidence? Byagghapajja, a son of good family
@@ -125,10 +125,10 @@ in knowledge and conduct, well-departed, knower of the world, unsurpassed guide
 for those to be tamed, teacher of gods and humans, awakened, blessed.' This is
 called accomplishment in confidence.
 
-And what is accomplishment in conduct? Byagghapajja, a son of good family
+And what is accomplishment in good habits? Byagghapajja, a son of good family
 refrains from taking life, from taking what is not given, from sexual
 misconduct, from false speech, and from intoxicants that lead to heedlessness.
-This is called accomplishment in conduct.
+This is called accomplishment in good habits.
 
 And what is accomplishment in generosity? Byagghapajja, a son of good family
 lives at home with a heart free from the stain of stinginess. He is openhanded,
@@ -151,7 +151,7 @@ in the life to come of a son of good family.
 <span class="verse-line verse-line--last">and guards what he has gathered.</span>
 {: .verse }
 
-<span class="verse-line">With confidence, accomplished in conduct,</span>
+<span class="verse-line">With confidence, accomplished in good habits,</span>
 <span class="verse-line">openhanded, free of stinginess,</span>
 <span class="verse-line">he keeps clearing the path</span>
 <span class="verse-line verse-line--last">to well-being in the life to come.</span>
@@ -172,7 +172,7 @@ in the life to come of a son of good family.
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (13)</summary>
+<summary>Words used in this translation (14)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -181,11 +181,13 @@ The fourth discourse is finished.
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>conduct</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>good habits</dfn></dt>
+<dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>heedful</dfn></dt>
@@ -208,7 +210,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-54-dighajanu-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `25fa010b`
+- **Text last revised:** 2026-12-20 · body version `153d70e9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -227,9 +229,10 @@ The fourth discourse is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
+*[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
