@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 129 translations in this collection, for someone new to this material.
+A suggested order for reading the 130 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -97,6 +97,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**The Water Vessel**](suttas/mn61-ambalatthikarahulovada-sutta.md) (MN 61, Ambalaṭṭhikarāhulovāda Sutta) — about 13 min · 2,169 words. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant. His point: someone who feels no shame in lying has nothing left to hold them back. Then comes a nine-part check for any action of body, speech, or mind, before, during, and after it.
 - [**A Mind Like the Earth**](suttas/mn62-maharahulovada-sutta.md) (MN 62, Mahārāhulovāda Sutta) — about 12 min · 2,039 words. The longer advice to Rāhula. The Buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation.
 - [**Seven Ways to Handle What Erodes the Mind**](suttas/mn2-sabbasava-sutta.md) (MN 2, Sabbāsava Sutta) — about 13 min · 2,184 words. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development. A toolkit, not a theory.
+- [**Forty-Four Ways Against the Current**](suttas/mn8-sallekha-sutta.md) (MN 8, Sallekha Sutta) — about 26 min · 4,573 words. Deep meditation is a pleasant place to rest, not self-effacement. Self-effacement is forty-four plain qualities kept up while others go the other way.
 - [**Six Things to Remember Anywhere**](suttas/an11-12-dutiyamahanama-sutta.md) (AN 11.12, Dutiyamahānāma Sutta) — about 4 min · 552 words. Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.
 - [**Remembering the Dhamma While Breathing In and Out**](suttas/mn118-anapanasati-sutta.md) (MN 118, Ānāpānasati Sutta) — about 12 min · 2,035 words. Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.
 - [**The Four Foundations of Remembering**](suttas/mn10-satipatthana-sutta.md) (MN 10, Satipaṭṭhāna Sutta) — about 16 min · 2,840 words. The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.

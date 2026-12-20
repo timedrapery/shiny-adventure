@@ -1,6 +1,6 @@
 # All Suttas
 
-All 129 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 130 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -14,6 +14,7 @@ All 129 translations, grouped by collection. If you would rather be guided, use 
 - [**The Root of All Things**](mn1-mulapariyaya-sutta.md) — MN 1 · Mūlapariyāya Sutta · about 22 min · 3,939 words · Set 5. "The root of all things."
 - [**Seven Ways to Handle What Erodes the Mind**](mn2-sabbasava-sutta.md) — MN 2 · Sabbāsava Sutta · about 13 min · 2,184 words · Set 3. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development.
 - [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the colour comes out wrong.
+- [**Forty-Four Ways Against the Current**](mn8-sallekha-sutta.md) — MN 8 · Sallekha Sutta · about 26 min · 4,573 words · Set 3. Deep meditation is a pleasant place to rest, not self-effacement.
 - [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,448 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
 - [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,840 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?

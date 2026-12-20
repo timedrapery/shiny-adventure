@@ -13,5 +13,16 @@
   "status": "reviewed",
   "discouraged_translations": [
     "self-denial"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sallekho karaṇīyo",
+      "translation": "self-effacement should be done",
+      "notes": "The refrain of the forty-four items, set against what others will do.",
+      "source": "MN 8"
+    }
+  ],
+  "sutta_references": [
+    "MN 8"
   ]
 }

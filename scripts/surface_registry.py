@@ -69,6 +69,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/mn2-sabbasava-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn8",
+        label="MN 8",
+        main_relpath="docs/translations/mn8-sallekha-sutta.md",
+        notes_relpath="docs/translations/mn8-sallekha-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn7",
         label="MN 7",
         main_relpath="docs/translations/mn7-vattha-sutta.md",
@@ -1401,41 +1407,48 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "theory.",
         reader_title="Seven Ways to Handle What Erodes the Mind",
     ),
+    "mn8": ReaderMeta(
+        "Sallekha Sutta", 3, 8,
+        "Deep meditation is a pleasant place to rest, not "
+        "self-effacement. Self-effacement is forty-four plain qualities "
+        "kept up while others go the other way.",
+        reader_title="Forty-Four Ways Against the Current",
+    ),
     "an11_12": ReaderMeta(
-        "Dutiyamahānāma Sutta", 3, 8,
+        "Dutiyamahānāma Sutta", 3, 9,
         "Mahānāma asks how to practice in ordinary life while the Buddha "
         "is away. The answer gives five qualities to stand on and six things "
         "to remember while moving, working, or living with family.",
         reader_title="Six Things to Remember Anywhere",
     ),
     "mn118": ReaderMeta(
-        "Ānāpānasati Sutta", 3, 9,
+        "Ānāpānasati Sutta", 3, 10,
         "Step-by-step instructions for remembering the Dhamma while breathing "
         "in and out. The first text on this list that is a practice manual "
         "rather than a teaching about practice.",
         reader_title="Remembering the Dhamma While Breathing In and Out",
     ),
     "mn10": ReaderMeta(
-        "Satipaṭṭhāna Sutta", 3, 10,
+        "Satipaṭṭhāna Sutta", 3, 11,
         "The four foundations of remembering, and the longest, densest text so "
         "far. Not really a one-sitting read: it is the reference manual for "
         "the pieces above, worth returning to rather than finishing.",
         reader_title="The Four Foundations of Remembering",
     ),
     "sn47_19": ReaderMeta(
-        "Sedaka Sutta", 3, 11,
+        "Sedaka Sutta", 3, 12,
         "Two acrobats on a bamboo pole: looking after yourself looks after "
         "others, and looking after others looks after yourself.",
         reader_title="The Acrobats",
     ),
     "sn47_20": ReaderMeta(
-        "Janapadakalyāṇī Sutta", 3, 12,
+        "Janapadakalyāṇī Sutta", 3, 13,
         "A man carries a bowl of oil, filled to the brim, past a dancing "
         "beauty and a great crowd, with a sword behind him.",
         reader_title="The Bowl of Oil",
     ),
     "mn119": ReaderMeta(
-        "Kāyagatāsati Sutta", 3, 13,
+        "Kāyagatāsati Sutta", 3, 14,
         "A long practice sequence directing remembering to breathing, movement, "
         "the body's contents and fate, deep unification of mind, resilience, "
         "and ten "
@@ -1443,109 +1456,109 @@ READER_METADATA: dict[str, ReaderMeta] = {
         reader_title="Remembering Directed to the Body",
     ),
     "an4_41": ReaderMeta(
-        "Samādhibhāvanā Sutta", 3, 14,
+        "Samādhibhāvanā Sutta", 3, 15,
         "Four reasons to develop a unified mind: ease in this life, a bright "
         "and open mind, steady knowing of experience, and freedom. A short "
         "map of what meditation is for.",
         reader_title="Four Ways to Develop Unification of Mind",
     ),
     "an4_170": ReaderMeta(
-        "Yuganaddha Sutta", 3, 15,
+        "Yuganaddha Sutta", 3, 16,
         "Four ways to the end of the path: tranquility first, insight first, "
         "both yoked together, or a restless mind that finally settles.",
         reader_title="Tranquility and Insight, Yoked Together",
     ),
     "mn122": ReaderMeta(
-        "Mahāsuññata Sutta", 3, 16,
+        "Mahāsuññata Sutta", 3, 17,
         "The Buddha's own way of dwelling in emptiness. How to train "
         "toward it when the heart will not go there, and why a teacher "
         "who keeps correcting you is a friend.",
         reader_title="Dwelling in Emptiness",
     ),
     "mn121": ReaderMeta(
-        "Cūḷasuññata Sutta", 3, 17,
+        "Cūḷasuññata Sutta", 3, 18,
         "Emptiness, step by step: each time, notice what has dropped away"
         " and what remains, until only this living body remains.",
         reader_title="Emptiness, Step by Step",
     ),
     "dn2": ReaderMeta(
-        "Sāmaññaphala Sutta", 3, 18,
+        "Sāmaññaphala Sutta", 3, 19,
         "A king asks what a renunciant actually gets out of the life. A full "
         "narrative walk through the gradual path from an outsider's curious, "
         "slightly skeptical point of view.",
         reader_title="What Does a Renunciant Gain?",
     ),
     "dn21": ReaderMeta(
-        "Sakkapañha Sutta", 3, 19,
+        "Sakkapañha Sutta", 3, 20,
         "Sakka, king of the devas, asks why beings live with enmity. The "
         "Buddha traces it back through envy and stinginess to thinking.",
         reader_title="Where Enmity Comes From",
     ),
     "an10_60": ReaderMeta(
-        "Girimānanda Sutta", 3, 20,
+        "Girimānanda Sutta", 3, 21,
         "Ten recognitions taught to a sick monk. Practical and, unusually for "
         "this stage, comforting.",
         reader_title="Ten Recognitions for a Sick Monk",
     ),
     "an6_19": ReaderMeta(
-        "Maraṇassati Sutta", 3, 21,
+        "Maraṇassati Sutta", 3, 22,
         "Six monks say how they recollect death, each with less time than the "
         "last. The Buddha sorts the heedless from the heedful.",
         reader_title="Recollecting Death, One Breath at a Time",
     ),
     "mn39": ReaderMeta(
-        "Mahā-Assapura Sutta", 3, 22,
+        "Mahā-Assapura Sutta", 3, 23,
         "What actually makes someone a genuine renunciant, as opposed to "
         "someone who merely looks like one. Ethics and practice fused.",
         reader_title="What Makes a Genuine Renunciant?",
     ),
     "mn107": ReaderMeta(
-        "Gaṇakamoggallāna Sutta", 3, 23,
+        "Gaṇakamoggallāna Sutta", 3, 24,
         "The gradual training, step by step, told to an accountant, and "
         "why some who follow it reach the goal and some do not.",
         reader_title="One Step at a Time",
     ),
     "an6_55": ReaderMeta(
-        "Soṇa Sutta", 3, 24,
+        "Soṇa Sutta", 3, 25,
         "Soṇa has worked so hard he is ready to quit. The Buddha asks "
         "how a lute sounds when its strings are too tight or too loose.",
         reader_title="Tuning the Strings",
     ),
     "sn22_101": ReaderMeta(
-        "Vāsijaṭa Sutta", 3, 25,
+        "Vāsijaṭa Sutta", 3, 26,
         "Wishing for release does nothing; steady practice does the "
         "work. A hen sitting on her eggs, and a tool handle worn down "
         "too slowly to see.",
         reader_title="The Hen and the Adze Handle",
     ),
     "mn128": ReaderMeta(
-        "Upakkilesa Sutta", 3, 26,
+        "Upakkilesa Sutta", 3, 27,
         "After the quarrel at Kosambī, the Buddha visits three monks "
         "who live in harmony and tells them the eleven corruptions that "
         "made his light and collectedness fade.",
         reader_title="When the Light Fades",
     ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 27,
+        "Sappurisa Sutta", 3, 28,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "mn86": ReaderMeta(
-        "Aṅgulimāla Sutta", 3, 28,
+        "Aṅgulimāla Sutta", 3, 29,
         "A murderous bandit meets the Buddha, stops, and becomes a monk and "
         "then an arahant. A story about how far a person can change, and "
         "what they still carry.",
         reader_title="The Bandit Who Stopped",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 29,
+        "Āhāra Sutta", 3, 30,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 30,
+        "Himavanta Sutta", 3, 31,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1893,7 +1906,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
@@ -1929,7 +1942,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
         "sn46_1",
-        "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "sn47_20", "mn62", "an11_12", "mn122", "an5_14", "an6_19", "mn121", "an8_41", "an5_161", "an3_100", "sn22_101",
+        "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "sn47_20", "mn62", "an11_12", "mn122", "an5_14", "an6_19", "mn121", "an8_41", "an5_161", "an3_100", "sn22_101", "mn8",
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",

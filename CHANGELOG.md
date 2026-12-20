@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 8, the Sallekha Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Forty-Four Ways Against the Current", with an
+  introduction, in set 3 after MN 2. The corpus is now 130 texts. Wave 19 item
+  8 is complete.
 - MN 24, the Rathavinīta Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Seven Relay Chariots", with an introduction, in
   set 4 after MN 22. The corpus is now 129 texts. Wave 19 item 7 is complete.
@@ -866,7 +870,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 129 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 130 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
