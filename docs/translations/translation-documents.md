@@ -347,6 +347,11 @@ Current AN 3.65 surfaces:
 - [an3-65-kesamutta-sutta.md](an3-65-kesamutta-sutta.md): main shareable translation text
 - [an3-65-kesamutta-sutta-notes.md](an3-65-kesamutta-sutta-notes.md): companion translator notes and rationale
 
+Current AN 8.53 surfaces:
+
+- [an8-53-sankhitta-sutta.md](an8-53-sankhitta-sutta.md): main shareable translation text
+- [an8-53-sankhitta-sutta-notes.md](an8-53-sankhitta-sutta-notes.md): companion translator notes and rationale
+
 Current AN 6.19 surfaces:
 
 - [an6-19-maranassati-sutta.md](an6-19-maranassati-sutta.md): main shareable translation text

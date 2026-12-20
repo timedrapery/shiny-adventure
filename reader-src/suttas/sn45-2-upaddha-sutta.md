@@ -181,7 +181,7 @@ The second discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← How to Test a Teaching](an3-65-kesamutta-sutta.md)
+- [← Where Does It Lead?](an8-53-sankhitta-sutta.md)
 - [All suttas](index.md)
 - [The Man Struck by a Poisoned Arrow →](mn63-culamalukya-sutta.md)
 
