@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 127 translations in this collection, for someone new to this material.
+A suggested order for reading the 128 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -114,6 +114,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**What Makes a Genuine Renunciant?**](suttas/mn39-maha-assapura-sutta.md) (MN 39, Mahā-Assapura Sutta) — about 19 min · 3,355 words. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.
 - [**One Step at a Time**](suttas/mn107-ganakamoggallana-sutta.md) (MN 107, Gaṇakamoggallāna Sutta) — about 13 min · 2,171 words. The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.
 - [**Tuning the Strings**](suttas/an6-55-sona-sutta.md) (AN 6.55, Soṇa Sutta) — about 11 min · 1,857 words. Soṇa has worked so hard he is ready to quit. The Buddha asks how a lute sounds when its strings are too tight or too loose.
+- [**The Hen and the Adze Handle**](suttas/sn22-101-vasijata-sutta.md) (SN 22.101, Vāsijaṭa Sutta) — about 6 min · 909 words. Wishing for release does nothing; steady practice does the work. A hen sitting on her eggs, and a tool handle worn down too slowly to see.
 - [**When the Light Fades**](suttas/mn128-upakkilesa-sutta.md) (MN 128, Upakkilesa Sutta) — about 21 min · 3,761 words. After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.
 - [**The Good Person and the Bad Person**](suttas/mn113-sappurisa-sutta.md) (MN 113, Sappurisa Sutta) — about 21 min · 3,698 words. Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.
 - [**The Bandit Who Stopped**](suttas/mn86-angulimala-sutta.md) (MN 86, Aṅgulimāla Sutta) — about 14 min · 2,483 words. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.

@@ -114,6 +114,7 @@ longer Majjhima texts.
    in practice happens even when it cannot be seen (`kukkuṭ-` verified 14
    times, `bhāvanānuyog-` six, `vāsijaṭ-` twice). It pairs with AN 6.55 on
    steady effort.
+   **Published 2026-12-20** as "The Hen and the Adze Handle".
 8. **MN 24, Rathavinīta Sutta.** 1,266 Pali words. Sāriputta questions Puṇṇa
    Mantāṇiputta: the seven purifications are like seven relay chariots, each
    carrying the traveler only to the next (`visuddhi` verified 28 times,

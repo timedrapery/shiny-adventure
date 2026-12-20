@@ -298,7 +298,7 @@ The first discourse is finished.
 
 - [← One Step at a Time](mn107-ganakamoggallana-sutta.md)
 - [All suttas](index.md)
-- [When the Light Fades →](mn128-upakkilesa-sutta.md)
+- [The Hen and the Adze Handle →](sn22-101-vasijata-sutta.md)
 
 </nav>
 

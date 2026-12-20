@@ -1,6 +1,6 @@
 # All Suttas
 
-All 127 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 128 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -71,6 +71,7 @@ All 127 translations, grouped by collection. If you would rather be guided, use 
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
 - [**The Lingering Sense of 'I Am'**](sn22-89-khemaka-sutta.md) — SN 22.89 · Khemaka Sutta · about 12 min · 2,042 words · Set 4. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."
 - [**Like a Lump of Foam**](sn22-95-phenapindupama-sutta.md) — SN 22.95 · Pheṇapiṇḍūpama Sutta · about 6 min · 976 words · Set 4. Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show.
+- [**The Hen and the Adze Handle**](sn22-101-vasijata-sutta.md) — SN 22.101 · Vāsijaṭa Sutta · about 6 min · 909 words · Set 3. Wishing for release does nothing; steady practice does the work.
 - [**What Is the All?**](sn35-23-sabba-sutta.md) — SN 35.23 · Sabba Sutta · about 1 min · 118 words · Set 5. What is the all?
 - [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
