@@ -14,8 +14,10 @@
   the same `jhāna` → `mental theme` root policy; `citta` is rendered `heart`;
   `mano` is rendered `thinking mind`; `saññā` is rendered
   `recognition`; and the five `nīvaraṇa` members follow their governed
-  renderings as `sensual desire`, `ill will`, `sloth and
-  torpor`, `restlessness and worry`, and `doubt`.
+  renderings as `wishful thinking`, `angry thinking`, `depressive
+  thinking`, `anxious thinking`, and `doubtful thinking`. `Wishful thinking`
+  here means thinking about how you want things to be different from how they
+  are right now, not only unrealistic hope.
 - This edition treats AN 11.9 as the repository's control surface for the
   `jhāyati` verb in its dual application: the wild colt's theme-holding
   (obsessive) and the thoroughbred's thinking (formless and unbased).
@@ -44,31 +46,31 @@ Because a wild colt tied to the feeding trough never thinks: 'What task will
 the horse trainer have me do today? How should I respond?' Tied to the feeding
 trough, it holds a theme: 'Fodder, fodder!'
 
-In the same way, Saddha, a wild person who has gone to the forest,
-to the root of a tree, or to an empty dwelling. They remain with their heart
-overcome and seized by sensual desire, and they do not truly
-understand the escape from sensual desire that has arisen. Harboring
-sensual desire as their theme, they think on it, dwell on it, brood over
-it, and keep circling back to it.
+In the same way, Saddha, a wild person who has gone to the forest, to the root
+of a tree, or to an empty dwelling. They remain with their heart overcome and
+seized by wishful thinking—thinking about how you want things to be different
+from how they are right now—and they do not truly understand the escape from
+wishful thinking that has arisen. Harboring wishful thinking as their theme,
+they think on it, dwell on it, brood over it, and keep circling back to it.
 
-They remain with their heart overcome by ill will, and they
-do not truly understand the escape from ill will that has arisen.
-Harboring ill will as their theme, they think on it, dwell on it,
+They remain with their heart overcome by angry thinking, and they
+do not truly understand the escape from angry thinking that has arisen.
+Harboring angry thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
-They remain with their heart overcome by sloth and torpor, and they do
-not truly understand the escape from sloth and torpor that has arisen.
-Harboring sloth and torpor as their theme, they think on it, dwell on it,
+They remain with their heart overcome by depressive thinking, and they do
+not truly understand the escape from depressive thinking that has arisen.
+Harboring depressive thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
-They remain with their heart overcome by restlessness and worry, and they
-do not truly understand the escape from restlessness and worry that has arisen.
-Harboring restlessness and worry as their theme, they think on it, dwell on it,
+They remain with their heart overcome by anxious thinking, and they
+do not truly understand the escape from anxious thinking that has arisen.
+Harboring anxious thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
 They remain with their heart overcome and seized by
-doubt, and they do not truly understand the escape from
-doubt that has arisen. Harboring doubt as their theme,
+doubtful thinking, and they do not truly understand the escape from
+doubtful thinking that has arisen. Harboring doubtful thinking as their theme,
 they think on it, dwell on it, brood over it, and keep circling back to it.
 
 They hold earth as theme, water as theme, fire as theme, and air as theme.
@@ -98,20 +100,20 @@ loss, and a misfortune.
 
 In the same way, Saddha, the fine thoroughbred person who has gone to the
 forest, to the root of a tree, or to an empty dwelling does not remain with
-their heart overcome and seized by sensual desire, and they truly
-understand the escape from sensual desire that has arisen.
+their heart overcome and seized by wishful thinking, and they truly
+understand the escape from wishful thinking that has arisen.
 
-They do not remain with their heart overcome by ill will,
-and they truly understand the escape from ill will that has arisen.
+They do not remain with their heart overcome by angry thinking,
+and they truly understand the escape from angry thinking that has arisen.
 
-They do not remain with their heart overcome by sloth and torpor, and
-they truly understand the escape from sloth and torpor that has arisen.
+They do not remain with their heart overcome by depressive thinking, and
+they truly understand the escape from depressive thinking that has arisen.
 
-They do not remain with their heart overcome by restlessness and worry,
-and they truly understand the escape from restlessness and worry that has arisen.
+They do not remain with their heart overcome by anxious thinking,
+and they truly understand the escape from anxious thinking that has arisen.
 
 They do not remain with their heart overcome and seized by
-doubt, and they truly understand the escape from doubt
+doubtful thinking, and they truly understand the escape from doubtful thinking
 that has arisen.
 
 They do not hold earth as theme, water as theme, fire as theme, or air as

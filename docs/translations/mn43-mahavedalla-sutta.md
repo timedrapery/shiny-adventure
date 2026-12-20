@@ -258,9 +258,10 @@ factors does it have?"
 "Friend, the first mental theme has left behind five factors and has five
 factors.
 
-Friend, for a bhikkhu who has entered the first mental theme, sensual desire is
-abandoned, ill will is abandoned, sloth and torpor is abandoned, restlessness
-and worry is abandoned, and doubt is abandoned;
+Friend, for a bhikkhu who has entered the first mental theme, wishful
+thinking—thinking about how you want things to be different from how they are
+right now—is abandoned, angry thinking is abandoned, depressive thinking is
+abandoned, anxious thinking is abandoned, and doubtful thinking is abandoned;
 
 and there occur thinking, pondering, joy, satisfaction, and directness
 of heart.

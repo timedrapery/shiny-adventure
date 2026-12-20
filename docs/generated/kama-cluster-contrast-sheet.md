@@ -1,7 +1,7 @@
 # Kāma Cluster Contrast Sheet
 
 - `kāma`: `sensuality`
-- `kāmacchanda`: `sensual desire`
+- `kāmacchanda`: `wishful thinking`
 - `kāmataṇhā`: `ignorant wanting for sensuality`
 - `kāma-rāga`: `passion for sensuality`
 - `kāmupādāna`: `grasping at sensuality`

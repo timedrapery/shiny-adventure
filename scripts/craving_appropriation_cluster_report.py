@@ -52,7 +52,7 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
         "chanda": "desire",
         "raga": "passion",
         "nandi": "relishing",
-        "kamacchanda": "sensual desire",
+        "kamacchanda": "wishful thinking",
         "kama-tanha": "ignorant wanting for sensuality",
         "kama-raga": "passion for sensuality",
         "upadanakkhandha": "grasped-at heap",

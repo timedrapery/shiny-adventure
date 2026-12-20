@@ -590,7 +590,7 @@ The second discourse is finished.
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
+<dd>When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>spiritual life</dfn></dt>
@@ -660,7 +660,7 @@ The second discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
-*[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
+*[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.

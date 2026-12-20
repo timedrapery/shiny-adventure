@@ -326,7 +326,7 @@
    }},
   {"group": "kama", "rule": "kamacchanda stays distinct from plain chanda",
    "terms": {
-     "major/kamacchanda": {"preferred_translation": "sensual desire", "discouraged_translations includes": ["interest"], "notes includes": ["hindrance"]},
+     "major/kamacchanda": {"preferred_translation": "wishful thinking", "discouraged_translations includes": ["interest"], "notes includes": ["hindrance"]},
      "major/chanda": {"preferred_translation": "desire"}
    }},
   {"group": "kama", "rule": "kama cluster support terms preserve distinctions",

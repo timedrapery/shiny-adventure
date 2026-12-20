@@ -279,35 +279,36 @@ A bhikkhu remains observing dhammas among dhammas in the five hindrances.
 And how does a bhikkhu remain observing dhammas among dhammas in the five
 hindrances?
 
-When sensual desire is present internally, they discern: 'There is sensual
-desire in me.' When sensual desire is absent internally, they
-discern: 'There is no sensual desire in me.' They also discern how
-unarisen sensual desire arises, how arisen sensual desire is given
-up, and how abandoned sensual desire does not arise again in the future.
+When wishful thinking—thinking about how you want things to be different from
+how they are right now—is present internally, they discern: 'There is wishful
+thinking in me.' When wishful thinking is absent internally, they discern:
+'There is no wishful thinking in me.' They also discern how unarisen wishful
+thinking arises, how arisen wishful thinking is given up, and how abandoned
+wishful thinking does not arise again in the future.
 
-When ill will is present internally, they discern: 'There is
-ill will in me.' When ill will is absent internally,
-they discern: 'There is no ill will in me.' They also discern how
-unarisen ill will arises, how arisen ill will is given
-up, and how abandoned ill will does not arise again in the future.
+When angry thinking is present internally, they discern: 'There is
+angry thinking in me.' When angry thinking is absent internally,
+they discern: 'There is no angry thinking in me.' They also discern how
+unarisen angry thinking arises, how arisen angry thinking is given
+up, and how abandoned angry thinking does not arise again in the future.
 
-When sloth and torpor is present internally, they discern: 'There is sloth and
-torpor in me.' When sloth and torpor is absent internally, they discern:
-'There is no sloth and torpor in me.' They also discern how unarisen sloth and
-torpor arises, how arisen sloth and torpor is given up, and how abandoned
-sloth and torpor does not arise again in the future.
+When depressive thinking is present internally, they discern: 'There is
+depressive thinking in me.' When depressive thinking is absent internally, they
+discern: 'There is no depressive thinking in me.' They also discern how
+unarisen depressive thinking arises, how arisen depressive thinking is given
+up, and how abandoned depressive thinking does not arise again in the future.
 
-When restlessness and worry is present internally, they discern: 'There is
-restlessness and worry in me.' When restlessness and worry is absent internally,
-they discern: 'There is no restlessness and worry in me.' They also discern how
-unarisen restlessness and worry arises, how arisen restlessness and worry is given
-up, and how abandoned restlessness and worry does not arise again in the future.
+When anxious thinking is present internally, they discern: 'There is
+anxious thinking in me.' When anxious thinking is absent internally,
+they discern: 'There is no anxious thinking in me.' They also discern how
+unarisen anxious thinking arises, how arisen anxious thinking is given
+up, and how abandoned anxious thinking does not arise again in the future.
 
-When doubt is present internally, they discern: 'There is
-doubt in me.' When doubt is absent internally,
-they discern: 'There is no doubt in me.' They also discern how
-unarisen doubt arises, how arisen doubt is
-given up, and how abandoned doubt does not arise again in the
+When doubtful thinking is present internally, they discern: 'There is
+doubtful thinking in me.' When doubtful thinking is absent internally,
+they discern: 'There is no doubtful thinking in me.' They also discern how
+unarisen doubtful thinking arises, how arisen doubtful thinking is
+given up, and how abandoned doubtful thinking does not arise again in the
 future.
 
 Then they remain observing dhammas as internal, observing dhammas as external,

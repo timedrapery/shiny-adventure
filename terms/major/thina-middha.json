@@ -4,20 +4,22 @@
   "entry_type": "major",
   "part_of_speech": "compound",
   "literal_meaning": "sloth-and-torpor",
-  "preferred_translation": "sloth and torpor",
+  "preferred_translation": "depressive thinking",
   "alternative_translations": [
+    "sloth and torpor",
+    "dullness and drowsiness",
     "dull distraction"
   ],
   "discouraged_translations": [
     "laziness"
   ],
   "untranslated_preferred": false,
-  "definition": "A hindrance of dullness, heaviness, and sinking energy of mind and body.",
-  "notes": "The project uses sloth and torpor as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (about 110 uses of sloth and torpor, against no uses of dull distraction); the pair name is kept even though the members are governed separately as sluggishness (thīna) and drowsiness (middha); sloth and torpor are recorded as their alternates. It names a sinking and blunting of practice-energy rather than ordinary laziness. Dull distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them. Compounds built on this pair inherit the same name unless a narrower compound record documents an override.",
+  "definition": "Depressive thinking: the dull, sinking, heavy kind of thinking. The third of the five hindrances; all five are kinds of thinking.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): inside the hindrance lists thīna-middha is 'depressive thinking', replacing 'sloth and torpor' and 'dullness and drowsiness'. The paragraph below records the earlier reasoning. The project uses sloth and torpor as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (about 110 uses of sloth and torpor, against no uses of dull distraction); the pair name is kept even though the members are governed separately as sluggishness (thīna) and drowsiness (middha); sloth and torpor are recorded as their alternates. It names a sinking and blunting of practice-energy rather than ordinary laziness. Dull distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them. Compounds built on this pair inherit the same name unless a narrower compound record documents an override.",
   "context_rules": [
     {
       "context": "In the five-hindrances framework",
-      "rendering": "sloth and torpor",
+      "rendering": "depressive thinking",
       "notes": "Use this as the default, following Dhammarato's teaching usage."
     },
     {
@@ -27,7 +29,7 @@
     },
     {
       "context": "When the passage emphasizes the heaviness and dulling that undercut collected practice",
-      "rendering": "sloth and torpor",
+      "rendering": "depressive thinking",
       "notes": "Use this as the default, following Dhammarato's teaching usage."
     }
   ],
@@ -42,7 +44,7 @@
   "example_phrases": [
     {
       "pali": "thīnamiddhanīvaraṇa",
-      "translation": "the sloth and torpor",
+      "translation": "the depressive thinking",
       "notes": "Shows the standard fivefold-list member.",
       "source": "DN 2"
     },
@@ -78,7 +80,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'sloth and torpor' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'depressive thinking' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents drift back toward 'laziness' or other unrecorded alternates."

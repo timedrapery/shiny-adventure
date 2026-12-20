@@ -708,17 +708,17 @@ Returning from the alms-round after the meal, they sit down cross-legged, hold
 their body erect, and establish remembering in front.
 
 Abandoning coveting for the world, they live with a heart rid of
-coveting, cleansing the heart of coveting. Abandoning ill
-will and malevolence, they live with a heart free of ill
-will, full of compassion toward all living beings, cleansing the heart
-of ill will. Abandoning dullness and drowsiness, they live
-rid of dullness and drowsiness, perceiving light, remembering and clearly
-knowing, cleansing the heart of dullness and drowsiness. Abandoning
-restlessness and remorse, they live unrestless, with the heart inwardly
-at peace, cleansing the heart of restlessness and remorse. Abandoning
-doubt, they have crossed beyond uncertainty. They are no
+coveting, cleansing the heart of coveting. Abandoning angry
+thinking and malevolence, they live with a heart free of angry
+thinking, full of compassion toward all living beings, cleansing the heart
+of angry thinking. Abandoning depressive thinking, they live
+rid of depressive thinking, perceiving light, remembering and clearly
+knowing, cleansing the heart of depressive thinking. Abandoning
+anxious thinking, they live unrestless, with the heart inwardly
+at peace, cleansing the heart of anxious thinking. Abandoning
+doubtful thinking, they have crossed beyond uncertainty. They are no
 longer undecided about wholesome qualities, and they cleanse the heart
-of doubt.
+of doubtful thinking.
 
 They have abandoned these five hindrances, the corruptions of the heart
 that weaken discernment. Then, quite secluded from sensuality, secluded from
@@ -759,8 +759,8 @@ When they hear a sound with their ears... when they smell a smell with their
 nose... when they taste a taste with their tongue... when they feel a touch
 with their body... when they cognize an idea with their thinking mind, they are
 not drawn toward what is pleasing and not repelled by what is displeasing. They
-live with remembering of the body established, with a boundless heart.
-They truly understand that release of heart and release through discernment where
+live with remembering of the body established, with a boundless heart. They
+truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling

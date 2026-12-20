@@ -6,6 +6,7 @@
   "literal_meaning": "doubt, perplexity",
   "preferred_translation": "doubt",
   "alternative_translations": [
+    "doubtful thinking",
     "uncertain distraction"
   ],
   "discouraged_translations": [
@@ -13,12 +14,17 @@
   ],
   "untranslated_preferred": false,
   "definition": "A hindrance of uncertainty, wavering, and indecisive doubt about the path or practice.",
-  "notes": "The project uses doubt as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (thousands of uses of doubt, against no uses of uncertain distraction). It names destabilizing uncertainty that interrupts commitment to practice and clear seeing. Uncertain distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): inside the hindrance lists vicikicchā is 'doubtful thinking'. Stand-alone 'doubt' outside the lists stays, as in 'crossed beyond doubt'. The paragraph below records the earlier reasoning. The project uses doubt as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (thousands of uses of doubt, against no uses of uncertain distraction). It names destabilizing uncertainty that interrupts commitment to practice and clear seeing. Uncertain distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them.",
   "context_rules": [
     {
-      "context": "In the five-hindrances framework",
+      "context": "Outside the five-hindrance lists, as in 'crossed beyond doubt' or 'without doubt'",
       "rendering": "doubt",
-      "notes": "Use this as the default, following Dhammarato's teaching usage."
+      "notes": "Stand-alone uses keep the plain word; the December 2026 decision names the hindrance-list member as a kind of thinking."
+    },
+    {
+      "context": "In the five-hindrances framework",
+      "rendering": "doubtful thinking",
+      "notes": "Inside the five-hindrance lists, per the December 2026 house term decisions: all five hindrances are kinds of thinking."
     },
     {
       "context": "In continuity with earlier OSF material that uses the distraction-family names",
@@ -27,8 +33,8 @@
     },
     {
       "context": "When the passage emphasizes uncertainty as one of the five hindrances to be crossed beyond",
-      "rendering": "doubt",
-      "notes": "Use this as the default, following Dhammarato's teaching usage."
+      "rendering": "doubtful thinking",
+      "notes": "Inside the five-hindrance lists, per the December 2026 house term decisions: all five hindrances are kinds of thinking."
     }
   ],
   "related_terms": [
@@ -47,13 +53,13 @@
   "example_phrases": [
     {
       "pali": "vicikicchānīvaraṇa",
-      "translation": "the doubt",
+      "translation": "the doubtful thinking",
       "notes": "Shows the standard fivefold-list member.",
       "source": "DN 2"
     },
     {
       "pali": "vicikicchaṁ pahāya tiṇṇavicikiccho viharati",
-      "translation": "having given up doubt, they dwell having crossed beyond doubt",
+      "translation": "having given up doubtful thinking, they dwell having crossed beyond doubt",
       "notes": "Shows a contrastive expression for the resolution of the condition. MN 39 contains no `kaṅkhā` in any form. Repaired 2026-08-21 in the inflected/inconclusive sweep.",
       "source": "MN 39"
     }
@@ -84,7 +90,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'doubt' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'doubt' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it; inside the five-hindrance lists use 'doubtful thinking'.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'skepticism' or other unrecorded alternates."
