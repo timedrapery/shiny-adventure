@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 128 translations in this collection, for someone new to this material.
+A suggested order for reading the 129 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -128,6 +128,7 @@ The harder doctrinal core. Everything here assumes the practical vocabulary from
 - [**What Is Fit to Call Self?**](suttas/sn22-59-anattalakkhana-sutta.md) (SN 22.59, Anattalakkhaṇa Sutta) — about 6 min · 1,005 words. The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.
 - [**Like a Lump of Foam**](suttas/sn22-95-phenapindupama-sutta.md) (SN 22.95, Pheṇapiṇḍūpama Sutta) — about 6 min · 976 words. Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. Look closely and none has a core.
 - [**The Snake and the Raft**](suttas/mn22-alagaddupama-sutta.md) (MN 22, Alagaddūpama Sutta) — about 24 min · 4,182 words. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
+- [**Seven Relay Chariots**](suttas/mn24-rathavinita-sutta.md) (MN 24, Rathavinīta Sutta) — about 15 min · 2,696 words. Seven stages of purification are like seven relay chariots. Each one carries you to the next, and none of them is the goal.
 - [**The Five Heaps**](suttas/sn22-48-khandha-sutta.md) (SN 22.48, Khandha Sutta) — about 2 min · 356 words. What the five heaps actually are, stated directly.
 - [**Putting Down the Burden**](suttas/sn22-22-bhara-sutta.md) (SN 22.22, Bhāra Sutta) — about 2 min · 303 words. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down. The second and third truths in one image.
 - [**What the Heaps Offer, and the Way Out**](suttas/sn22-26-assada-sutta.md) (SN 22.26, Assāda Sutta) — about 4 min · 551 words. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.

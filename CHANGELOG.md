@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 24, the Rathavinīta Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Seven Relay Chariots", with an introduction, in
+  set 4 after MN 22. The corpus is now 129 texts. Wave 19 item 7 is complete.
 - SN 22.101, the Vāsijaṭa Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "The Hen and the Adze Handle", with an
   introduction, in set 3 after AN 6.55. The corpus is now 128 texts. Wave 19
@@ -863,7 +866,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 128 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 129 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
