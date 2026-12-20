@@ -398,7 +398,7 @@ The seventh discourse is finished.
 
 - [← What Makes a Genuine Renunciant?](mn39-maha-assapura-sutta.md)
 - [All suttas](index.md)
-- [The Good Person and the Bad Person →](mn113-sappurisa-sutta.md)
+- [When the Light Fades →](mn128-upakkilesa-sutta.md)
 
 </nav>
 

@@ -585,6 +585,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/mn107-ganakamoggallana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn128",
+        label="MN 128",
+        main_relpath="docs/translations/mn128-upakkilesa-sutta.md",
+        notes_relpath="docs/translations/mn128-upakkilesa-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an10_60",
         label="AN 10.60",
         main_relpath="docs/translations/an10-60-giriminanda-sutta.md",
@@ -1347,27 +1353,34 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "why some who follow it reach the goal and some do not.",
         reader_title="One Step at a Time",
     ),
+    "mn128": ReaderMeta(
+        "Upakkilesa Sutta", 3, 23,
+        "After the quarrel at Kosambī, the Buddha visits three monks "
+        "who live in harmony and tells them the eleven corruptions that "
+        "made his light and collectedness fade.",
+        reader_title="When the Light Fades",
+    ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 23,
+        "Sappurisa Sutta", 3, 24,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "mn86": ReaderMeta(
-        "Aṅgulimāla Sutta", 3, 24,
+        "Aṅgulimāla Sutta", 3, 25,
         "A murderous bandit meets the Buddha, stops, and becomes a monk and "
         "then an arahant. A story about how far a person can change, and "
         "what they still carry.",
         reader_title="The Bandit Who Stopped",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 25,
+        "Āhāra Sutta", 3, 26,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 26,
+        "Himavanta Sutta", 3, 27,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1693,7 +1706,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -1711,7 +1724,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
-        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21",
+        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21", "mn128",
     ),
 }
 
@@ -1719,7 +1732,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
