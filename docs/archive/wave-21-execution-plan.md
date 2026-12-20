@@ -8,7 +8,7 @@ It follows the [Wave 20 execution plan](wave-20-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 20's ranking.
 
-Status: proposed on 2026-12-20. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-20. The queue is under way.
 
 ## Baseline
 
@@ -102,6 +102,7 @@ longer than 519 Pali words.
    surface's Pali and its English as published, and add the surface to
    `sutta_references`. No page changes. The strict source verifier must
    pass for every new example.
+   **Done 2026-12-20.** The orphan count is 30, with two orphan majors.
 2. **AN 1.49-52, Pabhassara Suttas.** 55 Pali words in four short suttas.
    The mind is luminous, but defiled by passing defilements; the unlearned
    person does not see this, so does not develop the mind, and the learned

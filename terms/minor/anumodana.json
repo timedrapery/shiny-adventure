@@ -14,8 +14,17 @@
   ],
   "untranslated_preferred": false,
   "definition": "Rejoicing in wholesome action, often expressed liturgically as blessings or appreciative acknowledgment after giving.",
+  "example_phrases": [
+    {
+      "pali": "bhagavā imāhi gāthāhi anumodi",
+      "translation": "The Buddha expressed his appreciation to them with these verses",
+      "notes": "After Sunidha and Vassakāra have fed the Saṅgha, the Buddha answers the meal with verses of appreciation. Cited in the Wave 21 citation repair.",
+      "source": "DN 16"
+    }
+  ],
   "sutta_references": [
-    "AN 5.36"
+    "AN 5.36",
+    "DN 16"
   ],
   "tags": [
     "core-practice",

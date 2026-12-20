@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Three orphan term records now cite the published text that already shows
+  them in running text: `diṭṭhi-anusaya` and `bhavarāga-anusaya` (MN 18) and
+  `anumodanā` (DN 16). The orphan count goes from 33 to 30. Wave 21 item 1 is
+  complete.
 - MN 77, the Mahāsakuludāyi Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Why His Disciples Honor Him", with an
   introduction, in set 3 after MN 36. The corpus is now 138 texts. Wave 20

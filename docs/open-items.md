@@ -94,9 +94,9 @@ checks establish structure and consistency, not accuracy or comprehension.
 1. Wave 20 is complete: the owner approved the
    [Wave 20 execution plan](archive/wave-20-execution-plan.md) on 2026-12-20.
    Its citation repair is done, and all eight of its texts are published. The
-   fresh audit is done, and the
-   [Wave 21 execution plan](archive/wave-21-execution-plan.md) waits for the
-   owner's approval.
+   [Wave 21 execution plan](archive/wave-21-execution-plan.md) is approved
+   (2026-12-20). Its citation repair is done.
+   None of its eight texts are published; AN 1.49-52 is next.
 
 ### Tooling
 

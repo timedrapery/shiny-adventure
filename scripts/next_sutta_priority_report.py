@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 20, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 21, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -441,13 +441,45 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; methods of practice, with the ten kasiṇas; anchors nine orphans",
         published=True,
     ),
+    QueueItem(
+        "wave 21", "AN 1.49-52", "Pabhassara", 55, "—",
+        "the luminous mind; anchors `pabhassara-citta`",
+    ),
+    QueueItem(
+        "wave 21", "SN 3.17", "Appamāda", 133, "—",
+        "heedfulness holds all good qualities; reading set 1",
+    ),
+    QueueItem(
+        "wave 21", "AN 10.2", "Cetanākaraṇīya", 195, "—",
+        "each good quality leads to the next; anchors `dhammatā`",
+    ),
+    QueueItem(
+        "wave 21", "AN 4.62", "Ānaṇya", 204, "—",
+        "four kinds of happiness for a householder; reading set 1",
+    ),
+    QueueItem(
+        "wave 21", "SN 3.4", "Piya", 281, "—",
+        "who holds themselves dear; reading set 1",
+    ),
+    QueueItem(
+        "wave 21", "AN 5.200", "Nissāraṇīya", 317, "—",
+        "five elements of escape; anchors `nissaraṇa-dhātu`",
+    ),
+    QueueItem(
+        "wave 21", "SN 14.12", "Sanidāna", 365, "—",
+        "thoughts arise from a source; anchors `kāma-dhātu`",
+    ),
+    QueueItem(
+        "wave 21", "SN 35.238", "Āsīvisopama", 519, "—",
+        "the vipers and the raft; anchors the four floods",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Wave 20 opens with a citation repair: five orphans already shown on "
-    "published pages now cite them, including the orphan majors `asaññā` "
-    "(DN 15) and `appaṇihita` (MN 44). MN 77 anchors the nine kasiṇa "
-    "orphans. Its other texts pair with published ones.",
+    "Wave 21 opens with a citation repair: three orphans already shown on "
+    "published pages (MN 18 and DN 16) now cite them. Five short texts "
+    "anchor orphans in running text, and four join reading set 1. The two "
+    "orphan majors appear only in bare lists.",
     "Every claimed word was counted in the VRI root text on 2026-12-20 "
     "before the item was given a position.",
 )
@@ -505,7 +537,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 20 execution plan](../archive/wave-20-execution-plan.md) for the",
+        "Use the [Wave 21 execution plan](../archive/wave-21-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

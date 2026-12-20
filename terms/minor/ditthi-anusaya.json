@@ -18,10 +18,17 @@
       "translation": "the underlying tendency toward views",
       "notes": "Bridge between the residue family and the stabilized view-clinging family.",
       "source": "AN 7.11"
+    },
+    {
+      "pali": "esevanto diṭṭhānusayānaṃ",
+      "translation": "the end of the underlying tendency to views",
+      "notes": "The fourth of the seven underlying tendencies that end when nothing is delighted in, affirmed, or grasped. Cited in the Wave 21 citation repair.",
+      "source": "MN 18"
     }
   ],
   "sutta_references": [
-    "AN 7.11"
+    "AN 7.11",
+    "MN 18"
   ],
   "tags": [
     "core-doctrine",
