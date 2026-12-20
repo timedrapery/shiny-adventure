@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 108 translations in this collection, for someone new to this material.
+A suggested order for reading the 109 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -118,6 +118,7 @@ The harder doctrinal core. Everything here assumes the practical vocabulary from
 - [**What the Heaps Offer, and the Way Out**](suttas/sn22-26-assada-sutta.md) (SN 22.26, Assāda Sutta) — about 4 min · 551 words. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
 - [**Can You Pin Down the Tathāgata?**](suttas/sn22-86-anuradha-sutta.md) (SN 22.86, Anurādha Sutta) — about 7 min · 1,209 words. Anurādha tries to place the Tathāgata outside four claims about what happens after death. The Buddha asks whether you can pin down the Tathāgata through the five heaps even here and now.
 - [**The Lingering Sense of 'I Am'**](suttas/sn22-89-khemaka-sutta.md) (SN 22.89, Khemaka Sutta) — about 12 min · 2,042 words. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."
+- [**No 'I', No 'Mine'**](suttas/an3-33-sariputta-sutta.md) (AN 3.33, Sāriputta Sutta) — about 2 min · 327 words. The Buddha teaches Sāriputta a short training: no I-making, mine-making, or conceit, about this body or anything outside it.
 - [**Don't Chase the Past or Long for the Future**](suttas/mn131-bhaddekaratta-sutta.md) (MN 131, Bhaddekaratta Sutta) — about 6 min · 1,045 words. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. The explanation asks whether you are turning any part of present experience into self.
 - [**Not-Self at the Six Sense Doors**](suttas/mn148-chachakka-sutta.md) (MN 148, Chachakka Sutta) — about 18 min · 3,063 words. A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.
 - [**In the Seen, Only the Seen**](suttas/ud1-10-bahiya-sutta.md) (Ud 1.10, Bāhiya Sutta) — about 6 min · 953 words. The shortest teaching that ever freed anyone: in the seen, only the seen. A man travels far, asks three times, and understands at once.

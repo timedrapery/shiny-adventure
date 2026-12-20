@@ -432,6 +432,11 @@ Current AN 7.16 surfaces:
 - [an7-16-aniccanupassi-sutta.md](an7-16-aniccanupassi-sutta.md): main shareable translation text
 - [an7-16-aniccanupassi-sutta-notes.md](an7-16-aniccanupassi-sutta-notes.md): companion translator notes and rationale
 
+Current AN 3.33 surfaces:
+
+- [an3-33-sariputta-sutta.md](an3-33-sariputta-sutta.md): main shareable translation text
+- [an3-33-sariputta-sutta-notes.md](an3-33-sariputta-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text

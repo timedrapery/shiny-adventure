@@ -68,6 +68,7 @@ Majjhima texts.
    underlying tendency to conceit about this conscious body or anything
    outside it (`ahaṅkār-`, `mamaṅkār-`, and `mānānusay-` each verified six
    times). It closes with a verse from the Pārāyana, Udaya's question.
+   **Published 2026-12-20** as "No 'I', No 'Mine'".
 4. **AN 4.67, Ahirāja Sutta.** 213 Pali words. After a bhikkhu dies of a
    snakebite, the Buddha teaches friendliness toward the four royal families
    of snakes, and a protection verse (`mett-` verified 13 times, `paritt-`
