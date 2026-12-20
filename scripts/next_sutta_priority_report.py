@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 16, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 17, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -281,13 +281,47 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; why people's lives differ; the kamma text newcomers ask for",
         published=True,
     ),
+    QueueItem(
+        "wave 17", "AN 5.161", "Paṭhamaāghātapaṭivinaya", 110, "—",
+        "published 2026-12-20; five ways of removing animosity",
+        published=True,
+    ),
+    QueueItem(
+        "wave 17", "AN 7.16", "Aniccānupassī", 133, "—",
+        "seven people worthy of gifts; anchors `aniccānupassanā`",
+    ),
+    QueueItem(
+        "wave 17", "AN 3.33", "Sāriputta", 164, "—",
+        "no I-making, mine-making, or conceit; the Udaya verse",
+    ),
+    QueueItem(
+        "wave 17", "AN 4.67", "Ahirāja", 213, "—",
+        "friendliness toward snakes and a protection verse; anchors `paritta`",
+    ),
+    QueueItem(
+        "wave 17", "SN 48.43", "Sāketa", 308, "—",
+        "the faculties are the strengths; anchors `indriyabala`",
+    ),
+    QueueItem(
+        "wave 17", "Snp 2.1", "Ratana", 346, "—",
+        "the Jewel verses; Dhamma, Saṅgha, and `nibbāna` in verse",
+    ),
+    QueueItem(
+        "wave 17", "MN 107", "Gaṇakamoggallāna", 1117, "—",
+        "the gradual training, step by step",
+    ),
+    QueueItem(
+        "wave 17", "MN 128", "Upakkilesa", 2244, "—",
+        "the quarrel at Kosambī and the defilements of collectedness",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
     "The orphan ranking is spent: no orphan major is in reach. Three sit in "
     "bare enumerations (SN 45.174, SN 43.4, AN 8.59), and `asaññā` is in DN 1 "
-    "at 7,727 words. Wave 16 is chosen for reader value.",
-    "Every claimed word was counted in the VRI root text on 2026-12-18 "
+    "at 7,727 words. Wave 17 is chosen for reader value; three of its "
+    "items anchor orphan records (`paritta`, `aniccānupassanā`, `indriyabala`).",
+    "Every claimed word was counted in the VRI root text on 2026-12-20 "
     "before the item was given a position.",
 )
 
@@ -344,7 +378,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 16 execution plan](../archive/wave-16-execution-plan.md) for the",
+        "Use the [Wave 17 execution plan](../archive/wave-17-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

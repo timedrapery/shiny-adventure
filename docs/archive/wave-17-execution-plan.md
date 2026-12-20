@@ -8,7 +8,7 @@ It follows the [Wave 16 execution plan](wave-16-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 16's ranking.
 
-Status: proposed on 2026-12-20. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-20. The queue is under way.
 
 ## Baseline
 
@@ -57,6 +57,7 @@ Majjhima texts.
    remove resentment when it arises: friendliness, compassion, equanimity,
    not attending to the person, and ownership of action (`āghāt-` verified 14
    times). It pairs with MN 21 and AN 5.57.
+   **Published 2026-12-20** as "Five Ways to Let Go of Animosity".
 2. **AN 7.16, Aniccānupassī Sutta.** 133 Pali words. Seven people worthy of
    gifts, each contemplating impermanence (`aniccānupass-` verified three
    times, `parinibb-` four). Anchors the orphan `aniccānupassanā` record.
