@@ -159,7 +159,7 @@ The second chapter, on heedfulness, is finished.
 
 - [← The Mind Goes First](dhp1-20-yamakavagga.md)
 - [All suttas](index.md)
-- [The Path →](dhp273-289-maggavagga.md)
+- [Guarding the Heart →](dhp33-43-cittavagga.md)
 
 </nav>
 

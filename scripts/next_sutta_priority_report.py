@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 17, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 18, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -321,13 +321,46 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; the quarrel at Kosambī and the defilements of collectedness",
         published=True,
     ),
+    QueueItem(
+        "wave 18", "Dhp 33-43", "Cittavagga", 111, "—",
+        "published 2026-12-20; the heart chapter: hard to guard, made straight by the wise",
+        published=True,
+    ),
+    QueueItem(
+        "wave 18", "AN 8.53", "Saṅkhitta (Gotamī)", 149, "—",
+        "eight tests for what is and is not the Dhamma",
+    ),
+    QueueItem(
+        "wave 18", "Iti 22", "Mettā", 161, "—",
+        "do not be afraid of merit; seven years of friendliness",
+    ),
+    QueueItem(
+        "wave 18", "Ud 4.1", "Meghiya", 763, "—",
+        "five things that ripen release of heart, starting with a good friend",
+    ),
+    QueueItem(
+        "wave 18", "AN 6.55", "Soṇa", 817, "—",
+        "the lute simile: energy neither too tight nor too loose",
+    ),
+    QueueItem(
+        "wave 18", "AN 3.100", "Loṇakapalla", 822, "—",
+        "the salt crystal: the same action weighs differently",
+    ),
+    QueueItem(
+        "wave 18", "MN 58", "Abhayarājakumāra", 960, "—",
+        "what speech to use, and when",
+    ),
+    QueueItem(
+        "wave 18", "MN 72", "Aggivaccha", 1516, "—",
+        "the fire that has gone out; questions set aside",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
     "The orphan ranking is spent: no orphan major is in reach. Three sit in "
     "bare enumerations (SN 45.174, SN 43.4, AN 8.59), and `asaññā` is in DN 1 "
-    "at 7,727 words. Wave 17 is chosen for reader value; three of its "
-    "items anchor orphan records (`paritta`, `aniccānupassanā`, `indriyabala`).",
+    "at 7,727 words. Waves 17 and 18 are chosen for reader value; each "
+    "Wave 18 item pairs with a published text.",
     "Every claimed word was counted in the VRI root text on 2026-12-20 "
     "before the item was given a position.",
 )
@@ -385,7 +418,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 17 execution plan](../archive/wave-17-execution-plan.md) for the",
+        "Use the [Wave 18 execution plan](../archive/wave-18-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

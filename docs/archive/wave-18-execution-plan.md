@@ -8,7 +8,7 @@ It follows the [Wave 17 execution plan](wave-17-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 17's ranking.
 
-Status: proposed on 2026-12-20. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-20. The queue is under way.
 
 ## Baseline
 
@@ -61,6 +61,7 @@ Majjhima texts.
    straight by the wise like an arrow (`citt-` verified 12 times). It is the
    first place `citta` as `heart` carries a whole chapter, and it joins the
    five Dhammapada chapters already published.
+   **Published 2026-12-20** as "Guarding the Heart".
 2. **AN 8.53, Saṅkhitta Sutta (Gotamī).** 149 Pali words. Mahāpajāpatī
    Gotamī asks for a short teaching; the Buddha gives eight tests for what is
    and is not the Dhamma (`virāg-` verified twice, `saṃyog-` four times,
