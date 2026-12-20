@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4372 |
-| Governed surfaces | 1146 |
-| Ungoverned surfaces | 3226 |
-| Coverage by surface | 26.2% |
-| Coverage by occurrence | 51.1% |
+| Distinct surfaces | 4389 |
+| Governed surfaces | 1147 |
+| Ungoverned surfaces | 3242 |
+| Coverage by surface | 26.1% |
+| Coverage by occurrence | 51.0% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 126 |
+| `compound` | 127 |
 | `exact` | 472 |
 | `inflected` | 548 |
-| `none` | 3226 |
+| `none` | 3242 |
 
-### Ungoverned surfaces by frequency (3226 total)
+### Ungoverned surfaces by frequency (3242 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -60,10 +60,10 @@ single row as a lead rather than a fact.
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
 | `kinci` | 12 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/, ud4-1-meghiya-sutta-notes.md |
+| `titthati` | 12 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-95-malukyaputta-sutta-notes.md |
 | `carana` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `catuttham` | 11 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
 | `samacara` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
-| `titthati` | 11 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn35-95-malukyaputta-sutta-notes.md, terms/ |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
 | `adinavanca` | 9 | an4-10-yoga-sutta-notes.md, mn148-chachakka-sutta-notes.md, terms/ |

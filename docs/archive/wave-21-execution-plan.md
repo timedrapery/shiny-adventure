@@ -115,6 +115,7 @@ longer than 519 Pali words.
    all the others as the elephant's footprint holds all other footprints
    (`appamād-` verified three times, `hatthipad-` two). It pairs with SN 3.25
    and MN 27, and joins reading set 1.
+   **Published 2026-12-20** as "The One Quality That Holds the Rest".
 4. **AN 10.2, Cetanākaraṇīya Sutta.** 195 Pali words. Someone with good
    habits does not need to wish for freedom from regret: it is natural.
    Each good quality leads to the next, up to knowing and seeing release

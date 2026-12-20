@@ -112,6 +112,11 @@ Current AN 3.39 surfaces:
 - [an3-39-sukhumala-sutta.md](an3-39-sukhumala-sutta.md): main shareable translation text
 - [an3-39-sukhumala-sutta-notes.md](an3-39-sukhumala-sutta-notes.md): companion translator notes and rationale
 
+Current SN 3.17 surfaces:
+
+- [sn3-17-appamada-sutta.md](sn3-17-appamada-sutta.md): main shareable translation text
+- [sn3-17-appamada-sutta-notes.md](sn3-17-appamada-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
