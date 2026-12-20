@@ -47,7 +47,7 @@ arahantship, I am one."
 Then a deva who had been a blood relative of Bāhiya's in the past, kind and
 wishing him well, knew the thought in his mind. The deva went to Bāhiya and
 said: "Bāhiya, you are not an arahant, and you have not entered the path to
-arahantship. You do not even have the path of practice by which you could
+arahantship. You do not even have the method of practice by which you could
 become an arahant or enter the path to arahantship."
 
 "Then who in the world with its devas are arahants, or have entered the path
@@ -182,10 +182,10 @@ The tenth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>path of practice</dfn></dt>
-<dd>A way of practising -- something done here and now, again and again, not a journey to somewhere else.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>world</dfn></dt>
@@ -198,7 +198,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Udānapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/ud1-10-bahiya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `99c79067`
+- **Text last revised:** 2026-12-20 · body version `a72d86a9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Ud%201.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -227,7 +227,7 @@ The tenth discourse is finished.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[path of practice]: A way of practising -- something done here and now, again and again, not a journey to somewhere else.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

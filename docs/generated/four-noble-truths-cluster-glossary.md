@@ -8,7 +8,7 @@
 | Headword | nirodha | quenching | ending, cessation, discontinuity, stop, cease | annihilation, wearing away, mere cessation |
 | Headword | magga | path | way | road |
 | Support | sati | remembering | sati, attention, awareness | mindfulness, bare attention, present-centered awareness |
-| Support | paṭipadā | path of practice | course of practice, practice | behavior |
+| Support | paṭipadā | method of practice | path of practice, way of practice, course of practice, practice | behavior |
 | Truth record | dukkha-ariyasacca | noble truth of dissatisfaction | first noble truth | truth of suffering |
 | Truth record | samudaya-ariyasacca | noble truth of origin | noble truth of arising, second noble truth | truth of creation |
 | Truth record | nirodha-ariyasacca | noble truth of quenching | third noble truth | truth of annihilation |

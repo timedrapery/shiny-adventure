@@ -202,7 +202,7 @@ with its underlying tendency.
 
 "Ānanda, suppose someone were to say:
 
-'Without coming to the path and the way of practice for abandoning the five
+'Without coming to the path and the method of practice for abandoning the five
 lower fetters, I will know, see, and abandon the five lower fetters.'
 
 That is not possible.
@@ -214,13 +214,13 @@ through its bark and sapwood.'
 
 That is not possible.
 
-In the same way, without coming to the path and the way of practice for
+In the same way, without coming to the path and the method of practice for
 abandoning the five lower fetters, it is not possible to know, see, and
 abandon the five lower fetters.
 
 "But suppose someone were to say:
 
-'By coming to the path and the way of practice for abandoning the five lower
+'By coming to the path and the method of practice for abandoning the five lower
 fetters, I will know, see, and abandon the five lower fetters.'
 
 That is possible.
@@ -232,7 +232,7 @@ through its bark and sapwood.'
 
 That is possible.
 
-In the same way, by coming to the path and the way of practice for abandoning
+In the same way, by coming to the path and the method of practice for abandoning
 the five lower fetters, it is possible to know, see, and abandon the five
 lower fetters.
 
@@ -272,7 +272,7 @@ person.
 
 ### The First Mental Theme
 
-"Ānanda, what is the path, what is the way of practice for abandoning the five
+"Ānanda, what is the path, what is the method of practice for abandoning the five
 lower fetters?
 
 Ānanda, with seclusion from supports, with the abandoning of unwholesome
@@ -302,7 +302,7 @@ passion for the Dhamma and that relishing in the Dhamma, with the complete
 wearing away of the five lower fetters, they are spontaneously reborn, finally
 quenched there, and not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 ### The Higher Mental Themes
@@ -332,7 +332,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 ### The Formless Spheres
@@ -356,7 +356,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 "Again, Ānanda, by completely going beyond the sphere of boundless space, a
@@ -374,7 +374,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 "Again, Ānanda, by completely going beyond the sphere of boundless knowing, a
@@ -392,12 +392,12 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters."
 
 ### Release of Heart and Release Through Discernment
 
-"Bhante, if this is the path and the way of practice for abandoning the five
+"Bhante, if this is the path and the method of practice for abandoning the five
 lower fetters, why do some bhikkhus have release of heart while others have
 release through discernment?"
 
@@ -410,7 +410,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (46)</summary>
+<summary>Words used in this translation (47)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -460,6 +460,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -512,7 +514,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `34595b7f`
+- **Text last revised:** 2026-12-20 · body version `1859a3eb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -552,6 +554,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.

@@ -191,13 +191,13 @@ toward the knowledge of the wearing away of the outflows.
 I directly understood as it really is: 'This is dissatisfaction.' I directly
 understood as it really is: 'This is the arising of dissatisfaction.' I
 directly understood as it really is: 'This is the quenching of
-dissatisfaction.' I directly understood as it really is: 'This is the way of
+dissatisfaction.' I directly understood as it really is: 'This is the method of
 practice leading to the quenching of dissatisfaction.'
 
 I directly understood as it really is: 'These are the outflows.' I directly
 understood as it really is: 'This is the arising of the outflows.' I directly
 understood as it really is: 'This is the quenching of the outflows.' I
-directly understood as it really is: 'This is the way of practice leading to
+directly understood as it really is: 'This is the method of practice leading to
 the quenching of the outflows.'
 
 Knowing and seeing in this way, the heart was released from the outflow of

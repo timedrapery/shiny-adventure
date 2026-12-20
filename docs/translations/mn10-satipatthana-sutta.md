@@ -399,7 +399,7 @@ A bhikkhu discerns as they have come to be:
 - 'This is dissatisfaction.'
 - 'This is the arising of dissatisfaction.'
 - 'This is the quenching of dissatisfaction.'
-- 'This is the way leading to the quenching of dissatisfaction.'
+- 'This is the method of practice leading to the quenching of dissatisfaction.'
 
 Then they remain observing dhammas as internal, observing dhammas as external,
 and observing dhammas as both internal and external. They remain observing

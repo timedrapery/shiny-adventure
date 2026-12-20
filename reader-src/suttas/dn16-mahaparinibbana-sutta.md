@@ -811,14 +811,14 @@ dissatisfaction, you and I have wandered and roamed for such a long time.
 Because we did not understand and penetrate the noble truth of the quenching
 of dissatisfaction, you and I have wandered and roamed for such a long time.
 
-Because we did not understand and penetrate the noble truth of the path of
+Because we did not understand and penetrate the noble truth of the method of
 practice that leads to the quenching of dissatisfaction, you and I have
 wandered and roamed for such a long time.
 
 But now, bhikkhus, the noble truth of dissatisfaction has been understood and
 penetrated. The noble truth of the origin of dissatisfaction has been
 understood and penetrated. The noble truth of the quenching of dissatisfaction
-has been understood and penetrated. The noble truth of the path of practice
+has been understood and penetrated. The noble truth of the method of practice
 that leads to the quenching of dissatisfaction has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
 becoming is worn away. Now there is no more renewed becoming."
@@ -3946,6 +3946,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>moral caution</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ottappa&quot; -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.</dd>
 <dt><dfn>nibbāna</dfn></dt>
@@ -3964,8 +3966,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>path of practice</dfn></dt>
-<dd>A way of practising -- something done here and now, again and again, not a journey to somewhere else.</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
 <dt><dfn>quenching</dfn></dt>
@@ -4014,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `83efb3ad`
+- **Text last revised:** 2026-12-20 · body version `0a298795`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4077,6 +4077,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[moral caution]: This project's rendering of "ottappa" -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
@@ -4086,7 +4087,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[nāgas]: Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[path of practice]: A way of practising -- something done here and now, again and again, not a journey to somewhere else.
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.

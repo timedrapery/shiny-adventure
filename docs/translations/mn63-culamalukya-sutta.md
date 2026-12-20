@@ -13,7 +13,7 @@
 - House choices that most affect this sutta: `brahmacariya` is rendered
   `holy life`; `loka` is rendered `world`; `tathāgata` remains
   untranslated as `Tathāgata`; `nibbidā` is rendered `disenchantment`;
-  `virāga` is rendered `fading`; `nirodha` is rendered `cessation`; `upasama`
+  `virāga` is rendered `fading`; `nirodha` is rendered `quenching`; `upasama`
   is rendered `calming`; `abhiññā` is rendered `higher knowing`; `sambodha` is
   rendered `awakening`; `nibbāna` remains untranslated; `dukkha` is rendered
   `dissatisfaction`.
@@ -186,17 +186,17 @@ after death' — this I have left undeclared.
 
 Why have I left this undeclared? Because it is not beneficial, it is not
 relevant to the fundamentals of the holy life, and it does not lead to
-disenchantment, fading, cessation, calming, higher knowing, awakening, or
+disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna. That is why I have left it undeclared.
 
 And what have I declared? 'This is dissatisfaction' — this I have declared.
 'This is the origin of dissatisfaction' — this I have declared. 'This is the
-cessation of dissatisfaction' — this I have declared. 'This is the way
-leading to the cessation of dissatisfaction' — this I have declared.
+quenching of dissatisfaction' — this I have declared. 'This is the method
+of practice leading to the quenching of dissatisfaction' — this I have declared.
 
 Why have I declared this? Because it is beneficial, it is relevant to the
 fundamentals of the holy life, and it leads to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna. That is why I have
+quenching, calming, higher knowing, awakening, and nibbāna. That is why I have
 declared it.
 
 So, Mālukyaputta, understand as undeclared what I have left undeclared, and

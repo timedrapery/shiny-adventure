@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `ariyasacca` is rendered
   `noble truth`; `dukkha` is rendered `dissatisfaction`; `samudaya` is
   rendered `origin`; `nirodha` is rendered `quenching`; `magga` is rendered
-  `path`; `patipada` is rendered `path of practice`; `taṇhā` is rendered
+  `path`; `patipada` is rendered `method of practice`; `taṇhā` is rendered
   `ignorant wanting`; `pañcupādānakkhandhā` is rendered `five grasped-at heaps`;
   `sammā-sati` is rendered `right remembering`; and `sammā-samādhi` is
   rendered `right collectedness`.
@@ -47,10 +47,10 @@ unbeneficial.
 Devotion to self-mortification: painful, ignoble, and unbeneficial.
 
 Without going near either extreme, the Tathāgata has awakened to the middle
-path of practice, which gives vision, gives knowledge, and leads to peace,
+method of practice, which gives vision, gives knowledge, and leads to peace,
 higher knowing, awakening, and nibbāna.
 
-And what is that middle path of practice awakened to by the Tathāgata, which
+And what is that middle method of practice awakened to by the Tathāgata, which
 gives vision, gives knowledge, and leads to peace, higher knowing, awakening,
 and nibbāna?
 
@@ -65,7 +65,7 @@ It is just this noble eightfold path:
 - right remembering
 - right collectedness
 
-This is the middle path of practice awakened to by the Tathāgata, which gives
+This is the middle method of practice awakened to by the Tathāgata, which gives
 vision, gives knowledge, and leads to peace, higher knowing, awakening, and
 nibbāna.
 

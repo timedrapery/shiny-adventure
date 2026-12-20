@@ -401,12 +401,12 @@ toward the knowledge of the destruction of outflows.
 
 They truly understand: 'This is dissatisfaction.' They truly understand: 'This
 is the arising of dissatisfaction.' They truly understand: 'This is the
-cessation of dissatisfaction.' They truly understand: 'This is the path
-leading to the cessation of dissatisfaction.'
+quenching of dissatisfaction.' They truly understand: 'This is the method
+of practice leading to the quenching of dissatisfaction.'
 
 They truly understand: 'These are the outflows.' They truly understand: 'This
-is the arising of outflows.' They truly understand: 'This is the cessation of
-outflows.' They truly understand: 'This is the path leading to the cessation
+is the arising of outflows.' They truly understand: 'This is the quenching of
+outflows.' They truly understand: 'This is the method of practice leading to the quenching
 of outflows.'
 
 Knowing and seeing in this way, the heart is released from the outflow
@@ -427,7 +427,7 @@ oysters and shells, pebbles and gravel, and schools of fish moving about or
 keeping still.'
 
 In the same way, a bhikkhu truly understands: 'This is dissatisfaction … this
-is the path leading to the cessation of dissatisfaction.' They truly
+is the method of practice leading to the quenching of dissatisfaction.' They truly
 understand: 'These are the outflows … there is no more of this state of being.'
 
 ### Seven Titles Explained

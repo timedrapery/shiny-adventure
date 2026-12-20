@@ -788,14 +788,14 @@ dissatisfaction, you and I have wandered and roamed for such a long time.
 Because we did not understand and penetrate the noble truth of the quenching
 of dissatisfaction, you and I have wandered and roamed for such a long time.
 
-Because we did not understand and penetrate the noble truth of the path of
+Because we did not understand and penetrate the noble truth of the method of
 practice that leads to the quenching of dissatisfaction, you and I have
 wandered and roamed for such a long time.
 
 But now, bhikkhus, the noble truth of dissatisfaction has been understood and
 penetrated. The noble truth of the origin of dissatisfaction has been
 understood and penetrated. The noble truth of the quenching of dissatisfaction
-has been understood and penetrated. The noble truth of the path of practice
+has been understood and penetrated. The noble truth of the method of practice
 that leads to the quenching of dissatisfaction has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
 becoming is worn away. Now there is no more renewed becoming."

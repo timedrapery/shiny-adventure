@@ -213,7 +213,7 @@ These are called putting things together."
 "And what is ignorance, bhikkhus?
 
 Not knowing about dissatisfaction, the origin of dissatisfaction, the
-quenching of dissatisfaction, and the practice leading to the quenching of
+quenching of dissatisfaction, and the method of practice leading to the quenching of
 dissatisfaction.
 
 This is called ignorance."

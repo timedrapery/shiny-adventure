@@ -7,7 +7,7 @@
 
 *MN 148, the Chachakka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 3,060 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,068 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -320,9 +320,9 @@ So mind is not-self; dhammas are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
-### The Way Leading to the Arising of Identity
+### The Method of Practice Leading to the Arising of Identity
 
-"Bhikkhus, this is the way leading to the arising of identity:
+"Bhikkhus, this is the method of practice leading to the arising of identity:
 
 they regard the eye like this: 'This is mine, I am this, this is my self.'
 
@@ -359,9 +359,9 @@ self.'
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
 self.'"
 
-### The Way Leading to the Quenching of Identity
+### The Method of Practice Leading to the Quenching of Identity
 
-"Bhikkhus, this is the way leading to the quenching of identity:
+"Bhikkhus, this is the method of practice leading to the quenching of identity:
 
 they regard the eye like this: 'This is not mine, I am not this, this is not my
 self.'
@@ -548,7 +548,7 @@ And while this exposition was being spoken, the minds of sixty bhikkhus were
 released from the outflows through not grasping at anything.
 
 <details class="reader-terms">
-<summary>Words used in this translation (27)</summary>
+<summary>Words used in this translation (28)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -586,6 +586,8 @@ released from the outflows through not grasping at anything.
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
 <dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -612,7 +614,7 @@ released from the outflows through not grasping at anything.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2d1f0abc`
+- **Text last revised:** 2026-12-20 · body version `48874382`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -645,6 +647,7 @@ released from the outflows through not grasping at anything.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.

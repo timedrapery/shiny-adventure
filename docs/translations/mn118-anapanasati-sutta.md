@@ -40,8 +40,8 @@ pavāraṇā, the Buddha sat in the open, surrounded by the Saṅgha of bhikkhus
 After looking over the utterly silent Saṅgha of bhikkhus, he addressed the
 bhikkhus:
 
-"I am resolved in this way of practice, bhikkhus. My heart is resolved in this
-way of practice. So rouse up even more energy to attain what has not yet been
+"I am resolved in this method of practice, bhikkhus. My heart is resolved in this
+method of practice. So rouse up even more energy to attain what has not yet been
 attained, to reach what has not yet been reached, to directly realize what has
 not yet been directly realized. I will stay right here in Sāvatthī until the
 Komudī full moon of the fourth month."

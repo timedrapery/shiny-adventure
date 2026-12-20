@@ -58,7 +58,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "samma-samadhi": "right collectedness",
     "magga": "path",
     "ariya": "noble",
-    "patipada": "path of practice",
+    "patipada": "method of practice",
     "lokiya": "worldly",
     "lokuttara": "beyond-the-world",
     "samma-nana": "right knowledge",

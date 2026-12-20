@@ -128,7 +128,7 @@ ancient road, travelled by the fully awakened ones of the past.
 
 I followed it. Following it, I directly knew ageing and dying, I directly
 knew the origin of ageing and dying, I directly knew the quenching of ageing
-and dying, and I directly knew the practice that leads to the quenching of
+and dying, and I directly knew the method of practice that leads to the quenching of
 ageing and dying.
 
 I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
@@ -136,8 +136,8 @@ experience … name-and-form … knowing.
 
 I followed it. Following it, I directly knew putting things together, I
 directly knew the origin of putting things together, I directly knew the
-quenching of putting things together, and I directly knew the practice that
-leads to the quenching of putting things together.
+quenching of putting things together, and I directly knew the method of
+practice that leads to the quenching of putting things together.
 
 Having directly known it, I explained it to the bhikkhus, the bhikkhunīs,
 the men lay followers, and the women lay followers. And so, bhikkhus, this

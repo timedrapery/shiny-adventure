@@ -663,13 +663,13 @@ the knowledge of the wearing away of the outflows.
 "I directly knew as it has come to be: 'This is dissatisfaction.' I directly
 knew as it has come to be: 'This is the origin of dissatisfaction.' I
 directly knew as it has come to be: 'This is the quenching of
-dissatisfaction.' I directly knew as it has come to be: 'This is the way of
+dissatisfaction.' I directly knew as it has come to be: 'This is the method of
 practice leading to the quenching of dissatisfaction.'
 
 "I directly knew as it has come to be: 'These are the outflows.' I directly
 knew as it has come to be: 'This is the origin of the outflows.' I directly
 knew as it has come to be: 'This is the quenching of the outflows.' I
-directly knew as it has come to be: 'This is the way of practice leading to
+directly knew as it has come to be: 'This is the method of practice leading to
 the quenching of the outflows.'
 
 "As I knew and saw like this, my heart was released from the sensual

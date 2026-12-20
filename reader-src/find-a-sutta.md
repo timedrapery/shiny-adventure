@@ -63,7 +63,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="the man struck by a poisoned arrow mn 63 cūḷamālukya sutta why the teaching refuses to answer certain metaphysical questions. directly answers the objection a skeptical reader will already be forming after the first text. getting started">
 <h2><a href="../suttas/mn63-culamalukya-sutta/">The Man Struck by a Poisoned Arrow</a></h2>
 <p class="sutta-card__reference">MN 63 · <span lang="pi">Cūḷamālukya Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 11 min · 1,801 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 11 min · 1,803 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>Why the teaching refuses to answer certain metaphysical questions. Directly answers the objection a skeptical reader will already be forming after the first text.</p>
 </article>
@@ -91,7 +91,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="the handful of leaves sn 56.31 siṁsapā sutta a handful of leaves against a forest: the buddha teaches only what leads to the end of dissatisfaction, and that is the four truths. four truths and path">
 <h2><a href="../suttas/sn56-31-simsapa-sutta/">The Handful of Leaves</a></h2>
 <p class="sutta-card__reference">SN 56.31 · <span lang="pi">Siṁsapā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 298 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 302 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.</p>
 </article>
@@ -357,7 +357,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="the four foundations of remembering mn 10 satipaṭṭhāna sutta the four foundations of remembering, and the longest, densest text so far. not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing. meditation">
 <h2><a href="../suttas/mn10-satipatthana-sutta/">The Four Foundations of Remembering</a></h2>
 <p class="sutta-card__reference">MN 10 · <span lang="pi">Satipaṭṭhāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,829 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,831 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.</p>
 </article>
@@ -441,7 +441,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="what makes a genuine renunciant? mn 39 mahā-assapura sutta what actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. ethics and practice fused. ethics and conduct · meditation">
 <h2><a href="../suttas/mn39-maha-assapura-sutta/">What Makes a Genuine Renunciant?</a></h2>
 <p class="sutta-card__reference">MN 39 · <span lang="pi">Mahā-Assapura Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,339 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,345 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.</p>
 </article>
@@ -539,7 +539,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="not-self at the six sense doors mn 148 chachakka sutta a systematic, almost mechanical working-through of not-self across every sense door. dense, but by this point the pattern should be familiar. not-self · mind and senses">
 <h2><a href="../suttas/mn148-chachakka-sutta/">Not-Self at the Six Sense Doors</a></h2>
 <p class="sutta-card__reference">MN 148 · <span lang="pi">Chachakka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 17 min · 3,060 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,068 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.</p>
 </article>
@@ -602,7 +602,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="dependent arising, term by term sn 12.2 paṭiccasamuppāda-vibhaṅga sutta the standard formula of dependent arising, defined term by term. dependent arising">
 <h2><a href="../suttas/sn12-2-paticcasamuppada-vibhanga-sutta/">Dependent Arising, Term by Term</a></h2>
 <p class="sutta-card__reference">SN 12.2 · <span lang="pi">Paṭiccasamuppāda-vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 856 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 858 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The standard formula of dependent arising, defined term by term.</p>
 </article>
@@ -616,7 +616,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="the ancient city sn 12.65 nagara sutta how the buddha found dependent arising, told in his own words. he compares the path to an old road that leads a man to a lost city. dependent arising">
 <h2><a href="../suttas/sn12-65-nagara-sutta/">The Ancient City</a></h2>
 <p class="sutta-card__reference">SN 12.65 · <span lang="pi">Nagara Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,024 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,028 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How the Buddha found dependent arising, told in his own words. He compares the path to an old road that leads a man to a lost city.</p>
 </article>
@@ -735,7 +735,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="household life or renunciant life? mn 99 subha sutta a dialogue defending renunciant life against a brahmin&#x27;s claim that household life is better. good late-stage read for weighing the whole path against the alternative. ethics and conduct">
 <h2><a href="../suttas/mn99-subha-sutta/">Household Life or Renunciant Life?</a></h2>
 <p class="sutta-card__reference">MN 99 · <span lang="pi">Subha Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 22 min · 3,857 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 22 min · 3,861 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A dialogue defending renunciant life against a brahmin&#x27;s claim that household life is better. Good late-stage read for weighing the whole path against the alternative.</p>
 </article>

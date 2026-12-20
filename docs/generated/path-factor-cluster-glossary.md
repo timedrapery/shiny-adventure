@@ -12,7 +12,7 @@
 | Core factor | sammā-samādhi | right collectedness | right unification of mind, right unification, right noble unification of mind, right composure, right inner accord, right noble composure, harmonious equilibrium | right concentration |
 | Path support | magga | path | way | road |
 | Path support | ariya | noble | ennobling, sublime, supernormal | holy |
-| Path support | paṭipadā | path of practice | course of practice, practice | behavior |
+| Path support | paṭipadā | method of practice | path of practice, way of practice, course of practice, practice | behavior |
 | Path support | lokiya | worldly | mundane | secular |
 | Path support | lokuttara | beyond-the-world | supramundane, beyond-worlding | supernatural |
 | Completion side | sammā-ñāṇa | right knowledge | right knowing | right insight, right gnosis |

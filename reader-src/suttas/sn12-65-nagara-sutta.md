@@ -7,7 +7,7 @@
 
 *SN 12.65, the Nagara Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,024 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,028 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -138,7 +138,7 @@ ancient road, travelled by the fully awakened ones of the past.
 
 I followed it. Following it, I directly knew ageing and dying, I directly
 knew the origin of ageing and dying, I directly knew the quenching of ageing
-and dying, and I directly knew the practice that leads to the quenching of
+and dying, and I directly knew the method of practice that leads to the quenching of
 ageing and dying.
 
 I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
@@ -146,8 +146,8 @@ experience … name-and-form … knowing.
 
 I followed it. Following it, I directly knew putting things together, I
 directly knew the origin of putting things together, I directly knew the
-quenching of putting things together, and I directly knew the practice that
-leads to the quenching of putting things together.
+quenching of putting things together, and I directly knew the method of
+practice that leads to the quenching of putting things together.
 
 Having directly known it, I explained it to the bhikkhus, the bhikkhunīs,
 the men lay followers, and the women lay followers. And so, bhikkhus, this
@@ -157,7 +157,7 @@ wide-reaching, so far as it is well proclaimed among devas and humans."
 The fifth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (22)</summary>
+<summary>Words used in this translation (23)</summary>
 <dl>
 <dt><dfn>ageing and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -185,6 +185,8 @@ The fifth discourse is finished.
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
@@ -211,7 +213,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-65-nagara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bbf297a6`
+- **Text last revised:** 2026-12-20 · body version `db7e1ca2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -241,6 +243,7 @@ The fifth discourse is finished.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.

@@ -12,7 +12,7 @@
   `cetanā` is `intention`; `vipāka` is `result`; `kāma` is `sensuality`;
   `vedanā` is `feeling`; `saññā` is `recognition`; `āsava` is
   `outflow`; `dukkha` is `dissatisfaction`; `nirodha` is `quenching`;
-  `paṭipadā` is `path of practice`; and `nidāna` takes its recorded
+  `paṭipadā` is `method of practice`; and `nidāna` takes its recorded
   source-context rendering rather than the `link` default.
 - This edition treats AN 6.63 as the repository's control surface for
   `kamma`, whose defining line — intention is what I call action — had no

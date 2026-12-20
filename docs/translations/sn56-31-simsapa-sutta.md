@@ -36,25 +36,25 @@ not taught you is far more.
 
 And why, bhikkhus, have I not taught it? Because it is not beneficial, it is
 not relevant to the fundamentals of the holy life, and it does not lead
-to disenchantment, fading, cessation, calming, higher knowing, awakening, or
+to disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna. That is why I have not taught it.
 
 ### What Was Taught
 
 And what, bhikkhus, have I taught? 'This is dissatisfaction' — this I have
 taught. 'This is the origin of dissatisfaction' — this I have taught. 'This
-is the cessation of dissatisfaction' — this I have taught. 'This is the way
-leading to the cessation of dissatisfaction' — this I have taught.
+is the quenching of dissatisfaction' — this I have taught. 'This is the method
+of practice leading to the quenching of dissatisfaction' — this I have taught.
 
 And why, bhikkhus, have I taught this? Because it is beneficial, it is
 relevant to the fundamentals of the holy life, and it leads to
-disenchantment, fading, cessation, calming, higher knowing, awakening, and
+disenchantment, fading, quenching, calming, higher knowing, awakening, and
 nibbāna. That is why I have taught it.
 
 So, bhikkhus, apply yourselves to this: 'This is dissatisfaction.' Apply
 yourselves to this: 'This is the origin of dissatisfaction.' Apply
-yourselves to this: 'This is the cessation of dissatisfaction.' Apply
-yourselves to this: 'This is the way leading to the cessation of
+yourselves to this: 'This is the quenching of dissatisfaction.' Apply
+yourselves to this: 'This is the method of practice leading to the quenching of
 dissatisfaction.'"
 
 The first discourse is finished.
