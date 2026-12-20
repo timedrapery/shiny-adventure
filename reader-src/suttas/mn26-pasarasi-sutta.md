@@ -7,7 +7,7 @@
 
 *MN 26, the Pāsarāsi Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,422 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,431 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -82,15 +82,16 @@ into homelessness out of confidence — that you would sit together talking abou
 the Dhamma. Bhikkhus, when gathered together, you should do one of two things:
 talk about the Dhamma, or keep noble silence.
 
-Bhikkhus, there are two searches: the noble search and the ignoble search.
+Bhikkhus, there are two searches: the noble search and the search that is not
+noble.
 
-And what is the ignoble search? Someone who is themselves subject to birth
-seeks only what is subject to birth. Being themselves subject to ageing, they
-seek only what is subject to ageing. Being themselves subject to sickness, they
-seek only what is subject to sickness. Being themselves subject to death, they
-seek only what is subject to death. Being themselves subject to sorrow, they
-seek only what is subject to sorrow. Being themselves subject to corruption,
-they seek only what is subject to corruption.
+And what is the search that is not noble? Someone who is themselves subject to
+birth seeks only what is subject to birth. Being themselves subject to ageing,
+they seek only what is subject to ageing. Being themselves subject to sickness,
+they seek only what is subject to sickness. Being themselves subject to death,
+they seek only what is subject to death. Being themselves subject to sorrow,
+they seek only what is subject to sorrow. Being themselves subject to
+corruption, they seek only what is subject to corruption.
 
 And what should be described as subject to birth? Bhikkhus, partners and
 children are subject to birth; male and female servants are subject to birth;
@@ -137,7 +138,7 @@ subject to corruption; elephants, cattle, horses, and mares are subject to
 corruption; gold and silver are subject to corruption. These are supports
 subject to corruption. Someone who is tied, infatuated, and immersed in these —
 being themselves subject to corruption — seeks only what is subject to
-corruption. This is the ignoble search.
+corruption. This is the search that is not noble.
 
 And what is the noble search? Someone who is themselves subject to birth sees
 the danger in what is subject to birth and seeks nibbāna — the supreme security
@@ -187,7 +188,7 @@ knowing, enter it and live in it, and make it known."
 
 I quickly mastered that teaching. Then it occurred to me: 'Āḷāra Kālāma does
 not proclaim "I have realized this teaching with my own higher knowing, and I
-live in it" by mere faith alone — surely he lives knowing and seeing this
+live in it" by mere confidence alone — surely he lives knowing and seeing this
 teaching.' So I approached Āḷāra Kālāma and asked: "Reverend Kālāma, up to what
 point do you proclaim that you have realized this teaching with your own higher
 knowing and entered into it?"
@@ -237,12 +238,12 @@ Uddaka, son of Rāma, replied: "Stay, venerable. This teaching is such that a
 sensible person can soon realize their own teacher's tradition with their own
 higher knowing, enter it and live in it, and make it known."
 
-I quickly mastered that teaching. Then it occurred to me: 'Rāma did not
-proclaim "I have realized this teaching with my own higher knowing, and I live
-in it" by mere faith alone — surely he lived knowing and seeing this teaching.'
-So I approached Uddaka, son of Rāma, and asked: "Reverend, up to what point did
-Rāma proclaim that he had realized this teaching with his own higher knowing
-and entered into it?"
+I quickly mastered that teaching. Then it occurred to me: 'Rāma did not proclaim
+"I have realized this teaching with my own higher knowing, and I live in it" by
+mere confidence alone — surely he lived knowing and seeing this teaching.' So I
+approached Uddaka, son of Rāma, and asked: "Reverend, up to what point did Rāma
+proclaim that he had realized this teaching with his own higher knowing and
+entered into it?"
 
 When I said this, he declared the sphere of
 neither-recognition-nor-non-recognition.
@@ -798,7 +799,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `37d227fc`
+- **Text last revised:** 2026-12-20 · body version `72704401`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

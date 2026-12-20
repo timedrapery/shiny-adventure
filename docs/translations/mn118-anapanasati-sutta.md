@@ -80,7 +80,7 @@ fetters, are spontaneously reborn, are finally quenched there, and are not
 liable ever to return from that world. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus who, with the ending of three fetters and
-the thinning of passion, aversion, and confusion, are once-returners who will
+the thinning of passion, aversion, and delusion, are once-returners who will
 come back to this world only once more and then make an end of dissatisfaction.
 There are such bhikkhus in this Saṅgha.
 

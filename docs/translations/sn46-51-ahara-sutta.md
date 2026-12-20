@@ -90,7 +90,7 @@ it has not yet arisen, or, if it has arisen, its development and fulfillment.
 when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
 attention there feeds the arising of the discernment-of-qualities awakening
 factor when it has not yet arisen, or, if it has arisen, its development and
@@ -167,7 +167,7 @@ it has arisen, its increase and expansion.
 "And what starves the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
 attention there starves the arising of doubtful thinking when it has not
 yet arisen, or, if it has arisen, its increase and expansion.
@@ -186,7 +186,7 @@ fulfillment.
 when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated
 non-attention there starves the arising of the discernment-of-qualities
 awakening factor when it has not yet arisen, or, if it has arisen, its

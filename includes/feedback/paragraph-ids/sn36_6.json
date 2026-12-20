@@ -1,6 +1,6 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "a3b15e5cb11624955d1ed28b8aaab6bdb4b184de9a57af553ed907d6f1aaa61c",
+  "body_sha256": "35fb72cda2b0a9233bdb1c7435ca70edc233c31d6094179432bb02e0afbabab7",
   "next_id": 39,
   "passages": [
     {
@@ -273,10 +273,12 @@
     },
     {
       "id": "p034",
-      "fingerprint": "731e7fe10e8fb991",
+      "fingerprint": "651d1bdba764905d",
       "section": "Verses",
-      "preview": "This is the great difference between the steady, skillful person and th…",
-      "previous_fingerprints": []
+      "preview": "This is the great difference between the steady, wholesome person and t…",
+      "previous_fingerprints": [
+        "731e7fe10e8fb991"
+      ]
     },
     {
       "id": "p035",

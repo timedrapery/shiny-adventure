@@ -692,7 +692,7 @@ venerable one's name?'
 
 "When they ask, I answer, 'Good sir, I am Sakka, lord of devas.'
 
-"Then they ask me a further question: 'But what deed did the venerable lord
+"Then they ask me a further question: 'But what action did the venerable lord
 of devas do to reach this position?'
 
 "I teach them the Dhamma as I have heard it and learned it. And they are
@@ -955,7 +955,7 @@ Questions.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn21-sakkapanha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c643fc43`
+- **Text last revised:** 2026-12-20 · body version `7ae7d473`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2021) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

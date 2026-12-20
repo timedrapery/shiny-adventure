@@ -7,7 +7,7 @@
 
 *MN 122, the Mahāsuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,241 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,243 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -217,7 +217,7 @@ know it.
 
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 talking, they resolve: 'I will not engage in talk that is low, vulgar,
-ordinary, ignoble, and unbeneficial, that does not lead to disenchantment,
+ordinary, not noble, and unbeneficial, that does not lead to disenchantment,
 fading, quenching, calming, higher knowing, awakening, or nibbāna: talk about
 kings, robbers, and ministers; armies, dangers, and battles; food, drink,
 clothes, and beds; garlands and scents; relatives, vehicles, villages, towns,
@@ -237,7 +237,7 @@ they clearly know it.
 
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 thinking, they resolve: 'I will not think the kinds of thinking that are low,
-vulgar, ordinary, ignoble, and unbeneficial, that do not lead to
+vulgar, ordinary, not noble, and unbeneficial, that do not lead to
 disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna: thinking of sensuality, thinking of ill will, and thinking of
 harming.' In this way they clearly know it.
@@ -524,7 +524,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2dbd3a6d`
+- **Text last revised:** 2026-12-20 · body version `6be36dd9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

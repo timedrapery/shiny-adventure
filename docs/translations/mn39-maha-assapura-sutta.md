@@ -17,7 +17,7 @@
   is rendered `outflow`; and `dukkha` in the Four Truths passages is rendered
   `dissatisfaction`.
 - This edition treats MN 39 as the repository's control surface for the full
-  ascending-practice arc: from conscience and concern through faculty
+  ascending-practice arc: from conscience and moral caution through faculty
   restraint, remembering and clear knowing, the five similes for the
   hindrances, the four mental themes with their body-permeation formulas,
   and the three higher knowledges through outflow destruction.
@@ -53,11 +53,11 @@ So you should train, bhikkhus.
 
 And what qualities are expected of a renunciant and a brahmin?
 
-You should train like this: 'We will have conscience and concern.'
+You should train like this: 'We will have conscience and moral caution.'
 
-But bhikkhus, you might think: 'We have conscience and concern. That is enough
-— enough has been done; the renunciant's goal has been reached; there is nothing
-more for us to do.' And you might settle for just that much.
+But bhikkhus, you might think: 'We have conscience and moral caution. That is
+enough — enough has been done; the renunciant's goal has been reached; there is
+nothing more for us to do.' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
 goal — do not let the renunciant's goal decline while there is still more to
@@ -69,7 +69,7 @@ You should train like this: 'Our bodily conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure bodily conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily
+But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
 conduct is pure. That is enough …' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
@@ -82,7 +82,7 @@ You should train like this: 'Our verbal conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure verbal conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily
+But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
 conduct is pure; our verbal conduct is pure. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
@@ -94,8 +94,8 @@ You should train like this: 'Our mental conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure mental conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -106,8 +106,9 @@ You should train like this: 'Our livelihood will be pure — open, disclosed,
 neither inconsistent nor concealed. And on account of our pure livelihood we
 will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure. That is
+enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -116,7 +117,7 @@ And what more is there to do?
 
 You should train like this: 'We will be guarded at the faculty doors. On
 seeing a sight with the eye, we will not grasp at the overall sign or at its
-details. Since living with the eye-faculty unguarded would let bad, unskillful
+details. Since living with the eye-faculty unguarded would let bad, unwholesome
 qualities of coveting and distress overwhelm us, we will practice
 restraint, guard the eye-faculty, and reach restraint of the eye-faculty.
 
@@ -130,13 +131,13 @@ On touching a contact with the body …
 
 On knowing an idea with the mind, we will not grasp at the overall sign or at
 its details. Since living with the mind-faculty unguarded would let bad,
-unskillful qualities of coveting and distress overwhelm us, we will
+unwholesome qualities of coveting and distress overwhelm us, we will
 practice restraint, guard the mind-faculty, and reach restraint of the
 mind-faculty.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -150,9 +151,9 @@ harm, and to support the holy life. In this way we will put an end to the
 old feeling and not give rise to a new one, and we will live in health,
 blamelessness, and ease.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -168,10 +169,10 @@ the other, with remembering and clear knowing, intending to get up. In the
 last watch of the night, getting up and walking and sitting, we will purify
 the heart from obstructing qualities.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating; we are devoted to wakefulness.
-That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating; we are devoted to
+wakefulness. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -185,12 +186,12 @@ bowl, and robes; when eating, drinking, chewing, and tasting; when using the
 toilet; when walking, standing, sitting, lying down, waking, speaking, and
 keeping silent.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating; we are devoted to wakefulness; we
-have remembering and clear knowing. That is enough — enough has been done; the
-renunciant's goal has been reached; there is nothing more for us to do.' And you
-might settle for just that much.
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating; we are devoted to
+wakefulness; we have remembering and clear knowing. That is enough — enough has
+been done; the renunciant's goal has been reached; there is nothing more for us
+to do.' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
 goal — do not let the renunciant's goal decline while there is still more to
@@ -224,7 +225,7 @@ Giving up anxious thinking, they remain without agitation, the heart
 inwardly stilled, and purify the heart of anxious thinking.
 
 Giving up doubtful thinking, they have crossed over uncertainty. They do
-not waver over skillful qualities, and they purify the heart of
+not waver over wholesome qualities, and they purify the heart of
 doubtful thinking.
 
 ### Five Similes for the Hindrances
@@ -438,27 +439,27 @@ understand: 'These are the outflows … there is no more of this state of being.
 Bhikkhus, this bhikkhu is called a renunciant, a brahmin, a bathed one, a
 knowledge-master, one cleansed, a noble one, a perfected one.
 
-And how is a bhikkhu a renunciant, bhikkhus? Their bad, unskillful qualities —
+And how is a bhikkhu a renunciant, bhikkhus? Their bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — have been calmed. That
 is how a bhikkhu is a renunciant.
 
-And how is a bhikkhu a brahmin? Those same bad, unskillful qualities have been
+And how is a bhikkhu a brahmin? Those same bad, unwholesome qualities have been
 expelled. That is how a bhikkhu is a brahmin.
 
-And how is a bhikkhu a bathed one? Those same bad, unskillful qualities have
+And how is a bhikkhu a bathed one? Those same bad, unwholesome qualities have
 been bathed away. That is how a bhikkhu is a bathed one.
 
-And how is a bhikkhu a knowledge-master? Those same bad, unskillful qualities
+And how is a bhikkhu a knowledge-master? Those same bad, unwholesome qualities
 have been fully known. That is how a bhikkhu is a knowledge-master.
 
-And how is a bhikkhu one cleansed? Those same bad, unskillful qualities have
+And how is a bhikkhu one cleansed? Those same bad, unwholesome qualities have
 been scoured off. That is how a bhikkhu is one cleansed.
 
-And how is a bhikkhu a noble one? Those same bad, unskillful qualities are
+And how is a bhikkhu a noble one? Those same bad, unwholesome qualities are
 kept far away. That is how a bhikkhu is a noble one.
 
-And how is a bhikkhu a perfected one? Those same bad, unskillful qualities —
+And how is a bhikkhu a perfected one? Those same bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — are kept impeccably
 far away. That is how a bhikkhu is a perfected one."

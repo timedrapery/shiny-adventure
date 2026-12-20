@@ -7,7 +7,7 @@
 
 *SN 56.11, the Dhammacakkappavattana Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,202 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,204 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -81,10 +81,10 @@ The Buddha said this:
 "Bhikkhus, someone who has gone forth should not go near these two extremes.
 Which two?
 
-Devotion to the pleasure of sensuality: low, vulgar, ordinary, ignoble, and
+Devotion to the pleasure of sensuality: low, vulgar, ordinary, not noble, and
 unbeneficial.
 
-Devotion to self-mortification: painful, ignoble, and unbeneficial.
+Devotion to self-mortification: painful, not noble, and unbeneficial.
 
 Without going near either extreme, the Tathāgata has awakened to the middle
 method of practice, which gives vision, gives knowledge, and leads to peace,
@@ -343,7 +343,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-11-dhammacakkappavattana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7acee933`
+- **Text last revised:** 2026-12-20 · body version `1cc16ee8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

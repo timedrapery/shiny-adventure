@@ -142,7 +142,7 @@ does not add another feeling
 to what is pleasant or painful.
 
 This is the great difference
-between the steady, skillful person
+between the steady, wholesome person
 and the ordinary person.
 
 The learned person has understood the teaching

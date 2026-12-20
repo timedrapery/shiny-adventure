@@ -94,7 +94,7 @@ too.
 ### What This Does to the Heart
 
 While a noble disciple develops any of these recollections, their heart is not
-taken over by passion, aversion, or confusion. At that time, the recollection
+taken over by passion, aversion, or delusion. At that time, the recollection
 points their heart straight.
 
 With the heart pointed straight, they find inspiration in the meaning and in

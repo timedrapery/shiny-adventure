@@ -91,7 +91,7 @@ and thinking of non-harming in the second.
 
 ### The Unwholesome Class
 
-"Then, while I was diligent, ardent, and resolved, thinking of sensuality arose
+"Then, while I was heedful, ardent, and resolved, thinking of sensuality arose
 in me. I understood:
 
 'This thinking of sensuality has arisen in me. It leads to harming myself, to
@@ -141,7 +141,7 @@ side of cleansing.
 
 ### The Wholesome Class
 
-"Then, while I was diligent, ardent, and resolved, thinking of renunciation
+"Then, while I was heedful, ardent, and resolved, thinking of renunciation
 arose in me. I understood:
 
 'This thinking of renunciation has arisen in me. It does not lead to harming
@@ -222,18 +222,18 @@ their aspects and particulars.
 
 This was the first knowledge I attained in the first watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 With the heart well collected, purified, bright, stainless, free
 from corruption, pliable, workable, steady, and unshakable, I inclined it
 toward the knowledge of the passing away and reappearance of beings. With the
 purified divine eye, surpassing the human, I saw beings passing away and
 reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations. I understood beings as moving on according to their kamma.
+destinations. I understood beings as moving on according to their actions.
 
 This was the second knowledge I attained in the middle watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 With the heart well collected, purified, bright, stainless, free
 from corruption, pliable, workable, steady, and unshakable, I inclined it
@@ -259,7 +259,7 @@ to be done has been done, there is no more of this state of being.'
 
 This was the third knowledge I attained in the last watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 ### The Deer Simile
 
@@ -313,7 +313,7 @@ decoy.
 kindness towards them, has been done for you by me.
 
 Here are these roots of trees, bhikkhus; here are these empty huts. Think like
-this, bhikkhus; do not be negligent; do not later become regretful. This is
+this, bhikkhus; do not be heedless; do not later become regretful. This is
 our instruction to you."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
@@ -356,6 +356,8 @@ Buddha had said.
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>heedful</dfn></dt>
+<dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -364,8 +366,6 @@ Buddha had said.
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
-<dt><dfn>kamma</dfn></dt>
-<dd>Intentional action, and the way it shapes what follows. Better known by its Sanskrit form &quot;karma,&quot; and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.</dd>
 <dt><dfn>knowing and seeing</dfn></dt>
 <dd>Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.</dd>
 <dt><dfn>mental theme</dfn></dt>
@@ -418,7 +418,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn19-dvedhavitakka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `14f560ff`
+- **Text last revised:** 2026-12-20 · body version `f60e8f46`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2019) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -450,11 +450,11 @@ Buddha had said.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.

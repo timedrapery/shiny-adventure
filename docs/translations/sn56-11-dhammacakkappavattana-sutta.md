@@ -41,10 +41,10 @@ The Buddha said this:
 "Bhikkhus, someone who has gone forth should not go near these two extremes.
 Which two?
 
-Devotion to the pleasure of sensuality: low, vulgar, ordinary, ignoble, and
+Devotion to the pleasure of sensuality: low, vulgar, ordinary, not noble, and
 unbeneficial.
 
-Devotion to self-mortification: painful, ignoble, and unbeneficial.
+Devotion to self-mortification: painful, not noble, and unbeneficial.
 
 Without going near either extreme, the Tathāgata has awakened to the middle
 method of practice, which gives vision, gives knowledge, and leads to peace,

@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,946 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,947 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -208,7 +208,7 @@ The fool and the wise alike wander on through fixed rounds of births, deeds,
 realms, and great eons before they make an end of dissatisfaction. There is
 no such thing as:
 'By these habits, observances, austerity, or holy life I will ripen
-unripened kamma or wear away old kamma little by little.'
+unripened action or wear away old action little by little.'
 That cannot be. Pleasure and pain are allotted. There is no increase and no
 decrease, no better and no worse. It is like a ball of string that rolls away
 as it unravels. In the same way, the fool and the wise wander on and finally
@@ -312,7 +312,7 @@ The same applies if you ask whether there is no other world, whether there
 both is and is not another world, or whether there neither is nor is not
 another world; whether there are beings spontaneously reborn, whether there
 are not, both are and are not, or neither are nor are not; whether there is a
-fruit and result of good and bad deeds, whether there is not, whether there
+fruit and result of good and bad actions, whether there is not, whether there
 both is and is not, or whether there neither is nor is not; and whether a
 Tathāgata exists after death, does not exist, both exists and does not exist,
 or neither exists nor does not exist after death. If I thought any of these
@@ -446,7 +446,7 @@ forth from the lay life to homelessness.
 
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
-undertaking the training rules. They act skillfully by body and speech, are
+undertaking the training rules. They act wholesomely by body and speech, are
 purified in livelihood, are accomplished in good habits, guard the faculties,
 have remembering and clear knowing, and are content.
 
@@ -495,7 +495,7 @@ They refrain from:
 This is the shorter section on good habits.
 
 A bhikkhu also refrains from further kinds of behavior that others still
-engage in while living on food given in faith:
+engage in while living on food given out of confidence:
 
 - injuring plants and seeds of all kinds
 - storing up food, drink, clothes, vehicles, bedding, scents, and fleshly
@@ -503,7 +503,7 @@ engage in while living on food given in faith:
 - watching entertainments such as dances, songs, music, performances,
   storytellers, acrobatics, corpse-worker displays, and contests of animals,
   fighters, and troops
-- games and gambling that breed negligence
+- games and gambling that breed heedlessness
 - high and luxurious bedding of many elaborate kinds
 - beautifying and adorning the body with ointments, mirrors, ornaments,
   perfumes, jewelry, parasols, fine sandals, and decorated cloth
@@ -897,7 +897,7 @@ turns it toward the knowledge of the passing away and reappearance of beings.
 
 With the purified divine eye, beyond the human, they see beings passing away
 and reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations. They understand beings as moving on according to their kamma:
+destinations. They understand beings as moving on according to their actions:
 
 'These beings did bad things by body, speech, and mind. They criticized the
 noble ones, held wrong view, and acted from wrong view. When the body broke
@@ -909,16 +909,16 @@ criticize the noble ones, held right view, and acted from right view. When
 the body broke up, after death, they were reborn in a good destination, a
 heavenly world.'
 
-So, with the purified divine eye, beyond the human, they see beings passing
-away and reappearing, low and high, beautiful and ugly, in good destinations
-and bad destinations, understanding them as moving on according to their kamma.
+So, with the purified divine eye, beyond the human, they see beings passing away
+and reappearing, low and high, beautiful and ugly, in good destinations and bad
+destinations, understanding them as moving on according to their actions.
 
 It is like a person with clear eyesight standing in an upper hall at a
 crossroads, seeing people entering a house, leaving it, walking along the
 roads, and sitting in the square, and knowing exactly what they are doing.
 
 In the same way, a bhikkhu sees beings passing away and reappearing according
-to their kamma.
+to their actions.
 
 Great king, this too is a fruit of the renunciant life visible in this very
 life, better and finer than the former ones.
@@ -1090,14 +1090,14 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>heedlessness</dfn></dt>
+<dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
-<dt><dfn>kamma</dfn></dt>
-<dd>Intentional action, and the way it shapes what follows. Better known by its Sanskrit form &quot;karma,&quot; and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>knowing and seeing</dfn></dt>
@@ -1148,7 +1148,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bc132a18`
+- **Text last revised:** 2026-12-20 · body version `90645608`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1199,10 +1199,10 @@ Buddha had said.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."

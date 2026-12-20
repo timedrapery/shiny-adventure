@@ -200,7 +200,7 @@ The fool and the wise alike wander on through fixed rounds of births, deeds,
 realms, and great eons before they make an end of dissatisfaction. There is
 no such thing as:
 'By these habits, observances, austerity, or holy life I will ripen
-unripened kamma or wear away old kamma little by little.'
+unripened action or wear away old action little by little.'
 That cannot be. Pleasure and pain are allotted. There is no increase and no
 decrease, no better and no worse. It is like a ball of string that rolls away
 as it unravels. In the same way, the fool and the wise wander on and finally
@@ -304,7 +304,7 @@ The same applies if you ask whether there is no other world, whether there
 both is and is not another world, or whether there neither is nor is not
 another world; whether there are beings spontaneously reborn, whether there
 are not, both are and are not, or neither are nor are not; whether there is a
-fruit and result of good and bad deeds, whether there is not, whether there
+fruit and result of good and bad actions, whether there is not, whether there
 both is and is not, or whether there neither is nor is not; and whether a
 Tathāgata exists after death, does not exist, both exists and does not exist,
 or neither exists nor does not exist after death. If I thought any of these
@@ -438,7 +438,7 @@ forth from the lay life to homelessness.
 
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
-undertaking the training rules. They act skillfully by body and speech, are
+undertaking the training rules. They act wholesomely by body and speech, are
 purified in livelihood, are accomplished in good habits, guard the faculties,
 have remembering and clear knowing, and are content.
 
@@ -487,7 +487,7 @@ They refrain from:
 This is the shorter section on good habits.
 
 A bhikkhu also refrains from further kinds of behavior that others still
-engage in while living on food given in faith:
+engage in while living on food given out of confidence:
 
 - injuring plants and seeds of all kinds
 - storing up food, drink, clothes, vehicles, bedding, scents, and fleshly
@@ -495,7 +495,7 @@ engage in while living on food given in faith:
 - watching entertainments such as dances, songs, music, performances,
   storytellers, acrobatics, corpse-worker displays, and contests of animals,
   fighters, and troops
-- games and gambling that breed negligence
+- games and gambling that breed heedlessness
 - high and luxurious bedding of many elaborate kinds
 - beautifying and adorning the body with ointments, mirrors, ornaments,
   perfumes, jewelry, parasols, fine sandals, and decorated cloth
@@ -889,7 +889,7 @@ turns it toward the knowledge of the passing away and reappearance of beings.
 
 With the purified divine eye, beyond the human, they see beings passing away
 and reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations. They understand beings as moving on according to their kamma:
+destinations. They understand beings as moving on according to their actions:
 
 'These beings did bad things by body, speech, and mind. They criticized the
 noble ones, held wrong view, and acted from wrong view. When the body broke
@@ -901,16 +901,16 @@ criticize the noble ones, held right view, and acted from right view. When
 the body broke up, after death, they were reborn in a good destination, a
 heavenly world.'
 
-So, with the purified divine eye, beyond the human, they see beings passing
-away and reappearing, low and high, beautiful and ugly, in good destinations
-and bad destinations, understanding them as moving on according to their kamma.
+So, with the purified divine eye, beyond the human, they see beings passing away
+and reappearing, low and high, beautiful and ugly, in good destinations and bad
+destinations, understanding them as moving on according to their actions.
 
 It is like a person with clear eyesight standing in an upper hall at a
 crossroads, seeing people entering a house, leaving it, walking along the
 roads, and sitting in the square, and knowing exactly what they are doing.
 
 In the same way, a bhikkhu sees beings passing away and reappearing according
-to their kamma.
+to their actions.
 
 Great king, this too is a fruit of the renunciant life visible in this very
 life, better and finer than the former ones.

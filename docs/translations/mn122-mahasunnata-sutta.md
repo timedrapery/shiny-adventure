@@ -200,7 +200,7 @@ know it.
 
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 talking, they resolve: 'I will not engage in talk that is low, vulgar,
-ordinary, ignoble, and unbeneficial, that does not lead to disenchantment,
+ordinary, not noble, and unbeneficial, that does not lead to disenchantment,
 fading, quenching, calming, higher knowing, awakening, or nibbāna: talk about
 kings, robbers, and ministers; armies, dangers, and battles; food, drink,
 clothes, and beds; garlands and scents; relatives, vehicles, villages, towns,
@@ -220,7 +220,7 @@ they clearly know it.
 
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 thinking, they resolve: 'I will not think the kinds of thinking that are low,
-vulgar, ordinary, ignoble, and unbeneficial, that do not lead to
+vulgar, ordinary, not noble, and unbeneficial, that do not lead to
 disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna: thinking of sensuality, thinking of ill will, and thinking of
 harming.' In this way they clearly know it.
