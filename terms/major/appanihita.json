@@ -57,10 +57,17 @@
       "translation": "wishless collectedness",
       "notes": "Shows the wishless member of the three-unification set. An example citing MN 43 for `appaṇihitaṁ cetosamādhiṁ` was removed on 2026-08-21. MN 43 contains no `appaṇihita` in any form: its four liberations of mind are `appamāṇā`, `ākiñcaññā`, `suññatā`, and `animittā`. This matters beyond the citation -- the Wave 7 audit ranked MN 43 first partly on its carrying `appanihita`, and it does not.",
       "source": "SN 43.4"
+    },
+    {
+      "pali": "appaṇihito phasso",
+      "translation": "wishless contact",
+      "notes": "One of the three contacts that touch a bhikkhu who has emerged from the attainment of quenching. Cited in the Wave 20 citation repair.",
+      "source": "MN 44"
     }
   ],
   "sutta_references": [
-    "SN 43.4"
+    "SN 43.4",
+    "MN 44"
   ],
   "tags": [
     "core-doctrine",

@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Five orphan term records now cite the published text that already shows
+  them in running text: `asaññā` (DN 15), `appaṇihita` (MN 44),
+  `animitta-samādhi` (DN 16 and MN 121), `vassa` (DN 16 and AN 8.51), and
+  `anattānupassanā` (AN 10.60). The orphan count goes from 47 to 42, and the
+  orphan majors from four to two. Wave 20 item 1 is complete.
 - MN 8, the Sallekha Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Forty-Four Ways Against the Current", with an
   introduction, in set 3 after MN 2. The corpus is now 130 texts. Wave 19 item

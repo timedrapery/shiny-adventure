@@ -26,10 +26,17 @@
       "translation": "one contemplating not-self",
       "notes": "Shows the canonical contemplative designation that governs the practice family.",
       "source": "AN 7.18"
+    },
+    {
+      "pali": "anattānupassī viharati",
+      "translation": "remain observing not-self",
+      "notes": "The not-self recognition in AN 10.60, applied to the six inner and outer sense fields. Cited in the Wave 20 citation repair.",
+      "source": "AN 10.60"
     }
   ],
   "sutta_references": [
-    "AN 7.18"
+    "AN 7.18",
+    "AN 10.60"
   ],
   "status": "reviewed",
   "tags": [

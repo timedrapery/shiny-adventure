@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 19, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 20, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -401,14 +401,45 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; effacement: forty-four ways of wearing down",
         published=True,
     ),
+    QueueItem(
+        "wave 20", "SN 35.24", "Pahāna", 105, "—",
+        "giving up the all; the sequel to SN 35.23",
+    ),
+    QueueItem(
+        "wave 20", "Ud 5.1", "Piyatara", 168, "—",
+        "no one is dearer than oneself; reading set 1",
+    ),
+    QueueItem(
+        "wave 20", "SN 47.6", "Sakuṇagghi", 274, "—",
+        "the quail and the hawk: your own ground",
+    ),
+    QueueItem(
+        "wave 20", "AN 4.111", "Kesi", 340, "—",
+        "the horse trainer: gentle, harsh, or both",
+    ),
+    QueueItem(
+        "wave 20", "AN 3.39", "Sukhumāla", 426, "—",
+        "the three intoxications; reading set 1",
+    ),
+    QueueItem(
+        "wave 20", "SN 22.1", "Nakulapitā", 761, "—",
+        "ill in body, not ill in mind",
+    ),
+    QueueItem(
+        "wave 20", "MN 27", "Cūḷahatthipadopama", 1793, "—",
+        "the elephant's footprint: the gradual training",
+    ),
+    QueueItem(
+        "wave 20", "MN 77", "Mahāsakuludāyi", 4351, "—",
+        "methods of practice, with the ten kasiṇas; anchors nine orphans",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "The orphan ranking is spent: no orphan major is in reach. Three sit in "
-    "bare enumerations (SN 45.174, SN 43.4, AN 8.59), and `asaññā` is in DN 1 "
-    "at 7,727 words. Wave 19 opens with a citation repair: seven orphans "
-    "already shown on published pages now cite them, and AN 4.10 anchors "
-    "the five `yoga` orphans. Its other texts pair with published ones.",
+    "Wave 20 opens with a citation repair: five orphans already shown on "
+    "published pages now cite them, including the orphan majors `asaññā` "
+    "(DN 15) and `appaṇihita` (MN 44). MN 77 anchors the nine kasiṇa "
+    "orphans. Its other texts pair with published ones.",
     "Every claimed word was counted in the VRI root text on 2026-12-20 "
     "before the item was given a position.",
 )
@@ -466,7 +497,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 19 execution plan](../archive/wave-19-execution-plan.md) for the",
+        "Use the [Wave 20 execution plan](../archive/wave-20-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

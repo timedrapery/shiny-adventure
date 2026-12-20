@@ -49,10 +49,17 @@
       "translation": "attainment of non-recognition",
       "notes": "Shows a technical meditative context.",
       "source": "DN 1"
+    },
+    {
+      "pali": "asaññasattāyatanaṃ",
+      "translation": "the field of non-recognizing beings",
+      "notes": "DN 15 names it as one of the two fields beside the stations of knowing. Cited in the Wave 20 citation repair.",
+      "source": "DN 15"
     }
   ],
   "sutta_references": [
-    "DN 1"
+    "DN 1",
+    "DN 15"
   ],
   "tags": [
     "core-doctrine",

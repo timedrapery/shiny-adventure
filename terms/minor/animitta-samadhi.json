@@ -20,7 +20,9 @@
   ],
   "sutta_references": [
     "SN 43.4",
-    "DN 33"
+    "DN 33",
+    "DN 16",
+    "MN 121"
   ],
   "example_phrases": [
     {
@@ -28,6 +30,12 @@
       "translation": "emptiness collectedness, signless collectedness, wishless collectedness",
       "notes": "SN 43.4 names the three together as the path to the unconditioned; DN 33 lists them among the threes. Cited in the 2026-11-09 Wave 12 emptiness-cluster citation pass.",
       "source": "SN 43.4"
+    },
+    {
+      "pali": "sabbanimittānaṃ amanasikārā ekaccānaṃ vedanānaṃ nirodhā animittaṃ cetosamādhiṃ",
+      "translation": "gives no attention to any signs, and certain feelings are quenched. Then he enters and lives in the signless collectedness",
+      "notes": "The Buddha, at eighty, rests his body in it. MN 121 has the same phrase. Cited in the Wave 20 citation repair.",
+      "source": "DN 16"
     }
   ]
 }

@@ -8,7 +8,7 @@ It follows the [Wave 19 execution plan](wave-19-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 19's ranking.
 
-Status: proposed on 2026-12-20. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-20. The queue is under way.
 
 ## Baseline
 
@@ -88,6 +88,7 @@ longer Majjhima texts.
    surface's Pali and its English as published, and add the surface to
    `sutta_references`. No page changes. The strict source verifier must
    pass for every new example.
+   **Done 2026-12-20.** The orphan count is 42, with two orphan majors.
 2. **SN 35.24, Pahāna Sutta.** 105 Pali words. The teaching for giving up
    the all: the eye is to be given up, forms are to be given up, and so on
    through the mind (`pahātabb-` verified 18 times, `sabbappahān-` three).

@@ -15,11 +15,21 @@
   "untranslated_preferred": false,
   "definition": "The annual rains retreat observed by monastics during the rainy season.",
   "sutta_references": [
-    "Mv III"
+    "Mv III",
+    "DN 16",
+    "AN 8.51"
   ],
   "tags": [
     "vinaya",
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "idheva veḷuvagāmake vassaṃ upagacchāmī",
+      "translation": "I will enter the rains retreat right here in Beluva",
+      "notes": "The Buddha's last rains retreat. AN 8.51 also governs where a bhikkhunī spends the rains retreat. Cited in the Wave 20 citation repair.",
+      "source": "DN 16"
+    }
+  ]
 }
