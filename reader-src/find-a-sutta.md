@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 131 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 132 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -87,6 +87,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,431 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>The Buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="no one dearer than yourself ud 5.1 piyatara sutta a king and queen admit no one is dearer to them than themselves. the buddha answers that everyone feels the same, so do not harm anyone. ethics and conduct">
+<h2><a href="../suttas/ud5-1-piyatara-sutta/">No One Dearer Than Yourself</a></h2>
+<p class="sutta-card__reference">Ud 5.1 · <span lang="pi">Piyatara Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 252 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A king and queen admit no one is dearer to them than themselves. The Buddha answers that everyone feels the same, so do not harm anyone.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>

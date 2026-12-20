@@ -116,7 +116,8 @@
     "AN 3.100",
     "SN 22.101",
     "MN 24",
-    "MN 8"
+    "MN 8",
+    "Ud 5.1"
   ],
   "tags": [
     "core-doctrine",
