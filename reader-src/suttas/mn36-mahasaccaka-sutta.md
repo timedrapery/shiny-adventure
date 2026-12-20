@@ -908,7 +908,7 @@ The sixth discourse is finished.
 
 - [← Before You Go Off Alone](ud4-1-meghiya-sutta.md)
 - [All suttas](index.md)
-- [The Water Vessel →](mn61-ambalatthikarahulovada-sutta.md)
+- [Why His Disciples Honor Him →](mn77-mahasakuludayi-sutta.md)
 
 </nav>
 

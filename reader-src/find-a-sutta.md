@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 137 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 138 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -444,6 +444,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Long · about 36 min · 6,319 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A debater says some people train the body and others the mind. The Buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. Through all of it, neither pain nor pleasure took over his heart.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="why his disciples honor him mn 77 mahāsakuludāyi sutta why the buddha&#x27;s disciples honor him. not for his austerity, but for what he has taught them to do: a full map of the practices. meditation">
+<h2><a href="../suttas/mn77-mahasakuludayi-sutta/">Why His Disciples Honor Him</a></h2>
+<p class="sutta-card__reference">MN 77 · <span lang="pi">Mahāsakuludāyi Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,095 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>Why the Buddha&#x27;s disciples honor him. Not for his austerity, but for what he has taught them to do: a full map of the practices.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="the water vessel mn 61 ambalaṭṭhikarāhulovāda sutta the buddha teaches his son rāhula with a water vessel, emptied and turned upside down, and then a war elephant. his point: someone who feels no shame in lying has nothing left to hold them back. then comes a nine-part check for any action of body, speech, or mind, before, during, and after it. ethics and conduct">
 <h2><a href="../suttas/mn61-ambalatthikarahulovada-sutta/">The Water Vessel</a></h2>

@@ -6,14 +6,11 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 19 is complete.** The owner approved its queue on 2026-12-20. Its
+**Wave 20 is complete.** The owner approved its queue on 2026-12-20. Its
 citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 19 execution plan](archive/wave-19-execution-plan.md) is the latest
-completed one. **Wave 20 is under way.** The owner approved the
-[Wave 20 execution plan](archive/wave-20-execution-plan.md) on 2026-12-20.
-Its citation repair is done.
-Seven of its eight texts are published, and MN 77 is next.
+[Wave 20 execution plan](archive/wave-20-execution-plan.md) is the latest
+completed one. The next wave has not been planned yet.
 
 ## How we choose the next texts
 
@@ -55,7 +52,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (137 texts)
+## Done so far (138 texts)
 
 ### Before the roadmap
 
@@ -234,6 +231,7 @@ Then apply these lessons from earlier waves:
 - `AN 3.39` Sukhumāla Sutta (Three Kinds of Pride)
 - `SN 22.1` Nakulapitā Sutta (Sick in Body, Not in Heart)
 - `MN 27` Cūḷahatthipadopama Sutta (The Elephant's Footprint)
+- `MN 77` Mahāsakuludāyi Sutta (Why His Disciples Honor Him)
 
 ### Requested directly
 
