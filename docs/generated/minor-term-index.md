@@ -410,7 +410,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [karisa](../../terms/minor/karisa.json) | karisa | feces | reviewed | embodiment, meditative-development |
 | [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | release of heart through kindness towards others | reviewed | liberation, meditative-development |
 | [katame-ca-bhikkhave-pancupadanakkhandha](../../terms/minor/katame-ca-bhikkhave-pancupadanakkhandha.json) | katame ca, bhikkhave, pañcupādānakkhandhā | and what, bhikkhus, are the five grasped-at heaps | stable | aggregates, formula, translation-sensitive |
-| [katamo-ca-bhikkhave-sakkayo](../../terms/minor/katamo-ca-bhikkhave-sakkayo.json) | katamo ca, bhikkhave, sakkāyo, pañcupādānakkhandhā | and what, bhikkhus, is identity, the five grasped-at heaps | stable | aggregates, formula, self-view, translation-sensitive |
+| [katamo-ca-bhikkhave-sakkayo](../../terms/minor/katamo-ca-bhikkhave-sakkayo.json) | katamo ca, bhikkhave, sakkāyo, pañcupādānakkhandhā | and what, bhikkhus, is personality, the five grasped-at heaps | stable | aggregates, formula, self-view, translation-sensitive |
 | [kathina](../../terms/minor/kathina.json) | kaṭhina | kaṭhina | reviewed | vinaya, core-practice, translation-sensitive |
 | [kaya-dvara](../../terms/minor/kaya-dvara.json) | kaya-dvara | body door | reviewed | sense-fields |
 | [kaya-gata](../../terms/minor/kaya-gata.json) | kaya-gata | gone to the body | reviewed | core-practice |
@@ -755,8 +755,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sahetuka](../../terms/minor/sahetuka.json) | sahetuka | with roots | reviewed | core-practice |
 | [sakadagami-magga](../../terms/minor/sakadagami-magga.json) | sakadagami-magga | path of once-returning | reviewed | core-practice |
 | [sakadagami-phala](../../terms/minor/sakadagami-phala.json) | sakadāgāmiphala | fruit of once-returning | reviewed | liberation |
-| [sakkayassa-nirodho](../../terms/minor/sakkayassa-nirodho.json) | sakkāyassa nirodho | the quenching of identity | stable | aggregates, formula, self-view |
-| [sakkayassa-samudayo](../../terms/minor/sakkayassa-samudayo.json) | sakkāyassa samudayo | the arising of identity | stable | aggregates, formula, self-view |
+| [sakkayassa-nirodho](../../terms/minor/sakkayassa-nirodho.json) | sakkāyassa nirodho | the quenching of personality | stable | aggregates, formula, self-view |
+| [sakkayassa-samudayo](../../terms/minor/sakkayassa-samudayo.json) | sakkāyassa samudayo | the arising of personality | stable | aggregates, formula, self-view |
 | [salayatana-nirodha](../../terms/minor/salayatana-nirodha.json) | salayatana-nirodha | quenching of the six fields of experience | reviewed | dependent-origination, liberation |
 | [salayatana-paccaya](../../terms/minor/salayatana-paccaya.json) | salayatana-paccaya | six fields of experience as condition | reviewed | dependent-origination, causality |
 | [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | the six fields of experience are the condition for contact | reviewed | dependent-origination, causality, translation-sensitive |

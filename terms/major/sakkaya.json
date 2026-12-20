@@ -4,28 +4,28 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "existing body, identity-body",
-  "preferred_translation": "identity",
+  "preferred_translation": "personality",
   "alternative_translations": [
+    "identity",
     "personal identity",
     "identity-body"
   ],
   "discouraged_translations": [
     "self",
-    "personality",
     "ego"
   ],
   "untranslated_preferred": false,
-  "definition": "The appropriated identity built around the five grasped-at heaps and taken as self or as belonging to self.",
-  "notes": "The project keeps identity as the primary default because it is compact, technical enough for doctrinal passages, and less misleading than personality, self, or ego. Personal identity remains the controlled explanatory alternate when English needs a fuller phrase, especially for general-audience prose where bare identity may sound too abstract. Identity-body is kept only for source-facing explanation of the compound. In canonical heap analysis sakkāya is not a hidden self behind the heaps; it names the appropriated identity built around the five grasped-at heaps. This means translators should keep the term closely aligned with pañcupādānakkhandhā, upādāna, attā, anattā, and sakkāya-diṭṭhi. The OSF glossary supports identity-language here, and SN 22.105 gives the crucial governing formulation that identifies sakkāya with the five grasped-at heaps. The main drift risk is flattening sakkāya into generic self-language or psychologized personality-language and so losing its specific relation to appropriated identity.",
+  "definition": "The personality built around the five grasped-at heaps and taken as self or as belonging to self: a limited life script.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): sakkāya is 'personality', so it pairs with sakkāyadiṭṭhi as 'personality belief'. Believing you are your personality is living a limited life script. The paragraph below records the earlier reasoning. The project keeps identity as the primary default because it is compact, technical enough for doctrinal passages, and less misleading than personality, self, or ego. Personal identity remains the controlled explanatory alternate when English needs a fuller phrase, especially for general-audience prose where bare identity may sound too abstract. Identity-body is kept only for source-facing explanation of the compound. In canonical heap analysis sakkāya is not a hidden self behind the heaps; it names the appropriated identity built around the five grasped-at heaps. This means translators should keep the term closely aligned with pañcupādānakkhandhā, upādāna, attā, anattā, and sakkāya-diṭṭhi. The OSF glossary supports identity-language here, and SN 22.105 gives the crucial governing formulation that identifies sakkāya with the five grasped-at heaps. The main drift risk is flattening sakkāya into generic self-language or psychologized personality-language and so losing its specific relation to appropriated identity.",
   "context_rules": [
     {
       "context": "In technical doctrinal contexts such as sakkāya-diṭṭhi, fetter analysis, and direct heap analysis",
-      "rendering": "identity",
+      "rendering": "personality",
       "notes": "Use this by default."
     },
     {
       "context": "In formulaic contexts such as katamo ca, bhikkhave, sakkāyo? pañcupādānakkhandhā",
-      "rendering": "identity",
+      "rendering": "personality",
       "notes": "Keep the technical default so the formula stays compact and tightly linked to the five grasped-at heaps."
     },
     {
@@ -63,19 +63,19 @@
   "example_phrases": [
     {
       "pali": "katamo ca, bhikkhave, sakkāyo? pañcupādānakkhandhā",
-      "translation": "and what, bhikkhus, is identity? the five grasped-at heaps",
+      "translation": "and what, bhikkhus, is personality? the five grasped-at heaps",
       "notes": "Canonical equation tying sakkāya directly to the appropriated heaps.",
       "source": "SN 22.105"
     },
     {
       "pali": "sakkāyassa samudayo",
-      "translation": "the arising of identity",
+      "translation": "the arising of personality",
       "notes": "Shows the term framed dynamically rather than as a static label.",
       "source": "SN 22.105"
     },
     {
       "pali": "sakkāyanirodho",
-      "translation": "the quenching of identity",
+      "translation": "the quenching of personality",
       "notes": "Shows how the term aligns with quenching language rather than eternal-self assumptions.",
       "source": "SN 22.105"
     }
@@ -108,7 +108,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'identity' as the default rendering in technical and formulaic heap-family contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'personality' as the default rendering in technical and formulaic heap-family contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Use 'personal identity' in explanatory or general-audience prose only when the fuller phrase improves clarity without flattening sakkāya into generic self-language. Do not replace the term with 'self', 'personality', or 'ego' by habit.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift between sakkāya, pañcupādānakkhandhā, sakkāya-diṭṭhi, and broader self-language by keeping the term anchored in appropriated identity."

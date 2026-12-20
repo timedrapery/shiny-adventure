@@ -265,7 +265,11 @@
 
 *[world's end]: In AN 4.5, the end of the experienced world as a field of bondage -- not a geographic edge of the earth.
 
-*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
+*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
+
+*[personality belief]: Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.
+
+*[personality]: The five grasped-at heaps taken as who you are.
 
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.
 

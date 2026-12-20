@@ -5,7 +5,7 @@
 - Keep `khandha` as `heap`.
 - Keep `pañcakkhandhā` as `five heaps`.
 - Keep `pañcupādānakkhandhā` as `five grasped-at heaps`.
-- Keep `sakkāya` as `identity` and read it through the five grasped-at heaps.
+- Keep `sakkāya` as `personality` and read it through the five grasped-at heaps.
 
 ## Practical Distinctions
 

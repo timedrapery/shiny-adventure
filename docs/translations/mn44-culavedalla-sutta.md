@@ -9,7 +9,7 @@
 - Source basis: the Pali text of MN 44 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `sakkāya` is rendered
-  `identity`; `sakkāyadiṭṭhi` is rendered `identity view`; `upādāna` is
+  `personality`; `sakkāyadiṭṭhi` is rendered `personality belief`; `upādāna` is
   rendered `grasping`; `pañcupādānakkhandhā` is rendered `five
   grasped-at heaps`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `viññāṇa` is rendered `knowing`; `samādhi` is rendered
@@ -18,7 +18,7 @@
   rendered `quenching` except in the governed technical compound `attainment
   of cessation`.
 - This edition treats MN 44 as a control passage for the relation between
-  identity, the five grasped-at heaps, the path factors, the three training
+  personality, the five grasped-at heaps, the path factors, the three training
   heaps, collectedness, cessation attainment, feeling, and release.
 - This is the first stable study edition of the repository's MN 44 translation
   surface.
@@ -35,13 +35,13 @@ squirrels' feeding ground.
 Then Visākha the lay follower went to Dhammadinnā the bhikkhunī. He bowed to
 her and sat to one side. Once seated, he said:
 
-### Identity
+### Personality
 
-"Ayye, people say, 'identity, identity.'
+"Ayye, people say, 'personality, personality.'
 
-What does the Buddha call identity, Ayye?"
+What does the Buddha call personality, Ayye?"
 
-"Friend Visākha, the Buddha calls these five grasped-at heaps identity:
+"Friend Visākha, the Buddha calls these five grasped-at heaps personality:
 
 - the grasped-at heap of form
 - the grasped-at heap of feeling
@@ -49,16 +49,16 @@ What does the Buddha call identity, Ayye?"
 - the grasped-at heap of putting things together
 - the grasped-at heap of knowing
 
-Friend Visākha, the Buddha calls these five grasped-at heaps identity."
+Friend Visākha, the Buddha calls these five grasped-at heaps personality."
 
 Saying, "Good, Ayye," Visākha the lay follower was glad and approved of
 Dhammadinnā the bhikkhunī's words. Then he asked her a further question:
 
-### The Origin of Identity
+### The Origin of Personality
 
-"Ayye, people say, 'the origin of identity, the origin of identity.'
+"Ayye, people say, 'the origin of personality, the origin of personality.'
 
-What does the Buddha call the origin of identity?"
+What does the Buddha call the origin of personality?"
 
 "Friend Visākha, it is that ignorant wanting that leads to renewed becoming,
 accompanied by relishing and passion, delighting here and there, that is:
@@ -67,25 +67,25 @@ accompanied by relishing and passion, delighting here and there, that is:
 - ignorant wanting for becoming
 - ignorant wanting for non-becoming
 
-This, friend Visākha, is what the Buddha calls the origin of identity."
+This, friend Visākha, is what the Buddha calls the origin of personality."
 
-### The Quenching of Identity
+### The Quenching of Personality
 
-"Ayye, people say, 'the quenching of identity, the quenching of identity.'
+"Ayye, people say, 'the quenching of personality, the quenching of personality.'
 
-What does the Buddha call the quenching of identity?"
+What does the Buddha call the quenching of personality?"
 
 "Friend Visākha, it is the complete fading and quenching of that very ignorant
 wanting: giving it up, relinquishing it, freedom, non-attachment.
 
-This, friend Visākha, is what the Buddha calls the quenching of identity."
+This, friend Visākha, is what the Buddha calls the quenching of personality."
 
-### How to Quench Identity Again
+### How to Quench Personality Again
 
-"Ayye, people say, 'how to quench identity again,
-how to quench identity again.'
+"Ayye, people say, 'how to quench personality again,
+how to quench personality again.'
 
-What does the Buddha call how to quench identity again?"
+What does the Buddha call how to quench personality again?"
 
 "Friend Visākha, it is just this noble eightfold path:
 
@@ -98,7 +98,7 @@ What does the Buddha call how to quench identity again?"
 - right remembering
 - right collectedness
 
-This, friend Visākha, is what the Buddha calls how to quench identity again."
+This, friend Visākha, is what the Buddha calls how to quench personality again."
 
 ### Grasping
 
@@ -111,9 +111,9 @@ nor is it separate from them.
 The desire and passion in regard to the five grasped-at heaps: that is the
 grasping there."
 
-### Identity View
+### Personality Belief
 
-"But, Ayye, how does identity view come to be?"
+"But, Ayye, how does personality belief come to be?"
 
 "Friend Visākha, an unlearned ordinary person, someone who has not seen the
 noble ones, who is unskilled and untrained in the noble Dhamma, someone who has
@@ -134,9 +134,9 @@ things together.
 That person regards knowing as self, or self as having knowing, or knowing as
 in self, or self as in knowing.
 
-This, friend Visākha, is how identity view comes to be."
+This, friend Visākha, is how personality belief comes to be."
 
-"But, Ayye, how does identity view not come to be?"
+"But, Ayye, how does personality belief not come to be?"
 
 "Friend Visākha, a learned noble disciple, someone who has seen the noble ones,
 who is skilled and trained in the noble Dhamma, someone who has seen true
@@ -157,7 +157,7 @@ as in putting things together.
 That disciple does not regard knowing as self, or self as having knowing, or
 knowing as in self, or self as in knowing.
 
-This, friend Visākha, is how identity view does not come to be."
+This, friend Visākha, is how personality belief does not come to be."
 
 ### The Noble Eightfold Path
 

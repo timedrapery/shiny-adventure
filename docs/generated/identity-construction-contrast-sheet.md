@@ -3,8 +3,8 @@
 - `diṭṭhi`: `view`
 - `diṭṭhupādāna`: `grasping at views`
 - `attavādupādāna`: `grasping at self-doctrine`
-- `sakkāya`: `identity`
-- `sakkāya-diṭṭhi`: `identity view`
+- `sakkāya`: `personality`
+- `sakkāya-diṭṭhi`: `personality belief`
 - `māna`: `conceit`
 - `asmimāna`: `conceit 'I am'`
 

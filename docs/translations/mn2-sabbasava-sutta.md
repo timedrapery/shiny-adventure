@@ -213,7 +213,7 @@ He wisely attends:
 
 When he attends wisely in this way, three fetters are abandoned:
 
-- identity view
+- personality belief
 - doubt
 - grasping at habits and observances
 

@@ -14,7 +14,7 @@
   `contact`; `vedanā` is `feeling` in the main chain and in the three
   register lines, `pleasant feeling`, `unpleasant feeling`, and `mixed
   feeling`; `taṇhā` is rendered `ignorant wanting`; `sakkāya` is rendered
-  `identity`; `anattā` is rendered `not-self`; and `dhamma` remains
+  `personality`; `anattā` is rendered `not-self`; and `dhamma` remains
   untranslated where English would narrow it too fast.
 - This is the first stable study edition of the repository's MN 148
   translation surface.
@@ -315,9 +315,9 @@ So mind is not-self; dhammas are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
-### The Method of Practice Leading to the Arising of Identity
+### The Method of Practice Leading to the Arising of Personality
 
-"Bhikkhus, this is the method of practice leading to the arising of identity:
+"Bhikkhus, this is the method of practice leading to the arising of personality:
 
 they regard the eye like this: 'This is mine, I am this, this is my self.'
 
@@ -354,9 +354,9 @@ self.'
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
 self.'"
 
-### The Method of Practice Leading to the Quenching of Identity
+### The Method of Practice Leading to the Quenching of Personality
 
-"Bhikkhus, this is the method of practice leading to the quenching of identity:
+"Bhikkhus, this is the method of practice leading to the quenching of personality:
 
 they regard the eye like this: 'This is not mine, I am not this, this is not my
 self.'

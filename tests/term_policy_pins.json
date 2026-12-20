@@ -316,9 +316,9 @@
      "major/ditthi": {"preferred_translation": "view", "discouraged_translations includes": ["wrong view"]},
      "major/ditthupadana": {"preferred_translation": "grasping at views"}
    }},
-  {"group": "identity_construction", "rule": "sakkaya prefers identity with personal identity as controlled alternate",
+  {"group": "identity_construction", "rule": "sakkaya prefers personality with personal identity as controlled alternate",
    "terms": {
-     "major/sakkaya": {"preferred_translation": "identity", "alternative_translations includes": ["personal identity"], "discouraged_translations includes": ["self"]}
+     "major/sakkaya": {"preferred_translation": "personality", "alternative_translations includes": ["personal identity"], "discouraged_translations includes": ["self"]}
    }},
   {"group": "kama", "rule": "kama headword is governed as sensuality",
    "terms": {
