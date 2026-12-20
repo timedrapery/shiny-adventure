@@ -55,7 +55,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside."
 
 ### Contemplation of Body
@@ -269,15 +269,15 @@ anything and do not grasp at anything in the world.
 That is how a bhikkhu remains observing the heart in relation to the
 heart."
 
-### Contemplation of Dhammas
+### Contemplation of Things
 
 #### The Five Hindrances
 
-"And how does a bhikkhu remain observing dhammas among dhammas?
+"And how does a bhikkhu remain observing things among things?
 
-A bhikkhu remains observing dhammas among dhammas in the five hindrances.
+A bhikkhu remains observing things among things in the five hindrances.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five
+And how does a bhikkhu remain observing things among things in the five
 hindrances?
 
 When wishful thinking—thinking about how you want things to be different from
@@ -312,19 +312,19 @@ unarisen doubtful thinking arises, how arisen doubtful thinking is
 given up, and how abandoned doubtful thinking does not arise again in the
 future.
 
-Then they remain observing dhammas as internal, observing dhammas as external,
-and observing dhammas as both internal and external. They remain observing
-arising qualities in dhammas, vanishing qualities in dhammas, and both arising
-and vanishing qualities in dhammas. Or remembering is simply present: 'There
-are dhammas,' just enough for knowing and for remembering. They stay without
+Then they remain observing things as internal, observing things as external,
+and observing things as both internal and external. They remain observing
+arising qualities in things, vanishing qualities in things, and both arising
+and vanishing qualities in things. Or remembering is simply present: 'There
+are things,' just enough for knowing and for remembering. They stay without
 depending on anything and do not grasp at anything in the world."
 
 #### The Five Grasped-at Heaps
 
-"Again, a bhikkhu remains observing dhammas among dhammas in the five
+"Again, a bhikkhu remains observing things among things in the five
 grasped-at heaps.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five
+And how does a bhikkhu remain observing things among things in the five
 grasped-at heaps?
 
 A bhikkhu discerns:
@@ -340,17 +340,17 @@ A bhikkhu discerns:
 - 'This is knowing; this is the arising of knowing; this is the vanishing of
   knowing.'
 
-[The same dhammas refrain follows here: internal, external, and both;
-arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
+[The same refrain for things follows here: internal, external, and both;
+arising, vanishing, and both; 'There are things,' just enough for knowing and
 remembering; without depending on anything and without grasping at anything in
 the world.]"
 
 #### The Six Internal Sense Gates and External Sense Fields
 
-"Again, a bhikkhu remains observing dhammas among dhammas in the six internal
+"Again, a bhikkhu remains observing things among things in the six internal
 sense gates and external sense fields.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the six
+And how does a bhikkhu remain observing things among things in the six
 internal sense gates and external sense fields?
 
 A bhikkhu discerns the eye, visible forms, and the fetter that arises dependent
@@ -360,18 +360,18 @@ is given up, and how an abandoned fetter does not arise again in the future.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-They discern the mind, dhammas, and the fetter that arises dependent on both.
+They discern the mind, things, and the fetter that arises dependent on both.
 They also discern how an unarisen fetter arises, how an arisen fetter is given
 up, and how an abandoned fetter does not arise again in the future.
 
-[The same dhammas refrain follows here.]"
+[The same refrain for things follows here.]"
 
 #### The Seven Awakening Factors
 
-"Again, a bhikkhu remains observing dhammas among dhammas in the seven
+"Again, a bhikkhu remains observing things among things in the seven
 awakening factors.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the seven
+And how does a bhikkhu remain observing things among things in the seven
 awakening factors?
 
 When the remembering awakening factor is present internally, they discern: 'The
@@ -385,14 +385,14 @@ the energy awakening factor, the joy awakening factor, the relaxation
 awakening factor, the collectedness awakening factor, and the dynamic
 balance awakening factor.
 
-[The same dhammas refrain follows here.]"
+[The same refrain for things follows here.]"
 
 #### The Four Noble Truths
 
-"Again, a bhikkhu remains observing dhammas among dhammas in the four noble
+"Again, a bhikkhu remains observing things among things in the four noble
 truths.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the four noble
+And how does a bhikkhu remain observing things among things in the four noble
 truths?
 
 A bhikkhu discerns as they have come to be:
@@ -402,14 +402,14 @@ A bhikkhu discerns as they have come to be:
 - 'This is the quenching of dissatisfaction.'
 - 'This is the method of practice leading to the quenching of dissatisfaction.'
 
-Then they remain observing dhammas as internal, observing dhammas as external,
-and observing dhammas as both internal and external. They remain observing
-arising qualities in dhammas, vanishing qualities in dhammas, and both arising
-and vanishing qualities in dhammas. Or remembering is simply present: 'There
-are dhammas,' just enough for knowing and for remembering. They stay without
+Then they remain observing things as internal, observing things as external,
+and observing things as both internal and external. They remain observing
+arising qualities in things, vanishing qualities in things, and both arising
+and vanishing qualities in things. Or remembering is simply present: 'There
+are things,' just enough for knowing and for remembering. They stay without
 depending on anything and do not grasp at anything in the world.
 
-That is how a bhikkhu remains observing dhammas among dhammas."
+That is how a bhikkhu remains observing things among things."
 
 ### The Promised Fruits
 

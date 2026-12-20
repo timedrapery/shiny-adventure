@@ -194,11 +194,11 @@ to the heart, ardent, with clear knowing, with remembering, and with coveting
 and distress about the world put aside.
 
 "Whenever a bhikkhu trains in observing impermanence, or fading, or quenching,
-or relinquishment, then they remain observing dhammas among dhammas, ardent,
+or relinquishment, then they remain observing things among things, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside. Once they have seen with discernment the abandoning of
 coveting and distress, they look on carefully with dynamic balance. Therefore
-they remain observing dhammas among dhammas, ardent, with clear knowing, with
+they remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 "That is how ānāpānasati, when developed and cultivated, fulfills the four
@@ -216,11 +216,11 @@ When remembering is present and does not slip, the remembering awakening factor
 is aroused. They develop it, and it comes to fulfillment through development.
 
 "Living in that way, with remembering present, they discern, investigate, and
-thoroughly examine that dhamma. Then the awakening factor of discernment of
+thoroughly examine that thing. Then the awakening factor of discernment of
 qualities is aroused. They develop it, and it comes to
 fulfillment through development.
 
-"As they discern, investigate, and thoroughly examine that dhamma with
+"As they discern, investigate, and thoroughly examine that thing with
 discernment, energy is aroused and does not slacken. Then the energy awakening
 factor is aroused. They develop it, and it comes to fulfillment
 through development.
@@ -242,8 +242,8 @@ Then the dynamic balance awakening factor is aroused. They develop it,
 and it comes to fulfillment through development.
 
 "The same is true when a bhikkhu remains observing feeling in relation
-to feeling, the heart in relation to the heart, or dhammas among
-dhammas, ardent, with clear knowing, with remembering, and with coveting and
+to feeling, the heart in relation to the heart, or things among
+things, ardent, with clear knowing, with remembering, and with coveting and
 distress about the world put aside.
 
 "That is how the four establishments of remembering, when developed and

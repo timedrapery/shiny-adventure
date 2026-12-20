@@ -1029,7 +1029,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 That is how a bhikkhu remembers.
@@ -1236,7 +1236,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 That is how a bhikkhu lives with themselves as their island, themselves as

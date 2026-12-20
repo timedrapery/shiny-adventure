@@ -4,24 +4,25 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "dhamma sphere",
-  "preferred_translation": "dhamma sense field",
+  "preferred_translation": "sense field of things",
   "alternative_translations": [
+    "dhamma sense field",
     "phenomena cognitive realm"
   ],
   "discouraged_translations": [
     "dhamma base"
   ],
   "untranslated_preferred": false,
-  "definition": "Dhammas as the mind-object field.",
-  "notes": "Keeps the mind-object field aligned with the ayatana family under sense-field language and pairs it with the mind field and mind-contact rather than turning the term into a vague abstract realm.",
+  "definition": "Things as the mind-object field.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): lower-case dhammas are things, so this external field is the 'sense field of things'. The paragraph below records the earlier reasoning. Keeps the mind-object field aligned with the ayatana family under sense-field language and pairs it with the mind field and mind-contact rather than turning the term into a vague abstract realm.",
   "related_terms": [
     "manayatana",
     "mano-samphassa"
   ],
   "example_phrases": [
     {
-      "pali": "dhamm\u0101yatana\u1e43",
-      "translation": "the dhamma sense field",
+      "pali": "dhammāyatanaṃ",
+      "translation": "the sense field of things",
       "notes": "Shows the object-side field in the twelve-field analysis.",
       "source": "MN 148"
     }

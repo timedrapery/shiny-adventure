@@ -25,7 +25,7 @@
 
 **273** Of paths, the eightfold is the best;
 of truths, the four statements;
-of dhammas, fading is the best;
+of things, fading is the best;
 and of those who walk on two feet, the one with vision.
 
 **274** This is the path; there is no other
@@ -53,7 +53,7 @@ when someone sees this with discernment,
 they grow disenchanted with dissatisfaction.
 This is the path to purity.
 
-**279** 'All phenomena are not-self':
+**279** 'All things are not-self':
 when someone sees this with discernment,
 they grow disenchanted with dissatisfaction.
 This is the path to purity.

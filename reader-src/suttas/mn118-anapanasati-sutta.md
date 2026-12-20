@@ -201,11 +201,11 @@ to the heart, ardent, with clear knowing, with remembering, and with coveting
 and distress about the world put aside.
 
 "Whenever a bhikkhu trains in observing impermanence, or fading, or quenching,
-or relinquishment, then they remain observing dhammas among dhammas, ardent,
+or relinquishment, then they remain observing things among things, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside. Once they have seen with discernment the abandoning of
 coveting and distress, they look on carefully with dynamic balance. Therefore
-they remain observing dhammas among dhammas, ardent, with clear knowing, with
+they remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 "That is how ānāpānasati, when developed and cultivated, fulfills the four
@@ -223,11 +223,11 @@ When remembering is present and does not slip, the remembering awakening factor
 is aroused. They develop it, and it comes to fulfillment through development.
 
 "Living in that way, with remembering present, they discern, investigate, and
-thoroughly examine that dhamma. Then the awakening factor of discernment of
+thoroughly examine that thing. Then the awakening factor of discernment of
 qualities is aroused. They develop it, and it comes to
 fulfillment through development.
 
-"As they discern, investigate, and thoroughly examine that dhamma with
+"As they discern, investigate, and thoroughly examine that thing with
 discernment, energy is aroused and does not slacken. Then the energy awakening
 factor is aroused. They develop it, and it comes to fulfillment
 through development.
@@ -249,8 +249,8 @@ Then the dynamic balance awakening factor is aroused. They develop it,
 and it comes to fulfillment through development.
 
 "The same is true when a bhikkhu remains observing feeling in relation
-to feeling, the heart in relation to the heart, or dhammas among
-dhammas, ardent, with clear knowing, with remembering, and with coveting and
+to feeling, the heart in relation to the heart, or things among
+things, ardent, with clear knowing, with remembering, and with coveting and
 distress about the world put aside.
 
 "That is how the four establishments of remembering, when developed and
@@ -285,7 +285,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (37)</summary>
+<summary>Words used in this translation (36)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -311,8 +311,6 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -369,7 +367,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn118-anapanasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `dd93f3d4`
+- **Text last revised:** 2026-12-20 · body version `bb2f7c32`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20118) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -397,7 +395,6 @@ Buddha had said.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.

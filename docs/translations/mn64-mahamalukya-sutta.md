@@ -78,8 +78,8 @@ how could personality belief arise in that child?
 
 Yet the underlying tendency toward personality belief lies underneath.
 
-A young, tender infant lying on its back does not even have dhammas. So how
-could doubt about dhammas arise in that child?
+A young, tender infant lying on its back does not even have the idea of things.
+So how could doubt about things arise in that child?
 
 Yet the underlying tendency toward doubt lies underneath.
 
@@ -123,9 +123,9 @@ who is unskilled and untrained in the noble Dhamma, someone who has not seen
 true persons, who is unskilled and untrained in the true person's Dhamma, lives
 with a heart overwhelmed by personality belief, possessed by personality belief.
 
-When personality belief has arisen, that person does not discern its escape as it
-has come to be. For that person, personality belief is firmly established, not
-brought under training, a lower fetter.
+When personality belief has arisen, that person does not discern its escape as
+it has come to be. For that person, personality belief is firmly established,
+not brought under training, a lower fetter.
 
 That person lives with a heart overwhelmed by doubt,
 possessed by doubt.
@@ -270,23 +270,23 @@ person.
 
 ### The First Mental Theme
 
-"Ānanda, what is the path, what is the method of practice for abandoning the five
-lower fetters?
+"Ānanda, what is the path, what is the method of practice for abandoning the
+five lower fetters?
 
 Ānanda, with seclusion from supports, with the abandoning of unwholesome
-dhammas, and with the complete calming of bodily heaviness, quite secluded
-from sensuality, secluded from unwholesome dhammas, a bhikkhu enters and
+things, and with the complete calming of bodily heaviness, quite secluded
+from sensuality, secluded from unwholesome things, a bhikkhu enters and
 remains in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
 Whatever is there connected with form, feeling, recognition, putting
-things together, and knowing: that bhikkhu observes those dhammas as
+things together, and knowing: that bhikkhu observes those things as
 impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
 as affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas.
+They turn the heart back from those things.
 
-Once they have turned the heart back from those dhammas, they bring the
+Once they have turned the heart back from those things, they bring the
 heart to the element of the deathless:
 
 'This is peace. This is refined: the calming of all constructions, the
@@ -313,11 +313,11 @@ Again, a bhikkhu enters and remains in the third mental theme.
 Again, a bhikkhu enters and remains in the fourth mental theme.
 
 In each case, whatever is there connected with form, feeling,
-recognition, putting things together, and knowing, they observe those dhammas
+recognition, putting things together, and knowing, they observe those things
 as impermanent, as dissatisfaction, as disease, as a boil, as a dart, as
 misery, as affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas and bring it to the element
+They turn the heart back from those things and bring it to the element
 of the deathless:
 
 'This is peace. This is refined: the calming of all constructions, the
@@ -341,11 +341,11 @@ diversity, a bhikkhu enters and remains in the sphere of boundless space,
 aware that 'space is boundless.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas as impermanent, as
+together, and knowing, they observe those things as impermanent, as
 dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
 alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas and bring it to the element
+They turn the heart back from those things and bring it to the element
 of the deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not
@@ -362,8 +362,8 @@ bhikkhu enters and remains in the sphere of boundless knowing, aware that
 'knowing is boundless.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas in the same way, turn the
-heart back from those dhammas, and bring it to the element of the
+together, and knowing, they observe those things in the same way, turn the
+heart back from those things, and bring it to the element of the
 deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not
@@ -380,8 +380,8 @@ bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
 nothing.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas in the same way, turn the
-heart back from those dhammas, and bring it to the element of the
+together, and knowing, they observe those things in the same way, turn the
+heart back from those things, and bring it to the element of the
 deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not

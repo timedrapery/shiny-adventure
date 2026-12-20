@@ -6,8 +6,8 @@
   "literal_meaning": "what is borne or held; principle, phenomenon, teaching",
   "preferred_translation": "dhamma",
   "alternative_translations": [
+    "thing",
     "teaching",
-    "phenomenon",
     "quality",
     "nature",
     "law",
@@ -16,12 +16,12 @@
     "ideas"
   ],
   "discouraged_translations": [
-    "thing"
+    "phenomenon"
   ],
   "untranslated_preferred": true,
   "gloss_on_first_occurrence": "dhamma (teaching, phenomenon, quality, nature, or law depending on context)",
   "definition": "A highly context-sensitive term that can refer to the teaching, a phenomenon, a quality, nature, lawful pattern, duty, or result depending on context.",
-  "notes": "OSF editorial authority now treats Dhammarato and Buddhadasa Bhikkhu as the primary guides for this term. The repository still leaves dhamma untranslated by default because the term remains too broad for a single English replacement, but the interpretive center has shifted: Dhammarato strongly normalizes everyday practical use of dhamma, while Buddhadasa strongly supports its senses of nature, lawful process, and practical truth. Secondary profiles may still inform alternates, but they no longer govern the handling of dhamma. The OSF publication What Is And Is Not The Path strongly reinforces dhamma as something to do, verify, and live here-now rather than a theory to admire. The Idappaccayatā practical talk profile adds a controlled support layer here by making explicit a four-part explanatory framework sometimes active in Buddhadāsa-line prose: dhamma can name nature, the law of nature, the duty in line with that law, and the fruit of acting in line with or against it. The repository preserves that as translator-facing doctrinal guidance, not as a rule that one English word should cover all four senses at once. Translators should not force one English equivalent through an entire passage when the referent changes, but they should also not drift between teaching, phenomenon, quality, nature, law, duty, fruit, and untranslated dhamma without a clear contextual reason.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): 'Dhamma' with a capital is reality and the teaching; 'dhamma' in lower case is a thing. Untranslated lower-case 'dhammas' and 'phenomena' became 'things' ('All things are not-self'); 'qualities' may stay where it reads naturally. The paragraph below records the earlier reasoning. OSF editorial authority now treats Dhammarato and Buddhadasa Bhikkhu as the primary guides for this term. The repository still leaves dhamma untranslated by default because the term remains too broad for a single English replacement, but the interpretive center has shifted: Dhammarato strongly normalizes everyday practical use of dhamma, while Buddhadasa strongly supports its senses of nature, lawful process, and practical truth. Secondary profiles may still inform alternates, but they no longer govern the handling of dhamma. The OSF publication What Is And Is Not The Path strongly reinforces dhamma as something to do, verify, and live here-now rather than a theory to admire. The Idappaccayatā practical talk profile adds a controlled support layer here by making explicit a four-part explanatory framework sometimes active in Buddhadāsa-line prose: dhamma can name nature, the law of nature, the duty in line with that law, and the fruit of acting in line with or against it. The repository preserves that as translator-facing doctrinal guidance, not as a rule that one English word should cover all four senses at once. Translators should not force one English equivalent through an entire passage when the referent changes, but they should also not drift between teaching, phenomenon, quality, nature, law, duty, fruit, and untranslated dhamma without a clear contextual reason.",
   "context_rules": [
     {
       "context": "In source-facing contexts where the term is too broad or loaded for a single English equivalent",
@@ -34,9 +34,9 @@
       "notes": "Use when the referent is the teaching as such rather than an item of analysis."
     },
     {
-      "context": "In analytical contexts where the term refers to experiential or doctrinal items",
-      "rendering": "phenomenon",
-      "notes": "Use this when analytic English is clearer than the untranslated term."
+      "context": "In analytical contexts where lower-case dhamma refers to experiential or doctrinal items (dhammas are just things)",
+      "rendering": "thing",
+      "notes": "Use 'things' for the plural, as in 'All things are not-self' and 'observing things among things'. 'Qualities' may stay where it reads naturally."
     },
     {
       "context": "When the term names a moral or mental characteristic",
@@ -104,13 +104,13 @@
   "example_phrases": [
     {
       "pali": "dhammānudhammappaṭipatti",
-      "translation": "practicing in line with the dhamma",
+      "translation": "practicing in line with the Dhamma",
       "notes": "Shows a source-facing example where untranslated dhamma remains the safest choice. The fourth factor of stream-entry.",
       "source": "SN 55.5"
     },
     {
       "pali": "dhammesu dhammānupassī viharati",
-      "translation": "one remains observing dhammas among dhammas",
+      "translation": "one remains observing things among things",
       "notes": "Shows why the term often needs contextual handling rather than a single fixed English equivalent. MN 10 carries the same line as DN 22 and is a governed surface.",
       "source": "MN 10"
     }

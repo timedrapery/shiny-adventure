@@ -7,4 +7,4 @@
 | nose gate | odor sense field | nose-contact |
 | tongue gate | taste sense field | tongue-contact |
 | body gate | tangible sense field | body-contact |
-| mind gate | dhamma sense field | mind-contact |
+| mind gate | sense field of things | mind-contact |

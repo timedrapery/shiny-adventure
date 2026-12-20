@@ -70,7 +70,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "gandhayatana": "odor sense field",
     "rasayatana": "taste sense field",
     "photthabbatana": "tangible sense field",
-    "dhammayatana": "dhamma sense field",
+    "dhammayatana": "sense field of things",
     "cakkhu-samphassa": "eye-contact",
     "sota-samphassa": "ear-contact",
     "ghana-samphassa": "nose-contact",

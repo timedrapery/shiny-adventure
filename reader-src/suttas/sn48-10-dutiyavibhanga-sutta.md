@@ -89,7 +89,7 @@ They remain observing feeling ...
 
 They remain observing the heart ...
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 Bhikkhus, this is called the faculty of remembering.
@@ -101,7 +101,7 @@ And what is the faculty of collectedness, bhikkhus?
 A noble disciple makes relinquishment the object, gains collectedness,
 gains directness of heart.
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, they enter
+Quite secluded from sensuality, secluded from unwholesome things, they enter
 and remain in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
@@ -214,7 +214,7 @@ Bhikkhus, these are the five faculties."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn48-10-dutiyavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7dd2a747`
+- **Text last revised:** 2026-12-20 · body version `4d355605`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2048.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

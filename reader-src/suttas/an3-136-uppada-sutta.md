@@ -18,7 +18,7 @@ quoted.
 
 It makes three claims. Everything that has been *put together* is
 impermanent. Everything that has been put together is unsatisfactory. And
-all phenomena are not-self.
+all things are not-self.
 
 The frame around each claim matters as much as the claim. These things hold
 whether or not a Buddha ever appears. A Buddha does not make them true. He
@@ -46,10 +46,10 @@ it down, and makes it plain: 'All that has been put together is
 unsatisfactory.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All phenomena are not-self. A
+the pattern, the regularity of the pattern. All things are not-self. A
 Tathāgata awakens to this and breaks through to it. Once he has, he tells it,
 teaches it, makes it known, sets it out, reveals it, breaks it down, and makes
-it plain: 'All phenomena are not-self.'"
+it plain: 'All things are not-self.'"
 
 The fourth discourse is finished.
 
@@ -76,7 +76,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-136-uppada-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `e02e5035`
+- **Text last revised:** 2026-12-20 · body version `0885e027`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.136) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

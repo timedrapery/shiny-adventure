@@ -271,16 +271,16 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [devaputta](../../terms/minor/devaputta.json) | devaputta | deva youth | reviewed | persons |
 | [devatanussati](../../terms/minor/devatanussati.json) | devatānussati | recollection of devas | reviewed | core-practice |
 | [dhamma-tanha](../../terms/minor/dhamma-tanha.json) | dhamma-tanha | craving for mind-objects | reviewed | core-doctrine, mental-qualities |
-| [dhammacakkhu](../../terms/minor/dhammacakkhu.json) | dhammacakkhu | dhamma eye | reviewed | liberation, core-doctrine, translation-sensitive |
+| [dhammacakkhu](../../terms/minor/dhammacakkhu.json) | dhammacakkhu | Dhamma eye | reviewed | liberation, core-doctrine, translation-sensitive |
 | [dhammaniyama](../../terms/minor/dhammaniyama.json) | dhammaniyāma | lawful patterning | reviewed | core-doctrine |
 | [dhammaniyamata](../../terms/minor/dhammaniyamata.json) | dhammaniyāmatā | regularity of dhamma | reviewed | core-doctrine |
-| [dhammanupassana](../../terms/minor/dhammanupassana.json) | dhammānupassanā | contemplation of dhammas | reviewed | core-practice, translation-sensitive |
-| [dhammanussati](../../terms/minor/dhammanussati.json) | dhammānussati | recollection of the dhamma | reviewed | core-practice, translation-sensitive |
+| [dhammanupassana](../../terms/minor/dhammanupassana.json) | dhammānupassanā | contemplation of things | reviewed | core-practice, translation-sensitive |
+| [dhammanussati](../../terms/minor/dhammanussati.json) | dhammānussati | recollection of the Dhamma | reviewed | core-practice, translation-sensitive |
 | [dhammata](../../terms/minor/dhammata.json) | dhammatā | lawfulness | reviewed | core-doctrine |
 | [dhammatthiti](../../terms/minor/dhammatthiti.json) | dhammatthiti | stability of the pattern | reviewed | core-doctrine |
 | [dhammavicaya-sambojjhanga](../../terms/minor/dhammavicaya-sambojjhanga.json) | dhammavicayasambojjhaṅga | discernment-of-qualities awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [dhammavinaya](../../terms/minor/dhammavinaya.json) | dhammavinaya | teaching and discipline | reviewed | core-doctrine, translation-sensitive |
-| [dhammayatana](../../terms/minor/dhammayatana.json) | dhammāyatana | dhamma sense field | reviewed | sense-fields, translation-sensitive |
+| [dhammayatana](../../terms/minor/dhammayatana.json) | dhammāyatana | sense field of things | reviewed | sense-fields, translation-sensitive |
 | [dharma](../../terms/minor/dharma.json) | dharma | dharma | reviewed | core-doctrine, translation-sensitive |
 | [dhatu](../../terms/minor/dhatu.json) | dhātu | element | reviewed | core-doctrine |
 | [dhita](../../terms/minor/dhita.json) | dhītā | daughter | reviewed | persons |
@@ -741,7 +741,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
 | [sabbaloke-anabhirata-sanna](../../terms/minor/sabbaloke-anabhirata-sanna.json) | sabbaloke-anabhirata-sanna | recognition of no delight in the whole world | reviewed | meditative-development, liberation |
-| [sabbe-dhamma-anatta](../../terms/minor/sabbe-dhamma-anatta.json) | sabbe dhammā anattā | all phenomena are not-self | reviewed | three-marks, formula, translation-sensitive |
+| [sabbe-dhamma-anatta](../../terms/minor/sabbe-dhamma-anatta.json) | sabbe dhammā anattā | all things are not-self | reviewed | three-marks, formula, translation-sensitive |
 | [sabha](../../terms/minor/sabha.json) | sabhā | hall | reviewed | core-doctrine |
 | [saccato-thetato](../../terms/minor/saccato-thetato.json) | saccato thetato | as something true and real | reviewed | five-heaps, tathagata, translation-sensitive |
 | [sadda-tanha](../../terms/minor/sadda-tanha.json) | sadda-tanha | craving for sounds | reviewed | core-doctrine, mental-qualities |
@@ -1009,7 +1009,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vivekaja-piti-sukha](../../terms/minor/vivekaja-piti-sukha.json) | vivekaja-piti-sukha | joy and satisfaction born of seclusion | reviewed | jhana-factors, meditative-development |
 | [vivekaja](../../terms/minor/vivekaja.json) | vivekaja | born of seclusion | reviewed | meditative-development |
 | [vivekanissita](../../terms/minor/vivekanissita.json) | vivekanissita | based on seclusion | reviewed | meditative-development |
-| [vivicceva-kamehi-vivicca-akusalehi-dhammehi](../../terms/minor/vivicceva-kamehi-vivicca-akusalehi-dhammehi.json) | vivicceva kāmehi vivicca akusalehi dhammehi | quite secluded from sensuality, secluded from unwholesome dhammas | reviewed | jhana-factors, meditative-development, translation-sensitive |
+| [vivicceva-kamehi-vivicca-akusalehi-dhammehi](../../terms/minor/vivicceva-kamehi-vivicca-akusalehi-dhammehi.json) | vivicceva kāmehi vivicca akusalehi dhammehi | quite secluded from sensuality, secluded from unwholesome things | reviewed | jhana-factors, meditative-development, translation-sensitive |
 | [vossaggaparinami](../../terms/minor/vossaggaparinami.json) | vossaggapariṇāmi | culminating in relinquishment | stable | core-practice, translation-sensitive |
 
 ## Y

@@ -354,11 +354,11 @@ side.
 
 ### The Great Forty Cannot Be Rolled Back
 
-"This dhamma exposition called 'The Great Forty' has been set rolling, and it
+"This Dhamma exposition called 'The Great Forty' has been set rolling, and it
 cannot be rolled back by any renunciant or brahmin, any god, Māra, Brahmā, or
 anyone at all in the world.
 
-"If any renunciant or brahmin should imagine that this dhamma exposition
+"If any renunciant or brahmin should imagine that this Dhamma exposition
 called
 'The Great Forty' ought to be criticized and rejected, then already in this
 very life ten legitimate grounds for rebuttal and criticism would come upon
@@ -400,7 +400,7 @@ brahmins of wrong knowledge.
 "If they criticize right release, then they honor and praise renunciants and
 brahmins of wrong release.
 
-"If any renunciant or brahmin should think that this dhamma exposition called
+"If any renunciant or brahmin should think that this Dhamma exposition called
 'The
 Great Forty' ought to be criticized and rejected, then already in this very
 life these ten legitimate grounds of rebuttal and criticism would come upon
@@ -433,8 +433,8 @@ Buddha had said.
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
+<dt><dfn>Dhamma</dfn></dt>
+<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -483,7 +483,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn117-mahacattarisaka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `10f49159`
+- **Text last revised:** 2026-12-20 · body version `0d9c16d2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20117) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -506,7 +506,7 @@ Buddha had said.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
+*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.

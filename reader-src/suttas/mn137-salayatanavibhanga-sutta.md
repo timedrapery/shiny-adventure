@@ -7,7 +7,7 @@
 
 *MN 137, the Saḷāyatanavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,424 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,425 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -72,7 +72,7 @@ That is why it was said.
 "'The six external sense fields should be known' was said. Why was that said?
 
 'The form field, sound field, smell field, taste field, tangible field, and
-dhamma field: these are the six external sense fields to be known.'
+field of things: these are the six external sense fields to be known.'
 
 That is why it was said.
 
@@ -106,8 +106,8 @@ dynamic balance.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-When someone knows a dhamma with the mind, they mentally explore a dhamma that
-supports gladness, a dhamma that supports distress, and a dhamma that supports
+When someone knows a thing with the mind, they mentally explore a thing that
+supports gladness, a thing that supports distress, and a thing that supports
 dynamic balance.
 
 So there are six explorations of gladness, six explorations of distress, and
@@ -137,10 +137,10 @@ gladness is called gladness tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-For dhammas knowable by the mind that are wished for, loved, agreeable,
+For things knowable by the mind that are wished for, loved, agreeable,
 delightful, charming, and bound up with worldly bait, gladness arises either
 when a person obtains them, when they reflect on having obtained them, or when
-they recall dhammas once obtained but now past, ended, and changed. That kind
+they recall things once obtained but now past, ended, and changed. That kind
 of gladness is called gladness tied to the household life.
 
 These are the six gladnesses tied to the household life.
@@ -157,8 +157,8 @@ renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.'
 Gladness arises from that. That kind of gladness is called gladness tied to
 renunciation.
@@ -177,10 +177,10 @@ That kind of distress is called distress tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-For dhammas knowable by the mind that are wished for, loved, agreeable,
+For things knowable by the mind that are wished for, loved, agreeable,
 delightful, charming, and bound up with worldly bait, distress arises either
 when a person does not obtain them, when they reflect on not having obtained
-them, or when they recall dhammas once obtained but now past, ended, and
+them, or when they recall things once obtained but now past, ended, and
 changed. That kind of distress is called distress tied to the household life.
 
 These are the six distresses tied to the household life.
@@ -201,8 +201,8 @@ renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.' Then
 they arouse longing for the unsurpassed releases: 'When will I enter and remain
 in that field where the noble ones now enter and remain?'
@@ -224,10 +224,10 @@ it is called dynamic balance tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing a dhamma with the mind, dynamic balance arises in a foolish,
+Knowing a thing with the mind, dynamic balance arises in a foolish,
 confused, ordinary, unlearned person who has not conquered the bounds or the
 results and does not see the danger. That dynamic balance does not go beyond
-the dhamma. So it is called dynamic balance tied to the household life.
+the thing. So it is called dynamic balance tied to the household life.
 
 These are the six dynamic balances tied to the household life.
 
@@ -243,10 +243,10 @@ called dynamic balance tied to renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.'
-Dynamic balance arises from that. That dynamic balance goes beyond the dhamma.
+Dynamic balance arises from that. That dynamic balance goes beyond the thing.
 So it is called dynamic balance tied to renunciation.
 
 These are the six dynamic balances tied to renunciation.
@@ -393,7 +393,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (24)</summary>
+<summary>Words used in this translation (23)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -407,8 +407,6 @@ Buddha had said.
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
@@ -451,7 +449,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn137-salayatanavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a272054e`
+- **Text last revised:** 2026-12-20 · body version `6a0a9aba`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20137) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -474,7 +472,6 @@ Buddha had said.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.

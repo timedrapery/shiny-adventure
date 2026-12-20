@@ -44,8 +44,8 @@ finished, he sat down to one side and said to the Buddha:
 
 "Master Gotama, the brahmins say:
 
-'A householder succeeds in this skillful dhamma. A renunciate does not
-succeed in this skillful dhamma.'
+'A householder succeeds in this skillful Dhamma. A renunciate does not
+succeed in this skillful Dhamma.'
 
 What does Master Gotama say about this?"
 
@@ -53,10 +53,10 @@ What does Master Gotama say about this?"
 
 I do not praise wrong practice in either householders or renunciates. Because
 of wrong practice, neither householders nor renunciates succeed in this
-skillful dhamma.
+skillful Dhamma.
 
 I praise right practice in both householders and renunciates. Because of right
-practice, both householders and renunciates succeed in this skillful dhamma."
+practice, both householders and renunciates succeed in this skillful Dhamma."
 
 ### Work With Many Or Few Responsibilities
 
@@ -104,23 +104,23 @@ it fails it bears little fruit, but when it succeeds it bears great fruit."
 
 ### The Brahmins' Five Grounds
 
-"Master Gotama, the brahmins lay down five dhammas for making merit and for
+"Master Gotama, the brahmins lay down five things for making merit and for
 succeeding in what is skillful."
 
 "If you do not mind, tell this assembly about them."
 
 "Not at all, Master Gotama, when you or someone like you is sitting here."
 
-"Master Gotama, the brahmins lay down truth as the first dhamma for making
+"Master Gotama, the brahmins lay down truth as the first thing for making
 merit and for succeeding in what is skillful. They lay down austerity as the
 second. They lay down chaste conduct as the third. They lay down recitation as
-the fourth. They lay down generosity as the fifth. These are the five dhammas
+the fourth. They lay down generosity as the fifth. These are the five things
 that the brahmins lay down for making merit and for succeeding in what is
 skillful. What does Master Gotama say about this?"
 
 "Student, is there even one brahmin who says:
 
-'I declare the result of these five dhammas after realizing it for myself by
+'I declare the result of these five things after realizing it for myself by
 direct knowing'?"
 
 "No, Master Gotama."
@@ -128,7 +128,7 @@ direct knowing'?"
 "Is there even one teacher of the brahmins, or a teacher's teacher, or anyone
 back through seven generations of teachers, who says:
 
-'I declare the result of these five dhammas after realizing it for myself by
+'I declare the result of these five things after realizing it for myself by
 direct knowing'?"
 
 "No, Master Gotama."
@@ -139,7 +139,7 @@ authors and transmitters of the hymns that were composed, recited, and handed
 down in ancient times, and that the brahmins today still recite and teach?
 Did even they say:
 
-'We declare the result of these five dhammas after realizing it for ourselves
+'We declare the result of these five things after realizing it for ourselves
 by direct knowing'?"
 
 "No, Master Gotama."
@@ -148,7 +148,7 @@ by direct knowing'?"
 through seven generations of teachers, nor even the ancient brahmin seers,
 who says:
 
-'We declare the result of these five dhammas after realizing it for ourselves
+'We declare the result of these five things after realizing it for ourselves
 by direct knowing.'
 
 Suppose there were a line of blind men, each holding on to the one in front.
@@ -283,25 +283,25 @@ speak of the delight that depends on the five kinds of sensual stimulation.
 
 And just as a fire burns without depending on grass and wood as fuel, in the
 same way I speak of the delight that is apart from sensuality and apart from
-unskillful dhammas.
+unskillful things.
 
 And what is the delight that is apart from sensuality and apart from
-unskillful dhammas?
+unskillful things?
 
 Student, a bhikkhu, quite secluded from sensuality, secluded from unwholesome
-dhammas, enters and remains in the first mental theme, with thinking and
+things, enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion. This too is
-delight apart from sensuality and apart from unskillful dhammas.
+delight apart from sensuality and apart from unskillful things.
 
 Again, with the subsiding of thinking and pondering, with inner clarity and
 singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness. This too is delight apart from sensuality and apart from
-unskillful dhammas."
+unskillful things."
 
 ### A Sixth Ground For Merit
 
-"Of those five dhammas that the brahmins lay down for making merit and for
+"Of those five things that the brahmins lay down for making merit and for
 succeeding in what is skillful, which do they say bears the greatest fruit?"
 
 "Generosity, Master Gotama."
@@ -337,11 +337,11 @@ merit for the brahmins: what is of the nature of care."
 
 ### Found More Among Renunciates
 
-"Of those five dhammas that the brahmins lay down for making merit and for
+"Of those five things that the brahmins lay down for making merit and for
 succeeding in what is skillful, where do you see them more often, among
 householders or among renunciates?"
 
-"Master Gotama, of those five dhammas that the brahmins lay down for making
+"Master Gotama, of those five things that the brahmins lay down for making
 merit and for succeeding in what is skillful, I see them more often among
 renunciates and only a little among householders.
 
@@ -355,44 +355,44 @@ conduct, devoted to recitation, and abundant in generosity. But a renunciate
 is constantly and consistently austere, living by chaste conduct, devoted to
 recitation, and abundant in generosity.
 
-So of those five dhammas that the brahmins lay down for making merit and for
+So of those five things that the brahmins lay down for making merit and for
 succeeding in what is skillful, I see them more often among renunciates and
 only a little among householders."
 
 ### Supports For A Free Mind
 
-"Student, I call those five dhammas that the brahmins lay down for making merit
+"Student, I call those five things that the brahmins lay down for making merit
 and for succeeding in what is skillful supports of the mind for
 developing a mind free of enmity and ill will.
 
 Student, a bhikkhu is truthful. Thinking, 'I am truthful,' he gains a sense of
-the meaning, a sense of the dhamma, and gladness connected with the dhamma.
+the meaning, a sense of the Dhamma, and gladness connected with the Dhamma.
 That gladness connected with what is skillful, I call a support of the mind for
 developing a mind free of enmity and ill will.
 
 Again, a bhikkhu is austere. Thinking, 'I am austere,' he gains a sense of the
-meaning, a sense of the dhamma, and gladness connected with the dhamma. That
+meaning, a sense of the Dhamma, and gladness connected with the Dhamma. That
 gladness connected with what is skillful, I call a support of the mind for
 developing a mind free of enmity and ill will.
 
 Again, a bhikkhu lives by chaste conduct. Thinking, 'I live by chaste
-conduct,' he gains a sense of the meaning, a sense of the dhamma, and gladness
-connected with the dhamma. That gladness connected with what is skillful, I
+conduct,' he gains a sense of the meaning, a sense of the Dhamma, and gladness
+connected with the Dhamma. That gladness connected with what is skillful, I
 call a support of the mind for developing a mind free of enmity and ill will.
 
 Again, a bhikkhu is devoted to recitation. Thinking, 'I am devoted to
-recitation,' he gains a sense of the meaning, a sense of the dhamma, and
-gladness connected with the dhamma. That gladness connected with what is
+recitation,' he gains a sense of the meaning, a sense of the Dhamma, and
+gladness connected with the Dhamma. That gladness connected with what is
 skillful, I call a support of the mind for developing a mind free of enmity
 and ill will.
 
 Again, a bhikkhu is abundant in generosity. Thinking, 'I am abundant in
-generosity,' he gains a sense of the meaning, a sense of the dhamma, and
-gladness connected with the dhamma. That gladness connected with what is
+generosity,' he gains a sense of the meaning, a sense of the Dhamma, and
+gladness connected with the Dhamma. That gladness connected with what is
 skillful, I call a support of the mind for developing a mind free of enmity
 and ill will.
 
-So, student, I call those five dhammas that the brahmins lay down for making
+So, student, I call those five things that the brahmins lay down for making
 merit and for succeeding in what is skillful supports of the mind for
 developing a mind free of enmity and ill will."
 
@@ -421,13 +421,13 @@ would they hesitate or be confused?"
 Naḷakāra well."
 
 "Student, although there might be hesitation or confusion in that person when
-asked the road to Naḷakāra, there is no hesitation or confusion in the
-Tathāgata when asked about the realm of divinity or the method of practice leading to
-the realm of divinity.
+asked the road to Naḷakāra, there is no hesitation or confusion in the Tathāgata
+when asked about the realm of divinity or the method of practice leading to the
+realm of divinity.
 
-Student, I know divinity, I know the realm of divinity, and I know the method
-of practice that leads to the realm of divinity. And I know who is reborn in the realm of
-divinity by practicing in that way."
+Student, I know divinity, I know the realm of divinity, and I know the method of
+practice that leads to the realm of divinity. And I know who is reborn in the
+realm of divinity by practicing in that way."
 
 "Master Gotama, I have heard:
 
@@ -480,20 +480,20 @@ there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu pervades one direction with a heart filled with gladness for others,
-then the second, then the third, then the fourth. In the same way above,
+Again, a bhikkhu pervades one direction with a heart filled with gladness for
+others, then the second, then the third, then the fourth. In the same way above,
 below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with gladness for others: vast, expansive, measureless,
-without enmity and without ill will.
+entire world with a heart filled with gladness for others: vast, expansive,
+measureless, without enmity and without ill will.
 
-When the release of heart through gladness for others has been developed in this way,
-any deed measured out in a limited way does not remain there and does not
+When the release of heart through gladness for others has been developed in this
+way, any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through gladness for others has been developed in this way, any deed measured out in
-a limited way does not remain there and does not persist there.
+four directions without difficulty. In the same way, when the release of heart
+through gladness for others has been developed in this way, any deed measured
+out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
 
@@ -523,9 +523,9 @@ When this was said, Subha said to the Buddha:
 Just as if someone were to set upright what had been overturned, reveal what
 was hidden, point out the way to someone who was lost, or hold up an oil lamp
 in the dark so that those with eyes could see forms, so too Master Gotama has
-made the dhamma clear in many ways.
+made the Dhamma clear in many ways.
 
-I go for refuge to Master Gotama, to the dhamma, and to the Saṅgha of
+I go for refuge to Master Gotama, to the Dhamma, and to the Saṅgha of
 bhikkhus. Let Master Gotama remember me as a lay follower who has gone for
 refuge from this day for life.
 
@@ -550,15 +550,15 @@ Todeyya's son, coming in the distance and said:
 "What do you think, Master Bhāradvāja? Do you consider the renunciant Gotama
 wise in his clarity of understanding?"
 
-"Good man, who am I to know the clarity of the renunciant Gotama's understanding?
-Anyone who knew it would have to be like him."
+"Good man, who am I to know the clarity of the renunciant Gotama's
+understanding? Anyone who knew it would have to be like him."
 
 "Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
 "Good man, who am I to praise the renunciant Gotama? He is praised by those who
 are praised as the best among gods and humans.
 
-And those five dhammas that the brahmins lay down for making merit and for
+And those five things that the brahmins lay down for making merit and for
 succeeding in what is skillful, the renunciant Gotama says are supports of the
 mind for developing a mind free of enmity and ill will."
 

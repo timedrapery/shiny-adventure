@@ -117,7 +117,7 @@ put aside.
 They remain observing the heart in relation to the heart—ardent, clearly
 knowing, remembering, and with coveting and distress about the world put aside.
 
-They remain observing dhammas among dhammas—ardent, clearly knowing,
+They remain observing things among things—ardent, clearly knowing,
 remembering, and with coveting and distress about the world put aside.
 
 This is called right remembering.
@@ -126,7 +126,7 @@ This is called right remembering.
 
 And what is right collectedness?
 
-A bhikkhu, quite secluded from sensuality, secluded from unwholesome dhammas,
+A bhikkhu, quite secluded from sensuality, secluded from unwholesome things,
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 
@@ -219,7 +219,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn45-8-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0f6e231d`
+- **Text last revised:** 2026-12-20 · body version `3f7a0110`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2045.8) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -7,7 +7,7 @@
 
 *MN 64, the Mahāmālukya Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,397 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,400 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -80,8 +80,8 @@ how could personality belief arise in that child?
 
 Yet the underlying tendency toward personality belief lies underneath.
 
-A young, tender infant lying on its back does not even have dhammas. So how
-could doubt about dhammas arise in that child?
+A young, tender infant lying on its back does not even have the idea of things.
+So how could doubt about things arise in that child?
 
 Yet the underlying tendency toward doubt lies underneath.
 
@@ -125,9 +125,9 @@ who is unskilled and untrained in the noble Dhamma, someone who has not seen
 true persons, who is unskilled and untrained in the true person's Dhamma, lives
 with a heart overwhelmed by personality belief, possessed by personality belief.
 
-When personality belief has arisen, that person does not discern its escape as it
-has come to be. For that person, personality belief is firmly established, not
-brought under training, a lower fetter.
+When personality belief has arisen, that person does not discern its escape as
+it has come to be. For that person, personality belief is firmly established,
+not brought under training, a lower fetter.
 
 That person lives with a heart overwhelmed by doubt,
 possessed by doubt.
@@ -272,23 +272,23 @@ person.
 
 ### The First Mental Theme
 
-"Ānanda, what is the path, what is the method of practice for abandoning the five
-lower fetters?
+"Ānanda, what is the path, what is the method of practice for abandoning the
+five lower fetters?
 
 Ānanda, with seclusion from supports, with the abandoning of unwholesome
-dhammas, and with the complete calming of bodily heaviness, quite secluded
-from sensuality, secluded from unwholesome dhammas, a bhikkhu enters and
+things, and with the complete calming of bodily heaviness, quite secluded
+from sensuality, secluded from unwholesome things, a bhikkhu enters and
 remains in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
 Whatever is there connected with form, feeling, recognition, putting
-things together, and knowing: that bhikkhu observes those dhammas as
+things together, and knowing: that bhikkhu observes those things as
 impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
 as affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas.
+They turn the heart back from those things.
 
-Once they have turned the heart back from those dhammas, they bring the
+Once they have turned the heart back from those things, they bring the
 heart to the element of the deathless:
 
 'This is peace. This is refined: the calming of all constructions, the
@@ -315,11 +315,11 @@ Again, a bhikkhu enters and remains in the third mental theme.
 Again, a bhikkhu enters and remains in the fourth mental theme.
 
 In each case, whatever is there connected with form, feeling,
-recognition, putting things together, and knowing, they observe those dhammas
+recognition, putting things together, and knowing, they observe those things
 as impermanent, as dissatisfaction, as disease, as a boil, as a dart, as
 misery, as affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas and bring it to the element
+They turn the heart back from those things and bring it to the element
 of the deathless:
 
 'This is peace. This is refined: the calming of all constructions, the
@@ -343,11 +343,11 @@ diversity, a bhikkhu enters and remains in the sphere of boundless space,
 aware that 'space is boundless.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas as impermanent, as
+together, and knowing, they observe those things as impermanent, as
 dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
 alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those dhammas and bring it to the element
+They turn the heart back from those things and bring it to the element
 of the deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not
@@ -364,8 +364,8 @@ bhikkhu enters and remains in the sphere of boundless knowing, aware that
 'knowing is boundless.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas in the same way, turn the
-heart back from those dhammas, and bring it to the element of the
+together, and knowing, they observe those things in the same way, turn the
+heart back from those things, and bring it to the element of the
 deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not
@@ -382,8 +382,8 @@ bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
 nothing.'
 
 Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those dhammas in the same way, turn the
-heart back from those dhammas, and bring it to the element of the
+together, and knowing, they observe those things in the same way, turn the
+heart back from those things, and bring it to the element of the
 deathless.
 
 Standing there, they reach the wearing away of the outflows. But if they do not
@@ -518,7 +518,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3c6d0c21`
+- **Text last revised:** 2026-12-20 · body version `d158db4d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

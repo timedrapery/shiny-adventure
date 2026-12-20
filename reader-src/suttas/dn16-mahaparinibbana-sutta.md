@@ -1052,7 +1052,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 That is how a bhikkhu remembers.
@@ -1259,7 +1259,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 That is how a bhikkhu lives with themselves as their island, themselves as
@@ -4014,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a7ee25a4`
+- **Text last revised:** 2026-12-20 · body version `2786fd33`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

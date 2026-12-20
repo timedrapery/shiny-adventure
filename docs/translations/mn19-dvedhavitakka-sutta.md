@@ -63,17 +63,20 @@ The same was true for thinking of ill will and thinking of harming.
 
 ### The Inclination of the Heart
 
-"Whatever a bhikkhu frequently thinks and ponders, toward that the heart inclines.
+"Whatever a bhikkhu frequently thinks and ponders, toward that the heart
+inclines.
 
 If a bhikkhu frequently thinks and ponders thinking of sensuality, thinking of
 renunciation is let go, thinking of sensuality is made much of, and the
 heart inclines that way.
 
 If a bhikkhu frequently thinks and ponders thinking of ill will, thinking of
-non-ill-will is let go, thinking of ill will is made much of, and the heart inclines that way.
+non-ill-will is let go, thinking of ill will is made much of, and the heart
+inclines that way.
 
 If a bhikkhu frequently thinks and ponders thinking of harming, thinking of
-non-harming is let go, thinking of harming is made much of, and the heart inclines that way.
+non-harming is let go, thinking of harming is made much of, and the heart
+inclines that way.
 
 ### The First Cowherd Simile
 
@@ -86,8 +89,8 @@ Why is that?
 Because they would see what could happen: a beating, a binding, a fine, or
 blame.
 
-In the same way, I saw in unwholesome dhammas the drawback, the low side, and
-the corruption; and in wholesome dhammas, in renunciation, the benefit and the
+In the same way, I saw in unwholesome things the drawback, the low side, and
+the corruption; and in wholesome things, in renunciation, the benefit and the
 side of cleansing.
 
 ### The Wholesome Class
@@ -117,7 +120,8 @@ The same was true for thinking of non-ill-will and thinking of non-harming.
 
 ### The Inclination of the Heart, Again
 
-"Whatever a bhikkhu frequently thinks and ponders, toward that the heart inclines.
+"Whatever a bhikkhu frequently thinks and ponders, toward that the heart
+inclines.
 
 If a bhikkhu frequently thinks and ponders thinking of renunciation, thinking
 of sensuality is let go, thinking of renunciation is made much of, and the
@@ -127,8 +131,9 @@ If a bhikkhu frequently thinks and ponders thinking of non-ill-will, thinking
 of ill will is let go, thinking of non-ill-will is made much of, and the
 heart inclines that way.
 
-If a bhikkhu frequently thinks and ponders thinking of non-harming, thinking
-of harming is let go, thinking of non-harming is made much of, and the heart inclines that way.
+If a bhikkhu frequently thinks and ponders thinking of non-harming, thinking of
+harming is let go, thinking of non-harming is made much of, and the heart
+inclines that way.
 
 ### The Second Cowherd Simile
 
@@ -137,7 +142,7 @@ been gathered into the villages, a cowherd were guarding the cattle. Whether at
 the root of a tree or out in the open, they would only need to remember: 'Those
 are the cattle.'
 
-In the same way, I only needed to remember: 'These dhammas are here.'
+In the same way, I only needed to remember: 'These things are here.'
 
 ### Jhāna and the Three Knowledges
 
@@ -145,7 +150,7 @@ In the same way, I only needed to remember: 'These dhammas are here.'
 slip, the body was tranquil and undisturbed, and the heart was
 well collected and direct.
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, I entered
+Quite secluded from sensuality, secluded from unwholesome things, I entered
 and remained in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 

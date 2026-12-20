@@ -99,7 +99,7 @@ If, while the Tathāgata is dwelling in this way, bhikkhus, bhikkhunīs, male
 and female lay followers, rulers and royal ministers, and the teachers of
 other schools and their disciples come to see him, then, with a heart that
 slants, slopes, and inclines toward seclusion, withdrawn, delighting in
-renunciation, entirely done with the dhammas that are a basis for the
+renunciation, entirely done with the things that are a basis for the
 outflows, the Tathāgata always speaks to them in a way that is concerned with
 sending them on their way.
 
@@ -112,7 +112,7 @@ and collect it.
 And how does a bhikkhu steady the heart within, settle it, make it single, and
 collect it?
 
-Ānanda, quite secluded from sensuality, secluded from unwholesome dhammas, a
+Ānanda, quite secluded from sensuality, secluded from unwholesome things, a
 bhikkhu enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
@@ -195,21 +195,21 @@ settles, and is released.' In this way they clearly know it.
 ### Walking, Standing, Sitting, and Lying Down
 
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
-walking, they walk, knowing: 'While I walk like this, bad, unwholesome dhammas
+walking, they walk, knowing: 'While I walk like this, bad, unwholesome things
 of coveting and distress will not flood in on me.' In this way they clearly
 know it.
 
 If, while they are dwelling in this way, their heart inclines to standing,
-they stand, knowing: 'While I stand like this, bad, unwholesome dhammas of
+they stand, knowing: 'While I stand like this, bad, unwholesome things of
 coveting and distress will not flood in on me.' In this way they clearly know
 it.
 
 If, while they are dwelling in this way, their heart inclines to sitting, they
-sit, knowing: 'While I sit like this, bad, unwholesome dhammas of coveting and
+sit, knowing: 'While I sit like this, bad, unwholesome things of coveting and
 distress will not flood in on me.' In this way they clearly know it.
 
 If, while they are dwelling in this way, their heart inclines to lying down,
-they lie down, knowing: 'While I lie down like this, bad, unwholesome dhammas
+they lie down, knowing: 'While I lie down like this, bad, unwholesome things
 of coveting and distress will not flood in on me.' In this way they clearly
 know it.
 
@@ -290,12 +290,12 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-As they remain observing arising and passing away in these five grasped-at heaps,
-the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda, when that
-is so, the bhikkhu discerns: 'The conceit "I am" in these five grasped-at heaps
-has been abandoned in me.' In this way they clearly know it.
+As they remain observing arising and passing away in these five grasped-at
+heaps, the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda,
+when that is so, the bhikkhu discerns: 'The conceit "I am" in these five
+grasped-at heaps has been abandoned in me.' In this way they clearly know it.
 
-Ānanda, these dhammas are entirely wholesome, with wholesome outcomes, noble,
+Ānanda, these things are entirely wholesome, with wholesome outcomes, noble,
 beyond the world, and out of the Wicked One's reach.
 
 ### Why a Disciple Follows the Teacher
@@ -332,7 +332,7 @@ hillside cave, a charnel ground, a jungle thicket, the open air, a heap of
 straw. While he lives withdrawn like this, brahmins and householders from town
 and country come flocking to him. When they come flocking to him, he becomes
 infatuated, falls into greed, and turns back to luxury. This is called a
-teacher ruined by the teacher's ruin. Bad, unwholesome dhammas strike him down:
+teacher ruined by the teacher's ruin. Bad, unwholesome things strike him down:
 defiling, leading to renewed becoming, troubling, ripening in dissatisfaction,
 and leading to future birth, ageing, and death. This is how a teacher comes to
 ruin.
@@ -344,7 +344,7 @@ ground, a jungle thicket, the open air, a heap of straw. While he lives
 withdrawn like this, brahmins and householders from town and country come
 flocking to him. When they come flocking to him, he becomes infatuated, falls
 into greed, and turns back to luxury. This is called a pupil ruined by the
-pupil's ruin. Bad, unwholesome dhammas strike him down: defiling, leading to
+pupil's ruin. Bad, unwholesome things strike him down: defiling, leading to
 renewed becoming, troubling, ripening in dissatisfaction, and leading to future
 birth, ageing, and death. This is how a pupil comes to ruin.
 
@@ -366,7 +366,7 @@ open air, a heap of straw. While he lives withdrawn like this, brahmins and
 householders from town and country come flocking to him. When they come
 flocking to him, he becomes infatuated, falls into greed, and turns back to
 luxury. This is called someone who lives the holy life ruined by the ruin
-of the holy life. Bad, unwholesome dhammas strike him down: defiling,
+of the holy life. Bad, unwholesome things strike him down: defiling,
 leading to renewed becoming, troubling, ripening in dissatisfaction, and
 leading to future birth, ageing, and death. This is how someone who lives the
 holy life comes to ruin.
@@ -524,7 +524,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7bfd8bc6`
+- **Text last revised:** 2026-12-20 · body version `d6d26297`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

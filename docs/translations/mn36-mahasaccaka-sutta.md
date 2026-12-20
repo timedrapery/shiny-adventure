@@ -222,12 +222,12 @@ knowledge, and entered and remain in it?'
 "When I said this, Āḷāra Kālāma declared the sphere of nothingness.
 
 "Then I thought: 'It is not only Āḷāra Kālāma who has confidence. I have
-confidence too. It is not only Āḷāra Kālāma who has energy. I have energy
-too. It is not only Āḷāra Kālāma who has remembering. I have remembering too.
-It is not only Āḷāra Kālāma who has collectedness. I have collectedness too. It is
-not only Āḷāra Kālāma who has discernment. I have discernment too. What if I
-were to exert myself to realize the teaching that Āḷāra Kālāma declares he
-has realized for himself with direct knowledge, and entered and remains in?'
+confidence too. It is not only Āḷāra Kālāma who has energy. I have energy too.
+It is not only Āḷāra Kālāma who has remembering. I have remembering too. It is
+not only Āḷāra Kālāma who has collectedness. I have collectedness too. It is not
+only Āḷāra Kālāma who has discernment. I have discernment too. What if I were to
+exert myself to realize the teaching that Āḷāra Kālāma declares he has realized
+for himself with direct knowledge, and entered and remains in?'
 
 "I quickly realized that teaching for myself with direct knowledge, and I
 entered and remained in it. Then I went to Āḷāra Kālāma and said: 'Reverend
@@ -512,9 +512,9 @@ down by that painful exertion. Even unpleasant feeling like that, once it
 arose, did not take over my heart.
 
 "And some deities who saw me said: 'The renunciant Gotama is dead.' Other
-deities said: 'The renunciant Gotama is not dead, but he is dying.' Other deities
-said: 'The renunciant Gotama is not dead, and he is not dying. The renunciant
-Gotama is an arahant. This is simply how an arahant lives.'
+deities said: 'The renunciant Gotama is not dead, but he is dying.' Other
+deities said: 'The renunciant Gotama is not dead, and he is not dying. The
+renunciant Gotama is an arahant. This is simply how an arahant lives.'
 
 ### Starving the Body
 
@@ -576,7 +576,7 @@ vision worthy of the noble ones. Could there be another path to awakening?'
 
 "Then I thought: 'I remember sitting in the cool shade of a rose-apple tree
 while my father the Sakyan was working. Quite secluded from sensuality,
-secluded from unwholesome dhammas, I entered and remained in the first mental
+secluded from unwholesome things, I entered and remained in the first mental
 theme, with thinking and pondering, and with joy and satisfaction born
 of seclusion. Could that be the path to awakening?'
 
@@ -606,7 +606,7 @@ up exertion and gone back to luxury.'
 ### The Four Mental Themes
 
 "So I ate solid food and got my strength back. Then, quite secluded from
-sensuality, secluded from unwholesome dhammas, I entered and remained in
+sensuality, secluded from unwholesome things, I entered and remained in
 the first mental theme, with thinking and pondering, and with joy and
 satisfaction born of seclusion. But even pleasant feeling like that, once it
 arose, did not take over my heart.

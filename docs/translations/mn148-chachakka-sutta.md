@@ -33,7 +33,7 @@ There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 The Buddha said this:
 
-"Bhikkhus, I will teach you a dhamma good in the beginning, good in the
+"Bhikkhus, I will teach you a Dhamma good in the beginning, good in the
 middle, and good in the end, meaningful and well-worded. I will make known
 the complete and purified holy life, namely: the six sets of six.
 
@@ -66,7 +66,7 @@ This is the first set of six.
 What did that refer to?
 
 The form sense field, the sound sense field, the smell sense field, the taste
-sense field, the tangible sense field, and the dhamma sense field.
+sense field, the tangible sense field, and the sense field of things.
 
 "'The six external sense fields are to be known': that was said because of this.
 
@@ -86,7 +86,7 @@ Dependent on tongue and tastes, tongue-knowing arises.
 
 Dependent on body and tangibles, body-knowing arises.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises.
+Dependent on the thinking mind and things, mind-knowing arises.
 
 "'The six classes of knowing are to be known': that was said because of this.
 
@@ -111,7 +111,7 @@ three is contact.
 Dependent on body and tangibles, body-knowing arises. The meeting of the
 three is contact.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
 the three is contact.
 
 "'The six classes of contact are to be known': that was said because of this.
@@ -137,7 +137,7 @@ three is contact. Contact is the condition for feeling.
 Dependent on body and tangibles, body-knowing arises. The meeting of the three
 is contact. Contact is the condition for feeling.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling.
 
 "'The six classes of feeling are to be known': that was said because
@@ -156,7 +156,7 @@ condition for ignorant wanting.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling. Feeling is the
 condition for ignorant wanting.
 
@@ -255,16 +255,16 @@ So it would not hold to say: 'mind is self.'
 
 So mind is not-self.
 
-If anyone were to say, 'dhammas are self,' that would not hold.
+If anyone were to say, 'things are self,' that would not hold.
 
-The arising and vanishing of dhammas are evident.
+The arising and vanishing of things are evident.
 
-If the arising and vanishing of dhammas are evident to someone, it would
+If the arising and vanishing of things are evident to someone, it would
 follow: 'My self arises and vanishes.'
 
-So it would not hold to say: 'dhammas are self.'
+So it would not hold to say: 'things are self.'
 
-So mind is not-self; dhammas are not-self.
+So mind is not-self; things are not-self.
 
 If anyone were to say, 'mind-knowing is self,' that would not hold.
 
@@ -275,7 +275,7 @@ follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'mind-knowing is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self.
+So mind is not-self; things are not-self; mind-knowing is not-self.
 
 If anyone were to say, 'mind-contact is self,' that would not hold.
 
@@ -286,7 +286,7 @@ follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'mind-contact is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self.
 
 If anyone were to say, 'feeling is self,' that would not hold.
@@ -298,7 +298,7 @@ would follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'feeling is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self.
 
 If anyone were to say, 'ignorant wanting is self,' that would not hold.
@@ -310,7 +310,7 @@ would follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'ignorant wanting is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
@@ -341,7 +341,7 @@ tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 They regard mind like this: 'This is mine, I am this, this is my self.'
 
-They regard dhammas like this: 'This is mine, I am this, this is my self.'
+They regard things like this: 'This is mine, I am this, this is my self.'
 
 They regard mind-knowing like this: 'This is mine, I am this, this is my self.'
 
@@ -385,7 +385,7 @@ tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 They regard mind like this: 'This is not mine, I am not this, this is not my
 self.'
 
-They regard dhammas like this: 'This is not mine, I am not this, this is not my
+They regard things like this: 'This is not mine, I am not this, this is not my
 self.'
 
 They regard mind-knowing like this: 'This is not mine, I am not this, this is
@@ -432,7 +432,7 @@ dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
@@ -491,7 +491,7 @@ possibility that they will make an end of dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
@@ -530,7 +530,7 @@ feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
 tongue-contact, feeling, and ignorant wanting; and for body,
 tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
-They become disenchanted with mind, with dhammas, with mind-knowing, with mind-
+They become disenchanted with mind, with things, with mind-knowing, with mind-
 contact, with feeling, and with ignorant wanting.
 
 As they grow disenchanted, their passion fades. Through its fading, they are

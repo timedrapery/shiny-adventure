@@ -3,20 +3,20 @@
   "normalized_term": "sabbe-dhamma-anatta",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "literal_meaning": "all dhammas are not-self",
-  "preferred_translation": "all phenomena are not-self",
+  "literal_meaning": "all things are not-self",
+  "preferred_translation": "all things are not-self",
   "alternative_translations": [
-    "all dhammas are not-self"
+    "all phenomena are not-self"
   ],
   "discouraged_translations": [
     "all things have no self"
   ],
-  "definition": "Canonical three-marks formula stating the not-self character of all phenomena.",
-  "notes": "Use this record for the full formula line. Dhp 279 anchors the line itself. It is a controlled override of the headword-level preference to leave dhamma untranslated: here the broad analytic scope is better heard as phenomena. The Buddhadasa usage profile supports keeping anattā practical and anti-reifying, so the line should stay within the repository's governed not-self family rather than being inflated into metaphysical no-self rhetoric.",
+  "definition": "Canonical three-marks formula stating the not-self character of all things.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): lower-case dhammas are things, so the formula reads 'all things are not-self'. The paragraph below records the earlier reasoning. Use this record for the full formula line. Dhp 279 anchors the line itself. It is a controlled override of the headword-level preference to leave dhamma untranslated: here the broad analytic scope is better heard as phenomena. The Buddhadasa usage profile supports keeping anattā practical and anti-reifying, so the line should stay within the repository's governed not-self family rather than being inflated into metaphysical no-self rhetoric.",
   "context_rules": [
     {
       "context": "In direct Dhp 279-style formula translation",
-      "rendering": "all phenomena are not-self",
+      "rendering": "all things are not-self",
       "notes": "Default full-line rendering."
     },
     {
@@ -35,13 +35,13 @@
   "example_phrases": [
     {
       "pali": "sabbe dhammā anattā",
-      "translation": "all phenomena are not-self",
+      "translation": "all things are not-self",
       "notes": "Controlled formula-level override of the headword default for dhamma.",
       "source": "Dhp 279"
     },
     {
       "pali": "Sabbe dhammā anattā.",
-      "translation": "all phenomena are not-self",
+      "translation": "all things are not-self",
       "notes": "The same line in AN 3.136, stated as something that holds whether or not Tathāgatas arise. Recorded because the Dhammapada source is in the verifier's unsupported set.",
       "source": "AN 3.136"
     }
@@ -71,7 +71,7 @@
   ],
   "translation_policy": {
     "default_scope": "Use as the standard rendering for the full Dhp 279 three-marks line.",
-    "when_not_to_apply": "Do not let the formula's use of phenomena force every dhamma context into the same English, and do not recast anattā as no-self.",
+    "when_not_to_apply": "Do not let the formula's use of things force every dhamma context into the same English, and do not recast anattā as no-self.",
     "compound_inheritance": "blocked",
     "drift_risk": "Prevents collapse of the formula into either untranslated dhamma everywhere or nihilistic no-self slogans."
   }

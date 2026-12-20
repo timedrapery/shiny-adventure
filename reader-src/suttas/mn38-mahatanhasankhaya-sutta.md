@@ -717,7 +717,7 @@ of doubtful thinking.
 
 They have abandoned these five hindrances, the corruptions of the heart
 that weaken discernment. Then, quite secluded from sensuality, secluded from
-unwholesome dhammas, they enter and remain in the first mental theme, with
+unwholesome things, they enter and remain in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
@@ -900,7 +900,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `71ccf5d0`
+- **Text last revised:** 2026-12-20 · body version `f5713e54`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

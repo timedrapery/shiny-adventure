@@ -87,7 +87,7 @@ becoming, the end of the underlying tendency to ignorance, the end of taking
 up rods and blades, the end of quarrels, disputes, arguments, contention,
 slander, and false speech.
 
-Here these bad unwholesome dhammas cease without remainder."
+Here these bad unwholesome things cease without remainder."
 
 That is what the Buddha said. Then the Fortunate One got up from his seat and
 entered his dwelling.
@@ -130,7 +130,7 @@ Mahākaccāna said:
 without explaining the meaning in detail:
 
 'From the source by which the recognitions and notions of proliferation sweep
-over a person ... here these bad unwholesome dhammas cease without remainder.'
+over a person ... here these bad unwholesome things cease without remainder.'
 
 I understand the detailed meaning of that brief summary like this:
 
@@ -144,12 +144,12 @@ comes to visible forms knowable by the eye in the past, future, and present.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling. What
 they feel, they recognize. What they recognize, they think about. What they
 think about, they proliferate about. From what they proliferate about as the
 source, the recognitions and notions of proliferation sweep over a person when
-it comes to dhammas knowable by the mind in the past, future, and present."
+it comes to things knowable by the mind in the past, future, and present."
 
 ### When the Process Can Be Designated
 
@@ -169,7 +169,7 @@ of the recognitions and notions of proliferation.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Where there are mind, dhammas, and mind-knowing, it is possible to designate
+Where there are mind, things, and mind-knowing, it is possible to designate
 contact.
 
 Where contact can be designated, it is possible to designate feeling.
@@ -184,8 +184,8 @@ of the recognitions and notions of proliferation."
 
 ### When the Process Cannot Be Designated
 
-"Friends, where there are no eye, no visible forms, and no eye-knowing, it is not
-possible to designate contact.
+"Friends, where there are no eye, no visible forms, and no eye-knowing, it is
+not possible to designate contact.
 
 Where contact cannot be designated, it is not possible to designate feeling.
 
@@ -201,7 +201,7 @@ sweeping-over of the recognitions and notions of proliferation.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Where there are no mind, no dhammas, and no mind-knowing, it is not possible
+Where there are no mind, no things, and no mind-knowing, it is not possible
 to designate contact.
 
 Where contact cannot be designated, it is not possible to designate feeling.
@@ -245,12 +245,12 @@ When this was said, venerable Ānanda said to the Buddha:
 Wherever they might taste it, they would get only a sweet, delicious flavor.
 
 In the same way, wherever a capable bhikkhu were to examine with discernment
-the meaning of this dhamma exposition, they would get only gladness and clarity
+the meaning of this Dhamma exposition, they would get only gladness and clarity
 of mind.
 
-What is the name of this dhamma exposition, bhante?"
+What is the name of this Dhamma exposition, bhante?"
 
-"Then, Ānanda, remember this dhamma exposition as The Honey Ball."
+"Then, Ānanda, remember this Dhamma exposition as The Honey Ball."
 
 That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
 Buddha had said.

@@ -294,7 +294,7 @@ good person.
 ### Mental Themes and Formless Spheres
 
 Furthermore, bhikkhus, a bad person, quite secluded from sensuality, secluded
-from unwholesome dhammas, enters and remains in the first mental theme, with
+from unwholesome things, enters and remains in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 They reflect: 'I have attained the first mental theme, but these other
 bhikkhus have not.' Because of attaining the first mental theme, they praise
@@ -492,7 +492,7 @@ The third discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn113-sappurisa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f4b998c4`
+- **Text last revised:** 2026-12-20 · body version `21c0abea`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20113) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

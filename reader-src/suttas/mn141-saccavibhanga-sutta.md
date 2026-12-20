@@ -279,7 +279,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 This is called right remembering.
@@ -288,7 +288,7 @@ This is called right remembering.
 
 And what is right collectedness, friends?
 
-A bhikkhu, quite secluded from sensuality, secluded from unwholesome dhammas,
+A bhikkhu, quite secluded from sensuality, secluded from unwholesome things,
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 
@@ -426,7 +426,7 @@ what Venerable Sāriputta had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn141-saccavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `cc0f3d49`
+- **Text last revised:** 2026-12-20 · body version `102347a5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20141) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

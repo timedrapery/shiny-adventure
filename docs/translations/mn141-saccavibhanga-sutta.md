@@ -274,7 +274,7 @@ They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-They remain observing dhammas among dhammas, ardent, with clear knowing, with
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 This is called right remembering.
@@ -283,7 +283,7 @@ This is called right remembering.
 
 And what is right collectedness, friends?
 
-A bhikkhu, quite secluded from sensuality, secluded from unwholesome dhammas,
+A bhikkhu, quite secluded from sensuality, secluded from unwholesome things,
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 

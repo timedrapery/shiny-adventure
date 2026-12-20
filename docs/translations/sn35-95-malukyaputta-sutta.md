@@ -72,11 +72,11 @@ cognize: do you have desire, passion, or affection for them?"
 
 "No, Bhante."
 
-"Here, Mālukyaputta, among phenomena that are seen, heard, sensed, and
+"Here, Mālukyaputta, among things that are seen, heard, sensed, and
 cognized: in the seen there will be only the seen, in the heard only the
 heard, in the sensed only the sensed, and in the cognized only the cognized.
 
-"When, for you, Mālukyaputta, among phenomena that are seen, heard, sensed,
+"When, for you, Mālukyaputta, among things that are seen, heard, sensed,
 and cognized, in the seen there is only the seen, in the heard only the heard,
 in the sensed only the sensed, and in the cognized only the cognized, then,
 Mālukyaputta, you will not be with it. When you are not with it, you will not

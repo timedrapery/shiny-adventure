@@ -197,8 +197,8 @@ Right view and right attitude are included within the discernment heap."
 
 ### Collectedness
 
-"Ayye, what is collectedness? What dhammas are signs of collectedness?
-What dhammas are its equipment? What is the development of collectedness?"
+"Ayye, what is collectedness? What things are signs of collectedness?
+What things are its equipment? What is the development of collectedness?"
 
 "Friend Visākha, directness of the heart is collectedness.
 
@@ -206,7 +206,7 @@ The four establishments of remembering are signs of collectedness.
 
 The four right exertions are its equipment.
 
-The repetition, development, and making-much of these same dhammas is the
+The repetition, development, and making-much of these same things is the
 development of collectedness here."
 
 ### Three Ways of Putting Together
@@ -232,14 +232,14 @@ Recognition and feeling are what puts the heart together."
 are thinking and pondering what puts speech together? Why are recognition and
 feeling what puts the heart together?"
 
-"Friend Visākha, in-breathing and out-breathing are bodily dhammas, bound up
+"Friend Visākha, in-breathing and out-breathing are bodily things, bound up
 with the body. That is why in-breathing and out-breathing are what puts
 the body together.
 
 First a person thinks and ponders, and afterward they break into speech. That
 is why thinking and pondering are what puts speech together.
 
-Recognition and feeling are mental dhammas, bound up with the heart.
+Recognition and feeling are mental things, bound up with the heart.
 That is why recognition and feeling are what puts the heart together."
 
 ### Attainment of Cessation
@@ -259,7 +259,7 @@ Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu entering the attainment of cessation of recognition and
-feeling, which dhammas are quenched first: what puts the body together, what
+feeling, which things are quenched first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of cessation of
@@ -281,7 +281,7 @@ Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu emerging from the attainment of cessation of recognition
-and feeling, which dhammas arise first: what puts the body together, what
+and feeling, which things arise first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
@@ -396,7 +396,7 @@ underlying tendency toward ignorance should not be abandoned in relation to
 every mixed feeling.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
-dhammas, a bhikkhu enters and remains in the first mental theme, with thinking
+things, a bhikkhu enters and remains in the first mental theme, with thinking
 and pondering, and with joy and satisfaction born of seclusion.
 
 Through that, they abandon passion, and the underlying tendency toward passion
@@ -597,7 +597,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d90e8aa1`
+- **Text last revised:** 2026-12-20 · body version `5a187b3b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

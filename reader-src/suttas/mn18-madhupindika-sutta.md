@@ -98,7 +98,7 @@ becoming, the end of the underlying tendency to ignorance, the end of taking
 up rods and blades, the end of quarrels, disputes, arguments, contention,
 slander, and false speech.
 
-Here these bad unwholesome dhammas cease without remainder."
+Here these bad unwholesome things cease without remainder."
 
 That is what the Buddha said. Then the Fortunate One got up from his seat and
 entered his dwelling.
@@ -141,7 +141,7 @@ Mahākaccāna said:
 without explaining the meaning in detail:
 
 'From the source by which the recognitions and notions of proliferation sweep
-over a person ... here these bad unwholesome dhammas cease without remainder.'
+over a person ... here these bad unwholesome things cease without remainder.'
 
 I understand the detailed meaning of that brief summary like this:
 
@@ -155,12 +155,12 @@ comes to visible forms knowable by the eye in the past, future, and present.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling. What
 they feel, they recognize. What they recognize, they think about. What they
 think about, they proliferate about. From what they proliferate about as the
 source, the recognitions and notions of proliferation sweep over a person when
-it comes to dhammas knowable by the mind in the past, future, and present."
+it comes to things knowable by the mind in the past, future, and present."
 
 ### When the Process Can Be Designated
 
@@ -180,7 +180,7 @@ of the recognitions and notions of proliferation.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Where there are mind, dhammas, and mind-knowing, it is possible to designate
+Where there are mind, things, and mind-knowing, it is possible to designate
 contact.
 
 Where contact can be designated, it is possible to designate feeling.
@@ -195,8 +195,8 @@ of the recognitions and notions of proliferation."
 
 ### When the Process Cannot Be Designated
 
-"Friends, where there are no eye, no visible forms, and no eye-knowing, it is not
-possible to designate contact.
+"Friends, where there are no eye, no visible forms, and no eye-knowing, it is
+not possible to designate contact.
 
 Where contact cannot be designated, it is not possible to designate feeling.
 
@@ -212,7 +212,7 @@ sweeping-over of the recognitions and notions of proliferation.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Where there are no mind, no dhammas, and no mind-knowing, it is not possible
+Where there are no mind, no things, and no mind-knowing, it is not possible
 to designate contact.
 
 Where contact cannot be designated, it is not possible to designate feeling.
@@ -256,12 +256,12 @@ When this was said, venerable Ānanda said to the Buddha:
 Wherever they might taste it, they would get only a sweet, delicious flavor.
 
 In the same way, wherever a capable bhikkhu were to examine with discernment
-the meaning of this dhamma exposition, they would get only gladness and clarity
+the meaning of this Dhamma exposition, they would get only gladness and clarity
 of mind.
 
-What is the name of this dhamma exposition, bhante?"
+What is the name of this Dhamma exposition, bhante?"
 
-"Then, Ānanda, remember this dhamma exposition as The Honey Ball."
+"Then, Ānanda, remember this Dhamma exposition as The Honey Ball."
 
 That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
 Buddha had said.
@@ -287,8 +287,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
+<dt><dfn>Dhamma</dfn></dt>
+<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>feeling</dfn></dt>
@@ -323,7 +323,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b6607071`
+- **Text last revised:** 2026-12-20 · body version `a9ff7ff8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -349,7 +349,7 @@ Buddha had said.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
+*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.

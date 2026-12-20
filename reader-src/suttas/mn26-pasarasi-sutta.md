@@ -67,11 +67,12 @@ The Buddha consented with silence.
 ### The Two Searches
 
 He went to the brahmin Rammaka's hermitage. At that time several bhikkhus were
-sitting together there talking about the Dhamma. The Buddha stood outside
-the door waiting for the talk to end. When he knew it had ended, he cleared his
-throat and knocked on the door-panel. The bhikkhus opened the door. The Buddha entered, sat down on the seat spread out, and addressed the bhikkhus:
-"Bhikkhus, what were you sitting talking about just now? What conversation was
-left unfinished?"
+sitting together there talking about the Dhamma. The Buddha stood outside the
+door waiting for the talk to end. When he knew it had ended, he cleared his
+throat and knocked on the door-panel. The bhikkhus opened the door. The Buddha
+entered, sat down on the seat spread out, and addressed the bhikkhus: "Bhikkhus,
+what were you sitting talking about just now? What conversation was left
+unfinished?"
 
 "Bhante, a teaching-talk about the Buddha himself was left unfinished when
 the Buddha arrived."
@@ -243,7 +244,8 @@ So I approached Uddaka, son of Rāma, and asked: "Reverend, up to what point did
 Rāma proclaim that he had realized this teaching with his own higher knowing
 and entered into it?"
 
-When I said this, he declared the sphere of neither-recognition-nor-non-recognition.
+When I said this, he declared the sphere of
+neither-recognition-nor-non-recognition.
 
 Then it occurred to me: 'It was not only Rāma who had confidence — I too have
 confidence. It was not only Rāma who had energy, remembering, collectedness,
@@ -482,10 +484,10 @@ wrong road, and left.
 
 Traveling stage by stage, I arrived at Vārāṇasī, at the deer park at Isipatana,
 and went to where the group of five bhikkhus was staying. The group of five
-bhikkhus saw me coming from a distance. Seeing me, they agreed among
-themselves: "Here comes the renunciant Gotama — he gave up the struggle and turned
-to abundance. We should not bow to him or rise for him or take his bowl and
-robe. But we can set out a seat; if he wishes, he can sit."
+bhikkhus saw me coming from a distance. Seeing me, they agreed among themselves:
+"Here comes the renunciant Gotama — he gave up the struggle and turned to
+abundance. We should not bow to him or rise for him or take his bowl and robe.
+But we can set out a seat; if he wishes, he can sit."
 
 Yet as I drew near, the group of five bhikkhus found themselves unable to hold
 to their agreement. Some came to meet me and took my bowl and robe; some set
@@ -596,7 +598,7 @@ lying down in confidence. Why? Because it is beyond the hunter's range.
 ### Blinding Māra: The Mental Themes and Beyond
 
 In the same way, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded
-from unwholesome dhammas, enters and remains in the first mental theme, with
+from unwholesome things, enters and remains in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
@@ -650,7 +652,8 @@ This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, going completely beyond the sphere of nothingness, a
-bhikkhu enters and remains in the sphere of neither-recognition-nor-non-recognition.
+bhikkhu enters and remains in the sphere of
+neither-recognition-nor-non-recognition.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
@@ -795,7 +798,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d0a0d5a7`
+- **Text last revised:** 2026-12-20 · body version `3bed04cd`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

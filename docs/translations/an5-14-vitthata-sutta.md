@@ -61,7 +61,7 @@ Bhikkhus, this is called the remembering strength.
 And what is the collectedness strength, bhikkhus?
 
 A noble disciple, quite secluded from sensuality, secluded from unwholesome
-dhammas, enters and remains in the first mental theme, with thinking and
+things, enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
