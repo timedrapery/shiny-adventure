@@ -579,6 +579,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/snp2-1-ratana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn107",
+        label="MN 107",
+        main_relpath="docs/translations/mn107-ganakamoggallana-sutta.md",
+        notes_relpath="docs/translations/mn107-ganakamoggallana-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an10_60",
         label="AN 10.60",
         main_relpath="docs/translations/an10-60-giriminanda-sutta.md",
@@ -1335,27 +1341,33 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "someone who merely looks like one. Ethics and practice fused.",
         reader_title="What Makes a Genuine Renunciant?",
     ),
+    "mn107": ReaderMeta(
+        "Gaṇakamoggallāna Sutta", 3, 22,
+        "The gradual training, step by step, told to an accountant, and "
+        "why some who follow it reach the goal and some do not.",
+        reader_title="One Step at a Time",
+    ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 22,
+        "Sappurisa Sutta", 3, 23,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "mn86": ReaderMeta(
-        "Aṅgulimāla Sutta", 3, 23,
+        "Aṅgulimāla Sutta", 3, 24,
         "A murderous bandit meets the Buddha, stops, and becomes a monk and "
         "then an arahant. A story about how far a person can change, and "
         "what they still carry.",
         reader_title="The Bandit Who Stopped",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 24,
+        "Āhāra Sutta", 3, 25,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 25,
+        "Himavanta Sutta", 3, 26,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1676,12 +1688,12 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -1707,7 +1719,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

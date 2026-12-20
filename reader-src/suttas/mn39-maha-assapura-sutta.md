@@ -596,7 +596,7 @@ The Greater Discourse at Assapura is finished.
 
 - [← Recollecting Death, One Breath at a Time](an6-19-maranassati-sutta.md)
 - [All suttas](index.md)
-- [The Good Person and the Bad Person →](mn113-sappurisa-sutta.md)
+- [One Step at a Time →](mn107-ganakamoggallana-sutta.md)
 
 </nav>
 
