@@ -77,7 +77,7 @@ dhammas, enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy, they remain in dynamic balance, remembering and
@@ -147,8 +147,8 @@ The fourth discourse is finished.
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -167,7 +167,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-14-vitthata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d8c30b80`
+- **Text last revised:** 2026-12-20 · body version `6e379164`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.14) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -202,7 +202,7 @@ The fourth discourse is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

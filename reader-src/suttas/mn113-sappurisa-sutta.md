@@ -308,7 +308,7 @@ themselves or put others down because of attaining the first mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
-pondering, with inner clarity and singleness of mind, enters and remains in
+pondering, with inner clarity and singleness of heart, enters and remains in
 the second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the
@@ -474,8 +474,8 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -492,7 +492,7 @@ The third discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn113-sappurisa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bf17bd07`
+- **Text last revised:** 2026-12-20 · body version `f4b998c4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20113) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -534,7 +534,7 @@ The third discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.

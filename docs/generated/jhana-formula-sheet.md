@@ -8,7 +8,7 @@
 
 - `avitakka-avicara` -> without thinking and pondering
 - `ajjhatta-sampasadana` -> inner clarity
-- `cetaso-ekodibhava` -> singleness of mind
+- `cetaso-ekodibhava` -> singleness of heart
 - `samadhija-piti-sukha` -> joy and satisfaction born of collectedness
 
 ## Third mental theme

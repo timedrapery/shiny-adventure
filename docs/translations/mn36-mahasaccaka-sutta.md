@@ -56,7 +56,7 @@ Buddha:
 ### Saccaka's Claim
 
 "Master Gotama, there are some renunciants and brahmins who live committed to
-development of body, but not to development of mind. They are struck by
+development of body, but not to development of heart. They are struck by
 painful bodily feeling. It has happened before that someone struck by
 painful bodily feeling had their thighs seize up, or their heart burst, or
 hot blood gush from their mouth, or they went mad, their mind unhinged. For
@@ -64,7 +64,7 @@ them, Master Gotama, the mind follows the body and is ruled by the body. Why
 is that? Because the mind is undeveloped.
 
 "And there are some renunciants and brahmins who live committed to development
-of mind, but not to development of body. They are struck by painful mental
+of heart, but not to development of body. They are struck by painful mental
 feeling. It has happened before that someone struck by painful mental
 feeling had their thighs seize up, or their heart burst, or hot blood gush
 from their mouth, or they went mad, their mind unhinged. For them, Master
@@ -72,7 +72,7 @@ Gotama, the body follows the mind and is ruled by the mind. Why is that?
 Because the body is undeveloped.
 
 "And it seems to me, Master Gotama, that Master Gotama's disciples surely
-live committed to development of mind, but not to development of body."
+live committed to development of heart, but not to development of body."
 
 "But, Aggivessana, what have you heard development of body is?"
 
@@ -104,9 +104,9 @@ it."
 "Aggivessana, what they gave up earlier, they gather up again later. That is
 how this body grows and wastes away.
 
-"And what have you heard development of mind is, Aggivessana?"
+"And what have you heard development of heart is, Aggivessana?"
 
-When the Buddha asked Saccaka about development of mind, he could not
+When the Buddha asked Saccaka about development of heart, he could not
 answer.
 
 ### Undeveloped and Developed in Body and Mind
@@ -116,17 +116,17 @@ Then the Buddha said to Saccaka:
 "Aggivessana, the development of body you described first is not the
 development of body that is in line with the teaching in the training of the
 noble one. You do not even understand development of body, Aggivessana. How
-could you understand development of mind?
+could you understand development of heart?
 
 "But I will tell you how someone is undeveloped in body and undeveloped in
-mind, and how someone is developed in body and developed in mind. Listen
+heart, and how someone is developed in body and developed in heart. Listen
 carefully, attend well, and I will speak."
 
 "Yes, sir," Saccaka replied.
 
 The Buddha said this:
 
-"And how is someone undeveloped in body and undeveloped in mind, Aggivessana?
+"And how is someone undeveloped in body and undeveloped in heart, Aggivessana?
 
 "Take an unlearned ordinary person in whom pleasant feeling arises. When
 pleasant feeling touches them, they are infatuated with pleasure and give
@@ -142,9 +142,9 @@ the heart because the mind is undeveloped. Whenever anyone has it both ways
 like this, with pleasant feeling taking over the heart because the body is
 undeveloped and unpleasant feeling taking over the heart because the mind is
 undeveloped, that is how someone is undeveloped in body and undeveloped in
-mind.
+heart.
 
-"And how is someone developed in body and developed in mind, Aggivessana?
+"And how is someone developed in body and developed in heart, Aggivessana?
 
 "Take a learned noble disciple in whom pleasant feeling arises. When
 pleasant feeling touches them, they are not infatuated with pleasure and do
@@ -161,12 +161,12 @@ both ways like this, with pleasant feeling not taking over the heart because
 the body is developed and unpleasant feeling not taking over the heart because
 the
 mind is developed, that is how someone is developed in body and developed in
-mind."
+heart."
 
 ### Saccaka's Challenge
 
 "I have confidence in Master Gotama, because Master Gotama is developed in
-body and developed in mind."
+body and developed in heart."
 
 "Certainly, Aggivessana, you said that to needle me and to provoke me. Still,
 I will answer you.
@@ -612,7 +612,7 @@ satisfaction born of seclusion. But even pleasant feeling like that, once it
 arose, did not take over my heart.
 
 "With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, I entered and remained in the second mental theme,
+singleness of heart, I entered and remained in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness. But even pleasant feeling like that, once it arose, did not take
 over my heart.

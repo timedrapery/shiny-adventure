@@ -106,7 +106,7 @@ and remain in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy, they remain in dynamic balance, remembering and
@@ -190,8 +190,8 @@ Bhikkhus, these are the five faculties."
 <dd>This project&#x27;s rendering of &quot;vossagga&quot; -- letting go, in the sense of releasing a hold rather than pushing something away.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -210,7 +210,7 @@ Bhikkhus, these are the five faculties."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn48-10-dutiyavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1d5400a1`
+- **Text last revised:** 2026-12-20 · body version `999951d8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2048.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -250,7 +250,7 @@ Bhikkhus, these are the five faculties."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[relinquishment]: This project's rendering of "vossagga" -- letting go, in the sense of releasing a hold rather than pushing something away.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

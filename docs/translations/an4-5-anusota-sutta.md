@@ -63,7 +63,7 @@ Who is the brahmin who has crossed over, gone to the far shore, and stands on
 dry land?
 
 It is someone who, with the wearing away of the outflows, realizes for
-themselves the release of mind and release through discernment, both free of
+themselves the release of heart and release through discernment, both free of
 outflows. They enter and live in these releases here and now.
 
 This is called a brahmin who has crossed over, gone to the far shore, and

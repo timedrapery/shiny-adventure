@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `paññā` is rendered
   `discernment`; `viññāṇa` is rendered `knowing`; `vedanā` is rendered
   `feeling`; `saññā` is rendered `recognition`; `cetovimutti` is rendered
-  `release of mind`; `paññāvimutti` is rendered `release through discernment`;
+  `release of heart`; `paññāvimutti` is rendered `release through discernment`;
   `suññatā` is rendered `emptiness`; `animitta` is rendered `signless`;
   `nimitta` is rendered `sign`; `jhāna` is rendered `mental theme`; `kāyasaṅkhāra`,
   `vacīsaṅkhāra`, and `cittasaṅkhāra` are `what puts the body together`, `what
@@ -19,7 +19,7 @@
   are rendered as the four `hindrance` compounds.
 - This edition treats MN 43 as the control passage for the
   emptiness / signless / wishless interface, for the relation between
-  discernment and knowing, and for the four releases of mind that are
+  discernment and knowing, and for the four releases of heart that are
   different in letter and one in meaning.
 - MN 43 and [MN 44](mn44-culavedalla-sutta.md) are the paired Vedalla
   discourses and share the threefold set of what puts body, speech, and heart
@@ -202,10 +202,10 @@ another, and wise attention.
 Friend, these are the two conditions for the arising of right view."
 
 "Friend, by how many factors is right view supported when it has release of
-mind as its fruit and benefit, and release through discernment as its fruit
+heart as its fruit and benefit, and release through discernment as its fruit
 and benefit?"
 
-"Friend, right view is supported by five factors when it has release of mind
+"Friend, right view is supported by five factors when it has release of heart
 as its fruit and benefit, and release through discernment as its fruit and
 benefit.
 
@@ -213,7 +213,7 @@ Friend, right view is supported by conduct, supported by learning, supported by
 discussion, supported by tranquility, and supported by insight.
 
 By these five factors, friend, right view is supported when it has release of
-mind as its fruit and benefit, and release through discernment as its fruit
+heart as its fruit and benefit, and release through discernment as its fruit
 and benefit."
 
 ### Becoming
@@ -381,12 +381,12 @@ faculties are bright.
 Friend, that is the difference between someone who has died and passed away and
 a bhikkhu who has entered the cessation of recognition and feeling."
 
-### The Neither-Dissatisfying-Nor-Satisfying Release of Mind
+### The Neither-Dissatisfying-Nor-Satisfying Release of Heart
 
-"Friend, how many conditions are there for entering the release of mind that
+"Friend, how many conditions are there for entering the release of heart that
 is neither dissatisfying nor satisfying?"
 
-"Friend, there are four conditions for entering the release of mind that is
+"Friend, there are four conditions for entering the release of heart that is
 neither dissatisfying nor satisfying.
 
 Friend, with the abandoning of satisfaction and dissatisfaction, and with the
@@ -394,49 +394,49 @@ earlier ending of gladness and distress, a bhikkhu
 enters and remains in the fourth mental theme, neither unpleasant nor
 pleasant, purified by dynamic balance and remembering.
 
-Friend, these are the four conditions for entering the release of mind that is
+Friend, these are the four conditions for entering the release of heart that is
 neither dissatisfying nor satisfying."
 
-### The Signless Release of Mind
+### The Signless Release of Heart
 
 "Friend, how many conditions are there for entering the signless release of
-mind?"
+heart?"
 
-"Friend, there are two conditions for entering the signless release of mind:
+"Friend, there are two conditions for entering the signless release of heart:
 not attending to any signs, and attending to the signless element.
 
 Friend, these are the two conditions for entering the signless release of
-mind."
+heart."
 
 "Friend, how many conditions are there for remaining in the signless release
-of mind?"
+of heart?"
 
 "Friend, there are three conditions for remaining in the signless release of
-mind: not attending to any signs, attending to the signless element, and the
+heart: not attending to any signs, attending to the signless element, and the
 earlier putting together.
 
 Friend, these are the three conditions for remaining in the signless release of
-mind."
+heart."
 
 "Friend, how many conditions are there for emerging from the signless release
-of mind?"
+of heart?"
 
 "Friend, there are two conditions for emerging from the signless release of
-mind: attending to all signs, and not attending to the signless element.
+heart: attending to all signs, and not attending to the signless element.
 
 Friend, these are the two conditions for emerging from the signless release of
-mind."
+heart."
 
 ### Different in Meaning, or Different Only in Letter
 
-"Friend, there is the measureless release of mind, the release of mind through
-nothingness, the release of mind through emptiness, and the signless release
-of mind. Are these dhammas different in meaning and different in letter, or
+"Friend, there is the measureless release of heart, the release of heart through
+nothingness, the release of heart through emptiness, and the signless release
+of heart. Are these dhammas different in meaning and different in letter, or
 are they one in meaning and different only in letter?"
 
-"Friend, there is the measureless release of mind, the release of mind through
-nothingness, the release of mind through emptiness, and the signless release
-of mind. There is a mode of exposition, friend, by which these dhammas are
+"Friend, there is the measureless release of heart, the release of heart through
+nothingness, the release of heart through emptiness, and the signless release
+of heart. There is a mode of exposition, friend, by which these dhammas are
 different in meaning and different in letter;
 
 and there is a mode of exposition, friend, by which these dhammas are one in
@@ -462,30 +462,30 @@ everywhere, for all as for themselves, they keep pervading the entire world
 with a heart filled with dynamic balance: vast, expansive, measureless,
 without enmity and without ill will.
 
-Friend, this is called the measureless release of mind.
+Friend, this is called the measureless release of heart.
 
-And what is the release of mind through nothingness, friend?
+And what is the release of heart through nothingness, friend?
 
 Friend, by completely surmounting the sphere of boundless knowing, a bhikkhu
 enters and remains in the sphere of nothingness, aware that 'there is nothing.'
 
-Friend, this is called the release of mind through nothingness.
+Friend, this is called the release of heart through nothingness.
 
-And what is the release of mind through emptiness, friend?
+And what is the release of heart through emptiness, friend?
 
 Friend, a bhikkhu who has gone to the wilderness, or to the root of a tree, or
 to an empty dwelling, reflects like this:
 
 'This is empty of a self or of what belongs to a self.'
 
-Friend, this is called the release of mind through emptiness.
+Friend, this is called the release of heart through emptiness.
 
-And what is the signless release of mind, friend?
+And what is the signless release of heart, friend?
 
 Friend, by not attending to any signs, a bhikkhu enters and remains in the
 signless collectedness.
 
-Friend, this is called the signless release of mind.
+Friend, this is called the signless release of heart.
 
 Friend, this is the mode of exposition by which these dhammas are different in
 meaning and different in letter.
@@ -502,10 +502,10 @@ For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
 future.
 
-Of all the measureless releases of mind, friend, the unshakable release of
-mind is declared the foremost.
+Of all the measureless releases of heart, friend, the unshakable release of
+heart is declared the foremost.
 
-And that unshakable release of mind is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion,
 empty of delusion.
 
 Friend, passion is a something; aversion is a something; delusion is a
@@ -515,10 +515,10 @@ For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
 future.
 
-Of all the releases of mind through nothingness, friend, the unshakable
-release of mind is declared the foremost.
+Of all the releases of heart through nothingness, friend, the unshakable
+release of heart is declared the foremost.
 
-And that unshakable release of mind is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion,
 empty of delusion.
 
 Friend, passion is a maker of signs; aversion is a maker of signs; delusion is
@@ -528,10 +528,10 @@ For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
 future.
 
-Of all the signless releases of mind, friend, the unshakable release of mind
+Of all the signless releases of heart, friend, the unshakable release of heart
 is declared the foremost.
 
-And that unshakable release of mind is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion,
 empty of delusion.
 
 Friend, this is the mode of exposition by which these dhammas are one in

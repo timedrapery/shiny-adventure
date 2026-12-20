@@ -80,10 +80,10 @@ of awakening: that is possible.
 
 That a bhikkhu who delights in company, loves company, and is given to
 delighting in company, who delights in a group, loves a group, and is pleased
-with a group, will enter and remain in a release of mind that is temporary and
+with a group, will enter and remain in a release of heart that is temporary and
 delightful, or in one that is not temporary and is unshakable: that is not
 possible. But a bhikkhu who lives alone, withdrawn from the group, can expect
-to enter and remain in a release of mind that is temporary and delightful, or
+to enter and remain in a release of heart that is temporary and delightful, or
 in one that is not temporary and is unshakable: that is possible.
 
 Ānanda, I do not see even a single form from whose change and alteration
@@ -117,7 +117,7 @@ bhikkhu enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy, they remain in dynamic balance, remembering and
@@ -494,14 +494,14 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
-<dt><dfn>release of mind</dfn></dt>
-<dd>Release described from the mind or heart side of experience, often paired with release through discernment.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -522,7 +522,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f3636782`
+- **Text last revised:** 2026-12-20 · body version `fbbfa9a3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -579,10 +579,10 @@ The second discourse is finished.
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
-*[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[the imperturbable]: This project's rendering of "āneñja" -- a state of mind that does not waver. MN 122 names it as something a bhikkhu attends to, without saying which attainment it means.

@@ -143,7 +143,7 @@ arisen, its increase and expansion.
 "And what starves the arising of ill will when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There is the liberation of mind through friendliness. Repeated wise attention
+There is the release of heart through friendliness. Repeated wise attention
 there starves the arising of ill will when it has not yet arisen,
 or, if it has arisen, its increase and expansion.
 

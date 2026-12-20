@@ -71,7 +71,7 @@ staying now, the arahant, the fully awakened Buddha? We want to see him."
 
 Then Bāhiya left Jeta's Grove in a hurry and entered Sāvatthī. There he saw
 the Buddha walking for alms. The Buddha was a sight that inspired confidence:
-his faculties at peace and his mind at peace, having reached the highest
+his faculties at peace and his heart at peace, having reached the highest
 self-control and tranquility, tamed, guarded, with his faculties restrained, a
 nāga.
 
@@ -198,7 +198,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Udānapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/ud1-10-bahiya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `9aa6ec74`
+- **Text last revised:** 2026-12-20 · body version `9653998c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Ud%201.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

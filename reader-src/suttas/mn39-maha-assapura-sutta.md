@@ -307,7 +307,7 @@ this very body with joy and satisfaction born of seclusion, so that no part
 of the whole body goes undrenched with joy and satisfaction born of seclusion.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
-inner clarity and singleness of mind, a bhikkhu enters and remains in the
+inner clarity and singleness of heart, a bhikkhu enters and remains in the
 second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
@@ -551,8 +551,8 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>sensual desire</dfn></dt>
 <dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sloth and torpor</dfn></dt>
 <dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
 <dt><dfn>spiritual life</dfn></dt>
@@ -569,7 +569,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `44fbd741`
+- **Text last revised:** 2026-12-20 · body version `f9872aa3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -623,7 +623,7 @@ The Greater Discourse at Assapura is finished.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
 *[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

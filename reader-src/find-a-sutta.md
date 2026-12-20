@@ -623,7 +623,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 30 min · 5,379 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 30 min · 5,380 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>

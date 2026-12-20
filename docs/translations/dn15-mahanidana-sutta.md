@@ -18,7 +18,7 @@
   designation language are rendered with `designate` / `designation`;
   `saññā` is rendered `recognition`; `viññāṇaṭṭhiti` is rendered `station of
   knowing`; `vimokkha` is rendered `release`; `āsava` is rendered `outflow`;
-  `cetovimutti` is rendered `release of mind`; `paññāvimutti` is rendered
+  `cetovimutti` is rendered `release of heart`; `paññāvimutti` is rendered
   `release through discernment`; and `ubhatobhāga-vimutti` is rendered
   `two-sided release`.
 - This edition treats DN 15 as a control passage for the reciprocal
@@ -641,7 +641,7 @@ They discern:
 'Birth is worn away. The holy life has been lived. What had to be done has
 been done. There is no more of this state of being.'
 
-"If someone were to say of a bhikkhu whose mind is released in this way, 'It is
+"If someone were to say of a bhikkhu whose heart is released in this way, 'It is
 their view that the Tathāgata exists after death,' that would be unsuitable.
 
 If someone were to say, 'It is their view that the Tathāgata does not exist
@@ -798,7 +798,7 @@ reverse, enters them forward and reverse, and, wherever they wish, however they
 wish, and as long as they wish, enters them and emerges from them;
 
 and when, through the wearing away of the outflows, one personally realizes the
-outflow-free release of mind and release through discernment in this very life,
+outflow-free release of heart and release through discernment in this very life,
 and enters and remains in it:
 
 this, Ānanda, is called a bhikkhu with two-sided release.

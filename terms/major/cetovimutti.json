@@ -4,20 +4,22 @@
   "entry_type": "major",
   "part_of_speech": "compound",
   "literal_meaning": "release of mind",
-  "preferred_translation": "release of mind",
+  "preferred_translation": "release of heart",
   "alternative_translations": [
+    "release of mind",
+    "liberation of mind",
     "mental release"
   ],
   "discouraged_translations": [
     "emotional freedom"
   ],
   "untranslated_preferred": false,
-  "definition": "A release characterized in terms of mind, often contrasted with or paired alongside release through discernment.",
-  "notes": "The project keeps release of mind as the default because the compound should stay transparent and coordinated with vimutti and citta. Mental release remains a controlled alternate when English needs a tighter compound, but the term should not drift into emotional-freedom language. This entry also stays distinct from paññāvimutti, which names the discernment-side release rather than the mind-side emphasis. In paired formulas, keep both halves visible instead of collapsing them into one generic liberation word. The OSF glossary supports this transparent paired handling.",
+  "definition": "Release of heart: the heart let go of what it was holding. Only the heart grasps, because it is the one that feels, so release is named from the heart's side; often paired with release through discernment.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): cetovimutti is 'release of heart' everywhere. The thinking mind cannot grasp, since there is nothing to it; the heart holds on, because you do not hold on to what you do not feel some way about. So the release is of the heart. The paragraph below records the earlier reasoning. The project keeps release of mind as the default because the compound should stay transparent and coordinated with vimutti and citta. Mental release remains a controlled alternate when English needs a tighter compound, but the term should not drift into emotional-freedom language. This entry also stays distinct from paññāvimutti, which names the discernment-side release rather than the mind-side emphasis. In paired formulas, keep both halves visible instead of collapsing them into one generic liberation word. The OSF glossary supports this transparent paired handling.",
   "context_rules": [
     {
       "context": "In most doctrinal and source-facing contexts",
-      "rendering": "release of mind",
+      "rendering": "release of heart",
       "notes": "Use this by default."
     },
     {
@@ -27,7 +29,7 @@
     },
     {
       "context": "In paired cetovimutti/paññāvimutti formulas",
-      "rendering": "release of mind",
+      "rendering": "release of heart",
       "notes": "Keep the mind-side half explicit rather than flattening both compounds into generic liberation language."
     }
   ],
@@ -46,13 +48,13 @@
   "example_phrases": [
     {
       "pali": "yañca cetovimuttiṁ paññāvimuttiṁ upasampajja viharato ahaṅkāramamaṅkāramānānusayā na honti",
-      "translation": "the release of mind and release through discernment, dwelling in which the underlying tendencies to I-making, mine-making, and conceit do not occur",
+      "translation": "the release of heart and release through discernment, dwelling in which the underlying tendencies to I-making, mine-making, and conceit do not occur",
       "notes": "Shows the classic paired liberation formula. Citation repaired 2026-08-21 in the partial-citation sweep.",
       "source": "AN 3.32"
     },
     {
       "pali": "animittāya cetovimuttiyā samāpattiyā",
-      "translation": "for entering the signless release of mind",
+      "translation": "for entering the signless release of heart",
       "notes": "MN 43 qualifies cetovimutti four ways -- measureless, through nothingness, through emptiness, and signless -- and is the repository's control passage for the set.",
       "source": "MN 43"
     }
@@ -75,7 +77,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'release of mind' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'release of heart' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents drift back toward 'emotional freedom' or other unrecorded alternates."

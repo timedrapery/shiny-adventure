@@ -8,7 +8,7 @@
   [Iti 27 Translation Notes](iti27-mettabhavana-sutta-notes.md)
 - Source basis: the Pali text of Iti 27 in the Chaṭṭha Saṅgāyana edition.
 - House choices that most affect this discourse: `mettā` is `friendliness`;
-  `mettā cetovimutti` is `the liberation of mind through friendliness`, as in
+  `mettā cetovimutti` is `the release of heart through friendliness`, as in
   MN 99; `puñña` is `benefit`; `upadhi` is `support`; `saṁyojana` is
   `fetter`; `vera` is `enmity`; and `kusala` is `wholesome`.
 - The Itivuttaka frame (`This was said by the Buddha …`) follows Iti 44 and
@@ -23,29 +23,29 @@
 This was said by the Buddha, said by the arahant — so I heard:
 
 "Bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the liberation of
-mind through friendliness. The liberation of mind through friendliness
+with support, none of them is worth a sixteenth part of the release of
+heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, the light of all the stars is not worth a sixteenth part of the
 light of the moon. The moon's light outshines them, and it shines, glows, and
 blazes. In the same way, bhikkhus, whatever grounds there are for making
 benefit that are bound up with support, none of them is worth a sixteenth
-part of the liberation of mind through friendliness. The liberation of mind
+part of the release of heart through friendliness. The release of heart
 through friendliness outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, in the last month of the rainy season, in autumn, when the sky is
 clear and free of clouds, the sun rises into the sky and drives away all the
 darkness in space, and it shines, glows, and blazes. In the same way,
 bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the liberation of
-mind through friendliness. The liberation of mind through friendliness
+with support, none of them is worth a sixteenth part of the release of
+heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, at dawn, as the night ends, the morning star shines, glows, and
 blazes. In the same way, bhikkhus, whatever grounds there are for making
 benefit that are bound up with support, none of them is worth a sixteenth
-part of the liberation of mind through friendliness. The liberation of mind
+part of the release of heart through friendliness. The release of heart
 through friendliness outshines them, and it shines, glows, and blazes."
 
 This is what the Buddha said. And in reference to this, it was said:

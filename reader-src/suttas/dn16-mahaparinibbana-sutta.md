@@ -507,7 +507,7 @@ such release?"
 
 "No, Bhante."
 
-"Sāriputta, you cannot read the minds of the arahants, the fully awakened
+"Sāriputta, you cannot read the hearts of the arahants, the fully awakened
 Buddhas, of the past, the future, or the present. So why have you spoken
 these grand and bold words? Why have you taken a definite stand and roared a
 lion's roar: 'Bhante, I have such confidence in the Buddha that I believe
@@ -515,7 +515,7 @@ this: there has never been, there will never be, and there is not now any
 other renunciant or brahmin whose awakening knowledge is greater than the
 Buddha's'?"
 
-"Bhante, it is true that I cannot read the minds of the arahants, the fully
+"Bhante, it is true that I cannot read the hearts of the arahants, the fully
 awakened Buddhas, of the past, the future, or the present. But I do know how
 the Dhamma runs.
 
@@ -531,19 +531,19 @@ city enter or leave by this one gate.'
 In the same way, Bhante, I know how the Dhamma runs.
 
 All the arahants, the fully awakened Buddhas, of the past did the same. They
-abandoned the five hindrances, those corruptions of the mind that weaken
+abandoned the five hindrances, those corruptions of the heart that weaken
 discernment. Their minds were well established in the four establishments
 of sati. They developed the seven awakening factors as they really are. And
 so they awoke to the unsurpassed full awakening.
 
 All the arahants, the fully awakened Buddhas, of the future will do the same.
-They will abandon the five hindrances, those corruptions of the mind that
+They will abandon the five hindrances, those corruptions of the heart that
 weaken discernment. Their minds will be well established in the four
 establishments of sati. They will develop the seven awakening factors as they
 really are. And so they will awaken to the unsurpassed full awakening.
 
 And the Buddha, the arahant, the fully awakened Buddha, now has done the
-same. He abandoned the five hindrances, those corruptions of the mind that
+same. He abandoned the five hindrances, those corruptions of the heart that
 weaken discernment. His mind is well established in the four establishments
 of sati. He developed the seven awakening factors as they really are. And so
 he has awoken to the unsurpassed full awakening."
@@ -677,11 +677,11 @@ At that time Sunidha and Vassakāra, the chief ministers of Magadha, were
 building a town at Pāṭali Village to hold back the Vajjis.
 
 At that time many thousands of devas were taking possession of building sites
-at Pāṭali Village. Where powerful devas took possession of sites, the minds
+at Pāṭali Village. Where powerful devas took possession of sites, the hearts
 of powerful kings and royal ministers were inclined to build houses there.
-Where middling devas took possession of sites, the minds of middling kings
+Where middling devas took possession of sites, the hearts of middling kings
 and royal ministers were inclined to build houses there. Where lesser devas
-took possession of sites, the minds of lesser kings and royal ministers were
+took possession of sites, the hearts of lesser kings and royal ministers were
 inclined to build houses there.
 
 With the purified divine eye, beyond the human, the Buddha saw those many
@@ -700,11 +700,11 @@ back the Vajjis.
 
 Here, Ānanda, with the purified divine eye, beyond the human, I saw many
 thousands of devas taking possession of building sites at Pāṭali Village.
-Where powerful devas took possession of sites, the minds of powerful kings
+Where powerful devas took possession of sites, the hearts of powerful kings
 and royal ministers were inclined to build houses there. Where middling devas
-took possession of sites, the minds of middling kings and royal ministers
+took possession of sites, the hearts of middling kings and royal ministers
 were inclined to build houses there. Where lesser devas took possession of
-sites, the minds of lesser kings and royal ministers were inclined to build
+sites, the hearts of lesser kings and royal ministers were inclined to build
 houses there.
 
 Ānanda, as far as the lands of the Ariyan peoples reach, and as far as
@@ -898,7 +898,7 @@ Bhante, Subhadda the lay follower has died at Nātika. Where has he gone? What
 is his next life?"
 
 "Ānanda, Sāḷha the bhikkhu, with the wearing away of the outflows, realized
-for himself here and now release of mind and release through discernment, both
+for himself here and now release of heart and release through discernment, both
 free of outflows. He lived having entered them.
 
 Nandā the bhikkhunī, with the complete wearing away of the five lower fetters,
@@ -3970,10 +3970,10 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>relaxation</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
-<dt><dfn>release of mind</dfn></dt>
-<dd>Release described from the mind or heart side of experience, often paired with release through discernment.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
-<dd>Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.</dd>
+<dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>renunciants</dfn></dt>
@@ -4010,7 +4010,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4cf1ee20`
+- **Text last revised:** 2026-12-20 · body version `7821b56c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4085,8 +4085,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
-*[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
-*[release through discernment]: Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
+*[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.

@@ -3,29 +3,29 @@
   "normalized_term": "karuna-cetovimutti",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "liberation of mind through kindness towards others",
+  "preferred_translation": "release of heart through kindness towards others",
   "discouraged_translations": [
     "liberation of mind through ...",
     "liberation of mind through pity"
   ],
-  "definition": "A liberation of mind cultivated through the brahmavihāra of kindness towards others.",
+  "definition": "A release of heart cultivated through the brahmavihāra of kindness towards others.",
   "notes": "The project keeps karuṇā audible as kindness towards others in this compound, following the live karuṇā headword. The phrase should be written out rather than abbreviated with an ellipsis in translation notes or control surfaces. Pity-language remains discouraged because it can imply distance, superiority, or condescension.",
   "context_rules": [
     {
       "context": "In brahmavihāra and liberation-of-mind contexts",
-      "rendering": "liberation of mind through kindness towards others",
+      "rendering": "release of heart through kindness towards others",
       "notes": "Use this by default."
     },
     {
       "context": "When discussing the four brahmavihāra liberations as a list",
-      "rendering": "liberation of mind through kindness towards others",
+      "rendering": "release of heart through kindness towards others",
       "notes": "Write the full rendering rather than using an ellipsis placeholder."
     }
   ],
   "example_phrases": [
     {
       "pali": "karuṇā cetovimutti",
-      "translation": "the liberation of mind through kindness towards others",
+      "translation": "the release of heart through kindness towards others",
       "notes": "Shows the brahmavihāra compound with the governed karuṇā rendering.",
       "source": "MN 99"
     }
@@ -38,5 +38,8 @@
   "tags": [
     "liberation",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "release of mind through kindness towards others"
   ]
 }

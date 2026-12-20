@@ -55,7 +55,7 @@ staying now, the arahant, the fully awakened Buddha? We want to see him."
 
 Then Bāhiya left Jeta's Grove in a hurry and entered Sāvatthī. There he saw
 the Buddha walking for alms. The Buddha was a sight that inspired confidence:
-his faculties at peace and his mind at peace, having reached the highest
+his faculties at peace and his heart at peace, having reached the highest
 self-control and tranquility, tamed, guarded, with his faculties restrained, a
 nāga.
 

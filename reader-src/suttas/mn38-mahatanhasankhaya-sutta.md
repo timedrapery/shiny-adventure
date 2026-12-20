@@ -7,7 +7,7 @@
 
 *MN 38, the Mahātaṇhāsaṅkhaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 30 min · 5,379 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 30 min · 5,380 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -573,7 +573,7 @@ pleasure, arousing.
 When he sees a sight with his eyes, he is drawn toward what is pleasing and
 repelled by what is displeasing. He lives with remembering of the body
 unestablished, with a diminished heart. He does not truly understand
-that release of mind and release through discernment where those arisen bad,
+that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Being full of favoring and opposing in this way, whatever feeling he
@@ -589,7 +589,7 @@ when he tastes a taste with his tongue... when he feels a touch with his
 body... when he cognizes an idea with his thinking mind, he is drawn toward
 what is pleasing and repelled by what is displeasing. He lives with remembering
 of the body unestablished, with a diminished heart. He does not truly
-understand that release of mind and release through discernment where those
+understand that release of heart and release through discernment where those
 arisen bad, unwholesome qualities cease without remainder.
 
 Being full of favoring and opposing in this way, whatever feeling he
@@ -723,7 +723,7 @@ unwholesome dhammas, they enter and remain in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy they remain in dynamic balance, remembering and
@@ -736,12 +736,12 @@ ending of gladness and distress, they enter and remain in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-### Freedom Through the Ending of Craving
+### Release Through the Ending of Ignorant Wanting
 
 When they see a sight with their eyes, they are not drawn toward what is
 pleasing and not repelled by what is displeasing. They live with remembering
 of the body established, with a boundless heart. They truly understand
-that release of mind and release through discernment where those arisen bad,
+that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling
@@ -757,7 +757,7 @@ nose... when they taste a taste with their tongue... when they feel a touch
 with their body... when they cognize an idea with their thinking mind, they are
 not drawn toward what is pleasing and not repelled by what is displeasing. They
 live with remembering of the body established, with a boundless heart.
-They truly understand that release of mind and release through discernment where
+They truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling
@@ -768,7 +768,7 @@ with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.
 
-Bhikkhus, hold this brief statement on freedom through the ending of ignorant
+Bhikkhus, hold this brief statement on release through the ending of ignorant
 wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
 of ignorant wanting, entangled in a tangle of ignorant wanting."
 
@@ -856,18 +856,18 @@ The eighth discourse is finished.
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
-<dt><dfn>release of mind</dfn></dt>
-<dd>Release described from the mind or heart side of experience, often paired with release through discernment.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
-<dd>Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.</dd>
+<dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -892,7 +892,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b0074712`
+- **Text last revised:** 2026-12-20 · body version `730a64bf`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -945,12 +945,12 @@ The eighth discourse is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
-*[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
-*[release through discernment]: Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
+*[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.

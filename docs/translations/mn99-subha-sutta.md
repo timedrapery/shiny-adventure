@@ -293,7 +293,7 @@ pondering, and with joy and satisfaction born of seclusion. This too is
 delight apart from sensuality and apart from unskillful dhammas.
 
 Again, with the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, a bhikkhu enters and remains in the second mental theme,
+singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness. This too is delight apart from sensuality and apart from
 unskillful dhammas."
@@ -450,13 +450,13 @@ way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with friendliness: vast,
 expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through friendliness has been developed in this
+When the release of heart through friendliness has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through friendliness has been developed in this way, any deed measured
+four directions without difficulty. In the same way, when the release of
+heart through friendliness has been developed in this way, any deed measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -467,13 +467,13 @@ way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with kindness towards others:
 vast, expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through kindness towards others has been developed
+When the release of heart through kindness towards others has been developed
 in this way, any deed measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through kindness towards others has been developed in this way, any deed
+four directions without difficulty. In the same way, when the release of
+heart through kindness towards others has been developed in this way, any deed
 measured out in a limited way does not remain there and does not persist
 there.
 
@@ -485,13 +485,13 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with gladness: vast, expansive, measureless,
 without enmity and without ill will.
 
-When the liberation of mind through gladness has been developed in this way,
+When the release of heart through gladness has been developed in this way,
 any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through gladness has been developed in this way, any deed measured out in
+four directions without difficulty. In the same way, when the release of
+heart through gladness has been developed in this way, any deed measured out in
 a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -502,13 +502,13 @@ above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with dynamic balance: vast,
 expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through dynamic balance has been developed in this
+When the release of heart through dynamic balance has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through dynamic balance has been developed in this way, any deed measured
+four directions without difficulty. In the same way, when the release of
+heart through dynamic balance has been developed in this way, any deed measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity."

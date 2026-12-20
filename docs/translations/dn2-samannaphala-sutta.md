@@ -65,7 +65,7 @@ He has this good reputation:
 knowledge and conduct, holy, knower of the world, unsurpassed guide for those
 fit for training, teacher of gods and humans, awakened, blessed.'
 
-Let Your Majesty visit him. Perhaps in doing so your mind will find peace."
+Let Your Majesty visit him. Perhaps in doing so your heart will find peace."
 
 "Well then, my dear Jīvaka, have the elephants prepared."
 
@@ -589,21 +589,21 @@ thicket, the open air, or a heap of straw.
 After returning from almsround, after the meal, they sit down cross-legged,
 keep the body upright, and establish remembering in front of them.
 
-Giving up coveting for the world, they stay with a mind free of coveting,
-cleansing the mind of coveting.
+Giving up coveting for the world, they stay with a heart free of coveting,
+cleansing the heart of coveting.
 
-Giving up ill will and malice, they stay with a mind free of ill will, full of
-sympathy for all living beings, cleansing the mind of ill will.
+Giving up ill will and malice, they stay with a heart free of ill will, full of
+sympathy for all living beings, cleansing the heart of ill will.
 
 Giving up dullness and drowsiness, they stay free from dullness and drowsiness,
-perceiving light, remembering and clearly knowing, cleansing the mind of
+perceiving light, remembering and clearly knowing, cleansing the heart of
 dullness and drowsiness.
 
 Giving up agitation and regret, they stay unagitated, inwardly at peace,
-cleansing the mind of agitation and regret.
+cleansing the heart of agitation and regret.
 
 Giving up doubt, they live as someone who has crossed beyond doubt, no longer
-uncertain about wholesome qualities, cleansing the mind of doubt.
+uncertain about wholesome qualities, cleansing the heart of doubt.
 
 As long as these five hindrances have not been abandoned within, a bhikkhu
 regards them as:
@@ -652,7 +652,7 @@ better and finer than the former ones.
 ### The Second Mental Theme
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, a bhikkhu enters and remains in the second mental theme,
+singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
@@ -701,21 +701,21 @@ ending of gladness and distress, a bhikkhu enters and remains in the fourth
 mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-They sit suffusing this very body with a pure and bright mind, so that no part
-of the whole body remains untouched by a pure and bright mind.
+They sit suffusing this very body with a pure and bright heart, so that no part
+of the whole body remains untouched by a pure and bright heart.
 
 It is like a person sitting wrapped from head to foot in a white cloth, so
 that no part of the whole body remains uncovered by the white cloth.
 
 In the same way, a bhikkhu sits suffusing this very body with a pure and
-bright mind.
+bright heart.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Knowledge and Seeing
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward knowledge and seeing.
 
@@ -739,7 +739,7 @@ better and finer than the former ones.
 
 ### A Mind-Made Body
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward creating a mind-made body.
 
@@ -763,7 +763,7 @@ better and finer than the former ones.
 
 ### Psychic Powers
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward psychic power.
 
@@ -790,7 +790,7 @@ better and finer than the former ones.
 
 ### The Divine Ear
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward the divine ear.
 
@@ -808,45 +808,45 @@ whether far or near.
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
-### Knowing Others' Minds
+### Knowing Others' Hearts
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
-turns it toward encompassing the minds of others.
+turns it toward encompassing the hearts of others.
 
-They encompass the minds of other beings and individuals with their own mind,
+They encompass the hearts of other beings and individuals with their own heart,
 and they understand:
 
-- mind with passion as `mind with passion`, and mind without passion as `mind
+- heart with passion as `heart with passion`, and heart without passion as `heart
   without passion`
-- mind with aversion as `mind with aversion`, and mind without aversion as
-  `mind without aversion`
-- mind with delusion as `mind with delusion`, and mind without delusion as
-  `mind without delusion`
-- contracted mind as `contracted mind`, and distracted mind as `distracted
-  mind`
-- expansive mind as `expansive mind`, and unexpansive mind as `unexpansive
-  mind`
-- surpassable mind as `surpassable mind`, and unsurpassable mind as
-  `unsurpassable mind`
-- collected mind as `collected mind`, and uncollected mind as
-  `uncollected mind`
-- freed mind as `freed mind`, and unfreed mind as `unfreed mind`
+- heart with aversion as `heart with aversion`, and heart without aversion as
+  `heart without aversion`
+- heart with delusion as `heart with delusion`, and heart without delusion as
+  `heart without delusion`
+- contracted heart as `contracted heart`, and distracted heart as `distracted
+  heart`
+- expansive heart as `expansive heart`, and unexpansive heart as `unexpansive
+  heart`
+- surpassable heart as `surpassable heart`, and unsurpassable heart as
+  `unsurpassable heart`
+- collected heart as `collected heart`, and uncollected heart as
+  `uncollected heart`
+- released heart as `released heart`, and unreleased heart as `unreleased heart`
 
 It is like a young woman or man, youthful and fond of adornment, examining
 their own face in a bright mirror or a clear bowl of water. If there were a
 blemish, they would know: 'There is a blemish in me.' If there were no blemish,
 they would know: 'There is no blemish in me.'
 
-In the same way, a bhikkhu understands the minds of other beings and
-individuals after encompassing them with their own mind.
+In the same way, a bhikkhu understands the hearts of other beings and
+individuals after encompassing them with their own heart.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### Recollecting Past Lives
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward recollecting past lives.
 
@@ -880,7 +880,7 @@ better and finer than the former ones.
 
 ### The Divine Eye
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward the knowledge of the passing away and reappearance of beings.
 
@@ -914,7 +914,7 @@ better and finer than the former ones.
 
 ### The Wearing Away of the Outflows
 
-When the mind is collected like this, purified, bright, stainless,
+When the heart is collected like this, purified, bright, stainless,
 free from corruption, pliable, workable, steady, and unshakable, a bhikkhu
 turns it toward the knowledge of the wearing away of the outflows.
 
@@ -932,11 +932,11 @@ They directly understand as it really is:
 - `This is the quenching of the outflows.`
 - `This is how to quench the outflows again.`
 
-Knowing and seeing like this, the mind is freed from the outflow of
+Knowing and seeing like this, the heart is released from the outflow of
 sensuality, the outflow of becoming, and the outflow of ignorance.
 
-When it is freed, there comes the knowledge:
-'It is freed.'
+When it is released, there comes the knowledge:
+'It is released.'
 
 They discern: 'Birth is worn away, the spiritual life has been lived, what had
 to be done has been done, there is no more of this state of being.'

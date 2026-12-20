@@ -109,7 +109,7 @@ and remain in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy, they remain in dynamic balance, remembering and

@@ -63,10 +63,10 @@ of awakening: that is possible.
 
 That a bhikkhu who delights in company, loves company, and is given to
 delighting in company, who delights in a group, loves a group, and is pleased
-with a group, will enter and remain in a release of mind that is temporary and
+with a group, will enter and remain in a release of heart that is temporary and
 delightful, or in one that is not temporary and is unshakable: that is not
 possible. But a bhikkhu who lives alone, withdrawn from the group, can expect
-to enter and remain in a release of mind that is temporary and delightful, or
+to enter and remain in a release of heart that is temporary and delightful, or
 in one that is not temporary and is unshakable: that is possible.
 
 Ānanda, I do not see even a single form from whose change and alteration
@@ -100,7 +100,7 @@ bhikkhu enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy, they remain in dynamic balance, remembering and

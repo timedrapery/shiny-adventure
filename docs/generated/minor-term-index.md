@@ -48,7 +48,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [akasa-kasina](../../terms/minor/akasa-kasina.json) | ākāsa-kasiṇa | space kasina | reviewed | meditative-development |
 | [akasanancayatana](../../terms/minor/akasanancayatana.json) | ākāsānañcāyatana | sphere of boundless space | reviewed | meditative-development |
 | [akincannayatana](../../terms/minor/akincannayatana.json) | ākiñcaññāyatana | sphere of nothingness | reviewed | meditative-development |
-| [akuppa-cetovimutti](../../terms/minor/akuppa-cetovimutti.json) | akuppā-cetovimutti | unshakable release of mind | reviewed | liberation |
+| [akuppa-cetovimutti](../../terms/minor/akuppa-cetovimutti.json) | akuppā-cetovimutti | unshakable release of heart | reviewed | liberation |
 | [akusala-dhamma](../../terms/minor/akusala-dhamma.json) | akusala-dhamma | unwholesome qualities | reviewed | ethics |
 | [alabha](../../terms/minor/alabha.json) | alābha | loss | reviewed | worldly-conditions |
 | [alaya](../../terms/minor/alaya.json) | ālaya | resting-place | reviewed | core-doctrine |
@@ -228,8 +228,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [catuttha-jhana](../../terms/minor/catuttha-jhana.json) | catuttha-jhāna | fourth mental theme | reviewed | meditative-development, jhana-factors |
 | [cetana-dhatu](../../terms/minor/cetana-dhatu.json) | cetanā-dhātu | intention element | reviewed | core-doctrine |
 | [cetanasampanna](../../terms/minor/cetanasampanna.json) | cetanasampanna | endowed with intention | reviewed | core-practice |
-| [cetaso-ekodibhava](../../terms/minor/cetaso-ekodibhava.json) | cetaso-ekodibhava | singleness of mind | reviewed | jhana-factors, meditative-development |
-| [ceto-vimutti](../../terms/minor/ceto-vimutti.json) | ceto-vimutti | release of mind | reviewed | liberation |
+| [cetaso-ekodibhava](../../terms/minor/cetaso-ekodibhava.json) | cetaso-ekodibhava | singleness of heart | reviewed | jhana-factors, meditative-development |
+| [ceto-vimutti](../../terms/minor/ceto-vimutti.json) | ceto-vimutti | release of heart | reviewed | liberation |
 | [ceto-viveka](../../terms/minor/ceto-viveka.json) | ceto-viveka | mental seclusion | reviewed | meditative-development |
 | [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamadhi | collectedness | reviewed | meditative-development |
 | [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
@@ -408,7 +408,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [kammassakata](../../terms/minor/kammassakata.json) | kammassakata | ownership of action | reviewed | ethics |
 | [kamogha](../../terms/minor/kamogha.json) | kāmogha | sensual flood | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [karisa](../../terms/minor/karisa.json) | karisa | feces | reviewed | embodiment, meditative-development |
-| [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | liberation of mind through kindness towards others | reviewed | liberation, meditative-development |
+| [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | release of heart through kindness towards others | reviewed | liberation, meditative-development |
 | [katame-ca-bhikkhave-pancupadanakkhandha](../../terms/minor/katame-ca-bhikkhave-pancupadanakkhandha.json) | katame ca, bhikkhave, pañcupādānakkhandhā | and what, bhikkhus, are the five grasped-at heaps | stable | aggregates, formula, translation-sensitive |
 | [katamo-ca-bhikkhave-sakkayo](../../terms/minor/katamo-ca-bhikkhave-sakkayo.json) | katamo ca, bhikkhave, sakkāyo, pañcupādānakkhandhā | and what, bhikkhus, is identity, the five grasped-at heaps | stable | aggregates, formula, self-view, translation-sensitive |
 | [kathina](../../terms/minor/kathina.json) | kaṭhina | kaṭhina | reviewed | vinaya, core-practice, translation-sensitive |
@@ -505,7 +505,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [matthalunga](../../terms/minor/matthalunga.json) | matthalunga | brain | reviewed | embodiment, meditative-development |
 | [matugama](../../terms/minor/matugama.json) | mātugāma | women | reviewed | core-doctrine |
 | [medo](../../terms/minor/medo.json) | medo | fat | reviewed | embodiment, meditative-development |
-| [metta-cetovimutti](../../terms/minor/metta-cetovimutti.json) | mettācetovimutti | liberation of mind through friendliness | reviewed | liberation, meditative-development |
+| [metta-cetovimutti](../../terms/minor/metta-cetovimutti.json) | mettācetovimutti | release of heart through friendliness | reviewed | liberation, meditative-development |
 | [mettasahagatena-cetasa-pharitva-viharati](../../terms/minor/mettasahagatena-cetasa-pharitva-viharati.json) | mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati | pervades one direction with a heart filled with friendliness | reviewed | formula, meditative-development |
 | [miccha-ajiva](../../terms/minor/miccha-ajiva.json) | micchā-ājīva | wrong livelihood | reviewed | ethics |
 | [miccha-ditthi](../../terms/minor/miccha-ditthi.json) | micchā-diṭṭhi | wrong view | reviewed | core-doctrine |
@@ -537,7 +537,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [moghapurisa](../../terms/minor/moghapurisa.json) | moghapurisa | stupid man | reviewed | persons, translation-sensitive |
 | [moha-mula](../../terms/minor/moha-mula.json) | mohamūla | rooted in delusion | reviewed | ethics, mental-qualities, causality |
 | [mohagati](../../terms/minor/mohagati.json) | mohagati | bias through confusion | reviewed | ethics |
-| [mudita-cetovimutti](../../terms/minor/mudita-cetovimutti.json) | muditācetovimutti | liberation of mind through gladness | reviewed | liberation, meditative-development |
+| [mudita-cetovimutti](../../terms/minor/mudita-cetovimutti.json) | muditācetovimutti | release of heart through gladness | reviewed | liberation, meditative-development |
 | [mudra](../../terms/minor/mudra.json) | mudrā | mudrā | reviewed | translation-sensitive |
 | [muducitta](../../terms/minor/muducitta.json) | muducitta | malleable mind | reviewed | core-practice |
 | [muncitukamyata-nana](../../terms/minor/muncitukamyata-nana.json) | muncitukamyata-nana | knowledge of the wish for release | reviewed | meditative-development, liberation |
@@ -920,7 +920,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [upasika](../../terms/minor/upasika.json) | upāsikā | laywoman follower | reviewed | persons |
 | [upatthaka](../../terms/minor/upatthaka.json) | upaṭṭhāka | attendant | reviewed | persons |
 | [upaya](../../terms/minor/upaya.json) | upāya | upāya | reviewed | core-practice, translation-sensitive |
-| [upekkha-cetovimutti](../../terms/minor/upekkha-cetovimutti.json) | upekkhācetovimutti | liberation of mind through dynamic balance | reviewed | liberation, meditative-development |
+| [upekkha-cetovimutti](../../terms/minor/upekkha-cetovimutti.json) | upekkhācetovimutti | release of heart through dynamic balance | reviewed | liberation, meditative-development |
 | [upekkha-sambojjhanga](../../terms/minor/upekkha-sambojjhanga.json) | upekkhāsambojjhaṅga | dynamic balance awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [upekkha-sati-parisuddhi](../../terms/minor/upekkha-sati-parisuddhi.json) | upekkhā-sati-pārisuddhi | purity of dynamic balance and remembering | reviewed | core-practice, meditative-development |
 | [upekkha-satiparisuddha](../../terms/minor/upekkha-satiparisuddha.json) | upekkha-satiparisuddha | purified by dynamic balance and remembering | reviewed | jhana-factors, meditative-development |

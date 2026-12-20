@@ -38,29 +38,29 @@ friendliness.
 This was said by the Buddha, said by the arahant — so I heard:
 
 "Bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the liberation of
-mind through friendliness. The liberation of mind through friendliness
+with support, none of them is worth a sixteenth part of the release of
+heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, the light of all the stars is not worth a sixteenth part of the
 light of the moon. The moon's light outshines them, and it shines, glows, and
 blazes. In the same way, bhikkhus, whatever grounds there are for making
 benefit that are bound up with support, none of them is worth a sixteenth
-part of the liberation of mind through friendliness. The liberation of mind
+part of the release of heart through friendliness. The release of heart
 through friendliness outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, in the last month of the rainy season, in autumn, when the sky is
 clear and free of clouds, the sun rises into the sky and drives away all the
 darkness in space, and it shines, glows, and blazes. In the same way,
 bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the liberation of
-mind through friendliness. The liberation of mind through friendliness
+with support, none of them is worth a sixteenth part of the release of
+heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, at dawn, as the night ends, the morning star shines, glows, and
 blazes. In the same way, bhikkhus, whatever grounds there are for making
 benefit that are bound up with support, none of them is worth a sixteenth
-part of the liberation of mind through friendliness. The liberation of mind
+part of the release of heart through friendliness. The release of heart
 through friendliness outshines them, and it shines, glows, and blazes."
 
 This is what the Buddha said. And in reference to this, it was said:
@@ -103,7 +103,7 @@ This too was said by the Buddha — so I heard.
 The seventh discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (7)</summary>
+<summary>Words used in this translation (8)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -115,6 +115,8 @@ The seventh discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>wearing away</dfn></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -127,7 +129,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Itivuttakapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/iti27-mettabhavana-sutta-notes.md)
-- **Text last revised:** 2026-12-18 · body version `7d019dbf`
+- **Text last revised:** 2026-12-20 · body version `37534df3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Iti%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -148,5 +150,6 @@ The seventh discourse is finished.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

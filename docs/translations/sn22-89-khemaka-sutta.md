@@ -367,6 +367,6 @@ That is what Venerable Khemaka said.
 The senior bhikkhus were satisfied and welcomed what Venerable Khemaka had
 said.
 
-And while this exposition was being spoken, the minds of about sixty senior
-bhikkhus, and the mind of Venerable Khemaka, were released from the outflows
+And while this exposition was being spoken, the hearts of about sixty senior
+bhikkhus, and the heart of Venerable Khemaka, were released from the outflows
 through not grasping at anything.

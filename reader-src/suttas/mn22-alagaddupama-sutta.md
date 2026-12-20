@@ -393,7 +393,7 @@ released. When it is released, there is the knowledge: 'It is released.' They
 discern: 'Birth is worn away, the spiritual life has been lived, what had to be
 done has been done, there is no more of this state of being.'
 
-### The Five Epithets of Liberation
+### The Five Epithets of Release
 
 Such a bhikkhu is called: someone who has lifted the crossbar; someone who has
 filled in the moat; someone who has pulled up the stake; someone who is
@@ -426,7 +426,7 @@ made it like a palm stump, done away with it, so that it is not liable to arise
 in the future. That is how a bhikkhu is a noble one with banner lowered, burden
 dropped, and fully detached.
 
-### The Liberated One Is Not Found
+### The Released One Is Not Found
 
 When a bhikkhu's heart is released in this way, bhikkhus, gods together
 with Indra, with the Brahmā, and with Pajāpati, searching, cannot find it:
@@ -611,7 +611,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn22-alagaddupama-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `9862cac2`
+- **Text last revised:** 2026-12-20 · body version `f988c3c5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2022) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
