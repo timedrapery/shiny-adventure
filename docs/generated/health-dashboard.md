@@ -84,11 +84,12 @@ That was measured and abandoned — see the note in
 | --- | --- |
 | Documents declaring renderings | 127 |
 | Declared renderings | 881 |
-| Findings | 1 |
+| Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |
 | --- | --- | --- | --- | --- |
 | dn16-mahaparinibbana-sutta-notes.md | `āyusaṅkhāra` | unlisted | the force of vitality | force of vitality |
+| mn44-culavedalla-sutta-notes.md | `satipaṭṭhāna` | unlisted | establishments of sati | establishment of remembering |
 
 ## Review queue
 

@@ -43,7 +43,8 @@ The Buddha said this:
 
 "Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of sati.
+right way, for directly realizing nibbāna: the four establishments of
+remembering.
 
 And what four?
 
@@ -328,8 +329,8 @@ depending on anything and do not grasp at anything in the world."
 "Again, a bhikkhu remains observing dhammas among dhammas in the five
 grasped-at heaps.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five grasped-at
-heaps?
+And how does a bhikkhu remain observing dhammas among dhammas in the five
+grasped-at heaps?
 
 A bhikkhu discerns:
 
@@ -346,8 +347,8 @@ A bhikkhu discerns:
 
 [The same dhammas refrain follows here: internal, external, and both;
 arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
-remembering; without depending on anything and without grasping at anything in the
-world.]"
+remembering; without depending on anything and without grasping at anything in
+the world.]"
 
 #### The Six Internal and External Sense Fields
 
@@ -417,9 +418,9 @@ That is how a bhikkhu remains observing dhammas among dhammas."
 
 ### The Promised Fruits
 
-"Bhikkhus, whoever develops these four establishments of sati in this way for
-seven years may expect one of two fruits: final knowledge here and now, or, if
-there is some support remaining, non-returner status.
+"Bhikkhus, whoever develops these four establishments of remembering in this way
+for seven years may expect one of two fruits: final knowledge here and now, or,
+if there is some support remaining, non-returner status.
 
 Let alone seven years. The same holds for six years, five years, four years,
 three years, two years, or one year.
@@ -427,15 +428,16 @@ three years, two years, or one year.
 Let alone one year. The same holds for seven months, six months, five months,
 four months, three months, two months, one month, or half a month.
 
-Whoever develops these four establishments of sati in this way for seven days
-may expect one of two fruits: final knowledge here and now, or, if there is
+Whoever develops these four establishments of remembering in this way for seven
+days may expect one of two fruits: final knowledge here and now, or, if there is
 some support remaining, non-returner status.
 
 So when it was said:
 
 'Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of sati,'
+right way, for directly realizing nibbāna: the four establishments of
+remembering,'
 
 it was said on account of this."
 
@@ -523,7 +525,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0ccf4b32`
+- **Text last revised:** 2026-12-20 · body version `75cf9b96`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

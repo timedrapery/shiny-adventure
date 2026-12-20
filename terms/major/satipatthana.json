@@ -3,11 +3,11 @@
   "normalized_term": "satipatthana",
   "entry_type": "major",
   "part_of_speech": "noun",
-  "literal_meaning": "establishment of sati",
-  "preferred_translation": "establishment of sati",
+  "literal_meaning": "establishment of remembering",
+  "preferred_translation": "establishment of remembering",
   "alternative_translations": [
     "establishing sati",
-    "establishments of sati",
+    "establishment of sati",
     "introversion of attention",
     "systematic introspection"
   ],
@@ -16,16 +16,16 @@
   ],
   "untranslated_preferred": false,
   "definition": "The establishing of sati in a structured field of practice such as body, feeling, mind, or qualities.",
-  "notes": "The project prefers establishment of sati because it preserves the house decision to leave sati untranslated while keeping the practical force of the compound clear. The phrase is intentionally slightly formal because the entry names a structured practice framework rather than a vague inner attitude. Foundation of mindfulness is discouraged because it reimports a rendering the project is already avoiding in the head term. Ven. Dr. M. Punnaji interprets satipatthana as introversion of attention and systematic introspection; the repository records those as source-backed pedagogical alternates rather than replacing the house default. The OSF publication What Is And Is Not The Path strongly links satipatthana with anapanasati and treats the two as coordinated aspects of the same practical training rather than as rival systems.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): satipaṭṭhāna is the 'establishment of remembering', the foundations for establishing remembering the Dhamma. The Pali name stays in sutta titles. The paragraph below records the earlier reasoning. The project prefers establishment of sati because it preserves the house decision to leave sati untranslated while keeping the practical force of the compound clear. The phrase is intentionally slightly formal because the entry names a structured practice framework rather than a vague inner attitude. Foundation of mindfulness is discouraged because it reimports a rendering the project is already avoiding in the head term. Ven. Dr. M. Punnaji interprets satipatthana as introversion of attention and systematic introspection; the repository records those as source-backed pedagogical alternates rather than replacing the house default. The OSF publication What Is And Is Not The Path strongly links satipatthana with anapanasati and treats the two as coordinated aspects of the same practical training rather than as rival systems.",
   "context_rules": [
     {
       "context": "In most doctrinal and practice contexts",
-      "rendering": "establishment of sati",
+      "rendering": "establishment of remembering",
       "notes": "Use this by default."
     },
     {
       "context": "Where the Pali is plural, including MN 44 and the standard fourfold framework",
-      "rendering": "establishments of sati",
+      "rendering": "establishments of remembering",
       "notes": "The ordinary grammatical plural of the governed default."
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "context": "In OSF publication prose linking the framework directly with anapanasati practice",
-      "rendering": "establishment of sati",
+      "rendering": "establishment of remembering",
       "notes": "Keep the repo's canonical wording while allowing the book's integrated-practice emphasis to shape explanation."
     }
   ],
@@ -64,13 +64,13 @@
   "example_phrases": [
     {
       "pali": "cattāro satipaṭṭhānā",
-      "translation": "the four establishments of sati",
+      "translation": "the four establishments of remembering",
       "notes": "Shows the main collective expression for the framework.",
       "source": "DN 22"
     },
     {
       "pali": "satipaṭṭhāna",
-      "translation": "establishment of sati",
+      "translation": "establishment of remembering",
       "notes": "Headword form as used in the main discourse title.",
       "source": "MN 10"
     }
@@ -101,7 +101,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'establishment of sati' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'establishment of remembering' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents drift back toward 'foundation of mindfulness' or other unrecorded alternates."

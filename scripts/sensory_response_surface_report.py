@@ -121,7 +121,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "gehasita-upekkha": "dynamic balance tied to the household life",
     "nekkhammasita-upekkha": "dynamic balance tied to renunciation",
     "mn137-supported-by-this-give-up-that": "here, supported by this, give up that",
-    "mn137-three-establishments-of-sati": "three establishments of sati",
+    "mn137-three-establishments-of-sati": "three establishments of remembering",
     "sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati": "when pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally",
     "mn148-pleasant-feeling-trained-response": "when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally",
     "mn148-painful-feeling-untrained-response": "when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings",

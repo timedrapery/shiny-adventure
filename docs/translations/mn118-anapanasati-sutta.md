@@ -40,10 +40,10 @@ pavāraṇā, the Buddha sat in the open, surrounded by the Saṅgha of bhikkhus
 After looking over the utterly silent Saṅgha of bhikkhus, he addressed the
 bhikkhus:
 
-"I am resolved in this method of practice, bhikkhus. My heart is resolved in this
-method of practice. So rouse up even more energy to attain what has not yet been
-attained, to reach what has not yet been reached, to directly realize what has
-not yet been directly realized. I will stay right here in Sāvatthī until the
+"I am resolved in this method of practice, bhikkhus. My heart is resolved in
+this method of practice. So rouse up even more energy to attain what has not yet
+been attained, to reach what has not yet been reached, to directly realize what
+has not yet been directly realized. I will stay right here in Sāvatthī until the
 Komudī full moon of the fourth month."
 
 Then the bhikkhus from the countryside heard: "It is said that the Buddha will
@@ -88,14 +88,15 @@ There are such bhikkhus in this Saṅgha.
 stream-enterers, no longer headed for downfall, certain, bound for full
 awakening. There are such bhikkhus in this Saṅgha.
 
-"In this Saṅgha there are bhikkhus devoted to developing the four
-establishments of sati, the four right efforts, the four bases of power, the
-five faculties, the five powers, the seven awakening factors, and the noble
-eightfold path. There are such bhikkhus in this Saṅgha.
+"In this Saṅgha there are bhikkhus devoted to developing the four establishments
+of remembering, the four right efforts, the four bases of power, the five
+faculties, the five powers, the seven awakening factors, and the noble eightfold
+path. There are such bhikkhus in this Saṅgha.
 
-"In this Saṅgha there are bhikkhus devoted to developing friendliness,
-kindness towards others, gladness for others, dynamic balance, contemplation of the unattractive, and
-the recognition of impermanence. There are such bhikkhus in this Saṅgha.
+"In this Saṅgha there are bhikkhus devoted to developing friendliness, kindness
+towards others, gladness for others, dynamic balance, contemplation of the
+unattractive, and the recognition of impermanence. There are such bhikkhus in
+this Saṅgha.
 
 "In this Saṅgha there are bhikkhus devoted to developing ānāpānasati
 (remembering the Dhamma while breathing in and out)."
@@ -103,11 +104,11 @@ the recognition of impermanence. There are such bhikkhus in this Saṅgha.
 ### What Ānāpānasati Fulfills
 
 "Bhikkhus, when ānāpānasati is developed and cultivated, it bears great fruit
-and great benefit. When ānāpānasati is developed and cultivated, it fulfills
-the four establishments of sati. When the four establishments of sati are
-developed and cultivated, they fulfill the seven awakening factors. When the
-seven awakening factors are developed and cultivated, they fulfill knowledge
-and release.
+and great benefit. When ānāpānasati is developed and cultivated, it fulfills the
+four establishments of remembering. When the four establishments of remembering
+are developed and cultivated, they fulfill the seven awakening factors. When the
+seven awakening factors are developed and cultivated, they fulfill knowledge and
+release.
 
 "Bhikkhus, how is ānāpānasati developed and cultivated so that it bears great
 fruit and great benefit?"
@@ -162,26 +163,26 @@ Dhamma-related trainings:
 "That is how ānāpānasati, when developed and cultivated, bears great fruit and
 great benefit."
 
-### How Ānāpānasati Fulfills the Four Establishments of Sati
+### How Ānāpānasati Fulfills the Four Establishments of Remembering
 
 "Whenever a bhikkhu knows, 'I breathe in long,' or knows, 'I breathe out long,'
 or knows, 'I breathe in short,' or knows, 'I breathe out short,' or trains in
-experiencing the whole body, or in calming what puts the body together, then they
-remain observing the body in relation to the body, ardent, with clear knowing,
-with remembering, and with coveting and distress about the world put aside.
-Bhikkhus, this is because I say that the in-breaths and out-breaths are one
-kind of body. Therefore they remain observing the body in relation to the body,
-ardent, with clear knowing, with remembering, and with coveting and distress
-about the world put aside.
+experiencing the whole body, or in calming what puts the body together, then
+they remain observing the body in relation to the body, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside. Bhikkhus, this is because I say that the in-breaths and out-breaths are
+one kind of body. Therefore they remain observing the body in relation to the
+body, ardent, with clear knowing, with remembering, and with coveting and
+distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing joy, or satisfaction, or what puts
-the heart together, or in calming what puts the heart together, then they remain observing
-feeling in relation to feeling, ardent, with clear knowing,
-with remembering, and with coveting and distress about the world put aside.
-Bhikkhus, this is because I say that careful attention to the in-breaths and
-out-breaths is one kind of feeling. Therefore they remain observing
-feeling in relation to feeling, ardent, with clear knowing,
-with remembering, and with coveting and distress about the world put aside.
+the heart together, or in calming what puts the heart together, then they remain
+observing feeling in relation to feeling, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside. Bhikkhus,
+this is because I say that careful attention to the in-breaths and out-breaths
+is one kind of feeling. Therefore they remain observing feeling in relation to
+feeling, ardent, with clear knowing, with remembering, and with coveting and
+distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing the heart, or gladdening the heart,
 or bringing the heart to collectedness, or freeing the heart, then they
@@ -201,12 +202,12 @@ they remain observing dhammas among dhammas, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
 "That is how ānāpānasati, when developed and cultivated, fulfills the four
-establishments of sati."
+establishments of remembering."
 
-### How the Four Establishments of Sati Fulfill the Seven Awakening Factors
+### How the Four Establishments of Remembering Fulfill the Seven Awakening Factors
 
-"Bhikkhus, how are the four establishments of sati developed and cultivated so
-as to fulfill the seven awakening factors?
+"Bhikkhus, how are the four establishments of remembering developed and
+cultivated so as to fulfill the seven awakening factors?
 
 "Whenever a bhikkhu remains observing the body in relation to the body, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
@@ -245,8 +246,8 @@ to feeling, the heart in relation to the heart, or dhammas among
 dhammas, ardent, with clear knowing, with remembering, and with coveting and
 distress about the world put aside.
 
-"That is how the four establishments of sati, when developed and cultivated,
-fulfill the seven awakening factors."
+"That is how the four establishments of remembering, when developed and
+cultivated, fulfill the seven awakening factors."
 
 ### How the Seven Awakening Factors Fulfill Knowledge and Release
 

@@ -202,7 +202,7 @@ What dhammas are its equipment? What is the development of collectedness?"
 
 "Friend Visākha, directness of the heart is collectedness.
 
-The four establishments of sati are signs of collectedness.
+The four establishments of remembering are signs of collectedness.
 
 The four right exertions are its equipment.
 
@@ -228,9 +228,9 @@ Thinking and pondering are what puts speech together.
 
 Recognition and feeling are what puts the heart together."
 
-"Ayye, why are in-breathing and out-breathing what puts the body together? Why are
-thinking and pondering what puts speech together? Why are recognition and feeling
-what puts the heart together?"
+"Ayye, why are in-breathing and out-breathing what puts the body together? Why
+are thinking and pondering what puts speech together? Why are recognition and
+feeling what puts the heart together?"
 
 "Friend Visākha, in-breathing and out-breathing are bodily dhammas, bound up
 with the body. That is why in-breathing and out-breathing are what puts
@@ -597,7 +597,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3db47332`
+- **Text last revised:** 2026-12-20 · body version `d90e8aa1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

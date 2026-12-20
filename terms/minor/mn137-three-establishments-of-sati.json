@@ -3,14 +3,14 @@
   "normalized_term": "mn137-three-establishments-of-sati",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "preferred_translation": "three establishments of sati",
+  "preferred_translation": "three establishments of remembering",
   "alternative_translations": [
     "three establishings of sati"
   ],
   "discouraged_translations": [
     "three foundations of mindfulness"
   ],
-  "definition": "MN 137's teacher-side classification of three establishments of sati.",
+  "definition": "MN 137's teacher-side classification of three establishments of remembering.",
   "notes": "Use this record for the closing MN 137 classification. Keep satipaṭṭhāna aligned with the repository default even though the discourse is not naming the standard fourfold framework of body, feeling, mind, and dhammas. The point here is the teacher's steady placement of sati in response to how disciples receive the teaching.",
   "related_terms": [
     "sati",
@@ -19,7 +19,7 @@
   "example_phrases": [
     {
       "pali": "tayo satipaṭṭhānā yadariyo sevati",
-      "translation": "three establishments of sati that a noble person cultivates",
+      "translation": "three establishments of remembering that a noble person cultivates",
       "notes": "MN 137's unusual but governed satipaṭṭhāna use.",
       "source": "MN 137"
     }

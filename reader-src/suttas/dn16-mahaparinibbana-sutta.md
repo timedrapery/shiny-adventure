@@ -415,10 +415,10 @@ them with their companions in the holy life who have good habits, they
 can expect only growth, not decline.
 
 Some habits are unbroken, untorn, unspotted, and unblemished. They free a
-person. Wise people praise them. They are not held onto wrongly, and they lead to
-collectedness. As long as the bhikkhus share such habits with their
-companions in the holy life, both in public and in private, they can
-expect only growth, not decline.
+person. Wise people praise them. They are not held onto wrongly, and they lead
+to collectedness. As long as the bhikkhus share such habits with their
+companions in the holy life, both in public and in private, they can expect only
+growth, not decline.
 
 There is a view that is noble and leads out. It leads whoever acts on it
 to the complete ending of dissatisfaction. As long as the bhikkhus share
@@ -532,20 +532,20 @@ In the same way, Bhante, I know how the Dhamma runs.
 
 All the arahants, the fully awakened Buddhas, of the past did the same. They
 abandoned the five hindrances, those corruptions of the heart that weaken
-discernment. Their minds were well established in the four establishments
-of sati. They developed the seven awakening factors as they really are. And
+discernment. Their minds were well established in the four establishments of
+remembering. They developed the seven awakening factors as they really are. And
 so they awoke to the unsurpassed full awakening.
 
 All the arahants, the fully awakened Buddhas, of the future will do the same.
 They will abandon the five hindrances, those corruptions of the heart that
 weaken discernment. Their minds will be well established in the four
-establishments of sati. They will develop the seven awakening factors as they
-really are. And so they will awaken to the unsurpassed full awakening.
+establishments of remembering. They will develop the seven awakening factors as
+they really are. And so they will awaken to the unsurpassed full awakening.
 
-And the Buddha, the arahant, the fully awakened Buddha, now has done the
-same. He abandoned the five hindrances, those corruptions of the heart that
-weaken discernment. His mind is well established in the four establishments
-of sati. He developed the seven awakening factors as they really are. And so
+And the Buddha, the arahant, the fully awakened Buddha, now has done the same.
+He abandoned the five hindrances, those corruptions of the heart that weaken
+discernment. His mind is well established in the four establishments of
+remembering. He developed the seven awakening factors as they really are. And so
 he has awoken to the unsurpassed full awakening."
 
 ### The Talk at Nāḷandā
@@ -1003,9 +1003,9 @@ They have verified confidence in the Saṅgha:
 > individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
 > reverential greeting. It is the unsurpassed field of merit for the world.'
 
-They have the good habits that the noble ones love. Those habits are
-unbroken, untorn, unspotted, and unblemished. They free a person. Wise people praise
-them. They are not held onto wrongly, and they lead to collectedness.
+They have the good habits that the noble ones love. Those habits are unbroken,
+untorn, unspotted, and unblemished. They free a person. Wise people praise them.
+They are not held onto wrongly, and they lead to collectedness.
 
 This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
 disciple who has it could, if they wished, declare of themselves:
@@ -2196,8 +2196,8 @@ that this holy life may last long and endure. That will be for the
 welfare and happiness of many people, out of care for the world, for the
 good, welfare, and happiness of gods and humans?
 
-They are the four establishments of sati, the four right exertions, the four
-bases of power, the five faculties, the five strengths, the seven awakening
+They are the four establishments of remembering, the four right exertions, the
+four bases of power, the five faculties, the five strengths, the seven awakening
 factors, and the noble eightfold path.
 
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
@@ -3261,15 +3261,15 @@ speak."
 "Yes, Bhante," Subhadda replied. The Buddha said this:
 
 "Subhadda, in whatever Dhamma and training the noble eightfold path is not
-found, no first renunciant is found there, no second renunciant, no third renunciant,
-and no fourth renunciant. But in whatever Dhamma and training the noble eightfold
-path is found, a first renunciant is found there, a second renunciant, a third
-renunciant, and a fourth renunciant.
+found, no first renunciant is found there, no second renunciant, no third
+renunciant, and no fourth renunciant. But in whatever Dhamma and training the
+noble eightfold path is found, a first renunciant is found there, a second
+renunciant, a third renunciant, and a fourth renunciant.
 
 Subhadda, the noble eightfold path is found in this Dhamma and training. Only
-here is there a first renunciant, a second renunciant, a third renunciant, and a fourth
-renunciant. Other paths are empty of renunciants. And Subhadda, if these bhikkhus
-live rightly, the world will not be empty of arahants.
+here is there a first renunciant, a second renunciant, a third renunciant, and a
+fourth renunciant. Other paths are empty of renunciants. And Subhadda, if these
+bhikkhus live rightly, the world will not be empty of arahants.
 
 > I was twenty-nine years old, Subhadda,
 > when I went forth, seeking what is wholesome.
@@ -3278,9 +3278,9 @@ live rightly, the world will not be empty of arahants.
 > Outside here there is not even a renunciant
 > who acts within the true Dhamma's range.
 
-There is no second renunciant, no third renunciant, and no fourth renunciant. Other
-paths are empty of renunciants. And Subhadda, if these bhikkhus live rightly, the
-world will not be empty of arahants."
+There is no second renunciant, no third renunciant, and no fourth renunciant.
+Other paths are empty of renunciants. And Subhadda, if these bhikkhus live
+rightly, the world will not be empty of arahants."
 
 When he had said this, Subhadda said to the Buddha:
 
@@ -4014,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c74f8bbc`
+- **Text last revised:** 2026-12-20 · body version `a7ee25a4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

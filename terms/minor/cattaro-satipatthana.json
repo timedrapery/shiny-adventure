@@ -3,10 +3,10 @@
   "normalized_term": "cattaro-satipatthana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "four establishments of sati",
-  "preferred_translation": "four establishments of sati",
+  "literal_meaning": "four establishments of remembering",
+  "preferred_translation": "four establishments of remembering",
   "alternative_translations": [
-    "four establishments of remembering",
+    "four establishments of sati",
     "four satipatthanas"
   ],
   "discouraged_translations": [
@@ -14,7 +14,7 @@
   ],
   "untranslated_preferred": false,
   "definition": "The fourfold satipaṭṭhāna framework of body, feeling, heart, and dhammas.",
-  "notes": "Use this record for the collective satipaṭṭhāna framework. The project keeps establishments of sati to align with the headword satipaṭṭhāna record and to avoid reimporting foundation-of-mindfulness language.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): the collective framework is the 'four establishments of remembering'. The paragraph below records the earlier reasoning. The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): satipaṭṭhāna is the 'establishment of remembering', the foundations for establishing remembering the Dhamma. The Pali name stays in sutta titles. The paragraph below records the earlier reasoning. Use this record for the collective satipaṭṭhāna framework. The project keeps establishments of sati to align with the headword satipaṭṭhāna record and to avoid reimporting foundation-of-mindfulness language.",
   "related_terms": [
     "satipatthana",
     "sati",
@@ -26,7 +26,7 @@
   "example_phrases": [
     {
       "pali": "cattāro satipaṭṭhānā",
-      "translation": "the four establishments of sati",
+      "translation": "the four establishments of remembering",
       "notes": "Collective practice framework heading.",
       "source": "DN 22"
     }

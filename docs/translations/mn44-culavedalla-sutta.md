@@ -199,7 +199,7 @@ What dhammas are its equipment? What is the development of collectedness?"
 
 "Friend Visākha, directness of the heart is collectedness.
 
-The four establishments of sati are signs of collectedness.
+The four establishments of remembering are signs of collectedness.
 
 The four right exertions are its equipment.
 
@@ -225,9 +225,9 @@ Thinking and pondering are what puts speech together.
 
 Recognition and feeling are what puts the heart together."
 
-"Ayye, why are in-breathing and out-breathing what puts the body together? Why are
-thinking and pondering what puts speech together? Why are recognition and feeling
-what puts the heart together?"
+"Ayye, why are in-breathing and out-breathing what puts the body together? Why
+are thinking and pondering what puts speech together? Why are recognition and
+feeling what puts the heart together?"
 
 "Friend Visākha, in-breathing and out-breathing are bodily dhammas, bound up
 with the body. That is why in-breathing and out-breathing are what puts

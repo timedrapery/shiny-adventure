@@ -13,7 +13,7 @@
   is rendered `mental exploration`; `somanassa` is rendered `gladness`;
   `domanassa` is rendered `distress`; `upekkhā` is rendered `dynamic balance`;
   `nekkhamma` remains `renunciation`; `satipaṭṭhāna` remains `establishment of
-  sati`; and `atammayatā` is rendered `non-identification`.
+  remembering`; and `atammayatā` is rendered `non-identification`.
 - Repeated sixfold sequences are laid out fully where the governing pattern
   first matters, then compacted where later repetitions add no new policy.
 - This is the first stable study edition of the repository's MN 137
@@ -47,8 +47,8 @@ The Buddha said this:
 are to be known, the six classes of knowing are to be known, the six classes of
 contact are to be known, the eighteen mental explorations are to be known, the
 thirty-six positions are to be known, and here, supported by this, you should
-give up that. And there are three establishments of sati that a noble person
-cultivates, cultivating which a teacher is fit to instruct a group.'
+give up that. And there are three establishments of remembering that a noble
+person cultivates, cultivating which a teacher is fit to instruct a group.'
 
 That is the summary of the analysis of the six fields.
 
@@ -297,9 +297,9 @@ That is how it is gone beyond.
 
 That is why it was said.
 
-### Three Establishments of Sati
+### Three Establishments of Remembering
 
-"'There are three establishments of sati that a noble person cultivates,
+"'There are three establishments of remembering that a noble person cultivates,
 cultivating which a teacher is fit to instruct a group' was said. Why was that
 said?
 
@@ -313,8 +313,8 @@ to knowing, and they practice turning away from the teacher's instruction.
 Then the Tathāgata is neither upset nor does he experience upset. He stays
 untroubled, remembering, with clear knowing.
 
-This is called the first establishment of sati that a noble person cultivates,
-cultivating which a teacher is fit to instruct a group.
+This is called the first establishment of remembering that a noble person
+cultivates, cultivating which a teacher is fit to instruct a group.
 
 Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
@@ -329,8 +329,8 @@ Then the Tathāgata is neither upset nor does he experience upset. But neither
 is he pleased nor does he experience pleasure. Leaving both displeasure and
 pleasure aside, he stays in dynamic balance, remembering, with clear knowing.
 
-This is called the second establishment of sati that a noble person cultivates,
-cultivating which a teacher is fit to instruct a group.
+This is called the second establishment of remembering that a noble person
+cultivates, cultivating which a teacher is fit to instruct a group.
 
 Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
@@ -342,8 +342,8 @@ and they do not practice turning away from the teacher's instruction.
 Then the Tathāgata is pleased and experiences pleasure, yet he stays
 untroubled, remembering, with clear knowing.
 
-This is called the third establishment of sati that a noble person cultivates,
-cultivating which a teacher is fit to instruct a group.
+This is called the third establishment of remembering that a noble person
+cultivates, cultivating which a teacher is fit to instruct a group.
 
 That is why it was said.
 
