@@ -108,6 +108,7 @@ longer Majjhima texts.
    same way, and only the Dhamma is left to do (`pabbat-` verified four
    times, `jarā` ten, `dhammacariy-` four). It is the first Pasenadi text in
    the reader and pairs with SN 15.3 on urgency.
+   **Published 2026-12-20** as "Mountains Closing In".
 7. **SN 22.101, Vāsijaṭa Sutta.** 487 Pali words. The hen sitting on her
    eggs, and the carpenter's adze handle worn away by his fingers: progress
    in practice happens even when it cannot be seen (`kukkuṭ-` verified 14

@@ -13,7 +13,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in
 completed one. **Wave 19 is under way.** The owner approved the
 [Wave 19 execution plan](archive/wave-19-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-Four of its eight texts are published, and SN 3.25 is next.
+Five of its eight texts are published, and SN 22.101 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (126 texts)
+## Done so far (127 texts)
 
 ### Before the roadmap
 
@@ -223,6 +223,7 @@ Then apply these lessons from earlier waves:
 - `Dhp 44-59` Pupphavagga (The Scent That Goes Against the Wind)
 - `SN 35.23` Sabba Sutta (What Is the All?)
 - `AN 4.45` Rohitassa Sutta (The End of the World)
+- `SN 3.25` Pabbatūpama Sutta (Mountains Closing In)
 
 ### Requested directly
 

@@ -87,7 +87,7 @@ The fourth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Tears](sn15-3-assu-sutta.md)
+- [← Mountains Closing In](sn3-25-pabbatupama-sutta.md)
 - [All suttas](index.md)
 - [What the Eightfold Path Means →](sn45-8-vibhanga-sutta.md)
 

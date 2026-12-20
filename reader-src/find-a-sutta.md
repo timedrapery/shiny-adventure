@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 126 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 127 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -115,6 +115,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching · Short · about 4 min · 685 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The tears shed over countless lives are more than the water in the four oceans. A short, vivid text about how long saṃsāra has gone on, and why that is reason enough to seek release.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="mountains closing in sn 3.25 pabbatūpama sutta four mountains as high as the clouds roll in from every side. aging and death close in the same way, and only living well is left to do. four truths and path">
+<h2><a href="../suttas/sn3-25-pabbatupama-sutta/">Mountains Closing In</a></h2>
+<p class="sutta-card__reference">SN 3.25 · <span lang="pi">Pabbatūpama Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 5 min · 832 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Four mountains as high as the clouds roll in from every side. Aging and death close in the same way, and only living well is left to do.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|not-self" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="true whether or not a buddha appears an 3.136 uppāda sutta three short claims about everything that has been put together, and a frame that says they hold whether or not a buddha ever appears. four truths and path · not-self">
 <h2><a href="../suttas/an3-136-uppada-sutta/">True Whether or Not a Buddha Appears</a></h2>

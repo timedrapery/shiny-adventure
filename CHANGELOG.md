@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 3.25, the Pabbatūpama Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "Mountains Closing In", with an introduction,
+  in set 2 after SN 15.3. The corpus is now 127 texts. Wave 19 item 5 is
+  complete.
 - AN 4.45, the Rohitassa Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "The End of the World", with an introduction, in
   set 5 after SN 35.28. The corpus is now 126 texts. Wave 19 item 4 is
@@ -855,7 +859,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 126 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 127 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
