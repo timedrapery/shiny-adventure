@@ -97,6 +97,7 @@ Majjhima texts.
    beneficial, and welcome, and by timing (`vāc-` verified 32 times,
    `appiy-` 12, `kālaññ-` twice). It fills the right-speech gap in the
    ethics set.
+   **Published 2026-12-20** as "True, Helpful, and Well Timed".
 8. **MN 72, Aggivaccha Sutta.** 1,516 Pali words. Vacchagotta asks the ten
    questions the Buddha sets aside, including where a Tathāgata goes after
    death. The answer is a fire that has gone out: it does not go east or

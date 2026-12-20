@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 120 translations in this collection, for someone new to this material.
+A suggested order for reading the 121 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -54,6 +54,7 @@ The core claim and the practical response to it, kept concrete.
 - [**What Keeps the World Human**](suttas/an2-9-cariya-sutta.md) (AN 2.9, Cariya Sutta) — about 1 min · 109 words. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.
 - [**Eight Streams of Benefit**](suttas/an8-39-abhisanda-sutta.md) (AN 8.39, Abhisanda Sutta) — about 5 min · 732 words. The five precepts seen from the other side. Keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom.
 - [**Ten Ways of Acting Well**](suttas/mn41-saleyyaka-sutta.md) (MN 41, Sāleyyaka Sutta) — about 14 min · 2,458 words. Villagers ask why some people have a good rebirth and others a bad one. The Buddha answers with ten ways of acting, by body, speech, and mind.
+- [**True, Helpful, and Well Timed**](suttas/mn58-abhayarajakumara-sutta.md) (MN 58, Abhayarājakumāra Sutta) — about 9 min · 1,509 words. A prince brings the Buddha a trick question about hurtful speech. The answer: say only what is true and helpful, at the right time, out of care.
 - [**Heirs to Our Actions**](suttas/mn135-culakammavibhanga-sutta.md) (MN 135, Cūḷakammavibhaṅga Sutta) — about 13 min · 2,312 words. A young brahmin asks why some people are healthy and others sick, some rich and others poor. The Buddha answers that beings own their actions, and gives seven examples.
 - [**A Pinch of Salt**](suttas/an3-100-lonakapalla-sutta.md) (AN 3.100, Loṇakapalla Sutta) — about 9 min · 1,577 words. A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.
 - [**The Dirty Cloth**](suttas/mn7-vattha-sutta.md) (MN 7, Vattha Sutta) — about 11 min · 1,903 words. A mind is like cloth: dye it while it is dirty and the colour comes out wrong. Ethics introduced through a simile instead of a rule list.

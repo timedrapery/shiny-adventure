@@ -366,7 +366,7 @@ The first discourse is finished.
 
 - [← Eight Streams of Benefit](an8-39-abhisanda-sutta.md)
 - [All suttas](index.md)
-- [Heirs to Our Actions →](mn135-culakammavibhanga-sutta.md)
+- [True, Helpful, and Well Timed →](mn58-abhayarajakumara-sutta.md)
 
 </nav>
 

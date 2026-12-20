@@ -427,6 +427,11 @@ Current MN 41 surfaces:
 - [mn41-saleyyaka-sutta.md](mn41-saleyyaka-sutta.md): main shareable translation text
 - [mn41-saleyyaka-sutta-notes.md](mn41-saleyyaka-sutta-notes.md): companion translator notes and rationale
 
+Current MN 58 surfaces:
+
+- [mn58-abhayarajakumara-sutta.md](mn58-abhayarajakumara-sutta.md): main shareable translation text
+- [mn58-abhayarajakumara-sutta-notes.md](mn58-abhayarajakumara-sutta-notes.md): companion translator notes and rationale
+
 Current MN 135 surfaces:
 
 - [mn135-culakammavibhanga-sutta.md](mn135-culakammavibhanga-sutta.md): main shareable translation text

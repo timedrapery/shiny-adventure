@@ -12,7 +12,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in
 [Wave 17 execution plan](archive/wave-17-execution-plan.md) is the latest
 completed one. **Wave 18 is under way.** The owner approved the
 [Wave 18 execution plan](archive/wave-18-execution-plan.md) on 2026-12-20.
-Six of its eight texts are published, and MN 58 is next.
+Seven of its eight texts are published, and MN 72 is next.
 
 ## How we choose the next texts
 
@@ -54,7 +54,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (120 texts)
+## Done so far (121 texts)
 
 ### Before the roadmap
 
@@ -216,6 +216,7 @@ Then apply these lessons from earlier waves:
 - `Ud 4.1` Meghiya Sutta (Before You Go Off Alone)
 - `AN 6.55` Soṇa Sutta (Tuning the Strings)
 - `AN 3.100` Loṇakapalla Sutta (A Pinch of Salt)
+- `MN 58` Abhayarājakumāra Sutta (True, Helpful, and Well Timed)
 
 ### Requested directly
 

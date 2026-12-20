@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 58, the Abhayarājakumāra Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "True, Helpful, and Well Timed", with an
+  introduction, in set 2 after MN 41. The corpus is now 121 texts. Wave 18
+  item 7 is complete.
 - AN 3.100, the Loṇakapalla Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "A Pinch of Salt", with an introduction, in
   set 2 after MN 135. The corpus is now 120 texts. Wave 18 item 6 is complete.
@@ -821,7 +825,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 120 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 121 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
