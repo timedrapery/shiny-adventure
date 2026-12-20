@@ -672,13 +672,13 @@ the knowledge of the wearing away of the outflows.
 "I directly knew as it has come to be: 'This is dissatisfaction.' I directly
 knew as it has come to be: 'This is the origin of dissatisfaction.' I
 directly knew as it has come to be: 'This is the quenching of
-dissatisfaction.' I directly knew as it has come to be: 'This is the way of
+dissatisfaction.' I directly knew as it has come to be: 'This is the method of
 practice leading to the quenching of dissatisfaction.'
 
 "I directly knew as it has come to be: 'These are the outflows.' I directly
 knew as it has come to be: 'This is the origin of the outflows.' I directly
 knew as it has come to be: 'This is the quenching of the outflows.' I
-directly knew as it has come to be: 'This is the way of practice leading to
+directly knew as it has come to be: 'This is the method of practice leading to
 the quenching of the outflows.'
 
 "As I knew and saw like this, my heart was released from the sensual
@@ -781,7 +781,7 @@ his seat, and left.
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (48)</summary>
+<summary>Words used in this translation (49)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -843,6 +843,8 @@ The sixth discourse is finished.
 <dd>Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -887,7 +889,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `77e308eb`
+- **Text last revised:** 2026-12-20 · body version `081cff44`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -932,6 +934,7 @@ The sixth discourse is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[knowing and seeing]: Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.

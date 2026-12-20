@@ -7,7 +7,7 @@
 
 *MN 99, the Subha Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 22 min · 3,857 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 22 min · 3,861 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -433,11 +433,11 @@ Naḷakāra well."
 
 "Student, although there might be hesitation or confusion in that person when
 asked the road to Naḷakāra, there is no hesitation or confusion in the
-Tathāgata when asked about the realm of divinity or the practice leading to
+Tathāgata when asked about the realm of divinity or the method of practice leading to
 the realm of divinity.
 
-Student, I know divinity, I know the realm of divinity, and I know the practice
-that leads to the realm of divinity. And I know who is reborn in the realm of
+Student, I know divinity, I know the realm of divinity, and I know the method
+of practice that leads to the realm of divinity. And I know who is reborn in the realm of
 divinity by practicing in that way."
 
 "Master Gotama, I have heard:
@@ -582,7 +582,7 @@ whose realm the Tathāgata lives, the arahant, the rightly self-awakened
 Buddha!"
 
 <details class="reader-terms">
-<summary>Words used in this translation (35)</summary>
+<summary>Words used in this translation (36)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -636,6 +636,8 @@ Buddha!"
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>release of heart</dfn></dt>
@@ -662,7 +664,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7e3fece3`
+- **Text last revised:** 2026-12-20 · body version `3cd46dad`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -704,6 +706,7 @@ Buddha!"
 *[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.

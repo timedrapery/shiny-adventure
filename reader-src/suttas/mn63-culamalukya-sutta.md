@@ -7,7 +7,7 @@
 
 *MN 63, the Cūḷamālukya Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,801 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,803 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -55,8 +55,8 @@ The text does not reject every kind of question. It separates questions that do 
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 </dl>
 
 </div>
@@ -225,17 +225,17 @@ after death' — this I have left undeclared.
 
 Why have I left this undeclared? Because it is not beneficial, it is not
 relevant to the fundamentals of the holy life, and it does not lead to
-disenchantment, fading, cessation, calming, higher knowing, awakening, or
+disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna. That is why I have left it undeclared.
 
 And what have I declared? 'This is dissatisfaction' — this I have declared.
 'This is the origin of dissatisfaction' — this I have declared. 'This is the
-cessation of dissatisfaction' — this I have declared. 'This is the way
-leading to the cessation of dissatisfaction' — this I have declared.
+quenching of dissatisfaction' — this I have declared. 'This is the method
+of practice leading to the quenching of dissatisfaction' — this I have declared.
 
 Why have I declared this? Because it is beneficial, it is relevant to the
 fundamentals of the holy life, and it leads to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna. That is why I have
+quenching, calming, higher knowing, awakening, and nibbāna. That is why I have
 declared it.
 
 So, Mālukyaputta, understand as undeclared what I have left undeclared, and
@@ -247,7 +247,7 @@ welcomed what the Buddha had said.
 The Cūḷamālukya Sutta, the third discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (19)</summary>
+<summary>Words used in this translation (20)</summary>
 <dl>
 <dt><dfn>arrow</dfn></dt>
 <dd>A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person&#x27;s pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.</dd>
@@ -261,8 +261,6 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>disenchantment</dfn></dt>
 <dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -275,8 +273,12 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>soul</dfn></dt>
@@ -295,7 +297,7 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn63-culamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4be998c6`
+- **Text last revised:** 2026-12-20 · body version `c2c3b865`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2063) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -317,14 +319,15 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[soul]: This translation's rendering of "jīva" -- the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

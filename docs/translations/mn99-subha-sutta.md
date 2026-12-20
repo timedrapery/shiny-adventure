@@ -422,11 +422,11 @@ Naḷakāra well."
 
 "Student, although there might be hesitation or confusion in that person when
 asked the road to Naḷakāra, there is no hesitation or confusion in the
-Tathāgata when asked about the realm of divinity or the practice leading to
+Tathāgata when asked about the realm of divinity or the method of practice leading to
 the realm of divinity.
 
-Student, I know divinity, I know the realm of divinity, and I know the practice
-that leads to the realm of divinity. And I know who is reborn in the realm of
+Student, I know divinity, I know the realm of divinity, and I know the method
+of practice that leads to the realm of divinity. And I know who is reborn in the realm of
 divinity by practicing in that way."
 
 "Master Gotama, I have heard:

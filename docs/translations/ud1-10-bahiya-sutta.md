@@ -31,7 +31,7 @@ arahantship, I am one."
 Then a deva who had been a blood relative of Bāhiya's in the past, kind and
 wishing him well, knew the thought in his mind. The deva went to Bāhiya and
 said: "Bāhiya, you are not an arahant, and you have not entered the path to
-arahantship. You do not even have the path of practice by which you could
+arahantship. You do not even have the method of practice by which you could
 become an arahant or enter the path to arahantship."
 
 "Then who in the world with its devas are arahants, or have entered the path

@@ -315,9 +315,9 @@ So mind is not-self; dhammas are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
-### The Way Leading to the Arising of Identity
+### The Method of Practice Leading to the Arising of Identity
 
-"Bhikkhus, this is the way leading to the arising of identity:
+"Bhikkhus, this is the method of practice leading to the arising of identity:
 
 they regard the eye like this: 'This is mine, I am this, this is my self.'
 
@@ -354,9 +354,9 @@ self.'
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
 self.'"
 
-### The Way Leading to the Quenching of Identity
+### The Method of Practice Leading to the Quenching of Identity
 
-"Bhikkhus, this is the way leading to the quenching of identity:
+"Bhikkhus, this is the method of practice leading to the quenching of identity:
 
 they regard the eye like this: 'This is not mine, I am not this, this is not my
 self.'

@@ -200,7 +200,7 @@ with its underlying tendency.
 
 "Ānanda, suppose someone were to say:
 
-'Without coming to the path and the way of practice for abandoning the five
+'Without coming to the path and the method of practice for abandoning the five
 lower fetters, I will know, see, and abandon the five lower fetters.'
 
 That is not possible.
@@ -212,13 +212,13 @@ through its bark and sapwood.'
 
 That is not possible.
 
-In the same way, without coming to the path and the way of practice for
+In the same way, without coming to the path and the method of practice for
 abandoning the five lower fetters, it is not possible to know, see, and
 abandon the five lower fetters.
 
 "But suppose someone were to say:
 
-'By coming to the path and the way of practice for abandoning the five lower
+'By coming to the path and the method of practice for abandoning the five lower
 fetters, I will know, see, and abandon the five lower fetters.'
 
 That is possible.
@@ -230,7 +230,7 @@ through its bark and sapwood.'
 
 That is possible.
 
-In the same way, by coming to the path and the way of practice for abandoning
+In the same way, by coming to the path and the method of practice for abandoning
 the five lower fetters, it is possible to know, see, and abandon the five
 lower fetters.
 
@@ -270,7 +270,7 @@ person.
 
 ### The First Mental Theme
 
-"Ānanda, what is the path, what is the way of practice for abandoning the five
+"Ānanda, what is the path, what is the method of practice for abandoning the five
 lower fetters?
 
 Ānanda, with seclusion from supports, with the abandoning of unwholesome
@@ -300,7 +300,7 @@ passion for the Dhamma and that relishing in the Dhamma, with the complete
 wearing away of the five lower fetters, they are spontaneously reborn, finally
 quenched there, and not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 ### The Higher Mental Themes
@@ -330,7 +330,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 ### The Formless Spheres
@@ -354,7 +354,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 "Again, Ānanda, by completely going beyond the sphere of boundless space, a
@@ -372,7 +372,7 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters.
 
 "Again, Ānanda, by completely going beyond the sphere of boundless knowing, a
@@ -390,12 +390,12 @@ Dhamma and that relishing in the Dhamma, with the complete wearing away of the
 five lower fetters, they are spontaneously reborn, finally quenched there, and
 not liable to return from that world.
 
-Ānanda, this too is the path, this is the way of practice for abandoning the
+Ānanda, this too is the path, this is the method of practice for abandoning the
 five lower fetters."
 
 ### Release of Heart and Release Through Discernment
 
-"Bhante, if this is the path and the way of practice for abandoning the five
+"Bhante, if this is the path and the method of practice for abandoning the five
 lower fetters, why do some bhikkhus have release of heart while others have
 release through discernment?"
 

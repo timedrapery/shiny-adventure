@@ -135,7 +135,7 @@ dissatisfaction.
 They discern it as it has come to be: 'This is dissatisfaction.' They discern
 it as it has come to be: 'This is the origin of dissatisfaction.' They discern
 it as it has come to be: 'This is the quenching of dissatisfaction.' They
-discern it as it has come to be: 'This is the way of practice leading to the
+discern it as it has come to be: 'This is the method of practice leading to the
 quenching of dissatisfaction.'
 
 Bhikkhus, this is called the faculty of discernment.

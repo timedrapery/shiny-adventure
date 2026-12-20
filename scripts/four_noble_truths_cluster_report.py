@@ -46,7 +46,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "nirodha": "quenching",
     "magga": "path",
     "sati": "remembering",
-    "patipada": "path of practice",
+    "patipada": "method of practice",
     "dukkha-ariyasacca": "noble truth of dissatisfaction",
     "samudaya-ariyasacca": "noble truth of origin",
     "nirodha-ariyasacca": "noble truth of quenching",

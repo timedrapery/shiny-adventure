@@ -33,7 +33,7 @@ How much of the path depends on having good friends, companions, and examples?
 
 ### Main point
 
-A good friend helps you develop every part of the eight-part way of practice, which the text calls the noble eightfold path. The Buddha then names himself as the best example of a good friend. By relying on him, people find their way to freedom.
+A good friend helps you develop every part of the eight-part method of practice, which the text calls the noble eightfold path. The Buddha then names himself as the best example of a good friend. By relying on him, people find their way to freedom.
 
 ### Reading tip
 

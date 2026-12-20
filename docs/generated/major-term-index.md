@@ -229,7 +229,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [paticcasamuppada](../../terms/major/paticcasamuppada.json) | paṭiccasamuppāda | dependent arising | stable | core-doctrine, dependent-origination, context-sensitive, translation-sensitive |
 | [patigha](../../terms/major/patigha.json) | paṭigha | resistance | reviewed | core-doctrine, liberation, mental-qualities |
 | [patimokkha](../../terms/major/patimokkha.json) | pāṭimokkha | pāṭimokkha | reviewed | vinaya, core-practice, translation-sensitive |
-| [patipada](../../terms/major/patipada.json) | paṭipadā | path of practice | reviewed | core-doctrine, core-practice |
+| [patipada](../../terms/major/patipada.json) | paṭipadā | method of practice | reviewed | core-doctrine, core-practice |
 | [phala](../../terms/major/phala.json) | phala | result | reviewed | core-doctrine, causality |
 | [phassa-ahara](../../terms/major/phassa-ahara.json) | phassāhāra | contact nutriment | reviewed | core-doctrine, dependent-origination |
 | [phassa-samudaya](../../terms/major/phassa-samudaya.json) | phassasamudaya | origin of contact | reviewed | core-doctrine, dependent-origination, sense-fields |

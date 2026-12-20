@@ -4,8 +4,10 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "way of going, course of practice",
-  "preferred_translation": "path of practice",
+  "preferred_translation": "method of practice",
   "alternative_translations": [
+    "path of practice",
+    "way of practice",
     "course of practice",
     "practice"
   ],
@@ -13,8 +15,8 @@
     "behavior"
   ],
   "untranslated_preferred": false,
-  "definition": "A course or way of practice, especially one leading toward a defined doctrinal outcome.",
-  "notes": "The project prefers path of practice because it keeps the practical force explicit without collapsing the term into magga. Course of practice is an acceptable alternate when the English sentence wants slightly less weight, while bare practice is acceptable only when the surrounding sentence already makes the directional sense clear. The OSF glossary confirms path of practice as the house default and preserves course of practice as the explanatory alternate. Editorial ruling, 2026-11-10: dukkhanirodhagāminī paṭipadā, and the same formula applied to other objects, is rendered `how to quench X again`. The practice is the first three truths done here and now (seeing dissatisfaction, abandoning its origin, and so quenching it) again and again, as often as one remembers. `Path of practice leading to` invites the picture of a journey across time and space, which the house rejects. After `what is`, English needs a noun, so the line reads `the way to quench X again`; SN 56.17's plain restatement says `how to end it again`.",
+  "definition": "A method of practice: what you do again and again, as often as you remember, once you see the first three noble truths.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): paṭipadā is 'method of practice' everywhere, replacing 'path of practice', 'way of practice', 'way leading to', and 'practice leading to'. magga stays 'path', so MN 64 no longer reads 'the path and the path of practice'. The paragraph below records the earlier reasoning. The project prefers path of practice because it keeps the practical force explicit without collapsing the term into magga. Course of practice is an acceptable alternate when the English sentence wants slightly less weight, while bare practice is acceptable only when the surrounding sentence already makes the directional sense clear. The OSF glossary confirms path of practice as the house default and preserves course of practice as the explanatory alternate. Editorial ruling, 2026-11-10: dukkhanirodhagāminī paṭipadā, and the same formula applied to other objects, is rendered `how to quench X again`. The practice is the first three truths done here and now (seeing dissatisfaction, abandoning its origin, and so quenching it) again and again, as often as one remembers. `Path of practice leading to` invites the picture of a journey across time and space, which the house rejects. After `what is`, English needs a noun, so the line reads `the way to quench X again`; SN 56.17's plain restatement says `how to end it again`.",
   "context_rules": [
     {
       "context": "In dukkhanirodhagāminī paṭipadā and the same formula with another object (the fourth truth and its parallels)",
@@ -23,7 +25,7 @@
     },
     {
       "context": "In doctrinal contexts where a defined course of practice is being named",
-      "rendering": "path of practice",
+      "rendering": "method of practice",
       "notes": "Use this by default."
     },
     {
@@ -49,7 +51,7 @@
     },
     {
       "pali": "majjhimā paṭipadā",
-      "translation": "the middle path of practice",
+      "translation": "the middle method of practice",
       "notes": "Shows the fixed phrase connecting paṭipadā with the middle way.",
       "source": "SN 56.11"
     }
@@ -72,7 +74,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'path of practice' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'method of practice' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'behavior' or other unrecorded alternates."

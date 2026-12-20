@@ -7,7 +7,7 @@
 
 *SN 56.31, the Siṁsapā Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 298 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 302 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -47,31 +47,31 @@ not taught you is far more.
 
 And why, bhikkhus, have I not taught it? Because it is not beneficial, it is
 not relevant to the fundamentals of the holy life, and it does not lead
-to disenchantment, fading, cessation, calming, higher knowing, awakening, or
+to disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna. That is why I have not taught it.
 
 ### What Was Taught
 
 And what, bhikkhus, have I taught? 'This is dissatisfaction' — this I have
 taught. 'This is the origin of dissatisfaction' — this I have taught. 'This
-is the cessation of dissatisfaction' — this I have taught. 'This is the way
-leading to the cessation of dissatisfaction' — this I have taught.
+is the quenching of dissatisfaction' — this I have taught. 'This is the method
+of practice leading to the quenching of dissatisfaction' — this I have taught.
 
 And why, bhikkhus, have I taught this? Because it is beneficial, it is
 relevant to the fundamentals of the holy life, and it leads to
-disenchantment, fading, cessation, calming, higher knowing, awakening, and
+disenchantment, fading, quenching, calming, higher knowing, awakening, and
 nibbāna. That is why I have taught it.
 
 So, bhikkhus, apply yourselves to this: 'This is dissatisfaction.' Apply
 yourselves to this: 'This is the origin of dissatisfaction.' Apply
-yourselves to this: 'This is the cessation of dissatisfaction.' Apply
-yourselves to this: 'This is the way leading to the cessation of
+yourselves to this: 'This is the quenching of dissatisfaction.' Apply
+yourselves to this: 'This is the method of practice leading to the quenching of
 dissatisfaction.'"
 
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (11)</summary>
+<summary>Words used in this translation (12)</summary>
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
@@ -81,8 +81,6 @@ The first discourse is finished.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>disenchantment</dfn></dt>
 <dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -93,8 +91,12 @@ The first discourse is finished.
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 </dl>
 </details>
 
@@ -103,7 +105,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-31-simsapa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3b5e7f88`
+- **Text last revised:** 2026-12-20 · body version `33a3a568`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.31) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -123,10 +125,11 @@ The first discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
