@@ -37,10 +37,17 @@
       "translation": "and what, bhikkhus, is personality? the five grasped-at heaps",
       "notes": "Canonical equation of sakkāya and the appropriated heaps.",
       "source": "SN 22.105"
+    },
+    {
+      "pali": "pañca kho ime, āvuso visākha, upādānakkhandhā sakkāyo vutto bhagavatā",
+      "translation": "the Buddha calls these five grasped-at heaps personality",
+      "notes": "Running text: Dhammadinnā gives the same definition of personality in answer to Visākha.",
+      "source": "MN 44"
     }
   ],
   "sutta_references": [
-    "SN 22.105"
+    "SN 22.105",
+    "MN 44"
   ],
   "translation_policy": {
     "default_scope": "Use this as the standard wording for the canonical equation that ties sakkaya directly to the five grasped-at heaps.",

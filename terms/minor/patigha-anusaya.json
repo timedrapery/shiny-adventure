@@ -16,10 +16,17 @@
       "translation": "the underlying tendency toward resistance",
       "notes": "Shows a named member of the latent-tendency family.",
       "source": "AN 7.11"
+    },
+    {
+      "pali": "paṭighānusayo anuseti",
+      "translation": "the underlying tendency toward resistance lies underneath",
+      "notes": "Running text: Dhammadinnā pairs each kind of feeling with its underlying tendency.",
+      "source": "MN 44"
     }
   ],
   "sutta_references": [
-    "AN 7.11"
+    "AN 7.11",
+    "MN 44"
   ],
   "tags": [
     "core-doctrine",

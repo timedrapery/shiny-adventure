@@ -8,7 +8,7 @@ It follows the [Wave 18 execution plan](wave-18-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 18's ranking.
 
-Status: proposed on 2026-12-20. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-20. The queue is under way.
 
 ## Baseline
 
@@ -79,6 +79,7 @@ longer Majjhima texts.
    surface's Pali and its English as published, and add the surface to
    `sutta_references`. No page changes. The strict source verifier must
    pass for every new example.
+   **Done 2026-12-20.** The orphan count is 52.
 2. **AN 4.10, Yoga Sutta.** 434 Pali words. The four yokes (sensual
    pleasures, existence, views, not knowing) and the four releases from
    them (`yogo` verified 44 times, `visaṃyog-` 24, `sānuseti` four). It

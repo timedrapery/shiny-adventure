@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 18, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 19, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -361,13 +361,46 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; the fire that has gone out; questions set aside",
         published=True,
     ),
+    QueueItem(
+        "wave 19", "AN 4.10", "Yoga", 434, "—",
+        "the four yokes and release from them; anchors five orphans",
+    ),
+    QueueItem(
+        "wave 19", "Dhp 44-59", "Pupphavagga", 180, "—",
+        "the flowers chapter: the bee and the scent of virtue",
+    ),
+    QueueItem(
+        "wave 19", "SN 35.23", "Sabba", 65, "—",
+        "what is the all: the six senses and their objects",
+    ),
+    QueueItem(
+        "wave 19", "AN 4.45", "Rohitassa", 294, "—",
+        "the end of the world is in this fathom-long body",
+    ),
+    QueueItem(
+        "wave 19", "SN 3.25", "Pabbatūpama", 393, "—",
+        "four mountains closing in: aging and death",
+    ),
+    QueueItem(
+        "wave 19", "SN 22.101", "Vāsijaṭa", 487, "—",
+        "the hen and the adze handle: unseen progress",
+    ),
+    QueueItem(
+        "wave 19", "MN 24", "Rathavinīta", 1266, "—",
+        "seven purifications as relay chariots",
+    ),
+    QueueItem(
+        "wave 19", "MN 8", "Sallekha", 1471, "—",
+        "effacement: forty-four ways of wearing down",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
     "The orphan ranking is spent: no orphan major is in reach. Three sit in "
     "bare enumerations (SN 45.174, SN 43.4, AN 8.59), and `asaññā` is in DN 1 "
-    "at 7,727 words. Waves 17 and 18 are chosen for reader value; each "
-    "Wave 18 item pairs with a published text.",
+    "at 7,727 words. Wave 19 opens with a citation repair: seven orphans "
+    "already shown on published pages now cite them, and AN 4.10 anchors "
+    "the five `yoga` orphans. Its other texts pair with published ones.",
     "Every claimed word was counted in the VRI root text on 2026-12-20 "
     "before the item was given a position.",
 )
@@ -425,7 +458,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 18 execution plan](../archive/wave-18-execution-plan.md) for the",
+        "Use the [Wave 19 execution plan](../archive/wave-19-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",
