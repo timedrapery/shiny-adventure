@@ -10,7 +10,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 20 execution plan](archive/wave-20-execution-plan.md) is the latest
-completed one. The next wave has not been planned yet.
+completed one. The fresh audit is done, and the
+[Wave 21 execution plan](archive/wave-21-execution-plan.md) waits for the
+owner's approval.
 
 ## How we choose the next texts
 
