@@ -187,7 +187,7 @@ The twentieth chapter, on the path, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Heedfulness Is the Path to the Deathless](dhp21-32-appamadavagga.md)
+- [← Guarding the Heart](dhp33-43-cittavagga.md)
 - [All suttas](index.md)
 - [The Teaching of the Buddhas →](dhp179-196-buddhavagga.md)
 
