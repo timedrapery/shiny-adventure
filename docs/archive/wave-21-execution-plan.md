@@ -143,6 +143,7 @@ longer than 519 Pali words.
    torch dropped in dry grass spreads fire unless it is put out at once, and
    so do these thoughts (`sanidān-` verified 12 times, `kāmadhātu` once). It anchors `kāma-dhātu`
    and pairs with MN 19.
+   **Published 2026-12-20** as "Put Out the Grass Torch".
 9. **SN 35.238, Āsīvisopama Sutta.** 519 Pali words. Four vipers, five
    killers, a sixth with a raised sword, an empty village, and a flood: the
    person crosses on a raft they make themselves (`āsīvis-` verified eight

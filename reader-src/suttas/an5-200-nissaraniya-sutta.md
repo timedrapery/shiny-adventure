@@ -33,7 +33,7 @@ not leap forward into sensual pleasures, does not become clear, does not
 settle, and is not released. But when they attend to renunciation, their heart
 leaps forward into renunciation, becomes clear, settles, and is released. That
 heart of theirs is well gone, well developed, well risen, well released, and
-well detached from sensual pleasures. And the outflows, distress, and fever
+well detached from sensual pleasures. And the outflows, vexation, and fever
 that arise because of sensual pleasures: they are free of these, and they do
 not feel that feeling. This is declared to be the escape from sensual
 pleasures.
@@ -43,7 +43,7 @@ forward into ill will, does not become clear, does not settle, and is not
 released. But when they attend to non-ill-will, their heart leaps forward into
 non-ill-will, becomes clear, settles, and is released. That heart of theirs is
 well gone, well developed, well risen, well released, and well detached from
-ill will. And the outflows, distress, and fever that arise because of ill
+ill will. And the outflows, vexation, and fever that arise because of ill
 will: they are free of these, and they do not feel that feeling. This is
 declared to be the escape from ill will.
 
@@ -52,7 +52,7 @@ forward into harming, does not become clear, does not settle, and is not
 released. But when they attend to non-harming, their heart leaps forward into
 non-harming, becomes clear, settles, and is released. That heart of theirs is
 well gone, well developed, well risen, well released, and well detached from
-harming. And the outflows, distress, and fever that arise because of harming:
+harming. And the outflows, vexation, and fever that arise because of harming:
 they are free of these, and they do not feel that feeling. This is declared to
 be the escape from harming.
 
@@ -61,7 +61,7 @@ forward into forms, does not become clear, does not settle, and is not
 released. But when they attend to the formless, their heart leaps forward into
 the formless, becomes clear, settles, and is released. That heart of theirs is
 well gone, well developed, well risen, well released, and well detached from
-forms. And the outflows, distress, and fever that arise because of forms: they
+forms. And the outflows, vexation, and fever that arise because of forms: they
 are free of these, and they do not feel that feeling. This is declared to be
 the escape from forms.
 
@@ -71,7 +71,7 @@ not released. But when they attend to the quenching of personality, their
 heart leaps forward into the quenching of personality, becomes clear, settles,
 and is released. That heart of theirs is well gone, well developed, well
 risen, well released, and well detached from personality. And the outflows,
-distress, and fever that arise because of personality: they are free of these,
+vexation, and fever that arise because of personality: they are free of these,
 and they do not feel that feeling. This is declared to be the escape from
 personality.
 
@@ -129,7 +129,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-200-nissaraniya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8291b745`
+- **Text last revised:** 2026-12-20 · body version `0655aeb9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.200) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -140,7 +140,7 @@ The tenth discourse is finished.
 
 - [← The Mind Is Luminous](an1-49-52-pabhassara-suttas.md)
 - [All suttas](index.md)
-- [Before You Go Off Alone →](ud4-1-meghiya-sutta.md)
+- [Put Out the Grass Torch →](sn14-12-sanidana-sutta.md)
 
 </nav>
 

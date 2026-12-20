@@ -1,6 +1,6 @@
 # All Suttas
 
-All 144 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 145 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -69,6 +69,7 @@ All 144 translations, grouped by collection. If you would rather be guided, use 
 - [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
 - [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 694 words · Set 4. An argument that runs the opposite way from what you expect.
 - [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,021 words · Set 4. How the Buddha found dependent arising, told in his own words.
+- [**Put Out the Grass Torch**](sn14-12-sanidana-sutta.md) — SN 14.12 · Sanidāna Sutta · about 5 min · 806 words · Set 3. Harmful thinking grows from a source, step by step.
 - [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Sick in Body, Not in Heart**](sn22-1-nakulapita-sutta.md) — SN 22.1 · Nakulapitā Sutta · about 9 min · 1,508 words · Set 2. An old, sick man is told to train so that, though his body is sick, his heart is not.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.

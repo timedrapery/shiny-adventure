@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 14.12, the Sanidāna Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Put Out the Grass Torch", with an introduction,
+  in set 3 after AN 5.200. The corpus is now 145 texts. Wave 21 item 7 is
+  complete.
 - AN 5.200, the Nissāraṇīya Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Five Ways Out", with an introduction, in set
   3 after AN 1.49-52. The corpus is now 144 texts. Wave 21 item 6 is complete.
@@ -932,7 +936,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 144 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 145 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

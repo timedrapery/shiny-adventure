@@ -16,10 +16,17 @@
       "translation": "the sensuality element, the ill-will element, the cruelty element",
       "notes": "Keeps the domain-language tied to kāma rather than to generic pleasure, and shows it in the three-element set it belongs to. MN 137, formerly cited, contains no dhātu in any form.",
       "source": "DN 33"
+    },
+    {
+      "pali": "Kāmadhātuṃ, bhikkhave, paṭicca uppajjati kāmasaññā",
+      "translation": "Because of the sensuality element, recognition of sensuality arises",
+      "notes": "SN 14.12 traces thinking of sensuality from this element through recognition, attitude, desire, fever, and search.",
+      "source": "SN 14.12"
     }
   ],
   "sutta_references": [
-    "DN 33"
+    "DN 33",
+    "SN 14.12"
   ],
   "tags": [
     "core-doctrine",

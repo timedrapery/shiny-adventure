@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 21 is under way.** The owner approved the
 [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-Six of its eight texts are published, and SN 14.12 is next.
+Seven of its eight texts are published, and SN 35.238 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (144 texts)
+## Done so far (145 texts)
 
 ### Before the roadmap
 
@@ -241,6 +241,7 @@ Then apply these lessons from earlier waves:
 - `AN 4.62` Ānaṇya Sutta (Four Kinds of Happiness)
 - `SN 3.4` Piya Sutta (Who Holds Themselves Dear)
 - `AN 5.200` Nissāraṇīya Sutta (Five Ways Out)
+- `SN 14.12` Sanidāna Sutta (Put Out the Grass Torch)
 
 ### Requested directly
 
