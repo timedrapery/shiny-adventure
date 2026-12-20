@@ -88,6 +88,7 @@ Majjhima texts.
    live long and some die young, some are healthy and some sick
    (`kamm-` verified 27 times, `kammassakā` twice). The kamma text newcomers
    ask for most.
+   **Published 2026-12-20** as "Heirs to Our Actions".
 
 ## Off The Queue, And Why
 
