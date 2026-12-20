@@ -92,6 +92,11 @@ Current MN 26 surfaces:
 - [mn26-pasarasi-sutta.md](mn26-pasarasi-sutta.md): main shareable translation text
 - [mn26-pasarasi-sutta-notes.md](mn26-pasarasi-sutta-notes.md): companion translator notes and rationale
 
+Current Ud 5.1 surfaces:
+
+- [ud5-1-piyatara-sutta.md](ud5-1-piyatara-sutta.md): main shareable translation text
+- [ud5-1-piyatara-sutta-notes.md](ud5-1-piyatara-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

@@ -147,6 +147,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/mn26-pasarasi-sutta-notes.md",
     ),
     TranslationSurface(
+        key="ud5_1",
+        label="Ud 5.1",
+        main_relpath="docs/translations/ud5-1-piyatara-sutta.md",
+        notes_relpath="docs/translations/ud5-1-piyatara-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1081,6 +1087,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "anchor before the vocabulary gets technical.",
         reader_title="The Two Searches",
     ),
+    "ud5_1": ReaderMeta(
+        "Piyatara Sutta", 1, 7,
+        "A king and queen admit no one is dearer to them than "
+        "themselves. The Buddha answers that everyone feels the same, "
+        "so do not harm anyone.",
+        reader_title="No One Dearer Than Yourself",
+    ),
     # Stage 2 -- The Basic Diagnosis and the Path
     "sn56_11": ReaderMeta(
         "Dhammacakkappavattana Sutta", 2, 1,
@@ -1918,7 +1931,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
@@ -1962,7 +1975,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1",
     ),
 }
 

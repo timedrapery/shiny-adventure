@@ -822,7 +822,7 @@ The sixth discourse is finished.
 
 - [← The Fire That Went Out](mn72-aggivaccha-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [No One Dearer Than Yourself →](ud5-1-piyatara-sutta.md)
 
 </nav>
 

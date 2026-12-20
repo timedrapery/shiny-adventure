@@ -99,6 +99,7 @@ longer Majjhima texts.
    answers that so it is for everyone, so one who loves himself should not
    harm another (`piyatar-` verified nine times, `mallik-` ten). It pairs
    with SN 3.25, the first Pasenadi text, and joins reading set 1.
+   **Published 2026-12-20** as "No One Dearer Than Yourself".
 4. **SN 47.6, Sakuṇagghi Sutta.** 274 Pali words. A quail caught by a hawk
    outside its own ground; a bhikkhu's own ground is the four
    establishments of remembering (`gocar-` verified 12 times, `pettik-`
