@@ -8,7 +8,8 @@ It follows the [Wave 16 execution plan](wave-16-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 16's ranking.
 
-Status: approved by the owner on 2026-12-20. The queue is under way.
+Status: approved by the owner on 2026-12-20. All eight queue items are
+published; the wave is complete.
 
 ## Baseline
 
@@ -94,6 +95,7 @@ Majjhima texts.
    and collectedness before his awakening (`upakkiles-` verified 46 times,
    `obhās-` 40, `samādhi` 47). The eleven defilements test the `vicikicchā`,
    `thinamiddha`, and `amanasikāra` records.
+   **Published 2026-12-20** as "When the Light Fades".
 
 ## Off The Queue, And Why
 

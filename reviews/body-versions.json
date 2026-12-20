@@ -353,6 +353,10 @@
       "body_sha256": "8a1b2b2c52f90695a5cf7a73d068d1fe4d119f8f278eb693683d74d54f3139da",
       "revised_on": "2026-12-20"
     },
+    "mn128": {
+      "body_sha256": "c75616006a402fe0c99a44a48903659618cba3f00d397c19e446ff2c11b642ca",
+      "revised_on": "2026-12-20"
+    },
     "an10_60": {
       "body_sha256": "6a20012b401978f4dc7249c01fed6deffabc9250f4969cfbbc3a7d4a0a2ea490",
       "revised_on": "2026-12-20"

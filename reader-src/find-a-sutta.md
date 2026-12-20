@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 113 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 114 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -486,6 +486,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Medium · about 13 min · 2,171 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.</p>
+</article>
+<article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="when the light fades mn 128 upakkilesa sutta after the quarrel at kosambī, the buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade. meditation · mind and senses">
+<h2><a href="../suttas/mn128-upakkilesa-sutta/">When the Light Fades</a></h2>
+<p class="sutta-card__reference">MN 128 · <span lang="pi">Upakkilesa Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 21 min · 3,761 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
+<p>After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="long" data-search="the good person and the bad person mn 113 sappurisa sutta twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them. ethics and conduct">
 <h2><a href="../suttas/mn113-sappurisa-sutta/">The Good Person and the Bad Person</a></h2>

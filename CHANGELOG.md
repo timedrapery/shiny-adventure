@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 128, the Upakkilesa Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "When the Light Fades", with an introduction, in
+  set 3 after MN 107. The corpus is now 114 texts. Wave 17 item 8 is complete.
 - MN 107, the Gaṇakamoggallāna Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "One Step at a Time", with an
   introduction, in set 3 after MN 39. The corpus is now 113 texts. Wave 17
@@ -796,7 +799,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 113 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 114 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

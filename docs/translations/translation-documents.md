@@ -457,6 +457,11 @@ Current MN 107 surfaces:
 - [mn107-ganakamoggallana-sutta.md](mn107-ganakamoggallana-sutta.md): main shareable translation text
 - [mn107-ganakamoggallana-sutta-notes.md](mn107-ganakamoggallana-sutta-notes.md): companion translator notes and rationale
 
+Current MN 128 surfaces:
+
+- [mn128-upakkilesa-sutta.md](mn128-upakkilesa-sutta.md): main shareable translation text
+- [mn128-upakkilesa-sutta-notes.md](mn128-upakkilesa-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text
