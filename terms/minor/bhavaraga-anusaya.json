@@ -16,10 +16,17 @@
       "translation": "the underlying tendency toward passion for becoming",
       "notes": "Shows a named member of the latent-tendency family.",
       "source": "AN 7.11"
+    },
+    {
+      "pali": "esevanto bhavarāgānusayānaṃ",
+      "translation": "the end of the underlying tendency to passion for becoming",
+      "notes": "The sixth of the seven underlying tendencies listed in MN 18. Cited in the Wave 21 citation repair.",
+      "source": "MN 18"
     }
   ],
   "sutta_references": [
-    "AN 7.11"
+    "AN 7.11",
+    "MN 18"
   ],
   "tags": [
     "core-doctrine",
