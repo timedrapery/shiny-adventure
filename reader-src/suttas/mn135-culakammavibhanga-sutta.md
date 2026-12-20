@@ -306,7 +306,7 @@ The fifth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Ten Ways of Acting Well](mn41-saleyyaka-sutta.md)
+- [← True, Helpful, and Well Timed](mn58-abhayarajakumara-sutta.md)
 - [All suttas](index.md)
 - [A Pinch of Salt →](an3-100-lonakapalla-sutta.md)
 

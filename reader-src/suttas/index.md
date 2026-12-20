@@ -1,6 +1,6 @@
 # All Suttas
 
-All 120 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 121 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -29,6 +29,7 @@ All 120 translations, grouped by collection. If you would rather be guided, use 
 - [**Ten Ways of Acting Well**](mn41-saleyyaka-sutta.md) — MN 41 · Sāleyyaka Sutta · about 14 min · 2,458 words · Set 2. Villagers ask why some people have a good rebirth and others a bad one.
 - [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,912 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
 - [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,431 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
+- [**True, Helpful, and Well Timed**](mn58-abhayarajakumara-sutta.md) — MN 58 · Abhayarājakumāra Sutta · about 9 min · 1,509 words · Set 2. A prince brings the Buddha a trick question about hurtful speech.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,039 words · Set 3. The longer advice to Rāhula.
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,803 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.

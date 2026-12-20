@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 120 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 121 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -171,6 +171,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Medium · about 14 min · 2,458 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Villagers ask why some people have a good rebirth and others a bad one. The Buddha answers with ten ways of acting, by body, speech, and mind.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="true, helpful, and well timed mn 58 abhayarājakumāra sutta a prince brings the buddha a trick question about hurtful speech. the answer: say only what is true and helpful, at the right time, out of care. ethics and conduct">
+<h2><a href="../suttas/mn58-abhayarajakumara-sutta/">True, Helpful, and Well Timed</a></h2>
+<p class="sutta-card__reference">MN 58 · <span lang="pi">Abhayarājakumāra Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,509 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A prince brings the Buddha a trick question about hurtful speech. The answer: say only what is true and helpful, at the right time, out of care.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="heirs to our actions mn 135 cūḷakammavibhaṅga sutta a young brahmin asks why some people are healthy and others sick, some rich and others poor. the buddha answers that beings own their actions, and gives seven examples. ethics and conduct">
 <h2><a href="../suttas/mn135-culakammavibhanga-sutta/">Heirs to Our Actions</a></h2>
