@@ -906,7 +906,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Five Ways to Still a Thought](mn20-vitakkasanthana-sutta.md)
+- [← Before You Go Off Alone](ud4-1-meghiya-sutta.md)
 - [All suttas](index.md)
 - [The Water Vessel →](mn61-ambalatthikarahulovada-sutta.md)
 

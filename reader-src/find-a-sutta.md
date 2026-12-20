@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 117 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 118 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -367,6 +367,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Teaching · Medium · about 10 min · 1,628 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. The practical sequel to MN 19.</p>
+</article>
+<article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="before you go off alone ud 4.1 meghiya sutta meghiya goes off to meditate alone and is overrun by thoughts. the buddha names what has to be in place first, starting with a good friend. meditation · mind and senses">
+<h2><a href="../suttas/ud4-1-meghiya-sutta/">Before You Go Off Alone</a></h2>
+<p class="sutta-card__reference">Ud 4.1 · <span lang="pi">Meghiya Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Medium · about 9 min · 1,443 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
+<p>Meghiya goes off to meditate alone and is overrun by thoughts. The Buddha names what has to be in place first, starting with a good friend.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="could this be the path to awakening? mn 36 mahāsaccaka sutta a debater says some people train the body and others the mind. the buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. through all of it, neither pain nor pleasure took over his heart. meditation">
 <h2><a href="../suttas/mn36-mahasaccaka-sutta/">Could This Be the Path to Awakening?</a></h2>

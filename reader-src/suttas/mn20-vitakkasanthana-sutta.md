@@ -258,7 +258,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 - [← Two Kinds of Thinking](mn19-dvedhavitakka-sutta.md)
 - [All suttas](index.md)
-- [Could This Be the Path to Awakening? →](mn36-mahasaccaka-sutta.md)
+- [Before You Go Off Alone →](ud4-1-meghiya-sutta.md)
 
 </nav>
 

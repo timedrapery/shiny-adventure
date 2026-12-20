@@ -62,6 +62,11 @@ Current MN 20 surfaces:
 - [mn20-vitakkasanthana-sutta.md](mn20-vitakkasanthana-sutta.md): main shareable translation text
 - [mn20-vitakkasanthana-sutta-notes.md](mn20-vitakkasanthana-sutta-notes.md): companion translator notes and rationale
 
+Current Ud 4.1 surfaces:
+
+- [ud4-1-meghiya-sutta.md](ud4-1-meghiya-sutta.md): main shareable translation text
+- [ud4-1-meghiya-sutta-notes.md](ud4-1-meghiya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 21 surfaces:
 
 - [mn21-kakacupama-sutta.md](mn21-kakacupama-sutta.md): main shareable translation text
