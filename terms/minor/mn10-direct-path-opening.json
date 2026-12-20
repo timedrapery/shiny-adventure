@@ -3,15 +3,15 @@
   "normalized_term": "mn10-direct-path-opening",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "preferred_translation": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of sati",
+  "preferred_translation": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of remembering",
   "alternative_translations": [
-    "Bhikkhus, this is the direct path for the purification of beings ... namely, the four establishments of sati"
+    "Bhikkhus, this is the direct path for the purification of beings ... namely, the four establishments of remembering"
   ],
   "discouraged_translations": [
     "this is the one and only way",
     "this is the path of mindfulness meditation"
   ],
-  "definition": "Opening MN 10 formula naming the four establishments of sati as the direct path to purification and nibbāna.",
+  "definition": "Opening MN 10 formula naming the four establishments of remembering as the direct path to purification and nibbāna.",
   "notes": "Use this record when the full MN 10 opening formula is translated directly. The repository keeps direct path rather than more absolutist or sermonic English for ekāyano. Keep nibbāna untranslated, and keep the line tied to the satipaṭṭhāna framework rather than recasting it as generic meditation marketing.",
   "related_terms": [
     "ariyasacca",
@@ -26,7 +26,7 @@
   "example_phrases": [
     {
       "pali": "ekāyano ayaṁ, bhikkhave, maggo sattānaṁ visuddhiyā ... yadidaṁ cattāro satipaṭṭhānā",
-      "translation": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of sati",
+      "translation": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of remembering",
       "notes": "Opening control line for MN 10.",
       "source": "MN 10"
     }
@@ -44,7 +44,7 @@
     {
       "source": "MN 10",
       "kind": "context-rule",
-      "scope": "Supports the opening path formula for the four establishments of sati."
+      "scope": "Supports the opening path formula for the four establishments of remembering."
     }
   ],
   "translation_policy": {

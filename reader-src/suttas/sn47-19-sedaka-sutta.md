@@ -58,8 +58,8 @@ the bamboo pole.'"
 Medakathālikā said to the teacher.
 
 Bhikkhus, thinking 'I will look after myself,' you should practice the
-establishment of sati. Thinking 'I will look after others,' you should
-practice the establishment of sati. Bhikkhus, looking after yourself, you
+establishment of remembering. Thinking 'I will look after others,' you should
+practice the establishment of remembering. Bhikkhus, looking after yourself, you
 look after others. Looking after others, you look after yourself.
 
 And how, bhikkhus, do you look after others by looking after yourself? By
@@ -71,14 +71,14 @@ patience, by non-harming, by a heart of friendliness, and by care for them.
 That is how, bhikkhus, you look after yourself by looking after others.
 
 Bhikkhus, thinking 'I will look after myself,' you should practice the
-establishment of sati. Thinking 'I will look after others,' you should
-practice the establishment of sati. Bhikkhus, looking after yourself, you
+establishment of remembering. Thinking 'I will look after others,' you should
+practice the establishment of remembering. Bhikkhus, looking after yourself, you
 look after others. Looking after others, you look after yourself."
 
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (3)</summary>
+<summary>Words used in this translation (4)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
@@ -86,6 +86,8 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;) -- an intentionally cultivated goodwill extended outward, including to people you don&#x27;t know.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>remembering</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 </dl>
 </details>
 
@@ -94,7 +96,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn47-19-sedaka-sutta-notes.md)
-- **Text last revised:** 2026-12-17 · body version `54ac9d82`
+- **Text last revised:** 2026-12-20 · body version `f2d72f0c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2047.19) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -113,3 +115,4 @@ The ninth discourse is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.

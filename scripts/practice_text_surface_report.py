@@ -70,13 +70,13 @@ TRANSLATION_SURFACE_REQUIREMENTS: tuple[dict[str, object], ...] = (
 )
 
 EXPECTED_PREFERRED_TRANSLATIONS = {
-    "satipatthana": "establishment of sati",
+    "satipatthana": "establishment of remembering",
     "anapanasati": "ānāpānasati",
     "sati": "remembering",
     "sampajanna": "clear knowing",
     "kaya-sankhara": "what puts the body together",
     "vedananupassana": "contemplation of feeling",
-    "mn10-direct-path-opening": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of sati",
+    "mn10-direct-path-opening": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of remembering",
     "mn10-satipatthana-qualifier": "ardent, with clear knowing, with remembering, and with coveting and distress about the world put aside",
     "mn10-kayanupassi-internal-external": "they remain observing the body as internal, observing the body as external, and observing the body as both internal and external",
     "mn10-kayo-anchor-nonappropriation": "or remembering is simply present: 'There is body,' just enough for knowing and for remembering. They stay without depending on anything and do not take anything in the world personally",

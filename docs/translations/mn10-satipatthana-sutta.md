@@ -1,4 +1,4 @@
-# MN 10: Satipaṭṭhāna Sutta (Establishment of Sati)
+# MN 10: Satipaṭṭhāna Sutta (Establishment of Remembering)
 
 ## Editorial Note
 
@@ -9,7 +9,7 @@
 - Source basis: the Pali text of MN 10 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `satipaṭṭhāna` is rendered
-  `establishment of sati`; `sati` is rendered `remembering`; `sampajañña` is
+  `establishment of remembering`; `sati` is rendered `remembering`; `sampajañña` is
   rendered `clear knowing`; `vedanā` is rendered `feeling`; `citta` is
   rendered `heart`; `dhamma` remains untranslated where English would
   narrow it too quickly; `nīvaraṇa` family language uses `hindrance`;
@@ -38,7 +38,8 @@ The Buddha said this:
 
 "Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of sati.
+right way, for directly realizing nibbāna: the four establishments of
+remembering.
 
 And what four?
 
@@ -323,8 +324,8 @@ depending on anything and do not grasp at anything in the world."
 "Again, a bhikkhu remains observing dhammas among dhammas in the five
 grasped-at heaps.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five grasped-at
-heaps?
+And how does a bhikkhu remain observing dhammas among dhammas in the five
+grasped-at heaps?
 
 A bhikkhu discerns:
 
@@ -341,8 +342,8 @@ A bhikkhu discerns:
 
 [The same dhammas refrain follows here: internal, external, and both;
 arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
-remembering; without depending on anything and without grasping at anything in the
-world.]"
+remembering; without depending on anything and without grasping at anything in
+the world.]"
 
 #### The Six Internal and External Sense Fields
 
@@ -412,9 +413,9 @@ That is how a bhikkhu remains observing dhammas among dhammas."
 
 ### The Promised Fruits
 
-"Bhikkhus, whoever develops these four establishments of sati in this way for
-seven years may expect one of two fruits: final knowledge here and now, or, if
-there is some support remaining, non-returner status.
+"Bhikkhus, whoever develops these four establishments of remembering in this way
+for seven years may expect one of two fruits: final knowledge here and now, or,
+if there is some support remaining, non-returner status.
 
 Let alone seven years. The same holds for six years, five years, four years,
 three years, two years, or one year.
@@ -422,15 +423,16 @@ three years, two years, or one year.
 Let alone one year. The same holds for seven months, six months, five months,
 four months, three months, two months, one month, or half a month.
 
-Whoever develops these four establishments of sati in this way for seven days
-may expect one of two fruits: final knowledge here and now, or, if there is
+Whoever develops these four establishments of remembering in this way for seven
+days may expect one of two fruits: final knowledge here and now, or, if there is
 some support remaining, non-returner status.
 
 So when it was said:
 
 'Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of sati,'
+right way, for directly realizing nibbāna: the four establishments of
+remembering,'
 
 it was said on account of this."
 

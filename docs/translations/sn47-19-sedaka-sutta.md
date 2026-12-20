@@ -9,7 +9,7 @@
 - Source basis: the Pali text of SN 47.19 in the Chaṭṭha Saṅgāyana edition
   (VRI).
 - House choices that most affect this sutta: `satipaṭṭhāna` is `establishment
-  of sati`, as in MN 10; `khanti` is `patience`; `avihiṁsā` is `non-harming`;
+  of remembering`, as in MN 10; `khanti` is `patience`; `avihiṁsā` is `non-harming`;
   `mettā` is `friendliness`; `bhāvanā` is `development`.
 - This is the first stable study edition of the repository's SN 47.19
   translation surface.
@@ -45,8 +45,8 @@ the bamboo pole.'"
 Medakathālikā said to the teacher.
 
 Bhikkhus, thinking 'I will look after myself,' you should practice the
-establishment of sati. Thinking 'I will look after others,' you should
-practice the establishment of sati. Bhikkhus, looking after yourself, you
+establishment of remembering. Thinking 'I will look after others,' you should
+practice the establishment of remembering. Bhikkhus, looking after yourself, you
 look after others. Looking after others, you look after yourself.
 
 And how, bhikkhus, do you look after others by looking after yourself? By
@@ -58,8 +58,8 @@ patience, by non-harming, by a heart of friendliness, and by care for them.
 That is how, bhikkhus, you look after yourself by looking after others.
 
 Bhikkhus, thinking 'I will look after myself,' you should practice the
-establishment of sati. Thinking 'I will look after others,' you should
-practice the establishment of sati. Bhikkhus, looking after yourself, you
+establishment of remembering. Thinking 'I will look after others,' you should
+practice the establishment of remembering. Bhikkhus, looking after yourself, you
 look after others. Looking after others, you look after yourself."
 
 The ninth discourse is finished.

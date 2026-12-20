@@ -50,6 +50,11 @@ readability status that govern the
   after yourself, and that protects others. Patience, non-harming, and
   friendliness look after others, and that protects you.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+`satipaṭṭhāna` now reads `establishment of remembering` (plural `establishments of remembering`) in place of `establishment of sati`. The Pali name stays in sutta titles. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

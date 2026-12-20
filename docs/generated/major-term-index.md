@@ -283,7 +283,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [sanna](../../terms/major/sanna.json) | saññā | recognition | stable | core-doctrine, aggregates, translation-sensitive, context-sensitive |
 | [santi](../../terms/major/santi.json) | santi | peace | stable | core-doctrine, translation-sensitive, consummation-interface |
 | [sati](../../terms/major/sati.json) | sati | remembering | stable | core-practice, mental-qualities, translation-sensitive |
-| [satipatthana](../../terms/major/satipatthana.json) | satipaṭṭhāna | establishment of sati | stable | core-practice, meditative-development, mental-qualities |
+| [satipatthana](../../terms/major/satipatthana.json) | satipaṭṭhāna | establishment of remembering | stable | core-practice, meditative-development, mental-qualities |
 | [sekha](../../terms/major/sekha.json) | sekha | trainee | stable | core-doctrine, persons |
 | [sila](../../terms/major/sila.json) | sīla | habits | reviewed | core-practice, ethics |
 | [silabbata-paramasa](../../terms/major/silabbata-paramasa.json) | sīlabbata-parāmāsa | grasping at habits and observances | stable | core-doctrine, liberation, translation-sensitive |
