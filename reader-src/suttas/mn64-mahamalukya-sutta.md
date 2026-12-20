@@ -541,7 +541,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - [← The Five Strengths](an5-14-vitthata-sutta.md)
 - [All suttas](index.md)
-- [Who Counts as a Genuine Practitioner? →](mn11-culasihanada-sutta.md)
+- [Seven Who Watch Impermanence →](an7-16-aniccanupassi-sutta.md)
 
 </nav>
 
