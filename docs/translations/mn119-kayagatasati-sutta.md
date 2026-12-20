@@ -49,8 +49,8 @@ know: 'I breathe out short.'
 They train: 'Breathing in, I will experience the whole body.' They train:
 'Breathing out, I will experience the whole body.'
 
-They train: 'Breathing in, I will calm the body conditioner.' They train:
-'Breathing out, I will calm the body conditioner.'
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,

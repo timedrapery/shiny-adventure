@@ -205,16 +205,16 @@ breathe out remembering.
   they know: 'I breathe out short.'
 - They train: 'Breathing in, I will experience the whole body.' They train:
   'Breathing out, I will experience the whole body.'
-- They train: 'Breathing in, I will calm the body conditioner.' They train:
-  'Breathing out, I will calm the body conditioner.'
+- They train: 'Breathing in, I will calm what puts the body together.' They train:
+  'Breathing out, I will calm what puts the body together.'
 - They train: 'Breathing in, I will experience joy.' They train:
   'Breathing out, I will experience joy.'
 - They train: 'Breathing in, I will experience satisfaction.' They train:
   'Breathing out, I will experience satisfaction.'
-- They train: 'Breathing in, I will experience the mind conditioner.' They
-  train: 'Breathing out, I will experience the mind conditioner.'
-- They train: 'Breathing in, I will calm the mind conditioner.' They train:
-  'Breathing out, I will calm the mind conditioner.'
+- They train: 'Breathing in, I will experience what puts the heart together.' They
+  train: 'Breathing out, I will experience what puts the heart together.'
+- They train: 'Breathing in, I will calm what puts the heart together.' They train:
+  'Breathing out, I will calm what puts the heart together.'
 - They train: 'Breathing in, I will experience the heart.' They train:
   'Breathing out, I will experience the heart.'
 - They train: 'Breathing in, I will gladden the heart.' They train:

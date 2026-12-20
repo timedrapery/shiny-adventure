@@ -18,7 +18,8 @@ The current governed surface includes:
 - the body-branch anchor / non-appropriation closing line
 - the shared breathing-side remembrance line in MN 10 and MN 118
 - the shared whole-body training line in MN 10 and MN 118
-- the shared body-conditioner training line in MN 10 and MN 118
+- the shared training line for calming what puts the body together in MN 10
+  and MN 118
 
 These lines are controlled through live records in `terms/` and audited
 together by `python scripts/practice_text_surface_report.py`.

@@ -206,38 +206,38 @@ The four right exertions are its equipment.
 The repetition, development, and making-much of these same dhammas is the
 development of collectedness here."
 
-### Three Conditioners
+### Three Ways of Putting Together
 
-"Ayye, how many conditioners are there?"
+"Ayye, how many ways of putting together are there?"
 
-"Friend Visākha, there are these three conditioners:
+"Friend Visākha, there are these three ways of putting together:
 
-- the body conditioner
-- the verbal conditioner
-- the mind conditioner"
+- what puts the body together
+- what puts speech together
+- what puts the heart together"
 
-"Ayye, what is the body conditioner? What is the verbal conditioner? What is
-the mind conditioner?"
+"Ayye, what puts the body together? What puts speech together? What puts
+the heart together?"
 
-"Friend Visākha, in-breathing and out-breathing are the body conditioner.
+"Friend Visākha, in-breathing and out-breathing are what puts the body together.
 
-Thinking and pondering are the verbal conditioner.
+Thinking and pondering are what puts speech together.
 
-Recognition and feeling are the mind conditioner."
+Recognition and feeling are what puts the heart together."
 
-"Ayye, why are in-breathing and out-breathing the body conditioner? Why are
-thinking and pondering the verbal conditioner? Why are recognition and feeling
-the mind conditioner?"
+"Ayye, why are in-breathing and out-breathing what puts the body together? Why are
+thinking and pondering what puts speech together? Why are recognition and feeling
+what puts the heart together?"
 
 "Friend Visākha, in-breathing and out-breathing are bodily dhammas, bound up
-with the body. That is why in-breathing and out-breathing are the body
-conditioner.
+with the body. That is why in-breathing and out-breathing are what puts
+the body together.
 
 First a person thinks and ponders, and afterward they break into speech. That
-is why thinking and pondering are the verbal conditioner.
+is why thinking and pondering are what puts speech together.
 
 Recognition and feeling are mental dhammas, bound up with the heart.
-That is why recognition and feeling are the mind conditioner."
+That is why recognition and feeling are what puts the heart together."
 
 ### Attainment of Cessation
 
@@ -256,12 +256,12 @@ Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu entering the attainment of cessation of recognition and
-feeling, which dhammas are quenched first: the body conditioner, the
-verbal conditioner, or the mind conditioner?"
+feeling, which dhammas are quenched first: what puts the body together, what
+puts speech together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of cessation of
-recognition and feeling, the verbal conditioner is quenched first, then
-the body conditioner, then the mind conditioner."
+recognition and feeling, what puts speech together is quenched first, then
+what puts the body together, then what puts the heart together."
 
 "Ayye, how does emergence from the attainment of cessation of recognition and
 feeling come to be?"
@@ -278,12 +278,12 @@ Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
 "Ayye, for a bhikkhu emerging from the attainment of cessation of recognition
-and feeling, which dhammas arise first: the body conditioner, the
-verbal conditioner, or the mind conditioner?"
+and feeling, which dhammas arise first: what puts the body together, what
+puts speech together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
-recognition and feeling, the mind conditioner arises first, then the
-body conditioner, then the verbal conditioner."
+recognition and feeling, what puts the heart together arises first, then what
+puts the body together, then what puts speech together."
 
 "Ayye, how many contacts touch a bhikkhu who has emerged from the attainment
 of cessation of recognition and feeling?"

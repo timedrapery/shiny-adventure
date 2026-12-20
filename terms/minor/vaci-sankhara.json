@@ -3,8 +3,8 @@
   "normalized_term": "vaci-sankhara",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "verbal conditioner",
-  "definition": "The verbal conditioner named in meditative analysis, especially thinking and pondering.",
+  "preferred_translation": "what puts speech together",
+  "definition": "What puts speech together: thinking and pondering, which come before speech, named in meditative analysis.",
   "status": "reviewed",
   "literal_meaning": "verbal formation",
   "tags": [
@@ -12,9 +12,10 @@
     "translation-sensitive"
   ],
   "alternative_translations": [
+    "verbal conditioner",
     "verbal process"
   ],
-  "notes": "Use verbal conditioner for vacīsaṅkhāra so the threefold set stays audible as one family: kāyasaṅkhāra is body conditioner, vacīsaṅkhāra is verbal conditioner, cittasaṅkhāra is mind conditioner. The record previously defaulted to verbal process, which broke that pattern for the middle member alone and made the triad read as two conditioners and one unrelated thing. Verbal process is retained as a controlled alternate for explanatory prose where the conditioning language would be heavier than the point needs. The set is enumerated together in MN 44 and again in MN 43, so it should not be re-solved locally.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): vacīsaṅkhāra is 'what puts speech together', so the triad reads as one family: what puts the body together, what puts speech together, what puts the heart together. The paragraph below records the earlier reasoning. Use verbal conditioner for vacīsaṅkhāra so the threefold set stays audible as one family: kāyasaṅkhāra is body conditioner, vacīsaṅkhāra is verbal conditioner, cittasaṅkhāra is mind conditioner. The record previously defaulted to verbal process, which broke that pattern for the middle member alone and made the triad read as two conditioners and one unrelated thing. Verbal process is retained as a controlled alternate for explanatory prose where the conditioning language would be heavier than the point needs. The set is enumerated together in MN 44 and again in MN 43, so it should not be re-solved locally.",
   "sutta_references": [
     "MN 43",
     "MN 44"

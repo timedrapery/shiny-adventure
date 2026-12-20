@@ -169,7 +169,8 @@ python -m pip install -r requirements-dev.txt
   counted notes files, which the audit no longer scans.
 - The four `upadana` compounds are harmonised on the headword default, and the
   `silabbata` stem renders as `habits and observances` throughout.
-- The threefold `sankhara` triad is harmonised on `conditioner`.
+- The threefold `sankhara` triad reads as what puts the body, speech, and heart
+  together (December 2026 house term decisions).
 - Citation sweep: 470 ok, 0 absent, 0 unfetched, 0 partial.
 - 133 orphan records, 26 of them major, down from 185 and 45. Two rounds of
   the citation-debt pass account for most of that; Iti 44 anchored four more,

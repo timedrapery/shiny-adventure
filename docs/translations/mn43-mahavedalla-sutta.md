@@ -13,15 +13,17 @@
   `feeling`; `saññā` is rendered `recognition`; `cetovimutti` is rendered
   `release of mind`; `paññāvimutti` is rendered `release through discernment`;
   `suññatā` is rendered `emptiness`; `animitta` is rendered `signless`;
-  `nimitta` is rendered `sign`; `jhāna` is rendered `mental theme`; `saṅkhāra`
-  compounds keep the governed `conditioner` family; and the four `nīvaraṇa`
+  `nimitta` is rendered `sign`; `jhāna` is rendered `mental theme`; `kāyasaṅkhāra`,
+  `vacīsaṅkhāra`, and `cittasaṅkhāra` are `what puts the body together`, `what
+  puts speech together`, and `what puts the heart together`; and the four `nīvaraṇa`
   are rendered as the four `hindrance` compounds.
 - This edition treats MN 43 as the control passage for the
   emptiness / signless / wishless interface, for the relation between
   discernment and knowing, and for the four releases of mind that are
   different in letter and one in meaning.
 - MN 43 and [MN 44](mn44-culavedalla-sutta.md) are the paired Vedalla
-  discourses and share the threefold conditioner set and the attainment of
+  discourses and share the threefold set of what puts body, speech, and heart
+  together and the attainment of
   cessation. Wording is held in common between them deliberately.
 - This is the first stable study edition of the repository's MN 43 translation
   surface.
@@ -365,14 +367,14 @@ cast aside like an unfeeling log?"
 "Friend, what is the difference between someone who has died and passed away,
 and a bhikkhu who has entered the cessation of recognition and feeling?"
 
-"Friend, for someone who has died and passed away, the body conditioner has
-ceased and subsided, the verbal conditioner has ceased and subsided, the mind
-conditioner has ceased and subsided, vitality is exhausted, warmth is stilled,
+"Friend, for someone who has died and passed away, what puts the body together has
+ceased and subsided, what puts speech together has ceased and subsided, what puts
+the heart together has ceased and subsided, vitality is exhausted, warmth is stilled,
 and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and feeling, the
-body conditioner has ceased and subsided, the verbal
-conditioner has ceased and subsided, the mind conditioner has ceased and
+For a bhikkhu who has entered the cessation of recognition and feeling, what
+puts the body together has ceased and subsided, what puts
+speech together has ceased and subsided, what puts the heart together has ceased and
 subsided, but vitality is not exhausted, warmth is not stilled, and the
 faculties are bright.
 

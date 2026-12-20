@@ -18,7 +18,7 @@
       "revised_on": "2026-12-20"
     },
     "mn10": {
-      "body_sha256": "5fe21ce595fed4f88a6db3a7c8f3e64686782c0f50a3ad571b6d9aa2d766cb39",
+      "body_sha256": "ea34b5e1f4a8898708aab76995ac54df129ef6dae4675bc401722879dccbd3e1",
       "revised_on": "2026-12-20"
     },
     "mn11": {
@@ -62,11 +62,11 @@
       "revised_on": "2026-12-20"
     },
     "mn43": {
-      "body_sha256": "d07fdcd9a42248579b77529a0b0c3146a79f45a365706404421e463f5f1d73a4",
+      "body_sha256": "facf28b3afef5e34f448c55e35e8a4f7ffe5675bb4386f752af62bd2c77db68c",
       "revised_on": "2026-12-20"
     },
     "mn44": {
-      "body_sha256": "84822384c852b0c46ab51bdf60323c9a139bba38ea6f799a41bd3de81fda4935",
+      "body_sha256": "df3dbf931e262d6cfb4ff981552583c404f8533d2577f4a8a6a1c960c267d524",
       "revised_on": "2026-12-20"
     },
     "mn61": {
@@ -74,7 +74,7 @@
       "revised_on": "2026-11-09"
     },
     "mn62": {
-      "body_sha256": "6e5b627404c6d32feee4dfb347f9ad20475a2e39ac7fdf6c8b0256025c0f2506",
+      "body_sha256": "bdf4eadf0eeed0e422101d352a2fa011e470e8f523e43ac8ea15de1fb05ddc6e",
       "revised_on": "2026-12-20"
     },
     "mn63": {
@@ -102,11 +102,11 @@
       "revised_on": "2026-12-20"
     },
     "mn118": {
-      "body_sha256": "ee9fdaac838b449a7961085de6bdb1e09776a39c4dc855805cdd09ee9d613bf4",
+      "body_sha256": "f2be49cc9a84845d8916a0c9dea873fa0b7b6116794421ace2062e99ef4ad125",
       "revised_on": "2026-12-20"
     },
     "mn119": {
-      "body_sha256": "ee7b227eca3977ab431abd2c4bac5552abea24337f6eb68901682e7a6950bce0",
+      "body_sha256": "b6b7612f8aae7825980585adbc29f60452acec09bd1179d4d0f8d027c4e130af",
       "revised_on": "2026-12-20"
     },
     "mn121": {
@@ -166,7 +166,7 @@
       "revised_on": "2026-12-20"
     },
     "sn51_13": {
-      "body_sha256": "79e7a72a0addf1a8d57c5389c423509bc7204b95542cdf37cd1f041e7b02043c",
+      "body_sha256": "5f36ce52bac9612fd38af089bd417891e7ee1e8527d332a1d7793d4b677d2741",
       "revised_on": "2026-12-20"
     },
     "sn1_1": {
@@ -338,7 +338,7 @@
       "revised_on": "2026-12-20"
     },
     "dn16": {
-      "body_sha256": "280b87ccff07ebb2bcb6fc02b0426c6dd9d98f97ab40271118aff9edea8d870f",
+      "body_sha256": "4cf1ee20e648603fd0ba68279265b1893ea6c9e96db5361dedbefb190d78aa48",
       "revised_on": "2026-12-20"
     },
     "dn21": {

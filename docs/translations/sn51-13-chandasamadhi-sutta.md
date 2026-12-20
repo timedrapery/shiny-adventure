@@ -13,7 +13,7 @@
   `investigation`; `vīriya` is rendered `energy`; `citta` is rendered `heart`;
   `samādhi` is rendered `collectedness`; `ekaggatā` is rendered
   `directness`; `padhāna` is rendered `exertion`, so `padhānasaṅkhārā` are
-  `exertion conditioners`; and `kusala` and `akusala` are rendered
+  `exertions that put it together`; and `kusala` and `akusala` are rendered
   `wholesome` and `unwholesome`.
 - This edition treats SN 51.13 as the control passage for the four bases of
   power, and for `chanda` in a wholesome role rather than beside the
@@ -48,13 +48,13 @@ abundance, development, and fulfilment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
-These are called the exertion conditioners.
+These are called the exertions that put it together.
 
-So there is this desire, and this collectedness through desire, and these exertion
-conditioners.
+So there is this desire, and this collectedness through desire, and these exertions
+that put it together.
 
 Bhikkhus, this is called the basis of power that has collectedness through desire
-together with the exertion conditioners.
+along with the exertions that put it together.
 
 ### Collectedness Through Energy
 
@@ -66,13 +66,13 @@ for the continuation, non-confusion, increase, abundance, development, and
 fulfilment of arisen wholesome qualities; they make an effort, arouse energy,
 take hold of the heart, and exert themselves.
 
-These are called the exertion conditioners.
+These are called the exertions that put it together.
 
-So there is this energy, and this collectedness through energy, and these exertion
-conditioners.
+So there is this energy, and this collectedness through energy, and these exertions
+that put it together.
 
 Bhikkhus, this is called the basis of power that has collectedness through energy
-together with the exertion conditioners.
+along with the exertions that put it together.
 
 ### Collectedness Through the Heart
 
@@ -85,13 +85,13 @@ desire for the continuation, non-confusion, increase, abundance, development,
 and fulfilment of arisen wholesome qualities; they make an effort, arouse
 energy, take hold of the heart, and exert themselves.
 
-These are called the exertion conditioners.
+These are called the exertions that put it together.
 
 So there is this heart, and this collectedness through the heart,
-and these exertion conditioners.
+and these exertions that put it together.
 
 Bhikkhus, this is called the basis of power that has collectedness through the
-heart together with the exertion conditioners.
+heart along with the exertions that put it together.
 
 ### Collectedness Through Investigation
 
@@ -106,10 +106,10 @@ non-confusion, increase, abundance, development, and fulfilment of arisen
 wholesome qualities; they make an effort, arouse energy, take hold of the
 heart, and exert themselves.
 
-These are called the exertion conditioners.
+These are called the exertions that put it together.
 
 So there is this investigation, and this collectedness through investigation, and
-these exertion conditioners.
+these exertions that put it together.
 
 Bhikkhus, this is called the basis of power that has collectedness through
-investigation together with the exertion conditioners."
+investigation along with the exertions that put it together."

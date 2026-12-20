@@ -243,7 +243,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [citta-muduta](../../terms/minor/citta-muduta.json) | citta-muduta | pliancy of mind | reviewed | mental-qualities |
 | [citta-pagunnata](../../terms/minor/citta-pagunnata.json) | citta-pagunnata | proficiency of mind | reviewed | mental-qualities |
 | [citta-passaddhi](../../terms/minor/citta-passaddhi.json) | citta-passaddhi | tranquility of mind | reviewed | mental-qualities |
-| [citta-sankhara](../../terms/minor/citta-sankhara.json) | cittasaṅkhāra | mind conditioner | reviewed | mental-qualities, translation-sensitive |
+| [citta-sankhara](../../terms/minor/citta-sankhara.json) | cittasaṅkhāra | what puts the heart together | reviewed | mental-qualities, translation-sensitive |
 | [citta-ujjukata](../../terms/minor/citta-ujjukata.json) | citta-ujjukata | uprightness of mind | reviewed | mental-qualities |
 | [cittabhavana](../../terms/minor/cittabhavana.json) | cittabhāvanā | development of mind | reviewed | core-practice, meditative-development |
 | [cittanupassana](../../terms/minor/cittanupassana.json) | cittānupassanā | contemplation of the heart | reviewed | core-practice |
@@ -421,7 +421,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [kaya-pagunnata](../../terms/minor/kaya-pagunnata.json) | kaya-pagunnata | proficiency of the mental body | reviewed | mental-qualities |
 | [kaya-passaddhi](../../terms/minor/kaya-passaddhi.json) | kaya-passaddhi | tranquility of the mental body | reviewed | mental-qualities |
 | [kaya-samphassa](../../terms/minor/kaya-samphassa.json) | kāyasamphassa | body-contact | reviewed | sense-fields |
-| [kaya-sankhara](../../terms/minor/kaya-sankhara.json) | kāyasaṅkhāra | body conditioner | reviewed | embodiment, meditative-development, translation-sensitive |
+| [kaya-sankhara](../../terms/minor/kaya-sankhara.json) | kāyasaṅkhāra | what puts the body together | reviewed | embodiment, meditative-development, translation-sensitive |
 | [kaya-ujjukata](../../terms/minor/kaya-ujjukata.json) | kaya-ujjukata | uprightness of the mental body | reviewed | mental-qualities |
 | [kaya-viveka](../../terms/minor/kaya-viveka.json) | kaya-viveka | bodily seclusion | reviewed | meditative-development |
 | [kayaduccarita](../../terms/minor/kayaduccarita.json) | kāyaduccarita | bad bodily conduct | reviewed | ethics |
@@ -522,7 +522,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [mn10-kayanupassi-internal-external](../../terms/minor/mn10-kayanupassi-internal-external.json) | ajjhattaṁ vā kāye kāyānupassī viharati, bahiddhā vā kāye kāyānupassī viharati, ajjhattabahiddhā vā kāye kāyānupassī viharati | they remain observing the body as internal, observing the body as external, and observing the body as both internal and external | reviewed | core-practice, translation-sensitive, satipatthana |
 | [mn10-kayo-anchor-nonappropriation](../../terms/minor/mn10-kayo-anchor-nonappropriation.json) | 'atthi kāyo'ti vā panassa sati paccupaṭṭhitā hoti ... anissito ca viharati, na ca kiñci loke upādiyati | or remembering is simply present: 'There is body,' just enough for knowing and for remembering. They stay without depending on anything and do not grasp at anything in the world | reviewed | core-practice, translation-sensitive, satipatthana |
 | [mn10-satipatthana-qualifier](../../terms/minor/mn10-satipatthana-qualifier.json) | ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ | ardent, with clear knowing, with remembering, and with coveting and distress about the world put aside | reviewed | core-practice, translation-sensitive, satipatthana |
-| [mn118-body-conditioner-training](../../terms/minor/mn118-body-conditioner-training.json) | passambhayaṁ kāyasaṅkhāraṁ assasissāmīti sikkhati, passambhayaṁ kāyasaṅkhāraṁ passasissāmīti sikkhati | they train: 'Breathing in, I will calm the body conditioner.' They train: 'Breathing out, I will calm the body conditioner.' | reviewed | core-practice, embodiment, meditative-development, translation-sensitive |
+| [mn118-body-conditioner-training](../../terms/minor/mn118-body-conditioner-training.json) | passambhayaṁ kāyasaṅkhāraṁ assasissāmīti sikkhati, passambhayaṁ kāyasaṅkhāraṁ passasissāmīti sikkhati | they train: 'Breathing in, I will calm what puts the body together.' They train: 'Breathing out, I will calm what puts the body together.' | reviewed | core-practice, embodiment, meditative-development, translation-sensitive |
 | [mn118-breathing-remembrance-line](../../terms/minor/mn118-breathing-remembrance-line.json) | so satova assasati satova passasati | they breathe in remembering the Dhamma; they breathe out remembering the Dhamma | reviewed | core-practice, meditative-development, translation-sensitive |
 | [mn118-whole-body-training](../../terms/minor/mn118-whole-body-training.json) | sabbakāyapaṭisaṁvedī assasissāmīti sikkhati, sabbakāyapaṭisaṁvedī passasissāmīti sikkhati | they train: 'Breathing in, I will experience the whole body.' They train: 'Breathing out, I will experience the whole body.' | reviewed | core-practice, embodiment, meditative-development |
 | [mn137-supported-by-this-give-up-that](../../terms/minor/mn137-supported-by-this-give-up-that.json) | tatra idaṁ nissāya idaṁ pajahatha | here, supported by this, give up that | reviewed | core-practice, formula, translation-sensitive |
@@ -619,7 +619,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pacchajata-paccaya](../../terms/minor/pacchajata-paccaya.json) | pacchajata-paccaya | post-arising condition | reviewed | causality |
 | [pacchajata](../../terms/minor/pacchajata.json) | pacchajata | post-arising | reviewed | causality |
 | [padaparama](../../terms/minor/padaparama.json) | padaparama | word-bound person | reviewed | persons |
-| [padhana-sankhara](../../terms/minor/padhana-sankhara.json) | padhānasaṅkhāra | exertion conditioner | reviewed | core-practice, meditative-development, translation-sensitive |
+| [padhana-sankhara](../../terms/minor/padhana-sankhara.json) | padhānasaṅkhāra | exertion that puts it together | reviewed | core-practice, meditative-development, translation-sensitive |
 | [padhana](../../terms/minor/padhana.json) | padhāna | exertion | reviewed | core-practice, meditative-development |
 | [pahana-sanna](../../terms/minor/pahana-sanna.json) | pahāna-saññā | recognition through abandoning | stable | meditative-development, liberation, translation-sensitive |
 | [pamada](../../terms/minor/pamada.json) | pamāda | heedlessness | reviewed | mental-qualities |
@@ -938,7 +938,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vaca](../../terms/minor/vaca.json) | vaca | speech | reviewed | ethics, core-practice |
 | [vacchagotta](../../terms/minor/vacchagotta.json) | Vacchagotta | Vacchagotta | reviewed | persons |
 | [vaci-kamma](../../terms/minor/vaci-kamma.json) | vaci-kamma | verbal action | reviewed | ethics |
-| [vaci-sankhara](../../terms/minor/vaci-sankhara.json) | vacīsaṅkhāra | verbal conditioner | reviewed | core-doctrine, translation-sensitive |
+| [vaci-sankhara](../../terms/minor/vaci-sankhara.json) | vacīsaṅkhāra | what puts speech together | reviewed | core-doctrine, translation-sensitive |
 | [vaciduccarita](../../terms/minor/vaciduccarita.json) | vacīduccarita | bad verbal conduct | reviewed | ethics |
 | [vacisucarita](../../terms/minor/vacisucarita.json) | vacīsucarita | good verbal conduct | reviewed | ethics |
 | [vajrayana](../../terms/minor/vajrayana.json) | vajrayāna | vajrayāna | reviewed | translation-sensitive |

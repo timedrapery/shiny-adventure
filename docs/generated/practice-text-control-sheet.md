@@ -14,7 +14,7 @@ This sheet summarizes the current governed control lines for the shared MN 10 / 
 | `mn10-kayo-anchor-nonappropriation` | or remembering is simply present: 'There is body,' just enough for knowing and for remembering. They stay without depending on anything and do not grasp at anything in the world | MN 10 |
 | `mn118-breathing-remembrance-line` | they breathe in remembering the Dhamma; they breathe out remembering the Dhamma | MN 10, MN 118 |
 | `mn118-whole-body-training` | they train: 'Breathing in, I will experience the whole body.' They train: 'Breathing out, I will experience the whole body.' | MN 10, MN 118 |
-| `mn118-body-conditioner-training` | they train: 'Breathing in, I will calm the body conditioner.' They train: 'Breathing out, I will calm the body conditioner.' | MN 10, MN 118 |
+| `mn118-body-conditioner-training` | they train: 'Breathing in, I will calm what puts the body together.' They train: 'Breathing out, I will calm what puts the body together.' | MN 10, MN 118 |
 
 ## Supporting Terms
 
@@ -22,7 +22,7 @@ This sheet summarizes the current governed control lines for the shared MN 10 / 
 - `anapanasati`: `ānāpānasati`
 - `sati`: `remembering`
 - `sampajanna`: `clear knowing`
-- `kaya-sankhara`: `body conditioner`
+- `kaya-sankhara`: `what puts the body together`
 - `vedananupassana`: `contemplation of feeling`
 
 ## Operating Rule

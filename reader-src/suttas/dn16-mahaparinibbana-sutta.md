@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,193 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,194 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -1456,7 +1456,7 @@ When he had said this, the Buddha said to Māra the Wicked One:
 "Relax, Wicked One. The Tathāgata's final nibbāna will not be long. Three
 months from now, the Tathāgata will reach final nibbāna."
 
-### The Buddha Lets Go of the Vitality Conditioner
+### The Buddha Lets Go of the Force of Vitality
 
 Then at the Cāpāla shrine the Buddha, with remembering and clear knowing, let
 go of the force of vitality. When he had let it go, there was a great
@@ -4010,7 +4010,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `280b87cc`
+- **Text last revised:** 2026-12-20 · body version `4cf1ee20`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

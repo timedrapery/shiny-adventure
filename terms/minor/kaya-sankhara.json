@@ -3,11 +3,11 @@
   "normalized_term": "kaya-sankhara",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "body conditioner",
-  "definition": "The bodily conditioner named in meditative analysis, especially breathing.",
+  "preferred_translation": "what puts the body together",
+  "definition": "What puts the body together: the in-breathing and out-breathing that hold the body's activity together, named in meditative analysis.",
   "status": "reviewed",
   "literal_meaning": "body formation",
-  "notes": "Use body conditioner for kāyasaṅkhāra in the breathing tetrad and related practice explanation. The repository treats the term here as the bodily conditioning worked on through breathing, not as a vague body formation label. When the MN 10 / MN 118 practice-text surface is in view, keep this aligned with the governed body-conditioner training line rather than paraphrasing it into breath process or generic bodily activity.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): kāyasaṅkhāra is 'what puts the body together', matching saṅkhāra as putting things together; in the breathing training the line reads 'I will calm what puts the body together.' The paragraph below records the earlier reasoning. Use body conditioner for kāyasaṅkhāra in the breathing tetrad and related practice explanation. The repository treats the term here as the bodily conditioning worked on through breathing, not as a vague body formation label. When the MN 10 / MN 118 practice-text surface is in view, keep this aligned with the governed body-conditioner training line rather than paraphrasing it into breath process or generic bodily activity.",
   "related_terms": [
     "anapanasati",
     "ayu-sankhara",
@@ -18,7 +18,7 @@
   "example_phrases": [
     {
       "pali": "passambhayaṁ kāyasaṅkhāraṁ assasissāmīti sikkhati",
-      "translation": "one trains: 'Breathing in, I will calm the body conditioner.'",
+      "translation": "one trains: 'Breathing in, I will calm what puts the body together.'",
       "notes": "Body-tetrad calming line in ānāpānasati and the aligned MN 10 breathing section.",
       "source": "MN 118"
     }
@@ -28,7 +28,7 @@
     "MN 118"
   ],
   "translation_policy": {
-    "default_scope": "Use 'body conditioner' in the governed MN 10 / MN 118 breathing family unless a recorded local reason requires fuller explanation.",
+    "default_scope": "Use 'what puts the body together' in the governed MN 10 / MN 118 breathing family unless a recorded local reason requires fuller explanation.",
     "when_not_to_apply": "Do not slide back to 'body formation' or loosen the line into generic breath-process language when the practice-text control phrase is in view.",
     "compound_inheritance": "blocked",
     "drift_risk": "Prevents the breathing-family line from drifting into vague bodily-activity or body-formation language."
@@ -37,5 +37,8 @@
     "embodiment",
     "meditative-development",
     "translation-sensitive"
+  ],
+  "alternative_translations": [
+    "body conditioner"
   ]
 }
