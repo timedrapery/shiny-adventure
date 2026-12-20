@@ -218,8 +218,9 @@ Wave 16 is complete: all eight of its texts are published (see the
 [Wave 16 execution plan](docs/archive/wave-16-execution-plan.md), approved on
 2026-12-18). The owner approved the
 [Wave 17 execution plan](docs/archive/wave-17-execution-plan.md) on
-2026-12-20. All eight of its texts are published. Wave 17 is complete, and a
-fresh audit is next.
+2026-12-20. All eight of its texts are published. The
+[Wave 18 execution plan](docs/archive/wave-18-execution-plan.md) is proposed
+and waits for the owner's approval.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

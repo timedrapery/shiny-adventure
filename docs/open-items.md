@@ -97,8 +97,9 @@ checks establish structure and consistency, not accuracy or comprehension.
    [Wave 16 execution plan](archive/wave-16-execution-plan.md) is approved
    (2026-12-18). All eight of its texts are published. The fresh audit is
    done, and the [Wave 17 execution plan](archive/wave-17-execution-plan.md)
-   is approved (2026-12-20). All eight of its texts are published; Wave 17 is
-   complete, and a fresh audit is next.
+   is approved (2026-12-20). All eight of its texts are published. The fresh audit
+   is done, and the [Wave 18 execution plan](archive/wave-18-execution-plan.md)
+   waits for the owner's approval.
 
 ### Tooling
 
