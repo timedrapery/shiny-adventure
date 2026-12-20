@@ -112,6 +112,11 @@ Current MN 36 surfaces:
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
 - [mn36-mahasaccaka-sutta-notes.md](mn36-mahasaccaka-sutta-notes.md): companion translator notes and rationale
 
+Current MN 77 surfaces:
+
+- [mn77-mahasakuludayi-sutta.md](mn77-mahasakuludayi-sutta.md): main shareable translation text
+- [mn77-mahasakuludayi-sutta-notes.md](mn77-mahasakuludayi-sutta-notes.md): companion translator notes and rationale
+
 Current MN 38 surfaces:
 
 - [mn38-mahatanhasankhaya-sutta.md](mn38-mahatanhasankhaya-sutta.md): main shareable translation text

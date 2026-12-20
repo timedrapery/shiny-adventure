@@ -303,7 +303,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Could This Be the Path to Awakening?](mn36-mahasaccaka-sutta.md)
+- [← Why His Disciples Honor Him](mn77-mahasakuludayi-sutta.md)
 - [All suttas](index.md)
 - [A Mind Like the Earth →](mn62-maharahulovada-sutta.md)
 

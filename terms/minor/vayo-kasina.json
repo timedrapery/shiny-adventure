@@ -19,5 +19,13 @@
   "tags": [
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "vāyokasiṇameko sañjānāti",
+      "translation": "Someone recognizes the air kasina",
+      "notes": "One of the ten kasinas the Buddha's disciples develop in MN 77. Cited when MN 77 was published in Wave 20.",
+      "source": "MN 77"
+    }
+  ]
 }

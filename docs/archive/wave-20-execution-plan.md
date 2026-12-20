@@ -8,7 +8,8 @@ It follows the [Wave 19 execution plan](wave-19-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 19's ranking.
 
-Status: approved by the owner on 2026-12-20. The queue is under way.
+Status: complete. The owner approved it on 2026-12-20, and all eight texts
+are published.
 
 ## Baseline
 
@@ -133,6 +134,7 @@ longer Majjhima texts.
    `vimokkh-` nine). It anchors nine orphans and pairs with MN 26 and MN 36.
    If the owner prefers a shorter wave, it can be held, and the wave ends
    at 42.
+   **Published 2026-12-20** as "Why His Disciples Honor Him".
 
 ## Off The Queue, And Why
 
