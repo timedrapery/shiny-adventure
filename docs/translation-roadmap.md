@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 21 is under way.** The owner approved the
 [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-Four of its eight texts are published, and SN 3.4 is next.
+Five of its eight texts are published, and AN 5.200 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (142 texts)
+## Done so far (143 texts)
 
 ### Before the roadmap
 
@@ -239,6 +239,7 @@ Then apply these lessons from earlier waves:
 - `SN 3.17` Appamāda Sutta (The One Quality That Holds the Rest)
 - `AN 10.2` Cetanākaraṇīya Sutta (No Need to Wish)
 - `AN 4.62` Ānaṇya Sutta (Four Kinds of Happiness)
+- `SN 3.4` Piya Sutta (Who Holds Themselves Dear)
 
 ### Requested directly
 

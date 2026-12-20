@@ -62,14 +62,14 @@ enjoys sensual pleasures can attain, from time to time and on occasion."
 
 ### Verses
 
-"Knowing the happiness of being free of debt,
-and then the happiness of owning,
-a mortal who enjoys the happiness of using wealth
-then sees clearly with discernment.
-
-Seeing clearly, the wise one knows
-both kinds of happiness.
-They are not worth a sixteenth part
-of the happiness of blamelessness."
+> "Knowing the happiness of being free of debt,
+> and then the happiness of owning,
+> a mortal who enjoys the happiness of using wealth
+> then sees clearly with discernment.
+>
+> Seeing clearly, the wise one knows
+> both kinds of happiness.
+> They are not worth a sixteenth part
+> of the happiness of blamelessness."
 
 The second discourse is finished.

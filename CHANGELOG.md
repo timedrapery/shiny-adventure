@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 3.4, the Piya Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Who Holds Themselves Dear", with an
+  introduction, in set 1 after AN 4.62. The corpus is now 143 texts. Wave 21
+  item 5 is complete.
 - AN 4.62, the Ānaṇya Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Four Kinds of Happiness", with an introduction,
   in set 1 after AN 10.2. The corpus is now 142 texts. Wave 21 item 4 is
@@ -925,7 +929,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 142 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 143 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

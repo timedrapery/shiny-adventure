@@ -127,6 +127,11 @@ Current AN 4.62 surfaces:
 - [an4-62-ananya-sutta.md](an4-62-ananya-sutta.md): main shareable translation text
 - [an4-62-ananya-sutta-notes.md](an4-62-ananya-sutta-notes.md): companion translator notes and rationale
 
+Current SN 3.4 surfaces:
+
+- [sn3-4-piya-sutta.md](sn3-4-piya-sutta.md): main shareable translation text
+- [sn3-4-piya-sutta-notes.md](sn3-4-piya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
