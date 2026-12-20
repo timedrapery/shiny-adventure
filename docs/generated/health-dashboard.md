@@ -20,10 +20,10 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4404 |
+| Distinct surfaces | 4411 |
 | Governed surfaces | 1148 |
-| Ungoverned surfaces | 3256 |
-| Coverage by surface | 26.1% |
+| Ungoverned surfaces | 3263 |
+| Coverage by surface | 26.0% |
 | Coverage by occurrence | 50.9% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
@@ -37,13 +37,13 @@ single row as a lead rather than a fact.
 | `compound` | 127 |
 | `exact` | 472 |
 | `inflected` | 549 |
-| `none` | 3256 |
+| `none` | 3263 |
 
-### Ungoverned surfaces by frequency (3256 total)
+### Ungoverned surfaces by frequency (3263 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
-| `cetaso` | 47 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
+| `cetaso` | 48 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
 | `samma` | 41 | an3-100-lonakapalla-sutta-notes.md, an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md |
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
 | `pathamam` | 23 | an1-49-52-pabhassara-suttas-notes.md, an4-111-kesi-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-161-aghatapativinaya-sutta-notes.md, an6-55-sona-sutta-notes.md |

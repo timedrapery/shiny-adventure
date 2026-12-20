@@ -68,17 +68,15 @@ enjoys sensual pleasures can attain, from time to time and on occasion."
 
 ### Verses
 
-<span class="verse-line">"Knowing the happiness of being free of debt,</span>
-<span class="verse-line">and then the happiness of owning,</span>
-<span class="verse-line">a mortal who enjoys the happiness of using wealth</span>
-<span class="verse-line verse-line--last">then sees clearly with discernment.</span>
-{: .verse }
-
-<span class="verse-line">Seeing clearly, the wise one knows</span>
-<span class="verse-line">both kinds of happiness.</span>
-<span class="verse-line">They are not worth a sixteenth part</span>
-<span class="verse-line verse-line--last">of the happiness of blamelessness."</span>
-{: .verse }
+> "Knowing the happiness of being free of debt,
+> and then the happiness of owning,
+> a mortal who enjoys the happiness of using wealth
+> then sees clearly with discernment.
+>
+> Seeing clearly, the wise one knows
+> both kinds of happiness.
+> They are not worth a sixteenth part
+> of the happiness of blamelessness."
 
 The second discourse is finished.
 
@@ -105,7 +103,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-62-ananya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `20736d26`
+- **Text last revised:** 2026-12-20 · body version `cf6ffabd`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.62) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -116,7 +114,7 @@ The second discourse is finished.
 
 - [← No Need to Wish](an10-2-cetanakaraniya-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Who Holds Themselves Dear →](sn3-4-piya-sutta.md)
 
 </nav>
 

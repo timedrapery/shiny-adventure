@@ -131,6 +131,7 @@ longer than 519 Pali words.
    themselves dear. Those who do wrong are their own enemies, whatever they
    say; those who do good hold themselves dear (`piyo` verified 22 times,
    `appiyo` 11). It pairs with Ud 5.1 and joins reading set 1.
+   **Published 2026-12-20** as "Who Holds Themselves Dear".
 7. **AN 5.200, Nissāraṇīya Sutta.** 317 Pali words. Five elements of
    escape: from sensuality by renunciation, from ill will by good will, from
    harming by compassion, from form by the formless, and from identity by
