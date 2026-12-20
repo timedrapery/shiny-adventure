@@ -7,7 +7,7 @@
 
 *MN 141, the Saccavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,487 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,490 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -182,9 +182,9 @@ And what is the noble truth of the origin of dissatisfaction, friends?
 It is that ignorant wanting that leads to renewed becoming, accompanied by
 relishing and passion, delighting here and there. That is:
 
-- wanting for sensuality
-- wanting for becoming
-- wanting for unbecoming
+- ignorant wanting for sensuality
+- ignorant wanting for becoming
+- ignorant wanting for unbecoming
 
 This is called the noble truth of the origin of dissatisfaction.
 
@@ -426,7 +426,7 @@ what Venerable Sāriputta had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn141-saccavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c5f91a9e`
+- **Text last revised:** 2026-12-20 · body version `212f901c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20141) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

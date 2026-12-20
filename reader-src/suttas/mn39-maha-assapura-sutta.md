@@ -220,7 +220,7 @@ thinking, full of care for all living beings, and purify the heart
 of angry thinking.
 
 Giving up depressive thinking, they remain with the heart free of depressive
-thinking, with awareness of light, with remembering and clear knowing, and
+thinking, with recognition of light, with remembering and clear knowing, and
 purify the heart of depressive thinking.
 
 Giving up anxious thinking, they remain without agitation, the heart
@@ -574,7 +574,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b63966ff`
+- **Text last revised:** 2026-12-20 · body version `8080c12e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

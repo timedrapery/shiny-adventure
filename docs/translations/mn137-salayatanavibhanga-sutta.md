@@ -364,8 +364,8 @@ west, north, or south.
 But when a person is trained by the Tathāgata, the arahant, the fully awakened
 Buddha, that person runs in eight directions:
 
-- perceiving form internally, they see external forms
-- not perceiving form internally, they see external forms
+- recognizing form internally, they see external forms
+- not recognizing form internally, they see external forms
 - they are intent only on the beautiful
 - going beyond all form-recognition, with the ending of resistance-recognition
   and without attending to diversity-recognition, they enter and remain in the

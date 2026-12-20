@@ -6,7 +6,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 
 - [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,946 words · Set 3. A king asks what a renunciant actually gets out of the life.
 - [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,384 words · Set 4. The deepest and longest exposition of dependent arising in the set.
-- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,211 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
+- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,225 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,021 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
@@ -42,7 +42,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,241 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
 - [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,425 words · Set 5. A technical analysis of the six sense gates.
-- [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,487 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
+- [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,490 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
 - [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,063 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
@@ -108,7 +108,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 
 - [**Brighter Than All the Stars**](iti27-mettabhavana-sutta.md) — Iti 27 · Mettābhāvanā Sutta · about 3 min · 456 words · Set 2. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
 - [**The Two Nibbāna Elements**](iti44-nibbanadhatu-sutta.md) — Iti 44 · Nibbānadhātu Sutta · about 2 min · 345 words · Set 5. A short reference text defining the two nibbāna elements.
-- [**Taken Over by Views**](iti49-ditthigata-sutta.md) — Iti 49 · Diṭṭhigata Sutta · about 2 min · 309 words · Set 4. Two views can take over: clinging to continued becoming, or treating annihilation as peace.
+- [**Taken Over by Views**](iti49-ditthigata-sutta.md) — Iti 49 · Diṭṭhigata Sutta · about 2 min · 310 words · Set 4. Two views can take over: clinging to continued becoming, or treating annihilation as peace.
 
 ## Udāna (Ud) — the inspired sayings, in the Khuddaka Nikāya
 

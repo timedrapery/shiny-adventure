@@ -220,8 +220,8 @@ and benefit."
 
 "Friend, how many kinds of becoming are there?"
 
-"Friend, there are these three kinds of becoming: sensual existence, form
-existence, and formless existence."
+"Friend, there are these three kinds of becoming: sensual becoming, form
+becoming, and formless becoming."
 
 "Friend, how does renewed becoming arise in the future?"
 

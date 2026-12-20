@@ -218,8 +218,8 @@ and benefit."
 
 "Friend, how many kinds of becoming are there?"
 
-"Friend, there are these three kinds of becoming: sensual existence, form
-existence, and formless existence."
+"Friend, there are these three kinds of becoming: sensual becoming, form
+becoming, and formless becoming."
 
 "Friend, how does renewed becoming arise in the future?"
 
@@ -643,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `ccceaeae`
+- **Text last revised:** 2026-12-20 · body version `8fabd23f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

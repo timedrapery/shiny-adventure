@@ -598,7 +598,7 @@ thinking, full of care for all living beings, cleansing the heart of angry
 thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,
-perceiving light, remembering and clearly knowing, cleansing the heart of
+recognizing light, remembering and clearly knowing, cleansing the heart of
 depressive thinking.
 
 Giving up anxious thinking, they stay unagitated, inwardly at peace,
