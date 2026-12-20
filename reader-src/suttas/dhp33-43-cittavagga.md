@@ -142,7 +142,7 @@ The third chapter, on the heart, is finished.
 
 - [← Heedfulness Is the Path to the Deathless](dhp21-32-appamadavagga.md)
 - [All suttas](index.md)
-- [The Path →](dhp273-289-maggavagga.md)
+- [The Scent That Goes Against the Wind →](dhp44-59-pupphavagga.md)
 
 </nav>
 
