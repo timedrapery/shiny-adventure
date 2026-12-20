@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4389 |
-| Governed surfaces | 1147 |
-| Ungoverned surfaces | 3242 |
+| Distinct surfaces | 4398 |
+| Governed surfaces | 1148 |
+| Ungoverned surfaces | 3250 |
 | Coverage by surface | 26.1% |
 | Coverage by occurrence | 51.0% |
 
@@ -36,10 +36,10 @@ single row as a lead rather than a fact.
 | --- | --- |
 | `compound` | 127 |
 | `exact` | 472 |
-| `inflected` | 548 |
-| `none` | 3242 |
+| `inflected` | 549 |
+| `none` | 3250 |
 
-### Ungoverned surfaces by frequency (3242 total)
+### Ungoverned surfaces by frequency (3250 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ single row as a lead rather than a fact.
 | `sabbe` | 17 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, sn3-25-pabbatupama-sutta-notes.md |
 | `final` | 16 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
 | `mama` | 16 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, mn8-sallekha-sutta-notes.md, sn12-61-assutava-sutta-notes.md |
-| `yathabhutam` | 15 | an1-49-52-pabhassara-suttas-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md |
+| `yathabhutam` | 16 | an1-49-52-pabhassara-suttas-notes.md, an10-2-cetanakaraniya-sutta-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md |
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |

@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 10.2, the Cetanākaraṇīya Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "No Need to Wish", with an introduction,
+  in set 1 after SN 3.17. The corpus is now 141 texts. Wave 21 item 3 is
+  complete.
 - SN 3.17, the Appamāda Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "The One Quality That Holds the Rest", with an
   introduction, in set 1 after AN 3.39. The corpus is now 140 texts. Wave 21
@@ -917,7 +921,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 140 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 141 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

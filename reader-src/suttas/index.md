@@ -1,6 +1,6 @@
 # All Suttas
 
-All 140 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 141 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -130,6 +130,7 @@ All 140 translations, grouped by collection. If you would rather be guided, use 
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,071 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**Where Does It Lead?**](an8-53-sankhitta-sutta.md) — AN 8.53 · Saṅkhitta Sutta · about 2 min · 284 words · Set 1. Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.
 - [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,155 words · Set 2. A householder asks how to live well now and later.
+- [**No Need to Wish**](an10-2-cetanakaraniya-sutta.md) — AN 10.2 · Cetanākaraṇīya Sutta · about 3 min · 515 words · Set 1. Good habits need no wishing to bring a clear conscience.
 - [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,458 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 8 min · 1,262 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
 - [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 552 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.

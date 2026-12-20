@@ -38,10 +38,17 @@
       "translation": "this is the lawfulness here",
       "notes": "Base support-layer rendering. Citation repaired 2026-08-27: the record previously cited SN 12.20, which contains dhammaṭṭhitatā and dhammaniyāmatā but never dhammatā itself. The strict verifier scored the old citation inflected rather than absent because the stem occurs inside those longer words.",
       "source": "DN 14"
+    },
+    {
+      "pali": "Dhammatā esā",
+      "translation": "It is the nature of things",
+      "notes": "Practical context rule: AN 10.2 says each good quality arises without being wished for.",
+      "source": "AN 10.2"
     }
   ],
   "sutta_references": [
-    "DN 14"
+    "DN 14",
+    "AN 10.2"
   ],
   "tags": [
     "core-doctrine"
