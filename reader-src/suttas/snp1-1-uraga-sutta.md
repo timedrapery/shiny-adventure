@@ -186,7 +186,7 @@ The first discourse, on the snake, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Brighter Than All the Stars](iti27-mettabhavana-sutta.md)
+- [← Friendliness for the Snakes](an4-67-ahiraja-sutta.md)
 - [All suttas](index.md)
 - [The Highest Blessings →](snp2-4-mangala-sutta.md)
 
