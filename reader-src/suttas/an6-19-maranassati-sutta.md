@@ -7,7 +7,7 @@
 
 *AN 6.19, the Maraṇassati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 773 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 750 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -38,104 +38,99 @@ Buddha addressed the bhikkhus: "Bhikkhus."
 
 "Bhadante," the bhikkhus replied. The Buddha said this:
 
-"Bhikkhus, when recollection of death is developed and cultivated, it bears
+"Bhikkhus, when remembering death is developed and cultivated, it bears
 great fruit and great benefit. It plunges into the deathless and ends in the
-deathless. Do you develop recollection of death?"
+deathless. Do you develop remembering death?"
 
 ### Six Bhikkhus Answer
 
 When this was said, one bhikkhu said to the Buddha: "Bhante, I develop
-recollection of death."
+remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for a night and a day, I would attend
 to the Buddha's instruction. I would have done a great deal.' That is how I
-develop recollection of death."
+develop remembering death."
 
-Another bhikkhu said to the Buddha: "Bhante, I too develop recollection of
-death."
+Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for a day, I would attend to the
 Buddha's instruction. I would have done a great deal.' That is how I develop
-recollection of death."
+remembering death."
 
-Another bhikkhu said to the Buddha: "Bhante, I too develop recollection of
-death."
+Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to eat one meal
 of alms food, I would attend to the Buddha's instruction. I would have done a
-great deal.' That is how I develop recollection of death."
+great deal.' That is how I develop remembering death."
 
-Another bhikkhu said to the Buddha: "Bhante, I too develop recollection of
-death."
+Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to chew and
 swallow four or five mouthfuls, I would attend to the Buddha's instruction. I
-would have done a great deal.' That is how I develop recollection of death."
+would have done a great deal.' That is how I develop remembering death."
 
-Another bhikkhu said to the Buddha: "Bhante, I too develop recollection of
-death."
+Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to chew and
 swallow one mouthful, I would attend to the Buddha's instruction. I would have
-done a great deal.' That is how I develop recollection of death."
+done a great deal.' That is how I develop remembering death."
 
-Another bhikkhu said to the Buddha: "Bhante, I too develop recollection of
-death."
+Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to breathe in
 after breathing out, or to breathe out after breathing in, I would attend to
 the Buddha's instruction. I would have done a great deal.' That is how I
-develop recollection of death."
+develop remembering death."
 
 ### Heedless and Heedful
 
 When this was said, the Buddha said to the bhikkhus:
 
-"Bhikkhus, there is the bhikkhu who develops recollection of death like this:
+"Bhikkhus, there is the bhikkhu who develops remembering death like this:
 'If only I might live for a night and a day, I would attend to the Buddha's
 instruction. I would have done a great deal.'
 
-There is the bhikkhu who develops recollection of death like this: 'If only I
+There is the bhikkhu who develops remembering death like this: 'If only I
 might live for a day, I would attend to the Buddha's instruction. I would have
 done a great deal.'
 
-There is the bhikkhu who develops recollection of death like this: 'If only I
+There is the bhikkhu who develops remembering death like this: 'If only I
 might live for as long as it takes to eat one meal of alms food, I would attend
 to the Buddha's instruction. I would have done a great deal.'
 
-There is the bhikkhu who develops recollection of death like this: 'If only I
+There is the bhikkhu who develops remembering death like this: 'If only I
 might live for as long as it takes to chew and swallow four or five mouthfuls,
 I would attend to the Buddha's instruction. I would have done a great deal.'
 
-These bhikkhus, it is said, live heedlessly. They develop recollection of death
+These bhikkhus, it is said, live heedlessly. They develop remembering death
 slowly for the wearing away of the outflows.
 
-But there is the bhikkhu who develops recollection of death like this: 'If only
+But there is the bhikkhu who develops remembering death like this: 'If only
 I might live for as long as it takes to chew and swallow one mouthful, I would
 attend to the Buddha's instruction. I would have done a great deal.'
 
-There is the bhikkhu who develops recollection of death like this: 'If only I
+There is the bhikkhu who develops remembering death like this: 'If only I
 might live for as long as it takes to breathe in after breathing out, or to
 breathe out after breathing in, I would attend to the Buddha's instruction. I
 would have done a great deal.'
 
-These bhikkhus, it is said, live heedfully. They develop recollection of death
+These bhikkhus, it is said, live heedfully. They develop remembering death
 keenly for the wearing away of the outflows.
 
 So, bhikkhus, you should train like this: 'We will live heedfully. We will
-develop recollection of death keenly for the wearing away of the outflows.'
+develop remembering death keenly for the wearing away of the outflows.'
 That is how you should train."
 
 The ninth discourse is finished.
@@ -155,7 +150,7 @@ The ninth discourse is finished.
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>recollection of death</dfn></dt>
+<dt><dfn>remembering death</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;maraṇassati&quot; -- keeping in mind that death can come at any time, so as not to put off the work of practice.</dd>
 <dt><dfn>wearing away</dfn></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
@@ -167,7 +162,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-19-maranassati-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `8db14b63`
+- **Text last revised:** 2026-12-20 · body version `da7bc586`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.19) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -188,5 +183,5 @@ The ninth discourse is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[deathless]: A name for nibbāna: what does not die, because it was never born.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[recollection of death]: This project's rendering of "maraṇassati" -- keeping in mind that death can come at any time, so as not to put off the work of practice.
+*[remembering death]: This project's rendering of "maraṇassati" -- keeping in mind that death can come at any time, so as not to put off the work of practice.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

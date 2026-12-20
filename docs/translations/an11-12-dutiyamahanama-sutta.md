@@ -76,7 +76,7 @@ Remember the Saṅgha:
 > reverential greeting—the unsurpassed field of merit for the world.
 
 Remember your own good habits: habits that are unbroken, intact, spotless, and
-freeing; praised by the wise, not clung to, and leading to collectedness.
+freeing; praised by the wise, not grasped at, and leading to collectedness.
 
 Remember your own generosity:
 

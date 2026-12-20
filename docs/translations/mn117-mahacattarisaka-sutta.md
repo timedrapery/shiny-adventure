@@ -90,7 +90,7 @@ acquisitions.
 "And what is right view that is noble, without outflows, beyond-the-world, a
 factor of the path?
 
-"That discernment, the faculty of discernment, the power of discernment, the
+"That discernment, the faculty of discernment, the strength of discernment, the
 awakening factor of discernment of qualities, and the right-view factor of the
 path in someone whose mind is noble and without outflows, who has the noble
 path and develops it, is called right view that is noble, without outflows,
