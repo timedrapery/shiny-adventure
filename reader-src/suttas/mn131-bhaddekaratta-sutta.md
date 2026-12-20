@@ -282,7 +282,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Lingering Sense of 'I Am'](sn22-89-khemaka-sutta.md)
+- [← No 'I', No 'Mine'](an3-33-sariputta-sutta.md)
 - [All suttas](index.md)
 - [Not-Self at the Six Sense Doors →](mn148-chachakka-sutta.md)
 

@@ -426,7 +426,7 @@ through not grasping at anything.
 
 - [← Can You Pin Down the Tathāgata?](sn22-86-anuradha-sutta.md)
 - [All suttas](index.md)
-- [Don't Chase the Past or Long for the Future →](mn131-bhaddekaratta-sutta.md)
+- [No 'I', No 'Mine' →](an3-33-sariputta-sutta.md)
 
 </nav>
 

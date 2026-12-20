@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 108 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 109 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -549,6 +549,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 12 min · 2,042 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of &quot;I am.&quot;</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="short" data-search="no &#x27;i&#x27;, no &#x27;mine&#x27; an 3.33 sāriputta sutta the buddha teaches sāriputta a short training: no i-making, mine-making, or conceit, about this body or anything outside it. not-self">
+<h2><a href="../suttas/an3-33-sariputta-sutta/">No &#x27;I&#x27;, No &#x27;Mine&#x27;</a></h2>
+<p class="sutta-card__reference">AN 3.33 · <span lang="pi">Sāriputta Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 2 min · 327 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>The Buddha teaches Sāriputta a short training: no I-making, mine-making, or conceit, about this body or anything outside it.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="don&#x27;t chase the past or long for the future mn 131 bhaddekaratta sutta do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. the explanation asks whether you are turning any part of present experience into self. not-self">
 <h2><a href="../suttas/mn131-bhaddekaratta-sutta/">Don&#x27;t Chase the Past or Long for the Future</a></h2>

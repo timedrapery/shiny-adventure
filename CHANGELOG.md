@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 3.33, the Sāriputta Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "No 'I', No 'Mine'", with an introduction, in set
+  4 after SN 22.89. The corpus is now 109 texts. Wave 17 item 3 is complete.
 - AN 7.16, the Aniccānupassī Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Seven Who Watch Impermanence", with an
   introduction, in set 5 after MN 64. The corpus is now 108 texts. Wave 17
@@ -779,7 +782,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 108 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 109 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
