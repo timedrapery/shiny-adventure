@@ -88,6 +88,7 @@ Majjhima texts.
    times; sense restraint, moderation in eating, wakefulness, and
    remembering with clear knowing each verified three or four times). The
    Buddha calls himself one who only shows the way (`maggakkhāyī` twice).
+   **Published 2026-12-20** as "One Step at a Time".
 8. **MN 128, Upakkilesa Sutta.** 2,244 Pali words. The quarrel at Kosambī,
    and the Buddha's own account of the defilements that broke up his light
    and collectedness before his awakening (`upakkiles-` verified 46 times,

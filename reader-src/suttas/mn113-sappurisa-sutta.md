@@ -507,7 +507,7 @@ The third discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What Makes a Genuine Renunciant?](mn39-maha-assapura-sutta.md)
+- [← One Step at a Time](mn107-ganakamoggallana-sutta.md)
 - [All suttas](index.md)
 - [The Bandit Who Stopped →](mn86-angulimala-sutta.md)
 

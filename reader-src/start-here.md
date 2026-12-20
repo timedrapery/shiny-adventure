@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 112 translations in this collection, for someone new to this material.
+A suggested order for reading the 113 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -103,6 +103,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**Ten Recognitions for a Sick Monk**](suttas/an10-60-giriminanda-sutta.md) (AN 10.60, Girimānanda Sutta) — about 9 min · 1,458 words. Ten recognitions taught to a sick monk. Practical and, unusually for this stage, comforting.
 - [**Recollecting Death, One Breath at a Time**](suttas/an6-19-maranassati-sutta.md) (AN 6.19, Maraṇassati Sutta) — about 5 min · 750 words. Six monks say how they recollect death, each with less time than the last. The Buddha sorts the heedless from the heedful.
 - [**What Makes a Genuine Renunciant?**](suttas/mn39-maha-assapura-sutta.md) (MN 39, Mahā-Assapura Sutta) — about 19 min · 3,355 words. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.
+- [**One Step at a Time**](suttas/mn107-ganakamoggallana-sutta.md) (MN 107, Gaṇakamoggallāna Sutta) — about 13 min · 2,171 words. The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.
 - [**The Good Person and the Bad Person**](suttas/mn113-sappurisa-sutta.md) (MN 113, Sappurisa Sutta) — about 21 min · 3,698 words. Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.
 - [**The Bandit Who Stopped**](suttas/mn86-angulimala-sutta.md) (MN 86, Aṅgulimāla Sutta) — about 14 min · 2,483 words. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.
 - [**What Feeds and Starves the Hindrances**](suttas/sn46-51-ahara-sutta.md) (SN 46.51, Āhāra Sutta) — about 9 min · 1,533 words. What feeds the hindrances that block practice, and what starves them. A closing, practical text for this stage.

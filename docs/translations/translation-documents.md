@@ -452,6 +452,11 @@ Current Snp 2.1 surfaces:
 - [snp2-1-ratana-sutta.md](snp2-1-ratana-sutta.md): main shareable translation text
 - [snp2-1-ratana-sutta-notes.md](snp2-1-ratana-sutta-notes.md): companion translator notes and rationale
 
+Current MN 107 surfaces:
+
+- [mn107-ganakamoggallana-sutta.md](mn107-ganakamoggallana-sutta.md): main shareable translation text
+- [mn107-ganakamoggallana-sutta-notes.md](mn107-ganakamoggallana-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text
