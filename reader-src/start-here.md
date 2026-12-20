@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 130 translations in this collection, for someone new to this material.
+A suggested order for reading the 131 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -172,6 +172,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**The Eightfold Path in Detail**](suttas/mn117-mahacattarisaka-sutta.md) (MN 117, Mahācattārīsaka Sutta) — about 12 min · 2,104 words. A technical analysis of the eightfold path, factor by factor.
 - [**Six Things Examined**](suttas/an6-63-nibbedhika-sutta.md) (AN 6.63, Nibbedhika Sutta) — about 11 min · 1,945 words. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. Includes the line that defines action as intention.
 - [**What Is the All?**](suttas/sn35-23-sabba-sutta.md) (SN 35.23, Sabba Sutta) — about 1 min · 118 words. What is the all? The six senses and what they meet. Anything else, the Buddha says, would be beyond anyone's range.
+- [**Abandoning the All**](suttas/sn35-24-pahana-sutta.md) (SN 35.24, Pahāna Sutta) — about 2 min · 278 words. The Dhamma for abandoning the all: each sense, its objects, its knowing, its contact, and the feeling that comes from it.
 - [**The Fire Sermon**](suttas/sn35-28-aditta-sutta.md) (SN 35.28, Āditta Sutta) — about 4 min · 677 words. The fire sermon. Iconic imagery carrying a genuinely abstract point about the senses.
 - [**The End of the World**](suttas/an4-45-rohitassa-sutta.md) (AN 4.45, Rohitassa Sutta) — about 4 min · 553 words. A deva once walked for a hundred years to reach the end of the world. The Buddha says the world and its end are found in this body.
 - [**How Thought Snowballs**](suttas/mn18-madhupindika-sutta.md) (MN 18, Madhupiṇḍika Sutta) — about 9 min · 1,459 words. The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection's standards.

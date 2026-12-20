@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 35.24, the Pahāna Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Abandoning the All", with an introduction, in
+  set 5 after SN 35.23. The corpus is now 131 texts. Wave 20 item 1 is
+  complete.
 - Five orphan term records now cite the published text that already shows
   them in running text: `asaññā` (DN 15), `appaṇihita` (MN 44),
   `animitta-samādhi` (DN 16 and MN 121), `vassa` (DN 16 and AN 8.51), and
@@ -875,7 +879,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 130 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 131 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

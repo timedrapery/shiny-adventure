@@ -1,6 +1,6 @@
 # All Suttas
 
-All 130 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 131 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -75,6 +75,7 @@ All 130 translations, grouped by collection. If you would rather be guided, use 
 - [**Like a Lump of Foam**](sn22-95-phenapindupama-sutta.md) — SN 22.95 · Pheṇapiṇḍūpama Sutta · about 6 min · 976 words · Set 4. Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show.
 - [**The Hen and the Adze Handle**](sn22-101-vasijata-sutta.md) — SN 22.101 · Vāsijaṭa Sutta · about 6 min · 909 words · Set 3. Wishing for release does nothing; steady practice does the work.
 - [**What Is the All?**](sn35-23-sabba-sutta.md) — SN 35.23 · Sabba Sutta · about 1 min · 118 words · Set 5. What is the all?
+- [**Abandoning the All**](sn35-24-pahana-sutta.md) — SN 35.24 · Pahāna Sutta · about 2 min · 278 words · Set 5. The Dhamma for abandoning the all: each sense, its objects, its knowing, its contact, and the feeling that comes from it.
 - [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.

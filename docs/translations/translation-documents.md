@@ -332,6 +332,11 @@ Current SN 35.23 surfaces:
 - [sn35-23-sabba-sutta.md](sn35-23-sabba-sutta.md): main shareable translation text
 - [sn35-23-sabba-sutta-notes.md](sn35-23-sabba-sutta-notes.md): companion translator notes and rationale
 
+Current SN 35.24 surfaces:
+
+- [sn35-24-pahana-sutta.md](sn35-24-pahana-sutta.md): main shareable translation text
+- [sn35-24-pahana-sutta-notes.md](sn35-24-pahana-sutta-notes.md): companion translator notes and rationale
+
 Current AN 4.45 surfaces:
 
 - [an4-45-rohitassa-sutta.md](an4-45-rohitassa-sutta.md): main shareable translation text

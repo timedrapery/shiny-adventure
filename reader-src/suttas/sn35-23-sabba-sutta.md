@@ -73,7 +73,7 @@ The first discourse is finished.
 
 - [← Six Things Examined](an6-63-nibbedhika-sutta.md)
 - [All suttas](index.md)
-- [The Fire Sermon →](sn35-28-aditta-sutta.md)
+- [Abandoning the All →](sn35-24-pahana-sutta.md)
 
 </nav>
 

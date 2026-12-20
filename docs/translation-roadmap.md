@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 20 is under way.** The owner approved the
 [Wave 20 execution plan](archive/wave-20-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-None of its eight texts are published, and SN 35.24 is next.
+One of its eight texts is published, and Ud 5.1 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (130 texts)
+## Done so far (131 texts)
 
 ### Before the roadmap
 
@@ -227,6 +227,7 @@ Then apply these lessons from earlier waves:
 - `SN 22.101` Vāsijaṭa Sutta (The Hen and the Adze Handle)
 - `MN 24` Rathavinīta Sutta (Seven Relay Chariots)
 - `MN 8` Sallekha Sutta (Forty-Four Ways Against the Current)
+- `SN 35.24` Pahāna Sutta (Abandoning the All)
 
 ### Requested directly
 
