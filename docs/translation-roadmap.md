@@ -11,7 +11,9 @@ its texts are published. Each wave since Wave 9 has its own execution plan in [t
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
 completed one. **Wave 16 is published.** The owner approved the
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) on 2026-12-18.
-All eight of its texts are published. A fresh audit for Wave 17 is next.
+All eight of its texts are published. The fresh audit is done, and the
+[Wave 17 execution plan](archive/wave-17-execution-plan.md) waits for the
+owner's approval.
 
 ## How we choose the next texts
 

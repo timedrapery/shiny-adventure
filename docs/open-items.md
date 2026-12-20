@@ -95,8 +95,9 @@ or comprehension.
    [Wave 15 execution plan](archive/wave-15-execution-plan.md) on 2026-12-17.
    All eight of its texts are published. The fresh audit is done, and the
    [Wave 16 execution plan](archive/wave-16-execution-plan.md) is approved
-   (2026-12-18). All eight of its texts are published; a fresh audit for
-   Wave 17 is next.
+   (2026-12-18). All eight of its texts are published. The fresh audit is
+   done, and the [Wave 17 execution plan](archive/wave-17-execution-plan.md)
+   waits for the owner's approval.
 
 ### Tooling
 

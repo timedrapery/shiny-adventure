@@ -216,7 +216,9 @@ edition from that corpus and publishes it to GitHub Pages; see
 
 Wave 16 is complete: all eight of its texts are published (see the
 [Wave 16 execution plan](docs/archive/wave-16-execution-plan.md), approved on
-2026-12-18). A fresh audit for Wave 17 is next.
+2026-12-18). The
+[Wave 17 execution plan](docs/archive/wave-17-execution-plan.md) is proposed
+and waits for the owner's approval.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are
