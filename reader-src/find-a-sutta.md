@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 115 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 116 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -52,6 +52,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Medium · about 10 min · 1,796 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>A practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. Examine what happens when a teaching is put into practice.</p>
+</article>
+<article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="where does it lead? an 8.53 saṅkhitta sutta mahāpajāpatī gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads. getting started">
+<h2><a href="../suttas/an8-53-sankhitta-sutta/">Where Does It Lead?</a></h2>
+<p class="sutta-card__reference">AN 8.53 · <span lang="pi">Saṅkhitta Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 284 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
+<p>Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.</p>
 </article>
 <article class="sutta-card" data-topic="getting started|four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="good friendship is the whole path sn 45.2 upaḍḍha sutta ānanda calls good friendship half the holy life; the buddha calls it the whole. a short, social bridge from testing a teaching to actually developing the path. getting started · four truths and path">
 <h2><a href="../suttas/sn45-2-upaddha-sutta/">Good Friendship Is the Whole Path</a></h2>

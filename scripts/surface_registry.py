@@ -453,6 +453,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/an3-65-kesamutta-sutta-notes.md",
     ),
     TranslationSurface(
+        key="an8_53",
+        label="AN 8.53",
+        main_relpath="docs/translations/an8-53-sankhitta-sutta.md",
+        notes_relpath="docs/translations/an8-53-sankhitta-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an6_19",
         label="AN 6.19",
         main_relpath="docs/translations/an6-19-maranassati-sutta.md",
@@ -951,22 +957,28 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Examine what happens when a teaching is put into practice.",
         reader_title="How to Test a Teaching",
     ),
+    "an8_53": ReaderMeta(
+        "Saṅkhitta Sutta", 1, 2,
+        "Mahāpajāpatī Gotamī asks for a short teaching and gets eight "
+        "tests for any teaching: look at where it leads.",
+        reader_title="Where Does It Lead?",
+    ),
     "sn45_2": ReaderMeta(
-        "Upaḍḍha Sutta", 1, 2,
+        "Upaḍḍha Sutta", 1, 3,
         "Ānanda calls good friendship half the holy life; the Buddha calls "
         "it the whole. A short, social bridge from testing a teaching to "
         "actually developing the path.",
         reader_title="Good Friendship Is the Whole Path",
     ),
     "mn63": ReaderMeta(
-        "Cūḷamālukya Sutta", 1, 3,
+        "Cūḷamālukya Sutta", 1, 4,
         "Why the teaching refuses to answer certain metaphysical questions. "
         "Directly answers the objection a skeptical reader will already be "
         "forming after the first text.",
         reader_title="The Man Struck by a Poisoned Arrow",
     ),
     "mn26": ReaderMeta(
-        "Pāsarāsi Sutta", 1, 4,
+        "Pāsarāsi Sutta", 1, 5,
         "The Buddha's own account of leaving home, studying under two teachers, "
         "and finding them insufficient. A narrative, not a doctrine — a human "
         "anchor before the vocabulary gets technical.",
@@ -1710,7 +1722,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
 # more than one useful reader question.
 TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Getting started": (
-        "an3_65", "sn45_2", "mn63", "mn26", "an2_9",
+        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53",
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
@@ -1745,7 +1757,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

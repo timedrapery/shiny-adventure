@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 8.53, the Saṅkhitta Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Where Does It Lead?", with an introduction, in
+  set 1 after AN 3.65. The corpus is now 116 texts. Wave 18 item 2 is
+  complete.
 - Dhp 33-43, the Cittavagga, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Guarding the Heart", with an introduction, in
   set 2 after Dhp 21-32. The corpus is now 115 texts. Wave 18 item 1 is
@@ -803,7 +807,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 115 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 116 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

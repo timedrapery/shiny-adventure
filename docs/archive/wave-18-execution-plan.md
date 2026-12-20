@@ -67,6 +67,7 @@ Majjhima texts.
    and is not the Dhamma (`virāg-` verified twice, `saṃyog-` four times,
    `apacay-` twice). It pairs with AN 3.65, the other "how do I know what to
    trust" text.
+   **Published 2026-12-20** as "Where Does It Lead?".
 3. **Iti 22, Mettā Sutta.** 161 Pali words. "Do not be afraid of merit,
    bhikkhus": the Buddha recalls seven years of developing friendliness and
    what came of it (`puññ-` verified four times, `mett-` twice). It pairs

@@ -423,7 +423,7 @@ The fifth discourse is finished.
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
 - [All suttas](index.md)
-- [Good Friendship Is the Whole Path →](sn45-2-upaddha-sutta.md)
+- [Where Does It Lead? →](an8-53-sankhitta-sutta.md)
 
 </nav>
 
