@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 1.49-52, the Pabhassara Suttas, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "The Mind Is Luminous", with an
+  introduction, in set 3 after MN 20. The corpus is now 139 texts. Wave 21
+  item 1 is complete.
 - Three orphan term records now cite the published text that already shows
   them in running text: `diṭṭhi-anusaya` and `bhavarāga-anusaya` (MN 18) and
   `anumodanā` (DN 16). The orphan count goes from 33 to 30. Wave 21 item 1 is
@@ -909,7 +913,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 138 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 139 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

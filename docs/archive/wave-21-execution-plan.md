@@ -109,6 +109,7 @@ longer than 519 Pali words.
    noble disciple does (`pabhassar-` verified four times, `upakkiles-`
    four). It anchors `pabhassara-citta` and pairs with MN 7, the cloth that
    takes the dye. It joins reading set 3.
+   **Published 2026-12-20** as "The Mind Is Luminous".
 3. **SN 3.17, Appamāda Sutta.** 133 Pali words. King Pasenadi asks for one
    quality that secures good both now and later: heedfulness, which holds
    all the others as the elephant's footprint holds all other footprints

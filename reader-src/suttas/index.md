@@ -1,6 +1,6 @@
 # All Suttas
 
-All 138 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 139 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -99,6 +99,7 @@ All 138 translations, grouped by collection. If you would rather be guided, use 
 
 ## Aṅguttara Nikāya (AN) — the numbered discourses
 
+- [**The Mind Is Luminous**](an1-49-52-pabhassara-suttas.md) — AN 1.49-52 · Pabhassara Suttas · about 1 min · 137 words · Set 3. This mind is luminous, and its corruptions are visitors.
 - [**What Keeps the World Human**](an2-9-cariya-sutta.md) — AN 2.9 · Cariya Sutta · about 1 min · 109 words · Set 2. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.
 - [**No 'I', No 'Mine'**](an3-33-sariputta-sutta.md) — AN 3.33 · Sāriputta Sutta · about 2 min · 327 words · Set 4. The Buddha teaches Sāriputta a short training: no I-making, mine-making, or conceit, about this body or anything outside it.
 - [**Three Kinds of Pride**](an3-39-sukhumala-sutta.md) — AN 3.39 · Sukhumāla Sutta · about 5 min · 808 words · Set 1. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.

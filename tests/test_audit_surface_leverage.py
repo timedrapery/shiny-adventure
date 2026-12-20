@@ -166,7 +166,7 @@ class LiveDataTests(unittest.TestCase):
         """Labels are matched against sutta_references by exact string, so a
         label like "MN 10: Satipatthana Sutta" would silently make the audit
         report an already-translated text as a candidate."""
-        pattern = re.compile(r"^(?:[A-Z][A-Za-z]{1,5}) \d+(?:\.\d+|-\d+)?$")
+        pattern = re.compile(r"^(?:[A-Z][A-Za-z]{1,5}) \d+(?:\.\d+(?:-\d+)?|-\d+)?$")
 
         malformed = sorted(
             surface.label
@@ -183,6 +183,12 @@ class LiveDataTests(unittest.TestCase):
             audit.label_refs("Dhp 21-23"), {"Dhp 21", "Dhp 22", "Dhp 23"}
         )
         self.assertEqual(audit.label_refs("SN 22.22"), {"SN 22.22"})
+
+    def test_a_numbered_sutta_range_covers_each_sutta_and_itself(self) -> None:
+        self.assertEqual(
+            audit.label_refs("AN 1.49-52"),
+            {"AN 1.49-52", "AN 1.49", "AN 1.50", "AN 1.51", "AN 1.52"},
+        )
 
     def test_surfaces_that_anchor_no_governed_vocabulary_are_known(self) -> None:
         """A surface no term record cites shows no policy in running text.
