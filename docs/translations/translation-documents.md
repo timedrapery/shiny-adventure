@@ -117,6 +117,11 @@ Current SN 3.17 surfaces:
 - [sn3-17-appamada-sutta.md](sn3-17-appamada-sutta.md): main shareable translation text
 - [sn3-17-appamada-sutta-notes.md](sn3-17-appamada-sutta-notes.md): companion translator notes and rationale
 
+Current AN 10.2 surfaces:
+
+- [an10-2-cetanakaraniya-sutta.md](an10-2-cetanakaraniya-sutta.md): main shareable translation text
+- [an10-2-cetanakaraniya-sutta-notes.md](an10-2-cetanakaraniya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

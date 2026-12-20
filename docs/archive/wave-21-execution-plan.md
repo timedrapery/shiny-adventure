@@ -121,6 +121,7 @@ longer than 519 Pali words.
    Each good quality leads to the next, up to knowing and seeing release
    (`dhammatā` verified nine times, `cetanāya karaṇīy-` nine). It anchors
    `dhammatā`, pairs with SN 12.23, and joins reading set 1.
+   **Published 2026-12-20** as "No Need to Wish".
 5. **AN 4.62, Ānaṇya Sutta.** 204 Pali words. Four kinds of happiness for a
    householder: owning, enjoying, being free of debt, and blamelessness, the
    best of the four (`sukh-` verified 22 times, `aṇaṇ-` four). It pairs with

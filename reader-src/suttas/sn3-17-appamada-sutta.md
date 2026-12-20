@@ -96,7 +96,7 @@ both kinds of good, the good of this life and the good of the life to come."
 
 - [← Three Kinds of Pride](an3-39-sukhumala-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [No Need to Wish →](an10-2-cetanakaraniya-sutta.md)
 
 </nav>
 
