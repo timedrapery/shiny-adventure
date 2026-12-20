@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3929 |
-| Governed surfaces | 1097 |
-| Ungoverned surfaces | 2832 |
+| Distinct surfaces | 3940 |
+| Governed surfaces | 1099 |
+| Ungoverned surfaces | 2841 |
 | Coverage by surface | 27.9% |
 | Coverage by occurrence | 52.9% |
 
@@ -35,11 +35,11 @@ single row as a lead rather than a fact.
 | Route | Surfaces |
 | --- | --- |
 | `compound` | 120 |
-| `exact` | 463 |
+| `exact` | 465 |
 | `inflected` | 514 |
-| `none` | 2832 |
+| `none` | 2841 |
 
-### Ungoverned surfaces by frequency (2832 total)
+### Ungoverned surfaces by frequency (2841 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ single row as a lead rather than a fact.
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
 | `paticca` | 22 | mn121-culasunnata-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, terms/ |
 | `uppajjati` | 21 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, terms/ |
-| `pathamam` | 18 | an4-41-samadhibhavana-sutta-notes.md, an5-161-aghatapativinaya-sutta-notes.md, an6-55-sona-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md, an8-51-gotami-sutta-notes.md |
+| `pathamam` | 19 | an4-41-samadhibhavana-sutta-notes.md, an5-161-aghatapativinaya-sutta-notes.md, an6-55-sona-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md, an8-51-gotami-sutta-notes.md |
 | `nitthitam` | 16 | mn107-ganakamoggallana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn128-upakkilesa-sutta-notes.md, mn135-culakammavibhanga-sutta-notes.md |
 | `panca` | 16 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `sabbe` | 16 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, terms/ |
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 138 |
-| Declared renderings | 892 |
+| Documents declaring renderings | 139 |
+| Declared renderings | 893 |
 | Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |

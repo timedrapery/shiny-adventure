@@ -373,7 +373,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 19", "SN 35.23", "Sabba", 65, "—",
-        "what is the all: the six senses and their objects",
+        "published 2026-12-20; what is the all: the six senses and their objects",
+        published=True,
     ),
     QueueItem(
         "wave 19", "AN 4.45", "Rohitassa", 294, "—",

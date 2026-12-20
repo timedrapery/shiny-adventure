@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 35.23, the Sabba Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "What Is the All?", with an introduction, in set
+  5 before SN 35.28. The corpus is now 125 texts. Wave 19 item 3 is complete.
 - Dhp 44-59, the Pupphavagga, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "The Scent That Goes Against the Wind", with an
   introduction, in set 2 after Dhp 33-43. The corpus is now 124 texts. Wave 19
@@ -848,7 +851,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 124 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 125 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

@@ -182,7 +182,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Six Things Examined](an6-63-nibbedhika-sutta.md)
+- [← What Is the All?](sn35-23-sabba-sutta.md)
 - [All suttas](index.md)
 - [How Thought Snowballs →](mn18-madhupindika-sutta.md)
 

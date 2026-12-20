@@ -414,7 +414,7 @@ The ninth discourse is finished.
 
 - [← The Eightfold Path in Detail](mn117-mahacattarisaka-sutta.md)
 - [All suttas](index.md)
-- [The Fire Sermon →](sn35-28-aditta-sutta.md)
+- [What Is the All? →](sn35-23-sabba-sutta.md)
 
 </nav>
 
