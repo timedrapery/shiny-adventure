@@ -99,14 +99,14 @@ This too was said by the Buddha — so I heard.
 The seventh discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (16)</summary>
+<summary>Words used in this translation (18)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
 <dt><dfn>aversion</dfn></dt>
-<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
+<dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
 <dt><dfn>becoming</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
@@ -114,19 +114,23 @@ The seventh discourse is finished.
 <dt><dfn>burden</dfn></dt>
 <dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
 <dt><dfn>delusion</dfn></dt>
-<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
+<dd>This project&#x27;s rendering of &quot;moha&quot;: I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.</dd>
 <dt><dfn>Dhamma</dfn></dt>
-<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
+<dt><dfn>fetters</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>heart</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>nibbāna</dfn></dt>
-<dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
+<dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>passion</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>quenches</dfn></dt>
 <dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>unconditioned</dfn></dt>
@@ -158,18 +162,20 @@ The seventh discourse is finished.
 
 
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
-*[aversion]: One of the three "roots" behind unwholesome action, alongside greed and delusion -- the pushback against what's unwanted or unpleasant.
-*[becoming]: This project's rendering of "bhava" -- the settling of experience into a way of being that feels like somebody being something. Often translated "existence."
+*[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
+*[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
-*[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
-*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
+*[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
-*[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
-*[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
+*[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[passion]: This project's rendering of "rāga": I want to get it.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[unconditioned]: This project's rendering of "asaṅkhata" -- what did not come about that way. The word says only what it is not; the texts deliberately do not describe it further.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

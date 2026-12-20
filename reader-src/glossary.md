@@ -23,18 +23,18 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>arrow</dfn> <span class="glossary-pali" lang="pi">(salla)</span></dt>
 <dd>A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person&#x27;s pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.</dd>
 <dt><dfn>aversion</dfn> <span class="glossary-pali" lang="pi">(dosa)</span></dt>
-<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
+<dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
 <dt><dfn>awakening</dfn> <span class="glossary-pali" lang="pi">(bodhi)</span></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>awakening factor</dfn> <span class="glossary-pali" lang="pi">(bojjhaṅga)</span></dt>
-<dd>One of seven qualities developed and kept in balance on the way to waking up.</dd>
+<dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practise correctly, often and repeatedly.</dd>
 </dl>
 
 ## B
 
 <dl class="glossary-list">
 <dt><dfn>becoming</dfn> <span class="glossary-pali" lang="pi">(bhava)</span></dt>
-<dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>bhante</dfn> <span class="glossary-pali" lang="pi">(bhante)</span></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn> <span class="glossary-pali" lang="pi">(bhikkhu)</span></dt>
@@ -42,7 +42,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn> <span class="glossary-pali" lang="pi">(jāti)</span></dt>
-<dd>This project&#x27;s rendering of &quot;jāti&quot;: birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.</dd>
+<dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>Blessed One</dfn></dt>
 <dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
 <dt><dfn>body</dfn> <span class="glossary-pali" lang="pi">(kāya)</span></dt>
@@ -65,7 +65,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>clarity</dfn> <span class="glossary-pali" lang="pi">(amoha)</span></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn> <span class="glossary-pali" lang="pi">(sampajañña)</span></dt>
-<dd>Knowing plainly what you are doing while you are doing it.</dd>
+<dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
 <dt><dfn>clearly knowing</dfn> <span class="glossary-pali" lang="pi">(sampajāno)</span></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>collectedness</dfn> <span class="glossary-pali" lang="pi">(samādhi)</span></dt>
@@ -77,13 +77,17 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>conditioned</dfn> <span class="glossary-pali" lang="pi">(saṅkhata)</span></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
 <dt><dfn>conduct</dfn></dt>
-<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
+<dt><dfn>confidence</dfn> <span class="glossary-pali" lang="pi">(saddhā)</span></dt>
+<dd>This project&#x27;s rendering of &quot;saddhā&quot; (often translated &quot;faith&quot;): confidence that you can change, and in your ability to do so.</dd>
 <dt><dfn>conscience</dfn> <span class="glossary-pali" lang="pi">(hiri)</span></dt>
-<dd>This project&#x27;s rendering of &quot;hiri&quot; -- the inward ethical sense that recoils from an action because it would violate one&#x27;s integrity. It does not mean guilt or toxic shame.</dd>
+<dd>This project&#x27;s rendering of &quot;hiri&quot;: self-respect. It does not mean guilt or toxic shame.</dd>
 <dt><dfn>consolation</dfn> <span class="glossary-pali" lang="pi">(assāsa)</span></dt>
 <dd>A practical reassurance that holds up however a disputed question turns out, such as what happens after death. It does not settle the question.</dd>
 <dt><dfn>contact</dfn> <span class="glossary-pali" lang="pi">(phassa)</span></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dt><dfn>cooled</dfn> <span class="glossary-pali" lang="pi">(nibbuta)</span></dt>
+<dd>This project&#x27;s rendering of &quot;nibbuta&quot;: cooled, as everything is cool when the thirst ends.</dd>
 <dt><dfn>crossed over</dfn> <span class="glossary-pali" lang="pi">(tiṇṇa)</span></dt>
 <dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 </dl>
@@ -98,7 +102,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>deity</dfn></dt>
 <dd>A divine being in the ancient Indian cosmology. In SN 1.1 the deity is a nighttime visitor who asks the Buddha a question, not a creator god.</dd>
 <dt><dfn>delusion</dfn> <span class="glossary-pali" lang="pi">(moha)</span></dt>
-<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
+<dd>This project&#x27;s rendering of &quot;moha&quot;: I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.</dd>
 <dt><dfn>dependent arising</dfn> <span class="glossary-pali" lang="pi">(paṭiccasamuppāda)</span></dt>
 <dd>The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
 <dt><dfn>dependently arisen</dfn></dt>
@@ -106,23 +110,27 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>depressive thinking</dfn> <span class="glossary-pali" lang="pi">(thīna-middha)</span></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn> <span class="glossary-pali" lang="pi">(dhamma)</span></dt>
-<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>dhamma</dfn> <span class="glossary-pali" lang="pi">(dhamma)</span></dt>
 <dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
+<dt><dfn>directness</dfn> <span class="glossary-pali" lang="pi">(ekaggatā)</span></dt>
+<dd>This project&#x27;s rendering of &quot;ekaggatā&quot;: going directly, not taking the long way home.</dd>
+<dt><dfn>directness of heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;cittekaggatā&quot;: the heart going directly, not taking the long way home.</dd>
 <dt><dfn>discernment of qualities</dfn> <span class="glossary-pali" lang="pi">(dhammavicaya)</span></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>discernment-of-qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>disenchantment</dfn> <span class="glossary-pali" lang="pi">(nibbidā)</span></dt>
-<dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
+<dd>This project&#x27;s rendering of &quot;nibbidā&quot;: no longer having passion for maintaining things.</dd>
 <dt><dfn>dissatisfaction</dfn> <span class="glossary-pali" lang="pi">(dukkha)</span></dt>
-<dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn> <span class="glossary-pali" lang="pi">(vicikicchā)</span></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn> <span class="glossary-pali" lang="pi">(upekkhā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 </dl>
 
 ## E
@@ -132,6 +140,10 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;suññatā&quot;. In MN 122 it is a way of dwelling, entered by not attending to any signs.</dd>
 <dt><dfn>escape</dfn> <span class="glossary-pali" lang="pi">(nissaraṇa)</span></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
+<dt><dfn>establishment of remembering</dfn> <span class="glossary-pali" lang="pi">(satipaṭṭhāna)</span></dt>
+<dd>This project&#x27;s rendering of &quot;satipaṭṭhāna&quot;: the foundations for establishing remembering the Dhamma. Often translated &quot;foundation of mindfulness&quot;.</dd>
+<dt><dfn>establishments of remembering</dfn></dt>
+<dd>The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.</dd>
 </dl>
 
 ## F
@@ -140,11 +152,15 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn> <span class="glossary-pali" lang="pi">(virāga)</span></dt>
-<dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn> <span class="glossary-pali" lang="pi">(vedanā)</span></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>fetter</dfn> <span class="glossary-pali" lang="pi">(saṃyojana)</span></dt>
+<dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
+<dt><dfn>fetters</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>fewness of wishes</dfn> <span class="glossary-pali" lang="pi">(appicchatā)</span></dt>
 <dd>This project&#x27;s rendering of &quot;appicchatā&quot; -- wanting little for oneself.</dd>
 <dt><dfn>final nibbāna</dfn> <span class="glossary-pali" lang="pi">(parinibbāna)</span></dt>
@@ -160,7 +176,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>form</dfn> <span class="glossary-pali" lang="pi">(rūpa)</span></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>friendliness</dfn> <span class="glossary-pali" lang="pi">(mettā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;) -- an intentionally cultivated goodwill extended outward, including to people you don&#x27;t know.</dd>
+<dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.</dd>
 </dl>
 
 ## G
@@ -181,7 +197,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
 <dt><dfn>greed</dfn> <span class="glossary-pali" lang="pi">(lobha)</span></dt>
-<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.</dd>
+<dd>This project&#x27;s rendering of &quot;lobha&quot;: I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.</dd>
 </dl>
 
 ## H
@@ -190,13 +206,13 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>habits</dfn> <span class="glossary-pali" lang="pi">(sīla)</span></dt>
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heaps</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.</dd>
 <dt><dfn>heart</dfn> <span class="glossary-pali" lang="pi">(citta)</span></dt>
-<dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>heedfulness</dfn> <span class="glossary-pali" lang="pi">(appamāda)</span></dt>
-<dd>This project&#x27;s rendering of &quot;appamāda&quot; -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated &quot;diligence&quot; or &quot;vigilance.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>heedlessness</dfn> <span class="glossary-pali" lang="pi">(pamāda)</span></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>higher knowing</dfn> <span class="glossary-pali" lang="pi">(abhiññā)</span></dt>
@@ -209,11 +225,13 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 
 <dl class="glossary-list">
 <dt><dfn>ignorance</dfn> <span class="glossary-pali" lang="pi">(avijjā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
+<dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
 <dt><dfn>ignorant wanting</dfn> <span class="glossary-pali" lang="pi">(taṇhā)</span></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>ill will</dfn> <span class="glossary-pali" lang="pi">(byāpāda)</span></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
+<dt><dfn>impermanent</dfn> <span class="glossary-pali" lang="pi">(anicca)</span></dt>
+<dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 </dl>
 
 ## J
@@ -242,20 +260,22 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>mental theme</dfn> <span class="glossary-pali" lang="pi">(jhāna)</span></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>method of practice</dfn> <span class="glossary-pali" lang="pi">(paṭipadā)</span></dt>
-<dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>mixed feeling</dfn> <span class="glossary-pali" lang="pi">(adukkhamasukhavedanā)</span></dt>
 <dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>moral caution</dfn> <span class="glossary-pali" lang="pi">(ottappa)</span></dt>
-<dd>This project&#x27;s rendering of &quot;ottappa&quot; -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.</dd>
+<dd>This project&#x27;s rendering of &quot;ottappa&quot;: not wanting to mess up your self-respect. The partner of conscience, not ordinary fear.</dd>
 </dl>
 
 ## N
 
 <dl class="glossary-list">
 <dt><dfn>name-and-form</dfn> <span class="glossary-pali" lang="pi">(nāmarūpa)</span></dt>
-<dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
+<dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
 <dt><dfn>nibbāna</dfn> <span class="glossary-pali" lang="pi">(nibbāna)</span></dt>
-<dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
+<dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
+<dt><dfn>noble</dfn> <span class="glossary-pali" lang="pi">(ariya)</span></dt>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn> <span class="glossary-pali" lang="pi">(ariyasāvaka)</span></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>noble eightfold path</dfn> <span class="glossary-pali" lang="pi">(ariya-atthangika-magga)</span></dt>
@@ -269,7 +289,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>non-greed</dfn> <span class="glossary-pali" lang="pi">(alobha)</span></dt>
 <dd>The absence of the grasping pull that wants to acquire, possess, or consume. One of the three roots of wholesome action.</dd>
 <dt><dfn>not-self</dfn> <span class="glossary-pali" lang="pi">(anattā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;anattā&quot;. It does not claim that you don&#x27;t exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.</dd>
+<dd>This project&#x27;s rendering of &quot;anattā&quot;: no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don&#x27;t exist.</dd>
 <dt><dfn>nāgas</dfn></dt>
 <dd>Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.</dd>
 </dl>
@@ -286,7 +306,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>ordinary person</dfn> <span class="glossary-pali" lang="pi">(puthujjana)</span></dt>
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
 <dt><dfn>outflow</dfn> <span class="glossary-pali" lang="pi">(āsava)</span></dt>
-<dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;āsava&quot;: an outburst, something reactive, like a child&#x27;s fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated &quot;taint&quot;.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 </dl>
@@ -294,14 +314,18 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## P
 
 <dl class="glossary-list">
+<dt><dfn>passion</dfn> <span class="glossary-pali" lang="pi">(rāga)</span></dt>
+<dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>personality</dfn> <span class="glossary-pali" lang="pi">(sakkāya)</span></dt>
 <dd>The five grasped-at heaps taken as who you are.</dd>
 <dt><dfn>personality belief</dfn> <span class="glossary-pali" lang="pi">(sakkāya-diṭṭhi)</span></dt>
 <dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
+<dt><dfn>proliferation</dfn> <span class="glossary-pali" lang="pi">(papañca)</span></dt>
+<dd>This project&#x27;s rendering of &quot;papañca&quot;: making mountains out of molehills.</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
 <dt><dfn>putting things together</dfn> <span class="glossary-pali" lang="pi">(saṅkhārā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
+<dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
 <dt><dfn>putting-together activities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) -- the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 </dl>
@@ -312,7 +336,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>quenches</dfn></dt>
 <dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn> <span class="glossary-pali" lang="pi">(nirodha)</span></dt>
-<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
+<dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 </dl>
 
 ## R
@@ -333,7 +357,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>relinquishment</dfn> <span class="glossary-pali" lang="pi">(vossagga)</span></dt>
 <dd>This project&#x27;s rendering of &quot;vossagga&quot; -- letting go, in the sense of releasing a hold rather than pushing something away.</dd>
 <dt><dfn>remembering</dfn> <span class="glossary-pali" lang="pi">(sati)</span></dt>
-<dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.</dd>
 <dt><dfn>remembering death</dfn> <span class="glossary-pali" lang="pi">(maraṇassati)</span></dt>
 <dd>This project&#x27;s rendering of &quot;maraṇassati&quot; -- keeping in mind that death can come at any time, so as not to put off the work of practice.</dd>
 <dt><dfn>renunciants</dfn></dt>
@@ -363,6 +387,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## S
 
 <dl class="glossary-list">
+<dt><dfn>satisfaction</dfn> <span class="glossary-pali" lang="pi">(sukha)</span></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>Saṅgha</dfn> <span class="glossary-pali" lang="pi">(saṅgha)</span></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>seclusion</dfn> <span class="glossary-pali" lang="pi">(patisallana)</span></dt>
@@ -406,6 +432,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>the imperturbable</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āneñja&quot; -- a state of mind that does not waver. MN 122 names it as something a bhikkhu attends to, without saying which attainment it means.</dd>
+<dt><dfn>thinking and pondering</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
 <dt><dfn>thinking mind</dfn> <span class="glossary-pali" lang="pi">(mano)</span></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
 <dt><dfn>This is not mine, I am not this, this is not my self</dfn> <span class="glossary-pali" lang="pi">(netaṁ mama, nesohamasmi, na me so attā)</span></dt>
@@ -424,9 +452,11 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>undeclared</dfn> <span class="glossary-pali" lang="pi">(avyākata)</span></dt>
 <dd>A question the Buddha deliberately left unanswered -- not because he didn&#x27;t know, but because answering it wouldn&#x27;t help anyone actually practice.</dd>
 <dt><dfn>underlying tendency</dfn> <span class="glossary-pali" lang="pi">(anusaya)</span></dt>
-<dd>A reactive pattern that isn&#x27;t necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.</dd>
+<dd>This project&#x27;s rendering of &quot;anusaya&quot;: what lies underneath, waiting to come up. Like instincts, these are very old, well-practised habits that started long before this body.</dd>
 <dt><dfn>unwholesome</dfn> <span class="glossary-pali" lang="pi">(akusala)</span></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>unwise attention</dfn> <span class="glossary-pali" lang="pi">(ayoniso manasikāra)</span></dt>
+<dd>This project&#x27;s rendering of &quot;ayoniso manasikāra&quot;: paying attention in a way that leads nowhere worthwhile.</dd>
 </dl>
 
 ## W
@@ -435,9 +465,11 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>wearing away</dfn> <span class="glossary-pali" lang="pi">(khaya)</span></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn> <span class="glossary-pali" lang="pi">(kusala)</span></dt>
-<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise attention</dfn> <span class="glossary-pali" lang="pi">(yoniso manasikāra)</span></dt>
+<dd>This project&#x27;s rendering of &quot;yoniso manasikāra&quot;: paying attention in a way that leads somewhere worthwhile; paying attention to dissatisfaction.</dd>
 <dt><dfn>wise wanting</dfn></dt>
-<dd>Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.</dd>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. When the same Pali word, chanda, is unwholesome, the page says desire.</dd>
 <dt><dfn>wishful thinking</dfn> <span class="glossary-pali" lang="pi">(kāmacchanda)</span></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>with the stream</dfn></dt>

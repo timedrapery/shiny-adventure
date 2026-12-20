@@ -1,8 +1,8 @@
 This short text makes one claim, and then shows it three times.
 
-Think of all the giving and good deeds people do. They help, but they still
+Think of all the giving and good actions people do. They help, but they still
 keep a person in the round of becoming. All of them together are not worth a
-sixteenth part of friendliness developed until it frees the mind.
+sixteenth part of friendliness developed until it releases the heart.
 
 The Buddha gives three pictures. The moon outshines all the stars. The
 autumn sun, after the rains, burns away the dark. The morning star blazes
