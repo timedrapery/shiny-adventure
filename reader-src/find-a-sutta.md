@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 145 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 146 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -724,6 +724,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,182 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="vipers, killers, and a raft sn 35.238 āsīvisopama sutta a man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself. each image has a meaning. four truths and path · mind and senses">
+<h2><a href="../suttas/sn35-238-asivisopama-sutta/">Vipers, Killers, and a Raft</a></h2>
+<p class="sutta-card__reference">SN 35.238 · <span lang="pi">Āsīvisopama Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 911 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
+<p>A man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself. Each image has a meaning.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="seven relay chariots mn 24 rathavinīta sutta seven stages of purification are like seven relay chariots. each one carries you to the next, and none of them is the goal. four truths and path">
 <h2><a href="../suttas/mn24-rathavinita-sutta/">Seven Relay Chariots</a></h2>

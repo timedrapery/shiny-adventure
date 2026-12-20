@@ -16,10 +16,17 @@
       "translation": "the flood of becoming",
       "notes": "Shows a named member of the fourfold flood family.",
       "source": "SN 45.171"
+    },
+    {
+      "pali": "bhavoghassa",
+      "translation": "the flood of becoming",
+      "notes": "In SN 35.238 the four floods are the great stretch of water that the man crosses on a raft.",
+      "source": "SN 35.238"
     }
   ],
   "sutta_references": [
-    "SN 45.171"
+    "SN 45.171",
+    "SN 35.238"
   ],
   "tags": [
     "core-doctrine",

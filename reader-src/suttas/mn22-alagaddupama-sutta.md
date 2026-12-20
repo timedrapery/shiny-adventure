@@ -638,7 +638,7 @@ The second discourse is finished.
 
 - [← Like a Lump of Foam](sn22-95-phenapindupama-sutta.md)
 - [All suttas](index.md)
-- [Seven Relay Chariots →](mn24-rathavinita-sutta.md)
+- [Vipers, Killers, and a Raft →](sn35-238-asivisopama-sutta.md)
 
 </nav>
 
