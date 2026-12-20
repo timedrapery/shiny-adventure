@@ -124,7 +124,7 @@ The seventh discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Brighter Than All the Stars](iti27-mettabhavana-sutta.md)
+- [← Do Not Be Afraid of Doing Good](iti22-metta-sutta.md)
 - [All suttas](index.md)
 - [Like a Snake Shedding Its Skin →](snp1-1-uraga-sutta.md)
 

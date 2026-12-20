@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 116 translations in this collection, for someone new to this material.
+A suggested order for reading the 117 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -58,6 +58,7 @@ The core claim and the practical response to it, kept concrete.
 - [**The Dirty Cloth**](suttas/mn7-vattha-sutta.md) (MN 7, Vattha Sutta) — about 11 min · 1,903 words. A mind is like cloth: dye it while it is dirty and the colour comes out wrong. Ethics introduced through a simile instead of a rule list.
 - [**May All Beings Be Happy**](suttas/snp1-8-metta-sutta.md) (Snp 1.8, Metta Sutta) — about 2 min · 267 words. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
 - [**Brighter Than All the Stars**](suttas/iti27-mettabhavana-sutta.md) (Iti 27, Mettābhāvanā Sutta) — about 3 min · 456 words. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
+- [**Do Not Be Afraid of Doing Good**](suttas/iti22-metta-sutta.md) (Iti 22, Mettā Sutta) — about 2 min · 328 words. Do not be afraid of doing good: the Buddha recalls seven years of friendliness and the long good that came of giving, taming, and restraint.
 - [**Friendliness for the Snakes**](suttas/an4-67-ahiraja-sutta.md) (AN 4.67, Ahirāja Sutta) — about 3 min · 364 words. After a monk dies of a snakebite, the Buddha teaches friendliness toward snakes and all creatures, with a protection chant.
 - [**Like a Snake Shedding Its Skin**](suttas/snp1-1-uraga-sutta.md) (Snp 1.1, Uraga Sutta) — about 4 min · 606 words. Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.
 - [**The Highest Blessings**](suttas/snp2-4-mangala-sutta.md) (Snp 2.4, Maṅgala Sutta) — about 2 min · 302 words. A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.

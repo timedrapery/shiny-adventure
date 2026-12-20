@@ -144,7 +144,7 @@ The seventh discourse is finished.
 
 - [← May All Beings Be Happy](snp1-8-metta-sutta.md)
 - [All suttas](index.md)
-- [Friendliness for the Snakes →](an4-67-ahiraja-sutta.md)
+- [Do Not Be Afraid of Doing Good →](iti22-metta-sutta.md)
 
 </nav>
 

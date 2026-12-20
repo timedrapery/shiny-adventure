@@ -72,6 +72,7 @@ Majjhima texts.
    bhikkhus": the Buddha recalls seven years of developing friendliness and
    what came of it (`puññ-` verified four times, `mett-` twice). It pairs
    with Iti 27 and AN 4.67.
+   **Published 2026-12-20** as "Do Not Be Afraid of Doing Good".
 4. **Ud 4.1, Meghiya Sutta.** 763 Pali words. Meghiya leaves the Buddha to
    meditate alone in a mango grove and is overrun by thoughts. The Buddha
    names five things that ripen release of heart, starting with a good
