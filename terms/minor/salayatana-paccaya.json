@@ -3,16 +3,16 @@
   "normalized_term": "salayatana-paccaya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "six fields of experience as condition",
+  "preferred_translation": "six sense gates as condition",
   "definition": "A standard dependent-origination link expressed as a conditional relation.",
   "notes": "Use this record when the dependent-arising link is named compactly as salayatana-paccaya rather than quoted as the full salayatanapaccaya-phasso line. Keep the relation aligned with the repository's stable condition-language and prefer the dedicated full-line formula record when the canonical line itself is present.",
   "related_terms": [],
   "status": "reviewed",
-  "literal_meaning": "six fields of experience as condition",
+  "literal_meaning": "six sense gates as condition",
   "example_phrases": [
     {
       "pali": "saḷāyatanapaccayā phasso",
-      "translation": "the six fields of experience are the condition for contact",
+      "translation": "the six sense gates are the condition for contact",
       "notes": "Shows the forward-chain usage.",
       "source": "SN 12.2"
     }

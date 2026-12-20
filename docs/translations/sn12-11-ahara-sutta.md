@@ -18,7 +18,7 @@
   and the four members keep their governed compound renderings
   (`edible-food nutriment`, `contact nutriment`, `mental-intention nutriment`,
   `knowing nutriment`); `taṇhā` is `ignorant wanting`; `vedanā` is `feeling`;
-  `saḷāyatana` is `six fields of experience`; `saṅkhārā` is
+  `saḷāyatana` is `six sense gates`; `saṅkhārā` is
   `putting things together`; `viññāṇa` is `knowing`; and `nidāna` takes its
   recorded source-context rendering rather than the `link` default.
 - The source abridges the dependent-arising chain with `…pe…` at both ends.
@@ -74,11 +74,10 @@ contact produces it.
 And this contact, bhikkhus — what is its source? What is its origin? What is it
 born from? What produces it?
 
-The six fields of experience are its source, the six fields of experience are
-its origin; it is born from the six fields of experience, and the six fields of
-experience produce it.
+The six sense gates are its source, the six sense gates are its origin; it is
+born from the six sense gates, and the six sense gates produce it.
 
-And these six fields of experience, bhikkhus — what is their source? What is
+And these six sense gates, bhikkhus — what is their source? What is
 their origin? What are they born from? What produces them?
 
 Name-and-form is their source, name-and-form is their origin; they are born
@@ -108,8 +107,8 @@ and ignorance produces it.
 "Bhikkhus, so ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -124,8 +123,8 @@ But when ignorance completely fades and quenches, putting things together
 quenches.
 When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six fields of experience quench.
-When the six fields of experience quench, contact quenches.
+When name-and-form quenches, the six sense gates quench.
+When the six sense gates quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.

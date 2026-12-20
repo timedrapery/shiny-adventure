@@ -345,13 +345,13 @@ arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
 remembering; without depending on anything and without grasping at anything in
 the world.]"
 
-#### The Six Internal and External Sense Fields
+#### The Six Internal Sense Gates and External Sense Fields
 
 "Again, a bhikkhu remains observing dhammas among dhammas in the six internal
-and external sense fields.
+sense gates and external sense fields.
 
 And how does a bhikkhu remain observing dhammas among dhammas in the six
-internal and external sense fields?
+internal sense gates and external sense fields?
 
 A bhikkhu discerns the eye, visible forms, and the fetter that arises dependent
 on both. They also discern how an unarisen fetter arises, how an arisen fetter

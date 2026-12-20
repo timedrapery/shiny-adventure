@@ -375,8 +375,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>singleness of heart</dfn> <span class="glossary-pali" lang="pi">(cetaso-ekodibhava)</span></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
-<dt><dfn>six fields of experience</dfn> <span class="glossary-pali" lang="pi">(saḷāyatana)</span></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn> <span class="glossary-pali" lang="pi">(saḷāyatana)</span></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>soul</dfn> <span class="glossary-pali" lang="pi">(jīva)</span></dt>
 <dd>This translation&#x27;s rendering of &quot;jīva&quot; -- the felt sense of an inner self or life-essence. Whether it exists, and whether it&#x27;s the same as the body, is one of the questions MN 63 leaves undeclared.</dd>
 <dt><dfn>sphere of boundless knowing</dfn> <span class="glossary-pali" lang="pi">(viññāṇañcāyatana)</span></dt>

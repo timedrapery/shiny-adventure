@@ -14,9 +14,9 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**The Root of All Things**](mn1-mulapariyaya-sutta.md) — MN 1 · Mūlapariyāya Sutta · about 22 min · 3,939 words · Set 5. "The root of all things."
 - [**Seven Ways to Handle What Erodes the Mind**](mn2-sabbasava-sutta.md) — MN 2 · Sabbāsava Sutta · about 13 min · 2,184 words · Set 3. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development.
 - [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the colour comes out wrong.
-- [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,462 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
-- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,831 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
-- [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,831 words · Set 5. Who counts as a genuine practitioner?
+- [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,448 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
+- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,837 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
+- [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?
 - [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,459 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,770 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
 - [**Five Ways to Still a Thought**](mn20-vitakkasanthana-sutta.md) — MN 20 · Vitakkasaṇṭhāna Sutta · about 10 min · 1,628 words · Set 3. Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force.
@@ -38,24 +38,24 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**The Eightfold Path in Detail**](mn117-mahacattarisaka-sutta.md) — MN 117 · Mahācattārīsaka Sutta · about 12 min · 2,104 words · Set 5. A technical analysis of the eightfold path, factor by factor.
 - [**Remembering the Dhamma While Breathing In and Out**](mn118-anapanasati-sutta.md) — MN 118 · Ānāpānasati Sutta · about 12 min · 2,035 words · Set 3. Step-by-step instructions for remembering the Dhamma while breathing in and out.
 - [**Remembering Directed to the Body**](mn119-kayagatasati-sutta.md) — MN 119 · Kāyagatāsati Sutta · about 12 min · 2,087 words · Set 3. A long practice sequence directing remembering to breathing, movement, the body's contents and fate, deep unification of mind, resilience, and ten claimed results.
-- [**Emptiness, Step by Step**](mn121-culasunnata-sutta.md) — MN 121 · Cūḷasuññata Sutta · about 12 min · 2,057 words · Set 3. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
+- [**Emptiness, Step by Step**](mn121-culasunnata-sutta.md) — MN 121 · Cūḷasuññata Sutta · about 12 min · 2,053 words · Set 3. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
 - [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,241 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
-- [**The Six Fields of Experience**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six fields of experience.
+- [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six sense gates.
 - [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,487 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
-- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,068 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
+- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,062 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 
 - [**How Do You Cross the Flood?**](sn1-1-oghatara-sutta.md) — SN 1.1 · Oghataraṇa Sutta · about 1 min · 170 words · Set 2. A deity asks how the Buddha crossed a flood.
-- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 858 words · Set 4. The standard formula of dependent arising, defined term by term.
-- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 629 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
+- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 843 words · Set 4. The standard formula of dependent arising, defined term by term.
+- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 620 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
 - [**Between 'It Exists' and 'It Doesn't'**](sn12-15-kaccanagotta-sutta.md) — SN 12.15 · Kaccānagotta Sutta · about 3 min · 421 words · Set 4. One page, defining right view as the middle between "it exists" and "it doesn't."
-- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 579 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
+- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 576 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,270 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
 - [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
-- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 698 words · Set 4. An argument that runs the opposite way from what you expect.
-- [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,028 words · Set 4. How the Buddha found dependent arising, told in his own words.
+- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 694 words · Set 4. An argument that runs the opposite way from what you expect.
+- [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,021 words · Set 4. How the Buddha found dependent arising, told in his own words.
 - [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
@@ -100,7 +100,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,071 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,155 words · Set 2. A householder asks how to live well now and later.
-- [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,456 words · Set 3. Ten recognitions taught to a sick monk.
+- [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,458 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 8 min · 1,262 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
 - [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 552 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
 

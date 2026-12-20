@@ -141,6 +141,11 @@ that the governed term occurs. Read the segment.
   has nothing left for those questions to be about. Compare MN 131, which
   reaches a similar place from a different direction.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+`saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -4,10 +4,10 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "six stretchings out",
-  "preferred_translation": "six fields of experience",
+  "preferred_translation": "six sense gates",
   "alternative_translations": [
+    "six fields of experience",
     "six sense fields",
-    "sense field",
     "six sense bases",
     "six sense domains"
   ],
@@ -15,27 +15,22 @@
     "sense organs"
   ],
   "untranslated_preferred": false,
-  "definition": "The six fields of experience through which contact and knowing occur.",
-  "notes": "The project uses six fields of experience as the house default. The literal force is six stretchings out, from cha plus ayatana, while the preferred translation keeps the sixfold doctrinal structure readable without reducing the term to physical sense organs alone. The term should be heard as the sixfold experiential field through which contact becomes possible. The OSF glossary's field/base language supports retaining this sixfold experiential framing in dependent-arising passages. The Idappaccayatā practical talk profile reinforces the same lived-process handling by keeping the six fields tied to contact, feeling, and dukkha rather than to abstract faculty-metaphysics.",
+  "definition": "The six sense gates through which contact and knowing occur.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): saḷāyatana is 'the six sense gates', with eye gate, ear gate, and so on for the internal bases. The outer side keeps 'external sense fields', because sights and sounds are what come through the gates. 'Sense doors' stays where a text already uses it. The paragraph below records the earlier reasoning. The project uses six fields of experience as the house default. The literal force is six stretchings out, from cha plus ayatana, while the preferred translation keeps the sixfold doctrinal structure readable without reducing the term to physical sense organs alone. The term should be heard as the sixfold experiential field through which contact becomes possible. The OSF glossary's field/base language supports retaining this sixfold experiential framing in dependent-arising passages. The Idappaccayatā practical talk profile reinforces the same lived-process handling by keeping the six fields tied to contact, feeling, and dukkha rather than to abstract faculty-metaphysics.",
   "context_rules": [
     {
       "context": "In most doctrinal and dependent-origination contexts",
-      "rendering": "six fields of experience",
+      "rendering": "six sense gates",
       "notes": "Use this by default."
     },
     {
-      "context": "When the sixfold structure needs to be explicit in prose",
-      "rendering": "six fields of experience",
-      "notes": "Use when the doctrinal count should be clearly heard."
-    },
-    {
-      "context": "When the sense-based side of the term needs to be foregrounded explicitly",
-      "rendering": "six sense fields",
-      "notes": "Use this as a controlled alternate when the sensory structure should be made more explicit."
+      "context": "When a single internal base is named",
+      "rendering": "eye gate, ear gate, nose gate, tongue gate, body gate, mind gate",
+      "notes": "The outer side keeps 'external sense fields', because sights and sounds are what come through the gates."
     },
     {
       "context": "When the passage highlights the link from name-and-form into the arising of contact",
-      "rendering": "six fields of experience",
+      "rendering": "six sense gates",
       "notes": "Keep the term within the dependent-origination chain rather than treating it as isolated anatomy."
     }
   ],
@@ -64,19 +59,19 @@
   "example_phrases": [
     {
       "pali": "saḷāyatana paccayā phasso",
-      "translation": "six fields of experience are the condition for contact",
+      "translation": "six sense gates are the condition for contact",
       "notes": "Dependent-arising usage.",
       "source": "SN 12.2"
     },
     {
       "pali": "ajjhattikāni āyatanāni",
-      "translation": "the internal sense fields",
+      "translation": "the internal sense gates",
       "notes": "Shows how the broader āyatana family works.",
       "source": "MN 148"
     },
     {
       "pali": "nāmarūpapaccayā saḷāyatanaṃ",
-      "translation": "name-and-form is the condition for the six fields of experience",
+      "translation": "name-and-form is the condition for the six sense gates",
       "notes": "Upstream link in the standard sequence.",
       "source": "SN 12.2"
     }
@@ -108,7 +103,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'six fields of experience' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'six sense gates' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'sense organs' or other unrecorded alternates."

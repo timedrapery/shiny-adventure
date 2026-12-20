@@ -3,16 +3,16 @@
   "normalized_term": "salayatana-nirodha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "quenching of the six fields of experience",
+  "preferred_translation": "quenching of the six sense gates",
   "definition": "A dependent-origination link named on the side of cessation and quenching.",
   "notes": "Use this record when the reverse dependent-arising link is named compactly as salayatana-nirodha rather than quoted as the fuller reverse-line sentence. Keep the family aligned with the repository's quenching default for nirodha and prefer fuller reverse-sequence wording when the canonical sentence itself is present.",
   "related_terms": [],
   "status": "reviewed",
-  "literal_meaning": "quenching of the six fields of experience",
+  "literal_meaning": "quenching of the six sense gates",
   "example_phrases": [
     {
       "pali": "saḷāyatananirodhā phassanirodho",
-      "translation": "when the six fields of experience quench, contact quenches",
+      "translation": "when the six sense gates quench, contact quenches",
       "notes": "Shows the reverse-chain usage.",
       "source": "SN 12.2"
     }

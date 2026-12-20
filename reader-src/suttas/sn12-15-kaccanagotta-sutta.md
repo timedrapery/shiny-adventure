@@ -36,17 +36,17 @@ view extend?"
 ### Right View
 
 "Kaccāna, this world mostly relies on two opposing views: that things exist and
-that they do not. But for someone who truly sees the arising of the world with right
-discernment, the view of non-existence regarding the world does not occur. And
-for someone who truly sees the cessation of the world with right discernment,
-the view of existence regarding the world does not occur.
+that they do not. But for someone who truly sees the arising of the world with
+right discernment, the view of non-existence regarding the world does not occur.
+And for someone who truly sees the cessation of the world with right
+discernment, the view of existence regarding the world does not occur.
 
-This world is for the most part bound by approach, grasping, and
-insistence. But someone who — with regard to all that approach, grasping, fixation of the heart, insistence, and underlying tendency —
-does not approach, does not grasp, does not fixate on 'my self': they
-have no doubt or uncertainty. What arises is just suffering arising; what
-ceases is just suffering ceasing. Their knowledge of this is independent of
-others.
+This world is for the most part bound by approach, grasping, and insistence. But
+someone who — with regard to all that approach, grasping, fixation of the heart,
+insistence, and underlying tendency — does not approach, does not grasp, does
+not fixate on 'my self': they have no doubt or uncertainty. What arises is just
+suffering arising; what ceases is just suffering ceasing. Their knowledge of
+this is independent of others.
 
 This far, Kaccāna, is right view.
 
@@ -59,8 +59,8 @@ teaches the Dhamma by the middle:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense fields.
-The six sense fields are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -73,8 +73,8 @@ This is how this entire mass of dissatisfaction originates.
 With the remainderless fading and cessation of ignorance, putting things
 together ceases. With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense fields cease. With the cessation of the six sense
-fields, contact ceases. With the cessation of contact, feeling ceases.
+name-and-form, the six sense gates cease. With the cessation of the six sense
+gates, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
 cessation of ignorant wanting, grasping ceases. With the cessation of
 grasping, becoming ceases. With the cessation of becoming, birth
@@ -85,7 +85,7 @@ This is how this entire mass of dissatisfaction ceases.
 The fifth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (22)</summary>
+<summary>Words used in this translation (23)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -125,6 +125,8 @@ The fifth discourse is finished.
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>underlying tendency</dfn></dt>
@@ -139,7 +141,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-15-kaccanagotta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bb1531eb`
+- **Text last revised:** 2026-12-20 · body version `55fde794`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.15) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -175,6 +177,7 @@ The fifth discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[underlying tendency]: A reactive pattern that isn't necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -435,7 +435,7 @@ what Venerable Sāriputta had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Six Fields of Experience](mn137-salayatanavibhanga-sutta.md)
+- [← The Six Sense Gates](mn137-salayatanavibhanga-sutta.md)
 - [All suttas](index.md)
 - [The Eightfold Path in Detail →](mn117-mahacattarisaka-sutta.md)
 

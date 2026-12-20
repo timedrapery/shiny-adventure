@@ -57,14 +57,14 @@ FORMULA_TERMS = [
 
 EXPECTED_PREFERRED_TRANSLATIONS = {
     "ayatana": "field",
-    "salayatana": "six fields of experience",
+    "salayatana": "six sense gates",
     "phassa": "contact",
-    "cakkhayatana": "eye sense field",
-    "sotayatana": "ear sense field",
-    "ghanayatana": "nose sense field",
-    "jivhayatana": "tongue sense field",
-    "kayayatana": "body sense field",
-    "manayatana": "mind sense field",
+    "cakkhayatana": "eye gate",
+    "sotayatana": "ear gate",
+    "ghanayatana": "nose gate",
+    "jivhayatana": "tongue gate",
+    "kayayatana": "body gate",
+    "manayatana": "mind gate",
     "rupayatana": "form sense field",
     "saddayatana": "sound sense field",
     "gandhayatana": "odor sense field",
@@ -77,8 +77,8 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "jivha-samphassa": "tongue-contact",
     "kaya-samphassa": "body-contact",
     "mano-samphassa": "mind-contact",
-    "namarupapaccaya-salayatanam": "name-and-form is the condition for the six fields of experience",
-    "salayatanapaccaya-phasso": "the six fields of experience are the condition for contact",
+    "namarupapaccaya-salayatanam": "name-and-form is the condition for the six sense gates",
+    "salayatanapaccaya-phasso": "the six sense gates are the condition for contact",
     "phassapaccaya-vedana": "contact is the condition for feeling",
 }
 
@@ -121,8 +121,8 @@ def contact_chain_identity_missing(terms: dict[str, dict[str, object]]) -> list[
     expectations = {
         "salayatana": ["contact"],
         "phassa": ["sense field", "earliest practical pivot"],
-        "namarupapaccaya-salayatanam": ["six fields of experience"],
-        "salayatanapaccaya-phasso": ["six fields of experience", "contact"],
+        "namarupapaccaya-salayatanam": ["six sense gates"],
+        "salayatanapaccaya-phasso": ["six sense gates", "contact"],
         "phassapaccaya-vedana": ["contact", "feeling"],
     }
     for stem, tokens in expectations.items():

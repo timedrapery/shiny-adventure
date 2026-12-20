@@ -14,15 +14,15 @@
       "revised_on": "2026-12-20"
     },
     "mn9": {
-      "body_sha256": "00af39abacdf6333e3a4f0dfda999c0b1bdb7ed66d74bf15079e9fb1c10e937b",
+      "body_sha256": "5e51f675453f9cc9f4e07d2f16701c6fdf2ae58f8a06903397e53fd4a0156630",
       "revised_on": "2026-12-20"
     },
     "mn10": {
-      "body_sha256": "75cf9b96e0e0e5c5a3282e07e57abc5353a5faab35dd40a24ad0b9d28ec6449a",
+      "body_sha256": "d590e413eb2c5c4ee660b68f2d1938420932e0676f9eae1ba780928508f32126",
       "revised_on": "2026-12-20"
     },
     "mn11": {
-      "body_sha256": "3d9f4a6fe764ecd62b27094007caf6f904246dcf7e87940191af3cc8d147b84e",
+      "body_sha256": "40d25d577fb01fdae1cb89d76a48944e701cdbc79ad5f1e22abd09fe12cc7045",
       "revised_on": "2026-12-20"
     },
     "mn18": {
@@ -54,7 +54,7 @@
       "revised_on": "2026-12-20"
     },
     "mn38": {
-      "body_sha256": "07e95f3f6bf2fc88ced73b059bb88dedecf83554c43cbe3c5900e6a18dbd6077",
+      "body_sha256": "71ccf5d0861fc355fc8a2575d4722c15dcfbb79299d051d68776d472d1cb166b",
       "revised_on": "2026-12-20"
     },
     "mn39": {
@@ -110,7 +110,7 @@
       "revised_on": "2026-12-20"
     },
     "mn121": {
-      "body_sha256": "92cff1b5f9739fe34c857416f50de39a9cc1a11e2c86c7d5ed95b97a567509be",
+      "body_sha256": "8f198b7dd1f06b03121239fa7cd748e8a84cb8ed223af45b834b76f93013910d",
       "revised_on": "2026-12-20"
     },
     "mn122": {
@@ -122,7 +122,7 @@
       "revised_on": "2026-12-16"
     },
     "mn137": {
-      "body_sha256": "989f95ade6cde96f36c407922555bce28388c0962340c2ebf4322f7823a8444b",
+      "body_sha256": "a272054e78c9fcf24c25a9158d654aa9a1aee91d8c65b633bba765c0cee1e712",
       "revised_on": "2026-12-20"
     },
     "mn141": {
@@ -130,19 +130,19 @@
       "revised_on": "2026-12-20"
     },
     "mn148": {
-      "body_sha256": "59fbaa454f0fec8dd929cfc40a1143a20db554fbd21a0e3892e0293952708f5e",
+      "body_sha256": "fed8c01455dfdc013576d3c03976f91b46ccd205a0a15f4300b06131d38ad229",
       "revised_on": "2026-12-20"
     },
     "sn12_11": {
-      "body_sha256": "772796fa83b03b836760d3c50bd0e04a48da159be9129a98fd3f45b9f79a4912",
+      "body_sha256": "348cd6994762c555fb7666349765fde82ca02e9aa217849ad42ac8bd63cf26cf",
       "revised_on": "2026-12-20"
     },
     "sn12_61": {
-      "body_sha256": "a42ac627fc52e9594a143b2af71b2e466fdb4fdc37ca1d9631cc8926801aa903",
+      "body_sha256": "0bbc1a384baf75fd86be99abe15d1a92a6ab25abfa599d0bf475fbb8f949f9d7",
       "revised_on": "2026-12-20"
     },
     "sn12_15": {
-      "body_sha256": "bb1531eba4b32db13819cc931e8b8e40f92e03d7d8aa51d81bde3ecd3fe246d7",
+      "body_sha256": "55fde794becbf4342c3f56d73c4b971576cf7171aea6130b5bca578f583ff6a9",
       "revised_on": "2026-12-20"
     },
     "sn12_44": {
@@ -150,19 +150,19 @@
       "revised_on": "2026-12-20"
     },
     "sn12_23": {
-      "body_sha256": "e82dbf117eb61f975ceefce27155a7494a7a22f131b72025010c16f0b8da1e69",
+      "body_sha256": "11439dd53cdb40923beb10f2509ecc3797960287ff9e68970b1e10aaeada094f",
       "revised_on": "2026-12-20"
     },
     "sn12_2": {
-      "body_sha256": "60b93edf2a7fb07868e13f859723369009d028b75cc200a2b7b00e2aa89d64ec",
+      "body_sha256": "fc4ef6c2c7dc1b3da0e51f105a635c9dd23f8a5822ebac5411ea495255470d2c",
       "revised_on": "2026-12-20"
     },
     "sn12_20": {
-      "body_sha256": "3db78df4a739eac250177a6232f5210b1459569d31a9d2ebb51ac5287b732f7f",
+      "body_sha256": "9a1be80edae795e0d99b4281b26e787236d57a2ca21bf422d1b8c173a09c064e",
       "revised_on": "2026-12-20"
     },
     "sn12_65": {
-      "body_sha256": "db7e1ca25ddde0aee9e8319d3fd93910ce90c647bf60aa2c2ad723f613c39372",
+      "body_sha256": "e5fc5bb5d4a7079a32c43fee75f189c6ff3ad32104ee2009d0f1a7f95f8bdda9",
       "revised_on": "2026-12-20"
     },
     "sn51_13": {
@@ -318,7 +318,7 @@
       "revised_on": "2026-12-16"
     },
     "an10_60": {
-      "body_sha256": "5ba38723f68d43533575d63c91e3501d3eb053c14f431975350194d84fd76a41",
+      "body_sha256": "72acbde62e1d954696c76480f4a2c9b757e1924c90bb817a88dd8dafd5855eb8",
       "revised_on": "2026-12-20"
     },
     "an11_9": {

@@ -12,7 +12,7 @@
     "smell"
   ],
   "untranslated_preferred": false,
-  "definition": "The nose as a sense faculty within the six sense fields.",
+  "definition": "The nose as a sense faculty within the six sense gates.",
   "notes": "The project prefers nose as the direct default. Olfactory faculty is acceptable in technical prose where the analytical role matters more than ordinary idiom. The OSF glossary confirms nose as the house default and records olfactory faculty as a tolerated alternate.",
   "context_rules": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "pali": "ghānāyatana",
-      "translation": "the nose sense field",
+      "translation": "the nose gate",
       "notes": "Shows the term inside āyatana analysis.",
       "source": "MN 148"
     }
@@ -61,7 +61,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports keeping nose as the house default for the nose faculty within the six sense fields."
+      "scope": "Supports keeping nose as the house default for the nose faculty within the six sense gates."
     }
   ],
   "translation_policy": {

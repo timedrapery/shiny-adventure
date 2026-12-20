@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "body sphere",
-  "preferred_translation": "body sense field",
+  "preferred_translation": "body gate",
   "alternative_translations": [
+    "body sense field",
     "body cognitive realm"
   ],
   "discouraged_translations": [
@@ -13,15 +14,15 @@
   ],
   "untranslated_preferred": false,
   "definition": "The body as one of the sense fields.",
-  "notes": "Keeps the internal body field aligned with the ayatana family under sense-field language and pairs it with tangibles and body-contact rather than letting base-language become the unmarked default.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): the internal bases are sense gates, so this is the 'body gate'. The paragraph below records the earlier reasoning. Keeps the internal body field aligned with the ayatana family under sense-field language and pairs it with tangibles and body-contact rather than letting base-language become the unmarked default.",
   "related_terms": [
     "photthabbatana",
     "kaya-samphassa"
   ],
   "example_phrases": [
     {
-      "pali": "k\u0101y\u0101yatana\u1e43",
-      "translation": "the body sense field",
+      "pali": "kāyāyatanaṃ",
+      "translation": "the body gate",
       "notes": "Shows the internal field in the twelve-field analysis.",
       "source": "MN 148"
     }

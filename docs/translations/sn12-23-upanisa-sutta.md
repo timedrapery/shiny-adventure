@@ -78,8 +78,8 @@ as they are, bhikkhus?
 
 You should say: 'Collectedness.'
 
-Bhikkhus, I say that collectedness has a vital condition — it does not
-lack a vital condition. And what is the vital condition for collectedness, bhikkhus?
+Bhikkhus, I say that collectedness has a vital condition — it does not lack a
+vital condition. And what is the vital condition for collectedness, bhikkhus?
 
 You should say: 'Satisfaction.'
 
@@ -143,11 +143,11 @@ You should say: 'Contact.'
 Bhikkhus, I say that contact has a vital condition — it does not lack a vital
 condition. And what is the vital condition for contact, bhikkhus?
 
-You should say: 'The six sense fields.'
+You should say: 'The six sense gates.'
 
-Bhikkhus, I say that the six sense fields have a vital condition — they do not
+Bhikkhus, I say that the six sense gates have a vital condition — they do not
 lack a vital condition. And what is the vital condition for the six sense
-fields, bhikkhus?
+gates, bhikkhus?
 
 You should say: 'Name-and-form.'
 
@@ -174,8 +174,8 @@ So, bhikkhus:
 Ignorance is the vital condition for putting things together.
 Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
-Name-and-form is the vital condition for the six sense fields.
-The six sense fields are the vital condition for contact.
+Name-and-form is the vital condition for the six sense gates.
+The six sense gates are the vital condition for contact.
 Contact is the vital condition for feeling.
 Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
@@ -209,8 +209,8 @@ In the same way, bhikkhus:
 Ignorance is the vital condition for putting things together.
 Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
-Name-and-form is the vital condition for the six sense fields.
-The six sense fields are the vital condition for contact.
+Name-and-form is the vital condition for the six sense gates.
+The six sense gates are the vital condition for contact.
 Contact is the vital condition for feeling.
 Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.

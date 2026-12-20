@@ -13,7 +13,7 @@
     "voice"
   ],
   "untranslated_preferred": false,
-  "definition": "A sound as the object of the ear within the six sense fields.",
+  "definition": "A sound as the object of the ear within the six sense gates.",
   "notes": "The project prefers sound because it is direct and covers the full range of auditory objects. Noise is acceptable only when the context clearly points to harshness or disturbance, while voice is too narrow for default use. The OSF glossary confirms sound as the house default and records noise as a context-limited alternate.",
   "context_rules": [
     {

@@ -7,7 +7,7 @@
 
 *MN 121, the Cūḷasuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,057 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,053 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -213,13 +213,13 @@ They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of nothingness are not present here. Whatever
 disturbances there would be dependent on the recognition of the sphere of
 neither-recognition-nor-non-recognition are not present here. There is only
-this much disturbance: the six fields of experience that depend on this very
+this much disturbance: the six sense gates that depend on this very
 body and are conditioned by life.'
 
 They discern: 'This field of recognition is empty of the recognition of the
 sphere of nothingness.' They discern: 'This field of recognition is empty of
 the recognition of the sphere of neither-recognition-nor-non-recognition. There
-is only this that is not empty: the six fields of experience that depend on
+is only this that is not empty: the six sense gates that depend on
 this very body and are conditioned by life.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
@@ -248,13 +248,13 @@ They discern: 'Whatever disturbances there would be dependent on the sensual
 outflow are not present here. Whatever disturbances there would be dependent on
 the outflow of becoming are not present here. Whatever disturbances there would
 be dependent on the outflow of ignorance are not present here. There is only
-this much disturbance: the six fields of experience that depend on this very
+this much disturbance: the six sense gates that depend on this very
 body and are conditioned by life.'
 
 They discern: 'This field of recognition is empty of the sensual outflow.' They
 discern: 'This field of recognition is empty of the outflow of becoming.' They
 discern: 'This field of recognition is empty of the outflow of ignorance. There
-is only this that is not empty: the six fields of experience that depend on
+is only this that is not empty: the six sense gates that depend on
 this very body and are conditioned by life.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
@@ -325,8 +325,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -341,7 +341,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn121-culasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `92cff1b5`
+- **Text last revised:** 2026-12-20 · body version `8f198b7d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -374,7 +374,7 @@ The first discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.

@@ -7,7 +7,7 @@
 
 *MN 11, the Cūḷasīhanāda Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,831 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,826 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -43,9 +43,9 @@ The Buddha said this:
 
 ### The Lion's Roar
 
-"Bhikkhus, only here is there a renunciant; only here a second renunciant; only here
-a third renunciant; only here a fourth renunciant. Other schools are empty of
-renunciants.
+"Bhikkhus, only here is there a renunciant; only here a second renunciant; only
+here a third renunciant; only here a fourth renunciant. Other schools are empty
+of renunciants.
 
 Bhikkhus, that is how you should rightly roar your lion's roar.
 
@@ -140,8 +140,8 @@ non-becoming.
 Any renunciants or brahmins who cleave to the view of becoming, who have gone
 over to it and hold to it, are opposed to the view of non-becoming.
 
-Any renunciants or brahmins who cleave to the view of non-becoming, who have gone
-over to it and hold to it, are opposed to the view of becoming.
+Any renunciants or brahmins who cleave to the view of non-becoming, who have
+gone over to it and hold to it, are opposed to the view of becoming.
 
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
@@ -151,14 +151,13 @@ they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
 
-Any renunciants or brahmins who do discern, as they have come to be, the arising,
-the vanishing, the gratification, the danger, and the escape of these two
-views — they are free of passion, free of aversion, free of delusion, free of
-ignorant wanting, they do not grasp at things, they understand, they
-neither favour nor oppose, they enjoy and delight in non-proliferation. They
-are freed from birth, ageing, and death, from sorrow, lamentation,
-dissatisfaction, distress, and despair. They are freed from dissatisfaction, I
-say.
+Any renunciants or brahmins who do discern, as they have come to be, the
+arising, the vanishing, the gratification, the danger, and the escape of these
+two views — they are free of passion, free of aversion, free of delusion, free
+of ignorant wanting, they do not grasp at things, they understand, they neither
+favour nor oppose, they enjoy and delight in non-proliferation. They are freed
+from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
+distress, and despair. They are freed from dissatisfaction, I say.
 
 ### The Four Kinds of Grasping
 
@@ -170,36 +169,36 @@ Grasping at sensuality, grasping at views, grasping at habits and
 observances, and grasping at self-doctrine.
 
 There are some renunciants and brahmins, bhikkhus, who claim to teach the full
-understanding of all grasping. They do not rightly describe the
-full understanding of all grasping: they describe the full
-understanding of grasping at sensuality, but not of grasping at views, not of grasping at habits and observances, not of grasping at
-self-doctrine.
+understanding of all grasping. They do not rightly describe the full
+understanding of all grasping: they describe the full understanding of grasping
+at sensuality, but not of grasping at views, not of grasping at habits and
+observances, not of grasping at self-doctrine.
 
 Why is that?
 
-Because those good renunciants and brahmins do not discern three of these as they
-have come to be. So although they claim to teach the full understanding of all
-grasping, they do not rightly describe it.
+Because those good renunciants and brahmins do not discern three of these as
+they have come to be. So although they claim to teach the full understanding of
+all grasping, they do not rightly describe it.
 
-There are some renunciants and brahmins who claim to teach the full understanding
-of all grasping. They describe the full understanding of grasping at
-sensuality and of grasping at views, but not of grasping at habits
-and observances, not of grasping at self-doctrine.
+There are some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They describe the full understanding of grasping
+at sensuality and of grasping at views, but not of grasping at habits and
+observances, not of grasping at self-doctrine.
 
 Why is that?
 
 Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
-There are some renunciants and brahmins who claim to teach the full understanding
-of all grasping. They describe the full understanding of grasping at
-sensuality, of grasping at views, and of grasping at habits and
-observances, but not of grasping at self-doctrine.
+There are some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They describe the full understanding of grasping
+at sensuality, of grasping at views, and of grasping at habits and observances,
+but not of grasping at self-doctrine.
 
 Why is that?
 
-Because those good renunciants and brahmins do not discern one of these as it has
-come to be.
+Because those good renunciants and brahmins do not discern one of these as it
+has come to be.
 
 ### Why Confidence There Does Not Lead Anywhere
 
@@ -215,9 +214,10 @@ Because, bhikkhus, that is what happens in a Dhamma and discipline badly
 declared, badly proclaimed, not leading out, not conducive to peace, not
 declared by a fully awakened one.
 
-But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming
-to teach the full understanding of all grasping, does rightly
-describe it: he describes the full understanding of grasping at sensuality, of grasping at views, of grasping at habits and observances, and of grasping at self-doctrine.
+But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming to
+teach the full understanding of all grasping, does rightly describe it: he
+describes the full understanding of grasping at sensuality, of grasping at
+views, of grasping at habits and observances, and of grasping at self-doctrine.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said to be rightly directed; confidence in the Dhamma is said to be rightly
@@ -253,11 +253,11 @@ contact produces it.
 And this contact, bhikkhus — what is its source? What is its origin? What is it
 born from? What produces it?
 
-The six fields of experience are its source, the six fields of experience are
-its origin; it is born from the six fields of experience, and the six fields
-of experience produce it.
+The six sense gates are its source, the six sense gates are
+its origin; it is born from the six sense gates, and the six sense
+gates produce it.
 
-And these six fields of experience, bhikkhus — what is their source? What is
+And these six sense gates, bhikkhus — what is their source? What is
 their origin? What are they born from? What produces them?
 
 Name-and-form is their source, name-and-form is their origin; they are born
@@ -352,8 +352,8 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 </dl>
@@ -364,7 +364,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3d9f4a6f`
+- **Text last revised:** 2026-12-20 · body version `40d25d57`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -375,7 +375,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - [← The Five Lower Fetters](mn64-mahamalukya-sutta.md)
 - [All suttas](index.md)
-- [The Six Fields of Experience →](mn137-salayatanavibhanga-sutta.md)
+- [The Six Sense Gates →](mn137-salayatanavibhanga-sutta.md)
 
 </nav>
 
@@ -405,5 +405,5 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

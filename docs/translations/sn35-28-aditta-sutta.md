@@ -15,7 +15,7 @@
   is rendered `release`; `āsava` is rendered `outflow`; and `citta` is
   rendered `heart`.
 - This edition treats SN 35.28 as the repository's control surface for the
-  burning-fire formula across all six sense fields, the threefold fire of
+  burning-fire formula across all six sense gates, the threefold fire of
   passion, aversion, and delusion, and the disenchantment-fading-release arc.
 - This is the first stable study edition of the repository's SN 35.28
   translation surface.

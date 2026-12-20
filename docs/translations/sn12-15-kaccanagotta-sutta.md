@@ -34,17 +34,17 @@ view extend?"
 ### Right View
 
 "Kaccāna, this world mostly relies on two opposing views: that things exist and
-that they do not. But for someone who truly sees the arising of the world with right
-discernment, the view of non-existence regarding the world does not occur. And
-for someone who truly sees the cessation of the world with right discernment,
-the view of existence regarding the world does not occur.
+that they do not. But for someone who truly sees the arising of the world with
+right discernment, the view of non-existence regarding the world does not occur.
+And for someone who truly sees the cessation of the world with right
+discernment, the view of existence regarding the world does not occur.
 
-This world is for the most part bound by approach, grasping, and
-insistence. But someone who — with regard to all that approach, grasping, fixation of the heart, insistence, and underlying tendency —
-does not approach, does not grasp, does not fixate on 'my self': they
-have no doubt or uncertainty. What arises is just suffering arising; what
-ceases is just suffering ceasing. Their knowledge of this is independent of
-others.
+This world is for the most part bound by approach, grasping, and insistence. But
+someone who — with regard to all that approach, grasping, fixation of the heart,
+insistence, and underlying tendency — does not approach, does not grasp, does
+not fixate on 'my self': they have no doubt or uncertainty. What arises is just
+suffering arising; what ceases is just suffering ceasing. Their knowledge of
+this is independent of others.
 
 This far, Kaccāna, is right view.
 
@@ -57,8 +57,8 @@ teaches the Dhamma by the middle:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense fields.
-The six sense fields are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -71,8 +71,8 @@ This is how this entire mass of dissatisfaction originates.
 With the remainderless fading and cessation of ignorance, putting things
 together ceases. With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense fields cease. With the cessation of the six sense
-fields, contact ceases. With the cessation of contact, feeling ceases.
+name-and-form, the six sense gates cease. With the cessation of the six sense
+gates, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
 cessation of ignorant wanting, grasping ceases. With the cessation of
 grasping, becoming ceases. With the cessation of becoming, birth

@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "nose sphere",
-  "preferred_translation": "nose sense field",
+  "preferred_translation": "nose gate",
   "alternative_translations": [
+    "nose sense field",
     "nose cognitive realm"
   ],
   "discouraged_translations": [
@@ -13,15 +14,15 @@
   ],
   "untranslated_preferred": false,
   "definition": "The nose as one of the sense fields.",
-  "notes": "Keeps the internal nose field aligned with the ayatana family under sense-field language and pairs it with odors and nose-contact rather than letting base-language become the unmarked default.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): the internal bases are sense gates, so this is the 'nose gate'. The paragraph below records the earlier reasoning. Keeps the internal nose field aligned with the ayatana family under sense-field language and pairs it with odors and nose-contact rather than letting base-language become the unmarked default.",
   "related_terms": [
     "gandhayatana",
     "ghana-samphassa"
   ],
   "example_phrases": [
     {
-      "pali": "gh\u0101n\u0101yatana\u1e43",
-      "translation": "the nose sense field",
+      "pali": "ghānāyatanaṃ",
+      "translation": "the nose gate",
       "notes": "Shows the internal field in the twelve-field analysis.",
       "source": "MN 148"
     }

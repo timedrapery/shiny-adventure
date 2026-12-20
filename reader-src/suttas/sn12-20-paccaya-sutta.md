@@ -7,7 +7,7 @@
 
 *SN 12.20, the Paccaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 579 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 576 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -62,8 +62,8 @@ The same holds at every other step:
 - Ignorant wanting is the condition for grasping.
 - Feeling is the condition for ignorant wanting.
 - Contact is the condition for feeling.
-- The six fields of experience are the condition for contact.
-- Name-and-form is the condition for the six fields of experience.
+- The six sense gates are the condition for contact.
+- Name-and-form is the condition for the six sense gates.
 - Knowing is the condition for name-and-form.
 - Putting things together is the condition for knowing.
 - Ignorance is the condition for putting things together.
@@ -94,7 +94,7 @@ So is every other item in the sequence:
 - ignorant wanting
 - feeling
 - contact
-- the six fields of experience
+- the six sense gates
 - name-and-form
 - knowing
 - putting things together
@@ -176,8 +176,8 @@ The tenth discourse is finished.
 <dd>That the same conditions reliably lead to the same results. Paired with the phrase above; the two say one thing from two sides.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>stability of the pattern</dfn></dt>
 <dd>That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.</dd>
 <dt><dfn>suchness</dfn></dt>
@@ -192,7 +192,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-20-paccaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3db78df4`
+- **Text last revised:** 2026-12-20 · body version `9a1be80e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.20) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -229,7 +229,7 @@ The tenth discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[regularity of the pattern]: That the same conditions reliably lead to the same results. Paired with the phrase above; the two say one thing from two sides.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[stability of the pattern]: That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.
 *[suchness]: This project's rendering of "tathatā": things are just as they are, and not otherwise. The word stops anyone turning the pattern into a hidden essence.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

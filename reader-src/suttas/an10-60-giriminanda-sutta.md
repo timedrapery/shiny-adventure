@@ -7,7 +7,7 @@
 
 *AN 10.60, the Girimānanda Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,456 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,458 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -83,7 +83,8 @@ not-self, the nose is not-self, smells are not-self, the tongue is not-self,
 tastes are not-self, the body is not-self, touches are not-self, the thinking
 mind is not-self, ideas are not-self.'
 
-They remain observing not-self in the six inner and outer sense fields.
+They remain observing not-self in the six inner sense gates and outer sense
+fields.
 
 Ānanda, this is called the recognition of not-self.
 
@@ -315,7 +316,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5ba38723`
+- **Text last revised:** 2026-12-20 · body version `72acbde6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

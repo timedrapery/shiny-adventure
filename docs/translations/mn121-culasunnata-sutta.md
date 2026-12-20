@@ -194,13 +194,13 @@ They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of nothingness are not present here. Whatever
 disturbances there would be dependent on the recognition of the sphere of
 neither-recognition-nor-non-recognition are not present here. There is only
-this much disturbance: the six fields of experience that depend on this very
+this much disturbance: the six sense gates that depend on this very
 body and are conditioned by life.'
 
 They discern: 'This field of recognition is empty of the recognition of the
 sphere of nothingness.' They discern: 'This field of recognition is empty of
 the recognition of the sphere of neither-recognition-nor-non-recognition. There
-is only this that is not empty: the six fields of experience that depend on
+is only this that is not empty: the six sense gates that depend on
 this very body and are conditioned by life.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
@@ -229,13 +229,13 @@ They discern: 'Whatever disturbances there would be dependent on the sensual
 outflow are not present here. Whatever disturbances there would be dependent on
 the outflow of becoming are not present here. Whatever disturbances there would
 be dependent on the outflow of ignorance are not present here. There is only
-this much disturbance: the six fields of experience that depend on this very
+this much disturbance: the six sense gates that depend on this very
 body and are conditioned by life.'
 
 They discern: 'This field of recognition is empty of the sensual outflow.' They
 discern: 'This field of recognition is empty of the outflow of becoming.' They
 discern: 'This field of recognition is empty of the outflow of ignorance. There
-is only this that is not empty: the six fields of experience that depend on
+is only this that is not empty: the six sense gates that depend on
 this very body and are conditioned by life.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 

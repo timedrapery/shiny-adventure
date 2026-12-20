@@ -12,7 +12,7 @@
     "taste"
   ],
   "untranslated_preferred": false,
-  "definition": "The tongue as a sense faculty within the six sense fields.",
+  "definition": "The tongue as a sense faculty within the six sense gates.",
   "notes": "The project prefers tongue as the plain default. Gustatory faculty is acceptable in technical explanation when the sense-base role needs to be explicit. The OSF glossary confirms tongue as the house default and records gustatory faculty as a tolerated alternate.",
   "context_rules": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "pali": "jivhāyatana",
-      "translation": "the tongue sense field",
+      "translation": "the tongue gate",
       "notes": "Shows the term inside āyatana analysis.",
       "source": "MN 148"
     }
@@ -61,7 +61,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports keeping tongue as the house default for the tongue faculty within the six sense fields."
+      "scope": "Supports keeping tongue as the house default for the tongue faculty within the six sense gates."
     }
   ],
   "translation_policy": {

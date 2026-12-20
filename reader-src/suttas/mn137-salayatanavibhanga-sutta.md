@@ -3,7 +3,7 @@
      not this one. Newcomer guidance comes from includes/newcomer-guides;
      legacy reader introductions are preserved across regeneration. -->
 
-# The Six Fields of Experience
+# The Six Sense Gates
 
 *MN 137, the Saḷāyatanavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
@@ -49,7 +49,7 @@ attend well, and I will speak."
 
 The Buddha said this:
 
-"'The six internal sense fields are to be known, the six external sense fields
+"'The six internal sense gates are to be known, the six external sense fields
 are to be known, the six classes of knowing are to be known, the six classes of
 contact are to be known, the eighteen mental explorations are to be known, the
 thirty-six positions are to be known, and here, supported by this, you should
@@ -58,12 +58,12 @@ person cultivates, cultivating which a teacher is fit to instruct a group.'
 
 That is the summary of the analysis of the six fields.
 
-### The Six Internal Sense Fields
+### The Six Internal Sense Gates
 
-"'The six internal sense fields should be known' was said. Why was that said?
+"'The six internal sense gates should be known' was said. Why was that said?
 
-'The eye field, ear field, nose field, tongue field, body field, and mind
-field: these are the six internal sense fields to be known.'
+'The eye gate, ear gate, nose gate, tongue gate, body gate, and mind
+gate: these are the six internal sense gates to be known.'
 
 That is why it was said.
 
@@ -451,7 +451,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn137-salayatanavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `989f95ad`
+- **Text last revised:** 2026-12-20 · body version `a272054e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20137) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

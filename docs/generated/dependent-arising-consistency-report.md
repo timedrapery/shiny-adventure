@@ -6,7 +6,7 @@
 - `saṅkhārā`: default `putting things together`; alternates `what has been put together, what is put together, conditioned thing, construction, fabrication, putting-together activities`; discouraged `choices, volitional formations`
 - `viññāṇa`: default `knowing`; alternates `consciousness, awareness`; discouraged `pure awareness, witness consciousness, self, soul, sentience`
 - `nāmarūpa`: default `name-and-form`; alternates `naming and materiality, mental and physical phenomena, mental and physical objects of consciousness, mind and body`; discouraged `body and mind`
-- `saḷāyatana`: default `six fields of experience`; alternates `six sense fields, sense field, six sense bases, six sense domains`; discouraged `sense organs`
+- `saḷāyatana`: default `six sense gates`; alternates `six fields of experience, six sense fields, six sense bases, six sense domains`; discouraged `sense organs`
 - `phassa`: default `contact`; alternates `touch`; discouraged `sensation, touching, encounter`
 - `vedanā`: default `feeling`; alternates `felt experience, feeling tone, sensation`; discouraged `emotion, mood, affect`
 - `taṇhā`: default `ignorant wanting`; alternates `craving, thirst, excitement about getting things, wanting something you can't have right now`; discouraged `desire, attachment`
@@ -24,8 +24,8 @@
 - `avijjāpaccayā saṅkhārā`: `ignorance is the condition for putting things together`
 - `saṅkhārapaccayā viññāṇaṃ`: `putting things together is the condition for knowing`
 - `viññāṇapaccayā nāmarūpaṃ`: `knowing is the condition for name-and-form`
-- `nāmarūpapaccayā saḷāyatanaṃ`: `name-and-form is the condition for the six fields of experience`
-- `saḷāyatanapaccayā phasso`: `the six fields of experience are the condition for contact`
+- `nāmarūpapaccayā saḷāyatanaṃ`: `name-and-form is the condition for the six sense gates`
+- `saḷāyatanapaccayā phasso`: `the six sense gates are the condition for contact`
 - `phassapaccayā vedanā`: `contact is the condition for feeling`
 - `vedanāpaccayā taṇhā`: `feeling is the condition for ignorant wanting`
 - `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for grasping`

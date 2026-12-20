@@ -9,8 +9,7 @@
 - Source basis: the Pali text of MN 148 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
-  `āyatana` is rendered `field`; `saḷāyatana` remains `six fields of
-  experience`; `viññāṇa` is rendered `knowing`; `phassa` is rendered
+  `āyatana` is rendered `field`; `saḷāyatana` remains `six sense gates`; `viññāṇa` is rendered `knowing`; `phassa` is rendered
   `contact`; `vedanā` is `feeling` in the main chain and in the three
   register lines, `pleasant feeling`, `unpleasant feeling`, and `mixed
   feeling`; `taṇhā` is rendered `ignorant wanting`; `sakkāya` is rendered
@@ -46,19 +45,19 @@ The Buddha said this:
 
 ### The Six Sets of Six
 
-"The six internal sense fields are to be known. The six external sense fields are to be
-known. The six classes of knowing are to be known. The six classes of contact
-are to be known. The six classes of feeling are to be known. The six
+"The six internal sense gates are to be known. The six external sense fields are
+to be known. The six classes of knowing are to be known. The six classes of
+contact are to be known. The six classes of feeling are to be known. The six
 classes of ignorant wanting are to be known.
 
-"'The six internal sense fields are to be known': that was said.
+"'The six internal sense gates are to be known': that was said.
 
 What did that refer to?
 
-The eye sense field, the ear sense field, the nose sense field, the tongue
-sense field, the body sense field, and the mind sense field.
+The eye gate, the ear gate, the nose gate, the tongue
+gate, the body gate, and the mind gate.
 
-"'The six internal sense fields are to be known': that was said because of this.
+"'The six internal sense gates are to be known': that was said because of this.
 
 This is the first set of six.
 
@@ -112,8 +111,8 @@ three is contact.
 Dependent on body and tangibles, body-knowing arises. The meeting of the
 three is contact.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of the three
-is contact.
+Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of
+the three is contact.
 
 "'The six classes of contact are to be known': that was said because of this.
 
@@ -356,7 +355,8 @@ self.'"
 
 ### The Method of Practice Leading to the Quenching of Personality
 
-"Bhikkhus, this is the method of practice leading to the quenching of personality:
+"Bhikkhus, this is the method of practice leading to the quenching of
+personality:
 
 they regard the eye like this: 'This is not mine, I am not this, this is not my
 self.'
@@ -406,7 +406,8 @@ is not my self.'"
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
+When pleasant feeling touches them, they delight in it, they affirm it, and they
+keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -415,7 +416,8 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be.
+When mixed feeling touches them, they do not discern that feeling's arising and
+vanishing, gratification, danger, and escape as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
@@ -434,7 +436,8 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
+When pleasant feeling touches them, they delight in it, they affirm it, and they
+keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -443,7 +446,8 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be.
+When mixed feeling touches them, they do not discern that feeling's arising and
+vanishing, gratification, danger, and escape as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
@@ -461,7 +465,8 @@ dissatisfaction in this very life."
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
+When pleasant feeling touches them, they do not delight in it, do not affirm it,
+and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 
@@ -490,7 +495,8 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
+When pleasant feeling touches them, they do not delight in it, do not affirm it,
+and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 

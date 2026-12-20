@@ -12,8 +12,8 @@
 - `avijjāpaccayā saṅkhārā` -> ignorance is the condition for putting things together
 - `saṅkhārapaccayā viññāṇaṃ` -> putting things together is the condition for knowing
 - `viññāṇapaccayā nāmarūpaṃ` -> knowing is the condition for name-and-form
-- `nāmarūpapaccayā saḷāyatanaṃ` -> name-and-form is the condition for the six fields of experience
-- `saḷāyatanapaccayā phasso` -> the six fields of experience are the condition for contact
+- `nāmarūpapaccayā saḷāyatanaṃ` -> name-and-form is the condition for the six sense gates
+- `saḷāyatanapaccayā phasso` -> the six sense gates are the condition for contact
 - `phassapaccayā vedanā` -> contact is the condition for feeling
 - `vedanāpaccayā taṇhā` -> feeling is the condition for ignorant wanting
 - `taṇhāpaccayā upādānaṃ` -> ignorant wanting is the condition for grasping

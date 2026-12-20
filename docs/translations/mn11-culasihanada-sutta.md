@@ -36,9 +36,9 @@ The Buddha said this:
 
 ### The Lion's Roar
 
-"Bhikkhus, only here is there a renunciant; only here a second renunciant; only here
-a third renunciant; only here a fourth renunciant. Other schools are empty of
-renunciants.
+"Bhikkhus, only here is there a renunciant; only here a second renunciant; only
+here a third renunciant; only here a fourth renunciant. Other schools are empty
+of renunciants.
 
 Bhikkhus, that is how you should rightly roar your lion's roar.
 
@@ -133,8 +133,8 @@ non-becoming.
 Any renunciants or brahmins who cleave to the view of becoming, who have gone
 over to it and hold to it, are opposed to the view of non-becoming.
 
-Any renunciants or brahmins who cleave to the view of non-becoming, who have gone
-over to it and hold to it, are opposed to the view of becoming.
+Any renunciants or brahmins who cleave to the view of non-becoming, who have
+gone over to it and hold to it, are opposed to the view of becoming.
 
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
@@ -144,14 +144,13 @@ they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
 
-Any renunciants or brahmins who do discern, as they have come to be, the arising,
-the vanishing, the gratification, the danger, and the escape of these two
-views — they are free of passion, free of aversion, free of delusion, free of
-ignorant wanting, they do not grasp at things, they understand, they
-neither favour nor oppose, they enjoy and delight in non-proliferation. They
-are freed from birth, ageing, and death, from sorrow, lamentation,
-dissatisfaction, distress, and despair. They are freed from dissatisfaction, I
-say.
+Any renunciants or brahmins who do discern, as they have come to be, the
+arising, the vanishing, the gratification, the danger, and the escape of these
+two views — they are free of passion, free of aversion, free of delusion, free
+of ignorant wanting, they do not grasp at things, they understand, they neither
+favour nor oppose, they enjoy and delight in non-proliferation. They are freed
+from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
+distress, and despair. They are freed from dissatisfaction, I say.
 
 ### The Four Kinds of Grasping
 
@@ -163,36 +162,36 @@ Grasping at sensuality, grasping at views, grasping at habits and
 observances, and grasping at self-doctrine.
 
 There are some renunciants and brahmins, bhikkhus, who claim to teach the full
-understanding of all grasping. They do not rightly describe the
-full understanding of all grasping: they describe the full
-understanding of grasping at sensuality, but not of grasping at views, not of grasping at habits and observances, not of grasping at
-self-doctrine.
+understanding of all grasping. They do not rightly describe the full
+understanding of all grasping: they describe the full understanding of grasping
+at sensuality, but not of grasping at views, not of grasping at habits and
+observances, not of grasping at self-doctrine.
 
 Why is that?
 
-Because those good renunciants and brahmins do not discern three of these as they
-have come to be. So although they claim to teach the full understanding of all
-grasping, they do not rightly describe it.
+Because those good renunciants and brahmins do not discern three of these as
+they have come to be. So although they claim to teach the full understanding of
+all grasping, they do not rightly describe it.
 
-There are some renunciants and brahmins who claim to teach the full understanding
-of all grasping. They describe the full understanding of grasping at
-sensuality and of grasping at views, but not of grasping at habits
-and observances, not of grasping at self-doctrine.
+There are some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They describe the full understanding of grasping
+at sensuality and of grasping at views, but not of grasping at habits and
+observances, not of grasping at self-doctrine.
 
 Why is that?
 
 Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
-There are some renunciants and brahmins who claim to teach the full understanding
-of all grasping. They describe the full understanding of grasping at
-sensuality, of grasping at views, and of grasping at habits and
-observances, but not of grasping at self-doctrine.
+There are some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They describe the full understanding of grasping
+at sensuality, of grasping at views, and of grasping at habits and observances,
+but not of grasping at self-doctrine.
 
 Why is that?
 
-Because those good renunciants and brahmins do not discern one of these as it has
-come to be.
+Because those good renunciants and brahmins do not discern one of these as it
+has come to be.
 
 ### Why Confidence There Does Not Lead Anywhere
 
@@ -208,9 +207,10 @@ Because, bhikkhus, that is what happens in a Dhamma and discipline badly
 declared, badly proclaimed, not leading out, not conducive to peace, not
 declared by a fully awakened one.
 
-But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming
-to teach the full understanding of all grasping, does rightly
-describe it: he describes the full understanding of grasping at sensuality, of grasping at views, of grasping at habits and observances, and of grasping at self-doctrine.
+But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming to
+teach the full understanding of all grasping, does rightly describe it: he
+describes the full understanding of grasping at sensuality, of grasping at
+views, of grasping at habits and observances, and of grasping at self-doctrine.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said to be rightly directed; confidence in the Dhamma is said to be rightly
@@ -246,11 +246,11 @@ contact produces it.
 And this contact, bhikkhus — what is its source? What is its origin? What is it
 born from? What produces it?
 
-The six fields of experience are its source, the six fields of experience are
-its origin; it is born from the six fields of experience, and the six fields
-of experience produce it.
+The six sense gates are its source, the six sense gates are
+its origin; it is born from the six sense gates, and the six sense
+gates produce it.
 
-And these six fields of experience, bhikkhus — what is their source? What is
+And these six sense gates, bhikkhus — what is their source? What is
 their origin? What are they born from? What produces them?
 
 Name-and-form is their source, name-and-form is their origin; they are born
