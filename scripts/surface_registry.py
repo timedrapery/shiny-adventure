@@ -1486,8 +1486,8 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "mn137": ReaderMeta(
         "Saḷāyatanavibhaṅga Sutta", 5, 8,
-        "A technical analysis of the six fields of experience.",
-        reader_title="The Six Fields of Experience",
+        "A technical analysis of the six sense gates.",
+        reader_title="The Six Sense Gates",
     ),
     "mn141": ReaderMeta(
         "Saccavibhaṅga Sutta", 5, 9,

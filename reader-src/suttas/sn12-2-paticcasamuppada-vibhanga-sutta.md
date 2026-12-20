@@ -7,7 +7,7 @@
 
 *SN 12.2, the Paṭiccasamuppāda-vibhaṅga Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 858 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 843 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -52,8 +52,8 @@ The Buddha said this:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -156,18 +156,18 @@ There are these six classes of contact:
 
 This is called contact."
 
-### The Six Fields Of Experience
+### The Six Sense Gates
 
-"And what are the six fields of experience, bhikkhus?
+"And what are the six sense gates, bhikkhus?
 
-- the eye sense field
-- the ear sense field
-- the nose sense field
-- the tongue sense field
-- the body sense field
-- the mind sense field
+- the eye gate
+- the ear gate
+- the nose gate
+- the tongue gate
+- the body gate
+- the mind gate
 
-These are called the six fields of experience."
+These are called the six sense gates."
 
 ### Name-And-Form
 
@@ -217,8 +217,8 @@ These are called putting things together."
 
 "And what is ignorance, bhikkhus?
 
-Not knowing about dissatisfaction, the origin of dissatisfaction, the
-quenching of dissatisfaction, and the method of practice leading to the quenching of
+Not knowing about dissatisfaction, the origin of dissatisfaction, the quenching
+of dissatisfaction, and the method of practice leading to the quenching of
 dissatisfaction.
 
 This is called ignorance."
@@ -228,8 +228,8 @@ This is called ignorance."
 "Bhikkhus, so ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -244,8 +244,8 @@ But when ignorance completely fades and quenches, putting things together
 quenches.
 When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six fields of experience quench.
-When the six fields of experience quench, contact quenches.
+When name-and-form quenches, the six sense gates quench.
+When the six sense gates quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.
@@ -310,8 +310,8 @@ Buddha had said.
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 </dl>
 </details>
 
@@ -320,7 +320,7 @@ Buddha had said.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `60b93edf`
+- **Text last revised:** 2026-12-20 · body version `fc4ef6c2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -360,4 +360,4 @@ Buddha had said.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".

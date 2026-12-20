@@ -12,7 +12,7 @@
     "hearing"
   ],
   "untranslated_preferred": false,
-  "definition": "The ear as a sense faculty within the six sense fields.",
+  "definition": "The ear as a sense faculty within the six sense gates.",
   "notes": "The project prefers ear as the plain default. Auditory faculty is acceptable in technical explanation when the faculty-role within the sixfold analysis needs to stay explicit. The OSF glossary confirms ear as the house default and records auditory faculty as a tolerated alternate.",
   "context_rules": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "pali": "sotāyatana",
-      "translation": "the ear sense field",
+      "translation": "the ear gate",
       "notes": "Shows the term inside āyatana analysis.",
       "source": "MN 148"
     }
@@ -62,7 +62,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports keeping ear as the house default for the ear faculty within the six sense fields."
+      "scope": "Supports keeping ear as the house default for the ear faculty within the six sense gates."
     }
   ],
   "translation_policy": {

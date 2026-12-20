@@ -10,8 +10,7 @@
   that arise dependently, which are the changing items the pattern runs
   through.
 - The twelve links keep the repository's governed renderings: `ignorance`,
-  `putting things together`, `knowing`, `name-and-form`, `six fields of
-  experience`, `contact`, `feeling`, `ignorant wanting`, `grasping`, `becoming`, `birth`, and `ageing and dying`.
+  `putting things together`, `knowing`, `name-and-form`, `six sense gates`, `contact`, `feeling`, `ignorant wanting`, `grasping`, `becoming`, `birth`, and `ageing and dying`.
 - `idappaccayatā` is `conditionality`, following MN 26 and DN 15.
 - The source states the full frame for the first link and again for the last,
   and abbreviates the ten between them. This edition keeps both full
@@ -48,8 +47,8 @@ The same holds at every other step:
 - Ignorant wanting is the condition for grasping.
 - Feeling is the condition for ignorant wanting.
 - Contact is the condition for feeling.
-- The six fields of experience are the condition for contact.
-- Name-and-form is the condition for the six fields of experience.
+- The six sense gates are the condition for contact.
+- Name-and-form is the condition for the six sense gates.
 - Knowing is the condition for name-and-form.
 - Putting things together is the condition for knowing.
 - Ignorance is the condition for putting things together.
@@ -80,7 +79,7 @@ So is every other item in the sequence:
 - ignorant wanting
 - feeling
 - contact
-- the six fields of experience
+- the six sense gates
 - name-and-form
 - knowing
 - putting things together

@@ -82,8 +82,8 @@ as they are, bhikkhus?
 
 You should say: 'Collectedness.'
 
-Bhikkhus, I say that collectedness has a vital condition — it does not
-lack a vital condition. And what is the vital condition for collectedness, bhikkhus?
+Bhikkhus, I say that collectedness has a vital condition — it does not lack a
+vital condition. And what is the vital condition for collectedness, bhikkhus?
 
 You should say: 'Satisfaction.'
 
@@ -147,11 +147,11 @@ You should say: 'Contact.'
 Bhikkhus, I say that contact has a vital condition — it does not lack a vital
 condition. And what is the vital condition for contact, bhikkhus?
 
-You should say: 'The six sense fields.'
+You should say: 'The six sense gates.'
 
-Bhikkhus, I say that the six sense fields have a vital condition — they do not
+Bhikkhus, I say that the six sense gates have a vital condition — they do not
 lack a vital condition. And what is the vital condition for the six sense
-fields, bhikkhus?
+gates, bhikkhus?
 
 You should say: 'Name-and-form.'
 
@@ -178,8 +178,8 @@ So, bhikkhus:
 Ignorance is the vital condition for putting things together.
 Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
-Name-and-form is the vital condition for the six sense fields.
-The six sense fields are the vital condition for contact.
+Name-and-form is the vital condition for the six sense gates.
+The six sense gates are the vital condition for contact.
 Contact is the vital condition for feeling.
 Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
@@ -213,8 +213,8 @@ In the same way, bhikkhus:
 Ignorance is the vital condition for putting things together.
 Putting things together is the vital condition for knowing.
 Knowing is the vital condition for name-and-form.
-Name-and-form is the vital condition for the six sense fields.
-The six sense fields are the vital condition for contact.
+Name-and-form is the vital condition for the six sense gates.
+The six sense gates are the vital condition for contact.
 Contact is the vital condition for feeling.
 Feeling is the vital condition for ignorant wanting.
 Ignorant wanting is the vital condition for appropriation.
@@ -237,7 +237,7 @@ outflows."
 The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (21)</summary>
+<summary>Words used in this translation (22)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -281,6 +281,8 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>relaxation</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 </dl>
 </details>
 
@@ -289,7 +291,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-23-upanisa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e82dbf11`
+- **Text last revised:** 2026-12-20 · body version `11439dd5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.23) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -324,3 +326,4 @@ The third discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".

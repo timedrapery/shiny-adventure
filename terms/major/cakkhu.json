@@ -12,7 +12,7 @@
     "sight"
   ],
   "untranslated_preferred": false,
-  "definition": "The eye as a sense faculty within the six sense fields.",
+  "definition": "The eye as a sense faculty within the six sense gates.",
   "notes": "The project prefers eye as the default because the term usually names the faculty straightforwardly. Visual faculty is acceptable in technical explanatory prose where the sense-base role must be made explicit and distinguished from visible forms or the act of seeing. The OSF glossary confirms eye as the house default and records visual faculty as a tolerated alternate.",
   "context_rules": [
     {
@@ -21,7 +21,7 @@
       "notes": "Use this by default."
     },
     {
-      "context": "In analytical prose emphasizing the faculty-role within the six sense fields",
+      "context": "In analytical prose emphasizing the faculty-role within the six sense gates",
       "rendering": "visual faculty",
       "notes": "Use when plain eye might blur faculty and organ."
     }
@@ -45,7 +45,7 @@
     },
     {
       "pali": "cakkhāyatana",
-      "translation": "the eye sense field",
+      "translation": "the eye gate",
       "notes": "Shows the term inside āyatana analysis.",
       "source": "MN 148"
     }
@@ -64,7 +64,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports keeping eye as the house default for the eye faculty within the six sense fields."
+      "scope": "Supports keeping eye as the house default for the eye faculty within the six sense gates."
     }
   ],
   "translation_policy": {

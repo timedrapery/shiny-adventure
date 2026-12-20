@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,831 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,837 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -350,13 +350,13 @@ arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
 remembering; without depending on anything and without grasping at anything in
 the world.]"
 
-#### The Six Internal and External Sense Fields
+#### The Six Internal Sense Gates and External Sense Fields
 
 "Again, a bhikkhu remains observing dhammas among dhammas in the six internal
-and external sense fields.
+sense gates and external sense fields.
 
 And how does a bhikkhu remain observing dhammas among dhammas in the six
-internal and external sense fields?
+internal sense gates and external sense fields?
 
 A bhikkhu discerns the eye, visible forms, and the fetter that arises dependent
 on both. They also discern how an unarisen fetter arises, how an arisen fetter
@@ -525,7 +525,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `75cf9b96`
+- **Text last revised:** 2026-12-20 · body version `d590e413`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

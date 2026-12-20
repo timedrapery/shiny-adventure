@@ -7,7 +7,7 @@
 
 *SN 12.11, the Āhāra Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 629 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 620 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -69,11 +69,10 @@ contact produces it.
 And this contact, bhikkhus — what is its source? What is its origin? What is it
 born from? What produces it?
 
-The six fields of experience are its source, the six fields of experience are
-its origin; it is born from the six fields of experience, and the six fields of
-experience produce it.
+The six sense gates are its source, the six sense gates are its origin; it is
+born from the six sense gates, and the six sense gates produce it.
 
-And these six fields of experience, bhikkhus — what is their source? What is
+And these six sense gates, bhikkhus — what is their source? What is
 their origin? What are they born from? What produces them?
 
 Name-and-form is their source, name-and-form is their origin; they are born
@@ -103,8 +102,8 @@ and ignorance produces it.
 "Bhikkhus, so ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -119,8 +118,8 @@ But when ignorance completely fades and quenches, putting things together
 quenches.
 When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six fields of experience quench.
-When the six fields of experience quench, contact quenches.
+When name-and-form quenches, the six sense gates quench.
+When the six sense gates quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.
@@ -164,8 +163,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
 <dt><dfn>quenches</dfn></dt>
 <dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 </dl>
 </details>
 
@@ -174,7 +173,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-11-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `772796fa`
+- **Text last revised:** 2026-12-20 · body version `348cd699`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -205,4 +204,4 @@ The first discourse is finished.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".

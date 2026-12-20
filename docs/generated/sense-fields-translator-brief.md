@@ -3,7 +3,7 @@
 ## Core Defaults
 
 - `āyatana` -> `field`
-- `saḷāyatana` -> `six fields of experience`
+- `saḷāyatana` -> `six sense gates`
 - `phassa` -> `contact`
 
 ## Drift Guards

@@ -264,10 +264,10 @@ contact produces it.
 And this contact, bhikkhus — what is its source? What is its origin? What is it
 born from? What produces it?
 
-The six sense fields are its source, the six sense fields are its origin; it is
-born from the six sense fields, and the six sense fields produce it.
+The six sense gates are its source, the six sense gates are its origin; it is
+born from the six sense gates, and the six sense gates produce it.
 
-And these six sense fields, bhikkhus — what is their source? What is their
+And these six sense gates, bhikkhus — what is their source? What is their
 origin? What are they born from? What produces them?
 
 Name-and-form is their source, name-and-form is their origin; they are born
@@ -297,8 +297,8 @@ So, bhikkhus:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense fields.
-The six sense fields are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -344,16 +344,16 @@ for feeling, or not?"
 "Contact is the condition for feeling, Bhante. That is how it stands
 here."
 
-"'The six sense fields are the condition for contact.' Are the six sense fields
+"'The six sense gates are the condition for contact.' Are the six sense gates
 indeed the condition for contact, or not?"
 
-"The six sense fields are the condition for contact, Bhante. That is how it
+"The six sense gates are the condition for contact, Bhante. That is how it
 stands here."
 
-"'Name-and-form is the condition for the six sense fields.' Is name-and-form
-indeed the condition for the six sense fields, or not?"
+"'Name-and-form is the condition for the six sense gates.' Is name-and-form
+indeed the condition for the six sense gates, or not?"
 
-"Name-and-form is the condition for the six sense fields, Bhante. That is how
+"Name-and-form is the condition for the six sense gates, Bhante. That is how
 it stands here."
 
 "'Knowing is the condition for name-and-form.' Is knowing indeed the condition
@@ -380,8 +380,8 @@ be; from the arising of this, this arises — that is:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense fields.
-The six sense fields are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -397,8 +397,8 @@ This is how this entire mass of dissatisfaction originates.
 With the remainderless fading and cessation of ignorance, putting things
 together ceases. With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense fields cease. With the cessation of the six sense
-fields, contact ceases. With the cessation of contact, feeling ceases.
+name-and-form, the six sense gates cease. With the cessation of the six sense
+gates, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
 cessation of ignorant wanting, grasping ceases. With the cessation of
 grasping, becoming ceases. With the cessation of becoming, birth
@@ -442,16 +442,16 @@ cease, or not?"
 "When contact ceases, feeling ceases, Bhante. That is how it stands
 here."
 
-"'When the six sense fields cease, contact ceases.' When the six sense fields
+"'When the six sense gates cease, contact ceases.' When the six sense gates
 cease, does contact cease, or not?"
 
-"When the six sense fields cease, contact ceases, Bhante. That is how it stands
+"When the six sense gates cease, contact ceases, Bhante. That is how it stands
 here."
 
-"'When name-and-form ceases, the six sense fields cease.' When name-and-form
-ceases, do the six sense fields cease, or not?"
+"'When name-and-form ceases, the six sense gates cease.' When name-and-form
+ceases, do the six sense gates cease, or not?"
 
-"When name-and-form ceases, the six sense fields cease, Bhante. That is how it
+"When name-and-form ceases, the six sense gates cease, Bhante. That is how it
 stands here."
 
 "'When knowing ceases, name-and-form ceases.' When knowing ceases, does
@@ -478,8 +478,8 @@ does not come to be; from the cessation of this, this ceases — that is:
 With the cessation of ignorance, putting things together ceases.
 With the cessation of putting things together, knowing ceases.
 With the cessation of knowing, name-and-form ceases.
-With the cessation of name-and-form, the six sense fields cease.
-With the cessation of the six sense fields, contact ceases.
+With the cessation of name-and-form, the six sense gates cease.
+With the cessation of the six sense gates, contact ceases.
 With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases.
 With the cessation of ignorant wanting, grasping ceases.
@@ -606,11 +606,11 @@ Bhikkhus, a Tathāgata arises in the world — an arahant, perfectly and fully
 awakened, accomplished in knowledge and conduct, well-departed, knower of the
 world, unsurpassed guide for those to be tamed, teacher of gods and humans,
 awakened, blessed. He has realized for himself, with direct knowledge, this
-world with its gods, Māras, and Brahmās, this population with its renunciants and
-brahmins, its gods and humans, and he makes it known to others. He teaches a
+world with its gods, Māras, and Brahmās, this population with its renunciants
+and brahmins, its gods and humans, and he makes it known to others. He teaches a
 Dhamma that is good in the beginning, good in the middle, and good in the end,
-with meaning and with phrasing. He reveals a holy life that is utterly
-full and utterly pure.
+with meaning and with phrasing. He reveals a holy life that is utterly full and
+utterly pure.
 
 ### Going Forth and the Training
 
@@ -627,25 +627,23 @@ large circle of kin, shave off hair and beard, put on ochre robes, and go forth
 from home into homelessness.
 
 Once they have gone forth, they take up the training and livelihood of the
-bhikkhus.
-Abandoning the taking of life, they refrain from taking life — laying down the
-rod and the sword, scrupulous, kind, and full of care for all
-living beings. Abandoning the taking of what is not given, they refrain — taking only
-what is given, expecting only what is given, they live cleanly without
-stealing. Abandoning unchastity, they live the holy life, celibate, set
-apart, refraining from the vulgar act of sex. Abandoning false speech, they
-refrain — speaking the truth, holding to the truth, trustworthy, reliable, not
-deceiving the world. Abandoning divisive speech, they refrain — not repeating
-here what they heard there to divide people, not repeating there what they
-heard here to divide people. They reconcile those who are divided, unite those
-who are united, delighting in harmony, loving harmony, speaking words that
-promote harmony. Abandoning harsh speech, they refrain — they speak in a way
-that is gentle, pleasing to the ear, endearing, going to the heart, gracious,
-agreeable and likable to many. Abandoning idle chatter, they refrain — they
-speak at the right time, speak what is true, speak what is beneficial, speak
-the Dhamma, speak the training; at the right time they say things that are
-worth treasuring, well-reasoned, clearly defined, connected with what is
-beneficial.
+bhikkhus. Abandoning the taking of life, they refrain from taking life — laying
+down the rod and the sword, scrupulous, kind, and full of care for all living
+beings. Abandoning the taking of what is not given, they refrain — taking only
+what is given, expecting only what is given, they live cleanly without stealing.
+Abandoning unchastity, they live the holy life, celibate, set apart, refraining
+from the vulgar act of sex. Abandoning false speech, they refrain — speaking the
+truth, holding to the truth, trustworthy, reliable, not deceiving the world.
+Abandoning divisive speech, they refrain — not repeating here what they heard
+there to divide people, not repeating there what they heard here to divide
+people. They reconcile those who are divided, unite those who are united,
+delighting in harmony, loving harmony, speaking words that promote harmony.
+Abandoning harsh speech, they refrain — they speak in a way that is gentle,
+pleasing to the ear, endearing, going to the heart, gracious, agreeable and
+likable to many. Abandoning idle chatter, they refrain — they speak at the right
+time, speak what is true, speak what is beneficial, speak the Dhamma, speak the
+training; at the right time they say things that are worth treasuring,
+well-reasoned, clearly defined, connected with what is beneficial.
 
 They refrain from injuring plant life and seeds. They eat at one sitting, not
 at night, refraining from food at the wrong time. They refrain from attending
@@ -744,13 +742,13 @@ of the body established, with a boundless heart. They truly understand
 that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
-Once they have given up favoring and opposing in this way, whatever feeling
-they experience — pleasant, unpleasant, or mixed — they do not approve
-of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
-with the cessation of becoming, birth ceases; with the cessation of birth,
-ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
-is how this entire mass of dissatisfaction ceases.
+Once they have given up favoring and opposing in this way, whatever feeling they
+experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
+welcome it, do not keep clinging to it. As a result, the relishing of feeling
+ceases. With the cessation of relishing, grasping ceases; with the cessation of
+grasping, becoming ceases; with the cessation of becoming, birth ceases; with
+the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
 nose... when they taste a taste with their tongue... when they feel a touch
@@ -760,13 +758,13 @@ live with remembering of the body established, with a boundless heart. They
 truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
-Once they have given up favoring and opposing in this way, whatever feeling
-they experience — pleasant, unpleasant, or mixed — they do not approve
-of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
-with the cessation of becoming, birth ceases; with the cessation of birth,
-ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
-is how this entire mass of dissatisfaction ceases.
+Once they have given up favoring and opposing in this way, whatever feeling they
+experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
+welcome it, do not keep clinging to it. As a result, the relishing of feeling
+ceases. With the cessation of relishing, grasping ceases; with the cessation of
+grasping, becoming ceases; with the cessation of becoming, birth ceases; with
+the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 Bhikkhus, hold this brief statement on release through the ending of ignorant
 wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
@@ -778,7 +776,7 @@ Buddha's words.
 The eighth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (56)</summary>
+<summary>Words used in this translation (57)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -878,6 +876,8 @@ The eighth discourse is finished.
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -900,7 +900,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `07e95f3f`
+- **Text last revised:** 2026-12-20 · body version `71ccf5d0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -964,6 +964,7 @@ The eighth discourse is finished.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[those with discernment]: People whose judgment is sound enough to trust as a check on your own -- not an appeal to authority, but a practical reference point.

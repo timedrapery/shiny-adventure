@@ -328,6 +328,9 @@ records that already existed rather than new judgment:
   the Pali at mn38:16 carries no peyyala at all — the translation was
   abbreviating a passage the source already writes out in full.
 
+Updated 2026-12-20: the December 2026 house term decisions made `saḷāyatana`
+`six sense gates` everywhere. The record below is historical.
+
 `saḷāyatana` was deliberately left as `six sense fields` in MN 38 rather than
 moved to the headword default `six fields of experience`. That is a recorded
 controlled alternate this surface carries consistently, so it is not drift.

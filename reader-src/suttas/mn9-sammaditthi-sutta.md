@@ -7,7 +7,7 @@
 
 *MN 9, the Sammādiṭṭhi Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,462 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,448 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -378,30 +378,30 @@ There are these six classes of contact:
 
 This is called contact.
 
-With the origin of the six fields of experience, the origin of contact comes to
-be. With the quenching of the six fields of experience, the quenching of
+With the origin of the six sense gates, the origin of contact comes to
+be. With the quenching of the six sense gates, the quenching of
 contact comes to be. This same noble eightfold path is how to quench contact
 again.
 
-### The Six Fields of Experience
+### The Six Sense Gates
 
-What are the six fields of experience?
+What are the six sense gates?
 
 There are these six fields:
 
-- the eye sense field
-- the ear sense field
-- the nose sense field
-- the tongue sense field
-- the body sense field
-- the mind sense field
+- the eye gate
+- the ear gate
+- the nose gate
+- the tongue gate
+- the body gate
+- the mind gate
 
-These are called the six fields of experience.
+These are called the six sense gates.
 
-With the origin of name-and-form, the origin of the six fields of experience
+With the origin of name-and-form, the origin of the six sense gates
 comes to be. With the quenching of name-and-form, the quenching of the six
-fields of experience comes to be. This same noble eightfold path is how to
-quench the six fields of experience again.
+sense gates comes to be. This same noble eightfold path is how to
+quench the six sense gates again.
 
 ### Name-And-Form
 
@@ -615,8 +615,8 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>underlying tendency</dfn></dt>
 <dd>A reactive pattern that isn&#x27;t necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -633,7 +633,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn9-sammaditthi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `00af39ab`
+- **Text last revised:** 2026-12-20 · body version `5e51f675`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%209) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -687,7 +687,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[underlying tendency]: A reactive pattern that isn't necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

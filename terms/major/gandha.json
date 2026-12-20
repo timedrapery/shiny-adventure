@@ -13,7 +13,7 @@
     "perfume"
   ],
   "untranslated_preferred": false,
-  "definition": "An odor as the object of the nose within the six sense fields.",
+  "definition": "An odor as the object of the nose within the six sense gates.",
   "notes": "The project prefers odor because it is neutral and works across pleasant and unpleasant cases. Smell is acceptable in ordinary prose, but odor is slightly better for analytical consistency. The OSF glossary confirms odor as the house default and records smell as a tolerated alternate.",
   "context_rules": [
     {

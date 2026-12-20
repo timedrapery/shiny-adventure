@@ -259,7 +259,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [sakadagami](../../terms/major/sakadagami.json) | sakadāgāmī | once-returner | stable | core-doctrine, liberation, persons |
 | [sakkaya-ditthi](../../terms/major/sakkaya-ditthi.json) | sakkāya-diṭṭhi | personality belief | stable | core-doctrine, liberation, translation-sensitive, self-view |
 | [sakkaya](../../terms/major/sakkaya.json) | sakkāya | personality | stable | aggregates, core-doctrine, self-view, translation-sensitive, context-sensitive |
-| [salayatana](../../terms/major/salayatana.json) | saḷāyatana | six fields of experience | stable | core-doctrine, dependent-origination, context-sensitive |
+| [salayatana](../../terms/major/salayatana.json) | saḷāyatana | six sense gates | stable | core-doctrine, dependent-origination, context-sensitive |
 | [samadhi](../../terms/major/samadhi.json) | samādhi | collectedness | stable | core-practice, mental-qualities |
 | [samana](../../terms/major/samana.json) | samaṇa | renunciant | reviewed | persons, core-practice, translation-sensitive |
 | [samma-ajiva](../../terms/major/samma-ajiva.json) | sammā-ājīva | right livelihood | reviewed | core-practice, core-doctrine |

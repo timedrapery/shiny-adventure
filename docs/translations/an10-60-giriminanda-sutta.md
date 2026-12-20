@@ -80,7 +80,8 @@ not-self, the nose is not-self, smells are not-self, the tongue is not-self,
 tastes are not-self, the body is not-self, touches are not-self, the thinking
 mind is not-self, ideas are not-self.'
 
-They remain observing not-self in the six inner and outer sense fields.
+They remain observing not-self in the six inner sense gates and outer sense
+fields.
 
 Ānanda, this is called the recognition of not-self.
 

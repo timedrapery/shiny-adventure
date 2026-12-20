@@ -7,7 +7,7 @@
 
 *SN 12.65, the Nagara Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,028 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,021 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -53,7 +53,7 @@ dying come to be. Birth is the condition for ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
 becoming … grasping … ignorant wanting … feeling … contact … the six
-fields of experience … name-and-form? What is the condition for
+sense gates … name-and-form? What is the condition for
 name-and-form?' Then, through wise attention, there came the penetration by
 discernment: 'When knowing exists, name-and-form comes to be. Knowing is the
 condition for name-and-form.'
@@ -67,7 +67,7 @@ Then, bhikkhus, I thought: 'This knowing turns back from name-and-form. It
 does not go further. It is to this extent that one is born, ages, dies,
 passes away, and is reborn: that is, name-and-form is the condition for
 knowing, and knowing is the condition for name-and-form. Name-and-form is
-the condition for the six fields of experience. The six fields of experience
+the condition for the six sense gates. The six sense gates
 are the condition for contact … That is how this whole heap of
 dissatisfaction comes to arise.'
 
@@ -85,7 +85,7 @@ With the quenching of birth comes the quenching of ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
 be? … becoming … grasping … ignorant wanting … feeling … contact …
-the six fields of experience … name-and-form? With the quenching of what is
+the six sense gates … name-and-form? With the quenching of what is
 there the quenching of name-and-form?' Then, through wise attention, there
 came the penetration by discernment: 'When knowing does not exist,
 name-and-form does not come to be. With the quenching of knowing comes the
@@ -97,13 +97,12 @@ through wise attention, there came the penetration by discernment: 'When
 name-and-form does not exist, knowing does not come to be. With the
 quenching of name-and-form comes the quenching of knowing.'
 
-Then, bhikkhus, I thought: 'I have found this path to awakening: that is,
-with the quenching of name-and-form comes the quenching of knowing. With the
-quenching of knowing comes the quenching of name-and-form. With the
-quenching of name-and-form comes the quenching of the six fields of
-experience. With the quenching of the six fields of experience comes the
-quenching of contact … That is how this whole heap of dissatisfaction
-quenches.'
+Then, bhikkhus, I thought: 'I have found this path to awakening: that is, with
+the quenching of name-and-form comes the quenching of knowing. With the
+quenching of knowing comes the quenching of name-and-form. With the quenching of
+name-and-form comes the quenching of the six sense gates. With the quenching of
+the six sense gates comes the quenching of contact … That is how this whole heap
+of dissatisfaction quenches.'
 
 'Quenching, quenching': bhikkhus, regarding things not heard before, vision
 arose in me, knowledge arose in me, discernment arose in me, clear knowledge
@@ -136,13 +135,14 @@ awakened ones of the past? It is just this noble eightfold path, that is:
 right view … right collectedness. This is the ancient path, the
 ancient road, travelled by the fully awakened ones of the past.
 
-I followed it. Following it, I directly knew ageing and dying, I directly
-knew the origin of ageing and dying, I directly knew the quenching of ageing
-and dying, and I directly knew the method of practice that leads to the quenching of
+I followed it. Following it, I directly knew ageing and dying, I directly knew
+the origin of ageing and dying, I directly knew the quenching of ageing and
+dying, and I directly knew the method of practice that leads to the quenching of
 ageing and dying.
 
-I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
-experience … name-and-form … knowing.
+I followed it. Following it, I directly knew birth … becoming … grasping …
+ignorant wanting … feeling … contact … the six sense gates … name-and-form …
+knowing.
 
 I followed it. Following it, I directly knew putting things together, I
 directly knew the origin of putting things together, I directly knew the
@@ -201,8 +201,8 @@ The fifth discourse is finished.
 <dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
-<dt><dfn>six fields of experience</dfn></dt>
-<dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
+<dt><dfn>six sense gates</dfn></dt>
+<dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -213,7 +213,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-65-nagara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `db7e1ca2`
+- **Text last revised:** 2026-12-20 · body version `e5fc5bb5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -251,5 +251,5 @@ The fifth discourse is finished.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
-*[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
+*[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

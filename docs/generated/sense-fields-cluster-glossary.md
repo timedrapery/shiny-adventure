@@ -3,14 +3,14 @@
 | Role | Pali | Default | Allowed alternates | Discouraged |
 | --- | --- | --- | --- | --- |
 | Headword | āyatana | field | sense field, domain, base | organ |
-| Headword | saḷāyatana | six fields of experience | six sense fields, sense field, six sense bases, six sense domains | sense organs |
+| Headword | saḷāyatana | six sense gates | six fields of experience, six sense fields, six sense bases, six sense domains | sense organs |
 | Headword | phassa | contact | touch | sensation, touching, encounter |
-| Field | cakkhāyatana | eye sense field | eye cognitive realm | eye base |
-| Field | sotāyatana | ear sense field | ear cognitive realm | ear base |
-| Field | ghānāyatana | nose sense field | nose cognitive realm | nose base |
-| Field | jivhāyatana | tongue sense field | tongue cognitive realm | tongue base |
-| Field | kāyāyatana | body sense field | body cognitive realm | body base |
-| Field | manāyatana | mind sense field | mind cognitive realm | mind base |
+| Field | cakkhāyatana | eye gate | eye sense field, eye cognitive realm | eye base |
+| Field | sotāyatana | ear gate | ear sense field, ear cognitive realm | ear base |
+| Field | ghānāyatana | nose gate | nose sense field, nose cognitive realm | nose base |
+| Field | jivhāyatana | tongue gate | tongue sense field, tongue cognitive realm | tongue base |
+| Field | kāyāyatana | body gate | body sense field, body cognitive realm | body base |
+| Field | manāyatana | mind gate | mind sense field, mind cognitive realm | mind base |
 | Field | rūpāyatana | form sense field | forms as field | form base |
 | Field | saddāyatana | sound sense field | sounds as field | sound base |
 | Field | gandhāyatana | odor sense field | odors as field | odor base |

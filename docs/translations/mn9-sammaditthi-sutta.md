@@ -374,30 +374,30 @@ There are these six classes of contact:
 
 This is called contact.
 
-With the origin of the six fields of experience, the origin of contact comes to
-be. With the quenching of the six fields of experience, the quenching of
+With the origin of the six sense gates, the origin of contact comes to
+be. With the quenching of the six sense gates, the quenching of
 contact comes to be. This same noble eightfold path is how to quench contact
 again.
 
-### The Six Fields of Experience
+### The Six Sense Gates
 
-What are the six fields of experience?
+What are the six sense gates?
 
 There are these six fields:
 
-- the eye sense field
-- the ear sense field
-- the nose sense field
-- the tongue sense field
-- the body sense field
-- the mind sense field
+- the eye gate
+- the ear gate
+- the nose gate
+- the tongue gate
+- the body gate
+- the mind gate
 
-These are called the six fields of experience.
+These are called the six sense gates.
 
-With the origin of name-and-form, the origin of the six fields of experience
+With the origin of name-and-form, the origin of the six sense gates
 comes to be. With the quenching of name-and-form, the quenching of the six
-fields of experience comes to be. This same noble eightfold path is how to
-quench the six fields of experience again.
+sense gates comes to be. This same noble eightfold path is how to
+quench the six sense gates again.
 
 ### Name-And-Form
 

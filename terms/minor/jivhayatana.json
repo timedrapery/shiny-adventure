@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "tongue sphere",
-  "preferred_translation": "tongue sense field",
+  "preferred_translation": "tongue gate",
   "alternative_translations": [
+    "tongue sense field",
     "tongue cognitive realm"
   ],
   "discouraged_translations": [
@@ -13,15 +14,15 @@
   ],
   "untranslated_preferred": false,
   "definition": "The tongue as one of the sense fields.",
-  "notes": "Keeps the internal tongue field aligned with the ayatana family under sense-field language and pairs it with tastes and tongue-contact rather than letting base-language become the unmarked default.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): the internal bases are sense gates, so this is the 'tongue gate'. The paragraph below records the earlier reasoning. Keeps the internal tongue field aligned with the ayatana family under sense-field language and pairs it with tastes and tongue-contact rather than letting base-language become the unmarked default.",
   "related_terms": [
     "rasayatana",
     "jivha-samphassa"
   ],
   "example_phrases": [
     {
-      "pali": "jivh\u0101yatana\u1e43",
-      "translation": "the tongue sense field",
+      "pali": "jivhāyatanaṃ",
+      "translation": "the tongue gate",
       "notes": "Shows the internal field in the twelve-field analysis.",
       "source": "MN 148"
     }

@@ -9,8 +9,8 @@
 - Source basis: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana edition
   (VRI).
 - House choices that most affect this sutta: the dependent-arising links
-  follow SN 12.2: `jarāmaraṇa` is `ageing and dying`, `upādāna` is `grasping`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six fields
-  of experience`, `nāmarūpa` is `name-and-form`, `viññāṇa` is `knowing`, and
+  follow SN 12.2: `jarāmaraṇa` is `ageing and dying`, `upādāna` is `grasping`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six sense
+  gates`, `nāmarūpa` is `name-and-form`, `viññāṇa` is `knowing`, and
   `saṅkhārā` is `putting things together`. `yoniso manasikāra` is `wise
   attention`; `paññā` is `discernment`; `nirodha` is `quenching`; and
   `dukkha` is `dissatisfaction`.
@@ -43,7 +43,7 @@ dying come to be. Birth is the condition for ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
 becoming … grasping … ignorant wanting … feeling … contact … the six
-fields of experience … name-and-form? What is the condition for
+sense gates … name-and-form? What is the condition for
 name-and-form?' Then, through wise attention, there came the penetration by
 discernment: 'When knowing exists, name-and-form comes to be. Knowing is the
 condition for name-and-form.'
@@ -57,7 +57,7 @@ Then, bhikkhus, I thought: 'This knowing turns back from name-and-form. It
 does not go further. It is to this extent that one is born, ages, dies,
 passes away, and is reborn: that is, name-and-form is the condition for
 knowing, and knowing is the condition for name-and-form. Name-and-form is
-the condition for the six fields of experience. The six fields of experience
+the condition for the six sense gates. The six sense gates
 are the condition for contact … That is how this whole heap of
 dissatisfaction comes to arise.'
 
@@ -75,7 +75,7 @@ With the quenching of birth comes the quenching of ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
 be? … becoming … grasping … ignorant wanting … feeling … contact …
-the six fields of experience … name-and-form? With the quenching of what is
+the six sense gates … name-and-form? With the quenching of what is
 there the quenching of name-and-form?' Then, through wise attention, there
 came the penetration by discernment: 'When knowing does not exist,
 name-and-form does not come to be. With the quenching of knowing comes the
@@ -87,13 +87,12 @@ through wise attention, there came the penetration by discernment: 'When
 name-and-form does not exist, knowing does not come to be. With the
 quenching of name-and-form comes the quenching of knowing.'
 
-Then, bhikkhus, I thought: 'I have found this path to awakening: that is,
-with the quenching of name-and-form comes the quenching of knowing. With the
-quenching of knowing comes the quenching of name-and-form. With the
-quenching of name-and-form comes the quenching of the six fields of
-experience. With the quenching of the six fields of experience comes the
-quenching of contact … That is how this whole heap of dissatisfaction
-quenches.'
+Then, bhikkhus, I thought: 'I have found this path to awakening: that is, with
+the quenching of name-and-form comes the quenching of knowing. With the
+quenching of knowing comes the quenching of name-and-form. With the quenching of
+name-and-form comes the quenching of the six sense gates. With the quenching of
+the six sense gates comes the quenching of contact … That is how this whole heap
+of dissatisfaction quenches.'
 
 'Quenching, quenching': bhikkhus, regarding things not heard before, vision
 arose in me, knowledge arose in me, discernment arose in me, clear knowledge
@@ -126,13 +125,14 @@ awakened ones of the past? It is just this noble eightfold path, that is:
 right view … right collectedness. This is the ancient path, the
 ancient road, travelled by the fully awakened ones of the past.
 
-I followed it. Following it, I directly knew ageing and dying, I directly
-knew the origin of ageing and dying, I directly knew the quenching of ageing
-and dying, and I directly knew the method of practice that leads to the quenching of
+I followed it. Following it, I directly knew ageing and dying, I directly knew
+the origin of ageing and dying, I directly knew the quenching of ageing and
+dying, and I directly knew the method of practice that leads to the quenching of
 ageing and dying.
 
-I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
-experience … name-and-form … knowing.
+I followed it. Following it, I directly knew birth … becoming … grasping …
+ignorant wanting … feeling … contact … the six sense gates … name-and-form …
+knowing.
 
 I followed it. Following it, I directly knew putting things together, I
 directly knew the origin of putting things together, I directly knew the

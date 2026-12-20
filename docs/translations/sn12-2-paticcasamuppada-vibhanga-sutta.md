@@ -11,8 +11,8 @@
 - House choices that most affect this sutta: `paṭiccasamuppāda` is rendered
   `dependent arising`; `paccaya` remains `condition`; `saṅkhārā` in the chain
   is rendered `putting things together`; `viññāṇa` is rendered `knowing`;
-  `nāmarūpa` is rendered `name-and-form`; `saḷāyatana` is rendered `six fields
-  of experience`; `vedanā` is rendered `feeling`; `taṇhā` is rendered
+  `nāmarūpa` is rendered `name-and-form`; `saḷāyatana` is rendered `six sense
+  gates`; `vedanā` is rendered `feeling`; `taṇhā` is rendered
   `ignorant wanting`; `upādāna` is rendered `grasping`; `jāti` is
   rendered `birth`; `dukkha` is rendered `dissatisfaction`; and `nirodha` is
   rendered `quenching`.
@@ -47,8 +47,8 @@ The Buddha said this:
 Ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -151,18 +151,18 @@ There are these six classes of contact:
 
 This is called contact."
 
-### The Six Fields Of Experience
+### The Six Sense Gates
 
-"And what are the six fields of experience, bhikkhus?
+"And what are the six sense gates, bhikkhus?
 
-- the eye sense field
-- the ear sense field
-- the nose sense field
-- the tongue sense field
-- the body sense field
-- the mind sense field
+- the eye gate
+- the ear gate
+- the nose gate
+- the tongue gate
+- the body gate
+- the mind gate
 
-These are called the six fields of experience."
+These are called the six sense gates."
 
 ### Name-And-Form
 
@@ -212,8 +212,8 @@ These are called putting things together."
 
 "And what is ignorance, bhikkhus?
 
-Not knowing about dissatisfaction, the origin of dissatisfaction, the
-quenching of dissatisfaction, and the method of practice leading to the quenching of
+Not knowing about dissatisfaction, the origin of dissatisfaction, the quenching
+of dissatisfaction, and the method of practice leading to the quenching of
 dissatisfaction.
 
 This is called ignorance."
@@ -223,8 +223,8 @@ This is called ignorance."
 "Bhikkhus, so ignorance is the condition for putting things together.
 Putting things together is the condition for knowing.
 Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six fields of experience.
-The six fields of experience are the condition for contact.
+Name-and-form is the condition for the six sense gates.
+The six sense gates are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
@@ -239,8 +239,8 @@ But when ignorance completely fades and quenches, putting things together
 quenches.
 When putting things together quenches, knowing quenches.
 When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six fields of experience quench.
-When the six fields of experience quench, contact quenches.
+When name-and-form quenches, the six sense gates quench.
+When the six sense gates quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.

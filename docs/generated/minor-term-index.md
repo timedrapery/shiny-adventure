@@ -213,7 +213,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [caga-dhana](../../terms/minor/caga-dhana.json) | caga-dhana | wealth of generosity | reviewed | ethics, core-practice |
 | [caga](../../terms/minor/caga.json) | cāga | generosity | reviewed | core-practice |
 | [caganussati](../../terms/minor/caganussati.json) | cāgānussati | recollection of generosity | reviewed | core-practice |
-| [cakkhayatana](../../terms/minor/cakkhayatana.json) | cakkhāyatana | eye sense field | reviewed | sense-fields |
+| [cakkhayatana](../../terms/minor/cakkhayatana.json) | cakkhāyatana | eye gate | reviewed | sense-fields |
 | [cakkhu-dvara](../../terms/minor/cakkhu-dvara.json) | cakkhu-dvara | eye door | reviewed | sense-fields |
 | [cakkhu-samphassa](../../terms/minor/cakkhu-samphassa.json) | cakkhusamphassa | eye-contact | reviewed | sense-fields |
 | [cattaro-iddhipada](../../terms/minor/cattaro-iddhipada.json) | cattaro-iddhipada | four bases of power | reviewed | core-doctrine, core-practice |
@@ -332,7 +332,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [gehasita-upekkha](../../terms/minor/gehasita-upekkha.json) | gehasita upekkhā | dynamic balance tied to the household life | reviewed | core-practice, sense-fields, translation-sensitive |
 | [ghana-dvara](../../terms/minor/ghana-dvara.json) | ghana-dvara | nose door | reviewed | sense-fields |
 | [ghana-samphassa](../../terms/minor/ghana-samphassa.json) | ghānasamphassa | nose-contact | reviewed | sense-fields |
-| [ghanayatana](../../terms/minor/ghanayatana.json) | ghānāyatana | nose sense field | reviewed | sense-fields |
+| [ghanayatana](../../terms/minor/ghanayatana.json) | ghānāyatana | nose gate | reviewed | sense-fields |
 | [gharavasa](../../terms/minor/gharavasa.json) | gharāvāsa | household life | reviewed | core-doctrine |
 | [gihini](../../terms/minor/gihini.json) | gihinī | laywoman | reviewed | persons |
 | [gilanapaccaya](../../terms/minor/gilanapaccaya.json) | gilānapaccaya | support for the sick | reviewed | core-practice |
@@ -385,7 +385,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [jiva](../../terms/minor/jiva.json) | jīva | soul | reviewed | core-doctrine, translation-sensitive |
 | [jivha-dvara](../../terms/minor/jivha-dvara.json) | jivha-dvara | tongue door | reviewed | sense-fields |
 | [jivha-samphassa](../../terms/minor/jivha-samphassa.json) | jivhāsamphassa | tongue-contact | reviewed | sense-fields |
-| [jivhayatana](../../terms/minor/jivhayatana.json) | jivhāyatana | tongue sense field | reviewed | sense-fields |
+| [jivhayatana](../../terms/minor/jivhayatana.json) | jivhāyatana | tongue gate | reviewed | sense-fields |
 | [jivitindriya](../../terms/minor/jivitindriya.json) | jivitindriya | life faculty | reviewed | mental-qualities |
 
 ## K
@@ -428,7 +428,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [kayagantha](../../terms/minor/kayagantha.json) | kāyagantha | bodily knot | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [kayanupassana](../../terms/minor/kayanupassana.json) | kāyānupassanā | contemplation of body | reviewed | core-practice |
 | [kayasucarita](../../terms/minor/kayasucarita.json) | kāyasucarita | good bodily conduct | reviewed | ethics |
-| [kayayatana](../../terms/minor/kayayatana.json) | kāyāyatana | body sense field | reviewed | sense-fields |
+| [kayayatana](../../terms/minor/kayayatana.json) | kāyāyatana | body gate | reviewed | sense-fields |
 | [kesa](../../terms/minor/kesa.json) | kesa | hair of the head | reviewed | embodiment, meditative-development |
 | [khadaniya](../../terms/minor/khadaniya.json) | khādanīya | solid food | reviewed | embodiment |
 | [khanti](../../terms/minor/khanti.json) | khanti | patience | reviewed | core-practice |
@@ -485,7 +485,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [mamsa](../../terms/minor/mamsa.json) | mamsa | flesh | reviewed | embodiment, meditative-development |
 | [mana-anusaya](../../terms/minor/mana-anusaya.json) | mānānusaya | underlying tendency toward conceit | stable | core-doctrine, mental-qualities |
 | [manatta](../../terms/minor/manatta.json) | mānatta | penance period | reviewed | core-practice |
-| [manayatana](../../terms/minor/manayatana.json) | manāyatana | mind sense field | reviewed | sense-fields |
+| [manayatana](../../terms/minor/manayatana.json) | manāyatana | mind gate | reviewed | sense-fields |
 | [mandala](../../terms/minor/mandala.json) | maṇḍala | maṇḍala | reviewed | translation-sensitive |
 | [mano-dvara](../../terms/minor/mano-dvara.json) | mano-dvara | mind door | reviewed | sense-fields |
 | [mano-kamma](../../terms/minor/mano-kamma.json) | mano-kamma | mental action | reviewed | ethics |
@@ -556,7 +556,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [namarupa-nirodha](../../terms/minor/namarupa-nirodha.json) | namarupa-nirodha | quenching of name-and-form | reviewed | dependent-origination, liberation |
 | [namarupa-paccaya](../../terms/minor/namarupa-paccaya.json) | namarupa-paccaya | name-and-form as condition | reviewed | dependent-origination, causality |
 | [namarupa-samudaya](../../terms/minor/namarupa-samudaya.json) | nāmarūpasamudaya | origin of name-and-form | reviewed | dependent-origination, translation-sensitive |
-| [namarupapaccaya-salayatanam](../../terms/minor/namarupapaccaya-salayatanam.json) | nāmarūpapaccayā saḷāyatanaṃ | name-and-form is the condition for the six fields of experience | reviewed | dependent-origination, causality, translation-sensitive |
+| [namarupapaccaya-salayatanam](../../terms/minor/namarupapaccaya-salayatanam.json) | nāmarūpapaccayā saḷāyatanaṃ | name-and-form is the condition for the six sense gates | reviewed | dependent-origination, causality, translation-sensitive |
 | [nanadassana](../../terms/minor/nanadassana.json) | ñāṇadassana | knowing and seeing | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster |
 | [nandaka](../../terms/minor/nandaka.json) | Nandaka | Nandaka | reviewed | persons |
 | [nandi-dukkhassa-mulan](../../terms/minor/nandi-dukkhassa-mulan.json) | nandī dukkhassa mūlan | delight is the root of dissatisfaction | reviewed | core-doctrine, core-practice, translation-sensitive, four-noble-truths |
@@ -757,9 +757,9 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sakadagami-phala](../../terms/minor/sakadagami-phala.json) | sakadāgāmiphala | fruit of once-returning | reviewed | liberation |
 | [sakkayassa-nirodho](../../terms/minor/sakkayassa-nirodho.json) | sakkāyassa nirodho | the quenching of personality | stable | aggregates, formula, self-view |
 | [sakkayassa-samudayo](../../terms/minor/sakkayassa-samudayo.json) | sakkāyassa samudayo | the arising of personality | stable | aggregates, formula, self-view |
-| [salayatana-nirodha](../../terms/minor/salayatana-nirodha.json) | salayatana-nirodha | quenching of the six fields of experience | reviewed | dependent-origination, liberation |
-| [salayatana-paccaya](../../terms/minor/salayatana-paccaya.json) | salayatana-paccaya | six fields of experience as condition | reviewed | dependent-origination, causality |
-| [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | the six fields of experience are the condition for contact | reviewed | dependent-origination, causality, translation-sensitive |
+| [salayatana-nirodha](../../terms/minor/salayatana-nirodha.json) | salayatana-nirodha | quenching of the six sense gates | reviewed | dependent-origination, liberation |
+| [salayatana-paccaya](../../terms/minor/salayatana-paccaya.json) | salayatana-paccaya | six sense gates as condition | reviewed | dependent-origination, causality |
+| [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | the six sense gates are the condition for contact | reviewed | dependent-origination, causality, translation-sensitive |
 | [salla](../../terms/minor/salla.json) | salla | arrow | reviewed | simile, translation-sensitive |
 | [sallekha](../../terms/minor/sallekha.json) | sallekha | self-effacement | reviewed | mental-qualities |
 | [samadahati](../../terms/minor/samadahati.json) | samādahati | collects | reviewed | meditative-development |
@@ -843,7 +843,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sota-samphassa](../../terms/minor/sota-samphassa.json) | sotasamphassa | ear-contact | reviewed | sense-fields |
 | [sotapannaphala](../../terms/minor/sotapannaphala.json) | sotāpannaphala | fruit of stream-entry | reviewed | liberation |
 | [sotapatti-magga](../../terms/minor/sotapatti-magga.json) | sotapatti-magga | path of stream-entry | reviewed | core-practice |
-| [sotayatana](../../terms/minor/sotayatana.json) | sotāyatana | ear sense field | reviewed | sense-fields |
+| [sotayatana](../../terms/minor/sotayatana.json) | sotāyatana | ear gate | reviewed | sense-fields |
 | [srotapanna](../../terms/minor/srotapanna.json) | srotāpanna | srotāpanna | reviewed | persons, translation-sensitive |
 | [subhuti](../../terms/minor/subhuti.json) | Subhūti | Subhūti | reviewed | persons |
 | [sucarita](../../terms/minor/sucarita.json) | sucarita | good conduct | reviewed | ethics |
