@@ -171,7 +171,7 @@ The ninth discourse is finished.
 
 - [← No One Dearer Than Yourself](ud5-1-piyatara-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [The One Quality That Holds the Rest →](sn3-17-appamada-sutta.md)
 
 </nav>
 
