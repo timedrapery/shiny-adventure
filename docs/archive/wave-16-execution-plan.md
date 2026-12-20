@@ -83,7 +83,6 @@ Majjhima texts.
    wholesome courses of action, for householders (`dhammacariyā` verified 22
    times, `visamacariyā` 11). Already cited by the six bodily, verbal, and
    mental conduct records.
-   **Published 2026-12-19** as "Ten Ways of Acting Well".
 8. **MN 135, Cūḷakammavibhaṅga Sutta.** 1,450 Pali words. Why some people
    live long and some die young, some are healthy and some sick
    (`kamm-` verified 27 times, `kammassakā` twice). The kamma text newcomers

@@ -1,6 +1,6 @@
 # All Suttas
 
-All 105 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 104 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -26,7 +26,6 @@ All 105 translations, grouped by collection. If you would rather be guided, use 
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,331 words · Set 3. A debater says some people train the body and others the mind.
 - [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 31 min · 5,407 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 19 min · 3,342 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.
-- [**Ten Ways of Acting Well**](mn41-saleyyaka-sutta.md) — MN 41 · Sāleyyaka Sutta · about 14 min · 2,460 words · Set 2. Villagers ask why some people have a good rebirth and others a bad one.
 - [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,887 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
 - [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,407 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.

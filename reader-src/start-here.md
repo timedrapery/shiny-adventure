@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 105 translations in this collection, for someone new to this material.
+A suggested order for reading the 104 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -52,7 +52,6 @@ The core claim and the practical response to it, kept concrete.
 - [**Five Things to Reflect On Often**](suttas/an5-57-upajjhatthabba-sutta.md) (AN 5.57, Upajjhatthabba Sutta) — about 9 min · 1,491 words. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
 - [**What Keeps the World Human**](suttas/an2-9-cariya-sutta.md) (AN 2.9, Cariya Sutta) — about 1 min · 109 words. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.
 - [**Eight Streams of Benefit**](suttas/an8-39-abhisanda-sutta.md) (AN 8.39, Abhisanda Sutta) — about 5 min · 732 words. The five precepts seen from the other side. Keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom.
-- [**Ten Ways of Acting Well**](suttas/mn41-saleyyaka-sutta.md) (MN 41, Sāleyyaka Sutta) — about 14 min · 2,460 words. Villagers ask why some people have a good rebirth and others a bad one. The Buddha answers with ten ways of acting, by body, speech, and mind.
 - [**The Dirty Cloth**](suttas/mn7-vattha-sutta.md) (MN 7, Vattha Sutta) — about 11 min · 1,899 words. A mind is like cloth: dye it while it is dirty and the colour comes out wrong. Ethics introduced through a simile instead of a rule list.
 - [**May All Beings Be Happy**](suttas/snp1-8-metta-sutta.md) (Snp 1.8, Metta Sutta) — about 2 min · 267 words. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
 - [**Brighter Than All the Stars**](suttas/iti27-mettabhavana-sutta.md) (Iti 27, Mettābhāvanā Sutta) — about 3 min · 456 words. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
