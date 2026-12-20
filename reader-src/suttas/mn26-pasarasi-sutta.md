@@ -820,7 +820,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Man Struck by a Poisoned Arrow](mn63-culamalukya-sutta.md)
+- [← The Fire That Went Out](mn72-aggivaccha-sutta.md)
 - [All suttas](index.md)
 - [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
 

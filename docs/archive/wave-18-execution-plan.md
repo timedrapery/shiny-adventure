@@ -8,7 +8,8 @@ It follows the [Wave 17 execution plan](wave-17-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 17's ranking.
 
-Status: approved by the owner on 2026-12-20. The queue is under way.
+Status: approved by the owner on 2026-12-20. Complete: all eight texts are
+published.
 
 ## Baseline
 
@@ -104,6 +105,7 @@ Majjhima texts.
    west (`aggi` verified 18 times, `tathāgat-` 38, `diṭṭhigat-` six,
    `gambhīr-` six). It pairs with MN 63 and is the text readers ask for
    after it.
+   **Published 2026-12-20** as "The Fire That Went Out".
 
 ## Off The Queue, And Why
 

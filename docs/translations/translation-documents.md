@@ -122,6 +122,11 @@ Current MN 63 surfaces:
 - [mn63-culamalukya-sutta.md](mn63-culamalukya-sutta.md): main shareable translation text
 - [mn63-culamalukya-sutta-notes.md](mn63-culamalukya-sutta-notes.md): companion translator notes and rationale
 
+Current MN 72 surfaces:
+
+- [mn72-aggivaccha-sutta.md](mn72-aggivaccha-sutta.md): main shareable translation text
+- [mn72-aggivaccha-sutta-notes.md](mn72-aggivaccha-sutta-notes.md): companion translator notes and rationale
+
 Current MN 64 surfaces:
 
 - [mn64-mahamalukya-sutta.md](mn64-mahamalukya-sutta.md): main shareable translation text

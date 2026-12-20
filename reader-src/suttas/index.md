@@ -1,6 +1,6 @@
 # All Suttas
 
-All 121 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 122 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -34,6 +34,7 @@ All 121 translations, grouped by collection. If you would rather be guided, use 
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,039 words · Set 3. The longer advice to Rāhula.
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,803 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
 - [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,400 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
+- [**The Fire That Went Out**](mn72-aggivaccha-sutta.md) — MN 72 · Aggivaccha Sutta · about 16 min · 2,826 words · Set 1. A wanderer asks where a released person goes after death.
 - [**The Bandit Who Stopped**](mn86-angulimala-sutta.md) — MN 86 · Aṅgulimāla Sutta · about 14 min · 2,483 words · Set 3. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant.
 - [**Household Life or Renunciant Life?**](mn99-subha-sutta.md) — MN 99 · Subha Sutta · about 22 min · 3,870 words · Set 5. A dialogue defending renunciant life against a brahmin's claim that household life is better.
 - [**One Step at a Time**](mn107-ganakamoggallana-sutta.md) — MN 107 · Gaṇakamoggallāna Sutta · about 13 min · 2,171 words · Set 3. The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.

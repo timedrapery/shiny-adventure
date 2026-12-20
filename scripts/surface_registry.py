@@ -183,6 +183,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/mn63-culamalukya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn72",
+        label="MN 72",
+        main_relpath="docs/translations/mn72-aggivaccha-sutta.md",
+        notes_relpath="docs/translations/mn72-aggivaccha-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn64",
         label="MN 64",
         main_relpath="docs/translations/mn64-mahamalukya-sutta.md",
@@ -1007,8 +1013,15 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "forming after the first text.",
         reader_title="The Man Struck by a Poisoned Arrow",
     ),
+    "mn72": ReaderMeta(
+        "Aggivaccha Sutta", 1, 5,
+        "A wanderer asks where a released person goes after death. The "
+        "Buddha points to a fire that has gone out: it does not go east "
+        "or west.",
+        reader_title="The Fire That Went Out",
+    ),
     "mn26": ReaderMeta(
-        "Pāsarāsi Sutta", 1, 5,
+        "Pāsarāsi Sutta", 1, 6,
         "The Buddha's own account of leaving home, studying under two teachers, "
         "and finding them insufficient. A narrative, not a doctrine — a human "
         "anchor before the vocabulary gets technical.",
@@ -1786,7 +1799,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
 # more than one useful reader question.
 TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Getting started": (
-        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53",
+        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53", "mn72",
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
@@ -1821,7 +1834,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
