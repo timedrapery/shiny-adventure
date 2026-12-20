@@ -226,7 +226,7 @@ test.describe("glossary and comprehension feedback", () => {
     expect(record.glossary_term).toBe("underlying tendency");
     expect(record.glossary_version).toMatch(/^[0-9a-f]{12}$/);
     // The stored explanation is what the reader read, not the controls.
-    expect(record.passage_text).toMatch(/^A reactive pattern/);
+    expect(record.passage_text).toMatch(/^This project's rendering of "anusaya": what lies underneath/);
     expect(record.passage_text).not.toMatch(/Did this explanation|Comment|Send/);
     expect(record.rating).toBe("partly");
     expect(record.terms.map((t) => t.id)).toEqual(["anusaya"]);
