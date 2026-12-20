@@ -224,7 +224,7 @@ The second discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Seven Ways to Handle What Erodes the Mind](mn2-sabbasava-sutta.md)
+- [← Forty-Four Ways Against the Current](mn8-sallekha-sutta.md)
 - [All suttas](index.md)
 - [Remembering the Dhamma While Breathing In and Out →](mn118-anapanasati-sutta.md)
 

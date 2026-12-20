@@ -490,7 +490,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 
 - [← A Mind Like the Earth](mn62-maharahulovada-sutta.md)
 - [All suttas](index.md)
-- [Six Things to Remember Anywhere →](an11-12-dutiyamahanama-sutta.md)
+- [Forty-Four Ways Against the Current →](mn8-sallekha-sutta.md)
 
 </nav>
 

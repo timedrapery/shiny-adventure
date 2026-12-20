@@ -27,6 +27,11 @@ Current MN 2 surfaces:
 - [mn2-sabbasava-sutta.md](mn2-sabbasava-sutta.md): main shareable translation text
 - [mn2-sabbasava-sutta-notes.md](mn2-sabbasava-sutta-notes.md): companion translator notes and rationale
 
+Current MN 8 surfaces:
+
+- [mn8-sallekha-sutta.md](mn8-sallekha-sutta.md): main shareable translation text
+- [mn8-sallekha-sutta-notes.md](mn8-sallekha-sutta-notes.md): companion translator notes and rationale
+
 Current MN 7 surfaces:
 
 - [mn7-vattha-sutta.md](mn7-vattha-sutta.md): main shareable translation text

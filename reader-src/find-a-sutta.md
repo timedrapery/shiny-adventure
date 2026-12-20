@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 129 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 130 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -437,6 +437,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Medium · about 13 min · 2,184 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development. A toolkit, not a theory.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="forty-four ways against the current mn 8 sallekha sutta deep meditation is a pleasant place to rest, not self-effacement. self-effacement is forty-four plain qualities kept up while others go the other way. ethics and conduct">
+<h2><a href="../suttas/mn8-sallekha-sutta/">Forty-Four Ways Against the Current</a></h2>
+<p class="sutta-card__reference">MN 8 · <span lang="pi">Sallekha Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 26 min · 4,573 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>Deep meditation is a pleasant place to rest, not self-effacement. Self-effacement is forty-four plain qualities kept up while others go the other way.</p>
 </article>
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
 <h2><a href="../suttas/an11-12-dutiyamahanama-sutta/">Six Things to Remember Anywhere</a></h2>

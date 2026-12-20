@@ -6,14 +6,11 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 18 is complete.** The owner approved its queue on 2026-12-20. All eight of
-its texts are published. Each wave since Wave 9 has its own execution plan in
-[the archive](archive/), and the
-[Wave 18 execution plan](archive/wave-18-execution-plan.md) is the latest
-completed one. **Wave 19 is under way.** The owner approved the
-[Wave 19 execution plan](archive/wave-19-execution-plan.md) on 2026-12-20.
-Its citation repair is done.
-Seven of its eight texts are published, and MN 8 is next.
+**Wave 19 is complete.** The owner approved its queue on 2026-12-20. Its
+citation repair is done, and all eight of its texts are published. Each wave
+since Wave 9 has its own execution plan in [the archive](archive/), and the
+[Wave 19 execution plan](archive/wave-19-execution-plan.md) is the latest
+completed one. A fresh audit is next.
 
 ## How we choose the next texts
 
@@ -55,7 +52,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (129 texts)
+## Done so far (130 texts)
 
 ### Before the roadmap
 
@@ -226,6 +223,7 @@ Then apply these lessons from earlier waves:
 - `SN 3.25` Pabbatūpama Sutta (Mountains Closing In)
 - `SN 22.101` Vāsijaṭa Sutta (The Hen and the Adze Handle)
 - `MN 24` Rathavinīta Sutta (Seven Relay Chariots)
+- `MN 8` Sallekha Sutta (Forty-Four Ways Against the Current)
 
 ### Requested directly
 

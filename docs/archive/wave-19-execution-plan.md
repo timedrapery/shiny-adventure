@@ -8,7 +8,8 @@ It follows the [Wave 18 execution plan](wave-18-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 18's ranking.
 
-Status: approved by the owner on 2026-12-20. The queue is under way.
+Status: complete. The owner approved it on 2026-12-20, and all eight texts
+are published.
 
 ## Baseline
 
@@ -125,6 +126,7 @@ longer Majjhima texts.
    rid of views; the Buddha lists 44 ways of effacement and says thinking
    of them already helps (`sallekh-` verified 64 times, `parinibbān-` 45,
    `vihiṃs-` five). It pairs with MN 2 and MN 19 on working with the mind.
+   **Published 2026-12-20** as "Forty-Four Ways Against the Current".
 
 ## Off The Queue, And Why
 
