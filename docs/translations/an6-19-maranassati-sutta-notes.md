@@ -63,6 +63,11 @@ translation choices, source-audit calls, and edition notes that govern it.
 - This is the practical side of Dhp 21: heedfulness is the path to the
   deathless.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of `power`; `maraṇassati` reads `remembering death` in place of `recollection of death`; `sukha` reads `satisfaction` in place of `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha` reads `not grasped at` in place of `not clung to`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

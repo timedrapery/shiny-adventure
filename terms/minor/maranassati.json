@@ -3,9 +3,10 @@
   "normalized_term": "maranassati",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "recollection of death",
-  "preferred_translation": "recollection of death",
+  "literal_meaning": "remembering death",
+  "preferred_translation": "remembering death",
   "alternative_translations": [
+    "recollection of death",
     "death recollection"
   ],
   "discouraged_translations": [
@@ -23,9 +24,10 @@
   "example_phrases": [
     {
       "pali": "maraṇassati, bhikkhave, bhāvitā bahulīkatā mahapphalā hoti mahānisaṁsā",
-      "translation": "when recollection of death is developed and cultivated, it bears great fruit and great benefit",
+      "translation": "when remembering death is developed and cultivated, it bears great fruit and great benefit",
       "notes": "AN 6.19 opens with this claim before six bhikkhus say how they practice it.",
       "source": "AN 6.19"
     }
-  ]
+  ],
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): sati is remembering, so maraṇassati is 'remembering death'. The paragraph below records the earlier reasoning. "
 }

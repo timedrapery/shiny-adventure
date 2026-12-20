@@ -2729,7 +2729,7 @@ any other meal."
 
 Venerable Cunda the smith has piled up an action that leads to long life.
 Venerable Cunda the smith has piled up an action that leads to beauty.
-Venerable Cunda the smith has piled up an action that leads to happiness.
+Venerable Cunda the smith has piled up an action that leads to satisfaction.
 Venerable Cunda the smith has piled up an action that leads to fame. Venerable
 Cunda the smith has piled up an action that leads to heaven. Venerable Cunda
 the smith has piled up an action that leads to authority.'
@@ -3459,7 +3459,7 @@ spoke these verses:
 > With a mind that did not shrink,
 > he endured the pain.
 > Like the quenching of a lamp
-> was the release of his mind."
+> was the release of his heart."
 
 When the Buddha reached final nibbāna, at that very moment Venerable Ānanda
 spoke this verse:

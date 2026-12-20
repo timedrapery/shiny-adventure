@@ -434,7 +434,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="recollecting death, one breath at a time an 6.19 maraṇassati sutta six monks say how they recollect death, each with less time than the last. the buddha sorts the heedless from the heedful. meditation">
 <h2><a href="../suttas/an6-19-maranassati-sutta/">Recollecting Death, One Breath at a Time</a></h2>
 <p class="sutta-card__reference">AN 6.19 · <span lang="pi">Maraṇassati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 773 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 750 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Six monks say how they recollect death, each with less time than the last. The Buddha sorts the heedless from the heedful.</p>
 </article>

@@ -90,8 +90,8 @@ awakening. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus devoted to developing the four establishments
 of remembering, the four right efforts, the four bases of power, the five
-faculties, the five powers, the seven awakening factors, and the noble eightfold
-path. There are such bhikkhus in this Saṅgha.
+faculties, the five strengths, the seven awakening factors, and the noble
+eightfold path. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus devoted to developing friendliness, kindness
 towards others, gladness for others, dynamic balance, contemplation of the

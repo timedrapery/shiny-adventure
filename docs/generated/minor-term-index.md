@@ -499,7 +499,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [manussaloka](../../terms/minor/manussaloka.json) | manussaloka | human world | reviewed | core-doctrine |
 | [mara](../../terms/minor/mara.json) | māra | Māra | reviewed | persons, core-doctrine |
 | [marana-sanna](../../terms/minor/marana-sanna.json) | marana-sanna | recognition of death | reviewed | meditative-development, liberation |
-| [maranassati](../../terms/minor/maranassati.json) | maraṇassati | recollection of death | reviewed | core-practice |
+| [maranassati](../../terms/minor/maranassati.json) | maraṇassati | remembering death | reviewed | core-practice |
 | [marga](../../terms/minor/marga.json) | mārga | mārga | reviewed | core-doctrine, translation-sensitive |
 | [mata](../../terms/minor/mata.json) | mātā | mother | reviewed | persons |
 | [matthalunga](../../terms/minor/matthalunga.json) | matthalunga | brain | reviewed | embodiment, meditative-development |
