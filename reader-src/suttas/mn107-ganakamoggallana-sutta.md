@@ -398,7 +398,7 @@ The seventh discourse is finished.
 
 - [← What Makes a Genuine Renunciant?](mn39-maha-assapura-sutta.md)
 - [All suttas](index.md)
-- [When the Light Fades →](mn128-upakkilesa-sutta.md)
+- [Tuning the Strings →](an6-55-sona-sutta.md)
 
 </nav>
 

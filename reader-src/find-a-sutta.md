@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 118 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 119 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -514,6 +514,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Medium · about 13 min · 2,171 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="tuning the strings an 6.55 soṇa sutta soṇa has worked so hard he is ready to quit. the buddha asks how a lute sounds when its strings are too tight or too loose. meditation">
+<h2><a href="../suttas/an6-55-sona-sutta/">Tuning the Strings</a></h2>
+<p class="sutta-card__reference">AN 6.55 · <span lang="pi">Soṇa Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Medium · about 11 min · 1,857 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>Soṇa has worked so hard he is ready to quit. The Buddha asks how a lute sounds when its strings are too tight or too loose.</p>
 </article>
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="when the light fades mn 128 upakkilesa sutta after the quarrel at kosambī, the buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade. meditation · mind and senses">
 <h2><a href="../suttas/mn128-upakkilesa-sutta/">When the Light Fades</a></h2>
