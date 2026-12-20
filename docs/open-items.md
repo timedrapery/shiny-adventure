@@ -93,7 +93,9 @@ checks establish structure and consistency, not accuracy or comprehension.
 
 1. Wave 18 is complete: the owner approved the
    [Wave 18 execution plan](archive/wave-18-execution-plan.md) on 2026-12-20.
-   All eight of its texts are published. A fresh audit is next.
+   All eight of its texts are published. The fresh audit is done, and the
+   [Wave 19 execution plan](archive/wave-19-execution-plan.md) waits for the
+   owner's approval.
 
 ### Tooling
 
