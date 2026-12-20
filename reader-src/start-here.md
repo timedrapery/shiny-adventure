@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 126 translations in this collection, for someone new to this material.
+A suggested order for reading the 127 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -46,6 +46,7 @@ The core claim and the practical response to it, kept concrete.
 - [**What Ignorance Means**](suttas/sn56-17-avijja-sutta.md) (SN 56.17, Avijjā Sutta) — about 1 min · 99 words. A bhikkhu asks what ignorance means. The answer is precise: not seeing dissatisfaction, where it comes from, when it ends, and how to end it again.
 - [**The Handful of Leaves**](suttas/sn56-31-simsapa-sutta.md) (SN 56.31, Siṁsapā Sutta) — about 2 min · 302 words. A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.
 - [**Tears**](suttas/sn15-3-assu-sutta.md) (SN 15.3, Assu Sutta) — about 4 min · 685 words. The tears shed over countless lives are more than the water in the four oceans. A short, vivid text about how long saṃsāra has gone on, and why that is reason enough to seek release.
+- [**Mountains Closing In**](suttas/sn3-25-pabbatupama-sutta.md) (SN 3.25, Pabbatūpama Sutta) — about 5 min · 832 words. Four mountains as high as the clouds roll in from every side. Aging and death close in the same way, and only living well is left to do.
 - [**True Whether or Not a Buddha Appears**](suttas/an3-136-uppada-sutta.md) (AN 3.136, Uppāda Sutta) — about 2 min · 207 words. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
 - [**What the Eightfold Path Means**](suttas/sn45-8-vibhanga-sutta.md) (SN 45.8, Vibhaṅga Sutta) — about 3 min · 523 words. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Three Trainings Cover Everything**](suttas/an3-88-tatiyasikkha-sutta.md) (AN 3.88, Tatiyasikkhā Sutta) — about 3 min · 366 words. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. You can repair minor mistakes, and even partial training still bears fruit.

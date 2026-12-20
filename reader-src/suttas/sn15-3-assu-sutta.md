@@ -147,7 +147,7 @@ The third discourse is finished.
 
 - [← The Handful of Leaves](sn56-31-simsapa-sutta.md)
 - [All suttas](index.md)
-- [True Whether or Not a Buddha Appears →](an3-136-uppada-sutta.md)
+- [Mountains Closing In →](sn3-25-pabbatupama-sutta.md)
 
 </nav>
 
