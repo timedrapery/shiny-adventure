@@ -131,6 +131,7 @@ do not override live term records or normative policy docs.
 - [`editorial-review-checklist.md`](editorial-review-checklist.md): merge and promotion gate
 - [`review-status-model.md`](review-status-model.md): how major entries move from draft to reviewed to stable
 - [`decision-record-template.md`](decision-record-template.md): lightweight structure for major decisions that should not live only in commit history
+- [`house-term-decisions-2026-12.md`](house-term-decisions-2026-12.md): the editor's plain-English meanings for the most common Dhamma terms, the page wording that follows, and the plan to apply it
 - [`osf-editorial-authority.md`](osf-editorial-authority.md): authority order for source conflicts and house decisions
 - [`review-lifecycle-hardening-plan.md`](review-lifecycle-hardening-plan.md): how review gates protect human evidence through the newcomer pilot
 
