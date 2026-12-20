@@ -539,7 +539,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Five Strengths](an5-14-vitthata-sutta.md)
+- [← One Stream or Two](sn48-43-saketa-sutta.md)
 - [All suttas](index.md)
 - [Seven Who Watch Impermanence →](an7-16-aniccanupassi-sutta.md)
 

@@ -186,7 +186,7 @@ The fourth discourse is finished.
 
 - [← The Five Faculties](sn48-10-dutiyavibhanga-sutta.md)
 - [All suttas](index.md)
-- [The Five Lower Fetters →](mn64-mahamalukya-sutta.md)
+- [One Stream or Two →](sn48-43-saketa-sutta.md)
 
 </nav>
 

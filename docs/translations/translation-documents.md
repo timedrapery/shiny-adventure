@@ -442,6 +442,11 @@ Current AN 4.67 surfaces:
 - [an4-67-ahiraja-sutta.md](an4-67-ahiraja-sutta.md): main shareable translation text
 - [an4-67-ahiraja-sutta-notes.md](an4-67-ahiraja-sutta-notes.md): companion translator notes and rationale
 
+Current SN 48.43 surfaces:
+
+- [sn48-43-saketa-sutta.md](sn48-43-saketa-sutta.md): main shareable translation text
+- [sn48-43-saketa-sutta-notes.md](sn48-43-saketa-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text
