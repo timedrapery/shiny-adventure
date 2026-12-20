@@ -78,6 +78,7 @@ Majjhima texts.
    names five things that ripen release of heart, starting with a good
    friend (`kalyāṇamitt-` verified five times, `cetovimutt-` seven). It joins
    Ud 1.10 and Ud 8.3 and pairs with SN 45.2.
+   **Published 2026-12-20** as "Before You Go Off Alone".
 5. **AN 6.55, Soṇa Sutta.** 817 Pali words. Soṇa has worked so hard at
    walking meditation that his feet bleed. The Buddha asks how a lute sounds
    when its strings are too tight or too loose (`vīṇ-` verified seven

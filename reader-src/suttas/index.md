@@ -1,6 +1,6 @@
 # All Suttas
 
-All 117 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 118 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -124,6 +124,7 @@ All 117 translations, grouped by collection. If you would rather be guided, use 
 ## Udāna (Ud) — the inspired sayings, in the Khuddaka Nikāya
 
 - [**In the Seen, Only the Seen**](ud1-10-bahiya-sutta.md) — Ud 1.10 · Bāhiya Sutta · about 6 min · 953 words · Set 4. The shortest teaching that ever freed anyone: in the seen, only the seen.
+- [**Before You Go Off Alone**](ud4-1-meghiya-sutta.md) — Ud 4.1 · Meghiya Sutta · about 9 min · 1,443 words · Set 3. Meghiya goes off to meditate alone and is overrun by thoughts.
 - [**Why There Is a Way Out**](ud8-3-tatiyanibbanapatisamyutta-sutta.md) — Ud 8.3 · Tatiyanibbānapaṭisaṁyutta Sutta · about 1 min · 139 words · Set 5. One minute, and one argument: there would be no way out of what is born, made and conditioned unless there were something that is not.
 
 ## Dhammapada (Dhp) — the verses on the Dhamma, in the Khuddaka Nikāya

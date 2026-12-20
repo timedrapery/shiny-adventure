@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Ud 4.1, the Meghiya Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Before You Go Off Alone", with an introduction,
+  in set 3 after MN 20. The corpus is now 118 texts. Wave 18 item 4 is
+  complete.
 - Iti 22, the Mettā Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Do Not Be Afraid of Doing Good", with an
   introduction, in set 2 after Iti 27. The corpus is now 117 texts. Wave 18
@@ -811,7 +815,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 117 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 118 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
