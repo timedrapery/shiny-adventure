@@ -82,6 +82,7 @@ Majjhima texts.
 6. **Snp 2.1, Ratana Sutta.** 346 Pali words. The Jewel verses, a protection
    chant still recited daily (`ratan-` verified 14 times). It tests the
    Dhamma, Saṅgha, and `nibbāna` renderings in verse.
+   **Published 2026-12-20** as "The Three Jewels".
 7. **MN 107, Gaṇakamoggallāna Sutta.** 1,117 Pali words. The gradual
    training, step by step, told to an accountant (`anupubb-` verified 18
    times; sense restraint, moderation in eating, wakefulness, and

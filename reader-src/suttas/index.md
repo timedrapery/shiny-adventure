@@ -1,6 +1,6 @@
 # All Suttas
 
-All 111 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 112 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -135,4 +135,5 @@ All 111 translations, grouped by collection. If you would rather be guided, use 
 
 - [**Like a Snake Shedding Its Skin**](snp1-1-uraga-sutta.md) — Snp 1.1 · Uraga Sutta · about 4 min · 606 words · Set 2. Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.
 - [**May All Beings Be Happy**](snp1-8-metta-sutta.md) — Snp 1.8 · Metta Sutta · about 2 min · 267 words · Set 2. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
+- [**The Three Jewels**](snp2-1-ratana-sutta.md) — Snp 2.1 · Ratana Sutta · about 4 min · 670 words · Set 2. The Jewel verses, a protection chant: the Buddha, the Dhamma, and the Saṅgha praised as truths that bring well-being.
 - [**The Highest Blessings**](snp2-4-mangala-sutta.md) — Snp 2.4 · Maṅgala Sutta · about 2 min · 302 words · Set 2. A deity asks for the highest blessing.

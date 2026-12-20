@@ -154,7 +154,7 @@ The fourth discourse, on blessings, is finished.
 
 - [← Like a Snake Shedding Its Skin](snp1-1-uraga-sutta.md)
 - [All suttas](index.md)
-- [The Simile of the Saw →](mn21-kakacupama-sutta.md)
+- [The Three Jewels →](snp2-1-ratana-sutta.md)
 
 </nav>
 

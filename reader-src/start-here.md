@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 111 translations in this collection, for someone new to this material.
+A suggested order for reading the 112 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -60,6 +60,7 @@ The core claim and the practical response to it, kept concrete.
 - [**Friendliness for the Snakes**](suttas/an4-67-ahiraja-sutta.md) (AN 4.67, Ahirāja Sutta) — about 3 min · 364 words. After a monk dies of a snakebite, the Buddha teaches friendliness toward snakes and all creatures, with a protection chant.
 - [**Like a Snake Shedding Its Skin**](suttas/snp1-1-uraga-sutta.md) (Snp 1.1, Uraga Sutta) — about 4 min · 606 words. Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.
 - [**The Highest Blessings**](suttas/snp2-4-mangala-sutta.md) (Snp 2.4, Maṅgala Sutta) — about 2 min · 302 words. A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.
+- [**The Three Jewels**](suttas/snp2-1-ratana-sutta.md) (Snp 2.1, Ratana Sutta) — about 4 min · 670 words. The Jewel verses, a protection chant: the Buddha, the Dhamma, and the Saṅgha praised as truths that bring well-being.
 - [**The Simile of the Saw**](suttas/mn21-kakacupama-sutta.md) (MN 21, Kakacūpama Sutta) — about 20 min · 3,478 words. How to keep friendliness when people criticize you, or even hurt you. Five similes, ending with bandits and a saw.
 - [**Five Ways to Let Go of Animosity**](suttas/an5-161-aghatapativinaya-sutta.md) (AN 5.161, Āghātapaṭivinaya Sutta) — about 2 min · 205 words. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Living Like an Arahant for a Day**](suttas/an8-41-sankhittuposatha-sutta.md) (AN 8.41, Saṅkhittūposatha Sutta) — about 5 min · 802 words. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
