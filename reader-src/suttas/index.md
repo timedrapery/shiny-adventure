@@ -1,6 +1,6 @@
 # All Suttas
 
-All 110 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 111 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -76,6 +76,7 @@ All 110 translations, grouped by collection. If you would rather be guided, use 
 - [**The Acrobats**](sn47-19-sedaka-sutta.md) — SN 47.19 · Sedaka Sutta · about 3 min · 364 words · Set 3. Two acrobats on a bamboo pole: looking after yourself looks after others, and looking after others looks after yourself.
 - [**The Bowl of Oil**](sn47-20-janapadakalyani-sutta.md) — SN 47.20 · Janapadakalyāṇī Sutta · about 2 min · 276 words · Set 3. A man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him.
 - [**The Five Faculties**](sn48-10-dutiyavibhanga-sutta.md) — SN 48.10 · Dutiyavibhaṅga Sutta · about 4 min · 641 words · Set 5. Five definitions, one per faculty, each written as something a person does rather than something they have.
+- [**One Stream or Two**](sn48-43-saketa-sutta.md) — SN 48.43 · Sāketa Sutta · about 3 min · 520 words · Set 5. The five faculties and the five strengths are the same five qualities, like a river seen as one stream or two.
 - [**The Four Bases of Power**](sn51-13-chandasamadhi-sutta.md) — SN 51.13 · Chandasamādhi Sutta · about 3 min · 537 words · Set 5. One short formula, stated four times, defining the four bases of power.
 - [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 252 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it.
 - [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 7 min · 1,204 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.

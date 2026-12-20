@@ -78,6 +78,7 @@ Majjhima texts.
    strengths, like one river seen as one stream or two (`indriy-` verified 27
    times, `bal-` 26). Anchors the orphan `indriyabala` record and tests the
    `strengths` rendering from the December decisions.
+   **Published 2026-12-20** as "One Stream or Two".
 6. **Snp 2.1, Ratana Sutta.** 346 Pali words. The Jewel verses, a protection
    chant still recited daily (`ratan-` verified 14 times). It tests the
    Dhamma, Saṅgha, and `nibbāna` renderings in verse.

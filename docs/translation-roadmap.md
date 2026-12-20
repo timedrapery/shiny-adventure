@@ -11,7 +11,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in [t
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) is the latest
 completed one. **Wave 17 is under way.** The owner approved the
 [Wave 17 execution plan](archive/wave-17-execution-plan.md) on 2026-12-20.
-Four of its eight texts are published, and SN 48.43 is next.
+Five of its eight texts are published, and Snp 2.1 is next.
 
 ## How we choose the next texts
 
@@ -53,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (110 texts)
+## Done so far (111 texts)
 
 ### Before the roadmap
 
@@ -205,6 +205,7 @@ Then apply these lessons from earlier waves:
 - `AN 7.16` Aniccānupassī Sutta (Seven Who Watch Impermanence)
 - `AN 3.33` Sāriputta Sutta (No 'I', No 'Mine')
 - `AN 4.67` Ahirāja Sutta (Friendliness for the Snakes)
+- `SN 48.43` Sāketa Sutta (One Stream or Two)
 
 ### Requested directly
 
