@@ -76,8 +76,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;idappaccayatā&quot; -- the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.</dd>
 <dt><dfn>conditioned</dfn> <span class="glossary-pali" lang="pi">(saṅkhata)</span></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
-<dt><dfn>conduct</dfn> <span class="glossary-pali" lang="pi">(sīla)</span></dt>
-<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
+<dt><dfn>conduct</dfn></dt>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>conscience</dfn> <span class="glossary-pali" lang="pi">(hiri)</span></dt>
 <dd>This project&#x27;s rendering of &quot;hiri&quot; -- the inward ethical sense that recoils from an action because it would violate one&#x27;s integrity. It does not mean guilt or toxic shame.</dd>
 <dt><dfn>consolation</dfn> <span class="glossary-pali" lang="pi">(assāsa)</span></dt>
@@ -170,6 +170,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>going forth</dfn> <span class="glossary-pali" lang="pi">(pabbajjā)</span></dt>
 <dd>Leaving household life to live as a monastic.</dd>
+<dt><dfn>good habits</dfn></dt>
+<dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
 <dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
 <dt><dfn>grasping</dfn> <span class="glossary-pali" lang="pi">(upādāna)</span></dt>
@@ -183,6 +185,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## H
 
 <dl class="glossary-list">
+<dt><dfn>habits</dfn> <span class="glossary-pali" lang="pi">(sīla)</span></dt>
+<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>heart</dfn> <span class="glossary-pali" lang="pi">(citta)</span></dt>
@@ -194,7 +198,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>heedlessness</dfn> <span class="glossary-pali" lang="pi">(pamāda)</span></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>higher knowing</dfn> <span class="glossary-pali" lang="pi">(abhiññā)</span></dt>
-<dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.</dd>
+<dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 </dl>
 
 ## I

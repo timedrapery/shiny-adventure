@@ -6,7 +6,7 @@
   [AN 3.88 Translation Notes](an3-88-tatiyasikkha-sutta-notes.md)
 - Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
 - More than 150 monastic rules are gathered into three trainings: higher
-  conduct, higher mind, and higher discernment.
+  habits, higher heart, and higher discernment.
 - The traditional attainment ladder is translated as a series of plain
   outcomes. The Pali category names and the handling of repeated formulas are
   documented in the companion notes.
@@ -22,15 +22,15 @@ from respectable families who want what is good for themselves train in them.
 
 All of these rules are included in three trainings. Which three?
 
-- training in higher conduct
-- training in higher mind
+- training in higher habits
+- training in higher heart
 - training in higher discernment
 
 These are the three trainings that include them all.
 
 ### Firm in What Matters
 
-A bhikkhu completely fulfills conduct, collectedness, and discernment.
+A bhikkhu completely fulfills good habits, collectedness, and discernment.
 
 They may break some lesser and minor training rules, then make things right and
 return to good standing.
@@ -39,7 +39,7 @@ Why is that? I do not say that a minor offense makes them incapable of
 success.
 
 But in the training rules that are fundamental and fitting to the spiritual
-life, their conduct is constant and steady. They undertake those rules and
+life, their habits are constant and steady. They undertake those rules and
 train in them.
 
 ### How Far the Training Can Lead

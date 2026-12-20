@@ -9,7 +9,8 @@
 - Source basis: the Pali text of DN 16 in the Chaṭṭha Saṅgāyana Tipiṭaka
   edition of the Vipassana Research Institute (Dīgha Nikāya, Mahāvagga,
   "3. Mahāparinibbānasuttaṃ"), read from <https://tipitaka.org/romn/>.
-- House choices that most affect this sutta: `sīla` is rendered `conduct`;
+- House choices that most affect this sutta: `sīla` is rendered `habits` (`good habits` where
+  the sense is praise), with `conduct` kept where it reads better;
   `samādhi` is rendered `collectedness`; `paññā` is rendered
   `discernment`; `sati` is rendered `remembering`; `satipaṭṭhāna` is rendered
   `establishment of sati`; `āsava` is rendered `outflow`; `nīvaraṇa` is
@@ -387,12 +388,12 @@ expect only growth, not decline.
 
 Bhikkhus may receive things by proper means, even just the food in their
 bowls. As long as they do not keep such things for themselves, but share
-them with their companions in the spiritual life who have good conduct, they
+them with their companions in the spiritual life who have good habits, they
 can expect only growth, not decline.
 
-Some conduct is unbroken, untorn, unspotted, and unblemished. It frees a
-person. Wise people praise it. It is not held onto wrongly, and it leads to
-collectedness. As long as the bhikkhus share such conduct with their
+Some habits are unbroken, untorn, unspotted, and unblemished. They free a
+person. Wise people praise them. They are not held onto wrongly, and they lead to
+collectedness. As long as the bhikkhus share such habits with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
@@ -410,8 +411,8 @@ expect only growth, not decline."
 While the Buddha was staying near Rājagaha on the Vulture's Peak, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -430,8 +431,8 @@ Then the Buddha went to Ambalaṭṭhikā together with a large bhikkhu sangha.
 There he stayed in the royal rest house. While he was staying there, he
 often gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -529,8 +530,8 @@ he has awoken to the unsurpassed full awakening."
 While the Buddha was staying at Nāḷandā in Pāvārika's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
@@ -572,69 +573,69 @@ Buddha in front of them. The lay followers of Pāṭali Village also washed
 their feet, went in, and sat against the eastern wall, facing west, with the
 Buddha in front of them.
 
-### Five Drawbacks of Failed Conduct
+### Five Drawbacks of Failed Habits
 
 Then the Buddha said to the lay followers of Pāṭali Village:
 
-"Householders, there are five drawbacks for a person of bad conduct, whose
-conduct has failed. What are the five?
+"Householders, there are five drawbacks for a person of bad habits, whose
+habits have failed. What are the five?
 
-First, householders, a person of bad conduct, whose conduct has failed,
+First, householders, a person of bad habits, whose habits have failed,
 loses a great deal of wealth because of heedlessness. This is the first
-drawback for a person of bad conduct, whose conduct has failed.
+drawback for a person of bad habits, whose habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, gets a bad
-reputation. This is the second drawback for a person of bad conduct, whose
-conduct has failed.
+Next, a person of bad habits, whose habits have failed, gets a bad
+reputation. This is the second drawback for a person of bad habits, whose
+habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, enters any
+Next, a person of bad habits, whose habits have failed, enters any
 assembly without confidence and embarrassed. This is true whether it is an
 assembly of aristocrats, brahmins, householders, or renunciants. This is the
-third drawback for a person of bad conduct, whose conduct has failed.
+third drawback for a person of bad habits, whose habits have failed.
 
-Next, a person of bad conduct, whose conduct has failed, dies confused. This
-is the fourth drawback for a person of bad conduct, whose conduct has
+Next, a person of bad habits, whose habits have failed, dies confused. This
+is the fourth drawback for a person of bad habits, whose habits have
 failed.
 
-Next, a person of bad conduct, whose conduct has failed, is reborn after
+Next, a person of bad habits, whose habits have failed, is reborn after
 death, when the body breaks up, in a woeful state, a bad destination, a
 downfall state, a hell realm. This is the fifth drawback for a person of bad
-conduct, whose conduct has failed.
+habits, whose habits have failed.
 
-Householders, these are the five drawbacks for a person of bad conduct,
-whose conduct has failed.
+Householders, these are the five drawbacks for a person of bad habits,
+whose habits have failed.
 
-### Five Benefits of Accomplished Conduct
+### Five Benefits of Accomplished Habits
 
-Householders, there are five benefits for a person of good conduct, whose
-conduct is accomplished. What are the five?
+Householders, there are five benefits for a person of good habits, whose
+habits are accomplished. What are the five?
 
-First, householders, a person of good conduct, whose conduct is
+First, householders, a person of good habits, whose habits are
 accomplished, gains a great mass of wealth because of heedfulness. This is
-the first benefit for a person of good conduct, whose conduct is
+the first benefit for a person of good habits, whose habits are
 accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, gets a good
-reputation. This is the second benefit for a person of good conduct, whose
-conduct is accomplished.
+Next, a person of good habits, whose habits are accomplished, gets a good
+reputation. This is the second benefit for a person of good habits, whose
+habits are accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, enters any
+Next, a person of good habits, whose habits are accomplished, enters any
 assembly with confidence and without embarrassment. This is true whether it
 is an assembly of aristocrats, brahmins, householders, or renunciants. This is
-the third benefit for a person of good conduct, whose conduct is
+the third benefit for a person of good habits, whose habits are
 accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, dies without
-confusion. This is the fourth benefit for a person of good conduct, whose
-conduct is accomplished.
+Next, a person of good habits, whose habits are accomplished, dies without
+confusion. This is the fourth benefit for a person of good habits, whose
+habits are accomplished.
 
-Next, a person of good conduct, whose conduct is accomplished, is reborn
+Next, a person of good habits, whose habits are accomplished, is reborn
 after death, when the body breaks up, in a good destination, a heavenly
-world. This is the fifth benefit for a person of good conduct, whose conduct
-is accomplished.
+world. This is the fifth benefit for a person of good habits, whose habits
+are accomplished.
 
-Householders, these are the five benefits for a person of good conduct,
-whose conduct is accomplished."
+Householders, these are the five benefits for a person of good habits,
+whose habits are accomplished."
 
 The Buddha spent much of the night teaching the lay followers of Pāṭali
 Village with a Dhamma talk. He showed them the Dhamma, encouraged them,
@@ -815,8 +816,8 @@ on to say:
 While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -979,9 +980,9 @@ They have verified confidence in the Saṅgha:
 > individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
 > reverential greeting. It is the unsurpassed field of merit for the world.'
 
-They have the conduct that the noble ones love. That conduct is unbroken,
-untorn, unspotted, and unblemished. It frees a person. Wise people praise it.
-It is not held onto wrongly, and it leads to collectedness.
+They have the good habits that the noble ones love. Those habits are
+unbroken, untorn, unspotted, and unblemished. They free a person. Wise people praise
+them. They are not held onto wrongly, and they lead to collectedness.
 
 This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
 disciple who has it could, if they wished, declare of themselves:
@@ -994,8 +995,8 @@ bound for awakening.'"
 While the Buddha was staying at Nātika in the brick house, he often gave this
 Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -1141,8 +1142,8 @@ up from his seat and left.
 While the Buddha was staying at Vesālī in Ambapālī's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -2229,7 +2230,7 @@ and stayed there. There the Buddha said to the bhikkhus:
 "Bhikkhus, because we did not understand and penetrate four things, you and I
 have wandered and roamed for such a long time. Which four?
 
-Bhikkhus, because we did not understand and penetrate noble conduct, you and I
+Bhikkhus, because we did not understand and penetrate noble habits, you and I
 have wandered and roamed for such a long time.
 
 Because we did not understand and penetrate noble collectedness, you and
@@ -2241,7 +2242,7 @@ wandered and roamed for such a long time.
 Because we did not understand and penetrate noble release, you and I have
 wandered and roamed for such a long time.
 
-But now, bhikkhus, noble conduct has been understood and penetrated. Noble
+But now, bhikkhus, noble habits have been understood and penetrated. Noble
 collectedness has been understood and penetrated. Noble discernment has
 been understood and penetrated. Noble release has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
@@ -2250,7 +2251,7 @@ becoming is worn away. Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Conduct, collectedness, discernment,
+> "Habits, collectedness, discernment,
 > and unsurpassed release:
 > these things were understood
 > by Gotama the renowned.
@@ -2263,8 +2264,8 @@ on to say:
 While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
@@ -2372,8 +2373,8 @@ Bhikkhus, you should remember these four great references."
 While the Buddha was staying at Bhoganagara at the Ānanda shrine, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is collectedness. This is discernment.
-Collectedness that is steeped in conduct bears great fruit and great
+"These are good habits. This is collectedness. This is discernment.
+Collectedness that is steeped in good habits bears great fruit and great
 benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and

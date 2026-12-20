@@ -212,7 +212,7 @@ In this way they clearly know it.
 heart come free of hindrances, and that leads only to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on conduct, on collectedness, on discernment, on release, and on the
+energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. I will engage in talk like that.' In this way
 they clearly know it.
 
@@ -300,7 +300,7 @@ But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
 come free of hindrances, and that leads only to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on conduct, on collectedness, on discernment, on release, and on the
+energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. It is for the sake of talk like that, Ānanda,
 that a disciple is worthy to follow the teacher, even when told to go away.
 

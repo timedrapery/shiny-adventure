@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,940 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,946 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -207,7 +207,7 @@ They experience pleasure and pain through the six classes of rebirth.
 The fool and the wise alike wander on through fixed rounds of births, deeds,
 realms, and great eons before they make an end of dissatisfaction. There is
 no such thing as:
-'By this conduct, observance, austerity, or spiritual practice I will ripen
+'By these habits, observances, austerity, or spiritual practice I will ripen
 unripened kamma or wear away old kamma little by little.'
 That cannot be. Pleasure and pain are allotted. There is no increase and no
 decrease, no better and no worse. It is like a ball of string that rolls away
@@ -447,12 +447,12 @@ forth from the lay life to homelessness.
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
 undertaking the training rules. They act skillfully by body and speech, are
-purified in livelihood, are accomplished in conduct, guard the faculties, have
+purified in livelihood, are accomplished in good habits, guard the faculties, have
 remembering and clear knowing, and are content.
 
-### Conduct
+### Good Habits
 
-And how is a bhikkhu accomplished in conduct, great king?
+And how is a bhikkhu accomplished in good habits, great king?
 
 They live like this:
 
@@ -492,7 +492,7 @@ They refrain from:
 - bribery, fraud, cheating, and trickery
 - mutilation, killing, capture, banditry, plunder, and violence
 
-This is the shorter section on conduct.
+This is the shorter section on good habits.
 
 A bhikkhu also refrains from further kinds of behavior that others still
 engage in while living on food given in faith:
@@ -517,7 +517,7 @@ engage in while living on food given in faith:
 - fawning, flattering, hinting, belittling, and using material things to
   pursue more material things
 
-This is the middle section on conduct.
+This is the middle section on good habits.
 
 A bhikkhu also refrains from wrong livelihood through low arts and low lore,
 such as:
@@ -541,7 +541,7 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless satisfaction within. That is how a bhikkhu is accomplished in conduct.
+blameless satisfaction within. That is how a bhikkhu is accomplished in good habits.
 
 ### Guarding the Faculties
 
@@ -588,7 +588,7 @@ That is how a bhikkhu is content.
 
 ### Clearing the Five Hindrances
 
-When a bhikkhu has this full range of noble conduct, this noble guarding of the
+When a bhikkhu has this whole noble heap of habits, this noble guarding of the
 faculties, this noble remembering and clear knowing, and this noble
 contentment, they resort to a secluded lodging: the wilderness, the root of a
 tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest
@@ -1015,7 +1015,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (60)</summary>
+<summary>Words used in this translation (62)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -1052,7 +1052,7 @@ Buddha had said.
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
@@ -1085,6 +1085,10 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
+<dt><dfn>good habits</dfn></dt>
+<dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
+<dt><dfn>habits</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -1145,7 +1149,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1585d89c`
+- **Text last revised:** 2026-12-20 · body version `be4d1600`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1179,7 +1183,7 @@ Buddha had said.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
-*[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
@@ -1194,6 +1198,8 @@ Buddha had said.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
+*[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.

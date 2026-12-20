@@ -4,8 +4,10 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "conduct, habit, virtue",
-  "preferred_translation": "conduct",
+  "preferred_translation": "habits",
   "alternative_translations": [
+    "conduct",
+    "good habits",
     "ethical conduct",
     "virtue",
     "precepts"
@@ -14,13 +16,23 @@
     "morality"
   ],
   "untranslated_preferred": false,
-  "definition": "Ethical conduct or disciplined behavior that steadies and supports the path.",
-  "notes": "The project prefers conduct because it stays close to lived behavior and avoids the abstract, often preachy tone of morality. Ethical conduct is acceptable when the moral dimension needs to be explicit, while virtue can work in compact list contexts but is less preferable as a default. The OSF glossary explains sīla in moral-conduct language, which the repository records as standard alternate explanatory vocabulary while retaining conduct as the default. Dhammarato's chanting manual repeatedly uses sīla in taking-precept and observance formulas, which strongly supports precepts as a fixed ceremonial alternate in those contexts.",
+  "definition": "Habits: how you conduct yourself, which is often your habit. Good habits steady and support the path.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): sīla is 'habits' on the page where it fits best, often 'good habits' where the text praises it, and 'conduct' where that reads better; the translator decides case by case. How you conduct yourself is often your habit. Other words that English renders as conduct (caraṇa, cariyā, samācāra, duccarita) are not sīla and stay. The paragraph below records the earlier reasoning. The project prefers conduct because it stays close to lived behavior and avoids the abstract, often preachy tone of morality. Ethical conduct is acceptable when the moral dimension needs to be explicit, while virtue can work in compact list contexts but is less preferable as a default. The OSF glossary explains sīla in moral-conduct language, which the repository records as standard alternate explanatory vocabulary while retaining conduct as the default. Dhammarato's chanting manual repeatedly uses sīla in taking-precept and observance formulas, which strongly supports precepts as a fixed ceremonial alternate in those contexts.",
   "context_rules": [
     {
-      "context": "In most practical and doctrinal contexts",
+      "context": "Default, including the training triad and the heap of habits",
+      "rendering": "habits",
+      "notes": "December 2026 house term decision."
+    },
+    {
+      "context": "Where the text praises or describes accomplishment (sīlavant, sīlasampanna, the four accomplishments)",
+      "rendering": "good habits",
+      "notes": "Reads as plain English praise."
+    },
+    {
+      "context": "Where 'habits' would read awkwardly, as in the Buddhas' sīla or verse",
       "rendering": "conduct",
-      "notes": "Use this by default."
+      "notes": "Translator's discretion, recorded in the text's notes."
     },
     {
       "context": "In explanatory prose emphasizing the ethical dimension of behavior",
@@ -56,13 +68,13 @@
   "example_phrases": [
     {
       "pali": "sīlasampanno",
-      "translation": "accomplished in conduct",
+      "translation": "accomplished in good habits",
       "notes": "Shows sīla as embodied practice.",
       "source": "DN 2"
     },
     {
       "pali": "sīlaṃ samādhi paññā",
-      "translation": "conduct, collectedness, and discernment",
+      "translation": "good habits, collectedness, and discernment",
       "notes": "Classic triadic framing of the path.",
       "source": "DN 2"
     }
@@ -92,7 +104,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'conduct' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'habits' (or 'good habits' in praise) for sīla; keep 'conduct' where it reads better, case by case.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'morality' or other unrecorded alternates."

@@ -75,7 +75,7 @@ Remember the Saṅgha:
 > individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
 > reverential greeting—the unsurpassed field of merit for the world.
 
-Remember your own conduct: conduct that is unbroken, intact, spotless, and
+Remember your own good habits: habits that are unbroken, intact, spotless, and
 freeing; praised by the wise, not clung to, and leading to collectedness.
 
 Remember your own generosity:
@@ -87,7 +87,7 @@ Remember your own generosity:
 Remember the devas. Devas live in the heavens of the Four Great Kings, the
 Thirty-Three, Yāma, the Contented, those Delighting in Creation, those who
 Control What Others Create, Brahmā's company, and still higher realms. They
-were reborn there with qualities such as confidence, conduct, learning,
+were reborn there with qualities such as confidence, good habits, learning,
 generosity, and discernment. Remember that these qualities are present in you
 too.
 

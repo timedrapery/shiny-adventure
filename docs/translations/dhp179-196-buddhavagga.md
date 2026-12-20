@@ -11,7 +11,7 @@
   Bilara data. The verse titles from the later commentary are not translated.
 - House choices that most affect this chapter: `taṇhā` is `ignorant
   wanting`; `khanti` is `patience`; `pāṭimokkha` is left untranslated;
-  `adhicitta` is `the higher mind`; `saraṇa` is `refuge`; `kāma` is
+  `adhicitta` is `the higher heart`; `saraṇa` is `refuge`; `kāma` is
   `sensuality`; `papañca` is `proliferation`; `nibbuta` is `cooled`; and
   `jhāna` is `mental theme`, as in Dhp 21-32.
 - Each verse carries its Dhammapada number.
@@ -56,7 +56,7 @@ someone who troubles another is no renunciant.
 restraint in the pāṭimokkha,
 moderation in eating,
 a secluded place to sleep and sit,
-and devotion to the higher mind:
+and devotion to the higher heart:
 this is the teaching of the Buddhas.
 
 **186** Not with a shower of coins

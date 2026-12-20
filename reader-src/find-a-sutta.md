@@ -119,7 +119,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="three trainings cover everything an 3.88 tatiyasikkhā sutta more than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. you can repair minor mistakes, and even partial training still bears fruit. four truths and path">
 <h2><a href="../suttas/an3-88-tatiyasikkha-sutta/">Three Trainings Cover Everything</a></h2>
 <p class="sutta-card__reference">AN 3.88 · <span lang="pi">Tatiyasikkhā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 3 min · 365 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 3 min · 366 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. You can repair minor mistakes, and even partial training still bears fruit.</p>
 </article>
@@ -210,7 +210,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="a good life now and later an 8.54 dīghajāṇu sutta a householder asks how to live well now and later. four things for this life, four drains on wealth, and four things for the life to come. ethics and conduct">
 <h2><a href="../suttas/an8-54-dighajanu-sutta/">A Good Life Now and Later</a></h2>
 <p class="sutta-card__reference">AN 8.54 · <span lang="pi">Dīghajāṇu Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,147 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,155 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A householder asks how to live well now and later. Four things for this life, four drains on wealth, and four things for the life to come.</p>
 </article>
@@ -343,7 +343,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
 <h2><a href="../suttas/an11-12-dutiyamahanama-sutta/">Six Things to Remember Anywhere</a></h2>
 <p class="sutta-card__reference">AN 11.12 · <span lang="pi">Dutiyamahānāma Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 550 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 552 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.</p>
 </article>
@@ -399,7 +399,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="dwelling in emptiness mn 122 mahāsuññata sutta the buddha&#x27;s own way of dwelling in emptiness. how to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend. meditation">
 <h2><a href="../suttas/mn122-mahasunnata-sutta/">Dwelling in Emptiness</a></h2>
 <p class="sutta-card__reference">MN 122 · <span lang="pi">Mahāsuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 18 min · 3,239 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,241 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha&#x27;s own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.</p>
 </article>
@@ -413,7 +413,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="what does a renunciant gain? dn 2 sāmaññaphala sutta a king asks what a renunciant actually gets out of the life. a full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view. ethics and conduct · meditation">
 <h2><a href="../suttas/dn2-samannaphala-sutta/">What Does a Renunciant Gain?</a></h2>
 <p class="sutta-card__reference">DN 2 · <span lang="pi">Sāmaññaphala Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 39 min · 6,940 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 39 min · 6,946 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view.</p>
 </article>
@@ -469,7 +469,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="conduct is where practice grows sn 46.1 himavanta sutta nāgas grow big enough for the ocean by first growing on a mountain. conduct is put in the mountain&#x27;s place: it is what the seven awakening factors get large on. ethics and conduct · meditation">
 <h2><a href="../suttas/sn46-1-himavanta-sutta/">Conduct Is Where Practice Grows</a></h2>
 <p class="sutta-card__reference">SN 46.1 · <span lang="pi">Himavanta Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 306 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 312 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>Nāgas grow big enough for the ocean by first growing on a mountain. Conduct is put in the mountain&#x27;s place: it is what the seven awakening factors get large on.</p>
 </article>
@@ -651,7 +651,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the longer questions and answers mn 43 mahāvedalla sutta the longer companion to mn 44, and the same format: two senior disciples working through the vocabulary point by point. read it second — it assumes more. mind and senses">
 <h2><a href="../suttas/mn43-mahavedalla-sutta/">The Longer Questions and Answers</a></h2>
 <p class="sutta-card__reference">MN 43 · <span lang="pi">Mahāvedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,909 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,910 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.</p>
 </article>
@@ -763,7 +763,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,194 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,211 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

@@ -5,7 +5,7 @@
 - Companion translator notes:
   [SN 46.1 Translation Notes](sn46-1-himavanta-sutta-notes.md)
 - Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
-- `sīla` keeps its governed `conduct`, and the English repeats `relying on`
+- `sīla` is `good habits`, and the English repeats `relying on`
   for `nissāya` on both sides of the simile, as the Pali does.
 - `mahantatta vepulatta` is `greatness and fullness` in both halves. The pair
   is the hinge of the comparison and has to be the same words each time.
@@ -31,11 +31,11 @@ From the small rivers they go down into the great rivers. From the great
 rivers they go down into the sea, the great ocean. And there they come to
 greatness and fullness in body.
 
-Bhikkhus, in just the same way, a bhikkhu who relies on conduct and is
-established in conduct, developing the seven awakening factors and cultivating
+Bhikkhus, in just the same way, a bhikkhu who relies on good habits and
+is established in good habits, developing the seven awakening factors and cultivating
 them, reaches greatness and fullness in qualities.
 
-And how does a bhikkhu who relies on conduct and is established in conduct,
+And how does a bhikkhu who relies on good habits and is established in good habits,
 developing the seven awakening factors and cultivating them, reach greatness
 and fullness in qualities?
 
@@ -56,8 +56,8 @@ Bhikkhus, a bhikkhu develops:
 - the dynamic-balance awakening factor, based on seclusion, based on fading,
   based on quenching, culminating in relinquishment.
 
-Bhikkhus, that is how a bhikkhu who relies on conduct and is established in
-conduct, developing the seven awakening factors and cultivating them, reaches
+Bhikkhus, that is how a bhikkhu who relies on good habits and is established
+in good habits, developing the seven awakening factors and cultivating them, reaches
 greatness and fullness in qualities."
 
 The first discourse is finished.

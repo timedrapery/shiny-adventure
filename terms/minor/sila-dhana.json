@@ -3,12 +3,15 @@
   "normalized_term": "sila-dhana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "wealth of virtue",
+  "preferred_translation": "wealth of good habits",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
   "literal_meaning": "wealth of virtue",
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "alternative_translations": [
+    "wealth of virtue"
   ]
 }

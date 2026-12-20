@@ -3,21 +3,22 @@
   "normalized_term": "adhicitta",
   "entry_type": "major",
   "part_of_speech": "compound",
-  "literal_meaning": "higher mind",
-  "preferred_translation": "higher mind",
+  "literal_meaning": "higher heart",
+  "preferred_translation": "higher heart",
   "alternative_translations": [
+    "higher mind",
     "higher training in mind"
   ],
   "discouraged_translations": [
     "higher consciousness"
   ],
   "untranslated_preferred": false,
-  "definition": "The higher training in mind within the threefold training, centered on collected development.",
-  "notes": "The project prefers higher mind because it is concise and avoids collapsing the term into viññāṇa-language. The longer phrase higher training in mind is acceptable when the training framework needs to be explicit. In practice this entry belongs with unification of mind, collectedness, and development of the trainable mind rather than with abstract theories of consciousness. The OSF glossary confirms higher mind as the house default for the middle training limb.",
+  "definition": "The training in the higher heart within the threefold training, centered on collected development.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): adhicitta is 'higher heart', following citta as heart. The paragraph below records the earlier reasoning. The project prefers higher mind because it is concise and avoids collapsing the term into viññāṇa-language. The longer phrase higher training in mind is acceptable when the training framework needs to be explicit. In practice this entry belongs with unification of mind, collectedness, and development of the trainable mind rather than with abstract theories of consciousness. The OSF glossary confirms higher mind as the house default for the middle training limb.",
   "context_rules": [
     {
       "context": "In the threefold training framework",
-      "rendering": "higher mind",
+      "rendering": "higher heart",
       "notes": "Use this by default."
     },
     {
@@ -27,7 +28,7 @@
     },
     {
       "context": "When the passage emphasizes collectedness, unification, or meditative development as the middle training",
-      "rendering": "higher mind",
+      "rendering": "higher heart",
       "notes": "Keep the term tied to development of citta rather than to a metaphysical faculty."
     }
   ],
@@ -46,13 +47,13 @@
   "example_phrases": [
     {
       "pali": "Adhisīlasikkhā, adhicittasikkhā, adhipaññāsikkhā",
-      "translation": "the training in higher conduct, the training in higher mind, the training in higher discernment",
+      "translation": "the training in higher habits, the training in higher heart, the training in higher discernment",
       "notes": "Shows the standard triadic formulation. MN 44 contains no `adhicitta`. Repaired 2026-08-21 in the inflected/inconclusive sweep.",
       "source": "AN 3.88"
     },
     {
       "pali": "Katamā ca, bhikkhave, adhicittasikkhā?",
-      "translation": "And what is the training in higher mind?",
+      "translation": "And what is the training in higher heart?",
       "notes": "Names the middle training explicitly rather than using a merely related mind-development phrase.",
       "source": "AN 3.89"
     }
@@ -77,7 +78,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'higher mind' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'higher heart' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'higher consciousness' or other unrecorded alternates."

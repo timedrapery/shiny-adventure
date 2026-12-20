@@ -4,15 +4,16 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "recollection of conduct",
-  "preferred_translation": "recollection of conduct",
+  "preferred_translation": "remembering your own good habits",
   "alternative_translations": [
+    "recollection of conduct",
     "recollection of virtue"
   ],
   "discouraged_translations": [
     "moralism"
   ],
   "untranslated_preferred": false,
-  "definition": "Recollection of one's conduct as a contemplative theme.",
+  "definition": "Remembering your own good habits as a theme to reflect on.",
   "sutta_references": [
     "AN 11.12"
   ],

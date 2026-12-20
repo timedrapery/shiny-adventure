@@ -829,9 +829,9 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [senasanapaccaya](../../terms/minor/senasanapaccaya.json) | senāsanapaccaya | lodging support | reviewed | core-practice |
 | [sikkha](../../terms/minor/sikkha.json) | sikkhā | training | reviewed | core-practice |
 | [sikkhapada](../../terms/minor/sikkhapada.json) | sikkhāpada | training rule | reviewed | ethics, core-practice |
-| [sila-dhana](../../terms/minor/sila-dhana.json) | sila-dhana | wealth of virtue | reviewed | ethics, core-practice |
+| [sila-dhana](../../terms/minor/sila-dhana.json) | sila-dhana | wealth of good habits | reviewed | ethics, core-practice |
 | [silabbata-paramasa-kayagantha](../../terms/minor/silabbata-paramasa-kayagantha.json) | sīlabbata-parāmāsa kāyagantha | bodily knot of grasping at habits and observances | stable | core-doctrine, mental-qualities, bondage-imagery |
-| [silanussati](../../terms/minor/silanussati.json) | sīlānussati | recollection of conduct | reviewed | core-practice |
+| [silanussati](../../terms/minor/silanussati.json) | sīlānussati | remembering your own good habits | reviewed | core-practice |
 | [singhanika](../../terms/minor/singhanika.json) | singhanika | nasal mucus | reviewed | embodiment, meditative-development |
 | [sn36-6-feelings-discerned-response](../../terms/minor/sn36-6-feelings-discerned-response.json) | so tāsaṁ vedanānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti | they understand those feelings as they have come to be: how they arise and vanish, what is gratifying about them, what danger they hold, and what escape there is from them | reviewed | core-practice, sense-fields, translation-sensitive |
 | [sn36-6-feelings-undiscerned-response](../../terms/minor/sn36-6-feelings-undiscerned-response.json) | so tāsaṁ vedanānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānāti | they do not understand those feelings as they have come to be: how they arise and vanish, what is gratifying about them, what danger they hold, and what escape there is from them | reviewed | core-practice, sense-fields, translation-sensitive |

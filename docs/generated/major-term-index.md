@@ -12,9 +12,9 @@ Generated navigation index for the flat `terms/major/` directory.
 | [abhijanati](../../terms/major/abhijanati.json) | abhijānāti | directly knows | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster, verbal-knowing-cluster |
 | [abhinna](../../terms/major/abhinna.json) | abhiññā | higher knowing | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster |
 | [abyapada](../../terms/major/abyapada.json) | abyāpāda | non-ill-will | reviewed | core-practice, mental-qualities |
-| [adhicitta](../../terms/major/adhicitta.json) | adhicitta | higher mind | stable | core-practice, mental-qualities, meditative-development |
+| [adhicitta](../../terms/major/adhicitta.json) | adhicitta | higher heart | stable | core-practice, mental-qualities, meditative-development |
 | [adhipanna](../../terms/major/adhipanna.json) | adhipaññā | higher discernment | stable | core-practice, liberation |
-| [adhisila](../../terms/major/adhisila.json) | adhisīla | higher conduct | stable | core-practice, ethics |
+| [adhisila](../../terms/major/adhisila.json) | adhisīla | higher habits | stable | core-practice, ethics |
 | [adosa](../../terms/major/adosa.json) | adosa | non-aversion | stable | core-practice, mental-qualities, ethics |
 | [ahara](../../terms/major/ahara.json) | āhāra | nutriment | stable | core-doctrine, dependent-origination |
 | [ajjhatta](../../terms/major/ajjhatta.json) | ajjhatta | internal | reviewed | core-practice, sense-fields, context-sensitive |
@@ -285,7 +285,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [sati](../../terms/major/sati.json) | sati | remembering | stable | core-practice, mental-qualities, translation-sensitive |
 | [satipatthana](../../terms/major/satipatthana.json) | satipaṭṭhāna | establishment of sati | stable | core-practice, meditative-development, mental-qualities |
 | [sekha](../../terms/major/sekha.json) | sekha | trainee | stable | core-doctrine, persons |
-| [sila](../../terms/major/sila.json) | sīla | conduct | reviewed | core-practice, ethics |
+| [sila](../../terms/major/sila.json) | sīla | habits | reviewed | core-practice, ethics |
 | [silabbata-paramasa](../../terms/major/silabbata-paramasa.json) | sīlabbata-parāmāsa | grasping at habits and observances | stable | core-doctrine, liberation, translation-sensitive |
 | [silabbatupadana](../../terms/major/silabbatupadana.json) | sīlabbatupādāna | grasping at habits and observances | reviewed | core-doctrine, dependent-origination, mental-qualities |
 | [soka](../../terms/major/soka.json) | soka | sorrow | reviewed | core-doctrine, four-noble-truths |

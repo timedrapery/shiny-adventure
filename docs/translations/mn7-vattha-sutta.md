@@ -192,14 +192,14 @@ When they feel satisfaction, the heart becomes collected.
 
 ### No Obstacle
 
-"Bhikkhus, a bhikkhu of such conduct, such dhamma, and such discernment may
+"Bhikkhus, a bhikkhu of such habits, such dhamma, and such discernment may
 eat almsfood of fine rice, with selected black grains, with many soups and
 many curries, and that will not be an obstacle.
 
 Suppose a stained and soiled cloth becomes pure and bright when it meets clear
 water, or gold becomes pure and bright when it enters a furnace mouth.
 
-In the same way, bhikkhus, a bhikkhu of such conduct, such dhamma, and such
+In the same way, bhikkhus, a bhikkhu of such habits, such dhamma, and such
 discernment may eat almsfood of fine rice, with selected black grains, with
 many soups and many curries, and that will not be an obstacle.
 
