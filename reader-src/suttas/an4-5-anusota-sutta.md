@@ -131,7 +131,7 @@ The fifth discourse is finished.
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
-<dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
+<dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>holy life</dfn></dt>
@@ -193,7 +193,7 @@ The fifth discourse is finished.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
-*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
+*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.

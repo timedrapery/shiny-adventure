@@ -152,7 +152,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>five hindrances</dfn> <span class="glossary-pali" lang="pi">(pañca-nīvaraṇā)</span></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
-<dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
+<dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>five strengths</dfn> <span class="glossary-pali" lang="pi">(panca-bala)</span></dt>
 <dd>This project&#x27;s rendering of &quot;pañca balāni&quot; -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
 <dt><dfn>flood</dfn> <span class="glossary-pali" lang="pi">(ogha)</span></dt>
@@ -292,6 +292,10 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## P
 
 <dl class="glossary-list">
+<dt><dfn>personality</dfn> <span class="glossary-pali" lang="pi">(sakkāya)</span></dt>
+<dd>The five grasped-at heaps taken as who you are.</dd>
+<dt><dfn>personality belief</dfn> <span class="glossary-pali" lang="pi">(sakkāya-diṭṭhi)</span></dt>
+<dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
 <dt><dfn>putting things together</dfn> <span class="glossary-pali" lang="pi">(saṅkhārā)</span></dt>

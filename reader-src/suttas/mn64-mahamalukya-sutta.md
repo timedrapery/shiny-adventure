@@ -54,7 +54,7 @@ When this was said, Venerable Mālukyaputta said to the Buddha:
 
 "But, Mālukyaputta, how do you remember the five lower fetters I have taught?"
 
-"Bhante, I remember identity view as a lower fetter taught by the Buddha.
+"Bhante, I remember personality belief as a lower fetter taught by the Buddha.
 
 I remember doubt as a lower fetter taught by the Buddha.
 
@@ -75,10 +75,10 @@ this way?
 Wouldn't wanderers of other traditions challenge you with this simile of a
 tender infant?
 
-For a young, tender infant lying on its back does not even have identity. So
-how could identity view arise in that child?
+For a young, tender infant lying on its back does not even have personality. So
+how could personality belief arise in that child?
 
-Yet the underlying tendency toward identity view lies underneath.
+Yet the underlying tendency toward personality belief lies underneath.
 
 A young, tender infant lying on its back does not even have dhammas. So how
 could doubt about dhammas arise in that child?
@@ -123,10 +123,10 @@ The Buddha said this:
 "Ānanda, an unlearned ordinary person, someone who has not seen the noble ones,
 who is unskilled and untrained in the noble Dhamma, someone who has not seen
 true persons, who is unskilled and untrained in the true person's Dhamma, lives
-with a heart overwhelmed by identity view, possessed by identity view.
+with a heart overwhelmed by personality belief, possessed by personality belief.
 
-When identity view has arisen, that person does not discern its escape as it
-has come to be. For that person, identity view is firmly established, not
+When personality belief has arisen, that person does not discern its escape as it
+has come to be. For that person, personality belief is firmly established, not
 brought under training, a lower fetter.
 
 That person lives with a heart overwhelmed by doubt,
@@ -163,11 +163,11 @@ established, not brought under training, a lower fetter.
 "But, Ānanda, a learned noble disciple, someone who has seen the noble ones,
 who is skilled and trained in the noble Dhamma, someone who has seen true
 persons, who is skilled and trained in the true person's Dhamma, does not live
-with a heart overwhelmed by identity view, or possessed by identity
-view.
+with a heart overwhelmed by personality belief, or possessed by personality
+belief.
 
-When identity view has arisen, that disciple discerns its escape as it has
-come to be. For that disciple, identity view is abandoned together with its
+When personality belief has arisen, that disciple discerns its escape as it has
+come to be. For that disciple, personality belief is abandoned together with its
 underlying tendency.
 
 That disciple does not live with a heart overwhelmed by
@@ -250,7 +250,7 @@ But that person would not be able to cross the Ganges River safely by cutting
 across the current with the arms.
 
 In the same way, when the Dhamma is being taught for the quenching of
-identity, there are people whose heart does not leap forward, does not
+personality, there are people whose heart does not leap forward, does not
 become confident, does not settle, and is not released. They should be seen
 like that weak person.
 
@@ -266,7 +266,7 @@ That person would be able to cross the Ganges River safely by cutting across
 the current with the arms.
 
 In the same way, when the Dhamma is being taught for the quenching of
-identity, there are people whose heart leaps forward, becomes
+personality, there are people whose heart leaps forward, becomes
 confident, settles, and is released. They should be seen like that strong
 person.
 
@@ -410,7 +410,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (47)</summary>
+<summary>Words used in this translation (49)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -441,7 +441,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
-<dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
+<dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -472,6 +472,10 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>personality</dfn></dt>
+<dd>The five grasped-at heaps taken as who you are.</dd>
+<dt><dfn>personality belief</dfn></dt>
+<dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
 <dt><dfn>quenching</dfn></dt>
@@ -514,7 +518,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1859a3eb`
+- **Text last revised:** 2026-12-20 · body version `3c6d0c21`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -544,7 +548,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
+*[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
@@ -560,6 +564,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[personality]: The five grasped-at heaps taken as who you are.
+*[personality belief]: Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.

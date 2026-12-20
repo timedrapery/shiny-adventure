@@ -320,9 +320,9 @@ So mind is not-self; dhammas are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
-### The Method of Practice Leading to the Arising of Identity
+### The Method of Practice Leading to the Arising of Personality
 
-"Bhikkhus, this is the method of practice leading to the arising of identity:
+"Bhikkhus, this is the method of practice leading to the arising of personality:
 
 they regard the eye like this: 'This is mine, I am this, this is my self.'
 
@@ -359,9 +359,9 @@ self.'
 They regard ignorant wanting like this: 'This is mine, I am this, this is my
 self.'"
 
-### The Method of Practice Leading to the Quenching of Identity
+### The Method of Practice Leading to the Quenching of Personality
 
-"Bhikkhus, this is the method of practice leading to the quenching of identity:
+"Bhikkhus, this is the method of practice leading to the quenching of personality:
 
 they regard the eye like this: 'This is not mine, I am not this, this is not my
 self.'
@@ -548,7 +548,7 @@ And while this exposition was being spoken, the minds of sixty bhikkhus were
 released from the outflows through not grasping at anything.
 
 <details class="reader-terms">
-<summary>Words used in this translation (28)</summary>
+<summary>Words used in this translation (29)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -596,6 +596,8 @@ released from the outflows through not grasping at anything.
 <dd>This project&#x27;s rendering of &quot;anattā&quot;. It does not claim that you don&#x27;t exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>personality</dfn></dt>
+<dd>The five grasped-at heaps taken as who you are.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>resistance</dfn></dt>
@@ -614,7 +616,7 @@ released from the outflows through not grasping at anything.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `48874382`
+- **Text last revised:** 2026-12-20 · body version `59fbaa45`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -652,6 +654,7 @@ released from the outflows through not grasping at anything.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[personality]: The five grasped-at heaps taken as who you are.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.

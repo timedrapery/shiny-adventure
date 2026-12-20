@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "phrase",
   "literal_meaning": "and what, bhikkhus, is identity, the five grasped-at heaps",
-  "preferred_translation": "and what, bhikkhus, is identity, the five grasped-at heaps",
+  "preferred_translation": "and what, bhikkhus, is personality, the five grasped-at heaps",
   "alternative_translations": [
+    "and what, bhikkhus, is identity, the five grasped-at heaps",
     "and what, bhikkhus, is personal identity, the five grasped-at heaps"
   ],
   "discouraged_translations": [
@@ -16,12 +17,12 @@
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the canonical equation",
-      "rendering": "and what, bhikkhus, is identity, the five grasped-at heaps",
+      "rendering": "and what, bhikkhus, is personality, the five grasped-at heaps",
       "notes": "Use this by default."
     },
     {
       "context": "When English needs a fuller phrase for sakkāya",
-      "rendering": "and what, bhikkhus, is personal identity, the five grasped-at heaps",
+      "rendering": "and what, bhikkhus, is personal personality, the five grasped-at heaps",
       "notes": "Use this as a controlled alternate for clarification, not the default."
     }
   ],
@@ -33,7 +34,7 @@
   "example_phrases": [
     {
       "pali": "katamo ca, bhikkhave, sakkāyo? pañcupādānakkhandhā",
-      "translation": "and what, bhikkhus, is identity? the five grasped-at heaps",
+      "translation": "and what, bhikkhus, is personality? the five grasped-at heaps",
       "notes": "Canonical equation of sakkāya and the appropriated heaps.",
       "source": "SN 22.105"
     }

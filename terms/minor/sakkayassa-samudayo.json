@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "phrase",
   "literal_meaning": "the arising of identity",
-  "preferred_translation": "the arising of identity",
+  "preferred_translation": "the arising of personality",
   "alternative_translations": [
+    "the arising of identity",
     "the arising of personal identity"
   ],
   "discouraged_translations": [
@@ -16,12 +17,12 @@
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the formula",
-      "rendering": "the arising of identity",
+      "rendering": "the arising of personality",
       "notes": "Use this by default."
     },
     {
       "context": "In explanatory prose where a fuller phrase is needed",
-      "rendering": "the arising of personal identity",
+      "rendering": "the arising of personal personality",
       "notes": "Use this in explanatory prose only for clarification."
     }
   ],
@@ -33,7 +34,7 @@
   "example_phrases": [
     {
       "pali": "sakkāyassa samudayo",
-      "translation": "the arising of identity",
+      "translation": "the arising of personality",
       "notes": "Shows the formula line tied to the five grasped-at heaps by the governing sakkāya entry.",
       "source": "SN 22.105"
     }
@@ -42,7 +43,7 @@
     "SN 22.105"
   ],
   "translation_policy": {
-    "default_scope": "Use this as the standard wording for the arising side of the governed sakkāya arising-and-quenching pair, where identity is treated through the five grasped-at heaps.",
+    "default_scope": "Use this as the standard wording for the arising side of the governed sakkāya arising-and-quenching pair, where personality is treated through the five grasped-at heaps.",
     "when_not_to_apply": "Do not use this wording where samudaya governs a subject other than appropriated identity, and do not rewrite the line as the arising of a self.",
     "compound_inheritance": "blocked",
     "drift_risk": "Prevents samudaya from drifting toward creation-language and sakkāya from drifting into self-language, which together would present identity as a thing that comes into being rather than a process that is put together."

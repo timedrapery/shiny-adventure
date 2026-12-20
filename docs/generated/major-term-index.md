@@ -257,8 +257,8 @@ Generated navigation index for the flat `terms/major/` directory.
 | [sadda](../../terms/major/sadda.json) | sadda | sound | reviewed | sense-fields, core-doctrine |
 | [saddha](../../terms/major/saddha.json) | saddhā | confidence | stable | core-practice, mental-qualities, ethics |
 | [sakadagami](../../terms/major/sakadagami.json) | sakadāgāmī | once-returner | stable | core-doctrine, liberation, persons |
-| [sakkaya-ditthi](../../terms/major/sakkaya-ditthi.json) | sakkāya-diṭṭhi | identity view | stable | core-doctrine, liberation, translation-sensitive, self-view |
-| [sakkaya](../../terms/major/sakkaya.json) | sakkāya | identity | stable | aggregates, core-doctrine, self-view, translation-sensitive, context-sensitive |
+| [sakkaya-ditthi](../../terms/major/sakkaya-ditthi.json) | sakkāya-diṭṭhi | personality belief | stable | core-doctrine, liberation, translation-sensitive, self-view |
+| [sakkaya](../../terms/major/sakkaya.json) | sakkāya | personality | stable | aggregates, core-doctrine, self-view, translation-sensitive, context-sensitive |
 | [salayatana](../../terms/major/salayatana.json) | saḷāyatana | six fields of experience | stable | core-doctrine, dependent-origination, context-sensitive |
 | [samadhi](../../terms/major/samadhi.json) | samādhi | collectedness | stable | core-practice, mental-qualities |
 | [samana](../../terms/major/samana.json) | samaṇa | renunciant | reviewed | persons, core-practice, translation-sensitive |

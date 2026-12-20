@@ -38,13 +38,13 @@ squirrels' feeding ground.
 Then Visākha the lay follower went to Dhammadinnā the bhikkhunī. He bowed to
 her and sat to one side. Once seated, he said:
 
-### Identity
+### Personality
 
-"Ayye, people say, 'identity, identity.'
+"Ayye, people say, 'personality, personality.'
 
-What does the Buddha call identity, Ayye?"
+What does the Buddha call personality, Ayye?"
 
-"Friend Visākha, the Buddha calls these five grasped-at heaps identity:
+"Friend Visākha, the Buddha calls these five grasped-at heaps personality:
 
 - the grasped-at heap of form
 - the grasped-at heap of feeling
@@ -52,16 +52,16 @@ What does the Buddha call identity, Ayye?"
 - the grasped-at heap of putting things together
 - the grasped-at heap of knowing
 
-Friend Visākha, the Buddha calls these five grasped-at heaps identity."
+Friend Visākha, the Buddha calls these five grasped-at heaps personality."
 
 Saying, "Good, Ayye," Visākha the lay follower was glad and approved of
 Dhammadinnā the bhikkhunī's words. Then he asked her a further question:
 
-### The Origin of Identity
+### The Origin of Personality
 
-"Ayye, people say, 'the origin of identity, the origin of identity.'
+"Ayye, people say, 'the origin of personality, the origin of personality.'
 
-What does the Buddha call the origin of identity?"
+What does the Buddha call the origin of personality?"
 
 "Friend Visākha, it is that ignorant wanting that leads to renewed becoming,
 accompanied by relishing and passion, delighting here and there, that is:
@@ -70,25 +70,25 @@ accompanied by relishing and passion, delighting here and there, that is:
 - ignorant wanting for becoming
 - ignorant wanting for non-becoming
 
-This, friend Visākha, is what the Buddha calls the origin of identity."
+This, friend Visākha, is what the Buddha calls the origin of personality."
 
-### The Quenching of Identity
+### The Quenching of Personality
 
-"Ayye, people say, 'the quenching of identity, the quenching of identity.'
+"Ayye, people say, 'the quenching of personality, the quenching of personality.'
 
-What does the Buddha call the quenching of identity?"
+What does the Buddha call the quenching of personality?"
 
 "Friend Visākha, it is the complete fading and quenching of that very ignorant
 wanting: giving it up, relinquishing it, freedom, non-attachment.
 
-This, friend Visākha, is what the Buddha calls the quenching of identity."
+This, friend Visākha, is what the Buddha calls the quenching of personality."
 
-### How to Quench Identity Again
+### How to Quench Personality Again
 
-"Ayye, people say, 'how to quench identity again,
-how to quench identity again.'
+"Ayye, people say, 'how to quench personality again,
+how to quench personality again.'
 
-What does the Buddha call how to quench identity again?"
+What does the Buddha call how to quench personality again?"
 
 "Friend Visākha, it is just this noble eightfold path:
 
@@ -101,7 +101,7 @@ What does the Buddha call how to quench identity again?"
 - right remembering
 - right collectedness
 
-This, friend Visākha, is what the Buddha calls how to quench identity again."
+This, friend Visākha, is what the Buddha calls how to quench personality again."
 
 ### Grasping
 
@@ -114,9 +114,9 @@ nor is it separate from them.
 The desire and passion in regard to the five grasped-at heaps: that is the
 grasping there."
 
-### Identity View
+### Personality Belief
 
-"But, Ayye, how does identity view come to be?"
+"But, Ayye, how does personality belief come to be?"
 
 "Friend Visākha, an unlearned ordinary person, someone who has not seen the
 noble ones, who is unskilled and untrained in the noble Dhamma, someone who has
@@ -137,9 +137,9 @@ things together.
 That person regards knowing as self, or self as having knowing, or knowing as
 in self, or self as in knowing.
 
-This, friend Visākha, is how identity view comes to be."
+This, friend Visākha, is how personality belief comes to be."
 
-"But, Ayye, how does identity view not come to be?"
+"But, Ayye, how does personality belief not come to be?"
 
 "Friend Visākha, a learned noble disciple, someone who has seen the noble ones,
 who is skilled and trained in the noble Dhamma, someone who has seen true
@@ -160,7 +160,7 @@ as in putting things together.
 That disciple does not regard knowing as self, or self as having knowing, or
 knowing as in self, or self as in knowing.
 
-This, friend Visākha, is how identity view does not come to be."
+This, friend Visākha, is how personality belief does not come to be."
 
 ### The Noble Eightfold Path
 
@@ -485,7 +485,7 @@ Visākha the lay follower was satisfied and welcomed what the Buddha had said.
 The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (49)</summary>
+<summary>Words used in this translation (51)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -551,6 +551,10 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 <dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>ordinary person</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
+<dt><dfn>personality</dfn></dt>
+<dd>The five grasped-at heaps taken as who you are.</dd>
+<dt><dfn>personality belief</dfn></dt>
+<dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
 <dt><dfn>quenching</dfn></dt>
@@ -593,7 +597,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4909d3d5`
+- **Text last revised:** 2026-12-20 · body version `3db47332`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -641,6 +645,8 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
+*[personality]: The five grasped-at heaps taken as who you are.
+*[personality belief]: Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.

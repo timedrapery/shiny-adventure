@@ -44,7 +44,7 @@ FORMULA_TERMS = [
 def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
     warnings: list[str] = []
     expected = {
-        "sakkaya": "identity",
+        "sakkaya": "personality",
         "ditthi": "view",
         "ditthupadana": "grasping at views",
         "attavadupadana": "grasping at self-doctrine",

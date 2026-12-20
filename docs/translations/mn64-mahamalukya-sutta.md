@@ -10,7 +10,7 @@
   data.
 - House choices that most affect this sutta: `saṃyojana` is rendered `fetter`;
   `orambhāgiya-saṃyojana` is rendered `lower fetter`; `anusaya` is rendered
-  `underlying tendency`; `sakkāyadiṭṭhi` is rendered `identity view`;
+  `underlying tendency`; `sakkāyadiṭṭhi` is rendered `personality belief`;
   `vicikicchā` is rendered `doubt`; `sīlabbata-parāmāsa` is
   rendered `grasping at habits and observances`; `kāmacchanda` is rendered
   `sensual desire`; `kāma-rāga` is rendered `passion for sensuality`;
@@ -52,7 +52,7 @@ When this was said, Venerable Mālukyaputta said to the Buddha:
 
 "But, Mālukyaputta, how do you remember the five lower fetters I have taught?"
 
-"Bhante, I remember identity view as a lower fetter taught by the Buddha.
+"Bhante, I remember personality belief as a lower fetter taught by the Buddha.
 
 I remember doubt as a lower fetter taught by the Buddha.
 
@@ -73,10 +73,10 @@ this way?
 Wouldn't wanderers of other traditions challenge you with this simile of a
 tender infant?
 
-For a young, tender infant lying on its back does not even have identity. So
-how could identity view arise in that child?
+For a young, tender infant lying on its back does not even have personality. So
+how could personality belief arise in that child?
 
-Yet the underlying tendency toward identity view lies underneath.
+Yet the underlying tendency toward personality belief lies underneath.
 
 A young, tender infant lying on its back does not even have dhammas. So how
 could doubt about dhammas arise in that child?
@@ -121,10 +121,10 @@ The Buddha said this:
 "Ānanda, an unlearned ordinary person, someone who has not seen the noble ones,
 who is unskilled and untrained in the noble Dhamma, someone who has not seen
 true persons, who is unskilled and untrained in the true person's Dhamma, lives
-with a heart overwhelmed by identity view, possessed by identity view.
+with a heart overwhelmed by personality belief, possessed by personality belief.
 
-When identity view has arisen, that person does not discern its escape as it
-has come to be. For that person, identity view is firmly established, not
+When personality belief has arisen, that person does not discern its escape as it
+has come to be. For that person, personality belief is firmly established, not
 brought under training, a lower fetter.
 
 That person lives with a heart overwhelmed by doubt,
@@ -161,11 +161,11 @@ established, not brought under training, a lower fetter.
 "But, Ānanda, a learned noble disciple, someone who has seen the noble ones,
 who is skilled and trained in the noble Dhamma, someone who has seen true
 persons, who is skilled and trained in the true person's Dhamma, does not live
-with a heart overwhelmed by identity view, or possessed by identity
-view.
+with a heart overwhelmed by personality belief, or possessed by personality
+belief.
 
-When identity view has arisen, that disciple discerns its escape as it has
-come to be. For that disciple, identity view is abandoned together with its
+When personality belief has arisen, that disciple discerns its escape as it has
+come to be. For that disciple, personality belief is abandoned together with its
 underlying tendency.
 
 That disciple does not live with a heart overwhelmed by
@@ -248,7 +248,7 @@ But that person would not be able to cross the Ganges River safely by cutting
 across the current with the arms.
 
 In the same way, when the Dhamma is being taught for the quenching of
-identity, there are people whose heart does not leap forward, does not
+personality, there are people whose heart does not leap forward, does not
 become confident, does not settle, and is not released. They should be seen
 like that weak person.
 
@@ -264,7 +264,7 @@ That person would be able to cross the Ganges River safely by cutting across
 the current with the arms.
 
 In the same way, when the Dhamma is being taught for the quenching of
-identity, there are people whose heart leaps forward, becomes
+personality, there are people whose heart leaps forward, becomes
 confident, settles, and is released. They should be seen like that strong
 person.
 
