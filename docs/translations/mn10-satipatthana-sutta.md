@@ -379,7 +379,7 @@ discerns how the unarisen remembering awakening factor arises, and how the
 arisen remembering awakening factor comes to fulfillment through development.
 
 The same pattern applies for the awakening factor of discernment of qualities,
-the energy awakening factor, the rejoicing awakening factor, the relaxation
+the energy awakening factor, the joy awakening factor, the relaxation
 awakening factor, the collectedness awakening factor, and the dynamic
 balance awakening factor.
 

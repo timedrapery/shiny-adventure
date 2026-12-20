@@ -83,6 +83,11 @@ is `Happiness`, the plain word a reader would look for.
   together: the highest satisfaction is the one that does not depend on
   either.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `pīti` as a noun is `joy` (`joy and satisfaction born of seclusion`, `the joy awakening factor`, `the fading of joy`) in place of `rejoicing`; the verb stays `rejoice`. `sukha` in practice passages is `satisfaction`, replacing `ease` and `happiness` where they had crept in.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

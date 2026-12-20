@@ -147,14 +147,14 @@ well collected and direct.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, I entered
 and remained in the first mental theme, with thinking and pondering, and with
-rejoicing and satisfaction born of seclusion.
+joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, I entered and remained in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-With the fading of rejoicing, I remained in dynamic balance, remembering and
+With the fading of joy, I remained in dynamic balance, remembering and
 clearly knowing, and I experienced satisfaction in the body. I entered and
 remained in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'

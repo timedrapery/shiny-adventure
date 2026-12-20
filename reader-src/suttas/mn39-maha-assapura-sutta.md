@@ -291,11 +291,11 @@ freedom, and safe ground.
 Giving up these five hindrances — corruptions of the heart that
 weaken discernment — quite secluded from sensuality, secluded from unwholesome
 dhammas, they enter and remain in the first mental theme, with thinking and
-pondering, and with rejoicing and satisfaction born of seclusion.
+pondering, and with joy and satisfaction born of seclusion.
 
-They drench, saturate, fill, and spread this very body with rejoicing and
+They drench, saturate, fill, and spread this very body with joy and
 satisfaction born of seclusion, so that no part of the whole body goes
-undrenched with rejoicing and satisfaction born of seclusion.
+undrenched with joy and satisfaction born of seclusion.
 
 Bhikkhus, suppose a skilled bathhouse attendant or their apprentice were to
 scatter bath powder into a bronze basin and knead it with water little by
@@ -303,17 +303,17 @@ little until the powder ball was thoroughly saturated with moisture — inside
 and out, soaked through — yet nothing dripped off.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with rejoicing and satisfaction born of seclusion, so that no part
-of the whole body goes undrenched with rejoicing and satisfaction born of seclusion.
+this very body with joy and satisfaction born of seclusion, so that no part
+of the whole body goes undrenched with joy and satisfaction born of seclusion.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
 inner clarity and singleness of mind, a bhikkhu enters and remains in the
-second mental theme, without thinking and pondering, with rejoicing and
+second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
-They drench, saturate, fill, and spread this very body with rejoicing and
+They drench, saturate, fill, and spread this very body with joy and
 satisfaction born of collectedness, so that no part of the whole body goes
-undrenched with rejoicing and satisfaction born of collectedness.
+undrenched with joy and satisfaction born of collectedness.
 
 Bhikkhus, suppose there were a lake with spring water welling up inside it,
 with no inlet from the east, west, north, or south, and the sky giving no
@@ -322,19 +322,19 @@ that lake and drench, saturate, fill, and spread throughout the lake, so that
 no part of the whole lake went undrenched with cool water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with rejoicing and satisfaction born of collectedness, so that no
-part of the whole body goes undrenched with rejoicing and satisfaction born of
+this very body with joy and satisfaction born of collectedness, so that no
+part of the whole body goes undrenched with joy and satisfaction born of
 collectedness.
 
-Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
+Furthermore, bhikkhus, with the fading of joy, a bhikkhu remains in
 dynamic balance, remembering and clearly knowing, and experiences satisfaction
 in the body. They enter and remain in the third mental theme, of which the
 noble ones say: 'Someone with dynamic balance and remembering lives in
 satisfaction.'
 
 They drench, saturate, fill, and spread this very body with satisfaction free
-of rejoicing, so that no part of the whole body goes undrenched with
-satisfaction free of rejoicing.
+of joy, so that no part of the whole body goes undrenched with
+satisfaction free of joy.
 
 Bhikkhus, suppose in a pond of blue lotuses, or pink or white lotuses, some
 lotuses were born and grew in the water, rose no higher than the water, and
@@ -343,8 +343,8 @@ saturated, filled, and permeated with cool water, so that no part of any lotus
 went undrenched with cool water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with satisfaction free of rejoicing, so that no part of the whole
-body goes undrenched with satisfaction free of rejoicing.
+this very body with satisfaction free of joy, so that no part of the whole
+body goes undrenched with satisfaction free of joy.
 
 Furthermore, bhikkhus, with the abandoning of satisfaction and
 dissatisfaction, and with the earlier ending of gladness and distress, a
@@ -527,6 +527,8 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>knowing and seeing</dfn></dt>
@@ -539,8 +541,6 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>renunciants</dfn></dt>
@@ -569,7 +569,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `884df3ab`
+- **Text last revised:** 2026-12-20 · body version `44fbd741`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -613,12 +613,12 @@ The Greater Discourse at Assapura is finished.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.

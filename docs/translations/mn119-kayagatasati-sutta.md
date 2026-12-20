@@ -151,9 +151,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of seclusion, so no part of the whole body remains untouched.
 
 It is like a skilled bath attendant who sprinkles bath powder with water and
@@ -169,10 +169,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-They fill and suffuse this very body with rejoicing and satisfaction born of
+They fill and suffuse this very body with joy and satisfaction born of
 collectedness, so no part remains untouched.
 
 It is like a deep lake fed by a cool spring from within, with no outside inlet
@@ -186,12 +186,12 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Third Mental Theme
 
-With the fading of rejoicing, a bhikkhu remains in dynamic balance,
+With the fading of joy, a bhikkhu remains in dynamic balance,
 remembering and clearly knowing, and experiences satisfaction in the body.
 They enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
-They fill and suffuse this very body with satisfaction free of rejoicing, so no
+They fill and suffuse this very body with satisfaction free of joy, so no
 part remains untouched.
 
 It is like blue, red, or white lotuses born and growing underwater. Cool water

@@ -237,7 +237,7 @@ quenched, renewed becoming does not arise in the future."
 
 "Friend, quite secluded from sensuality, secluded from unwholesome dhammas, a
 bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, and with rejoicing and satisfaction born of seclusion.
+pondering, and with joy and satisfaction born of seclusion.
 
 Friend, this is called the first mental theme."
 
@@ -246,7 +246,7 @@ Friend, this is called the first mental theme."
 "Friend, the first mental theme has five factors.
 
 Friend, for a bhikkhu who has entered the first mental theme there occur
-thinking, pondering, rejoicing, satisfaction, and directness of heart.
+thinking, pondering, joy, satisfaction, and directness of heart.
 
 Friend, that is how the first mental theme has five factors."
 
@@ -260,7 +260,7 @@ Friend, for a bhikkhu who has entered the first mental theme, sensual desire is
 abandoned, ill will is abandoned, sloth and torpor is abandoned, restlessness
 and worry is abandoned, and doubt is abandoned;
 
-and there occur thinking, pondering, rejoicing, satisfaction, and directness
+and there occur thinking, pondering, joy, satisfaction, and directness
 of heart.
 
 Friend, that is how the first mental theme has left behind five factors and has

@@ -12,7 +12,7 @@
   `pāṭimokkha` remains `pāṭimokkha`; `indriyasaṃvara` is rendered `guarding
   the faculties`; `sampajañña` is rendered `clear knowing`; `nīvaraṇa` is
   rendered `hindrance`; `jhāna` is rendered `mental theme`; `samādhi` is
-  rendered `collectedness`; `pīti` is rendered `rejoicing`; `sukha` is
+  rendered `collectedness`; `pīti` is rendered `joy`; `sukha` is
   rendered `satisfaction` in the jhāna sequence; `abhiññā` is rendered `higher
   knowing`; and `āsava` is rendered `outflow`.
 - This edition treats DN 2 as a control passage for the gradual-training
@@ -533,7 +533,7 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless ease within. That is how a bhikkhu is accomplished in conduct.
+blameless satisfaction within. That is how a bhikkhu is accomplished in conduct.
 
 ### Guarding the Faculties
 
@@ -549,7 +549,7 @@ nose, tasting a flavor with the tongue, experiencing a touch with the body,
 and knowing a dhamma with the mind.
 
 When they have this noble guarding of the faculties, they experience unsullied
-ease within. That is how a bhikkhu guards the faculties.
+satisfaction within. That is how a bhikkhu guards the faculties.
 
 ### Remembering and Clear Knowing
 
@@ -624,19 +624,19 @@ regards that as:
 - a place of safety
 
 Seeing that the hindrances have been abandoned, gladness arises. For someone
-who is glad, rejoicing arises. When the mind is rejoicing, the body becomes
-calm. When the body is calm, they feel ease. Feeling ease, the mind becomes
+who is glad, joy arises. When the mind is joyful, the body becomes
+calm. When the body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
 collected.
 
 ### The First Mental Theme
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of seclusion, so that no part of the whole body remains
-untouched by rejoicing and satisfaction born of seclusion.
+untouched by joy and satisfaction born of seclusion.
 
 It is like a skilled bath attendant or apprentice who would pour bath powder
 into a bronze bowl and knead it, sprinkling it little by little with water,
@@ -644,7 +644,7 @@ until the ball of bath powder was soaked and saturated inside and out, yet not
 dripping.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
@@ -653,12 +653,12 @@ better and finer than the former ones.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of collectedness, so that no part of the whole body
-remains untouched by rejoicing and satisfaction born of collectedness.
+remains untouched by joy and satisfaction born of collectedness.
 
 It is like a deep lake fed by spring water, with no inlet from east, west,
 north, or south, and with the heavens not sending rain from time to time; yet
@@ -667,21 +667,21 @@ and suffuses it, so that no part of the whole lake remains untouched by cool
 water.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with rejoicing and satisfaction born of collectedness.
+with joy and satisfaction born of collectedness.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Third Mental Theme
 
-With the fading of rejoicing, a bhikkhu remains in dynamic balance,
+With the fading of joy, a bhikkhu remains in dynamic balance,
 remembering and clearly knowing, and experiences satisfaction in the body.
 They enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
 They drench, steep, fill, and suffuse this very body with satisfaction free of
-rejoicing, so that no part of the whole body remains untouched by satisfaction
-free of rejoicing.
+joy, so that no part of the whole body remains untouched by satisfaction
+free of joy.
 
 It is like a pool of blue, red, or white lotuses. Some lotuses are born and
 grow in the water without rising above it, and from tip to root they are
@@ -689,7 +689,7 @@ drenched, steeped, filled, and suffused by cool water, so that no part of
 them remains untouched by cool water.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with satisfaction free of rejoicing.
+with satisfaction free of joy.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.

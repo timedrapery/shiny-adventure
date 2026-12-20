@@ -14,7 +14,7 @@
   `feeling`; `upādāna` is rendered `grasping`; `bhava` is
   rendered `becoming`; `nīvaraṇa` is rendered `hindrance`; `nandī` is
   rendered `relishing`; `jhāna` is rendered `mental theme`; `pīti` is rendered
-  `rejoicing`; `sukha` is rendered `satisfaction`; `sati` is rendered
+  `joy`; `sukha` is rendered `satisfaction`; `sati` is rendered
   `remembering`; `sampajañña` is rendered `clear knowing`; `citta` is rendered
   `heart`; `cetovimutti` is rendered `release of mind`; `paññāvimutti`
   is rendered `release through discernment`; `paññā` is rendered
@@ -723,13 +723,13 @@ of doubt.
 They have abandoned these five hindrances, the corruptions of the heart
 that weaken discernment. Then, quite secluded from sensuality, secluded from
 unwholesome dhammas, they enter and remain in the first mental theme, with
-thinking and pondering, and with rejoicing and satisfaction born of seclusion.
+thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of collectedness.
+thinking and pondering, with joy and satisfaction born of collectedness.
 
-With the fading of rejoicing they remain in dynamic balance, remembering and
+With the fading of joy they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body, and they enter and
 remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'

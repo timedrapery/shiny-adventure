@@ -314,7 +314,7 @@ factor, they can expect only growth, not decline.
 As long as the bhikkhus develop the energy awakening factor, they can expect
 only growth, not decline.
 
-As long as the bhikkhus develop the rejoicing awakening factor, they can
+As long as the bhikkhus develop the joy awakening factor, they can
 expect only growth, not decline.
 
 As long as the bhikkhus develop the relaxation awakening factor, they can
@@ -3445,7 +3445,7 @@ devas, spoke this verse:
 > "Put-together things are impermanent.
 > Their nature is to arise and pass away.
 > Having arisen, they are quenched.
-> Their stilling is happiness."
+> Their stilling is satisfaction."
 
 When the Buddha reached final nibbāna, at that very moment Venerable Anuruddha
 spoke these verses:

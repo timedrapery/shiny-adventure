@@ -12,7 +12,7 @@
   `saddhā` is rendered `confidence`; `vīriya` is rendered `energy`; `sati` is
   rendered `remembering`; `samādhi` is rendered `collectedness`; `paññā` is
   rendered `discernment`; `jhāna` is rendered `mental theme`; `pīti` and
-  `sukha` are rendered `rejoicing` and `satisfaction`; `ekaggatā` is rendered
+  `sukha` are rendered `joy` and `satisfaction`; `ekaggatā` is rendered
   `directness`; `upekkhā` is rendered `dynamic balance`; `citta` is rendered
   `heart`; and `chanda` is rendered `desire`.
 - This edition is the control surface for the five faculties. Each faculty is
@@ -106,13 +106,13 @@ gains directness of heart.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, they enter
 and remain in the first mental theme, with thinking and pondering, and with
-rejoicing and satisfaction born of seclusion.
+joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of collectedness.
+thinking and pondering, with joy and satisfaction born of collectedness.
 
-With the fading of rejoicing, they remain in dynamic balance, remembering and
+With the fading of joy, they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body. They enter and
 remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'

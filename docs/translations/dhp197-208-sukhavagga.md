@@ -12,7 +12,7 @@
 - House choices that most affect this chapter: `sukha` keeps `satisfaction`
   in the three teaching verses (202 to 204), and is `happily`, `well`, or
   `pleasant` where it describes how someone lives or sleeps; `santi` is
-  `peace`; `vera` is `enmity`; `pīti` is `rejoicing`; `khandha` is `heap`;
+  `peace`; `vera` is `enmity`; `pīti` is `joy`; `khandha` is `heap`;
   and `nibbāna` is left untranslated.
 - Each verse carries its Dhammapada number.
 - This is the first stable study edition of the repository's Dhp 197-208
@@ -39,7 +39,7 @@ we live without anxiety.
 
 **200** We live very happily indeed,
 we who own nothing.
-We will feed on rejoicing,
+We will feed on joy,
 like the devas of streaming radiance.
 
 **201** Victory breeds enmity;
@@ -65,7 +65,7 @@ nibbāna is the highest satisfaction.
 **205** Having drunk the taste of deep seclusion
 and the taste of calming,
 someone is free of distress and free of harm,
-drinking the taste of rejoicing in the Dhamma.
+drinking the taste of joy in the Dhamma.
 
 **206** It is good to see the noble ones;
 living with them is always pleasant.

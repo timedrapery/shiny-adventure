@@ -288,11 +288,11 @@ freedom, and safe ground.
 Giving up these five hindrances — corruptions of the heart that
 weaken discernment — quite secluded from sensuality, secluded from unwholesome
 dhammas, they enter and remain in the first mental theme, with thinking and
-pondering, and with rejoicing and satisfaction born of seclusion.
+pondering, and with joy and satisfaction born of seclusion.
 
-They drench, saturate, fill, and spread this very body with rejoicing and
+They drench, saturate, fill, and spread this very body with joy and
 satisfaction born of seclusion, so that no part of the whole body goes
-undrenched with rejoicing and satisfaction born of seclusion.
+undrenched with joy and satisfaction born of seclusion.
 
 Bhikkhus, suppose a skilled bathhouse attendant or their apprentice were to
 scatter bath powder into a bronze basin and knead it with water little by
@@ -300,17 +300,17 @@ little until the powder ball was thoroughly saturated with moisture — inside
 and out, soaked through — yet nothing dripped off.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with rejoicing and satisfaction born of seclusion, so that no part
-of the whole body goes undrenched with rejoicing and satisfaction born of seclusion.
+this very body with joy and satisfaction born of seclusion, so that no part
+of the whole body goes undrenched with joy and satisfaction born of seclusion.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
 inner clarity and singleness of mind, a bhikkhu enters and remains in the
-second mental theme, without thinking and pondering, with rejoicing and
+second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
-They drench, saturate, fill, and spread this very body with rejoicing and
+They drench, saturate, fill, and spread this very body with joy and
 satisfaction born of collectedness, so that no part of the whole body goes
-undrenched with rejoicing and satisfaction born of collectedness.
+undrenched with joy and satisfaction born of collectedness.
 
 Bhikkhus, suppose there were a lake with spring water welling up inside it,
 with no inlet from the east, west, north, or south, and the sky giving no
@@ -319,19 +319,19 @@ that lake and drench, saturate, fill, and spread throughout the lake, so that
 no part of the whole lake went undrenched with cool water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with rejoicing and satisfaction born of collectedness, so that no
-part of the whole body goes undrenched with rejoicing and satisfaction born of
+this very body with joy and satisfaction born of collectedness, so that no
+part of the whole body goes undrenched with joy and satisfaction born of
 collectedness.
 
-Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
+Furthermore, bhikkhus, with the fading of joy, a bhikkhu remains in
 dynamic balance, remembering and clearly knowing, and experiences satisfaction
 in the body. They enter and remain in the third mental theme, of which the
 noble ones say: 'Someone with dynamic balance and remembering lives in
 satisfaction.'
 
 They drench, saturate, fill, and spread this very body with satisfaction free
-of rejoicing, so that no part of the whole body goes undrenched with
-satisfaction free of rejoicing.
+of joy, so that no part of the whole body goes undrenched with
+satisfaction free of joy.
 
 Bhikkhus, suppose in a pond of blue lotuses, or pink or white lotuses, some
 lotuses were born and grew in the water, rose no higher than the water, and
@@ -340,8 +340,8 @@ saturated, filled, and permeated with cool water, so that no part of any lotus
 went undrenched with cool water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with satisfaction free of rejoicing, so that no part of the whole
-body goes undrenched with satisfaction free of rejoicing.
+this very body with satisfaction free of joy, so that no part of the whole
+body goes undrenched with satisfaction free of joy.
 
 Furthermore, bhikkhus, with the abandoning of satisfaction and
 dissatisfaction, and with the earlier ending of gladness and distress, a

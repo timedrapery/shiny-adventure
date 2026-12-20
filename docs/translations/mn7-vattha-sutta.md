@@ -158,27 +158,27 @@ and relinquished, they think:
 'I am equipped with verified confidence in the Buddha.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
 'I am equipped with verified confidence in the Dhamma.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
 'I am equipped with verified confidence in the Saṅgha.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
@@ -186,9 +186,9 @@ When they feel ease, the heart becomes collected.
 and relinquished.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 ### No Obstacle
 

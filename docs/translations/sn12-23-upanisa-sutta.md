@@ -10,13 +10,13 @@
   Bilara data.
 - House choices that most affect this sutta: `upanisā` is rendered `vital
   condition`; the positive sequence uses `confidence`, `actively happy state`,
-  `rejoicing`, `relaxation`, `satisfaction`, and `collectedness`; the negative
+  `joy`, `relaxation`, `satisfaction`, and `collectedness`; the negative
   sequence uses the standard dependent-arising renderings; `nibbidā` is
   rendered `disenchantment`; `virāga` is rendered `fading`; `vimutti` is
   rendered `release`; and `āsava` is rendered `outflow`.
 - This edition treats SN 12.23 as the repository's control surface for the
   positive dependent-arising sequence — from dissatisfaction through
-  confidence, the actively happy state, rejoicing, relaxation, satisfaction,
+  confidence, the actively happy state, joy, relaxation, satisfaction,
   and collectedness to knowing-and-seeing, disenchantment, fading, release, and
   the knowledge of outflow destruction.
 - This is the first stable study edition of the repository's SN 12.23
@@ -91,10 +91,10 @@ You should say: 'Relaxation.'
 Bhikkhus, I say that relaxation has a vital condition — it does not lack a
 vital condition. And what is the vital condition for relaxation, bhikkhus?
 
-You should say: 'Rejoicing.'
+You should say: 'Joy.'
 
-Bhikkhus, I say that rejoicing has a vital condition — it does not lack a vital
-condition. And what is the vital condition for rejoicing, bhikkhus?
+Bhikkhus, I say that joy has a vital condition — it does not lack a vital
+condition. And what is the vital condition for joy, bhikkhus?
 
 You should say: 'An actively happy state.'
 
@@ -184,8 +184,8 @@ Becoming is the vital condition for birth.
 Birth is the vital condition for dissatisfaction.
 Dissatisfaction is the vital condition for confidence.
 Confidence is the vital condition for an actively happy state.
-An actively happy state is the vital condition for rejoicing.
-Rejoicing is the vital condition for relaxation.
+An actively happy state is the vital condition for joy.
+Joy is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
 Satisfaction is the vital condition for collectedness.
 Collectedness is the vital condition for seeing things as they are.
@@ -219,8 +219,8 @@ Becoming is the vital condition for birth.
 Birth is the vital condition for dissatisfaction.
 Dissatisfaction is the vital condition for confidence.
 Confidence is the vital condition for an actively happy state.
-An actively happy state is the vital condition for rejoicing.
-Rejoicing is the vital condition for relaxation.
+An actively happy state is the vital condition for joy.
+Joy is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
 Satisfaction is the vital condition for collectedness.
 Collectedness is the vital condition for seeing things as they are.

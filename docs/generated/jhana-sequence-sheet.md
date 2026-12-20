@@ -7,13 +7,13 @@
 
 - Default: `first mental theme`
 - Notes: The first jhāna in the standard fourfold sequence of ariya sammā samādhi.
-- Linked formulas: `vivekaja-piti-sukha` -> rejoicing and satisfaction born of seclusion
+- Linked formulas: `vivekaja-piti-sukha` -> joy and satisfaction born of seclusion
 
 ## dutiya-jhāna
 
 - Default: `second mental theme`
 - Notes: The second jhāna in the standard fourfold sequence of ariya sammā samādhi.
-- Linked formulas: `avitakka-avicara` -> without thinking and pondering, `ajjhatta-sampasadana` -> inner clarity, `cetaso-ekodibhava` -> singleness of mind, `samadhija-piti-sukha` -> rejoicing and satisfaction born of collectedness
+- Linked formulas: `avitakka-avicara` -> without thinking and pondering, `ajjhatta-sampasadana` -> inner clarity, `cetaso-ekodibhava` -> singleness of mind, `samadhija-piti-sukha` -> joy and satisfaction born of collectedness
 
 ## tatiya-jhāna
 

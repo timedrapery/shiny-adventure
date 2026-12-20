@@ -130,10 +130,10 @@ Body-related trainings:
   'Breathing out, I will calm the body conditioner.'
 
 Feeling trainings:
-- They train: 'Breathing in, I will experience rejoicing.' They train:
-  'Breathing out, I will experience rejoicing.'
-- They train: 'Breathing in, I will experience ease.' They train:
-  'Breathing out, I will experience ease.'
+- They train: 'Breathing in, I will experience joy.' They train:
+  'Breathing out, I will experience joy.'
+- They train: 'Breathing in, I will experience satisfaction.' They train:
+  'Breathing out, I will experience satisfaction.'
 - They train: 'Breathing in, I will experience the mind conditioner.' They train:
   'Breathing out, I will experience the mind conditioner.'
 - They train: 'Breathing in, I will calm the mind conditioner.' They train:
@@ -174,7 +174,7 @@ kind of body. Therefore they remain observing the body in relation to the body,
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-"Whenever a bhikkhu trains in experiencing rejoicing, or ease, or the mind
+"Whenever a bhikkhu trains in experiencing joy, or satisfaction, or the mind
 conditioner, or in calming the mind conditioner, then they remain observing
 feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
@@ -224,15 +224,15 @@ discernment, energy is aroused and does not slacken. Then the energy awakening
 factor is aroused. They develop it, and it comes to fulfillment
 through development.
 
-"When energy is aroused, unworldly rejoicing arises. Then the rejoicing
+"When energy is aroused, unworldly joy arises. Then the joy
 awakening factor is aroused. They develop it, and it comes to fulfillment
 through development.
 
-"When rejoicing fills them, their body and heart relax. Then the
+"When joy fills them, their body and heart relax. Then the
 relaxation awakening factor is aroused. They develop it, and it comes to
 fulfillment through development.
 
-"When the body is relaxed and they experience ease, the heart comes to
+"When the body is relaxed and they experience satisfaction, the heart comes to
 collectedness. Then the awakening factor of collectedness is aroused.
 They develop it, and it comes to fulfillment through development.
 
@@ -261,7 +261,7 @@ to fulfill knowledge and release?
   on fading, based on quenching, culminating in relinquishment;
 - the energy awakening factor, based on seclusion, based on fading, based on
   quenching, culminating in relinquishment;
-- the rejoicing awakening factor, based on seclusion, based on fading, based on
+- the joy awakening factor, based on seclusion, based on fading, based on
   quenching, culminating in relinquishment;
 - the relaxation awakening factor, based on seclusion, based on fading, based
   on quenching, culminating in relinquishment;

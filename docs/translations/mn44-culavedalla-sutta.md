@@ -394,7 +394,7 @@ every mixed feeling.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
 dhammas, a bhikkhu enters and remains in the first mental theme, with thinking
-and pondering, and with rejoicing and satisfaction born of seclusion.
+and pondering, and with joy and satisfaction born of seclusion.
 
 Through that, they abandon passion, and the underlying tendency toward passion
 does not lie there.

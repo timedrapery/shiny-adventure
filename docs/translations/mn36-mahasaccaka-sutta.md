@@ -577,7 +577,7 @@ vision worthy of the noble ones. Could there be another path to awakening?'
 "Then I thought: 'I remember sitting in the cool shade of a rose-apple tree
 while my father the Sakyan was working. Quite secluded from sensuality,
 secluded from unwholesome dhammas, I entered and remained in the first mental
-theme, with thinking and pondering, and with rejoicing and satisfaction born
+theme, with thinking and pondering, and with joy and satisfaction born
 of seclusion. Could that be the path to awakening?'
 
 "Then, following that memory, came the knowing: 'That is the path to
@@ -607,17 +607,17 @@ up exertion and gone back to luxury.'
 
 "So I ate solid food and got my strength back. Then, quite secluded from
 sensuality, secluded from unwholesome dhammas, I entered and remained in
-the first mental theme, with thinking and pondering, and with rejoicing and
+the first mental theme, with thinking and pondering, and with joy and
 satisfaction born of seclusion. But even pleasant feeling like that, once it
 arose, did not take over my heart.
 
 "With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, I entered and remained in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness. But even pleasant feeling like that, once it arose, did not take
 over my heart.
 
-"With the fading of rejoicing, I remained in dynamic balance, remembering and
+"With the fading of joy, I remained in dynamic balance, remembering and
 clearly knowing, and I experienced satisfaction in the body. I entered and
 remained in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.' But even
