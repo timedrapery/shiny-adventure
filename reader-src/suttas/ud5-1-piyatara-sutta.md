@@ -90,7 +90,7 @@ The first discourse is finished.
 
 - [← The Two Searches](mn26-pasarasi-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Three Kinds of Pride →](an3-39-sukhumala-sutta.md)
 
 </nav>
 
