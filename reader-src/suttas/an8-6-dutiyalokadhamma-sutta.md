@@ -248,7 +248,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← One Arrow, Not Two](sn36-6-salla-sutta.md)
+- [← Sick in Body, Not in Heart](sn22-1-nakulapita-sutta.md)
 - [All suttas](index.md)
 - [Five Things to Reflect On Often →](an5-57-upajjhatthabba-sutta.md)
 

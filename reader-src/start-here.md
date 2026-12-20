@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 135 translations in this collection, for someone new to this material.
+A suggested order for reading the 136 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -53,6 +53,7 @@ The core claim and the practical response to it, kept concrete.
 - [**What the Eightfold Path Means**](suttas/sn45-8-vibhanga-sutta.md) (SN 45.8, Vibhaṅga Sutta) — about 3 min · 523 words. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Three Trainings Cover Everything**](suttas/an3-88-tatiyasikkha-sutta.md) (AN 3.88, Tatiyasikkhā Sutta) — about 3 min · 366 words. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. You can repair minor mistakes, and even partial training still bears fruit.
 - [**One Arrow, Not Two**](suttas/sn36-6-salla-sutta.md) (SN 36.6, Salla Sutta) — about 5 min · 783 words. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it. Concrete, bodily, and immediately recognizable.
+- [**Sick in Body, Not in Heart**](suttas/sn22-1-nakulapita-sutta.md) (SN 22.1, Nakulapitā Sutta) — about 9 min · 1,508 words. An old, sick man is told to train so that, though his body is sick, his heart is not. Sāriputta explains how.
 - [**When Life Goes Up and Down**](suttas/an8-6-dutiyalokadhamma-sutta.md) (AN 8.6, Dutiyalokadhamma Sutta) — about 5 min · 824 words. Gain and loss, praise and blame, pleasure and pain happen to everyone. The difference is whether they take over the heart.
 - [**Five Things to Reflect On Often**](suttas/an5-57-upajjhatthabba-sutta.md) (AN 5.57, Upajjhatthabba Sutta) — about 9 min · 1,491 words. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
 - [**What Keeps the World Human**](suttas/an2-9-cariya-sutta.md) (AN 2.9, Cariya Sutta) — about 1 min · 109 words. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.

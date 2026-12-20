@@ -372,6 +372,11 @@ Current SN 36.6 surfaces:
 - [sn36-6-salla-sutta.md](sn36-6-salla-sutta.md): main shareable translation text
 - [sn36-6-salla-sutta-notes.md](sn36-6-salla-sutta-notes.md): companion translator notes and rationale
 
+Current SN 22.1 surfaces:
+
+- [sn22-1-nakulapita-sutta.md](sn22-1-nakulapita-sutta.md): main shareable translation text
+- [sn22-1-nakulapita-sutta-notes.md](sn22-1-nakulapita-sutta-notes.md): companion translator notes and rationale
+
 Current SN 46.1 surfaces:
 
 - [sn46-1-himavanta-sutta.md](sn46-1-himavanta-sutta.md): main shareable translation text
