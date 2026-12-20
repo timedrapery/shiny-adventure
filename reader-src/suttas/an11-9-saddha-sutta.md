@@ -7,7 +7,7 @@
 
 *AN 11.9, the Saddha Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,252 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,262 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -49,31 +49,31 @@ Because a wild colt tied to the feeding trough never thinks: 'What task will
 the horse trainer have me do today? How should I respond?' Tied to the feeding
 trough, it holds a theme: 'Fodder, fodder!'
 
-In the same way, Saddha, a wild person who has gone to the forest,
-to the root of a tree, or to an empty dwelling. They remain with their heart
-overcome and seized by sensual desire, and they do not truly
-understand the escape from sensual desire that has arisen. Harboring
-sensual desire as their theme, they think on it, dwell on it, brood over
-it, and keep circling back to it.
+In the same way, Saddha, a wild person who has gone to the forest, to the root
+of a tree, or to an empty dwelling. They remain with their heart overcome and
+seized by wishful thinking—thinking about how you want things to be different
+from how they are right now—and they do not truly understand the escape from
+wishful thinking that has arisen. Harboring wishful thinking as their theme,
+they think on it, dwell on it, brood over it, and keep circling back to it.
 
-They remain with their heart overcome by ill will, and they
-do not truly understand the escape from ill will that has arisen.
-Harboring ill will as their theme, they think on it, dwell on it,
+They remain with their heart overcome by angry thinking, and they
+do not truly understand the escape from angry thinking that has arisen.
+Harboring angry thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
-They remain with their heart overcome by sloth and torpor, and they do
-not truly understand the escape from sloth and torpor that has arisen.
-Harboring sloth and torpor as their theme, they think on it, dwell on it,
+They remain with their heart overcome by depressive thinking, and they do
+not truly understand the escape from depressive thinking that has arisen.
+Harboring depressive thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
-They remain with their heart overcome by restlessness and worry, and they
-do not truly understand the escape from restlessness and worry that has arisen.
-Harboring restlessness and worry as their theme, they think on it, dwell on it,
+They remain with their heart overcome by anxious thinking, and they
+do not truly understand the escape from anxious thinking that has arisen.
+Harboring anxious thinking as their theme, they think on it, dwell on it,
 brood over it, and keep circling back to it.
 
 They remain with their heart overcome and seized by
-doubt, and they do not truly understand the escape from
-doubt that has arisen. Harboring doubt as their theme,
+doubtful thinking, and they do not truly understand the escape from
+doubtful thinking that has arisen. Harboring doubtful thinking as their theme,
 they think on it, dwell on it, brood over it, and keep circling back to it.
 
 They hold earth as theme, water as theme, fire as theme, and air as theme.
@@ -103,20 +103,20 @@ loss, and a misfortune.
 
 In the same way, Saddha, the fine thoroughbred person who has gone to the
 forest, to the root of a tree, or to an empty dwelling does not remain with
-their heart overcome and seized by sensual desire, and they truly
-understand the escape from sensual desire that has arisen.
+their heart overcome and seized by wishful thinking, and they truly
+understand the escape from wishful thinking that has arisen.
 
-They do not remain with their heart overcome by ill will,
-and they truly understand the escape from ill will that has arisen.
+They do not remain with their heart overcome by angry thinking,
+and they truly understand the escape from angry thinking that has arisen.
 
-They do not remain with their heart overcome by sloth and torpor, and
-they truly understand the escape from sloth and torpor that has arisen.
+They do not remain with their heart overcome by depressive thinking, and
+they truly understand the escape from depressive thinking that has arisen.
 
-They do not remain with their heart overcome by restlessness and worry,
-and they truly understand the escape from restlessness and worry that has arisen.
+They do not remain with their heart overcome by anxious thinking,
+and they truly understand the escape from anxious thinking that has arisen.
 
 They do not remain with their heart overcome and seized by
-doubt, and they truly understand the escape from doubt
+doubtful thinking, and they truly understand the escape from doubtful thinking
 that has arisen.
 
 They do not hold earth as theme, water as theme, fire as theme, or air as
@@ -198,28 +198,28 @@ The ninth discourse is finished.
 <details class="reader-terms">
 <summary>Words used in this translation (12)</summary>
 <dl>
+<dt><dfn>angry thinking</dfn></dt>
+<dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
+<dt><dfn>anxious thinking</dfn></dt>
+<dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>doubt</dfn></dt>
-<dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>depressive thinking</dfn></dt>
+<dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
+<dt><dfn>doubtful thinking</dfn></dt>
+<dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>escape</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
-<dt><dfn>ill will</dfn></dt>
-<dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>restlessness and worry</dfn></dt>
-<dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
-<dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>sloth and torpor</dfn></dt>
-<dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
 <dt><dfn>thinking mind</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
+<dt><dfn>wishful thinking</dfn></dt>
+<dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -230,7 +230,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-9-saddha-sutta-notes.md)
-- **Text last revised:** 2026-11-08 · body version `68e0a02f`
+- **Text last revised:** 2026-12-20 · body version `a18c18c6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.9) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -246,15 +246,15 @@ The ninth discourse is finished.
 </nav>
 
 
+*[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
+*[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
+*[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
+*[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
-*[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
-*[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
-*[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
+*[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

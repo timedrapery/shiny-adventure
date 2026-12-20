@@ -14,6 +14,10 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>Resisting the current of sensual indulgence and harmful action, even when changing direction is difficult.</dd>
 <dt><dfn>ageing and dying</dfn> <span class="glossary-pali" lang="pi">(jarāmaraṇa)</span></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
+<dt><dfn>angry thinking</dfn></dt>
+<dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
+<dt><dfn>anxious thinking</dfn> <span class="glossary-pali" lang="pi">(uddhacca-kukkucca)</span></dt>
+<dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
 <dt><dfn>arahant</dfn> <span class="glossary-pali" lang="pi">(arahant)</span></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
 <dt><dfn>arrow</dfn> <span class="glossary-pali" lang="pi">(salla)</span></dt>
@@ -99,6 +103,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
 <dt><dfn>dependently arisen</dfn></dt>
 <dd>Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.</dd>
+<dt><dfn>depressive thinking</dfn> <span class="glossary-pali" lang="pi">(thīna-middha)</span></dt>
+<dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn> <span class="glossary-pali" lang="pi">(dhamma)</span></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>dhamma</dfn> <span class="glossary-pali" lang="pi">(dhamma)</span></dt>
@@ -113,6 +119,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn> <span class="glossary-pali" lang="pi">(vicikicchā)</span></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>doubtful thinking</dfn></dt>
+<dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn> <span class="glossary-pali" lang="pi">(upekkhā)</span></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 </dl>
@@ -142,7 +150,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>final nibbāna</dfn> <span class="glossary-pali" lang="pi">(parinibbāna)</span></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>five hindrances</dfn> <span class="glossary-pali" lang="pi">(pañca-nīvaraṇā)</span></dt>
-<dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
+<dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>five strengths</dfn> <span class="glossary-pali" lang="pi">(panca-bala)</span></dt>
@@ -320,8 +328,6 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>resistance</dfn> <span class="glossary-pali" lang="pi">(paṭigha)</span></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
-<dt><dfn>restlessness and worry</dfn> <span class="glossary-pali" lang="pi">(uddhacca-kukkucca)</span></dt>
-<dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
 <dt><dfn>right action</dfn> <span class="glossary-pali" lang="pi">(sammā-kammanta)</span></dt>
 <dd>Acting without harming -- a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn> <span class="glossary-pali" lang="pi">(sammāsaṅkappa)</span></dt>
@@ -351,16 +357,14 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>security from the yoke</dfn> <span class="glossary-pali" lang="pi">(yogakkhema)</span></dt>
 <dd>A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.</dd>
-<dt><dfn>sensual desire</dfn> <span class="glossary-pali" lang="pi">(kāmacchanda)</span></dt>
-<dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
+<dt><dfn>sensual desire</dfn></dt>
+<dd>When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>singleness of heart</dfn> <span class="glossary-pali" lang="pi">(cetaso-ekodibhava)</span></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>six fields of experience</dfn> <span class="glossary-pali" lang="pi">(saḷāyatana)</span></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
-<dt><dfn>sloth and torpor</dfn> <span class="glossary-pali" lang="pi">(thīna-middha)</span></dt>
-<dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
 <dt><dfn>soul</dfn> <span class="glossary-pali" lang="pi">(jīva)</span></dt>
 <dd>This translation&#x27;s rendering of &quot;jīva&quot; -- the felt sense of an inner self or life-essence. Whether it exists, and whether it&#x27;s the same as the body, is one of the questions MN 63 leaves undeclared.</dd>
 <dt><dfn>sphere of boundless knowing</dfn> <span class="glossary-pali" lang="pi">(viññāṇañcāyatana)</span></dt>
@@ -422,6 +426,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn> <span class="glossary-pali" lang="pi">(kusala)</span></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wishful thinking</dfn> <span class="glossary-pali" lang="pi">(kāmacchanda)</span></dt>
+<dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>with the stream</dfn></dt>
 <dd>Following the easy current of sensual indulgence and harmful action. In AN 4.5 this is a warning, not praise for being flexible.</dd>
 <dt><dfn>world</dfn> <span class="glossary-pali" lang="pi">(loka)</span></dt>

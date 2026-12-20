@@ -195,17 +195,23 @@
 
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 
-*[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
+*[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 
-*[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
+*[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
 
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 
-*[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
+*[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 
-*[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
+*[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
+
+*[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
+
+*[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
+
+*[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 

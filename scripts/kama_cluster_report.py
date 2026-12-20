@@ -39,7 +39,7 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
     warnings: list[str] = []
     expected = {
         "kama": "sensuality",
-        "kamacchanda": "sensual desire",
+        "kamacchanda": "wishful thinking",
         "kama-tanha": "ignorant wanting for sensuality",
         "kama-raga": "passion for sensuality",
         "kamupadana": "grasping at sensuality",

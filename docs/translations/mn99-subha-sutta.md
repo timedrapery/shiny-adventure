@@ -244,9 +244,10 @@ Subhaga grove speak in agreement or not in agreement?"
 
 ### The Five Hindrances
 
-"Student, there are these five hindrances. What five? Sensual desire,
-ill will, sloth and torpor, restlessness and worry, and doubt. These are
-the five hindrances.
+"Student, there are these five hindrances. What five? Wishful thinking, which
+is thinking about how you want things to be different from how they are right
+now; angry thinking; depressive thinking; anxious thinking; and doubtful
+thinking. These are the five hindrances.
 
 Pokkharasāti Opamañña of the Subhaga grove is wrapped up, shut in, flooded
 over, and covered by these five hindrances. It is impossible for him to

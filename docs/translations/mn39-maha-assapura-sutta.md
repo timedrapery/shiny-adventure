@@ -209,20 +209,20 @@ their legs, set their body upright, and establish remembering before them.
 Giving up coveting for the world, they remain with a heart free of coveting,
 and purify the heart of coveting.
 
-Giving up ill will and malice, they remain with a heart free of ill
-will, full of compassion toward all living beings, and purify the heart
-of ill will.
+Giving up angry thinking and malice, they remain with a heart free of angry
+thinking, full of compassion toward all living beings, and purify the heart
+of angry thinking.
 
-Giving up sloth and torpor, they remain with the heart free of sloth and
-torpor, with awareness of light, with remembering and clear knowing, and
-purify the heart of sloth and torpor.
+Giving up depressive thinking, they remain with the heart free of depressive
+thinking, with awareness of light, with remembering and clear knowing, and
+purify the heart of depressive thinking.
 
-Giving up restlessness and worry, they remain without agitation, the heart
-inwardly stilled, and purify the heart of restlessness and worry.
+Giving up anxious thinking, they remain without agitation, the heart
+inwardly stilled, and purify the heart of anxious thinking.
 
-Giving up doubt, they have crossed over uncertainty. They do
+Giving up doubtful thinking, they have crossed over uncertainty. They do
 not waver over skillful qualities, and they purify the heart of
-doubt.
+doubtful thinking.
 
 ### Five Similes for the Hindrances
 

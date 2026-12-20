@@ -592,18 +592,20 @@ keep the body upright, and establish remembering in front of them.
 Giving up coveting for the world, they stay with a heart free of coveting,
 cleansing the heart of coveting.
 
-Giving up ill will and malice, they stay with a heart free of ill will, full of
-sympathy for all living beings, cleansing the heart of ill will.
+Giving up angry thinking and malice, they stay with a heart free of angry
+thinking, full of sympathy for all living beings, cleansing the heart of angry
+thinking.
 
-Giving up dullness and drowsiness, they stay free from dullness and drowsiness,
+Giving up depressive thinking, they stay free from depressive thinking,
 perceiving light, remembering and clearly knowing, cleansing the heart of
-dullness and drowsiness.
+depressive thinking.
 
-Giving up agitation and regret, they stay unagitated, inwardly at peace,
-cleansing the heart of agitation and regret.
+Giving up anxious thinking, they stay unagitated, inwardly at peace,
+cleansing the heart of anxious thinking.
 
-Giving up doubt, they live as someone who has crossed beyond doubt, no longer
-uncertain about wholesome qualities, cleansing the heart of doubt.
+Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful
+thinking.
 
 As long as these five hindrances have not been abandoned within, a bhikkhu
 regards them as:

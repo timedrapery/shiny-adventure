@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,821 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,829 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -284,35 +284,36 @@ A bhikkhu remains observing dhammas among dhammas in the five hindrances.
 And how does a bhikkhu remain observing dhammas among dhammas in the five
 hindrances?
 
-When sensual desire is present internally, they discern: 'There is sensual
-desire in me.' When sensual desire is absent internally, they
-discern: 'There is no sensual desire in me.' They also discern how
-unarisen sensual desire arises, how arisen sensual desire is given
-up, and how abandoned sensual desire does not arise again in the future.
+When wishful thinking—thinking about how you want things to be different from
+how they are right now—is present internally, they discern: 'There is wishful
+thinking in me.' When wishful thinking is absent internally, they discern:
+'There is no wishful thinking in me.' They also discern how unarisen wishful
+thinking arises, how arisen wishful thinking is given up, and how abandoned
+wishful thinking does not arise again in the future.
 
-When ill will is present internally, they discern: 'There is
-ill will in me.' When ill will is absent internally,
-they discern: 'There is no ill will in me.' They also discern how
-unarisen ill will arises, how arisen ill will is given
-up, and how abandoned ill will does not arise again in the future.
+When angry thinking is present internally, they discern: 'There is
+angry thinking in me.' When angry thinking is absent internally,
+they discern: 'There is no angry thinking in me.' They also discern how
+unarisen angry thinking arises, how arisen angry thinking is given
+up, and how abandoned angry thinking does not arise again in the future.
 
-When sloth and torpor is present internally, they discern: 'There is sloth and
-torpor in me.' When sloth and torpor is absent internally, they discern:
-'There is no sloth and torpor in me.' They also discern how unarisen sloth and
-torpor arises, how arisen sloth and torpor is given up, and how abandoned
-sloth and torpor does not arise again in the future.
+When depressive thinking is present internally, they discern: 'There is
+depressive thinking in me.' When depressive thinking is absent internally, they
+discern: 'There is no depressive thinking in me.' They also discern how
+unarisen depressive thinking arises, how arisen depressive thinking is given
+up, and how abandoned depressive thinking does not arise again in the future.
 
-When restlessness and worry is present internally, they discern: 'There is
-restlessness and worry in me.' When restlessness and worry is absent internally,
-they discern: 'There is no restlessness and worry in me.' They also discern how
-unarisen restlessness and worry arises, how arisen restlessness and worry is given
-up, and how abandoned restlessness and worry does not arise again in the future.
+When anxious thinking is present internally, they discern: 'There is
+anxious thinking in me.' When anxious thinking is absent internally,
+they discern: 'There is no anxious thinking in me.' They also discern how
+unarisen anxious thinking arises, how arisen anxious thinking is given
+up, and how abandoned anxious thinking does not arise again in the future.
 
-When doubt is present internally, they discern: 'There is
-doubt in me.' When doubt is absent internally,
-they discern: 'There is no doubt in me.' They also discern how
-unarisen doubt arises, how arisen doubt is
-given up, and how abandoned doubt does not arise again in the
+When doubtful thinking is present internally, they discern: 'There is
+doubtful thinking in me.' When doubtful thinking is absent internally,
+they discern: 'There is no doubtful thinking in me.' They also discern how
+unarisen doubtful thinking arises, how arisen doubtful thinking is
+given up, and how abandoned doubtful thinking does not arise again in the
 future.
 
 Then they remain observing dhammas as internal, observing dhammas as external,
@@ -444,6 +445,10 @@ Buddha had said.
 <details class="reader-terms">
 <summary>Words used in this translation (34)</summary>
 <dl>
+<dt><dfn>angry thinking</dfn></dt>
+<dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
+<dt><dfn>anxious thinking</dfn></dt>
+<dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
 <dt><dfn>awakening</dfn></dt>
@@ -462,20 +467,22 @@ Buddha had said.
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>depressive thinking</dfn></dt>
+<dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>doubt</dfn></dt>
-<dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>doubtful thinking</dfn></dt>
+<dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
-<dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
+<dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -484,8 +491,6 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
-<dt><dfn>ill will</dfn></dt>
-<dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -504,12 +509,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
-<dt><dfn>restlessness and worry</dfn></dt>
-<dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
-<dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>sloth and torpor</dfn></dt>
-<dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
+<dt><dfn>wishful thinking</dfn></dt>
+<dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -520,7 +521,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `ea34b5e1`
+- **Text last revised:** 2026-12-20 · body version `8877af5e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -536,6 +537,8 @@ Buddha had said.
 </nav>
 
 
+*[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
+*[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[aversion]: One of the three "roots" behind unwholesome action, alongside greed and delusion -- the pushback against what's unwanted or unpleasant.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[awakening factor]: One of seven qualities developed and kept in balance on the way to waking up.
@@ -545,18 +548,18 @@ Buddha had said.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
-*[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
+*[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
+*[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
-*[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
@@ -566,7 +569,5 @@ Buddha had said.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
-*[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
-*[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
+*[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

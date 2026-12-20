@@ -7,7 +7,7 @@
 
 *SN 46.51, the Āhāra Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,522 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,533 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -40,40 +40,41 @@ The Buddha said this:
 
 ### What Feeds The Hindrances
 
-"And what feeds the arising of sensual desire when it has not yet arisen,
+"And what feeds the arising of wishful thinking—thinking about how you want
+things to be different from how they are right now—when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the attractive sign. Repeated unwise attention there feeds the arising
-of sensual desire when it has not yet arisen, or, if it has arisen, its
+of wishful thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what feeds the arising of ill will when it has not yet arisen,
+"And what feeds the arising of angry thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the sign of resistance. Repeated unwise attention there feeds the
-arising of ill will when it has not yet arisen, or, if it has
+arising of angry thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what feeds the arising of sloth and torpor when it has not yet arisen, or,
-if it has arisen, its increase and expansion?
+"And what feeds the arising of depressive thinking when it has not yet arisen,
+or, if it has arisen, its increase and expansion?
 
 There are discontent, sluggishness, yawning, after-meal drowsiness, and the
 sinking of the heart. Repeated unwise attention there feeds the arising
-of sloth and torpor when it has not yet arisen, or, if it has arisen, its
+of depressive thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what feeds the arising of restlessness and worry when it has not yet arisen,
+"And what feeds the arising of anxious thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the heart's unrest. Repeated unwise attention there feeds the
-arising of restlessness and worry when it has not yet arisen, or, if it has
+arising of anxious thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what feeds the arising of doubt when it has not yet
+"And what feeds the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There are qualities that support uncertainty. Repeated unwise attention there
-feeds the arising of doubt when it has not yet arisen, or, if
+feeds the arising of doubtful thinking when it has not yet arisen, or, if
 it has arisen, its increase and expansion.
 
 ### What Feeds The Awakening Factors
@@ -134,41 +135,41 @@ fulfillment.
 
 ### What Starves The Hindrances
 
-"And what starves the arising of sensual desire when it has not yet
+"And what starves the arising of wishful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the unattractive sign. Repeated wise attention there starves the
-arising of sensual desire when it has not yet arisen, or, if it has
+arising of wishful thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what starves the arising of ill will when it has not yet
+"And what starves the arising of angry thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the release of heart through friendliness. Repeated wise attention
-there starves the arising of ill will when it has not yet arisen,
+there starves the arising of angry thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion.
 
-"And what starves the arising of sloth and torpor when it has not yet arisen,
+"And what starves the arising of depressive thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There are the energy of getting started, the energy of stepping forward, and
 the energy of pressing on. Repeated wise attention there starves the arising of
-sloth and torpor when it has not yet arisen, or, if it has arisen, its
+depressive thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what starves the arising of restlessness and worry when it has not yet
+"And what starves the arising of anxious thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the settling of the heart. Repeated wise attention there
-starves the arising of restlessness and worry when it has not yet arisen, or, if
+starves the arising of anxious thinking when it has not yet arisen, or, if
 it has arisen, its increase and expansion.
 
-"And what starves the arising of doubt when it has not yet
+"And what starves the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There are qualities that are skillful and unskillful, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
-attention there starves the arising of doubt when it has not
+attention there starves the arising of doubtful thinking when it has not
 yet arisen, or, if it has arisen, its increase and expansion.
 
 ### What Starves The Awakening Factors
@@ -233,6 +234,10 @@ The first discourse is finished.
 <details class="reader-terms">
 <summary>Words used in this translation (19)</summary>
 <dl>
+<dt><dfn>angry thinking</dfn></dt>
+<dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
+<dt><dfn>anxious thinking</dfn></dt>
+<dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>awakening factor</dfn></dt>
@@ -243,18 +248,18 @@ The first discourse is finished.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>depressive thinking</dfn></dt>
+<dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>discernment-of-qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
-<dt><dfn>doubt</dfn></dt>
-<dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>doubtful thinking</dfn></dt>
+<dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>five hindrances</dfn></dt>
-<dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
+<dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>friendliness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;) -- an intentionally cultivated goodwill extended outward, including to people you don&#x27;t know.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
-<dt><dfn>ill will</dfn></dt>
-<dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>relaxation</dfn></dt>
@@ -265,12 +270,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
-<dt><dfn>restlessness and worry</dfn></dt>
-<dd>When agitation and nagging worry or regret pull you off track. One of the five hindrances.</dd>
-<dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>sloth and torpor</dfn></dt>
-<dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
+<dt><dfn>wishful thinking</dfn></dt>
+<dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 </dl>
 </details>
 
@@ -279,7 +280,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn46-51-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `69c1fedf`
+- **Text last revised:** 2026-12-20 · body version `adb3a95d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2046.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -295,22 +296,22 @@ The first discourse is finished.
 </nav>
 
 
+*[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
+*[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[awakening factor]: One of seven qualities developed and kept in balance on the way to waking up.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
-*[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
-*[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
+*[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
+*[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
-*[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
-*[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
-*[sensual desire]: When wanting something pleasant pulls you off track. One of the five hindrances.
-*[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
+*[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.

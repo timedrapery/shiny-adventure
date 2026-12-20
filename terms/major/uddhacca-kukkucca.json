@@ -4,8 +4,9 @@
   "entry_type": "major",
   "part_of_speech": "compound",
   "literal_meaning": "restlessness-and-remorse",
-  "preferred_translation": "restlessness and worry",
+  "preferred_translation": "anxious thinking",
   "alternative_translations": [
+    "restlessness and worry",
     "agitated distraction",
     "restlessness and remorse"
   ],
@@ -13,17 +14,17 @@
     "anxiety"
   ],
   "untranslated_preferred": false,
-  "definition": "A hindrance of agitation, unsettledness, and regretful mental churn.",
-  "notes": "The project uses restlessness and worry as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (restlessness and worry about three times as often as restlessness and remorse, against no uses of agitated distraction); restlessness matches uddhacca, and worry is kukkucca's recorded alternate; restlessness and remorse stays as the alternate that follows the members' own defaults. It names churned-up instability that prevents inner settling. Agitated distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them. Compounds built on this pair inherit the same name unless a narrower compound record documents an override.",
+  "definition": "Anxious thinking: the restless, worried, regretful kind of thinking. The fourth of the five hindrances; all five are kinds of thinking.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): inside the hindrance lists uddhacca-kukkucca is 'anxious thinking', replacing 'restlessness and worry', 'restlessness and remorse', and 'agitation and regret'. The paragraph below records the earlier reasoning. The project uses restlessness and worry as the default for this hindrance because that is how Dhammarato names it throughout the 2014–2026 talk transcripts (restlessness and worry about three times as often as restlessness and remorse, against no uses of agitated distraction); restlessness matches uddhacca, and worry is kukkucca's recorded alternate; restlessness and remorse stays as the alternate that follows the members' own defaults. It names churned-up instability that prevents inner settling. Agitated distraction, the earlier house default built on the OSF glossary's distraction family, remains the alternate where continuity with earlier OSF material matters. The family label is now hindrance (nīvaraṇa), and the five members are named the way Dhammarato names them. Compounds built on this pair inherit the same name unless a narrower compound record documents an override.",
   "context_rules": [
     {
       "context": "In the five-hindrances framework",
-      "rendering": "restlessness and worry",
+      "rendering": "anxious thinking",
       "notes": "Use this as the default, following Dhammarato's teaching usage."
     },
     {
       "context": "In explanatory prose clarifying the two-part compound",
-      "rendering": "restlessness and remorse",
+      "rendering": "anxious thinking",
       "notes": "Use where the line should follow the members' own defaults, restlessness (uddhacca) and remorse (kukkucca)."
     },
     {
@@ -33,7 +34,7 @@
     },
     {
       "context": "When the passage emphasizes unsettledness as a disturbance of unification of mind",
-      "rendering": "restlessness and worry",
+      "rendering": "anxious thinking",
       "notes": "Use this as the default, following Dhammarato's teaching usage."
     }
   ],
@@ -48,7 +49,7 @@
   "example_phrases": [
     {
       "pali": "uddhaccakukkuccanīvaraṇa",
-      "translation": "the restlessness and worry",
+      "translation": "the anxious thinking",
       "notes": "Shows the standard fivefold-list member.",
       "source": "DN 2"
     },
@@ -84,7 +85,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'restlessness and worry' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'anxious thinking' as the default rendering in the entry's governed hindrance and practice contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents drift back toward 'anxiety' or other unrecorded alternates."

@@ -145,7 +145,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [kama-tanha](../../terms/major/kama-tanha.json) | kāmataṇhā | ignorant wanting for sensuality | stable | core-doctrine, four-noble-truths, translation-sensitive |
 | [kama](../../terms/major/kama.json) | kāma | sensuality | stable | core-doctrine, mental-qualities, translation-sensitive, context-sensitive |
 | [kamabhava](../../terms/major/kamabhava.json) | kāmabhava | sensual existence | stable | core-doctrine, dependent-origination, context-sensitive, translation-sensitive |
-| [kamacchanda](../../terms/major/kamacchanda.json) | kāmacchanda | sensual desire | stable | core-practice, meditative-development, mental-qualities, translation-sensitive |
+| [kamacchanda](../../terms/major/kamacchanda.json) | kāmacchanda | wishful thinking | stable | core-practice, meditative-development, mental-qualities, translation-sensitive |
 | [kamma](../../terms/major/kamma.json) | kamma | action | reviewed | core-doctrine, causality, ethics |
 | [kamupadana](../../terms/major/kamupadana.json) | kāmupādāna | grasping at sensuality | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive |
 | [karuna](../../terms/major/karuna.json) | karuṇā | kindness towards others | stable | core-practice, mental-qualities, meditative-development |
@@ -304,7 +304,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [tanha](../../terms/major/tanha.json) | taṇhā | ignorant wanting | stable | four-noble-truths, dependent-origination, core-doctrine, translation-sensitive |
 | [tarati](../../terms/major/tarati.json) | tarati | crosses over | stable | core-doctrine, translation-sensitive, bondage-imagery, liberation |
 | [tathagata](../../terms/major/tathagata.json) | tathāgata | Tathāgata | stable | core-doctrine, persons, translation-sensitive |
-| [thina-middha](../../terms/major/thina-middha.json) | thīna-middha | sloth and torpor | stable | core-practice, meditative-development, mental-qualities |
+| [thina-middha](../../terms/major/thina-middha.json) | thīna-middha | depressive thinking | stable | core-practice, meditative-development, mental-qualities |
 | [thina](../../terms/major/thina.json) | thīna | sluggishness | reviewed | core-practice, meditative-development, mental-qualities |
 | [tinna](../../terms/major/tinna.json) | tiṇṇa | crossed over | stable | core-doctrine, translation-sensitive, bondage-imagery, liberation |
 
@@ -312,7 +312,7 @@ Generated navigation index for the flat `terms/major/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [uddhacca-kukkucca](../../terms/major/uddhacca-kukkucca.json) | uddhacca-kukkucca | restlessness and worry | stable | core-practice, meditative-development, mental-qualities |
+| [uddhacca-kukkucca](../../terms/major/uddhacca-kukkucca.json) | uddhacca-kukkucca | anxious thinking | stable | core-practice, meditative-development, mental-qualities |
 | [uddhacca](../../terms/major/uddhacca.json) | uddhacca | restlessness | stable | core-doctrine, core-practice, mental-qualities |
 | [upadana](../../terms/major/upadana.json) | upādāna | grasping | stable | core-doctrine, dependent-origination, four-noble-truths, aggregates, translation-sensitive |
 | [upadhi](../../terms/major/upadhi.json) | upadhi | support | reviewed | core-doctrine, liberation, dependent-origination |

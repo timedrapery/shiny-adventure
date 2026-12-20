@@ -11,10 +11,11 @@
 - House choices that most affect this sutta: `ahara` is rendered here with the
   local feeding and starving idiom rather than the headword default
   `nutriment`; `nivarana` is rendered `hindrance`; `kamacchanda` is rendered
-  `sensual desire`; `byapada` is rendered `ill will`;
-  `thina-middha` is rendered `sloth and torpor`; `uddhacca-kukkucca` is
-  rendered `restlessness and worry`; `vicikiccha` is rendered `
-  doubt`; `ayoniso manasikara` and `yoniso manasikara` are rendered
+  `wishful thinking`, meaning thinking about how you want things to be
+  different from how they are right now; `byapada` is rendered `angry
+  thinking`; `thina-middha` is rendered `depressive thinking`;
+  `uddhacca-kukkucca` is rendered `anxious thinking`; `vicikiccha` is rendered
+  `doubtful thinking`; `ayoniso manasikara` and `yoniso manasikara` are rendered
   `unwise attention` and `wise attention`; and the seven `bojjhanga` members
   follow the repository's established awakening-factor renderings.
 - This edition treats SN 46.51 as the repository's control surface for the
@@ -39,40 +40,41 @@ The Buddha said this:
 
 ### What Feeds The Hindrances
 
-"And what feeds the arising of sensual desire when it has not yet arisen,
+"And what feeds the arising of wishful thinking—thinking about how you want
+things to be different from how they are right now—when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the attractive sign. Repeated unwise attention there feeds the arising
-of sensual desire when it has not yet arisen, or, if it has arisen, its
+of wishful thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what feeds the arising of ill will when it has not yet arisen,
+"And what feeds the arising of angry thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the sign of resistance. Repeated unwise attention there feeds the
-arising of ill will when it has not yet arisen, or, if it has
+arising of angry thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what feeds the arising of sloth and torpor when it has not yet arisen, or,
-if it has arisen, its increase and expansion?
+"And what feeds the arising of depressive thinking when it has not yet arisen,
+or, if it has arisen, its increase and expansion?
 
 There are discontent, sluggishness, yawning, after-meal drowsiness, and the
 sinking of the heart. Repeated unwise attention there feeds the arising
-of sloth and torpor when it has not yet arisen, or, if it has arisen, its
+of depressive thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what feeds the arising of restlessness and worry when it has not yet arisen,
+"And what feeds the arising of anxious thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There is the heart's unrest. Repeated unwise attention there feeds the
-arising of restlessness and worry when it has not yet arisen, or, if it has
+arising of anxious thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what feeds the arising of doubt when it has not yet
+"And what feeds the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There are qualities that support uncertainty. Repeated unwise attention there
-feeds the arising of doubt when it has not yet arisen, or, if
+feeds the arising of doubtful thinking when it has not yet arisen, or, if
 it has arisen, its increase and expansion.
 
 ### What Feeds The Awakening Factors
@@ -133,41 +135,41 @@ fulfillment.
 
 ### What Starves The Hindrances
 
-"And what starves the arising of sensual desire when it has not yet
+"And what starves the arising of wishful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the unattractive sign. Repeated wise attention there starves the
-arising of sensual desire when it has not yet arisen, or, if it has
+arising of wishful thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what starves the arising of ill will when it has not yet
+"And what starves the arising of angry thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the release of heart through friendliness. Repeated wise attention
-there starves the arising of ill will when it has not yet arisen,
+there starves the arising of angry thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion.
 
-"And what starves the arising of sloth and torpor when it has not yet arisen,
+"And what starves the arising of depressive thinking when it has not yet arisen,
 or, if it has arisen, its increase and expansion?
 
 There are the energy of getting started, the energy of stepping forward, and
 the energy of pressing on. Repeated wise attention there starves the arising of
-sloth and torpor when it has not yet arisen, or, if it has arisen, its
+depressive thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what starves the arising of restlessness and worry when it has not yet
+"And what starves the arising of anxious thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There is the settling of the heart. Repeated wise attention there
-starves the arising of restlessness and worry when it has not yet arisen, or, if
+starves the arising of anxious thinking when it has not yet arisen, or, if
 it has arisen, its increase and expansion.
 
-"And what starves the arising of doubt when it has not yet
+"And what starves the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
 There are qualities that are skillful and unskillful, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
-attention there starves the arising of doubt when it has not
+attention there starves the arising of doubtful thinking when it has not
 yet arisen, or, if it has arisen, its increase and expansion.
 
 ### What Starves The Awakening Factors
