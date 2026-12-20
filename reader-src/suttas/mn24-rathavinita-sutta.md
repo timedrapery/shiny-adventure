@@ -378,7 +378,7 @@ The fourth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Snake and the Raft](mn22-alagaddupama-sutta.md)
+- [← Vipers, Killers, and a Raft](sn35-238-asivisopama-sutta.md)
 - [All suttas](index.md)
 - [The Five Heaps →](sn22-48-khandha-sutta.md)
 

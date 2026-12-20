@@ -8,7 +8,8 @@ It follows the [Wave 20 execution plan](wave-20-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-20, not by
 extending Wave 20's ranking.
 
-Status: approved by the owner on 2026-12-20. The queue is under way.
+Status: complete. The owner approved it on 2026-12-20, and all eight texts
+are published. The orphan count is 22, with two orphan majors.
 
 ## Baseline
 
@@ -149,6 +150,7 @@ longer than 519 Pali words.
    person crosses on a raft they make themselves (`āsīvis-` verified eight
    times, `kull-` five). It anchors the four flood records and pairs with
    MN 22, the raft.
+   **Published 2026-12-20** as "Vipers, Killers, and a Raft".
 
 Expected result: 33 orphans become 22. The two orphan majors stay, because
 both appear only in bare lists.

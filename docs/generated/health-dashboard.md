@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4436 |
-| Governed surfaces | 1153 |
-| Ungoverned surfaces | 3283 |
+| Distinct surfaces | 4455 |
+| Governed surfaces | 1158 |
+| Ungoverned surfaces | 3297 |
 | Coverage by surface | 26.0% |
-| Coverage by occurrence | 50.9% |
+| Coverage by occurrence | 50.8% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 128 |
+| `compound` | 129 |
 | `exact` | 473 |
-| `inflected` | 552 |
-| `none` | 3283 |
+| `inflected` | 556 |
+| `none` | 3297 |
 
-### Ungoverned surfaces by frequency (3283 total)
+### Ungoverned surfaces by frequency (3297 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ single row as a lead rather than a fact.
 | `uppajjati` | 23 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, sn35-24-pahana-sutta-notes.md |
 | `cetasa` | 19 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, mn20-vitakkasanthana-sutta-notes.md |
 | `nitthitam` | 18 | mn107-ganakamoggallana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn128-upakkilesa-sutta-notes.md, mn135-culakammavibhanga-sutta-notes.md |
-| `panca` | 17 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
+| `panca` | 18 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `sabbe` | 17 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, sn3-25-pabbatupama-sutta-notes.md |
 | `final` | 16 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
 | `mama` | 16 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, mn8-sallekha-sutta-notes.md, sn12-61-assutava-sutta-notes.md |
@@ -59,8 +59,8 @@ single row as a lead rather than a fact.
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
+| `titthati` | 13 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-238-asivisopama-sutta-notes.md |
 | `kinci` | 12 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/, ud4-1-meghiya-sutta-notes.md |
-| `titthati` | 12 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-95-malukyaputta-sutta-notes.md |
 | `carana` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `catuttham` | 11 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
 | `samacara` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |

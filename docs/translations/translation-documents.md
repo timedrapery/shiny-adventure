@@ -102,6 +102,11 @@ Current MN 22 surfaces:
 - [mn22-alagaddupama-sutta.md](mn22-alagaddupama-sutta.md): main shareable translation text
 - [mn22-alagaddupama-sutta-notes.md](mn22-alagaddupama-sutta-notes.md): companion translator notes and rationale
 
+Current SN 35.238 surfaces:
+
+- [sn35-238-asivisopama-sutta.md](sn35-238-asivisopama-sutta.md): main shareable translation text
+- [sn35-238-asivisopama-sutta-notes.md](sn35-238-asivisopama-sutta-notes.md): companion translator notes and rationale
+
 Current MN 24 surfaces:
 
 - [mn24-rathavinita-sutta.md](mn24-rathavinita-sutta.md): main shareable translation text

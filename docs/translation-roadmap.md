@@ -6,14 +6,12 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 20 is complete.** The owner approved its queue on 2026-12-20. Its
+**Wave 21 is complete.** The owner approved its queue on 2026-12-20. Its
 citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 20 execution plan](archive/wave-20-execution-plan.md) is the latest
-completed one. **Wave 21 is under way.** The owner approved the
-[Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
-Its citation repair is done.
-Seven of its eight texts are published, and SN 35.238 is next.
+[Wave 21 execution plan](archive/wave-21-execution-plan.md) is the latest
+completed one. The orphan count fell from 33 to 22. The next wave waits for
+an audit and the owner's approval.
 
 ## How we choose the next texts
 
@@ -55,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (145 texts)
+## Done so far (146 texts)
 
 ### Before the roadmap
 
@@ -242,6 +240,7 @@ Then apply these lessons from earlier waves:
 - `SN 3.4` Piya Sutta (Who Holds Themselves Dear)
 - `AN 5.200` Nissāraṇīya Sutta (Five Ways Out)
 - `SN 14.12` Sanidāna Sutta (Put Out the Grass Torch)
+- `SN 35.238` Āsīvisopama Sutta (Vipers, Killers, and a Raft)
 
 ### Requested directly
 
