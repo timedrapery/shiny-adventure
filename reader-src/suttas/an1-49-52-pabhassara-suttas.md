@@ -85,7 +85,7 @@ The second discourse is finished.
 
 - [← Five Ways to Still a Thought](mn20-vitakkasanthana-sutta.md)
 - [All suttas](index.md)
-- [Before You Go Off Alone →](ud4-1-meghiya-sutta.md)
+- [Five Ways Out →](an5-200-nissaraniya-sutta.md)
 
 </nav>
 

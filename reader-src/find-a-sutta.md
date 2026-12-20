@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 143 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 144 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -465,6 +465,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Analysis · Short · about 1 min · 137 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>This mind is luminous, and its corruptions are visitors. Four very short teachings on why that matters for practice.</p>
+</article>
+<article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="analysis" data-length="short" data-search="five ways out an 5.200 nissāraṇīya sutta five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation. meditation · mind and senses">
+<h2><a href="../suttas/an5-200-nissaraniya-sutta/">Five Ways Out</a></h2>
+<p class="sutta-card__reference">AN 5.200 · <span lang="pi">Nissāraṇīya Sutta</span></p>
+<p class="sutta-card__meta">Practical · Analysis · Short · about 4 min · 615 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
+<p>Five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation.</p>
 </article>
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="before you go off alone ud 4.1 meghiya sutta meghiya goes off to meditate alone and is overrun by thoughts. the buddha names what has to be in place first, starting with a good friend. meditation · mind and senses">
 <h2><a href="../suttas/ud4-1-meghiya-sutta/">Before You Go Off Alone</a></h2>

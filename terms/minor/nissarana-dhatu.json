@@ -35,10 +35,17 @@
       "translation": "the six elements of escape",
       "notes": "Compound governed by the nissaraṇa headword. Resolved 2026-08-22: the canonical home is the six nissaraṇiyā dhātuyo, which DN 33 lists. MN 137, formerly cited, contains neither nissaraṇa nor dhātu in any form.",
       "source": "DN 33"
+    },
+    {
+      "pali": "Pañcimā, bhikkhave, nissāraṇīyā dhātuyo",
+      "translation": "Bhikkhus, there are these five elements of escape",
+      "notes": "VRI spells the adjective nissāraṇīya. AN 5.200 gives the five elements one by one.",
+      "source": "AN 5.200"
     }
   ],
   "sutta_references": [
-    "DN 33"
+    "DN 33",
+    "AN 5.200"
   ],
   "translation_policy": {
     "default_scope": "Use this as the standard rendering when a text explicitly names an element or domain of escape.",

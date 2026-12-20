@@ -137,6 +137,7 @@ longer than 519 Pali words.
    harming by compassion, from form by the formless, and from identity by
    its quenching (`nissāraṇīy-` verified three times, `dhātu` two). It
    anchors `nissaraṇa-dhātu` and pairs with MN 20.
+   **Published 2026-12-20** as "Five Ways Out".
 8. **SN 14.12, Sanidāna Sutta.** 365 Pali words. Sensual, ill-willed, and
    harmful thoughts arise from a source, not without one. A burning grass
    torch dropped in dry grass spreads fire unless it is put out at once, and

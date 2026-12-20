@@ -78,7 +78,7 @@ None open.
 
 ## Human review
 
-All 143 surfaces are `provisional`. Against the published bodies the ledger
+All 144 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of 12
 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and MN 19
 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN
@@ -96,7 +96,7 @@ checks establish structure and consistency, not accuracy or comprehension.
    Its citation repair is done, and all eight of its texts are published. The
    [Wave 21 execution plan](archive/wave-21-execution-plan.md) is approved
    (2026-12-20). Its citation repair is done.
-   Five of its eight texts are published; AN 5.200 is next.
+   Six of its eight texts are published; SN 14.12 is next.
 
 ### Tooling
 
