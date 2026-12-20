@@ -512,6 +512,11 @@ Current AN 6.55 surfaces:
 - [an6-55-sona-sutta.md](an6-55-sona-sutta.md): main shareable translation text
 - [an6-55-sona-sutta-notes.md](an6-55-sona-sutta-notes.md): companion translator notes and rationale
 
+Current SN 22.101 surfaces:
+
+- [sn22-101-vasijata-sutta.md](sn22-101-vasijata-sutta.md): main shareable translation text
+- [sn22-101-vasijata-sutta-notes.md](sn22-101-vasijata-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text

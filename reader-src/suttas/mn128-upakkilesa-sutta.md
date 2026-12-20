@@ -497,7 +497,7 @@ The eighth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Tuning the Strings](an6-55-sona-sutta.md)
+- [← The Hen and the Adze Handle](sn22-101-vasijata-sutta.md)
 - [All suttas](index.md)
 - [The Good Person and the Bad Person →](mn113-sappurisa-sutta.md)
 
