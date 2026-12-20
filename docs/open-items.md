@@ -78,7 +78,7 @@ None open.
 
 ## Human review
 
-All 119 surfaces are `provisional`. Against the published bodies the ledger
+All 120 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of 12
 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and MN 19
 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN
@@ -95,7 +95,7 @@ checks establish structure and consistency, not accuracy or comprehension.
    [Wave 17 execution plan](archive/wave-17-execution-plan.md) on 2026-12-20.
    All eight of its texts are published. The fresh audit is done, and the
    [Wave 18 execution plan](archive/wave-18-execution-plan.md) is approved
-   (2026-12-20). Five of its eight texts are published; AN 3.100 is next.
+   (2026-12-20). Six of its eight texts are published; MN 58 is next.
 
 ### Tooling
 

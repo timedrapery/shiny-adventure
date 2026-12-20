@@ -90,6 +90,7 @@ Majjhima texts.
    bad action weighs differently on different people (`loṇ-` verified ten
    times, `kamm-` 29, `appamāṇ-` five). It pairs with MN 135 and answers the
    question newcomers ask after reading it.
+   **Published 2026-12-20** as "A Pinch of Salt".
 7. **MN 58, Abhayarājakumāra Sutta.** 960 Pali words. Prince Abhaya is sent
    with a trick question about harsh speech. The Buddha answers with a child
    who has swallowed a stick, and sorts speech by whether it is true,

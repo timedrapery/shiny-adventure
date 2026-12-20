@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 119 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 120 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -178,6 +178,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Medium · about 13 min · 2,312 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A young brahmin asks why some people are healthy and others sick, some rich and others poor. The Buddha answers that beings own their actions, and gives seven examples.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="practice instructions" data-length="medium" data-search="a pinch of salt an 3.100 loṇakapalla sutta a pinch of salt ruins a cup of water but not the ganges: the same small harm weighs differently on a small heart and a large one. ethics and conduct">
+<h2><a href="../suttas/an3-100-lonakapalla-sutta/">A Pinch of Salt</a></h2>
+<p class="sutta-card__reference">AN 3.100 · <span lang="pi">Loṇakapalla Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Practice instructions · Medium · about 9 min · 1,577 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the dirty cloth mn 7 vattha sutta a mind is like cloth: dye it while it is dirty and the colour comes out wrong. ethics introduced through a simile instead of a rule list. ethics and conduct">
 <h2><a href="../suttas/mn7-vattha-sutta/">The Dirty Cloth</a></h2>
