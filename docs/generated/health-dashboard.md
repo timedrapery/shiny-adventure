@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3734 |
-| Governed surfaces | 1065 |
-| Ungoverned surfaces | 2669 |
-| Coverage by surface | 28.5% |
-| Coverage by occurrence | 53.6% |
+| Distinct surfaces | 3770 |
+| Governed surfaces | 1072 |
+| Ungoverned surfaces | 2698 |
+| Coverage by surface | 28.4% |
+| Coverage by occurrence | 53.5% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,17 +34,17 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 110 |
-| `exact` | 454 |
-| `inflected` | 501 |
-| `none` | 2669 |
+| `compound` | 113 |
+| `exact` | 455 |
+| `inflected` | 504 |
+| `none` | 2698 |
 
-### Ungoverned surfaces by frequency (2669 total)
+### Ungoverned surfaces by frequency (2698 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
 | `cetaso` | 46 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
-| `samma` | 37 | an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md, mn141-saccavibhanga-sutta-notes.md |
+| `samma` | 38 | an3-100-lonakapalla-sutta-notes.md, an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md |
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
 | `paticca` | 22 | mn121-culasunnata-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, terms/ |
 | `uppajjati` | 21 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, terms/ |
@@ -54,10 +54,10 @@ single row as a lead rather than a fact.
 | `panca` | 15 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `nitthitam` | 14 | mn107-ganakamoggallana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn128-upakkilesa-sutta-notes.md, mn135-culakammavibhanga-sutta-notes.md |
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
+| `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `mama` | 13 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn12-61-assutava-sutta-notes.md, sn22-59-anattalakkhana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
 | `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
-| `bhavita` | 12 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `kinci` | 12 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/, ud4-1-meghiya-sutta-notes.md |
 | `carana` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `final` | 11 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 134 |
-| Declared renderings | 888 |
+| Documents declaring renderings | 135 |
+| Declared renderings | 889 |
 | Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |

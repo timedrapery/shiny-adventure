@@ -308,7 +308,7 @@ The fifth discourse is finished.
 
 - [← Ten Ways of Acting Well](mn41-saleyyaka-sutta.md)
 - [All suttas](index.md)
-- [The Dirty Cloth →](mn7-vattha-sutta.md)
+- [A Pinch of Salt →](an3-100-lonakapalla-sutta.md)
 
 </nav>
 

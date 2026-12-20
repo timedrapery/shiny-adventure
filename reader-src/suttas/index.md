@@ -1,6 +1,6 @@
 # All Suttas
 
-All 119 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 120 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -92,6 +92,7 @@ All 119 translations, grouped by collection. If you would rather be guided, use 
 - [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 10 min · 1,796 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
 - [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 7 min · 1,217 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 366 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
+- [**A Pinch of Salt**](an3-100-lonakapalla-sutta.md) — AN 3.100 · Loṇakapalla Sutta · about 9 min · 1,577 words · Set 2. A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
 - [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 416 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
 - [**Four Ways to Develop Unification of Mind**](an4-41-samadhibhavana-sutta.md) — AN 4.41 · Samādhibhāvanā Sutta · about 4 min · 694 words · Set 3. Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom.

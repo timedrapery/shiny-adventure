@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 3.100, the Loṇakapalla Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "A Pinch of Salt", with an introduction, in
+  set 2 after MN 135. The corpus is now 120 texts. Wave 18 item 6 is complete.
 - AN 6.55, the Soṇa Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Tuning the Strings", with an introduction, in
   set 3 after MN 128. The corpus is now 119 texts. Wave 18 item 5 is complete.
@@ -818,7 +821,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 119 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 120 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

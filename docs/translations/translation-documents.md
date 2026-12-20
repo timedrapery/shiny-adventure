@@ -432,6 +432,11 @@ Current MN 135 surfaces:
 - [mn135-culakammavibhanga-sutta.md](mn135-culakammavibhanga-sutta.md): main shareable translation text
 - [mn135-culakammavibhanga-sutta-notes.md](mn135-culakammavibhanga-sutta-notes.md): companion translator notes and rationale
 
+Current AN 3.100 surfaces:
+
+- [an3-100-lonakapalla-sutta.md](an3-100-lonakapalla-sutta.md): main shareable translation text
+- [an3-100-lonakapalla-sutta-notes.md](an3-100-lonakapalla-sutta-notes.md): companion translator notes and rationale
+
 Current AN 5.161 surfaces:
 
 - [an5-161-aghatapativinaya-sutta.md](an5-161-aghatapativinaya-sutta.md): main shareable translation text
