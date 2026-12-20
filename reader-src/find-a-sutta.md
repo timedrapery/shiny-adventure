@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 121 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 122 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -73,6 +73,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Medium · about 11 min · 1,803 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>Why the teaching refuses to answer certain metaphysical questions. Directly answers the objection a skeptical reader will already be forming after the first text.</p>
+</article>
+<article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="the fire that went out mn 72 aggivaccha sutta a wanderer asks where a released person goes after death. the buddha points to a fire that has gone out: it does not go east or west. getting started">
+<h2><a href="../suttas/mn72-aggivaccha-sutta/">The Fire That Went Out</a></h2>
+<p class="sutta-card__reference">MN 72 · <span lang="pi">Aggivaccha Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 16 min · 2,826 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
+<p>A wanderer asks where a released person goes after death. The Buddha points to a fire that has gone out: it does not go east or west.</p>
 </article>
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="the two searches mn 26 pāsarāsi sutta the buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. a narrative, not a doctrine — a human anchor before the vocabulary gets technical. getting started">
 <h2><a href="../suttas/mn26-pasarasi-sutta/">The Two Searches</a></h2>

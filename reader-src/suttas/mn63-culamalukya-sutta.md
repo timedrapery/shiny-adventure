@@ -308,7 +308,7 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 
 - [← Good Friendship Is the Whole Path](sn45-2-upaddha-sutta.md)
 - [All suttas](index.md)
-- [The Two Searches →](mn26-pasarasi-sutta.md)
+- [The Fire That Went Out →](mn72-aggivaccha-sutta.md)
 
 </nav>
 

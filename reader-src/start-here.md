@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 121 translations in this collection, for someone new to this material.
+A suggested order for reading the 122 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -35,6 +35,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**Where Does It Lead?**](suttas/an8-53-sankhitta-sutta.md) (AN 8.53, Saṅkhitta Sutta) — about 2 min · 284 words. Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.
 - [**Good Friendship Is the Whole Path**](suttas/sn45-2-upaddha-sutta.md) (SN 45.2, Upaḍḍha Sutta) — about 2 min · 329 words. Ānanda calls good friendship half the holy life; the Buddha calls it the whole. A short, social bridge from testing a teaching to actually developing the path.
 - [**The Man Struck by a Poisoned Arrow**](suttas/mn63-culamalukya-sutta.md) (MN 63, Cūḷamālukya Sutta) — about 11 min · 1,803 words. Why the teaching refuses to answer certain metaphysical questions. Directly answers the objection a skeptical reader will already be forming after the first text.
+- [**The Fire That Went Out**](suttas/mn72-aggivaccha-sutta.md) (MN 72, Aggivaccha Sutta) — about 16 min · 2,826 words. A wanderer asks where a released person goes after death. The Buddha points to a fire that has gone out: it does not go east or west.
 - [**The Two Searches**](suttas/mn26-pasarasi-sutta.md) (MN 26, Pāsarāsi Sutta) — about 31 min · 5,431 words. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.
 
 ## Set 2 — The Basic Diagnosis and the Path

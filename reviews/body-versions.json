@@ -85,6 +85,10 @@
       "body_sha256": "c2c3b8655d9e87190a1b95845d718e8d1b7fc3ed1ce2d49eec0de47dd8eb96b3",
       "revised_on": "2026-12-20"
     },
+    "mn72": {
+      "body_sha256": "0f1be246a4370ba41c6fc7e099254bbbecb46965ca7b7ffc8c1884e98a0212d7",
+      "revised_on": "2026-12-20"
+    },
     "mn64": {
       "body_sha256": "d158db4dae0ab1484ec1c3593c393c555a54103a0483092a120e915e79185020",
       "revised_on": "2026-12-20"
