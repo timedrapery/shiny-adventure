@@ -427,7 +427,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="ten recognitions for a sick monk an 10.60 girimānanda sutta ten recognitions taught to a sick monk. practical and, unusually for this stage, comforting. meditation">
 <h2><a href="../suttas/an10-60-giriminanda-sutta/">Ten Recognitions for a Sick Monk</a></h2>
 <p class="sutta-card__reference">AN 10.60 · <span lang="pi">Girimānanda Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,455 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,456 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Ten recognitions taught to a sick monk. Practical and, unusually for this stage, comforting.</p>
 </article>
@@ -497,7 +497,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="the five heaps sn 22.48 khandha sutta what the five heaps actually are, stated directly. not-self">
 <h2><a href="../suttas/sn22-48-khandha-sutta/">The Five Heaps</a></h2>
 <p class="sutta-card__reference">SN 22.48 · <span lang="pi">Khandha Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 361 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 356 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>What the five heaps actually are, stated directly.</p>
 </article>
@@ -560,7 +560,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="dialogue" data-length="short" data-search="between &#x27;it exists&#x27; and &#x27;it doesn&#x27;t&#x27; sn 12.15 kaccānagotta sutta one page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; the clearest, shortest bridge into dependent arising. dependent arising">
 <h2><a href="../suttas/sn12-15-kaccanagotta-sutta/">Between &#x27;It Exists&#x27; and &#x27;It Doesn&#x27;t&#x27;</a></h2>
 <p class="sutta-card__reference">SN 12.15 · <span lang="pi">Kaccānagotta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 428 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 421 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>One page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; The clearest, shortest bridge into dependent arising.</p>
 </article>
@@ -574,14 +574,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="how the world arises—and ends sn 12.44 loka sutta how the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. and how that process ends, without the senses having to disappear. dependent arising · mind and senses">
 <h2><a href="../suttas/sn12-44-loka-sutta/">How the World Arises—and Ends</a></h2>
 <p class="sutta-card__reference">SN 12.44 · <span lang="pi">Loka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 336 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 332 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="body and mind keep changing sn 12.61 assutavā sutta an argument that runs the opposite way from what you expect. if you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not. dependent arising">
 <h2><a href="../suttas/sn12-61-assutava-sutta/">Body and Mind Keep Changing</a></h2>
 <p class="sutta-card__reference">SN 12.61 · <span lang="pi">Assutavā Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 702 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 698 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>An argument that runs the opposite way from what you expect. If you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not.</p>
 </article>
@@ -595,56 +595,56 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="what keeps a life going sn 12.11 āhāra sutta four things that keep a life going, traced back to wanting and then all the way back along the chain. it shares its name with sn 46.51, a different text. dependent arising">
 <h2><a href="../suttas/sn12-11-ahara-sutta/">What Keeps a Life Going</a></h2>
 <p class="sutta-card__reference">SN 12.11 · <span lang="pi">Āhāra Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 633 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 629 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Four things that keep a life going, traced back to wanting and then all the way back along the chain. It shares its name with SN 46.51, a different text.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="dependent arising, term by term sn 12.2 paṭiccasamuppāda-vibhaṅga sutta the standard formula of dependent arising, defined term by term. dependent arising">
 <h2><a href="../suttas/sn12-2-paticcasamuppada-vibhanga-sutta/">Dependent Arising, Term by Term</a></h2>
 <p class="sutta-card__reference">SN 12.2 · <span lang="pi">Paṭiccasamuppāda-vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 866 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 856 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The standard formula of dependent arising, defined term by term.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="discovered, not invented sn 12.20 paccaya sutta dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. and why someone who sees this stops questioning their own past and future. dependent arising">
 <h2><a href="../suttas/sn12-20-paccaya-sutta/">Discovered, Not Invented</a></h2>
 <p class="sutta-card__reference">SN 12.20 · <span lang="pi">Paccaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 582 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 579 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. And why someone who sees this stops questioning their own past and future.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="the ancient city sn 12.65 nagara sutta how the buddha found dependent arising, told in his own words. he compares the path to an old road that leads a man to a lost city. dependent arising">
 <h2><a href="../suttas/sn12-65-nagara-sutta/">The Ancient City</a></h2>
 <p class="sutta-card__reference">SN 12.65 · <span lang="pi">Nagara Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,029 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,026 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How the Buddha found dependent arising, told in his own words. He compares the path to an old road that leads a man to a lost city.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 31 min · 5,407 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 30 min · 5,379 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="dependent arising in depth dn 15 mahānidāna sutta the deepest and longest exposition of dependent arising in the set. the capstone of this stage, not an entry point to it. dependent arising">
 <h2><a href="../suttas/dn15-mahanidana-sutta/">Dependent Arising in Depth</a></h2>
 <p class="sutta-card__reference">DN 15 · <span lang="pi">Mahānidāna Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,403 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,384 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The deepest and longest exposition of dependent arising in the set. The capstone of this stage, not an entry point to it.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="right view from many angles mn 9 sammādiṭṭhi sutta right view examined through more than a dozen different doctrinal lenses in one text. reads best as a review once the pieces it is reviewing are already familiar. four truths and path · dependent arising">
 <h2><a href="../suttas/mn9-sammaditthi-sutta/">Right View from Many Angles</a></h2>
 <p class="sutta-card__reference">MN 9 · <span lang="pi">Sammādiṭṭhi Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 14 min · 2,477 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 14 min · 2,468 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Dependent arising</p>
 <p>Right view examined through more than a dozen different doctrinal lenses in one text. Reads best as a review once the pieces it is reviewing are already familiar.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="questions and answers on the teaching mn 44 cūḷavedalla sutta a systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently. mind and senses">
 <h2><a href="../suttas/mn44-culavedalla-sutta/">Questions and Answers on the Teaching</a></h2>
 <p class="sutta-card__reference">MN 44 · <span lang="pi">Cūḷavedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,407 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,403 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.</p>
 </article>
@@ -686,7 +686,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="who counts as a genuine practitioner? mn 11 cūḷasīhanāda sutta who counts as a genuine practitioner? the answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally. ethics and conduct">
 <h2><a href="../suttas/mn11-culasihanada-sutta/">Who Counts as a Genuine Practitioner?</a></h2>
 <p class="sutta-card__reference">MN 11 · <span lang="pi">Cūḷasīhanāda Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Medium · about 11 min · 1,840 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 11 min · 1,831 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Who counts as a genuine practitioner? The answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally.</p>
 </article>
@@ -728,7 +728,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="how thought snowballs mn 18 madhupiṇḍika sutta the honey-ball sutta, on how recognition snowballs into proliferating thought. famously dense even by this collection&#x27;s standards. mind and senses">
 <h2><a href="../suttas/mn18-madhupindika-sutta/">How Thought Snowballs</a></h2>
 <p class="sutta-card__reference">MN 18 · <span lang="pi">Madhupiṇḍika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,460 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 9 min · 1,459 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection&#x27;s standards.</p>
 </article>

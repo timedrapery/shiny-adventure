@@ -64,7 +64,7 @@ empty dwelling, and reflects like this:
 'Form is impermanent, feeling is impermanent, recognition is
 impermanent, what is put together is impermanent, knowing is impermanent.'
 
-They remain observing impermanence in the five clung-to heaps.
+They remain observing impermanence in the five grasped-at heaps.
 
 Ānanda, this is called the recognition of impermanence.
 
@@ -167,8 +167,8 @@ wanting, quenching, nibbāna.'
 
 And what is the recognition of no delight in the whole world, Ānanda?
 
-Ānanda, a bhikkhu lives giving up and not grasping whatever clinging, mental
-fixation, insistence, and underlying tendencies there are in the world.
+Ānanda, a bhikkhu lives giving up and not grasping whatever approach, grasping,
+mental fixation, insistence, and underlying tendencies there are in the world.
 
 Ānanda, this is called the recognition of no delight in the whole world.
 

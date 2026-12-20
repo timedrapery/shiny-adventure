@@ -7,7 +7,7 @@
 
 *SN 12.20, the Paccaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 582 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 579 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -58,8 +58,8 @@ plain. And he says: 'Look—birth is the condition for ageing and dying.'
 The same holds at every other step:
 
 - Becoming is the condition for birth.
-- Taking personally is the condition for becoming.
-- Ignorant wanting is the condition for taking personally.
+- Grasping is the condition for becoming.
+- Ignorant wanting is the condition for grasping.
 - Feeling is the condition for ignorant wanting.
 - Contact is the condition for feeling.
 - The six fields of experience are the condition for contact.
@@ -90,7 +90,7 @@ So is every other item in the sequence:
 
 - birth
 - becoming
-- taking personally
+- grasping
 - ignorant wanting
 - feeling
 - contact
@@ -158,6 +158,8 @@ The tenth discourse is finished.
 <dd>Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -180,8 +182,6 @@ The tenth discourse is finished.
 <dd>That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.</dd>
 <dt><dfn>suchness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;tathatā&quot;: things are just as they are, and not otherwise. The word stops anyone turning the pattern into a hidden essence.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 </dl>
@@ -192,7 +192,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-20-paccaya-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `5cb83de3`
+- **Text last revised:** 2026-12-20 · body version `3db78df4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.20) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -220,6 +220,7 @@ The tenth discourse is finished.
 *[dependently arisen]: Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
@@ -231,5 +232,4 @@ The tenth discourse is finished.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[stability of the pattern]: That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.
 *[suchness]: This project's rendering of "tathatā": things are just as they are, and not otherwise. The word stops anyone turning the pattern into a hidden essence.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

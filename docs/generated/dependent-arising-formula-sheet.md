@@ -16,8 +16,8 @@
 - `saḷāyatanapaccayā phasso` -> the six fields of experience are the condition for contact
 - `phassapaccayā vedanā` -> contact is the condition for feeling
 - `vedanāpaccayā taṇhā` -> feeling is the condition for ignorant wanting
-- `taṇhāpaccayā upādānaṃ` -> ignorant wanting is the condition for taking personally
-- `upādānapaccayā bhavo` -> taking personally is the condition for becoming
+- `taṇhāpaccayā upādānaṃ` -> ignorant wanting is the condition for grasping
+- `upādānapaccayā bhavo` -> grasping is the condition for becoming
 - `bhavapaccayā jāti` -> becoming is the condition for birth
 - `jātipaccayā jarāmaraṇaṃ` -> birth is the condition for ageing and dying
 

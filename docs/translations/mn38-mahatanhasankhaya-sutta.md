@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `viññāṇa` is rendered `knowing`;
   `taṇhā` is rendered `ignorant wanting`; `āhāra` is rendered `nutriment`;
   `saṅkhārā` is rendered `putting things together`; `vedanā` is rendered
-  `feeling`; `upādāna` is rendered `taking personally`; `bhava` is
+  `feeling`; `upādāna` is rendered `grasping`; `bhava` is
   rendered `becoming`; `nīvaraṇa` is rendered `hindrance`; `nandī` is
   rendered `relishing`; `jhāna` is rendered `mental theme`; `pīti` is rendered
   `rejoicing`; `sukha` is rendered `satisfaction`; `sati` is rendered
@@ -23,7 +23,7 @@
 - This edition treats MN 38 as the repository's control surface for the
   conditioned arising of knowing — refuting Sāti's permanentism through the
   fire simile and the named-by-condition teaching — and for the structured
-  parallel between the ordinary person's relishing-and-taking-personally
+  parallel between the ordinary person's relishing-and-grasping
   response to sense contact and the trained practitioner's non-relishing
   response, with the nutriment teaching bridging from conditioned knowing into
   the full dependent-arising chain.
@@ -304,8 +304,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -323,16 +323,16 @@ birth, or not?"
 
 "Becoming is the condition for birth, Bhante. That is how it stands here."
 
-"'Taking personally is the condition for becoming.' Is taking personally indeed
+"'Grasping is the condition for becoming.' Is grasping indeed
 the condition for becoming, or not?"
 
-"Taking personally is the condition for becoming, Bhante. That is how it stands
+"Grasping is the condition for becoming, Bhante. That is how it stands
 here."
 
-"'Ignorant wanting is the condition for taking personally.' Is ignorant wanting
-indeed the condition for taking personally, or not?"
+"'Ignorant wanting is the condition for grasping.' Is ignorant wanting
+indeed the condition for grasping, or not?"
 
-"Ignorant wanting is the condition for taking personally, Bhante. That is how
+"Ignorant wanting is the condition for grasping, Bhante. That is how
 it stands here."
 
 "'Feeling is the condition for ignorant wanting.' Is feeling
@@ -387,8 +387,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -403,8 +403,8 @@ With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
 fields, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, taking personally ceases. With the cessation of
-taking personally, becoming ceases. With the cessation of becoming, birth
+cessation of ignorant wanting, grasping ceases. With the cessation of
+grasping, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 
@@ -421,16 +421,16 @@ or not?"
 
 "When becoming ceases, birth ceases, Bhante. That is how it stands here."
 
-"'When taking personally ceases, becoming ceases.' When taking personally
+"'When grasping ceases, becoming ceases.' When grasping
 ceases, does becoming cease, or not?"
 
-"When taking personally ceases, becoming ceases, Bhante. That is how it stands
+"When grasping ceases, becoming ceases, Bhante. That is how it stands
 here."
 
-"'When ignorant wanting ceases, taking personally ceases.' When ignorant
-wanting ceases, does taking personally cease, or not?"
+"'When ignorant wanting ceases, grasping ceases.' When ignorant
+wanting ceases, does grasping cease, or not?"
 
-"When ignorant wanting ceases, taking personally ceases, Bhante. That is how
+"When ignorant wanting ceases, grasping ceases, Bhante. That is how
 it stands here."
 
 "'When feeling ceases, ignorant wanting ceases.' When feeling
@@ -485,8 +485,8 @@ With the cessation of name-and-form, the six sense fields cease.
 With the cessation of the six sense fields, contact ceases.
 With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases.
-With the cessation of ignorant wanting, taking personally ceases.
-With the cessation of taking personally, becoming ceases.
+With the cessation of ignorant wanting, grasping ceases.
+With the cessation of grasping, becoming ceases.
 With the cessation of becoming, birth ceases.
 With the cessation of birth, ageing and death, sorrow, lamentation, pain,
 distress, and despair cease.
@@ -582,7 +582,7 @@ unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever feeling he
 experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is taking personally. Taking personally is the condition for
+that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
 ageing and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
@@ -598,7 +598,7 @@ arisen bad, unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever feeling he
 experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is taking personally. Taking personally is the condition for
+that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
 ageing and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
@@ -750,8 +750,7 @@ unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling
 they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, taking
-personally ceases; with the cessation of taking personally, becoming ceases;
+relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.
@@ -767,8 +766,7 @@ those arisen bad, unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling
 they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, taking
-personally ceases; with the cessation of taking personally, becoming ceases;
+relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.

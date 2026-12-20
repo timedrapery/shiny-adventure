@@ -60,11 +60,11 @@ Buddha. He bowed to the Buddha and sat down to one side. Sitting there, he
 said to the Buddha: "Bhante, how is ānāpānasati developed and cultivated so
 that it bears great fruit and great benefit?"
 
-"Rāhula, whatever is internal, belonging to oneself, hard, solid, and clung
-to: that is, head hairs, body hairs, nails, teeth, skin, flesh, tendons,
+"Rāhula, whatever is internal, belonging to oneself, hard, solid, and grasped
+at: that is, head hairs, body hairs, nails, teeth, skin, flesh, tendons,
 bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
 intestines, mesentery, stomach contents, and feces, or whatever else is
-internal, belonging to oneself, hard, solid, and clung to. This, Rāhula, is
+internal, belonging to oneself, hard, solid, and grasped at. This, Rāhula, is
 called the internal earth element. Now both the internal earth element and the
 external earth element are simply the earth element. It should be seen with
 right discernment as it has come to be: 'This is not mine, I am not this, this
@@ -74,10 +74,10 @@ earth element fades.
 
 "And what, Rāhula, is the water element? The water element may be internal, or
 it may be external. And what, Rāhula, is the internal water element? Whatever
-is internal, belonging to oneself, liquid, watery, and clung to: that is,
+is internal, belonging to oneself, liquid, watery, and grasped at: that is,
 bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, mucus,
 joint-fluid, and urine, or whatever else is internal, belonging to oneself,
-liquid, watery, and clung to. This, Rāhula, is called the internal water
+liquid, watery, and grasped at. This, Rāhula, is called the internal water
 element. Now both the internal water element and the external water element
 are simply the water element. It should be seen with right discernment as it
 has come to be: 'This is not mine, I am not this, this is not my self.' Seeing
@@ -86,10 +86,10 @@ the water element, and the heart's passion for the water element fades.
 
 "And what, Rāhula, is the fire element? The fire element may be internal, or
 it may be external. And what, Rāhula, is the internal fire element? Whatever
-is internal, belonging to oneself, fire, fiery, and clung to: that is, that by
+is internal, belonging to oneself, fire, fiery, and grasped at: that is, that by
 which one is warmed, ages, and burns with fever, and that by which what is
 eaten, drunk, chewed, and tasted is properly digested, or whatever else is
-internal, belonging to oneself, fire, fiery, and clung to. This, Rāhula, is
+internal, belonging to oneself, fire, fiery, and grasped at. This, Rāhula, is
 called the internal fire element. Now both the internal fire element and the
 external fire element are simply the fire element. It should be seen with
 right discernment as it has come to be: 'This is not mine, I am not this, this
@@ -99,10 +99,10 @@ element fades.
 
 "And what, Rāhula, is the air element? The air element may be internal, or it
 may be external. And what, Rāhula, is the internal air element? Whatever is
-internal, belonging to oneself, air, airy, and clung to: that is, winds going
+internal, belonging to oneself, air, airy, and grasped at: that is, winds going
 up, winds going down, winds in the belly, winds in the bowels, winds that flow
 through the limbs, the in-breath and the out-breath, or whatever else is
-internal, belonging to oneself, air, airy, and clung to. This, Rāhula, is
+internal, belonging to oneself, air, airy, and grasped at. This, Rāhula, is
 called the internal air element. Now both the internal air element and the
 external air element are simply the air element. It should be seen with right
 discernment as it has come to be: 'This is not mine, I am not this, this is
@@ -112,12 +112,12 @@ fades.
 
 "And what, Rāhula, is the space element? The space element may be internal, or
 it may be external. And what, Rāhula, is the internal space element? Whatever
-is internal, belonging to oneself, space, spacious, and clung to: that is, the
+is internal, belonging to oneself, space, spacious, and grasped at: that is, the
 ear holes, the nostrils, the mouth, the opening by which what is eaten, drunk,
 chewed, and tasted is swallowed, the place where it stays, and the opening by
 which it passes out below, or whatever else is internal, belonging to oneself,
 space, spacious, a hollow, empty, an opening, open, untouched by flesh and
-blood, and clung to. This, Rāhula, is called the internal space element. Now
+blood, and grasped at. This, Rāhula, is called the internal space element. Now
 both the internal space element and the external space element are simply the
 space element. It should be seen with right discernment as it has come to be:
 'This is not mine, I am not this, this is not my self.' Seeing it with right

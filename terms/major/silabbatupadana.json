@@ -3,9 +3,10 @@
   "normalized_term": "silabbatupadana",
   "entry_type": "major",
   "part_of_speech": "compound",
-  "literal_meaning": "taking habits and observances personally",
-  "preferred_translation": "taking habits and observances personally",
+  "literal_meaning": "grasping at habits and observances",
+  "preferred_translation": "grasping at habits and observances",
   "alternative_translations": [
+    "taking habits and observances personally",
     "clinging to habits and observances",
     "appropriating habits and observances",
     "habit-and-observance clinging"
@@ -15,11 +16,11 @@
   ],
   "untranslated_preferred": false,
   "definition": "Appropriating habits, observances, or practices as self-sufficient or identity-supporting; the habit-and-observance member of the fourfold upādāna framework.",
-  "notes": "The project now keeps taking habits and observances personally as the default because it aligns the compound with the upādāna headword, whose compound context rule directs the four members of the family to carry the headword’s appropriative force. The issue is not wholesome discipline itself, but appropriative fixation on forms and procedures, which the appropriation reading makes explicit. Clinging to habits and observances remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose, including where continuity with the corresponding fetter entry sīlabbata-parāmāsa matters. This term belongs to the four clinging types and should be read alongside sīlabbata-parāmāsa. The OSF glossary supports this by treating sīlabbatupādāna as a specific appropriation mode rather than as discipline itself.",
+  "notes": "The project now keeps grasping at habits and observances as the default because it aligns the compound with the upādāna headword, whose compound context rule directs the four members of the family to carry the headword’s appropriative force. The issue is not wholesome discipline itself, but appropriative fixation on forms and procedures, which the appropriation reading makes explicit. Clinging to habits and observances remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose, including where continuity with the corresponding fetter entry sīlabbata-parāmāsa matters. This term belongs to the four clinging types and should be read alongside sīlabbata-parāmāsa. The OSF glossary supports this by treating sīlabbatupādāna as a specific appropriation mode rather than as discipline itself. Since December 2026 this compound shares its English, grasping at habits and observances, with the fetter sīlabbata-parāmāsa. The two Pali words name one practical problem from two sides: sīlabbatupādāna is one of the four kinds of grasping in dependent arising, and sīlabbata-parāmāsa is the same grasping counted as one of the first three fetters.",
   "context_rules": [
     {
       "context": "In the four clinging-types framework",
-      "rendering": "taking habits and observances personally",
+      "rendering": "grasping at habits and observances",
       "notes": "Use this by default."
     },
     {
@@ -49,7 +50,7 @@
   "example_phrases": [
     {
       "pali": "sīlabbatupādānaṃ",
-      "translation": "taking habits and observances personally",
+      "translation": "grasping at habits and observances",
       "notes": "Shows one member of the fourfold set.",
       "source": "MN 11"
     }
@@ -64,7 +65,7 @@
     "mental-qualities"
   ],
   "status": "reviewed",
-  "version_notes": "Harmonised with the upādāna headword and the rest of the fourfold family: the default moves from clinging to rules and observances to taking habits and observances personally. The clinging rendering is retained as the continuity alternate, and the sīlabbata stem now renders as habits and observances across every record that carries it.",
+  "version_notes": "Harmonised with the upādāna headword and the rest of the fourfold family: the default moves from clinging to rules and observances to grasping at habits and observances. The clinging rendering is retained as the continuity alternate, and the sīlabbata stem now renders as habits and observances across every record that carries it.",
   "authority_basis": [
     {
       "source": "OSF glossary",
@@ -74,7 +75,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'taking habits and observances personally' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
+    "default_scope": "Use 'grasping at habits and observances' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
     "when_not_to_apply": "Use 'clinging to habits and observances' only when continuity-sensitive prose or source-facing expectations make it the clearer choice. Do not reduce the term to discipline.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'discipline', and keeps the compound aligned with the upādāna family rather than with plain rule-language."

@@ -9,7 +9,7 @@
 - Source basis: the Pali text of SN 22.89 as segmented in SuttaCentral's
   Bilara data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
-  `pañcupādānakkhandhā` is rendered `five clung-to heaps`; `rūpa` is rendered
+  `pañcupādānakkhandhā` is rendered `five grasped-at heaps`; `rūpa` is rendered
   `form`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `saṅkhārā` in heap contexts is rendered
   `putting-together activities`; `viññāṇa` is rendered `knowing`; `atta` is
@@ -18,7 +18,7 @@
   `desire`; `anusaya` is rendered `underlying tendency`; `saṃyojana` is
   rendered `fetter`; `orambhāgiya-saṃyojana` is rendered `lower fetter`;
   `āsava` is rendered `outflow`; and `anupādāya` is rendered `through not
-  taking anything personally`.
+  grasping at anything`.
 - This edition treats SN 22.89 as a control passage for distinguishing explicit
   self-view in relation to the heaps from the subtler residual conceit "I am."
 - This is the first stable study edition of the repository's SN 22.89
@@ -75,15 +75,15 @@ say this:
 
 'Friend Khemaka, the senior bhikkhus say this:
 
-"Friend, the Buddha has taught these five clung-to heaps:
+"Friend, the Buddha has taught these five grasped-at heaps:
 
-- the form clung-to heap
-- the feeling clung-to heap
-- the recognition clung-to heap
-- the putting-together-activities clung-to heap
-- the knowing clung-to heap
+- the form grasped-at heap
+- the feeling grasped-at heap
+- the recognition grasped-at heap
+- the putting-together-activities grasped-at heap
+- the knowing grasped-at heap
 
-Does Venerable Khemaka regard anything among these five clung-to heaps as self
+Does Venerable Khemaka regard anything among these five grasped-at heaps as self
 or as belonging to self?"'"
 
 "Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
@@ -92,26 +92,26 @@ He went to Venerable Khemaka and relayed the message.
 
 Venerable Khemaka replied:
 
-"Friend, the Buddha has taught these five clung-to heaps:
+"Friend, the Buddha has taught these five grasped-at heaps:
 
-- the form clung-to heap
-- the feeling clung-to heap
-- the recognition clung-to heap
-- the putting-together-activities clung-to heap
-- the knowing clung-to heap
+- the form grasped-at heap
+- the feeling grasped-at heap
+- the recognition grasped-at heap
+- the putting-together-activities grasped-at heap
+- the knowing grasped-at heap
 
-I do not regard anything among these five clung-to heaps as self or as
+I do not regard anything among these five grasped-at heaps as self or as
 belonging to self."
 
 Then Venerable Dāsaka went to the senior bhikkhus and said this:
 
 "Friends, the bhikkhu Khemaka says this:
 
-'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-feeling clung-to heap, the recognition clung-to heap, the
-putting-together-activities clung-to heap, and the knowing clung-to heap.
+'The Buddha has taught these five grasped-at heaps: the form grasped-at heap, the
+feeling grasped-at heap, the recognition grasped-at heap, the
+putting-together-activities grasped-at heap, and the knowing grasped-at heap.
 
-I do not regard anything among these five clung-to heaps as self or as
+I do not regard anything among these five grasped-at heaps as self or as
 belonging to self.'"
 
 ### Not Yet an Arahant
@@ -121,11 +121,11 @@ say this:
 
 'Friend Khemaka, the senior bhikkhus say this:
 
-"Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the feeling clung-to heap, the recognition clung-to heap, the
-putting-together-activities clung-to heap, and the knowing clung-to heap.
+"Friend, the Buddha has taught these five grasped-at heaps: the form grasped-at
+heap, the feeling grasped-at heap, the recognition grasped-at heap, the
+putting-together-activities grasped-at heap, and the knowing grasped-at heap.
 
-If Venerable Khemaka does not regard anything among these five clung-to heaps
+If Venerable Khemaka does not regard anything among these five grasped-at heaps
 as self or as belonging to self, then Venerable Khemaka is an arahant whose
 outflows are worn away."'"
 
@@ -135,28 +135,28 @@ He went to Venerable Khemaka and relayed the message.
 
 Venerable Khemaka replied:
 
-"Friend, the Buddha has taught these five clung-to heaps: the form clung-to
-heap, the feeling clung-to heap, the recognition clung-to heap, the
-putting-together-activities clung-to heap, and the knowing clung-to heap.
+"Friend, the Buddha has taught these five grasped-at heaps: the form grasped-at
+heap, the feeling grasped-at heap, the recognition grasped-at heap, the
+putting-together-activities grasped-at heap, and the knowing grasped-at heap.
 
-I do not regard anything among these five clung-to heaps as self or as
+I do not regard anything among these five grasped-at heaps as self or as
 belonging to self, but I am not an arahant whose outflows are worn away.
 
-Still, among these five clung-to heaps, 'I am' is found in me, but I do not
+Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
 regard anything as 'I am this.'"
 
 Then Venerable Dāsaka went to the senior bhikkhus and said this:
 
 "Friends, the bhikkhu Khemaka says this:
 
-'The Buddha has taught these five clung-to heaps: the form clung-to heap, the
-feeling clung-to heap, the recognition clung-to heap, the
-putting-together-activities clung-to heap, and the knowing clung-to heap.
+'The Buddha has taught these five grasped-at heaps: the form grasped-at heap, the
+feeling grasped-at heap, the recognition grasped-at heap, the
+putting-together-activities grasped-at heap, and the knowing grasped-at heap.
 
-I do not regard anything among these five clung-to heaps as self or as
+I do not regard anything among these five grasped-at heaps as self or as
 belonging to self, but I am not an arahant whose outflows are worn away.
 
-Still, among these five clung-to heaps, "I am" is found in me, but I do not
+Still, among these five grasped-at heaps, "I am" is found in me, but I do not
 regard anything as "I am this."'"
 
 ### Enough Running Back and Forth
@@ -242,7 +242,7 @@ putting-together activities is 'I am.'
 
 I do not say knowing is 'I am,' nor do I say apart from knowing is 'I am.'
 
-Still, among these five clung-to heaps, 'I am' is found in me, but I do not
+Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
 regard anything as 'I am this.'
 
 ### The Flower Scent Simile
@@ -274,18 +274,18 @@ putting-together activities is 'I am.'
 
 I do not say knowing is 'I am,' nor do I say apart from knowing is 'I am.'
 
-Still, among these five clung-to heaps, 'I am' is found in me, but I do not
+Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
 regard anything as 'I am this.'
 
 ### The Lingering Residue
 
 "Friends, although a noble disciple has abandoned the five lower fetters, still
-there remains, following along among the five clung-to heaps, a conceit
+there remains, following along among the five grasped-at heaps, a conceit
 'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
 uprooted.
 
 At a later time, they remain observing arising and passing away in the five
-clung-to heaps:
+grasped-at heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
@@ -301,8 +301,8 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-As they remain observing arising and passing away in these five clung-to heaps,
-whatever remains, following along among the five clung-to heaps, as a conceit
+As they remain observing arising and passing away in these five grasped-at heaps,
+whatever remains, following along among the five grasped-at heaps, as a conceit
 'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
 uprooted - that too goes to uprooting.
 
@@ -324,12 +324,12 @@ Whatever smell of salt, lye, or cow dung had remained, following along with it,
 not yet uprooted - that too would go to uprooting.
 
 "In the same way, friends, although a noble disciple has abandoned the five
-lower fetters, still there remains, following along among the five clung-to
+lower fetters, still there remains, following along among the five grasped-at
 heaps, a conceit 'I am,' a desire 'I am,' and an underlying tendency 'I am'
 that has not been uprooted.
 
 At a later time, they remain observing arising and passing away in the five
-clung-to heaps:
+grasped-at heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 
@@ -345,8 +345,8 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-As they remain observing arising and passing away in these five clung-to heaps,
-whatever remains, following along among the five clung-to heaps, as a conceit
+As they remain observing arising and passing away in these five grasped-at heaps,
+whatever remains, following along among the five grasped-at heaps, as a conceit
 'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
 uprooted - that too goes to uprooting."
 
@@ -369,4 +369,4 @@ said.
 
 And while this exposition was being spoken, the minds of about sixty senior
 bhikkhus, and the mind of Venerable Khemaka, were released from the outflows
-through not taking anything personally.
+through not grasping at anything.

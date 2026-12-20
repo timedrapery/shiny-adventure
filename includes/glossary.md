@@ -103,9 +103,9 @@
 
 *[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
 
-*[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 
-*[burden]: The five clung-to heaps pictured as a load: experience taken personally. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
+*[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 
@@ -138,7 +138,7 @@
   Added 2026-08-20: the house's own coinages.
 
   This project deliberately replaces stale Buddhist jargon with fresh English
-  ("citta" -> heart, "upadana" -> taking personally). That is good
+  ("citta" -> heart, "upadana" -> grasping). That is good
   lexicography but it creates a readability problem the older jargon did not
   have: a newcomer cannot guess these, and a reader who knows other
   translations does not recognise them either. Before this block, 287
@@ -169,7 +169,7 @@
 
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 
@@ -257,7 +257,7 @@
 
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 
-*[world's entanglement]: The sticky web of wanting and taking things personally that keeps a person caught in the experienced world.
+*[world's entanglement]: The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.
 
 *[world's end]: In AN 4.5, the end of the experienced world as a field of bondage -- not a geographic edge of the earth.
 

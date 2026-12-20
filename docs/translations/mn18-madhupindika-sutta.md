@@ -78,7 +78,7 @@ with ignorant wanting worn away in every kind of becoming?"
 "Bhikkhu, from the source by which the recognitions and notions of
 proliferation sweep over a person:
 
-if there is nothing there to delight in, to affirm, or to take personally,
+if there is nothing there to delight in, to affirm, or to grasp,
 this is the end of the underlying tendency to passion, the end of the
 underlying tendency to aversion, the end of the underlying tendency to views,
 the end of the underlying tendency to doubt, the end of the underlying

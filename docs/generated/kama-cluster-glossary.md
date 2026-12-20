@@ -6,7 +6,7 @@
 | kāmacchanda | sensual desire | sensual distraction | desire, interest, attraction, lust, pleasant feeling |
 | kāmataṇhā | ignorant wanting for sensuality | sensual craving, craving for sensuality | lust, desire for pleasure, sexual desire |
 | kāma-rāga | passion for sensuality | sensual passion | lust, sexual desire, pleasure |
-| kāmupādāna | taking sensuality personally | clinging to sensuality, sensual appropriation, sensual clinging | attachment to pleasure, sexual attachment |
+| kāmupādāna | grasping at sensuality | taking sensuality personally, clinging to sensuality, sensual appropriation, sensual clinging | attachment to pleasure, sexual attachment |
 | kāmabhava | sensual existence | sensual becoming, the sensual mode of existence | sensual life, sexual life |
 | kāma-dhātu | sensuality element | - | - |
 | kāmesu-micchācāra | sexual misconduct | misconduct in sexual matters | impurity, sensual misconduct |

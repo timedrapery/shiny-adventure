@@ -57,7 +57,7 @@ finally governs running text.
   abridge the answer to a single word; this edition follows the repository's
   practice of preserving repetition for study readability.
 - The chain is reused verbatim from the governed SN 12.2 surface, including
-  `taking personally` for `upādāna` and `this whole heap of dissatisfaction`
+  `grasping` for `upādāna` and `this whole heap of dissatisfaction`
   for `dukkhakkhandha`.
 
 ## Editorial Presentation

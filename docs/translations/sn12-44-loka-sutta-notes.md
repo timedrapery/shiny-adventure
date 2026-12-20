@@ -44,7 +44,7 @@ This document records the source and editorial decisions for
   passage rather than replacing contact with a vague mental event.
 - **The causal tail keeps the governed dependent-arising vocabulary.**
   `vedanā` is `feeling`, `taṇhā` is `ignorant wanting`, `upādāna` is
-  `taking personally`, `bhava` is `becoming`, and `jāti` is `birth`.
+  `grasping`, `bhava` is `becoming`, and `jāti` is `birth`.
 - **Fading and quenching remain separate.** `tassāyeva taṇhāya
   asesavirāganirodhā` is `When that very ignorant wanting completely fades and
   quenches`. This keeps `virāga` and `nirodha` audible as two linked
@@ -79,11 +79,11 @@ or removed.
 - The discourse begins at live sensory contact. It does not claim that a
   single sensory event mechanically produces a universe. It shows how a world
   of involvement and dissatisfaction develops when contact conditions feeling,
-  wanting, taking personally, and the rest of the chain.
+  wanting, grasping, and the rest of the chain.
 - The ending side does not require the senses or their objects to disappear.
   The same eye, visible forms, and eye-knowing are stated again. The change
   occurs when ignorant wanting completely fades and quenches, so the links
-  built from taking experience personally no longer continue.
+  built from grasping at experience no longer continue.
 - The repetition across all six doors prevents a narrowly visual reading.
   Thoughts and ideas enter through the mind-and-dhammas case just as sights,
   sounds, smells, tastes, and touches enter through the bodily senses.

@@ -5,7 +5,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 ## Dīgha Nikāya (DN) — the long discourses
 
 - [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,954 words · Set 3. A king asks what a renunciant actually gets out of the life.
-- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,403 words · Set 4. The deepest and longest exposition of dependent arising in the set.
+- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,384 words · Set 4. The deepest and longest exposition of dependent arising in the set.
 - [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,253 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,027 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
@@ -14,20 +14,20 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**The Root of All Things**](mn1-mulapariyaya-sutta.md) — MN 1 · Mūlapariyāya Sutta · about 22 min · 3,939 words · Set 5. "The root of all things."
 - [**Seven Ways to Handle What Erodes the Mind**](mn2-sabbasava-sutta.md) — MN 2 · Sabbāsava Sutta · about 13 min · 2,184 words · Set 3. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development.
 - [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,899 words · Set 2. A mind is like cloth: dye it while it is dirty and the colour comes out wrong.
-- [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,477 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
+- [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,468 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
 - [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,813 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
-- [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,840 words · Set 5. Who counts as a genuine practitioner?
-- [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,460 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
+- [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,831 words · Set 5. Who counts as a genuine practitioner?
+- [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,459 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,774 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
 - [**Five Ways to Still a Thought**](mn20-vitakkasanthana-sutta.md) — MN 20 · Vitakkasaṇṭhāna Sutta · about 10 min · 1,658 words · Set 3. Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force.
 - [**The Simile of the Saw**](mn21-kakacupama-sutta.md) — MN 21 · Kakacūpama Sutta · about 20 min · 3,478 words · Set 2. How to keep friendliness when people criticize you, or even hurt you.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,181 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,426 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,331 words · Set 3. A debater says some people train the body and others the mind.
-- [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 31 min · 5,407 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
+- [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 30 min · 5,379 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 19 min · 3,342 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.
 - [**The Longer Questions and Answers**](mn43-mahavedalla-sutta.md) — MN 43 · Mahāvedalla Sutta · about 17 min · 2,887 words · Set 5. The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point.
-- [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,407 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
+- [**Questions and Answers on the Teaching**](mn44-culavedalla-sutta.md) — MN 44 · Cūḷavedalla Sutta · about 14 min · 2,403 words · Set 5. A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,027 words · Set 3. The longer advice to Rāhula.
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,801 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
@@ -48,18 +48,18 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 
 - [**How Do You Cross the Flood?**](sn1-1-oghatara-sutta.md) — SN 1.1 · Oghataraṇa Sutta · about 1 min · 170 words · Set 2. A deity asks how the Buddha crossed a flood.
-- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 866 words · Set 4. The standard formula of dependent arising, defined term by term.
-- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 633 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
-- [**Between 'It Exists' and 'It Doesn't'**](sn12-15-kaccanagotta-sutta.md) — SN 12.15 · Kaccānagotta Sutta · about 3 min · 428 words · Set 4. One page, defining right view as the middle between "it exists" and "it doesn't."
-- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 582 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
+- [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 856 words · Set 4. The standard formula of dependent arising, defined term by term.
+- [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 629 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.
+- [**Between 'It Exists' and 'It Doesn't'**](sn12-15-kaccanagotta-sutta.md) — SN 12.15 · Kaccānagotta Sutta · about 3 min · 421 words · Set 4. One page, defining right view as the middle between "it exists" and "it doesn't."
+- [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 579 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,284 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
-- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 336 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
-- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 702 words · Set 4. An argument that runs the opposite way from what you expect.
-- [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,029 words · Set 4. How the Buddha found dependent arising, told in his own words.
+- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
+- [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 698 words · Set 4. An argument that runs the opposite way from what you expect.
+- [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,026 words · Set 4. How the Buddha found dependent arising, told in his own words.
 - [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
-- [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 3 min · 361 words · Set 4. What the five heaps actually are, stated directly.
+- [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 2 min · 356 words · Set 4. What the five heaps actually are, stated directly.
 - [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,005 words · Set 4. The second sermon.
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
 - [**The Lingering Sense of 'I Am'**](sn22-89-khemaka-sutta.md) — SN 22.89 · Khemaka Sutta · about 12 min · 2,042 words · Set 4. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."
@@ -100,7 +100,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,071 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,147 words · Set 2. A householder asks how to live well now and later.
-- [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,455 words · Set 3. Ten recognitions taught to a sick monk.
+- [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,456 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 7 min · 1,252 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
 - [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 552 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
 

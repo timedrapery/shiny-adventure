@@ -14,7 +14,7 @@
   mind` and `bhāvanā` is `development`; `jhāna` is `mental theme`;
   `ñāṇadassana` is `knowing and seeing`; `sati` is `remembering` and
   `sampajañña` `clear knowing`; `āsava` is `outflow`; `upādānakkhandha` is
-  `clung-to heap`; `sukha` is `satisfaction`.
+  `grasped-at heap`; `sukha` is `satisfaction`.
 - This is the first stable study edition of the repository's AN 4.41
   translation surface.
 
@@ -100,7 +100,7 @@ And what, bhikkhus, is the development of unification of mind that, when
 developed and kept developing, leads to the wearing away of the outflows?
 
 Here, bhikkhus, a bhikkhu remains observing arising and passing away in the
-five clung-to heaps:
+five grasped-at heaps:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
 

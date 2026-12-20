@@ -7,7 +7,7 @@
 
 *SN 12.15, the Kaccānagotta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 428 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 421 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -41,10 +41,9 @@ discernment, the view of non-existence regarding the world does not occur. And
 for someone who truly sees the cessation of the world with right discernment,
 the view of existence regarding the world does not occur.
 
-This world is for the most part bound by approach, taking personally, and
-insistence. But someone who — with regard to all that approach, taking
-personally, fixation of the heart, insistence, and underlying tendency —
-does not approach, does not take personally, does not fixate on 'my self': they
+This world is for the most part bound by approach, grasping, and
+insistence. But someone who — with regard to all that approach, grasping, fixation of the heart, insistence, and underlying tendency —
+does not approach, does not grasp, does not fixate on 'my self': they
 have no doubt or uncertainty. What arises is just suffering arising; what
 ceases is just suffering ceasing. Their knowledge of this is independent of
 others.
@@ -64,8 +63,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -77,8 +76,8 @@ With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
 fields, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, taking personally ceases. With the cessation of
-taking personally, becoming ceases. With the cessation of becoming, birth
+cessation of ignorant wanting, grasping ceases. With the cessation of
+grasping, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 This is how this entire mass of dissatisfaction ceases.
@@ -108,6 +107,8 @@ The fifth discourse is finished.
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -124,8 +125,6 @@ The fifth discourse is finished.
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>underlying tendency</dfn></dt>
@@ -140,7 +139,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-15-kaccanagotta-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `a0f5e885`
+- **Text last revised:** 2026-12-20 · body version `bb1531eb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.15) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -167,6 +166,7 @@ The fifth discourse is finished.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -175,7 +175,6 @@ The fifth discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[underlying tendency]: A reactive pattern that isn't necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -14,7 +14,7 @@
   `sukha` is `satisfaction`; `appicchatā` is `fewness of wishes`, `paviveka`
   `deep seclusion`, and `asaṁsagga` `non-entanglement`; `upaddava` is
   `ruin`; and the mental themes, the ten topics of talk, and the five
-  clung-to heaps keep their governed wording from MN 19, DN 2, and SN 22.89.
+  grasped-at heaps keep their governed wording from MN 19, DN 2, and SN 22.89.
 - This is the first stable study edition of the repository's MN 122
   translation surface.
 
@@ -254,9 +254,9 @@ is so, Ānanda, the bhikkhu discerns: 'Desire and passion for these five kinds
 of sensual stimulation have been abandoned in me.' In this way they clearly
 know it.
 
-### The Five Clung-to Heaps
+### The Five Grasped-at Heaps
 
-Ānanda, there are these five clung-to heaps, in which a bhikkhu should remain
+Ānanda, there are these five grasped-at heaps, in which a bhikkhu should remain
 observing arising and passing away:
 
 'Such is form. Such is the arising of form. Such is the vanishing of form.
@@ -273,9 +273,9 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-As they remain observing arising and passing away in these five clung-to heaps,
-the conceit 'I am' in the five clung-to heaps is abandoned. Ānanda, when that
-is so, the bhikkhu discerns: 'The conceit "I am" in these five clung-to heaps
+As they remain observing arising and passing away in these five grasped-at heaps,
+the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda, when that
+is so, the bhikkhu discerns: 'The conceit "I am" in these five grasped-at heaps
 has been abandoned in me.' In this way they clearly know it.
 
 Ānanda, these dhammas are entirely wholesome, with wholesome outcomes, noble,

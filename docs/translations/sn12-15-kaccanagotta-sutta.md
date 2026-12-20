@@ -10,7 +10,7 @@
   Bilara data.
 - House choices that most affect this sutta: `sammādiṭṭhi` is rendered `right
   view`; `atthitā` is rendered `the view of existence`; `natthitā` is rendered
-  `the view of non-existence`; `upādāna` is rendered `taking personally`;
+  `the view of non-existence`; `upādāna` is rendered `grasping`;
   `anusaya` is rendered `underlying tendency`; `avijjā` is rendered
   `ignorance`; `saṅkhārā` is rendered `putting things together`; `viññāṇa` is
   rendered `knowing`; `paññā` is rendered `discernment`.
@@ -39,10 +39,9 @@ discernment, the view of non-existence regarding the world does not occur. And
 for someone who truly sees the cessation of the world with right discernment,
 the view of existence regarding the world does not occur.
 
-This world is for the most part bound by approach, taking personally, and
-insistence. But someone who — with regard to all that approach, taking
-personally, fixation of the heart, insistence, and underlying tendency —
-does not approach, does not take personally, does not fixate on 'my self': they
+This world is for the most part bound by approach, grasping, and
+insistence. But someone who — with regard to all that approach, grasping, fixation of the heart, insistence, and underlying tendency —
+does not approach, does not grasp, does not fixate on 'my self': they
 have no doubt or uncertainty. What arises is just suffering arising; what
 ceases is just suffering ceasing. Their knowledge of this is independent of
 others.
@@ -62,8 +61,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -75,8 +74,8 @@ With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
 fields, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, taking personally ceases. With the cessation of
-taking personally, becoming ceases. With the cessation of becoming, birth
+cessation of ignorant wanting, grasping ceases. With the cessation of
+grasping, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 This is how this entire mass of dissatisfaction ceases.

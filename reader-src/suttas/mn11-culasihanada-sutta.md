@@ -7,7 +7,7 @@
 
 *MN 11, the Cūḷasīhanāda Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,840 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,831 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -108,11 +108,11 @@ ignorant wanting?'
 Answering rightly, they would answer: 'That goal is for someone free of
 ignorant wanting, friends, not for someone with ignorant wanting.'
 
-'And is that goal for someone who takes things personally, or for someone who
+'And is that goal for someone who grasps at things, or for someone who
 does not?'
 
 Answering rightly, they would answer: 'That goal is for someone who does not
-take things personally, friends, not for someone who does.'
+grasp at things, friends, not for someone who does.'
 
 'And is that goal for someone who understands, or for someone who does not?'
 
@@ -146,7 +146,7 @@ over to it and hold to it, are opposed to the view of becoming.
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they have passion, they have aversion, they have delusion, they
-have ignorant wanting, they take things personally, they do not understand,
+have ignorant wanting, they grasp at things, they do not understand,
 they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
@@ -154,38 +154,37 @@ distress, and despair. They are not freed from dissatisfaction, I say.
 Any renunciants or brahmins who do discern, as they have come to be, the arising,
 the vanishing, the gratification, the danger, and the escape of these two
 views — they are free of passion, free of aversion, free of delusion, free of
-ignorant wanting, they do not take things personally, they understand, they
+ignorant wanting, they do not grasp at things, they understand, they
 neither favour nor oppose, they enjoy and delight in non-proliferation. They
 are freed from birth, ageing, and death, from sorrow, lamentation,
 dissatisfaction, distress, and despair. They are freed from dissatisfaction, I
 say.
 
-### The Four Kinds of Taking Personally
+### The Four Kinds of Grasping
 
-There are these four kinds of taking personally, bhikkhus.
+There are these four kinds of grasping, bhikkhus.
 
 What four?
 
-Taking sensuality personally, taking views personally, taking habits and
-observances personally, and taking self-doctrine personally.
+Grasping at sensuality, grasping at views, grasping at habits and
+observances, and grasping at self-doctrine.
 
 There are some renunciants and brahmins, bhikkhus, who claim to teach the full
-understanding of all taking personally. They do not rightly describe the
-full understanding of all taking personally: they describe the full
-understanding of taking sensuality personally, but not of taking views
-personally, not of taking habits and observances personally, not of taking
-self-doctrine personally.
+understanding of all grasping. They do not rightly describe the
+full understanding of all grasping: they describe the full
+understanding of grasping at sensuality, but not of grasping at views, not of grasping at habits and observances, not of grasping at
+self-doctrine.
 
 Why is that?
 
 Because those good renunciants and brahmins do not discern three of these as they
 have come to be. So although they claim to teach the full understanding of all
-taking personally, they do not rightly describe it.
+grasping, they do not rightly describe it.
 
 There are some renunciants and brahmins who claim to teach the full understanding
-of all taking personally. They describe the full understanding of taking
-sensuality personally and of taking views personally, but not of taking habits
-and observances personally, not of taking self-doctrine personally.
+of all grasping. They describe the full understanding of grasping at
+sensuality and of grasping at views, but not of grasping at habits
+and observances, not of grasping at self-doctrine.
 
 Why is that?
 
@@ -193,9 +192,9 @@ Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
 There are some renunciants and brahmins who claim to teach the full understanding
-of all taking personally. They describe the full understanding of taking
-sensuality personally, of taking views personally, and of taking habits and
-observances personally, but not of taking self-doctrine personally.
+of all grasping. They describe the full understanding of grasping at
+sensuality, of grasping at views, and of grasping at habits and
+observances, but not of grasping at self-doctrine.
 
 Why is that?
 
@@ -217,10 +216,8 @@ declared, badly proclaimed, not leading out, not conducive to peace, not
 declared by a fully awakened one.
 
 But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming
-to teach the full understanding of all taking personally, does rightly
-describe it: he describes the full understanding of taking sensuality
-personally, of taking views personally, of taking habits and observances
-personally, and of taking self-doctrine personally.
+to teach the full understanding of all grasping, does rightly
+describe it: he describes the full understanding of grasping at sensuality, of grasping at views, of grasping at habits and observances, and of grasping at self-doctrine.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said to be rightly directed; confidence in the Dhamma is said to be rightly
@@ -235,7 +232,7 @@ fully awakened one.
 
 ### Where They Come From
 
-And these four kinds of taking personally, bhikkhus — what is their source?
+And these four kinds of grasping, bhikkhus — what is their source?
 What is their origin? What are they born from? What produces them?
 
 Ignorant wanting is their source, ignorant wanting is their origin; they are
@@ -289,11 +286,11 @@ and ignorance produces it.
 
 When a bhikkhu has given up ignorance, bhikkhus, and clear knowledge has
 arisen, then with the fading of ignorance and the arising of clear knowledge
-they no longer take sensuality personally, no longer take views personally,
-no longer take habits and observances personally, no longer take
-self-doctrine personally.
+they no longer grasp at sensuality, no longer grasp at views,
+no longer grasp at habits and observances, no longer grasp at
+self-doctrine.
 
-Not taking anything personally, they are not agitated. Not agitated, they
+Not grasping at anything, they are not agitated. Not agitated, they
 personally reach final nibbāna.
 
 They discern: 'Birth is worn away, the spiritual life has been lived, what had
@@ -335,6 +332,8 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -353,8 +352,6 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 </dl>
@@ -365,7 +362,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `1111071b`
+- **Text last revised:** 2026-12-20 · body version `8a3e487e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -396,6 +393,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -405,5 +403,4 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

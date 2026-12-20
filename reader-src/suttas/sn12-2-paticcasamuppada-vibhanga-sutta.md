@@ -7,7 +7,7 @@
 
 *SN 12.2, the Paṭiccasamuppāda-vibhaṅga Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 866 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 856 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -56,8 +56,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -98,18 +98,18 @@ There are these three kinds of becoming:
 
 This is called becoming."
 
-### Taking Personally
+### Grasping
 
-"And what is taking personally, bhikkhus?
+"And what is grasping, bhikkhus?
 
-There are these four ways of taking personally:
+There are these four ways of grasping:
 
-- taking sensuality personally
-- taking views personally
-- taking habits and observances personally
-- taking self-doctrine personally
+- grasping at sensuality
+- grasping at views
+- grasping at habits and observances
+- grasping at self-doctrine
 
-This is called taking personally."
+This is called grasping."
 
 ### Ignorant Wanting
 
@@ -232,8 +232,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -248,8 +248,8 @@ When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, taking personally quenches.
-When taking personally quenches, becoming quenches.
+When ignorant wanting quenches, grasping quenches.
+When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
 When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.
@@ -286,6 +286,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -306,8 +308,6 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 </dl>
 </details>
 
@@ -316,7 +316,7 @@ Buddha had said.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `cba70de1`
+- **Text last revised:** 2026-12-20 · body version `9ce6a0a5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -344,6 +344,7 @@ Buddha had said.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -354,4 +355,3 @@ Buddha had said.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."

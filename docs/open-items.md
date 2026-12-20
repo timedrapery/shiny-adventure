@@ -7,7 +7,7 @@ change in `CHANGELOG.md`.
 ## Standing editorial rulings
 
 - **House terms stay.** Plain-English work changes the sentences around the
-  OSF glossary terms, not the terms. `ignorant wanting`, `taking personally`,
+  OSF glossary terms, not the terms. `ignorant wanting`, `grasping`,
   `quenching`, `feeling`, `unification of mind`, `putting things
   together`, `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
   translations.

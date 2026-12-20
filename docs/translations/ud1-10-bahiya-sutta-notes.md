@@ -59,7 +59,7 @@ readability status that govern the
   between the two`, and `esevanto dukkhassa` is `Just this is the end of
   dissatisfaction`.
 - `anupādāya āsavehi cittaṁ vimucci` is `his heart was released ... from the
-  outflows through not taking anything personally`, the wording of MN 148
+  outflows through not grasping at anything`, the wording of MN 148
   and SN 22.59.
 - `gāvī taruṇavacchā` is `a cow with a young calf`. `thūpa` is `stupa` and
   `sabrahmacārī` `a companion in the spiritual life`.

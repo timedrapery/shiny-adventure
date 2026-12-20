@@ -13,7 +13,7 @@
   is rendered `putting things together`; `viññāṇa` is rendered `knowing`;
   `nāmarūpa` is rendered `name-and-form`; `saḷāyatana` is rendered `six fields
   of experience`; `vedanā` is rendered `feeling`; `taṇhā` is rendered
-  `ignorant wanting`; `upādāna` is rendered `taking personally`; `jāti` is
+  `ignorant wanting`; `upādāna` is rendered `grasping`; `jāti` is
   rendered `birth`; `dukkha` is rendered `dissatisfaction`; and `nirodha` is
   rendered `quenching`.
 - This is the first stable study edition of the repository's SN 12.2
@@ -51,8 +51,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -93,18 +93,18 @@ There are these three kinds of becoming:
 
 This is called becoming."
 
-### Taking Personally
+### Grasping
 
-"And what is taking personally, bhikkhus?
+"And what is grasping, bhikkhus?
 
-There are these four ways of taking personally:
+There are these four ways of grasping:
 
-- taking sensuality personally
-- taking views personally
-- taking habits and observances personally
-- taking self-doctrine personally
+- grasping at sensuality
+- grasping at views
+- grasping at habits and observances
+- grasping at self-doctrine
 
-This is called taking personally."
+This is called grasping."
 
 ### Ignorant Wanting
 
@@ -227,8 +227,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -243,8 +243,8 @@ When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, taking personally quenches.
-When taking personally quenches, becoming quenches.
+When ignorant wanting quenches, grasping quenches.
+When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
 When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.

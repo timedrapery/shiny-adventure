@@ -243,7 +243,7 @@ def check_duplicate_preferred_renderings(
         all_cross_related = True
         for stem in stems:
             others = stems - {stem}
-            if not any(other in keys[stem] for other in others):
+            if not any(canonical_key(other) in keys[stem] for other in others):
                 all_cross_related = False
                 break
         if all_cross_related:

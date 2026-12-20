@@ -3,7 +3,7 @@
 ## Scope
 
 This audit records the repository state before the March 2026 five-heaps /
-clung-to-heaps pass.
+grasped-at-heaps pass.
 
 The aim is not to prove that the relevant terms already exist somewhere in the
 repo. The aim is to identify where the family is already usable, where it still
@@ -179,10 +179,10 @@ But aggregate use is not yet strong enough as a separate governed context.
 
 ### `upādāna`
 
-The headword now prefers `taking personally`, but the cluster still preserves:
+The headword now prefers `grasping`, but the cluster still preserves:
 
 - `five appropriated heaps`
-- `five heaps taken personally`
+- `five heaps grasped`
 - `five heaps of clinging`
 
 That is already active drift inside one key doctrinal expression.

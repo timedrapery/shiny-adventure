@@ -1,11 +1,11 @@
-# Heaps vs. Clung-To Heaps Brief
+# Heaps vs. Grasped-at Heaps Brief
 
 ## Defaults
 
 - Keep `khandha` as `heap`.
 - Keep `pañcakkhandhā` as `five heaps`.
-- Keep `pañcupādānakkhandhā` as `five clung-to heaps`.
-- Keep `sakkāya` as `identity` and read it through the five clung-to heaps.
+- Keep `pañcupādānakkhandhā` as `five grasped-at heaps`.
+- Keep `sakkāya` as `identity` and read it through the five grasped-at heaps.
 
 ## Practical Distinctions
 

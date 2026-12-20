@@ -95,7 +95,7 @@ And what is the noble truth of dissatisfaction, friends?
 Birth is dissatisfaction. Ageing is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction. Wanting
 something and not getting it is also dissatisfaction. In brief, the
-five clung-to heaps are dissatisfaction.
+five grasped-at heaps are dissatisfaction.
 
 And what is birth, friends?
 
@@ -155,18 +155,18 @@ pain, distress, and despair, the same wish arises: 'Oh, if only this would not
 come to us.' But that is not gained by wishing. This too is 'wanting something
 and not getting it is also dissatisfaction.'
 
-And what are the five clung-to heaps that in brief are dissatisfaction,
+And what are the five grasped-at heaps that in brief are dissatisfaction,
 friends?
 
 They are:
 
-- the clung-to heap of form
-- the clung-to heap of feeling
-- the clung-to heap of recognition
-- the clung-to heap of putting-together activities
-- the clung-to heap of knowing
+- the grasped-at heap of form
+- the grasped-at heap of feeling
+- the grasped-at heap of recognition
+- the grasped-at heap of putting-together activities
+- the grasped-at heap of knowing
 
-These are called the five clung-to heaps that in brief are dissatisfaction.
+These are called the five grasped-at heaps that in brief are dissatisfaction.
 
 This is called the noble truth of dissatisfaction.
 

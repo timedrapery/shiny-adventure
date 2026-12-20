@@ -14,22 +14,21 @@ source-audit calls, and edition notes that govern it.
   `saṅkhārā`, `viññāṇa`, `āsava`, `upādāna`, and the generated five-heaps
   control sheets.
 - Working method: the discourse was governed as the repository's compact
-  definition surface for the plain heaps and the clung-to heaps together.
+  definition surface for the plain heaps and the grasped-at heaps together.
 
 ## Governing Decisions
 
 - `khandha` remains `heap`.
 - `pañcakkhandhā` remains `five heaps`.
-- `pañcupādānakkhandhā` remains `five clung-to heaps`, following the fixed
+- `pañcupādānakkhandhā` remains `five grasped-at heaps`, following the fixed
   whole-expression record rather than mechanically expanding `upādāna`.
 - The five plain constituent heaps are rendered as `form heap`,
   `feeling heap`, `recognition heap`,
   `putting-together-activities heap`, and `knowing heap`.
-- The five appropriated constituent heaps are rendered as `form clung-to heap`,
-  `feeling clung-to heap`, `recognition clung-to heap`,
-  `putting-together-activities clung-to heap`, and `knowing clung-to heap`.
-- `sāsavaṃ upādāniyaṃ` is rendered `with outflows and fit to be taken
-  personally`. This is document-local wording that keeps both `āsava` and
+- The five appropriated constituent heaps are rendered as `form grasped-at heap`,
+  `feeling grasped-at heap`, `recognition grasped-at heap`,
+  `putting-together-activities grasped-at heap`, and `knowing grasped-at heap`.
+- `sāsavaṃ upādāniyaṃ` is rendered `with outflows and fit to be grasped`. This is document-local wording that keeps both `āsava` and
   `upādāna` visible without treating the phrase as a new headword default.
 - The range formula `past, future, or present, internal or external, coarse or
   subtle, inferior or superior, far or near` follows the existing SN 22.59
@@ -42,8 +41,8 @@ source-audit calls, and edition notes that govern it.
   the whole heap family.
 - `putting-together activities` is used in the heap sections, following the
   `saṅkhārā` context rule for canonical five-heaps enumeration.
-- `with outflows and fit to be taken personally` is intentionally a little more
-  explicit than the compact compound label `clung-to heap`. The line defines
+- `with outflows and fit to be grasped` is intentionally a little more
+  explicit than the compact compound label `grasped-at heap`. The line defines
   what makes the second fivefold set the clung-to version of the first.
 - The main text does not add a release close, not-self refrain, or practice
   expansion. The root is a definition discourse, and the translation keeps it
@@ -52,18 +51,18 @@ source-audit calls, and edition notes that govern it.
 ## Practice Clarifications
 
 - SN 22.48 is useful because it prevents the plain five heaps and the five
-  clung-to heaps from collapsing into one English expression.
+  grasped-at heaps from collapsing into one English expression.
 - The five heaps name the fivefold experiential analysis.
-- The five clung-to heaps name the same fivefold field where outflows are
-  present and the field is fit to be taken personally.
+- The five grasped-at heaps name the same fivefold field where outflows are
+  present and the field is fit to be grasped.
 - This surface supports SN 22.59 by stabilizing the plain heap enumeration and
-  supports SN 22.89 by stabilizing the clung-to heap enumeration used in the
+  supports SN 22.89 by stabilizing the grasped-at heap enumeration used in the
   identity-residue discussion.
 
 ## Editorial Presentation
 
 - The main translation file uses two section headings so the distinction
-  between the five heaps and the five clung-to heaps is visually immediate.
+  between the five heaps and the five grasped-at heaps is visually immediate.
 - Those headings are editorial aids, not claims that such headings stand in the
   root text itself.
 - The repeated range formula is expanded for each member because this short
@@ -81,7 +80,7 @@ source-audit calls, and edition notes that govern it.
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Review result: the two five-part lists keep identical cadence so the added
-  `with outflows and fit to be taken personally` clause is easy to hear; the
+  `with outflows and fit to be grasped` clause is easy to hear; the
   governed heap labels remain unchanged.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.

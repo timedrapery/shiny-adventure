@@ -10,7 +10,7 @@
 - `diṭṭhe diṭṭhamattaṁ bhavissati` is `In the seen there will be only the
   seen`. The four lines keep the four kinds of experience the suttas use
   elsewhere: `seen, heard, sensed, cognized`, as in AN 11.9.
-- `āsava` is `outflow`, `upādāna` is `taking personally`, `dukkha` is
+- `āsava` is `outflow`, `upādāna` is `grasping`, `dukkha` is
   `dissatisfaction`, and `sukha` is `satisfaction`.
 
 ## Translation
@@ -93,7 +93,7 @@ will not be in it. When you are not in it, you will be neither here, nor
 beyond, nor in between the two. Just this is the end of dissatisfaction."
 
 Then, through this brief teaching of the Dhamma, Bāhiya's heart was released
-at once from the outflows through not taking anything personally.
+at once from the outflows through not grasping at anything.
 
 ### Bāhiya's Death
 

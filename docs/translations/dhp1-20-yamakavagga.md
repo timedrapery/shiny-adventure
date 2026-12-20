@@ -130,7 +130,7 @@ they have no share in the renunciant life.
 if they live the Dhamma in line with the Dhamma,
 have given up passion, aversion, and delusion,
 know rightly, with the heart well released,
-and take nothing personally, here or hereafter,
+and grasp at nothing, here or hereafter,
 they have a share in the renunciant life.
 
 The first chapter, on pairs, is finished.

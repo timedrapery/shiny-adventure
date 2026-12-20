@@ -78,7 +78,7 @@ circled him clockwise, and vanished right there.
 <dt><dfn>flood</dfn></dt>
 <dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
 <dt><dfn>world&#x27;s entanglement</dfn></dt>
-<dd>The sticky web of wanting and taking things personally that keeps a person caught in the experienced world.</dd>
+<dd>The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.</dd>
 </dl>
 </details>
 
@@ -108,4 +108,4 @@ circled him clockwise, and vanished right there.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[deity]: A divine being in the ancient Indian cosmology. In SN 1.1 the deity is a nighttime visitor who asks the Buddha a question, not a creator god.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
-*[world's entanglement]: The sticky web of wanting and taking things personally that keeps a person caught in the experienced world.
+*[world's entanglement]: The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.

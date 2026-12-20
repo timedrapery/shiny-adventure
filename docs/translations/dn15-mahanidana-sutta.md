@@ -12,7 +12,7 @@
   `dependent arising`; `paccaya` is rendered `condition`; `viññāṇa` is
   rendered `knowing`; `nāmarūpa` is rendered `name-and-form`; `phassa` is
   rendered `contact`; `vedanā` is rendered `feeling`; `taṇhā` is
-  rendered `ignorant wanting`; `upādāna` is rendered `taking personally`;
+  rendered `ignorant wanting`; `upādāna` is rendered `grasping`;
   `bhava` is rendered `becoming`; `jāti` is rendered `birth`;
   `jarāmaraṇa` is rendered `ageing and dying`; `paññatti` and related
   designation language are rendered with `designate` / `designation`;
@@ -71,14 +71,13 @@ is the condition for birth.'
 If, when asked, 'Is there becoming because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for becoming?' they should answer, 'Taking
-personally is the condition for becoming.'
+If they ask, 'What is the condition for becoming?' they should answer, 'Grasping is the condition for becoming.'
 
-If, when asked, 'Is there taking personally because of this conditionality?'
+If, when asked, 'Is there grasping because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'What is the condition for taking personally?' they should
-answer, 'Ignorant wanting is the condition for taking personally.'
+If they ask, 'What is the condition for grasping?' they should
+answer, 'Ignorant wanting is the condition for grasping.'
 
 If, when asked, 'Is there ignorant wanting because of this conditionality?'
 they should answer, 'There is.'
@@ -117,8 +116,8 @@ Knowing is the condition for name-and-form.
 Name-and-form is the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -158,40 +157,38 @@ absent, with the quenching of becoming, would birth be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for birth, namely becoming.
 
-### Taking Personally as Condition for Becoming
+### Grasping as Condition for Becoming
 
-"It was said, 'Taking personally is the condition for becoming.'
+"It was said, 'Grasping is the condition for becoming.'
 
-This is the way to understand how taking personally is the condition for
+This is the way to understand how grasping is the condition for
 becoming.
 
-If there were no taking personally at all, in any way, of anyone anywhere -
-taking sensuality personally, taking views personally, taking habits and
-observances personally, or taking self-doctrine personally - then with taking
-personally wholly absent, with the quenching of taking personally, would
+If there were no grasping at all, in any way, of anyone anywhere -
+grasping at sensuality, grasping at views, grasping at habits and
+observances, or grasping at self-doctrine - then with grasping wholly absent, with the quenching of grasping, would
 becoming be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for becoming, namely taking personally.
+this is the condition for becoming, namely grasping.
 
-### Ignorant Wanting as Condition for Taking Personally
+### Ignorant Wanting as Condition for Grasping
 
-"It was said, 'Ignorant wanting is the condition for taking personally.'
+"It was said, 'Ignorant wanting is the condition for grasping.'
 
-This is the way to understand how ignorant wanting is the condition for taking
-personally.
+This is the way to understand how ignorant wanting is the condition for grasping.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for forms, sounds, smells, tastes, tangibles, or dhammas -
 then with ignorant wanting wholly absent, with the quenching of ignorant
-wanting, would taking personally be found?"
+wanting, would grasping be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for taking personally, namely ignorant wanting.
+this is the condition for grasping, namely ignorant wanting.
 
 ### Feeling as Condition for Ignorant Wanting
 
@@ -633,9 +630,9 @@ feels, for my self has the nature of feeling.'
 "Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
 self feels, for my self has the nature of feeling' - then, not
-regarding in this way, they do not take anything personally in the world.
+regarding in this way, they do not grasp at anything in the world.
 
-Not taking anything personally, they are not agitated.
+Not grasping at anything, they are not agitated.
 
 Not agitated, one personally reaches final nibbāna.
 
@@ -745,7 +742,7 @@ delight in it?"
 
 "Ānanda, when a bhikkhu has known as they have come to be the arising,
 vanishing, gratification, danger, and escape of these seven stations of knowing
-and these two fields, and is released through not taking personally, this
+and these two fields, and is released through not grasping, this
 bhikkhu is called one released through discernment.
 
 ### The Eight Releases

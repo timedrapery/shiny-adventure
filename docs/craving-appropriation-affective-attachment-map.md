@@ -12,7 +12,7 @@ are not interchangeable in this repository.
 | `taṇhā` | `ignorant wanting` | thirsty, mistake-driven wanting; origin-side and dependent-arising wanting | generic `desire` |
 | `rāga` | `passion` | heated affective coloring, attraction, stickiness | generic wanting, generic pleasure |
 | `nandī` | `relishing` | savoring, delighting, affective relishing | `pīti`, `sukha`, generic happiness |
-| `upādāna` | `taking personally` | appropriation, personalizing, taking as I or mine | generic attachment |
+| `upādāna` | `grasping` | appropriation, personalizing, taking as I or mine | generic attachment |
 
 ## Working Sequence
 
@@ -20,7 +20,7 @@ are not interchangeable in this repository.
 - `taṇhā` is the thirstier, distorted wanting that drives dissatisfaction and conditions `upādāna`.
 - `rāga` names passion or coloring rather than wanting as such.
 - `nandī` names relishing or delighting in what is being wanted or savored.
-- `upādāna` names appropriation: taking personally, holding as I or mine.
+- `upādāna` names appropriation: grasping, holding as I or mine.
 
 These terms can overlap in a live passage, but translators should not erase their distinct jobs.
 
@@ -38,7 +38,7 @@ These terms can overlap in a live passage, but translators should not erase thei
   Use `with feeling as condition, ignorant wanting`.
   Keep the line practical and immediate.
 - `taṇhāpaccayā upādānaṃ`
-  Use `with ignorant wanting as condition, taking personally`.
+  Use `with ignorant wanting as condition, grasping`.
   Keep wanting and appropriation distinct.
 - `yāyaṃ taṇhā ponobbhavikā ... nandirāgasahagatā ...`
   Keep `taṇhā`, `nandī`, and `rāga` distinct.
@@ -55,9 +55,9 @@ This repository forbids that.
 
 ## Fixed Override Reminder
 
-`upādāna` defaults to `taking personally`, but the heap-family compounds are fixed overrides:
+`upādāna` defaults to `grasping`, but the heap-family compounds are fixed overrides:
 
-- `upādānakkhandha` -> `clung-to heap`
-- `pañcupādānakkhandhā` -> `five clung-to heaps`
+- `upādānakkhandha` -> `grasped-at heap`
+- `pañcupādānakkhandhā` -> `five grasped-at heaps`
 
 Do not mechanically recompute those from the headword default.

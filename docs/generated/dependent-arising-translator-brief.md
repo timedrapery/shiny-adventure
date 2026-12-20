@@ -11,7 +11,7 @@
 
 - `phassa` -> `contact` should stay distinct from `vedanā` -> `feeling`.
 - `vedanā` -> `feeling` and `taṇhā` -> `ignorant wanting` form a key practical pivot; do not psychologize or soften it.
-- `upādāna` -> `taking personally` should preserve appropriation rather than generic attachment language.
+- `upādāna` -> `grasping` should preserve appropriation rather than generic attachment language.
 
 ## Formula Discipline
 

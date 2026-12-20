@@ -788,7 +788,7 @@ The sixth discourse is finished.
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 <dt><dfn>world&#x27;s entanglement</dfn></dt>
-<dd>The sticky web of wanting and taking things personally that keeps a person caught in the experienced world.</dd>
+<dd>The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.</dd>
 </dl>
 </details>
 
@@ -869,4 +869,4 @@ The sixth discourse is finished.
 *[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.
-*[world's entanglement]: The sticky web of wanting and taking things personally that keeps a person caught in the experienced world.
+*[world's entanglement]: The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.

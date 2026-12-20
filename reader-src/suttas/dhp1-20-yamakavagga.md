@@ -163,7 +163,7 @@ death.
 <span class="verse-line">if they live the Dhamma in line with the Dhamma,</span>
 <span class="verse-line">have given up passion, aversion, and delusion,</span>
 <span class="verse-line">know rightly, with the heart well released,</span>
-<span class="verse-line">and take nothing personally, here or hereafter,</span>
+<span class="verse-line">and grasp at nothing, here or hereafter,</span>
 <span class="verse-line verse-line--last">they have a share in the renunciant life.</span>
 {: .verse }
 
@@ -200,7 +200,7 @@ The first chapter, on pairs, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp1-20-yamakavagga-notes.md)
-- **Text last revised:** 2026-12-17 · body version `d0f811a1`
+- **Text last revised:** 2026-12-20 · body version `64c86465`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%201-20) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -34,10 +34,9 @@ source-audit calls, and edition notes that govern it.
 - `nāmarūpa` remains `name-and-form`.
 - The summary chain keeps the same forward-link voice as SN 12.2: full
   sentences of the form `X is the condition for Y.` (ruling of 2026-12-16).
-- `upādāna` remains `taking personally`, and the four kinds of upādāna now
-  follow the headword uniformly: `taking sensuality personally`, `taking views
-  personally`, `taking habits and observances personally`, and `taking
-  self-doctrine personally`.
+- `upādāna` remains `grasping`, and the four kinds of upādāna now
+  follow the headword uniformly: `grasping at sensuality`, `grasping at views`, `grasping at habits and observances`, and `grasping at
+  self-doctrine`.
 - `taṇhā` remains `ignorant wanting`, and the threefold sequence is rendered
   `ignorant wanting for sensuality`, `ignorant wanting for becoming`, and
   `ignorant wanting for non-becoming`.

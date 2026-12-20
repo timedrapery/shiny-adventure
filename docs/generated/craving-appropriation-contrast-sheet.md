@@ -4,7 +4,7 @@
 - `taṇhā`: `ignorant wanting`
 - `rāga`: `passion`
 - `nandī`: `relishing`
-- `upādāna`: `taking personally`
+- `upādāna`: `grasping`
 
 ## Keep Distinct
 
@@ -12,15 +12,15 @@
 - `taṇhā` is thirsty ignorant wanting and should not default to generic desire-language.
 - `rāga` is passion or affective coloring, not merely wanting.
 - `nandī` is relishing or delighting, not generic happiness, pleasure, or wholesome joy.
-- `upādāna` is appropriation or taking personally, not a vague emotional attachment label.
+- `upādāna` is appropriation or grasping, not a vague emotional attachment label.
 
 ## Formula Guardrails
 
 - `vedanāpaccayā taṇhā` -> `feeling is the condition for ignorant wanting`
-- `taṇhāpaccayā upādānaṃ` -> `ignorant wanting is the condition for taking personally`
+- `taṇhāpaccayā upādānaṃ` -> `ignorant wanting is the condition for grasping`
 - `nandirāgasahagatā` -> `accompanied by relishing and passion`
 - `yāyaṃ taṇhā ponobbhavikā` -> `that ignorant wanting that leads to renewed becoming`
 
 ## Fixed Override Reminder
 
-- `upādāna` stays `taking personally` as a headword, but `upādānakkhandha` and `pañcupādānakkhandhā` remain fixed overrides.
+- `upādāna` stays `grasping` as a headword, but `upādānakkhandha` and `pañcupādānakkhandhā` remain fixed overrides.

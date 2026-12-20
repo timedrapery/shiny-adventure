@@ -3,9 +3,10 @@
   "normalized_term": "pancupadanakkhandha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "five clung-to heaps",
-  "preferred_translation": "five clung-to heaps",
+  "literal_meaning": "five grasped-at heaps",
+  "preferred_translation": "five grasped-at heaps",
   "alternative_translations": [
+    "five clung-to heaps",
     "five heaps taken personally",
     "five appropriated heaps",
     "five heaps of clinging"
@@ -14,16 +15,16 @@
     "five aggregates of attachment"
   ],
   "definition": "The five heaps when they are appropriated, taken as I and mine, and made the footing for identity view and dissatisfaction.",
-  "notes": "This is a fixed doctrinal expression, not a place to mechanically combine the headword defaults for upādāna and khandha. The project keeps five clung-to heaps as the default whole-expression rendering because it is compact, doctrinally familiar, and stable across truth, self-view, and burden contexts. Five heaps taken personally remains the best explanatory alternate when the passage needs the appropriative force spelled out more explicitly. Five heaps of clinging is tolerated as a familiar comparative gloss, but it should not displace the house rendering in direct translation. Keep this expression distinct from pañcakkhandhā, which is simply five heaps without the added appropriation signal. The OSF glossary supports keeping this fixed expression stable, and SN 56.11 is the governing truth-context citation.",
+  "notes": "This is a fixed doctrinal expression, not a place to mechanically combine the headword defaults for upādāna and khandha. The project keeps five grasped-at heaps as the default whole-expression rendering because it is compact, doctrinally familiar, and stable across truth, self-view, and burden contexts. Five heaps grasped remains the best explanatory alternate when the passage needs the appropriative force spelled out more explicitly. Five heaps of clinging is tolerated as a familiar comparative gloss, but it should not displace the house rendering in direct translation. Keep this expression distinct from pañcakkhandhā, which is simply five heaps without the added appropriation signal. The OSF glossary supports keeping this fixed expression stable, and SN 56.11 is the governing truth-context citation.",
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the fixed expression pañcupādānakkhandhā",
-      "rendering": "five clung-to heaps",
+      "rendering": "five grasped-at heaps",
       "notes": "Default project rendering for the whole expression."
     },
     {
       "context": "When explanatory prose needs the personalizing force of upādāna made explicit",
-      "rendering": "five heaps taken personally",
+      "rendering": "five heaps grasped",
       "notes": "Use selectively rather than replacing the shorter house default."
     },
     {
@@ -57,19 +58,19 @@
   "example_phrases": [
     {
       "pali": "dukkhaṃ ariyasaccaṃ: saṅkhittena pañcupādānakkhandhā",
-      "translation": "the noble truth of dissatisfaction, in brief, is the five clung-to heaps",
+      "translation": "the noble truth of dissatisfaction, in brief, is the five grasped-at heaps",
       "notes": "Shows the fixed expression in truth-context use.",
       "source": "SN 56.11"
     },
     {
       "pali": "katame ca, bhikkhave, pañcupādānakkhandhā",
-      "translation": "and what, bhikkhus, are the five clung-to heaps?",
+      "translation": "and what, bhikkhus, are the five grasped-at heaps?",
       "notes": "Shows the canonical heading that governs the standard constituent enumeration.",
       "source": "SN 22.48"
     },
     {
       "pali": "imesaṁ pañcannaṁ upādānakkhandhānaṁ evaṁ assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato",
-      "translation": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+      "translation": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
       "notes": "Shows the expression in the gratification-danger-escape framework, in the wording SN 22.26 uses. The shorter locative phrasing formerly quoted is a paraphrase, not the text.",
       "source": "SN 22.26"
     }
@@ -100,9 +101,9 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'five clung-to heaps' as the default rendering for the fixed doctrinal expression unless a recorded context rule overrides it.",
-    "when_not_to_apply": "Do not mechanically expand the phrase into 'five heaps taken personally' unless the local prose needs the appropriative force made more explicit, and do not collapse it back into the weaker pañcakkhandhā expression.",
+    "default_scope": "Use 'five grasped-at heaps' as the default rendering for the fixed doctrinal expression unless a recorded context rule overrides it.",
+    "when_not_to_apply": "Do not mechanically expand the phrase into 'five heaps grasped' unless the local prose needs the appropriative force made more explicit, and do not collapse it back into the weaker pañcakkhandhā expression.",
     "compound_inheritance": "blocked",
-    "drift_risk": "Prevents drift among 'appropriated heaps', 'heaps taken personally', and 'heaps of clinging' in the central collective expression."
+    "drift_risk": "Prevents drift among 'appropriated heaps', 'heaps grasped', and 'heaps of clinging' in the central collective expression."
   }
 }

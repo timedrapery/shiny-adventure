@@ -47,7 +47,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [asekha](../../terms/major/asekha.json) | asekha | beyond training | stable | core-doctrine, persons, liberation |
 | [asmimana](../../terms/major/asmimana.json) | asmimāna | conceit 'I am' | stable | mental-qualities, core-doctrine, self-view, translation-sensitive |
 | [atta](../../terms/major/atta.json) | attā | self | stable | aggregates, core-doctrine, self-view, translation-sensitive |
-| [attavadupadana](../../terms/major/attavadupadana.json) | attavādupādāna | taking self-doctrine personally | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive, self-view |
+| [attavadupadana](../../terms/major/attavadupadana.json) | attavādupādāna | grasping at self-doctrine | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive, self-view |
 | [avihimsa](../../terms/major/avihimsa.json) | avihiṃsā | non-harming | reviewed | core-practice, mental-qualities, ethics |
 | [avijja](../../terms/major/avijja.json) | avijjā | ignorance | reviewed | core-doctrine, dependent-origination |
 | [ayatana](../../terms/major/ayatana.json) | āyatana | field | reviewed | core-doctrine, sense-fields, context-sensitive, translation-sensitive |
@@ -88,7 +88,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [dhamma](../../terms/major/dhamma.json) | dhamma | dhamma | reviewed | core-doctrine, translation-sensitive |
 | [dhammavicaya](../../terms/major/dhammavicaya.json) | dhammavicaya | discernment of qualities | reviewed | core-practice, mental-qualities, meditative-development |
 | [ditthi](../../terms/major/ditthi.json) | diṭṭhi | view | stable | core-doctrine, translation-sensitive, self-view |
-| [ditthupadana](../../terms/major/ditthupadana.json) | diṭṭhupādāna | taking views personally | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive, self-view |
+| [ditthupadana](../../terms/major/ditthupadana.json) | diṭṭhupādāna | grasping at views | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive, self-view |
 | [domanassa](../../terms/major/domanassa.json) | domanassa | distress | reviewed | core-doctrine, mental-qualities |
 | [dosa](../../terms/major/dosa.json) | dosa | aversion | stable | core-doctrine, mental-qualities, ethics |
 | [dukkha](../../terms/major/dukkha.json) | dukkha | dissatisfaction | stable | three-marks, core-doctrine, four-noble-truths |
@@ -147,7 +147,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [kamabhava](../../terms/major/kamabhava.json) | kāmabhava | sensual existence | stable | core-doctrine, dependent-origination, context-sensitive, translation-sensitive |
 | [kamacchanda](../../terms/major/kamacchanda.json) | kāmacchanda | sensual desire | stable | core-practice, meditative-development, mental-qualities, translation-sensitive |
 | [kamma](../../terms/major/kamma.json) | kamma | action | reviewed | core-doctrine, causality, ethics |
-| [kamupadana](../../terms/major/kamupadana.json) | kāmupādāna | taking sensuality personally | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive |
+| [kamupadana](../../terms/major/kamupadana.json) | kāmupādāna | grasping at sensuality | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive |
 | [karuna](../../terms/major/karuna.json) | karuṇā | kindness towards others | stable | core-practice, mental-qualities, meditative-development |
 | [kaya-vinnana](../../terms/major/kaya-vinnana.json) | kāyaviññāṇa | body-knowing | reviewed | sense-fields, core-doctrine |
 | [kaya](../../terms/major/kaya.json) | kāya | body | reviewed | core-doctrine, core-practice, embodiment |
@@ -287,7 +287,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [sekha](../../terms/major/sekha.json) | sekha | trainee | stable | core-doctrine, persons |
 | [sila](../../terms/major/sila.json) | sīla | conduct | reviewed | core-practice, ethics |
 | [silabbata-paramasa](../../terms/major/silabbata-paramasa.json) | sīlabbata-parāmāsa | grasping at habits and observances | stable | core-doctrine, liberation, translation-sensitive |
-| [silabbatupadana](../../terms/major/silabbatupadana.json) | sīlabbatupādāna | taking habits and observances personally | reviewed | core-doctrine, dependent-origination, mental-qualities |
+| [silabbatupadana](../../terms/major/silabbatupadana.json) | sīlabbatupādāna | grasping at habits and observances | reviewed | core-doctrine, dependent-origination, mental-qualities |
 | [soka](../../terms/major/soka.json) | soka | sorrow | reviewed | core-doctrine, four-noble-truths |
 | [sota-vinnana](../../terms/major/sota-vinnana.json) | sotaviññāṇa | ear-knowing | reviewed | sense-fields, core-doctrine |
 | [sota](../../terms/major/sota.json) | sota | ear | reviewed | sense-fields, core-doctrine |
@@ -314,7 +314,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | --- | --- | --- | --- | --- |
 | [uddhacca-kukkucca](../../terms/major/uddhacca-kukkucca.json) | uddhacca-kukkucca | restlessness and worry | stable | core-practice, meditative-development, mental-qualities |
 | [uddhacca](../../terms/major/uddhacca.json) | uddhacca | restlessness | stable | core-doctrine, core-practice, mental-qualities |
-| [upadana](../../terms/major/upadana.json) | upādāna | taking personally | stable | core-doctrine, dependent-origination, four-noble-truths, aggregates, translation-sensitive |
+| [upadana](../../terms/major/upadana.json) | upādāna | grasping | stable | core-doctrine, dependent-origination, four-noble-truths, aggregates, translation-sensitive |
 | [upadhi](../../terms/major/upadhi.json) | upadhi | support | reviewed | core-doctrine, liberation, dependent-origination |
 | [upakkilesa](../../terms/major/upakkilesa.json) | upakkilesa | corruption | reviewed | mental-qualities, core-doctrine |
 | [upanisa](../../terms/major/upanisa.json) | upanisā | supporting condition | reviewed | core-doctrine, causality |

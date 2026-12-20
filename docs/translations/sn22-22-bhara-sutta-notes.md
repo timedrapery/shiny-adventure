@@ -10,7 +10,7 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 22.22 as segmented in SuttaCentral's
   Bilara data (`sn22.22:0.1` to `sn22.22:7.5`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
-- Control surfaces: SN 22.48 for the clung-to heap names, SN 56.11 for the
+- Control surfaces: SN 22.48 for the grasped-at heap names, SN 56.11 for the
   origin and quenching formulas, and SN 1.1 for `parinibbuta`.
 - Working method: the discourse is a short definition text built on four
   parallel questions, followed by two verses. The four questions are kept
@@ -24,8 +24,8 @@ source-audit calls, and edition notes that govern it.
   putting down of the burden`. The four nouns share one root image, and the
   English keeps that image in all four so the reader can hear the parallel.
   These are document-local renderings; no headword record governs them yet.
-- `pañcupādānakkhandhā` remains `five clung-to heaps`, and the five members
-  follow SN 22.48's compact compound form (`form clung-to heap` and so on),
+- `pañcupādānakkhandhā` remains `five grasped-at heaps`, and the five members
+  follow SN 22.48's compact compound form (`form grasped-at heap` and so on),
   because SN 22.22 uses the same compounds (`rūpupādānakkhandho` and so on).
 - `tissa vacanīyaṁ` is rendered `It should be said:`. It introduces the answer
   in both the burden and the carrier sections, and the English keeps the same
@@ -67,8 +67,8 @@ question should meet it here, in the notes, and not in the translation.
 
 ## Practice Clarifications
 
-- The burden is not life or the body. It is the five clung-to heaps: the
-  fivefold field when it is taken personally.
+- The burden is not life or the body. It is the five grasped-at heaps: the
+  fivefold field when it is grasped.
 - Picking up the burden is ignorant wanting, and putting it down is the
   complete fading and quenching of that wanting. The image therefore restates
   the second and third noble truths in terms a newcomer can hold.

@@ -161,7 +161,7 @@ used as the style target for the rest of the cluster.
 
 ## 6. Wording That Appears Stale Against Current House Style
 
-- The `upādāna` headword now uses `taking personally`, but the four
+- The `upādāna` headword now uses `grasping`, but the four
   `upādāna` compounds still center `clinging` language. Those compounds need
   either explicit override logic or closer inheritance from the headword.
 - The taṇhā family is partly stabilized at `ignorant wanting`, but several

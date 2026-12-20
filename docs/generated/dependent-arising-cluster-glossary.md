@@ -10,7 +10,7 @@
 | phassa | contact | touch | sensation, touching, encounter |
 | vedanā | feeling | felt experience, feeling tone, sensation | emotion, mood, affect |
 | taṇhā | ignorant wanting | craving, thirst, excitement about getting things, wanting something you can't have right now | desire, attachment |
-| upādāna | taking personally | ignorantly holding, clinging, grasping, fuel, appropriation | attachment, desire |
+| upādāna | grasping | taking personally, ignorantly holding, clinging, fuel, appropriation | attachment, desire |
 | bhava | becoming | being, existence, state of existence, form of becoming, development, well-being, prosperity | life |
 | jāti | birth | rebirth, conception, arising | mere biological birth |
 | jarāmaraṇa | ageing and dying | aging-and-death, old age and death | mortality |

@@ -360,8 +360,8 @@ come.
 Resolved 2026-08-20. The four `upadana` compounds are now harmonised on the
 headword default, so the fourfold enumeration reads:
 
-> taking sensuality personally, taking views personally, taking habits and
-> observances personally, and taking self-doctrine personally
+> grasping at sensuality, grasping at views, taking habits and
+> observances personally, and grasping at self-doctrine
 
 Two of the four previously rendered the head as `clinging`, which the headword
 records only as an alternate. The decisive evidence was already in the

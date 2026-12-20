@@ -10,15 +10,15 @@
   data.
 - House choices that most affect this sutta: `sakkāya` is rendered
   `identity`; `sakkāyadiṭṭhi` is rendered `identity view`; `upādāna` is
-  rendered `taking personally`; `pañcupādānakkhandhā` is rendered `five
-  clung-to heaps`; `vedanā` is rendered `feeling`; `saññā` is rendered
+  rendered `grasping`; `pañcupādānakkhandhā` is rendered `five
+  grasped-at heaps`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `viññāṇa` is rendered `knowing`; `samādhi` is rendered
   `unification of mind`; `ekaggatā` is rendered `directness`; `sati` is rendered
   `remembering`; `taṇhā` is rendered `ignorant wanting`; and `nirodha` is
   rendered `quenching` except in the governed technical compound `attainment
   of cessation`.
 - This edition treats MN 44 as a control passage for the relation between
-  identity, the five clung-to heaps, the path factors, the three training
+  identity, the five grasped-at heaps, the path factors, the three training
   heaps, unification of mind, cessation attainment, feeling, and release.
 - This is the first stable study edition of the repository's MN 44 translation
   surface.
@@ -41,15 +41,15 @@ her and sat to one side. Once seated, he said:
 
 What does the Buddha call identity, Ayye?"
 
-"Friend Visākha, the Buddha calls these five clung-to heaps identity:
+"Friend Visākha, the Buddha calls these five grasped-at heaps identity:
 
-- the clung-to heap of form
-- the clung-to heap of feeling
-- the clung-to heap of recognition
-- the clung-to heap of putting things together
-- the clung-to heap of knowing
+- the grasped-at heap of form
+- the grasped-at heap of feeling
+- the grasped-at heap of recognition
+- the grasped-at heap of putting things together
+- the grasped-at heap of knowing
 
-Friend Visākha, the Buddha calls these five clung-to heaps identity."
+Friend Visākha, the Buddha calls these five grasped-at heaps identity."
 
 Saying, "Good, Ayye," Visākha the lay follower was glad and approved of
 Dhammadinnā the bhikkhunī's words. Then he asked her a further question:
@@ -100,16 +100,16 @@ What does the Buddha call how to quench identity again?"
 
 This, friend Visākha, is what the Buddha calls how to quench identity again."
 
-### Taking Personally
+### Grasping
 
-"Is taking personally the same as the five clung-to heaps, Ayye, or is it
+"Is grasping the same as the five grasped-at heaps, Ayye, or is it
 separate from them?"
 
-"Friend Visākha, taking personally is not the same as the five clung-to heaps,
+"Friend Visākha, grasping is not the same as the five grasped-at heaps,
 nor is it separate from them.
 
-The desire and passion in regard to the five clung-to heaps: that is the
-taking personally there."
+The desire and passion in regard to the five grasped-at heaps: that is the
+grasping there."
 
 ### Identity View
 

@@ -117,7 +117,7 @@
    }},
   {"group": "craving_appropriation", "rule": "target headwords have expected defaults",
    "terms": {
-     "major/upadana": {"preferred_translation": "taking personally"},
+     "major/upadana": {"preferred_translation": "grasping"},
      "major/tanha": {"preferred_translation": "ignorant wanting"},
      "major/chanda": {"preferred_translation": "desire"},
      "major/raga": {"preferred_translation": "passion"},
@@ -131,7 +131,7 @@
   {"group": "craving_appropriation", "rule": "upadana is not left as vague attachment",
    "terms": {
      "major/upadana": {"discouraged_translations includes": ["attachment"]},
-     "minor/tanhapaccaya-upadana": {"preferred_translation": "ignorant wanting is the condition for taking personally", "translation_policy.when_not_to_apply includes": ["generic attachment language"]}
+     "minor/tanhapaccaya-upadana": {"preferred_translation": "ignorant wanting is the condition for grasping", "translation_policy.when_not_to_apply includes": ["generic attachment language"]}
    }},
   {"group": "craving_appropriation", "rule": "raga and nandi do not collapse into generic pleasure or desire",
    "terms": {
@@ -141,8 +141,8 @@
    }},
   {"group": "craving_appropriation", "rule": "upadana heap override stays stable",
    "terms": {
-     "minor/upadanakkhandha": {"preferred_translation": "clung-to heap"},
-     "minor/pancupadanakkhandha": {"preferred_translation": "five clung-to heaps"}
+     "minor/upadanakkhandha": {"preferred_translation": "grasped-at heap"},
+     "minor/pancupadanakkhandha": {"preferred_translation": "five grasped-at heaps"}
    }},
   {"group": "crossing_release_interface", "rule": "target defaults are distinct",
    "terms": {
@@ -297,14 +297,14 @@
    }},
   {"group": "identity_construction", "rule": "clung to heaps rendering stays stable",
    "terms": {
-     "minor/pancupadanakkhandha": {"preferred_translation": "five clung-to heaps"}
+     "minor/pancupadanakkhandha": {"preferred_translation": "five grasped-at heaps"}
    }},
   {"group": "identity_construction", "rule": "upadana family alignment is explicit",
    "terms": {
-     "major/upadana": {"preferred_translation": "taking personally"},
-     "major/ditthupadana": {"preferred_translation": "taking views personally"},
-     "major/attavadupadana": {"preferred_translation": "taking self-doctrine personally"},
-     "minor/upadanakkhandha": {"preferred_translation": "clung-to heap"}
+     "major/upadana": {"preferred_translation": "grasping"},
+     "major/ditthupadana": {"preferred_translation": "grasping at views"},
+     "major/attavadupadana": {"preferred_translation": "grasping at self-doctrine"},
+     "minor/upadanakkhandha": {"preferred_translation": "grasped-at heap"}
    }},
   {"group": "identity_construction", "rule": "mana and asmimana are distinct",
    "terms": {
@@ -314,7 +314,7 @@
   {"group": "identity_construction", "rule": "ditthi and ditthupadana are distinct",
    "terms": {
      "major/ditthi": {"preferred_translation": "view", "discouraged_translations includes": ["wrong view"]},
-     "major/ditthupadana": {"preferred_translation": "taking views personally"}
+     "major/ditthupadana": {"preferred_translation": "grasping at views"}
    }},
   {"group": "identity_construction", "rule": "sakkaya prefers identity with personal identity as controlled alternate",
    "terms": {
@@ -333,7 +333,7 @@
    "terms": {
      "major/kama-tanha": {"preferred_translation": "ignorant wanting for sensuality", "discouraged_translations includes": ["sexual desire"]},
      "major/kama-raga": {"preferred_translation": "passion for sensuality", "discouraged_translations includes": ["sexual desire"]},
-     "major/kamupadana": {"preferred_translation": "taking sensuality personally", "discouraged_translations includes": ["attachment to pleasure"]}
+     "major/kamupadana": {"preferred_translation": "grasping at sensuality", "discouraged_translations includes": ["attachment to pleasure"]}
    }},
   {"group": "kama", "rule": "explicitly sexual record remains narrower than kama headword",
    "terms": {
@@ -431,7 +431,7 @@
   {"group": "sensory_response", "rule": "mn148 response lines remain stable",
    "why": "Revised 2026-08-19 under docs/PLAIN_ENGLISH_STANDARD.md. These lines previously pinned the generic `one`, which meant the lexicon was enforcing the translationese rather than preventing it. The governed triad `gratification, danger, and escape as they have come to be` is deliberately unchanged; only the generic person was fixed.",
    "terms": {
-     "minor/mn148-pleasant-feeling-trained-response": {"preferred_translation": "when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally"},
+     "minor/mn148-pleasant-feeling-trained-response": {"preferred_translation": "when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it"},
      "minor/mn148-painful-feeling-untrained-response": {"preferred_translation": "when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings"},
      "minor/mn148-mixed-feeling-undiscerned-response": {"preferred_translation": "when mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be"}
    }},

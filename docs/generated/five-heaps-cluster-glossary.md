@@ -8,11 +8,11 @@
 | saññā | recognition | perception | concept, thought, memory |
 | saṅkhārā | putting things together | what has been put together, what is put together, conditioned thing, construction, fabrication, putting-together activities | choices, volitional formations |
 | viññāṇa | knowing | consciousness, awareness | pure awareness, witness consciousness, self, soul, sentience |
-| upādāna | taking personally | ignorantly holding, clinging, grasping, fuel, appropriation | attachment, desire |
+| upādāna | grasping | taking personally, ignorantly holding, clinging, fuel, appropriation | attachment, desire |
 | sakkāya | identity | personal identity, identity-body | self, personality, ego |
 | sakkāya-diṭṭhi | identity view | personality view, self-identification view | ego |
 | attā | self | real self, owner | soul, ego |
 | anattā | not-self | not a self, without self, free of I and mine | no-self, selfless |
 | pañcakkhandhā | five heaps | five aggregates | five groups |
-| pañcupādānakkhandhā | five clung-to heaps | five heaps taken personally, five appropriated heaps, five heaps of clinging | five aggregates of attachment |
+| pañcupādānakkhandhā | five grasped-at heaps | five clung-to heaps, five heaps taken personally, five appropriated heaps, five heaps of clinging | five aggregates of attachment |
 

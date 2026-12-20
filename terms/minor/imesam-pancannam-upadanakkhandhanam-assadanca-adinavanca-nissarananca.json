@@ -3,31 +3,31 @@
   "normalized_term": "imesam-pancannam-upadanakkhandhanam-assadanca-adinavanca-nissarananca",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "literal_meaning": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
-  "preferred_translation": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+  "literal_meaning": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+  "preferred_translation": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
   "alternative_translations": [
-    "the gratification, danger, and escape in the five clung-to heaps",
-    "of these five clung-to heaps, the allure as allure, the drawback as drawback, and the escape as escape"
+    "the gratification, danger, and escape in the five grasped-at heaps",
+    "of these five grasped-at heaps, the allure as allure, the drawback as drawback, and the escape as escape"
   ],
   "discouraged_translations": [
     "the pleasure, harm, and exit in the five aggregates of attachment"
   ],
-  "definition": "Canonical gratification-danger-escape formula as SN 22.26 states it over the five clung-to heaps together, with each member known as what it is.",
+  "definition": "Canonical gratification-danger-escape formula as SN 22.26 states it over the five grasped-at heaps together, with each member known as what it is.",
   "notes": "Use this record when the text applies the assāda-ādīnava-nissaraṇa framework to the appropriated heaps as one unit. The phrase inherits the fixed whole-expression policy for pañcupādānakkhandhā and keeps the triad in one stable voice. The doubling — gratification known as gratification, danger as danger, escape as escape — is doctrinal rather than stylistic and should not be smoothed away in direct translation; the compact alternate is available for explanatory prose. Comparative alternates like allure and drawback are allowed in explanation, but the default should stay compact and governed in direct translation. Headword corrected 2026-08-22: this record formerly headed itself with `pañcupādānakkhandhesu assādo ca ādīnavo ca nissaraṇaṁ ca`, a paraphrase occurring in no sutta — SN 22.26 uses the genitive `imesaṁ pañcannaṁ upādānakkhandhānaṁ` rather than a locative compound, and joins the members with the `-ñca … -ato` doubling rather than with `ca`. The slug is left unchanged, following `pancime-bhikkhave-upadanakkhandha`, whose headword was corrected the same way.",
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the formula",
-      "rendering": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+      "rendering": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
       "notes": "Use this by default, and keep the doubling."
     },
     {
       "context": "In explanatory prose naming the triad without quoting the sentence",
-      "rendering": "the gratification, danger, and escape in the five clung-to heaps",
+      "rendering": "the gratification, danger, and escape in the five grasped-at heaps",
       "notes": "Use this as a controlled alternate for explanation, not as the rendering of the canonical sentence."
     },
     {
       "context": "In explanatory prose unpacking the triad with more familiar alternates",
-      "rendering": "of these five clung-to heaps, the allure as allure, the drawback as drawback, and the escape as escape",
+      "rendering": "of these five grasped-at heaps, the allure as allure, the drawback as drawback, and the escape as escape",
       "notes": "Use this as a controlled alternate for explanation, not the default."
     }
   ],
@@ -39,7 +39,7 @@
   "example_phrases": [
     {
       "pali": "imesaṁ pañcannaṁ upādānakkhandhānaṁ evaṁ assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato",
-      "translation": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+      "translation": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
       "notes": "Shows the canonical application of the triad to the heap family, in the wording SN 22.26 uses. The sutta puts the triad per heap as a question first — `ko nu kho rūpassa assādo, ko ādīnavo, kiṁ nissaraṇaṁ` — and this is its summary over all five.",
       "source": "SN 22.26"
     }
@@ -48,7 +48,7 @@
     "SN 22.26"
   ],
   "translation_policy": {
-    "default_scope": "Use this as the standard wording when the gratification-danger-escape triad is applied as one unit to the five clung-to heaps.",
+    "default_scope": "Use this as the standard wording when the gratification-danger-escape triad is applied as one unit to the five grasped-at heaps.",
     "when_not_to_apply": "Do not use the allure-and-drawback alternates in direct doctrinal translation, and do not re-solve the three terms separately per heap while the triad is running as a single formula.",
     "compound_inheritance": "blocked",
     "drift_risk": "Prevents the triad from being retranslated locally each time it appears, keeps nissaraṇa as escape rather than drifting toward release or liberation, and keeps the headword tied to wording the corpus actually uses."
