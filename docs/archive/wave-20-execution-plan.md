@@ -125,6 +125,7 @@ longer Majjhima texts.
    footprint: the gradual training from hearing the Dhamma to release, and
    why only then is the disciple sure (`hatthipad-` verified nine times,
    `nāgavan-` 15). It pairs with DN 2, held from Wave 19.
+   **Published 2026-12-20** as "The Elephant's Footprint".
 9. **MN 77, Mahāsakuludāyi Sutta.** 4,351 Pali words. Why the Buddha's
    disciples honor him: five qualities, then the methods of practice he has
    taught, including the ten kasiṇas, the eight spheres of mastery, and the

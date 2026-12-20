@@ -1,6 +1,6 @@
 # All Suttas
 
-All 136 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 137 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -25,6 +25,7 @@ All 136 translations, grouped by collection. If you would rather be guided, use 
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,182 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**Seven Relay Chariots**](mn24-rathavinita-sutta.md) — MN 24 · Rathavinīta Sutta · about 15 min · 2,696 words · Set 4. Seven stages of purification are like seven relay chariots.
 - [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,431 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
+- [**The Elephant's Footprint**](mn27-culahatthipadopama-sutta.md) — MN 27 · Cūḷahatthipadopama Sutta · about 18 min · 3,166 words · Set 3. One big footprint does not prove the elephant.
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,319 words · Set 3. A debater says some people train the body and others the mind.
 - [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 30 min · 5,378 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 19 min · 3,355 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.

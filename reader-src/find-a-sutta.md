@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 136 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 137 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -556,6 +556,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Dialogue · Long · about 39 min · 6,947 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="the elephant&#x27;s footprint mn 27 cūḷahatthipadopama sutta one big footprint does not prove the elephant. the buddha walks the whole training and shows where the disciple is finally sure. ethics and conduct · meditation">
+<h2><a href="../suttas/mn27-culahatthipadopama-sutta/">The Elephant&#x27;s Footprint</a></h2>
+<p class="sutta-card__reference">MN 27 · <span lang="pi">Cūḷahatthipadopama Sutta</span></p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 18 min · 3,166 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
+<p>One big footprint does not prove the elephant. The Buddha walks the whole training and shows where the disciple is finally sure.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="where enmity comes from dn 21 sakkapañha sutta sakka, king of the devas, asks why beings live with enmity. the buddha traces it back through envy and stinginess to thinking. ethics and conduct · mind and senses">
 <h2><a href="../suttas/dn21-sakkapanha-sutta/">Where Enmity Comes From</a></h2>

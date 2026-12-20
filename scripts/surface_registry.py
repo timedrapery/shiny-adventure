@@ -729,6 +729,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dn2-samannaphala-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn27",
+        label="MN 27",
+        main_relpath="docs/translations/mn27-culahatthipadopama-sutta.md",
+        notes_relpath="docs/translations/mn27-culahatthipadopama-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="dn15",
         label="DN 15",
         main_relpath="docs/translations/dn15-mahanidana-sutta.md",
@@ -1558,77 +1564,84 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "slightly skeptical point of view.",
         reader_title="What Does a Renunciant Gain?",
     ),
+    "mn27": ReaderMeta(
+        "Cūḷahatthipadopama Sutta", 3, 21,
+        "One big footprint does not prove the elephant. The Buddha "
+        "walks the whole training and shows where the disciple is "
+        "finally sure.",
+        reader_title="The Elephant's Footprint",
+    ),
     "dn21": ReaderMeta(
-        "Sakkapañha Sutta", 3, 21,
+        "Sakkapañha Sutta", 3, 22,
         "Sakka, king of the devas, asks why beings live with enmity. The "
         "Buddha traces it back through envy and stinginess to thinking.",
         reader_title="Where Enmity Comes From",
     ),
     "an10_60": ReaderMeta(
-        "Girimānanda Sutta", 3, 22,
+        "Girimānanda Sutta", 3, 23,
         "Ten recognitions taught to a sick monk. Practical and, unusually for "
         "this stage, comforting.",
         reader_title="Ten Recognitions for a Sick Monk",
     ),
     "an6_19": ReaderMeta(
-        "Maraṇassati Sutta", 3, 23,
+        "Maraṇassati Sutta", 3, 24,
         "Six monks say how they recollect death, each with less time than the "
         "last. The Buddha sorts the heedless from the heedful.",
         reader_title="Recollecting Death, One Breath at a Time",
     ),
     "mn39": ReaderMeta(
-        "Mahā-Assapura Sutta", 3, 24,
+        "Mahā-Assapura Sutta", 3, 25,
         "What actually makes someone a genuine renunciant, as opposed to "
         "someone who merely looks like one. Ethics and practice fused.",
         reader_title="What Makes a Genuine Renunciant?",
     ),
     "mn107": ReaderMeta(
-        "Gaṇakamoggallāna Sutta", 3, 25,
+        "Gaṇakamoggallāna Sutta", 3, 26,
         "The gradual training, step by step, told to an accountant, and "
         "why some who follow it reach the goal and some do not.",
         reader_title="One Step at a Time",
     ),
     "an6_55": ReaderMeta(
-        "Soṇa Sutta", 3, 26,
+        "Soṇa Sutta", 3, 27,
         "Soṇa has worked so hard he is ready to quit. The Buddha asks "
         "how a lute sounds when its strings are too tight or too loose.",
         reader_title="Tuning the Strings",
     ),
     "sn22_101": ReaderMeta(
-        "Vāsijaṭa Sutta", 3, 27,
+        "Vāsijaṭa Sutta", 3, 28,
         "Wishing for release does nothing; steady practice does the "
         "work. A hen sitting on her eggs, and a tool handle worn down "
         "too slowly to see.",
         reader_title="The Hen and the Adze Handle",
     ),
     "mn128": ReaderMeta(
-        "Upakkilesa Sutta", 3, 28,
+        "Upakkilesa Sutta", 3, 29,
         "After the quarrel at Kosambī, the Buddha visits three monks "
         "who live in harmony and tells them the eleven corruptions that "
         "made his light and collectedness fade.",
         reader_title="When the Light Fades",
     ),
     "mn113": ReaderMeta(
-        "Sappurisa Sutta", 3, 29,
+        "Sappurisa Sutta", 3, 30,
         "Twenty-six things a monk might be proud of, from family to deep "
         "meditation, and how a good person refuses to rank themselves by them.",
         reader_title="The Good Person and the Bad Person",
     ),
     "mn86": ReaderMeta(
-        "Aṅgulimāla Sutta", 3, 30,
+        "Aṅgulimāla Sutta", 3, 31,
         "A murderous bandit meets the Buddha, stops, and becomes a monk and "
         "then an arahant. A story about how far a person can change, and "
         "what they still carry.",
         reader_title="The Bandit Who Stopped",
     ),
     "sn46_51": ReaderMeta(
-        "Āhāra Sutta", 3, 31,
+        "Āhāra Sutta", 3, 32,
         "What feeds the hindrances that block practice, and what starves "
         "them. A closing, practical text for this stage.",
         reader_title="What Feeds and Starves the Hindrances",
     ),
     "sn46_1": ReaderMeta(
-        "Himavanta Sutta", 3, 32,
+        "Himavanta Sutta", 3, 33,
         "Nāgas grow big enough for the ocean by first growing on a mountain. "
         "Conduct is put in the mountain's place: it is what the seven "
         "awakening factors get large on.",
@@ -1982,12 +1995,12 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111", "mn27",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -2013,7 +2026,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

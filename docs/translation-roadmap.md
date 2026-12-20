@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 20 is under way.** The owner approved the
 [Wave 20 execution plan](archive/wave-20-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-Six of its eight texts are published, and MN 27 is next.
+Seven of its eight texts are published, and MN 77 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (136 texts)
+## Done so far (137 texts)
 
 ### Before the roadmap
 
@@ -233,6 +233,7 @@ Then apply these lessons from earlier waves:
 - `AN 4.111` Kesi Sutta (The Horse Trainer)
 - `AN 3.39` Sukhumāla Sutta (Three Kinds of Pride)
 - `SN 22.1` Nakulapitā Sutta (Sick in Body, Not in Heart)
+- `MN 27` Cūḷahatthipadopama Sutta (The Elephant's Footprint)
 
 ### Requested directly
 

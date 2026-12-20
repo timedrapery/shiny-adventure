@@ -974,7 +974,7 @@ Questions.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What Does a Renunciant Gain?](dn2-samannaphala-sutta.md)
+- [← The Elephant's Footprint](mn27-culahatthipadopama-sutta.md)
 - [All suttas](index.md)
 - [Ten Recognitions for a Sick Monk →](an10-60-giriminanda-sutta.md)
 
