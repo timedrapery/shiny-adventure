@@ -532,6 +532,11 @@ Current Iti 27 surfaces:
 - [iti27-mettabhavana-sutta.md](iti27-mettabhavana-sutta.md): main shareable translation text
 - [iti27-mettabhavana-sutta-notes.md](iti27-mettabhavana-sutta-notes.md): companion translator notes and rationale
 
+Current Iti 22 surfaces:
+
+- [iti22-metta-sutta.md](iti22-metta-sutta.md): main shareable translation text
+- [iti22-metta-sutta-notes.md](iti22-metta-sutta-notes.md): companion translator notes and rationale
+
 Current Dhp 1-20 surfaces:
 
 - [dhp1-20-yamakavagga.md](dhp1-20-yamakavagga.md): main shareable translation text

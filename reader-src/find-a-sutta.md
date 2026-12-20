@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 116 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 117 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -199,6 +199,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 456 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="do not be afraid of doing good iti 22 mettā sutta do not be afraid of doing good: the buddha recalls seven years of friendliness and the long good that came of giving, taming, and restraint. ethics and conduct">
+<h2><a href="../suttas/iti22-metta-sutta/">Do Not Be Afraid of Doing Good</a></h2>
+<p class="sutta-card__reference">Iti 22 · <span lang="pi">Mettā Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 328 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>Do not be afraid of doing good: the Buddha recalls seven years of friendliness and the long good that came of giving, taming, and restraint.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="friendliness for the snakes an 4.67 ahirāja sutta after a monk dies of a snakebite, the buddha teaches friendliness toward snakes and all creatures, with a protection chant. ethics and conduct · meditation">
 <h2><a href="../suttas/an4-67-ahiraja-sutta/">Friendliness for the Snakes</a></h2>

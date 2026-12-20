@@ -1,6 +1,6 @@
 # All Suttas
 
-All 116 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 117 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -116,6 +116,7 @@ All 116 translations, grouped by collection. If you would rather be guided, use 
 
 ## Itivuttaka (Iti) — the short sayings, in the Khuddaka Nikāya
 
+- [**Do Not Be Afraid of Doing Good**](iti22-metta-sutta.md) — Iti 22 · Mettā Sutta · about 2 min · 328 words · Set 2. Do not be afraid of doing good: the Buddha recalls seven years of friendliness and the long good that came of giving, taming, and restraint.
 - [**Brighter Than All the Stars**](iti27-mettabhavana-sutta.md) — Iti 27 · Mettābhāvanā Sutta · about 3 min · 456 words · Set 2. All other good deeds are not worth a sixteenth part of friendliness that frees the mind, as the moon outshines the stars.
 - [**The Two Nibbāna Elements**](iti44-nibbanadhatu-sutta.md) — Iti 44 · Nibbānadhātu Sutta · about 2 min · 345 words · Set 5. A short reference text defining the two nibbāna elements.
 - [**Taken Over by Views**](iti49-ditthigata-sutta.md) — Iti 49 · Diṭṭhigata Sutta · about 2 min · 310 words · Set 4. Two views can take over: clinging to continued becoming, or treating annihilation as peace.
