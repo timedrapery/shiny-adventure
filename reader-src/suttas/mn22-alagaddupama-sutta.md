@@ -638,7 +638,7 @@ The second discourse is finished.
 
 - [← Like a Lump of Foam](sn22-95-phenapindupama-sutta.md)
 - [All suttas](index.md)
-- [The Five Heaps →](sn22-48-khandha-sutta.md)
+- [Seven Relay Chariots →](mn24-rathavinita-sutta.md)
 
 </nav>
 

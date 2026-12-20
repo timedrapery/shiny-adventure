@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 128 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 129 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -619,6 +619,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,182 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="seven relay chariots mn 24 rathavinīta sutta seven stages of purification are like seven relay chariots. each one carries you to the next, and none of them is the goal. four truths and path">
+<h2><a href="../suttas/mn24-rathavinita-sutta/">Seven Relay Chariots</a></h2>
+<p class="sutta-card__reference">MN 24 · <span lang="pi">Rathavinīta Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 15 min · 2,696 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Seven stages of purification are like seven relay chariots. Each one carries you to the next, and none of them is the goal.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="the five heaps sn 22.48 khandha sutta what the five heaps actually are, stated directly. not-self">
 <h2><a href="../suttas/sn22-48-khandha-sutta/">The Five Heaps</a></h2>

@@ -120,6 +120,7 @@ longer Majjhima texts.
    carrying the traveler only to the next (`visuddhi` verified 28 times,
    `anupādā` 31, `sāriputt-` 18). It pairs with MN 22: the raft and the
    chariots are both for getting somewhere, not for holding.
+   **Published 2026-12-20** as "Seven Relay Chariots".
 9. **MN 8, Sallekha Sutta.** 1,471 Pali words. Mahācunda asks how to be
    rid of views; the Buddha lists 44 ways of effacement and says thinking
    of them already helps (`sallekh-` verified 64 times, `parinibbān-` 45,

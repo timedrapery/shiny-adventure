@@ -138,7 +138,7 @@ These are called the five grasped-at heaps."
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Snake and the Raft](mn22-alagaddupama-sutta.md)
+- [← Seven Relay Chariots](mn24-rathavinita-sutta.md)
 - [All suttas](index.md)
 - [Putting Down the Burden →](sn22-22-bhara-sutta.md)
 
