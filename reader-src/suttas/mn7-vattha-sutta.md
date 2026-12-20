@@ -199,14 +199,14 @@ When they feel satisfaction, the heart becomes collected.
 
 ### No Obstacle
 
-"Bhikkhus, a bhikkhu of such habits, such dhamma, and such discernment may
+"Bhikkhus, a bhikkhu of such habits, such qualities, and such discernment may
 eat almsfood of fine rice, with selected black grains, with many soups and
 many curries, and that will not be an obstacle.
 
 Suppose a stained and soiled cloth becomes pure and bright when it meets clear
 water, or gold becomes pure and bright when it enters a furnace mouth.
 
-In the same way, bhikkhus, a bhikkhu of such habits, such dhamma, and such
+In the same way, bhikkhus, a bhikkhu of such habits, such qualities, and such
 discernment may eat almsfood of fine rice, with selected black grains, with
 many soups and many curries, and that will not be an obstacle.
 
@@ -224,11 +224,11 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with kindness towards others: vast,
 expansive, measureless, without enmity and without ill will.
 
-"They pervade one direction with a heart filled with gladness for others, then the
-second, then the third, then the fourth. In the same way above, below, across,
-everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness for others: vast, expansive, measureless, without
-enmity and without ill will.
+"They pervade one direction with a heart filled with gladness for others, then
+the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with gladness for others: vast, expansive,
+measureless, without enmity and without ill will.
 
 "They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,
@@ -336,7 +336,7 @@ And Venerable Bhāradvāja became one of the arahants.
 The seventh discourse, the Vattha Sutta, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (36)</summary>
+<summary>Words used in this translation (35)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -360,8 +360,6 @@ The seventh discourse, the Vattha Sutta, is finished.
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>escape</dfn></dt>
@@ -418,7 +416,7 @@ The seventh discourse, the Vattha Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn7-vattha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3a943c4f`
+- **Text last revised:** 2026-12-20 · body version `9097f833`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%207) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -444,7 +442,6 @@ The seventh discourse, the Vattha Sutta, is finished.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.

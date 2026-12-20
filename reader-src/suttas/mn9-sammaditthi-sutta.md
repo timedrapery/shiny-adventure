@@ -336,7 +336,7 @@ There are these six classes of ignorant wanting:
 - ignorant wanting for smells
 - ignorant wanting for tastes
 - ignorant wanting for tangibles
-- ignorant wanting for dhammas
+- ignorant wanting for things
 
 This is called ignorant wanting.
 
@@ -633,7 +633,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn9-sammaditthi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5e51f675`
+- **Text last revised:** 2026-12-20 · body version `8276268a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%209) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

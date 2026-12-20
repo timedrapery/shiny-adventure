@@ -73,7 +73,7 @@ Bhikkhus, this is called the remembering strength.
 And what is the collectedness strength, bhikkhus?
 
 A noble disciple, quite secluded from sensuality, secluded from unwholesome
-dhammas, enters and remains in the first mental theme, with thinking and
+things, enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
@@ -167,7 +167,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-14-vitthata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6e379164`
+- **Text last revised:** 2026-12-20 · body version `2d5d3e44`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.14) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

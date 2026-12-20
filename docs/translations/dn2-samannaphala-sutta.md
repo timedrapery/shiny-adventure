@@ -419,10 +419,10 @@ unsurpassed guide for those fit for training, teacher of gods and humans,
 awakened, blessed.
 
 He has realized with direct knowledge this world, with its gods, Māras, and
-Brahmās, this generation with its renunciants and brahmins, rulers and people, and
-he makes it known to others. He teaches a Dhamma that is good in the beginning,
-good in the middle, and good in the end, meaningful and well-phrased. He
-reveals a holy life that is completely full and pure.
+Brahmās, this generation with its renunciants and brahmins, rulers and people,
+and he makes it known to others. He teaches a Dhamma that is good in the
+beginning, good in the middle, and good in the end, meaningful and well-phrased.
+He reveals a holy life that is completely full and pure.
 
 A householder, a householder's child, or someone born in a good family hears
 that Dhamma. Hearing it, they gain confidence in the Tathāgata and reflect:
@@ -439,8 +439,8 @@ forth from the lay life to homelessness.
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
 undertaking the training rules. They act skillfully by body and speech, are
-purified in livelihood, are accomplished in good habits, guard the faculties, have
-remembering and clear knowing, and are content.
+purified in livelihood, are accomplished in good habits, guard the faculties,
+have remembering and clear knowing, and are content.
 
 ### Good Habits
 
@@ -533,7 +533,8 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless satisfaction within. That is how a bhikkhu is accomplished in good habits.
+blameless satisfaction within. That is how a bhikkhu is accomplished in good
+habits.
 
 ### Guarding the Faculties
 
@@ -546,7 +547,7 @@ restraint, guard the eye-faculty, and keep it restrained.
 
 The same applies when hearing a sound with the ear, smelling an odor with the
 nose, tasting a flavor with the tongue, experiencing a touch with the body,
-and knowing a dhamma with the mind.
+and knowing a thing with the mind.
 
 When they have this noble guarding of the faculties, they experience unsullied
 satisfaction within. That is how a bhikkhu guards the faculties.
@@ -625,14 +626,14 @@ regards that as:
 - freedom
 - a place of safety
 
-Seeing that the hindrances have been abandoned, gladness arises. For someone
-who is glad, joy arises. When the mind is joyful, the body becomes
-calm. When the body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
+Seeing that the hindrances have been abandoned, gladness arises. For someone who
+is glad, joy arises. When the mind is joyful, the body becomes calm. When the
+body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
 collected.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 
@@ -648,8 +649,8 @@ dripping.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with joy and satisfaction born of seclusion.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Second Mental Theme
 
@@ -671,8 +672,8 @@ water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with joy and satisfaction born of collectedness.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Third Mental Theme
 
@@ -693,8 +694,8 @@ them remains untouched by cool water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with satisfaction free of joy.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Fourth Mental Theme
 
@@ -712,8 +713,8 @@ that no part of the whole body remains uncovered by the white cloth.
 In the same way, a bhikkhu sits suffusing this very body with a pure and
 bright heart.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Knowledge and Seeing
 
@@ -736,8 +737,8 @@ thread.'
 In the same way, a bhikkhu understands this body and this knowing as they
 really are.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### A Mind-Made Body
 
@@ -760,8 +761,8 @@ drawn out from the other.
 In the same way, from this body they create another body, formed, mind-made,
 complete in all its larger and smaller limbs, lacking no faculty.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Psychic Powers
 
@@ -787,8 +788,8 @@ each could make from the material whatever kind of item they wished.
 
 In the same way, a bhikkhu wields many kinds of psychic power.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Divine Ear
 
@@ -807,8 +808,8 @@ sound of horns, kettledrums, and tom-toms.'
 In the same way, a bhikkhu hears both kinds of sounds, human and divine,
 whether far or near.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Knowing Others' Hearts
 
@@ -843,8 +844,8 @@ they would know: 'There is no blemish in me.'
 In the same way, a bhikkhu understands the hearts of other beings and
 individuals after encompassing them with their own heart.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Recollecting Past Lives
 
@@ -877,8 +878,8 @@ silent like that. From there I returned home.'
 In the same way, a bhikkhu recollects many kinds of past lives, with aspects
 and particulars.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Divine Eye
 
@@ -911,8 +912,8 @@ roads, and sitting in the square, and knowing exactly what they are doing.
 In the same way, a bhikkhu sees beings passing away and reappearing according
 to their kamma.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Wearing Away of the Outflows
 
@@ -950,8 +951,8 @@ fish swimming or staying still, and would know exactly what is there.
 In the same way, a bhikkhu directly understands the wearing away of the
 outflows.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones. And there is no other fruit of the
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones. And there is no other fruit of the
 renunciant life visible in this very life better or finer than this."
 
 ### Ajātasattu Takes Refuge

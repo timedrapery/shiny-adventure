@@ -281,7 +281,7 @@ good person.
 ### Mental Themes and Formless Spheres
 
 Furthermore, bhikkhus, a bad person, quite secluded from sensuality, secluded
-from unwholesome dhammas, enters and remains in the first mental theme, with
+from unwholesome things, enters and remains in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 They reflect: 'I have attained the first mental theme, but these other
 bhikkhus have not.' Because of attaining the first mental theme, they praise

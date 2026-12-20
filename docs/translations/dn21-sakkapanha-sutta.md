@@ -234,8 +234,9 @@ Buddha's feet."'
 "When I had said this, Bhūjati said to me, 'Good sir, it is not the right
 time to see the Buddha. The Buddha is in seclusion.'
 
-"'Well then, sister, when the Buddha has come out of that collectedness, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
-ministers and retinue, bows his head at the Buddha's feet."'
+"'Well then, sister, when the Buddha has come out of that collectedness, greet
+the Buddha with my words: "Bhante, Sakka, lord of devas, with his ministers and
+retinue, bows his head at the Buddha's feet."'
 
 "I hope that sister greeted the Buddha for me, Bhante? Does the Buddha
 remember what that sister said?"
@@ -828,7 +829,7 @@ Then Sakka touched the earth with his hand and cried out three times:
 >
 > "Homage to that Buddha, the arahant, the fully awakened one!"
 
-While this answer was being given, the stainless, immaculate dhamma eye
+While this answer was being given, the stainless, immaculate Dhamma eye
 arose in Sakka, lord of devas: "Whatever has the nature to arise, all that
 has the nature to be quenched." It arose too in eighty thousand other devas.
 

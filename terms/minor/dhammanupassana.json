@@ -3,17 +3,18 @@
   "normalized_term": "dhammanupassana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "contemplation of dhammas",
-  "preferred_translation": "contemplation of dhammas",
+  "literal_meaning": "contemplation of things",
+  "preferred_translation": "contemplation of things",
   "alternative_translations": [
+    "contemplation of dhammas",
     "dhamma contemplation"
   ],
   "discouraged_translations": [
     "doctrinal study"
   ],
   "untranslated_preferred": false,
-  "definition": "Contemplation of dhammas in the satipaṭṭhāna framework.",
-  "notes": "Use this record for the dhamma branch of satipaṭṭhāna. Keep dhammas untranslated by default here so the branch does not get narrowed to abstract doctrine-talk or generic mental objects.",
+  "definition": "Contemplation of things in the satipaṭṭhāna framework.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): lower-case dhammas are things, so this is 'contemplation of things' and the refrain reads 'observing things among things'. The paragraph below records the earlier reasoning. Use this record for the dhamma branch of satipaṭṭhāna. Keep dhammas untranslated by default here so the branch does not get narrowed to abstract doctrine-talk or generic mental objects.",
   "related_terms": [
     "dhamma",
     "satipatthana",
@@ -22,7 +23,7 @@
   "example_phrases": [
     {
       "pali": "dhammesu dhammānupassī viharati",
-      "translation": "one remains observing dhammas among dhammas",
+      "translation": "one remains observing things among things",
       "notes": "Shows the standard satipaṭṭhāna formula.",
       "source": "DN 22"
     }

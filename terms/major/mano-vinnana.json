@@ -13,7 +13,7 @@
     "thought"
   ],
   "untranslated_preferred": false,
-  "definition": "Knowing arising dependent on the mental faculty and dhammas.",
+  "definition": "Knowing arising dependent on the mental faculty and things.",
   "notes": "The project prefers mind-knowing because it preserves the analytical relation between mano and viññāṇa while aligning with the updated treatment of viññāṇa as knowing. Mind-consciousness remains an acceptable alternate where continuity with familiar doctrinal English matters. The OSF glossary confirms mind-knowing as the house default for this viññāṇa compound.",
   "context_rules": [
     {
@@ -42,7 +42,7 @@
   "example_phrases": [
     {
       "pali": "mano ca paṭicca dhamme ca uppajjati manoviññāṇaṃ",
-      "translation": "dependent on the thinking mind and dhammas, mind-knowing arises",
+      "translation": "dependent on the thinking mind and things, mind-knowing arises",
       "notes": "Shows the standard sense-base formula.",
       "source": "MN 148"
     }

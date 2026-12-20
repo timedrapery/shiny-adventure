@@ -149,7 +149,7 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 

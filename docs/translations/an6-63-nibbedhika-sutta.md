@@ -161,7 +161,7 @@ again.' That is what was said, and this is why it was said.
 recognition again.' That is what was said. Why was it said?
 
 There are these six kinds of recognition, bhikkhus: recognition of visible
-forms, of sounds, of smells, of tastes, of tangibles, and of dhammas.
+forms, of sounds, of smells, of tastes, of tangibles, and of things.
 
 And where does recognition come from?
 
@@ -170,7 +170,7 @@ Bhikkhus, contact is where recognition comes from.
 And what are the differences among kinds of recognition?
 
 Recognition of visible forms is one thing, recognition of sounds another, of
-smells another, of tastes another, of tangibles another, of dhammas another.
+smells another, of tastes another, of tangibles another, of things another.
 This is called the differences among kinds of recognition.
 
 And what is the result of recognition?

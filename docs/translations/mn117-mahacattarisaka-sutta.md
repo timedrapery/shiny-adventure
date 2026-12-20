@@ -346,11 +346,11 @@ side.
 
 ### The Great Forty Cannot Be Rolled Back
 
-"This dhamma exposition called 'The Great Forty' has been set rolling, and it
+"This Dhamma exposition called 'The Great Forty' has been set rolling, and it
 cannot be rolled back by any renunciant or brahmin, any god, Māra, Brahmā, or
 anyone at all in the world.
 
-"If any renunciant or brahmin should imagine that this dhamma exposition
+"If any renunciant or brahmin should imagine that this Dhamma exposition
 called
 'The Great Forty' ought to be criticized and rejected, then already in this
 very life ten legitimate grounds for rebuttal and criticism would come upon
@@ -392,7 +392,7 @@ brahmins of wrong knowledge.
 "If they criticize right release, then they honor and praise renunciants and
 brahmins of wrong release.
 
-"If any renunciant or brahmin should think that this dhamma exposition called
+"If any renunciant or brahmin should think that this Dhamma exposition called
 'The
 Great Forty' ought to be criticized and rejected, then already in this very
 life these ten legitimate grounds of rebuttal and criticism would come upon

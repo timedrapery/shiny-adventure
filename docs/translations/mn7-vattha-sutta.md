@@ -192,14 +192,14 @@ When they feel satisfaction, the heart becomes collected.
 
 ### No Obstacle
 
-"Bhikkhus, a bhikkhu of such habits, such dhamma, and such discernment may
+"Bhikkhus, a bhikkhu of such habits, such qualities, and such discernment may
 eat almsfood of fine rice, with selected black grains, with many soups and
 many curries, and that will not be an obstacle.
 
 Suppose a stained and soiled cloth becomes pure and bright when it meets clear
 water, or gold becomes pure and bright when it enters a furnace mouth.
 
-In the same way, bhikkhus, a bhikkhu of such habits, such dhamma, and such
+In the same way, bhikkhus, a bhikkhu of such habits, such qualities, and such
 discernment may eat almsfood of fine rice, with selected black grains, with
 many soups and many curries, and that will not be an obstacle.
 
@@ -217,11 +217,11 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with kindness towards others: vast,
 expansive, measureless, without enmity and without ill will.
 
-"They pervade one direction with a heart filled with gladness for others, then the
-second, then the third, then the fourth. In the same way above, below, across,
-everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness for others: vast, expansive, measureless, without
-enmity and without ill will.
+"They pervade one direction with a heart filled with gladness for others, then
+the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with gladness for others: vast, expansive,
+measureless, without enmity and without ill will.
 
 "They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,

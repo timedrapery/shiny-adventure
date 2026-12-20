@@ -15,7 +15,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Seven Ways to Handle What Erodes the Mind**](mn2-sabbasava-sutta.md) — MN 2 · Sabbāsava Sutta · about 13 min · 2,184 words · Set 3. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development.
 - [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the colour comes out wrong.
 - [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,448 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
-- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,837 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
+- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,840 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?
 - [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,459 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,770 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
@@ -31,7 +31,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,039 words · Set 3. The longer advice to Rāhula.
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,803 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
-- [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,397 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
+- [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,400 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
 - [**The Bandit Who Stopped**](mn86-angulimala-sutta.md) — MN 86 · Aṅgulimāla Sutta · about 14 min · 2,483 words · Set 3. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant.
 - [**Household Life or Renunciant Life?**](mn99-subha-sutta.md) — MN 99 · Subha Sutta · about 22 min · 3,870 words · Set 5. A dialogue defending renunciant life against a brahmin's claim that household life is better.
 - [**The Good Person and the Bad Person**](mn113-sappurisa-sutta.md) — MN 113 · Sappurisa Sutta · about 21 min · 3,698 words · Set 3. Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.
@@ -41,9 +41,9 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Emptiness, Step by Step**](mn121-culasunnata-sutta.md) — MN 121 · Cūḷasuññata Sutta · about 12 min · 2,053 words · Set 3. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
 - [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,241 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
-- [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six sense gates.
+- [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,425 words · Set 5. A technical analysis of the six sense gates.
 - [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,487 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
-- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,062 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
+- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,063 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 

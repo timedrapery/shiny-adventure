@@ -165,7 +165,7 @@ again.' That is what was said, and this is why it was said.
 recognition again.' That is what was said. Why was it said?
 
 There are these six kinds of recognition, bhikkhus: recognition of visible
-forms, of sounds, of smells, of tastes, of tangibles, and of dhammas.
+forms, of sounds, of smells, of tastes, of tangibles, and of things.
 
 And where does recognition come from?
 
@@ -174,7 +174,7 @@ Bhikkhus, contact is where recognition comes from.
 And what are the differences among kinds of recognition?
 
 Recognition of visible forms is one thing, recognition of sounds another, of
-smells another, of tastes another, of tangibles another, of dhammas another.
+smells another, of tastes another, of tangibles another, of things another.
 This is called the differences among kinds of recognition.
 
 And what is the result of recognition?
@@ -399,7 +399,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a1e0af8f`
+- **Text last revised:** 2026-12-20 · body version `3744a513`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

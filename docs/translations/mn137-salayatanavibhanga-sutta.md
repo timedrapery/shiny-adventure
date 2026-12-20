@@ -66,7 +66,7 @@ That is why it was said.
 "'The six external sense fields should be known' was said. Why was that said?
 
 'The form field, sound field, smell field, taste field, tangible field, and
-dhamma field: these are the six external sense fields to be known.'
+field of things: these are the six external sense fields to be known.'
 
 That is why it was said.
 
@@ -100,8 +100,8 @@ dynamic balance.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-When someone knows a dhamma with the mind, they mentally explore a dhamma that
-supports gladness, a dhamma that supports distress, and a dhamma that supports
+When someone knows a thing with the mind, they mentally explore a thing that
+supports gladness, a thing that supports distress, and a thing that supports
 dynamic balance.
 
 So there are six explorations of gladness, six explorations of distress, and
@@ -131,10 +131,10 @@ gladness is called gladness tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-For dhammas knowable by the mind that are wished for, loved, agreeable,
+For things knowable by the mind that are wished for, loved, agreeable,
 delightful, charming, and bound up with worldly bait, gladness arises either
 when a person obtains them, when they reflect on having obtained them, or when
-they recall dhammas once obtained but now past, ended, and changed. That kind
+they recall things once obtained but now past, ended, and changed. That kind
 of gladness is called gladness tied to the household life.
 
 These are the six gladnesses tied to the household life.
@@ -151,8 +151,8 @@ renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.'
 Gladness arises from that. That kind of gladness is called gladness tied to
 renunciation.
@@ -171,10 +171,10 @@ That kind of distress is called distress tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-For dhammas knowable by the mind that are wished for, loved, agreeable,
+For things knowable by the mind that are wished for, loved, agreeable,
 delightful, charming, and bound up with worldly bait, distress arises either
 when a person does not obtain them, when they reflect on not having obtained
-them, or when they recall dhammas once obtained but now past, ended, and
+them, or when they recall things once obtained but now past, ended, and
 changed. That kind of distress is called distress tied to the household life.
 
 These are the six distresses tied to the household life.
@@ -195,8 +195,8 @@ renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.' Then
 they arouse longing for the unsurpassed releases: 'When will I enter and remain
 in that field where the noble ones now enter and remain?'
@@ -218,10 +218,10 @@ it is called dynamic balance tied to the household life.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing a dhamma with the mind, dynamic balance arises in a foolish,
+Knowing a thing with the mind, dynamic balance arises in a foolish,
 confused, ordinary, unlearned person who has not conquered the bounds or the
 results and does not see the danger. That dynamic balance does not go beyond
-the dhamma. So it is called dynamic balance tied to the household life.
+the thing. So it is called dynamic balance tied to the household life.
 
 These are the six dynamic balances tied to the household life.
 
@@ -237,10 +237,10 @@ called dynamic balance tied to renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of dhammas, someone sees
-with right discernment as they have come to be: 'Dhammas before and dhammas
+Knowing the inconstancy, change, fading, and quenching of things, someone sees
+with right discernment as they have come to be: 'Things before and things
 now, all of them are inconstant, dissatisfactory, and subject to change.'
-Dynamic balance arises from that. That dynamic balance goes beyond the dhamma.
+Dynamic balance arises from that. That dynamic balance goes beyond the thing.
 So it is called dynamic balance tied to renunciation.
 
 These are the six dynamic balances tied to renunciation.

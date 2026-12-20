@@ -86,11 +86,11 @@ cognize: do you have desire, passion, or affection for them?"
 
 "No, Bhante."
 
-"Here, Mālukyaputta, among phenomena that are seen, heard, sensed, and
+"Here, Mālukyaputta, among things that are seen, heard, sensed, and
 cognized: in the seen there will be only the seen, in the heard only the
 heard, in the sensed only the sensed, and in the cognized only the cognized.
 
-"When, for you, Mālukyaputta, among phenomena that are seen, heard, sensed,
+"When, for you, Mālukyaputta, among things that are seen, heard, sensed,
 and cognized, in the seen there is only the seen, in the heard only the heard,
 in the sensed only the sensed, and in the cognized only the cognized, then,
 Mālukyaputta, you will not be with it. When you are not with it, you will not
@@ -376,7 +376,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-95-malukyaputta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0c8bdc39`
+- **Text last revised:** 2026-12-20 · body version `35f1daf9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.95) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

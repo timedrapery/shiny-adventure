@@ -122,7 +122,7 @@ There are these six classes of ignorant wanting:
 - ignorant wanting for smells
 - ignorant wanting for tastes
 - ignorant wanting for tangibles
-- ignorant wanting for dhammas
+- ignorant wanting for things
 
 This is called ignorant wanting."
 
@@ -320,7 +320,7 @@ Buddha had said.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `fc4ef6c2`
+- **Text last revised:** 2026-12-20 · body version `6ff3d8b5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -43,7 +43,7 @@ developed and kept developing, leads to living in satisfaction in this very
 life?
 
 Here, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded from
-unwholesome dhammas, enters and remains in the first mental theme, with
+unwholesome things, enters and remains in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of
 seclusion.
 

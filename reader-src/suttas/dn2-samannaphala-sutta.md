@@ -427,10 +427,10 @@ unsurpassed guide for those fit for training, teacher of gods and humans,
 awakened, blessed.
 
 He has realized with direct knowledge this world, with its gods, Māras, and
-Brahmās, this generation with its renunciants and brahmins, rulers and people, and
-he makes it known to others. He teaches a Dhamma that is good in the beginning,
-good in the middle, and good in the end, meaningful and well-phrased. He
-reveals a holy life that is completely full and pure.
+Brahmās, this generation with its renunciants and brahmins, rulers and people,
+and he makes it known to others. He teaches a Dhamma that is good in the
+beginning, good in the middle, and good in the end, meaningful and well-phrased.
+He reveals a holy life that is completely full and pure.
 
 A householder, a householder's child, or someone born in a good family hears
 that Dhamma. Hearing it, they gain confidence in the Tathāgata and reflect:
@@ -447,8 +447,8 @@ forth from the lay life to homelessness.
 Once gone forth, they live restrained by restraint in the pātimokkha, of good
 conduct and proper resort, seeing danger in the slightest fault, training by
 undertaking the training rules. They act skillfully by body and speech, are
-purified in livelihood, are accomplished in good habits, guard the faculties, have
-remembering and clear knowing, and are content.
+purified in livelihood, are accomplished in good habits, guard the faculties,
+have remembering and clear knowing, and are content.
 
 ### Good Habits
 
@@ -541,7 +541,8 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless satisfaction within. That is how a bhikkhu is accomplished in good habits.
+blameless satisfaction within. That is how a bhikkhu is accomplished in good
+habits.
 
 ### Guarding the Faculties
 
@@ -554,7 +555,7 @@ restraint, guard the eye-faculty, and keep it restrained.
 
 The same applies when hearing a sound with the ear, smelling an odor with the
 nose, tasting a flavor with the tongue, experiencing a touch with the body,
-and knowing a dhamma with the mind.
+and knowing a thing with the mind.
 
 When they have this noble guarding of the faculties, they experience unsullied
 satisfaction within. That is how a bhikkhu guards the faculties.
@@ -633,14 +634,14 @@ regards that as:
 - freedom
 - a place of safety
 
-Seeing that the hindrances have been abandoned, gladness arises. For someone
-who is glad, joy arises. When the mind is joyful, the body becomes
-calm. When the body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
+Seeing that the hindrances have been abandoned, gladness arises. For someone who
+is glad, joy arises. When the mind is joyful, the body becomes calm. When the
+body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
 collected.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 
@@ -656,8 +657,8 @@ dripping.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with joy and satisfaction born of seclusion.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Second Mental Theme
 
@@ -679,8 +680,8 @@ water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with joy and satisfaction born of collectedness.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Third Mental Theme
 
@@ -701,8 +702,8 @@ them remains untouched by cool water.
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
 with satisfaction free of joy.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Fourth Mental Theme
 
@@ -720,8 +721,8 @@ that no part of the whole body remains uncovered by the white cloth.
 In the same way, a bhikkhu sits suffusing this very body with a pure and
 bright heart.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Knowledge and Seeing
 
@@ -744,8 +745,8 @@ thread.'
 In the same way, a bhikkhu understands this body and this knowing as they
 really are.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### A Mind-Made Body
 
@@ -768,8 +769,8 @@ drawn out from the other.
 In the same way, from this body they create another body, formed, mind-made,
 complete in all its larger and smaller limbs, lacking no faculty.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Psychic Powers
 
@@ -795,8 +796,8 @@ each could make from the material whatever kind of item they wished.
 
 In the same way, a bhikkhu wields many kinds of psychic power.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Divine Ear
 
@@ -815,8 +816,8 @@ sound of horns, kettledrums, and tom-toms.'
 In the same way, a bhikkhu hears both kinds of sounds, human and divine,
 whether far or near.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Knowing Others' Hearts
 
@@ -851,8 +852,8 @@ they would know: 'There is no blemish in me.'
 In the same way, a bhikkhu understands the hearts of other beings and
 individuals after encompassing them with their own heart.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### Recollecting Past Lives
 
@@ -885,8 +886,8 @@ silent like that. From there I returned home.'
 In the same way, a bhikkhu recollects many kinds of past lives, with aspects
 and particulars.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Divine Eye
 
@@ -919,8 +920,8 @@ roads, and sitting in the square, and knowing exactly what they are doing.
 In the same way, a bhikkhu sees beings passing away and reappearing according
 to their kamma.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones.
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones.
 
 ### The Wearing Away of the Outflows
 
@@ -958,8 +959,8 @@ fish swimming or staying still, and would know exactly what is there.
 In the same way, a bhikkhu directly understands the wearing away of the
 outflows.
 
-Great king, this too is a fruit of the renunciant life visible in this very life,
-better and finer than the former ones. And there is no other fruit of the
+Great king, this too is a fruit of the renunciant life visible in this very
+life, better and finer than the former ones. And there is no other fruit of the
 renunciant life visible in this very life better or finer than this."
 
 ### Ajātasattu Takes Refuge
@@ -1015,7 +1016,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (62)</summary>
+<summary>Words used in this translation (61)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -1059,8 +1060,6 @@ Buddha had said.
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn></dt>
@@ -1149,7 +1148,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bd8fb529`
+- **Text last revised:** 2026-12-20 · body version `5bfb5374`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1187,7 +1186,6 @@ Buddha had said.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.

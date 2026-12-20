@@ -87,6 +87,11 @@ above verse 288.
 - Verses 286 to 289 turn from the path to death, which does not wait for
   plans. The chapter ends by telling the wise to clear the path quickly.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

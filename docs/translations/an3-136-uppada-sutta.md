@@ -35,9 +35,9 @@ it down, and makes it plain: 'All that has been put together is
 unsatisfactory.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All phenomena are not-self. A
+the pattern, the regularity of the pattern. All things are not-self. A
 Tathāgata awakens to this and breaks through to it. Once he has, he tells it,
 teaches it, makes it known, sets it out, reveals it, breaks it down, and makes
-it plain: 'All phenomena are not-self.'"
+it plain: 'All things are not-self.'"
 
 The fourth discourse is finished.

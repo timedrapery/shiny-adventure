@@ -332,7 +332,7 @@ There are these six classes of ignorant wanting:
 - ignorant wanting for smells
 - ignorant wanting for tastes
 - ignorant wanting for tangibles
-- ignorant wanting for dhammas
+- ignorant wanting for things
 
 This is called ignorant wanting.
 

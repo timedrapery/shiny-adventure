@@ -71,7 +71,8 @@ is the condition for birth.'
 If, when asked, 'Is there becoming because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for becoming?' they should answer, 'Grasping is the condition for becoming.'
+If they ask, 'What is the condition for becoming?' they should answer, 'Grasping
+is the condition for becoming.'
 
 If, when asked, 'Is there grasping because of this conditionality?'
 they should answer, 'There is.'
@@ -164,10 +165,10 @@ this is the condition for birth, namely becoming.
 This is the way to understand how grasping is the condition for
 becoming.
 
-If there were no grasping at all, in any way, of anyone anywhere -
-grasping at sensuality, grasping at views, grasping at habits and
-observances, or grasping at self-doctrine - then with grasping wholly absent, with the quenching of grasping, would
-becoming be found?"
+If there were no grasping at all, in any way, of anyone anywhere - grasping at
+sensuality, grasping at views, grasping at habits and observances, or grasping
+at self-doctrine - then with grasping wholly absent, with the quenching of
+grasping, would becoming be found?"
 
 "No, bhante."
 
@@ -178,10 +179,11 @@ this is the condition for becoming, namely grasping.
 
 "It was said, 'Ignorant wanting is the condition for grasping.'
 
-This is the way to understand how ignorant wanting is the condition for grasping.
+This is the way to understand how ignorant wanting is the condition for
+grasping.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
-ignorant wanting for forms, sounds, smells, tastes, tangibles, or dhammas -
+ignorant wanting for forms, sounds, smells, tastes, tangibles, or things -
 then with ignorant wanting wholly absent, with the quenching of ignorant
 wanting, would grasping be found?"
 
@@ -221,11 +223,11 @@ depending on fixation, possession;
 depending on possession, stinginess;
 depending on stinginess, guarding.
 
-Because of guarding, many bad, unwholesome dhammas come to be: taking up rods,
+Because of guarding, many bad, unwholesome things come to be: taking up rods,
 taking up weapons, quarrels, fights, disputes, accusations, divisive speech,
 and false speech.
 
-"It was said, 'Because of guarding, many bad, unwholesome dhammas come to be:
+"It was said, 'Because of guarding, many bad, unwholesome things come to be:
 taking up rods, taking up weapons, quarrels, fights, disputes, accusations,
 divisive speech, and false speech.'
 
@@ -233,12 +235,12 @@ This is the way to understand this.
 
 If there were no guarding at all, in any way, of anyone anywhere, then with
 guarding wholly absent, with the quenching of guarding, would those many bad,
-unwholesome dhammas come to be?"
+unwholesome things come to be?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for the arising of those many bad, unwholesome dhammas,
+this is the condition for the arising of those many bad, unwholesome things,
 namely guarding.
 
 "It was said, 'Depending on stinginess, guarding.'
@@ -328,7 +330,7 @@ quenching of ignorant wanting, would searching be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for searching, namely ignorant wanting.
 
-So, Ānanda, these two dhammas meet at the two aspects of feeling.
+So, Ānanda, these two things meet at the two aspects of feeling.
 
 ### Contact as Condition for Feeling
 

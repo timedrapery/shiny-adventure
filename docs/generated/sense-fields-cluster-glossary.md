@@ -16,7 +16,7 @@
 | Field | gandhāyatana | odor sense field | odors as field | odor base |
 | Field | rasāyatana | taste sense field | tastes as field | taste base |
 | Field | phoṭṭhabbāyatana | tangible sense field | tangibles as field | touch base |
-| Field | dhammāyatana | dhamma sense field | phenomena cognitive realm | dhamma base |
+| Field | dhammāyatana | sense field of things | dhamma sense field, phenomena cognitive realm | dhamma base |
 | Contact | cakkhusamphassa | eye-contact | contact at the eye | eye sensation |
 | Contact | sotasamphassa | ear-contact | contact at the ear | ear sensation |
 | Contact | ghānasamphassa | nose-contact | contact at the nose | nose sensation |

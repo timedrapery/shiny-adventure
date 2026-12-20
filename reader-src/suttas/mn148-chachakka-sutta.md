@@ -7,7 +7,7 @@
 
 *MN 148, the Chachakka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,062 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,063 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -39,7 +39,7 @@ There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 The Buddha said this:
 
-"Bhikkhus, I will teach you a dhamma good in the beginning, good in the
+"Bhikkhus, I will teach you a Dhamma good in the beginning, good in the
 middle, and good in the end, meaningful and well-worded. I will make known
 the complete and purified holy life, namely: the six sets of six.
 
@@ -72,7 +72,7 @@ This is the first set of six.
 What did that refer to?
 
 The form sense field, the sound sense field, the smell sense field, the taste
-sense field, the tangible sense field, and the dhamma sense field.
+sense field, the tangible sense field, and the sense field of things.
 
 "'The six external sense fields are to be known': that was said because of this.
 
@@ -92,7 +92,7 @@ Dependent on tongue and tastes, tongue-knowing arises.
 
 Dependent on body and tangibles, body-knowing arises.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises.
+Dependent on the thinking mind and things, mind-knowing arises.
 
 "'The six classes of knowing are to be known': that was said because of this.
 
@@ -117,7 +117,7 @@ three is contact.
 Dependent on body and tangibles, body-knowing arises. The meeting of the
 three is contact.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting of
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
 the three is contact.
 
 "'The six classes of contact are to be known': that was said because of this.
@@ -143,7 +143,7 @@ three is contact. Contact is the condition for feeling.
 Dependent on body and tangibles, body-knowing arises. The meeting of the three
 is contact. Contact is the condition for feeling.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling.
 
 "'The six classes of feeling are to be known': that was said because
@@ -162,7 +162,7 @@ condition for ignorant wanting.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling. Feeling is the
 condition for ignorant wanting.
 
@@ -261,16 +261,16 @@ So it would not hold to say: 'mind is self.'
 
 So mind is not-self.
 
-If anyone were to say, 'dhammas are self,' that would not hold.
+If anyone were to say, 'things are self,' that would not hold.
 
-The arising and vanishing of dhammas are evident.
+The arising and vanishing of things are evident.
 
-If the arising and vanishing of dhammas are evident to someone, it would
+If the arising and vanishing of things are evident to someone, it would
 follow: 'My self arises and vanishes.'
 
-So it would not hold to say: 'dhammas are self.'
+So it would not hold to say: 'things are self.'
 
-So mind is not-self; dhammas are not-self.
+So mind is not-self; things are not-self.
 
 If anyone were to say, 'mind-knowing is self,' that would not hold.
 
@@ -281,7 +281,7 @@ follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'mind-knowing is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self.
+So mind is not-self; things are not-self; mind-knowing is not-self.
 
 If anyone were to say, 'mind-contact is self,' that would not hold.
 
@@ -292,7 +292,7 @@ follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'mind-contact is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self.
 
 If anyone were to say, 'feeling is self,' that would not hold.
@@ -304,7 +304,7 @@ would follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'feeling is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self.
 
 If anyone were to say, 'ignorant wanting is self,' that would not hold.
@@ -316,7 +316,7 @@ would follow: 'My self arises and vanishes.'
 
 So it would not hold to say: 'ignorant wanting is self.'
 
-So mind is not-self; dhammas are not-self; mind-knowing is not-self;
+So mind is not-self; things are not-self; mind-knowing is not-self;
 mind-contact is not-self; feeling is not-self; ignorant wanting is
 not-self."
 
@@ -347,7 +347,7 @@ tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
 They regard mind like this: 'This is mine, I am this, this is my self.'
 
-They regard dhammas like this: 'This is mine, I am this, this is my self.'
+They regard things like this: 'This is mine, I am this, this is my self.'
 
 They regard mind-knowing like this: 'This is mine, I am this, this is my self.'
 
@@ -391,7 +391,7 @@ tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 They regard mind like this: 'This is not mine, I am not this, this is not my
 self.'
 
-They regard dhammas like this: 'This is not mine, I am not this, this is not my
+They regard things like this: 'This is not mine, I am not this, this is not my
 self.'
 
 They regard mind-knowing like this: 'This is not mine, I am not this, this is
@@ -438,7 +438,7 @@ dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
@@ -497,7 +497,7 @@ possibility that they will make an end of dissatisfaction in this very life.
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
+Dependent on the thinking mind and things, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
@@ -536,7 +536,7 @@ feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
 tongue-contact, feeling, and ignorant wanting; and for body,
 tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
-They become disenchanted with mind, with dhammas, with mind-knowing, with mind-
+They become disenchanted with mind, with things, with mind-knowing, with mind-
 contact, with feeling, and with ignorant wanting.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
@@ -567,8 +567,8 @@ released from the outflows through not grasping at anything.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
+<dt><dfn>Dhamma</dfn></dt>
+<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>disenchantment</dfn></dt>
 <dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -623,7 +623,7 @@ released from the outflows through not grasping at anything.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `fed8c014`
+- **Text last revised:** 2026-12-20 · body version `c742579d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -644,7 +644,7 @@ released from the outflows through not grasping at anything.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
+*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.

@@ -98,7 +98,7 @@ dissatisfying nor satisfying.'
 
 ### Discernment and Knowing
 
-"Friend, discernment and knowing: are these dhammas mixed together or
+"Friend, discernment and knowing: are these things mixed together or
 separate? And is it possible to take them apart, again and again, and
 describe the difference between them?"
 
@@ -109,11 +109,11 @@ between them.
 For what someone discerns, friend, they know; and what they know, they
 discern.
 
-That is why these dhammas are mixed together, not separate, and why it is not
+That is why these things are mixed together, not separate, and why it is not
 possible to take them apart, again and again, and describe the difference
 between them."
 
-"Friend, discernment and knowing: these dhammas are mixed together, not
+"Friend, discernment and knowing: these things are mixed together, not
 separate. What then is the difference between them?"
 
 "Friend, discernment and knowing are mixed together, not separate. Of these,
@@ -155,7 +155,7 @@ recognition."
 
 ### Feeling, Recognition, and Knowing
 
-"Friend, feeling, recognition, and knowing: are these dhammas mixed
+"Friend, feeling, recognition, and knowing: are these things mixed
 together or separate? And is it possible to take them apart, again and again,
 and describe the difference between them?"
 
@@ -166,7 +166,7 @@ the difference between them.
 For what someone feels, friend, they recognize; and what they recognize, they
 know.
 
-That is why these dhammas are mixed together, not separate, and why it is not
+That is why these things are mixed together, not separate, and why it is not
 possible to take them apart, again and again, and describe the difference
 between them."
 
@@ -180,9 +180,9 @@ sphere of boundless space can be reached as 'space is boundless'; the sphere
 of boundless knowing can be reached as 'knowing is boundless'; and the sphere
 of nothingness can be reached as 'there is nothing.'"
 
-"Friend, with what does someone discern a dhamma that can be reached?"
+"Friend, with what does someone discern a thing that can be reached?"
 
-"Friend, someone discerns a dhamma that can be reached with the eye of
+"Friend, someone discerns a thing that can be reached with the eye of
 discernment."
 
 "Friend, what is the purpose of discernment?"
@@ -207,8 +207,8 @@ and benefit?"
 as its fruit and benefit, and release through discernment as its fruit and
 benefit.
 
-Friend, right view is supported by good habits, supported by learning, supported by
-discussion, supported by tranquility, and supported by insight.
+Friend, right view is supported by good habits, supported by learning, supported
+by discussion, supported by tranquility, and supported by insight.
 
 By these five factors, friend, right view is supported when it has release of
 heart as its fruit and benefit, and release through discernment as its fruit
@@ -235,7 +235,7 @@ quenched, renewed becoming does not arise in the future."
 
 "Friend, what is the first mental theme?"
 
-"Friend, quite secluded from sensuality, secluded from unwholesome dhammas, a
+"Friend, quite secluded from sensuality, secluded from unwholesome things, a
 bhikkhu enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
@@ -338,44 +338,43 @@ flame, and its flame appears depending on its light.
 Friend, in just the same way, vitality remains depending on warmth, and warmth
 remains depending on vitality."
 
-### Forces of Vitality and Felt Dhammas
+### Forces of Vitality and Felt Things
 
-"Friend, are the forces of vitality the very same as the dhammas that are
-felt, or are the forces of vitality one thing and the dhammas that are felt
+"Friend, are the forces of vitality the very same as the things that are
+felt, or are the forces of vitality one thing and the things that are felt
 another?"
 
-"Friend, the forces of vitality are not the very same as the dhammas that
+"Friend, the forces of vitality are not the very same as the things that
 are felt.
 
-For if the forces of vitality were the very same as the dhammas that are
+For if the forces of vitality were the very same as the things that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
 the cessation of recognition and feeling.
 
-It is because the forces of vitality are one thing and the dhammas that are
+It is because the forces of vitality are one thing and the things that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
 entered the cessation of recognition and feeling."
 
 ### When the Body Is Left Behind
 
-"How many dhammas must leave this body, friend, before it lies discarded and
+"How many things must leave this body, friend, before it lies discarded and
 cast aside like an unfeeling log?"
 
-"Friend, when three dhammas leave this body -- vitality, warmth, and knowing
+"Friend, when three things leave this body -- vitality, warmth, and knowing
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
 and a bhikkhu who has entered the cessation of recognition and feeling?"
 
-"Friend, for someone who has died and passed away, what puts the body together has
-ceased and subsided, what puts speech together has ceased and subsided, what puts
-the heart together has ceased and subsided, vitality is exhausted, warmth is stilled,
-and the faculties are broken up.
+"Friend, for someone who has died and passed away, what puts the body together
+has ceased and subsided, what puts speech together has ceased and subsided, what
+puts the heart together has ceased and subsided, vitality is exhausted, warmth
+is stilled, and the faculties are broken up.
 
 For a bhikkhu who has entered the cessation of recognition and feeling, what
-puts the body together has ceased and subsided, what puts
-speech together has ceased and subsided, what puts the heart together has ceased and
-subsided, but vitality is not exhausted, warmth is not stilled, and the
-faculties are bright.
+puts the body together has ceased and subsided, what puts speech together has
+ceased and subsided, what puts the heart together has ceased and subsided, but
+vitality is not exhausted, warmth is not stilled, and the faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
 a bhikkhu who has entered the cessation of recognition and feeling."
@@ -430,18 +429,18 @@ heart."
 
 "Friend, there is the measureless release of heart, the release of heart through
 nothingness, the release of heart through emptiness, and the signless release
-of heart. Are these dhammas different in meaning and different in letter, or
+of heart. Are these things different in meaning and different in letter, or
 are they one in meaning and different only in letter?"
 
 "Friend, there is the measureless release of heart, the release of heart through
 nothingness, the release of heart through emptiness, and the signless release
-of heart. There is a mode of exposition, friend, by which these dhammas are
+of heart. There is a mode of exposition, friend, by which these things are
 different in meaning and different in letter;
 
-and there is a mode of exposition, friend, by which these dhammas are one in
+and there is a mode of exposition, friend, by which these things are one in
 meaning and different only in letter.
 
-Friend, what is the mode of exposition by which these dhammas are different in
+Friend, what is the mode of exposition by which these things are different in
 meaning and different in letter?
 
 Friend, a bhikkhu pervades one direction with a heart filled with
@@ -486,12 +485,12 @@ signless collectedness.
 
 Friend, this is called the signless release of heart.
 
-Friend, this is the mode of exposition by which these dhammas are different in
+Friend, this is the mode of exposition by which these things are different in
 meaning and different in letter.
 
 ### One in Meaning, Different Only in Letter
 
-Friend, what is the mode of exposition by which these dhammas are one in
+Friend, what is the mode of exposition by which these things are one in
 meaning and different only in letter?
 
 Friend, passion is a maker of measurement; aversion is a maker of measurement;
@@ -533,7 +532,7 @@ is declared the foremost.
 And that unshakable release of heart is empty of passion, empty of aversion,
 empty of delusion.
 
-Friend, this is the mode of exposition by which these dhammas are one in
+Friend, this is the mode of exposition by which these things are one in
 meaning and different only in letter."
 
 ### Closing
@@ -544,7 +543,7 @@ Venerable Mahākoṭṭhika was satisfied and delighted in what Venerable Sārip
 had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (47)</summary>
+<summary>Words used in this translation (46)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -568,8 +567,6 @@ had said.
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
@@ -648,7 +645,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7e4fe9cc`
+- **Text last revised:** 2026-12-20 · body version `a44f7942`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -675,7 +672,6 @@ had said.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.

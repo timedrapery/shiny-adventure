@@ -156,7 +156,7 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
+Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
 with joy and satisfaction born of seclusion.
 
@@ -383,7 +383,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `951f8aec`
+- **Text last revised:** 2026-12-20 · body version `b58df4e3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

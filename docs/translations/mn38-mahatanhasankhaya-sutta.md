@@ -720,7 +720,7 @@ of doubtful thinking.
 
 They have abandoned these five hindrances, the corruptions of the heart
 that weaken discernment. Then, quite secluded from sensuality, secluded from
-unwholesome dhammas, they enter and remain in the first mental theme, with
+unwholesome things, they enter and remain in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and

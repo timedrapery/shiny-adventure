@@ -63,7 +63,8 @@ But bhikkhus, you might think: 'We have conscience and concern. That is enough
 more for us to do.' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to do.'
+goal — do not let the renunciant's goal decline while there is still more to
+do.'
 
 And what more is there to do?
 
@@ -75,7 +76,8 @@ But bhikkhus, you might think: 'We have conscience and concern; our bodily
 conduct is pure. That is enough …' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to do.'
+goal — do not let the renunciant's goal decline while there is still more to
+do.'
 
 And what more is there to do?
 
@@ -194,7 +196,8 @@ renunciant's goal has been reached; there is nothing more for us to do.' And you
 might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to do.'
+goal — do not let the renunciant's goal decline while there is still more to
+do.'
 
 ### Settling Into Seclusion
 
@@ -290,7 +293,7 @@ freedom, and safe ground.
 
 Giving up these five hindrances — corruptions of the heart that
 weaken discernment — quite secluded from sensuality, secluded from unwholesome
-dhammas, they enter and remain in the first mental theme, with thinking and
+things, they enter and remain in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with joy and
@@ -407,10 +410,10 @@ is the arising of dissatisfaction.' They truly understand: 'This is the
 quenching of dissatisfaction.' They truly understand: 'This is the method
 of practice leading to the quenching of dissatisfaction.'
 
-They truly understand: 'These are the outflows.' They truly understand: 'This
-is the arising of outflows.' They truly understand: 'This is the quenching of
-outflows.' They truly understand: 'This is the method of practice leading to the quenching
-of outflows.'
+They truly understand: 'These are the outflows.' They truly understand: 'This is
+the arising of outflows.' They truly understand: 'This is the quenching of
+outflows.' They truly understand: 'This is the method of practice leading to the
+quenching of outflows.'
 
 Knowing and seeing in this way, the heart is released from the outflow
 of sensual desire, released from the outflow of becoming, released from the
@@ -429,8 +432,8 @@ They would think: 'This lake is clear, limpid, and undisturbed. There are the
 oysters and shells, pebbles and gravel, and schools of fish moving about or
 keeping still.'
 
-In the same way, a bhikkhu truly understands: 'This is dissatisfaction … this
-is the method of practice leading to the quenching of dissatisfaction.' They truly
+In the same way, a bhikkhu truly understands: 'This is dissatisfaction … this is
+the method of practice leading to the quenching of dissatisfaction.' They truly
 understand: 'These are the outflows … there is no more of this state of being.'
 
 ### Seven Titles Explained
@@ -571,7 +574,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c055cdf0`
+- **Text last revised:** 2026-12-20 · body version `b63966ff`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

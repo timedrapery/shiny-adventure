@@ -247,8 +247,9 @@ Buddha's feet."'
 "When I had said this, Bhūjati said to me, 'Good sir, it is not the right
 time to see the Buddha. The Buddha is in seclusion.'
 
-"'Well then, sister, when the Buddha has come out of that collectedness, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
-ministers and retinue, bows his head at the Buddha's feet."'
+"'Well then, sister, when the Buddha has come out of that collectedness, greet
+the Buddha with my words: "Bhante, Sakka, lord of devas, with his ministers and
+retinue, bows his head at the Buddha's feet."'
 
 "I hope that sister greeted the Buddha for me, Bhante? Does the Buddha
 remember what that sister said?"
@@ -841,7 +842,7 @@ Then Sakka touched the earth with his hand and cried out three times:
 >
 > "Homage to that Buddha, the arahant, the fully awakened one!"
 
-While this answer was being given, the stainless, immaculate dhamma eye
+While this answer was being given, the stainless, immaculate Dhamma eye
 arose in Sakka, lord of devas: "Whatever has the nature to arise, all that
 has the nature to be quenched." It arose too in eighty thousand other devas.
 
@@ -850,7 +851,7 @@ Buddha answered them. That is why this discourse is called Sakka's
 Questions.
 
 <details class="reader-terms">
-<summary>Words used in this translation (48)</summary>
+<summary>Words used in this translation (47)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -886,8 +887,6 @@ Questions.
 <dd>A name for nibbāna: what does not die, because it was never born.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
-<dt><dfn>dhamma</dfn></dt>
-<dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>disenchantment</dfn></dt>
 <dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
 <dt><dfn>doubt</dfn></dt>
@@ -956,7 +955,7 @@ Questions.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn21-sakkapanha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5bf270e0`
+- **Text last revised:** 2026-12-20 · body version `c643fc43`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2021) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -989,7 +988,6 @@ Questions.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[deathless]: A name for nibbāna: what does not die, because it was never born.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
