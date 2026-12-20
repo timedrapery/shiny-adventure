@@ -9,9 +9,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 **Wave 15 is complete.** The owner approved its queue on 2026-12-17. All eight of
 its texts are published. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
-completed one. **Wave 16 is under way.** The owner approved the
+completed one. **Wave 16 is published.** The owner approved the
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) on 2026-12-18.
-Seven of its eight texts are published, and MN 135 is next.
+All eight of its texts are published. A fresh audit for Wave 17 is next.
 
 ## How we choose the next texts
 
@@ -53,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (105 texts)
+## Done so far (106 texts)
 
 ### Before the roadmap
 
@@ -200,6 +200,7 @@ Then apply these lessons from earlier waves:
 - `SN 12.65` Nagara Sutta (The Ancient City)
 - `MN 62` Mahārāhulovāda Sutta (A Mind Like the Earth)
 - `MN 41` Sāleyyaka Sutta (Ten Ways of Acting Well)
+- `MN 135` Cūḷakammavibhaṅga Sutta (Heirs to Our Actions)
 
 ### Requested directly
 

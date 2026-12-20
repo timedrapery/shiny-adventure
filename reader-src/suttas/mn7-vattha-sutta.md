@@ -427,7 +427,7 @@ The seventh discourse, the Vattha Sutta, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Ten Ways of Acting Well](mn41-saleyyaka-sutta.md)
+- [← Heirs to Our Actions](mn135-culakammavibhanga-sutta.md)
 - [All suttas](index.md)
 - [May All Beings Be Happy →](snp1-8-metta-sutta.md)
 

@@ -366,7 +366,7 @@ The first discourse is finished.
 
 - [← Eight Streams of Benefit](an8-39-abhisanda-sutta.md)
 - [All suttas](index.md)
-- [The Dirty Cloth →](mn7-vattha-sutta.md)
+- [Heirs to Our Actions →](mn135-culakammavibhanga-sutta.md)
 
 </nav>
 

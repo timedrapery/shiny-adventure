@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 135, the Cūḷakammavibhaṅga Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "Heirs to Our Actions", with an
+  introduction, in set 2 after MN 41. The corpus is now 106 texts. Wave 16
+  item 8 is complete, and all eight Wave 16 texts are published.
 - MN 41, the Sāleyyaka Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Ten Ways of Acting Well", with an introduction,
   in set 2 after AN 8.39. The corpus is now 105 texts. Wave 16 item 7 is
@@ -767,7 +771,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 105 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 106 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
