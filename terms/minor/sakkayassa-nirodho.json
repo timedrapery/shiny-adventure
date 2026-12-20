@@ -37,10 +37,17 @@
       "translation": "the quenching of personality",
       "notes": "Shows the formula line tied to the five grasped-at heaps by the governing sakkāya entry.",
       "source": "SN 22.105"
+    },
+    {
+      "pali": "sakkāyanirodho",
+      "translation": "the quenching of personality",
+      "notes": "Running text: Dhammadinnā defines the quenching of personality as the fading and quenching of ignorant wanting.",
+      "source": "MN 44"
     }
   ],
   "sutta_references": [
-    "SN 22.105"
+    "SN 22.105",
+    "MN 44"
   ],
   "translation_policy": {
     "default_scope": "Use this as the standard wording for the quenching side of the governed sakkāya arising-and-quenching pair, where personality is treated through the five grasped-at heaps.",

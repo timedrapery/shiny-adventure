@@ -8,6 +8,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Seven orphan term records now cite the published text that already shows
+  them in running text: `paṭigha-anusaya` and `avijjā-anusaya` (MN 44),
+  `kāmarāga-anusaya` and `vicikicchā-anusaya` (MN 64), and
+  `sakkāyassa samudayo`, `sakkāyassa nirodho`, and `katamo ca, bhikkhave,
+  sakkāyo` (MN 44). The orphan count goes from 59 to 52. Wave 19 item 1 is
+  complete.
 - MN 72, the Aggivaccha Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "The Fire That Went Out", with an introduction,
   in set 1 after MN 63. The corpus is now 122 texts. Wave 18 item 8 is
@@ -333,6 +339,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Seven orphan term records now cite the published text that already shows
+  them in running text: `paṭigha-anusaya` and `avijjā-anusaya` (MN 44),
+  `kāmarāga-anusaya` and `vicikicchā-anusaya` (MN 64), and
+  `sakkāyassa samudayo`, `sakkāyassa nirodho`, and `katamo ca, bhikkhave,
+  sakkāyo` (MN 44). The orphan count goes from 59 to 52. Wave 19 item 1 is
+  complete.
 - Tests for `scripts/mkdocs_hooks.py`, `scripts/repair_guidance.py`, and
   `scripts/term_store.py`.
 - Added a governed plain-English translation of MN 113, Sappurisa Sutta (The

@@ -16,10 +16,17 @@
       "translation": "the underlying tendency toward sensual passion",
       "notes": "Shows a named member of the latent-tendency family.",
       "source": "AN 7.11"
+    },
+    {
+      "pali": "kāmarāgānusayo",
+      "translation": "the underlying tendency toward sensual passion",
+      "notes": "Running text: a tender infant has no sensual desire, yet the underlying tendency lies underneath.",
+      "source": "MN 64"
     }
   ],
   "sutta_references": [
-    "AN 7.11"
+    "AN 7.11",
+    "MN 64"
   ],
   "tags": [
     "core-doctrine",
