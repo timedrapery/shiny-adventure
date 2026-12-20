@@ -14,7 +14,7 @@
   rendered `discernment`; `jhāna` is rendered `mental theme`; `pīti` and
   `sukha` are rendered `joy` and `satisfaction`; `ekaggatā` is rendered
   `directness`; `upekkhā` is rendered `dynamic balance`; `citta` is rendered
-  `heart`; and `chanda` is rendered `desire`.
+  `heart`; and `chanda` is rendered `wise wanting`.
 - This edition is the control surface for the five faculties. Each faculty is
   defined here by what a noble disciple actually does, not by a definition of
   the abstract noun, and the translation keeps that shape.
@@ -58,19 +58,19 @@ A noble disciple lives with aroused energy for the abandoning of unwholesome
 qualities and the taking up of wholesome qualities — steadfast, firm in
 exertion, not putting down the burden with respect to wholesome qualities.
 
-They generate desire for the non-arising of unarisen harmful, unwholesome
+They generate wise wanting for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves.
 
-They generate desire for the abandoning of arisen harmful, unwholesome
+They generate wise wanting for the abandoning of arisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves.
 
-They generate desire for the arising of unarisen wholesome qualities; they
+They generate wise wanting for the arising of unarisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
-They generate desire for the continuation, non-confusion, increase,
+They generate wise wanting for the continuation, non-confusion, increase,
 abundance, development, and fulfilment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.

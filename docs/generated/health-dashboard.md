@@ -83,7 +83,7 @@ That was measured and abandoned — see the note in
 | Measure | Value |
 | --- | --- |
 | Documents declaring renderings | 127 |
-| Declared renderings | 882 |
+| Declared renderings | 881 |
 | Findings | 1 |
 
 | Document | Headword | Kind | Declared | Preferred |

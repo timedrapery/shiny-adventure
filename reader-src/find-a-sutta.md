@@ -658,14 +658,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the four bases of power sn 51.13 chandasamādhi sutta one short formula, stated four times, defining the four bases of power. useful mainly as a reference for how the effort formula is built. meditation">
 <h2><a href="../suttas/sn51-13-chandasamadhi-sutta/">The Four Bases of Power</a></h2>
 <p class="sutta-card__reference">SN 51.13 · <span lang="pi">Chandasamādhi Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 521 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 537 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>One short formula, stated four times, defining the four bases of power. Useful mainly as a reference for how the effort formula is built.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the five faculties sn 48.10 dutiyavibhaṅga sutta five definitions, one per faculty, each written as something a person does rather than something they have. the shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set. meditation">
 <h2><a href="../suttas/sn48-10-dutiyavibhanga-sutta/">The Five Faculties</a></h2>
 <p class="sutta-card__reference">SN 48.10 · <span lang="pi">Dutiyavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 637 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 641 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Five definitions, one per faculty, each written as something a person does rather than something they have. The shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set.</p>
 </article>
@@ -700,7 +700,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the four truths in detail mn 141 saccavibhaṅga sutta the four noble truths again, now in full analytical detail rather than the compressed form from stage 2. four truths and path">
 <h2><a href="../suttas/mn141-saccavibhanga-sutta/">The Four Truths in Detail</a></h2>
 <p class="sutta-card__reference">MN 141 · <span lang="pi">Saccavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,486 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,487 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.</p>
 </article>
