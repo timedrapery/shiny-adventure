@@ -262,7 +262,7 @@ reverend, let us lead this community together.'
 with himself, and honored me with high honor.
 
 "Then I thought: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna, but only as far as
+quenching, calming, higher knowing, awakening, or nibbāna, but only as far as
 rebirth in the sphere of nothingness.'
 
 "Not satisfied with that teaching, I became disenchanted with it and left.
@@ -325,7 +325,7 @@ community.'
 teacher, and honored me with high honor.
 
 "Then I thought: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna, but only as far as
+quenching, calming, higher knowing, awakening, or nibbāna, but only as far as
 rebirth in the sphere of neither-recognition-nor-non-recognition.'
 
 "Not satisfied with that teaching, I became disenchanted with it and left.
@@ -781,7 +781,7 @@ his seat, and left.
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (49)</summary>
+<summary>Words used in this translation (48)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -803,8 +803,6 @@ The sixth discourse is finished.
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
@@ -889,7 +887,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `811acf71`
+- **Text last revised:** 2026-12-20 · body version `9dce4cb8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -915,7 +913,6 @@ The sixth discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.

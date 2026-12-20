@@ -61,12 +61,12 @@ Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
-not go by the apparent competence of a speaker; and do not think 'This renunciant
-is our teacher.'
+not go by the apparent competence of a speaker; and do not think 'This
+renunciant is our teacher.'
 
 But when you know for yourselves: 'These things are unwholesome, blameworthy,
 criticized by those with discernment; when taken up and undertaken they lead to
-harm and suffering' — then give them up.
+harm and dissatisfaction' — then give them up.
 
 ### The Three Roots of Harm
 
@@ -78,7 +78,7 @@ or for their harm?"
 "When greed seizes a person and takes over their heart, they kill living
 creatures, take what is not given, go to another's partner, speak falsely, and
 encourage others to do likewise. That brings them long-lasting harm and
-suffering."
+dissatisfaction."
 
 "Yes, Bhante."
 
@@ -90,7 +90,7 @@ welfare or for their harm?"
 "When aversion seizes a person and takes over their heart, they kill
 living creatures, take what is not given, go to another's partner, speak
 falsely, and encourage others to do likewise. That brings them long-lasting
-harm and suffering."
+harm and dissatisfaction."
 
 "Yes, Bhante."
 
@@ -102,7 +102,7 @@ welfare or for their harm?"
 "When delusion seizes a person and takes over their heart, they kill
 living creatures, take what is not given, go to another's partner, speak
 falsely, and encourage others to do likewise. That brings them long-lasting
-harm and suffering."
+harm and dissatisfaction."
 
 "Yes, Bhante."
 
@@ -118,21 +118,21 @@ harm and suffering."
 
 "Criticized by those with discernment, Bhante."
 
-"When taken up and undertaken, do they lead to harm and suffering, or not? How
-do you see this?"
+"When taken up and undertaken, do they lead to harm and dissatisfaction, or not?
+How do you see this?"
 
-"When taken up and undertaken, they lead to harm and suffering. That is how we
-see it."
+"When taken up and undertaken, they lead to harm and dissatisfaction. That is
+how we see it."
 
 "So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmission; do
 not go by lineage; do not go by hearsay; do not go by scriptural authority; do
 not go by logical argumentation; do not go by inference; do not go by thinking
-through the apparent reasons; do not go by agreeing with a view after
-reflecting on it; do not go by the apparent competence of a speaker; and do not
-think "This renunciant is our teacher." But when you know for yourselves — "These
-things are unwholesome, blameworthy, criticized by those with discernment; when
-taken up and undertaken they lead to harm and suffering" — then give them up.'
-That is what I said, and this is why I said it.
+through the apparent reasons; do not go by agreeing with a view after reflecting
+on it; do not go by the apparent competence of a speaker; and do not think "This
+renunciant is our teacher." But when you know for yourselves — "These things are
+unwholesome, blameworthy, criticized by those with discernment; when taken up
+and undertaken they lead to harm and dissatisfaction" — then give them up.' That
+is what I said, and this is why I said it.
 
 ### The Three Roots of Welfare
 
@@ -140,8 +140,8 @@ Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
-not go by the apparent competence of a speaker; and do not think 'This renunciant
-is our teacher.'
+not go by the apparent competence of a speaker; and do not think 'This
+renunciant is our teacher.'
 
 But when you know for yourselves: 'These things are wholesome, blameless,
 praised by those with discernment; when taken up and undertaken they lead to
@@ -205,11 +205,11 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with kindness towards others: vast,
 expansive, measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with gladness for others, then the second,
-then the third, then the fourth. In the same way above, below, across,
-everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness for others: vast, expansive, measureless, without
-enmity and without ill will.
+They pervade one direction with a heart filled with gladness for others, then
+the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with gladness for others: vast, expansive,
+measureless, without enmity and without ill will.
 
 They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,
@@ -231,8 +231,8 @@ result — then in this very life I keep myself free of enmity, free of ill will
 untroubled and happy.' This is the second consolation won.
 
 'If bad things do come to those who do bad — I have no harmful intention toward
-anyone. Not doing any bad action, how could suffering reach me?' This is the
-third consolation won.
+anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
+the third consolation won.
 
 'If bad things do not come to those who do bad — then I see myself pure on both
 sides.' This is the fourth consolation won.
@@ -253,8 +253,8 @@ result — then in this very life I keep myself free of enmity, free of ill will
 untroubled and happy.' This is the second consolation won.
 
 'If bad things do come to those who do bad — I have no harmful intention toward
-anyone. Not doing any bad action, how could suffering reach me?' This is the
-third consolation won.
+anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
+the third consolation won.
 
 'If bad things do not come to those who do bad — then I see myself pure on both
 sides.' This is the fourth consolation won.

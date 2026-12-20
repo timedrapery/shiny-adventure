@@ -34,7 +34,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports keeping quenching available as the house default for nirodha in the third truth rather than yielding to ungoverned cessation-shorthand."
+      "scope": "Supports keeping quenching available as the house default for nirodha in the third truth rather than yielding to ungoverned quenching-shorthand."
     },
     {
       "source": "SN 56.11",
@@ -44,9 +44,9 @@
   ],
   "translation_policy": {
     "default_scope": "Use 'noble truth of quenching' as the default naming line for the third truth unless a recorded explanatory context explicitly licenses a narrower alternate from the governed nirodha headword.",
-    "when_not_to_apply": "Do not let the line collapse into vague cessation-language or into generic positivity detached from the governed quenching of taṇhā.",
+    "when_not_to_apply": "Do not let the line collapse into vague quenching-language or into generic positivity detached from the governed quenching of taṇhā.",
     "compound_inheritance": "blocked",
-    "drift_risk": "Prevents the third truth from drifting into uncontrolled cessation-language and keeps it tied to the repo's quenching default."
+    "drift_risk": "Prevents the third truth from drifting into uncontrolled quenching-language and keeps it tied to the repo's quenching default."
   },
   "tags": [
     "core-doctrine",

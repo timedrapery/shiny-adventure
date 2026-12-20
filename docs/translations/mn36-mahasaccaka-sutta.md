@@ -253,7 +253,7 @@ reverend, let us lead this community together.'
 with himself, and honored me with high honor.
 
 "Then I thought: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna, but only as far as
+quenching, calming, higher knowing, awakening, or nibbāna, but only as far as
 rebirth in the sphere of nothingness.'
 
 "Not satisfied with that teaching, I became disenchanted with it and left.
@@ -316,7 +316,7 @@ community.'
 teacher, and honored me with high honor.
 
 "Then I thought: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna, but only as far as
+quenching, calming, higher knowing, awakening, or nibbāna, but only as far as
 rebirth in the sphere of neither-recognition-nor-non-recognition.'
 
 "Not satisfied with that teaching, I became disenchanted with it and left.

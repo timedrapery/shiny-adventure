@@ -48,7 +48,7 @@
     },
     {
       "context": "In OSF four-noble-truths exposition where the standard doctrinal formula is being named in familiar teaching language",
-      "rendering": "cessation",
+      "rendering": "quenching",
       "notes": "Use this as a primary-source-backed alternate elevated by Dhammarato usage, but not as the house default."
     },
     {
@@ -137,7 +137,7 @@
       "source": "Dhammarato quotes profile",
       "priority": "osf-house",
       "kind": "context-rule",
-      "scope": "Supports cessation language in four-truth framing without displacing the house default."
+      "scope": "Supports quenching language in four-truth framing without displacing the house default."
     },
     {
       "source": "Buddhadasa usage profile",
@@ -160,10 +160,10 @@
   ],
   "translation_policy": {
     "default_scope": "Use quenching as the default in core doctrinal treatment and linked -nirodha compounds unless a narrower rule overrides it.",
-    "when_not_to_apply": "Do not alternate between quenching and cessation inside the same doctrinal frame, chain formula, or linked -nirodha family without an explicit reason. Treat cessation, stop, and end as controlled OSF-facing alternates, not as an unrestricted default. Do not replace nirodha with khaya-language by habit.",
+    "when_not_to_apply": "Do not alternate between quenching and quenching inside the same doctrinal frame, chain formula, or linked -nirodha family without an explicit reason. Treat quenching, stop, and end as controlled OSF-facing alternates, not as an unrestricted default. Do not replace nirodha with khaya-language by habit.",
     "compound_inheritance": "inherit",
-    "drift_risk": "Prevents rough OSF cessation-shorthand from erasing the repo's quenching default or collapsing nirodha into khaya, annihilation, or generic ending-language."
+    "drift_risk": "Prevents rough OSF quenching-shorthand from erasing the repo's quenching default or collapsing nirodha into khaya, annihilation, or generic ending-language."
   },
   "status": "stable",
-  "version_notes": "Strengthened in the OSF reconciliation pass to classify OSF cessation-language as tolerated explanatory alternate while preserving quenching as the house default, then extended again in the correct noble practice pass to allow immediate OSF practice explanation without changing the default."
+  "version_notes": "Strengthened in the OSF reconciliation pass to classify OSF quenching-language as tolerated explanatory alternate while preserving quenching as the house default, then extended again in the correct noble practice pass to allow immediate OSF practice explanation without changing the default."
 }

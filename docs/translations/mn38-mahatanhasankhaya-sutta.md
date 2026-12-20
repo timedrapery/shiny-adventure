@@ -99,7 +99,7 @@ of wholesome and unwholesome actions here and there."
 man, have I not said in many ways that knowing is dependently arisen? Without a
 condition there is no arising of knowing. But you, stupid man, by your wrong
 grasp, misrepresent me, harm yourself, and accumulate much demerit. That will
-be for your long-lasting harm and suffering."
+be for your long-lasting harm and dissatisfaction."
 
 Then the Buddha said to the bhikkhus: "What do you think, bhikkhus? Has
 this bhikkhu Sāti kindled even a spark of warmth in this teaching and
@@ -126,7 +126,7 @@ dependently arisen. Without a condition there is no arising of knowing."
 In many ways I have told you that knowing is dependently arisen. Without a
 condition there is no arising of knowing. But still this bhikkhu Sāti
 misrepresents me by his wrong grasp, harms himself, and accumulates much
-demerit. That will be for his long-lasting harm and suffering.
+demerit. That will be for his long-lasting harm and dissatisfaction.
 
 Bhikkhus, whatever knowing arises depending on a condition, it is reckoned by
 that very condition. Knowing that arises in dependence on eye and sights is
@@ -166,7 +166,7 @@ Do you see, bhikkhus, that this has come to be?"
 "Yes, Bhante."
 
 "Do you see that when that nutriment ceases, what has come to be is subject to
-cessation?"
+quenching?"
 
 "Yes, Bhante."
 
@@ -179,7 +179,7 @@ cessation?"
 "Yes, Bhante."
 
 "Does doubt arise in someone who is uncertain whether, when that nutriment
-ceases, what has come to be is subject to cessation?"
+ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -194,7 +194,7 @@ arose from nutriment?"
 "Yes, Bhante."
 
 "Is doubt given up in someone who sees clearly with right discernment that when
-that nutriment ceases, what has come to be is subject to cessation?"
+that nutriment ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -207,7 +207,7 @@ that nutriment ceases, what has come to be is subject to cessation?"
 "Yes, Bhante."
 
 "Are you without doubt as to whether, when that nutriment ceases, what has
-come to be is subject to cessation?"
+come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -221,7 +221,7 @@ nutriment?"
 "Yes, Bhante."
 
 "Have you truly seen clearly with right discernment that when that nutriment
-ceases, what has come to be is subject to cessation?"
+ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -395,17 +395,17 @@ distress, and despair to arise.
 
 This is how this entire mass of dissatisfaction originates.
 
-### The Cessation Chain
+### The Quenching Chain
 
-With the remainderless fading and cessation of ignorance, putting things
-together ceases. With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense gates cease. With the cessation of the six sense
-gates, contact ceases. With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, grasping ceases. With the cessation of
-grasping, becoming ceases. With the cessation of becoming, birth
-ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
+With the remainderless fading and quenching of ignorance, putting things
+together ceases. With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases. With the quenching of
+name-and-form, the six sense gates cease. With the quenching of the six sense
+gates, contact ceases. With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases. With the
+quenching of ignorant wanting, grasping ceases. With the quenching of
+grasping, becoming ceases. With the quenching of becoming, birth
+ceases. With the quenching of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
@@ -476,19 +476,19 @@ ceases, does putting things together cease, or not?"
 stands here."
 
 "Well said, bhikkhus! Both you and I say this. When this does not exist, this
-does not come to be; from the cessation of this, this ceases — that is:
+does not come to be; from the quenching of this, this ceases — that is:
 
-With the cessation of ignorance, putting things together ceases.
-With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases.
-With the cessation of name-and-form, the six sense gates cease.
-With the cessation of the six sense gates, contact ceases.
-With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases.
-With the cessation of ignorant wanting, grasping ceases.
-With the cessation of grasping, becoming ceases.
-With the cessation of becoming, birth ceases.
-With the cessation of birth, ageing and death, sorrow, lamentation, pain,
+With the quenching of ignorance, putting things together ceases.
+With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases.
+With the quenching of name-and-form, the six sense gates cease.
+With the quenching of the six sense gates, contact ceases.
+With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases.
+With the quenching of ignorant wanting, grasping ceases.
+With the quenching of grasping, becoming ceases.
+With the quenching of becoming, birth ceases.
+With the quenching of birth, ageing and death, sorrow, lamentation, pain,
 distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
@@ -748,9 +748,9 @@ unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling they
 experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the cessation of relishing, grasping ceases; with the cessation of
-grasping, becoming ceases; with the cessation of becoming, birth ceases; with
-the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+ceases. With the quenching of relishing, grasping ceases; with the quenching of
+grasping, becoming ceases; with the quenching of becoming, birth ceases; with
+the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
@@ -764,9 +764,9 @@ those arisen bad, unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling they
 experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the cessation of relishing, grasping ceases; with the cessation of
-grasping, becoming ceases; with the cessation of becoming, birth ceases; with
-the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+ceases. With the quenching of relishing, grasping ceases; with the quenching of
+grasping, becoming ceases; with the quenching of becoming, birth ceases; with
+the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 Bhikkhus, hold this brief statement on release through the ending of ignorant

@@ -218,7 +218,7 @@ know it.
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 talking, they resolve: 'I will not engage in talk that is low, vulgar,
 ordinary, ignoble, and unbeneficial, that does not lead to disenchantment,
-fading, cessation, calming, higher knowing, awakening, or nibbāna: talk about
+fading, quenching, calming, higher knowing, awakening, or nibbāna: talk about
 kings, robbers, and ministers; armies, dangers, and battles; food, drink,
 clothes, and beds; garlands and scents; relatives, vehicles, villages, towns,
 cities, and countries; women and heroes; the street and the well; the dead;
@@ -227,7 +227,7 @@ In this way they clearly know it.
 
 'But there is talk, Ānanda, that is wholly self-effacing, that helps the
 heart come free of hindrances, and that leads only to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. I will engage in talk like that.' In this way
@@ -238,7 +238,7 @@ they clearly know it.
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 thinking, they resolve: 'I will not think the kinds of thinking that are low,
 vulgar, ordinary, ignoble, and unbeneficial, that do not lead to
-disenchantment, fading, cessation, calming, higher knowing, awakening, or
+disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna: thinking of sensuality, thinking of ill will, and thinking of
 harming.' In this way they clearly know it.
 
@@ -315,7 +315,7 @@ with the mind, and penetrated them well by view.
 
 But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
 come free of hindrances, and that leads only to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. It is for the sake of talk like that, Ānanda,
@@ -432,8 +432,6 @@ The second discourse is finished.
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
@@ -494,6 +492,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>putting-together activities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) -- the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>refuge</dfn></dt>
@@ -524,7 +524,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d6d26297`
+- **Text last revised:** 2026-12-20 · body version `2dbd3a6d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -550,7 +550,6 @@ The second discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
@@ -581,6 +580,7 @@ The second discourse is finished.
 *[non-entanglement]: This project's rendering of "asaṁsagga" -- not getting mixed up with people and their affairs.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.

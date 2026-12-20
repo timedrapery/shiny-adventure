@@ -155,10 +155,10 @@
   ],
   "translation_policy": {
     "default_scope": "Keep nibbāna untranslated in source-facing doctrinal prose and in central consummation-side formulas unless a recorded context rule overrides it.",
-    "when_not_to_apply": "Use a gloss only when first-occurrence explanation or explicitly explanatory prose requires it. Cooling and coolness language are tolerated OSF-facing explanatory alternates, not replacements for the default. Do not substitute generic peace, cessation, liberation, or mystical-nirvana language by habit.",
+    "when_not_to_apply": "Use a gloss only when first-occurrence explanation or explicitly explanatory prose requires it. Cooling and coolness language are tolerated OSF-facing explanatory alternates, not replacements for the default. Do not substitute generic peace, quenching, liberation, or mystical-nirvana language by habit.",
     "compound_inheritance": "case-by-case",
     "leave_untranslated_when": "Leave the term untranslated when the surrounding passage needs the full doctrinal range rather than one narrowed English equivalent.",
-    "drift_risk": "Prevents nibbāna from collapsing into enlightenment, generic peace, generic cessation, mystical absolute, or ungoverned English nirvana-talk while still preserving OSF cooling language as explanation."
+    "drift_risk": "Prevents nibbāna from collapsing into enlightenment, generic peace, generic quenching, mystical absolute, or ungoverned English nirvana-talk while still preserving OSF cooling language as explanation."
   },
   "status": "stable",
   "version_notes": "Strengthened in the OSF reconciliation pass to preserve the untranslated default while making cooling-language a more explicit controlled explanatory layer."

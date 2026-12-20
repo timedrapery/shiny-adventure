@@ -30,7 +30,7 @@
   his own journey from the ignoble search through the two teachers,
   awakening, hesitation, and first teaching. The sutta is also the control
   surface for the "blinding Māra" formula across the full meditative arc from
-  the first mental theme through the cessation of recognition and feeling.
+  the first mental theme through the quenching of recognition and feeling.
 - This is the first stable study edition of the repository's MN 26 translation
   surface.
 
@@ -229,7 +229,7 @@ And so Āḷāra Kālāma, my teacher, placed me his student on equal footing wi
 himself and honored me with high honor.
 
 Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna — only as far as
+quenching, calming, higher knowing, awakening, or nibbāna — only as far as
 rebirth in the sphere of nothingness.'
 
 Not finding this teaching satisfying, I turned away from it and left.
@@ -282,7 +282,7 @@ And so Uddaka, son of Rāma — my fellow practitioner — placed me in the
 position of teacher and honored me with high honor.
 
 Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna — only as far as
+quenching, calming, higher knowing, awakening, or nibbāna — only as far as
 rebirth in the sphere of neither-recognition-nor-non-recognition.'
 
 Not finding this teaching satisfying, I turned away from it and left.
@@ -328,7 +328,7 @@ is pleased with its resting-place, rejoices in its resting-place. It is hard
 for this generation to see this truth: conditionality, dependent arising. And
 this too is hard to see: the calming of all putting-things-together, the
 relinquishing of all supports, the ending of ignorant wanting, fading,
-cessation, nibbāna. If I were to teach this Dhamma and others did not
+quenching, nibbāna. If I were to teach this Dhamma and others did not
 understand me, that would be wearisome and troublesome for me.'
 
 And then these verses, unheard before, arose in me spontaneously:
@@ -667,7 +667,7 @@ a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, going completely beyond the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu enters and remains in the
-cessation of recognition and feeling. When they see this with
+quenching of recognition and feeling. When they see this with
 discernment, their outflows are exhausted.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without a

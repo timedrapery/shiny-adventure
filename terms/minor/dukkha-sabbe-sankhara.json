@@ -3,25 +3,26 @@
   "normalized_term": "dukkha-sabbe-sankhara",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "literal_meaning": "unsatisfactory are all saṅkhārā",
-  "preferred_translation": "all that has been put together is unsatisfactory",
+  "literal_meaning": "dissatisfying are all saṅkhārā",
+  "preferred_translation": "all that has been put together is dissatisfying",
   "alternative_translations": [
+    "all that has been put together is unsatisfactory",
     "all constructed things are unsatisfactory"
   ],
   "discouraged_translations": [
     "all formations are suffering"
   ],
-  "definition": "Canonical three-marks formula stating the unsatisfactory character of saṅkhārā.",
-  "notes": "Use this record for the full formula line. Dhp 278 anchors the line itself. It keeps the saṅkhārā family on its result-side reading while allowing the dukkha side to take adjective-grade English inside the fixed formula. The OSF glossary supports this controlled handling so the line does not revert to suffering or formations defaults. That override should not be projected back onto every dukkha context elsewhere in the repository.",
+  "definition": "Canonical three-marks formula stating the dissatisfying character of saṅkhārā.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): dukkha is dissatisfaction, so the adjective is 'dissatisfying' and the formula reads 'all that has been put together is dissatisfying'. The paragraph below records the earlier reasoning. Use this record for the full formula line. Dhp 278 anchors the line itself. It keeps the saṅkhārā family on its result-side reading while allowing the dukkha side to take adjective-grade English inside the fixed formula. The OSF glossary supports this controlled handling so the line does not revert to suffering or formations defaults. That override should not be projected back onto every dukkha context elsewhere in the repository.",
   "context_rules": [
     {
       "context": "In direct Dhp 278-style formula translation",
-      "rendering": "all that has been put together is unsatisfactory",
+      "rendering": "all that has been put together is dissatisfying",
       "notes": "Default full-line rendering."
     },
     {
       "context": "When prose needs a more idiomatic plural noun",
-      "rendering": "all constructed things are unsatisfactory",
+      "rendering": "all constructed things are dissatisfying",
       "notes": "Controlled alternate that keeps the compounded side audible."
     }
   ],
@@ -38,13 +39,13 @@
   "example_phrases": [
     {
       "pali": "Sabbe saṅkhārā dukkhā",
-      "translation": "all that has been put together is unsatisfactory",
+      "translation": "all that has been put together is dissatisfying",
       "notes": "Keep saṅkhārā on the result-side reading and let dukkha stay adjective-grade in this fixed line. The headword preserves the house formula label; the quotation follows the MS source's exact word order.",
       "source": "Dhp 278"
     },
     {
       "pali": "Sabbe saṅkhārā dukkhā.",
-      "translation": "all that has been put together is unsatisfactory",
+      "translation": "all that has been put together is dissatisfying",
       "notes": "The same line in AN 3.136, stated as something that holds whether or not Tathāgatas arise. Recorded because the Dhammapada source is in the verifier's unsupported set.",
       "source": "AN 3.136"
     }

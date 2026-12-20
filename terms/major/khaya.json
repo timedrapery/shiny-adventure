@@ -84,7 +84,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "rationale",
-      "scope": "Supports retaining concrete process-language rather than collapsing khaya into generic cessation or release."
+      "scope": "Supports retaining concrete process-language rather than collapsing khaya into generic quenching or release."
     },
     {
       "source": "MN 2",
@@ -94,7 +94,7 @@
   ],
   "translation_policy": {
     "default_scope": "Use 'wearing away' as the default rendering in the entry's governed doctrinal and liberation contexts unless a recorded context rule overrides it.",
-    "when_not_to_apply": "Use 'exhaustion' or 'ending' only when the explanatory context clearly needs them. Do not collapse khaya into nirodha, generic cessation, or generic release language.",
+    "when_not_to_apply": "Use 'exhaustion' or 'ending' only when the explanatory context clearly needs them. Do not collapse khaya into nirodha, generic quenching, or generic release language.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents collapse between exhaustion-language, quenching-language, abandonment-language, and generic liberation wording."
   }

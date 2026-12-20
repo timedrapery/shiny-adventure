@@ -123,13 +123,13 @@ beings: this is called death.
 
 And what is sorrow, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the sorrowing, grieving, inner sorrow, and inner grief that arise: this is
 called sorrow.
 
 And what is lamentation, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the crying out, lamenting, and wailing that arise: this is called lamentation.
 
 And what is pain, friends?
@@ -144,7 +144,7 @@ of mind-contact there is: this is called distress.
 
 And what is despair, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the exhaustion, despair, and desperate affliction that arise: this is called
 despair.
 
@@ -426,7 +426,7 @@ what Venerable Sāriputta had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn141-saccavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `102347a5`
+- **Text last revised:** 2026-12-20 · body version `c5f91a9e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20141) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

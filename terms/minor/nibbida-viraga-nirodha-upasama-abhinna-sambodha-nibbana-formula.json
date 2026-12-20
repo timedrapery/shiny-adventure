@@ -3,9 +3,9 @@
   "normalized_term": "nibbida-viraga-nirodha-upasama-abhinna-sambodha-nibbana-formula",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "preferred_translation": "leads to disenchantment, fading, cessation, calming, higher knowing, awakening, or nibbāna",
+  "preferred_translation": "leads to disenchantment, fading, quenching, calming, higher knowing, awakening, or nibbāna",
   "definition": "The seven-term formula giving the full arc from first disillusionment with a teaching or view to final liberation, used both positively (what a sound teaching leads to) and negatively (what an unsound teaching, or an undeclared metaphysical view, fails to lead to).",
-  "notes": "First governed in MN 26 (Alara Kalama and Uddaka Ramaputta's teachings judged against this formula) and reused verbatim in MN 63 (why the ten undeclared points are left undeclared). Keep the seven terms in this fixed order and this fixed rendering wherever the formula recurs, rather than re-solving it locally per surface.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): nirodha is 'quenching' throughout, including in this formula. The paragraph below records the earlier reasoning. First governed in MN 26 (Alara Kalama and Uddaka Ramaputta's teachings judged against this formula) and reused verbatim in MN 63 (why the ten undeclared points are left undeclared). Keep the seven terms in this fixed order and this fixed rendering wherever the formula recurs, rather than re-solving it locally per surface.",
   "related_terms": [
     "nibbida",
     "viraga",
@@ -18,13 +18,13 @@
   "example_phrases": [
     {
       "pali": "nāyaṁ dhammo nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṁvattati",
-      "translation": "this teaching does not lead to disenchantment, fading, cessation, calming, higher knowing, awakening, or nibbāna",
+      "translation": "this teaching does not lead to disenchantment, fading, quenching, calming, higher knowing, awakening, or nibbāna",
       "notes": "Negative use: judging Alara Kalama's and Uddaka Ramaputta's teachings against the formula.",
       "source": "MN 26"
     },
     {
       "pali": "na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati",
-      "translation": "it does not lead to disenchantment, fading, cessation, calming, higher knowing, awakening, or nibbāna",
+      "translation": "it does not lead to disenchantment, fading, quenching, calming, higher knowing, awakening, or nibbāna",
       "notes": "Negative use: why the ten undeclared points are left undeclared.",
       "source": "MN 63"
     }
@@ -44,5 +44,8 @@
     "when_not_to_apply": "Use a recorded context override instead of rotating the seven terms ad hoc; do not re-solve individual terms locally when they already appear together as this formula.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents the seven-term chain from being paraphrased inconsistently across surfaces that reuse it, and keeps its two linked governing headwords (nibbida, viraga, nirodha, upasama, abhinna, sambodha, nibbana) audible as one sequence rather than a generic ending phrase."
-  }
+  },
+  "alternative_translations": [
+    "leads to disenchantment, fading, cessation, calming, higher knowing, awakening, or nibbāna"
+  ]
 }

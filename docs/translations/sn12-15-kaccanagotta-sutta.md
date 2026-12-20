@@ -17,7 +17,7 @@
 - This edition treats SN 12.15 as the repository's control surface for the
   middle-way definition of right view — avoiding the two extremes of "all
   exists" (eternalism) and "all does not exist" (annihilationism) — and for
-  the foundational formulation that one who truly sees the arising and cessation
+  the foundational formulation that one who truly sees the arising and quenching
   of the world with right discernment is released from both extremes without
   remainder.
 
@@ -36,15 +36,15 @@ view extend?"
 "Kaccāna, this world mostly relies on two opposing views: that things exist and
 that they do not. But for someone who truly sees the arising of the world with
 right discernment, the view of non-existence regarding the world does not occur.
-And for someone who truly sees the cessation of the world with right
+And for someone who truly sees the quenching of the world with right
 discernment, the view of existence regarding the world does not occur.
 
 This world is for the most part bound by approach, grasping, and insistence. But
 someone who — with regard to all that approach, grasping, fixation of the heart,
 insistence, and underlying tendency — does not approach, does not grasp, does
 not fixate on 'my self': they have no doubt or uncertainty. What arises is just
-suffering arising; what ceases is just suffering ceasing. Their knowledge of
-this is independent of others.
+dissatisfaction arising; what ceases is just dissatisfaction ceasing. Their
+knowledge of this is independent of others.
 
 This far, Kaccāna, is right view.
 
@@ -68,15 +68,15 @@ Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
 This is how this entire mass of dissatisfaction originates.
 
-With the remainderless fading and cessation of ignorance, putting things
-together ceases. With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense gates cease. With the cessation of the six sense
-gates, contact ceases. With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, grasping ceases. With the cessation of
-grasping, becoming ceases. With the cessation of becoming, birth
-ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
+With the remainderless fading and quenching of ignorance, putting things
+together ceases. With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases. With the quenching of
+name-and-form, the six sense gates cease. With the quenching of the six sense
+gates, contact ceases. With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases. With the
+quenching of ignorant wanting, grasping ceases. With the quenching of
+grasping, becoming ceases. With the quenching of becoming, birth
+ceases. With the quenching of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 This is how this entire mass of dissatisfaction ceases.
 

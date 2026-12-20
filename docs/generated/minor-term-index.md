@@ -296,7 +296,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [duccarita](../../terms/minor/duccarita.json) | duccarita | bad conduct | reviewed | ethics |
 | [duggati](../../terms/minor/duggati.json) | duggati | bad destination | reviewed | core-doctrine |
 | [dukkha-ariyasacca](../../terms/minor/dukkha-ariyasacca.json) | dukkha-ariyasacca | noble truth of dissatisfaction | reviewed | core-doctrine, four-noble-truths |
-| [dukkha-sabbe-sankhara](../../terms/minor/dukkha-sabbe-sankhara.json) | dukkhā sabbasaṅkhārā | all that has been put together is unsatisfactory | reviewed | three-marks, formula, translation-sensitive |
+| [dukkha-sabbe-sankhara](../../terms/minor/dukkha-sabbe-sankhara.json) | dukkhā sabbasaṅkhārā | all that has been put together is dissatisfying | reviewed | three-marks, formula, translation-sensitive |
 | [dukkha-samudaya](../../terms/minor/dukkha-samudaya.json) | dukkhasamudaya | origin of dissatisfaction | reviewed | four-noble-truths, core-doctrine, translation-sensitive |
 | [dukkha-sanna](../../terms/minor/dukkha-sanna.json) | dukkha-sanna | recognition of dissatisfaction | reviewed | meditative-development, liberation, three-marks |
 | [dukkha-vedana](../../terms/minor/dukkha-vedana.json) | dukkhavedanā | unpleasant feeling | reviewed | aggregates |
@@ -578,7 +578,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [neyya](../../terms/minor/neyya.json) | neyya | trainable | reviewed | persons |
 | [nharu](../../terms/minor/nharu.json) | nharu | sinews | reviewed | embodiment, meditative-development |
 | [nibbana-dhatu](../../terms/minor/nibbana-dhatu.json) | nibbāna-dhātu | nibbāna element | stable | core-doctrine, translation-sensitive, consummation-interface |
-| [nibbida-viraga-nirodha-upasama-abhinna-sambodha-nibbana-formula](../../terms/minor/nibbida-viraga-nirodha-upasama-abhinna-sambodha-nibbana-formula.json) | nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati | leads to disenchantment, fading, cessation, calming, higher knowing, awakening, or nibbāna | reviewed | core-doctrine, formula, translation-sensitive |
+| [nibbida-viraga-nirodha-upasama-abhinna-sambodha-nibbana-formula](../../terms/minor/nibbida-viraga-nirodha-upasama-abhinna-sambodha-nibbana-formula.json) | nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati | leads to disenchantment, fading, quenching, calming, higher knowing, awakening, or nibbāna | reviewed | core-doctrine, formula, translation-sensitive |
 | [nigama](../../terms/minor/nigama.json) | nigama | town | reviewed | core-doctrine |
 | [nila-kasina](../../terms/minor/nila-kasina.json) | nīla-kasiṇa | blue kasina | reviewed | meditative-development |
 | [nimitta](../../terms/minor/nimitta.json) | nimitta | sign | reviewed | core-doctrine, translation-sensitive |
@@ -589,7 +589,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [niraya-loka](../../terms/minor/niraya-loka.json) | niraya-loka | hell realm | reviewed | core-doctrine |
 | [niraya](../../terms/minor/niraya.json) | niraya | hell realm | reviewed | persons |
 | [nirodha-ariyasacca](../../terms/minor/nirodha-ariyasacca.json) | nirodha-ariyasacca | noble truth of quenching | reviewed | core-doctrine, four-noble-truths |
-| [nirodha-samapatti](../../terms/minor/nirodha-samapatti.json) | nirodhasamāpatti | attainment of cessation | reviewed | liberation, meditative-development |
+| [nirodha-samapatti](../../terms/minor/nirodha-samapatti.json) | nirodhasamāpatti | attainment of quenching | reviewed | liberation, meditative-development |
 | [nirodha-sanna](../../terms/minor/nirodha-sanna.json) | nirodha-sanna | recognition of quenching | reviewed | meditative-development, liberation |
 | [nirodhanissita](../../terms/minor/nirodhanissita.json) | nirodhanissita | based on quenching | reviewed | core-practice |
 | [nissarana-dhatu](../../terms/minor/nissarana-dhatu.json) | nissaraṇa-dhātu | element of escape | stable | core-doctrine, translation-sensitive, liberation |
@@ -804,7 +804,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sanna-dhatu](../../terms/minor/sanna-dhatu.json) | saññā-dhātu | recognition element | reviewed | core-doctrine |
 | [sanna-vibhuta](../../terms/minor/sanna-vibhuta.json) | saññā vibhūtā hoti | recognition has vanished | reviewed | formula, core-practice |
 | [sannakkhandha](../../terms/minor/sannakkhandha.json) | saññākkhandha | recognition heap | stable | aggregates, translation-sensitive |
-| [sannavedayitanirodha](../../terms/minor/sannavedayitanirodha.json) | saññāvedayitanirodha | cessation of recognition and feeling | reviewed | core-practice, mental-theme |
+| [sannavedayitanirodha](../../terms/minor/sannavedayitanirodha.json) | saññāvedayitanirodha | quenching of recognition and feeling | reviewed | core-practice, mental-theme |
 | [santosa](../../terms/minor/santosa.json) | santosa | contentment | reviewed | mental-qualities |
 | [santutthi](../../terms/minor/santutthi.json) | santuṭṭhi | contentment | reviewed | core-practice |
 | [sappurisa-dhamma](../../terms/minor/sappurisa-dhamma.json) | sappurisadhamma | qualities of a good person | reviewed | ethics, persons, core-practice |

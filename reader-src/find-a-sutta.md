@@ -490,7 +490,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="long" data-search="the snake and the raft mn 22 alagaddūpama sutta the snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable. not-self">
 <h2><a href="../suttas/mn22-alagaddupama-sutta/">The Snake and the Raft</a></h2>
 <p class="sutta-card__reference">MN 22 · <span lang="pi">Alagaddūpama Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,181 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Long · about 24 min · 4,182 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.</p>
 </article>

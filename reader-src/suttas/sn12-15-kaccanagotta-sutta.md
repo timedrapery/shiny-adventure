@@ -38,15 +38,15 @@ view extend?"
 "Kaccāna, this world mostly relies on two opposing views: that things exist and
 that they do not. But for someone who truly sees the arising of the world with
 right discernment, the view of non-existence regarding the world does not occur.
-And for someone who truly sees the cessation of the world with right
+And for someone who truly sees the quenching of the world with right
 discernment, the view of existence regarding the world does not occur.
 
 This world is for the most part bound by approach, grasping, and insistence. But
 someone who — with regard to all that approach, grasping, fixation of the heart,
 insistence, and underlying tendency — does not approach, does not grasp, does
 not fixate on 'my self': they have no doubt or uncertainty. What arises is just
-suffering arising; what ceases is just suffering ceasing. Their knowledge of
-this is independent of others.
+dissatisfaction arising; what ceases is just dissatisfaction ceasing. Their
+knowledge of this is independent of others.
 
 This far, Kaccāna, is right view.
 
@@ -70,15 +70,15 @@ Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
 This is how this entire mass of dissatisfaction originates.
 
-With the remainderless fading and cessation of ignorance, putting things
-together ceases. With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense gates cease. With the cessation of the six sense
-gates, contact ceases. With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, grasping ceases. With the cessation of
-grasping, becoming ceases. With the cessation of becoming, birth
-ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
+With the remainderless fading and quenching of ignorance, putting things
+together ceases. With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases. With the quenching of
+name-and-form, the six sense gates cease. With the quenching of the six sense
+gates, contact ceases. With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases. With the
+quenching of ignorant wanting, grasping ceases. With the quenching of
+grasping, becoming ceases. With the quenching of becoming, birth
+ceases. With the quenching of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 This is how this entire mass of dissatisfaction ceases.
 
@@ -93,8 +93,6 @@ The fifth discourse is finished.
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -121,6 +119,8 @@ The fifth discourse is finished.
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>right view</dfn></dt>
@@ -141,7 +141,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-15-kaccanagotta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `55fde794`
+- **Text last revised:** 2026-12-20 · body version `5d8f7627`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.15) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -160,7 +160,6 @@ The fifth discourse is finished.
 *[becoming]: This project's rendering of "bhava" -- the settling of experience into a way of being that feels like somebody being something. Often translated "existence."
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -175,6 +174,7 @@ The fifth discourse is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".

@@ -242,68 +242,68 @@ is why thinking and pondering are what puts speech together.
 Recognition and feeling are mental things, bound up with the heart.
 That is why recognition and feeling are what puts the heart together."
 
-### Attainment of Cessation
+### Attainment of Quenching
 
-"Ayye, how does the attainment of cessation of recognition and feeling
+"Ayye, how does the attainment of quenching of recognition and feeling
 come to be?"
 
-"Friend Visākha, for a bhikkhu entering the attainment of cessation of
+"Friend Visākha, for a bhikkhu entering the attainment of quenching of
 recognition and feeling, it does not occur:
 
-'I will enter the attainment of cessation of recognition and feeling,'
-or 'I am entering the attainment of cessation of recognition and feeling,' or
-'I have entered the attainment of cessation of recognition and
+'I will enter the attainment of quenching of recognition and feeling,'
+or 'I am entering the attainment of quenching of recognition and feeling,' or
+'I have entered the attainment of quenching of recognition and
 feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
-"Ayye, for a bhikkhu entering the attainment of cessation of recognition and
+"Ayye, for a bhikkhu entering the attainment of quenching of recognition and
 feeling, which things are quenched first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
-"Friend Visākha, for a bhikkhu entering the attainment of cessation of
+"Friend Visākha, for a bhikkhu entering the attainment of quenching of
 recognition and feeling, what puts speech together is quenched first, then
 what puts the body together, then what puts the heart together."
 
-"Ayye, how does emergence from the attainment of cessation of recognition and
+"Ayye, how does emergence from the attainment of quenching of recognition and
 feeling come to be?"
 
-"Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
+"Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
 recognition and feeling, it does not occur:
 
-'I will emerge from the attainment of cessation of recognition and feeling,'
-or 'I am emerging from the attainment of cessation of recognition
-and feeling,' or 'I have emerged from the attainment of cessation of
+'I will emerge from the attainment of quenching of recognition and feeling,'
+or 'I am emerging from the attainment of quenching of recognition
+and feeling,' or 'I have emerged from the attainment of quenching of
 recognition and feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
-"Ayye, for a bhikkhu emerging from the attainment of cessation of recognition
+"Ayye, for a bhikkhu emerging from the attainment of quenching of recognition
 and feeling, which things arise first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
-"Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
+"Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
 recognition and feeling, what puts the heart together arises first, then what
 puts the body together, then what puts speech together."
 
 "Ayye, how many contacts touch a bhikkhu who has emerged from the attainment
-of cessation of recognition and feeling?"
+of quenching of recognition and feeling?"
 
 "Friend Visākha, three contacts touch a bhikkhu who has emerged from the
-attainment of cessation of recognition and feeling:
+attainment of quenching of recognition and feeling:
 
 - emptiness contact
 - signless contact
 - wishless contact"
 
-"Ayye, for a bhikkhu who has emerged from the attainment of cessation of
+"Ayye, for a bhikkhu who has emerged from the attainment of quenching of
 recognition and feeling, toward what is the heart inclined,
 sloping, and leaning?"
 
 "Friend Visākha, for a bhikkhu who has emerged from the attainment of
-cessation of recognition and feeling, the heart is inclined to
+quenching of recognition and feeling, the heart is inclined to
 seclusion, slopes to seclusion, and leans to seclusion."
 
 ### Three Kinds of Feeling
@@ -485,7 +485,7 @@ Visākha the lay follower was satisfied and welcomed what the Buddha had said.
 The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (51)</summary>
+<summary>Words used in this translation (50)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
@@ -495,8 +495,6 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conditioned</dfn></dt>
@@ -597,7 +595,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5a187b3b`
+- **Text last revised:** 2026-12-20 · body version `ee369875`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -617,7 +615,6 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.

@@ -15,11 +15,10 @@
   `recognition`; `viññāṇa` is rendered `knowing`; `samādhi` is rendered
   `collectedness`; `ekaggatā` is rendered `directness`; `sati` is rendered
   `remembering`; `taṇhā` is rendered `ignorant wanting`; and `nirodha` is
-  rendered `quenching` except in the governed technical compound `attainment
-  of cessation`.
+  rendered `quenching`, including the `attainment of quenching`.
 - This edition treats MN 44 as a control passage for the relation between
   personality, the five grasped-at heaps, the path factors, the three training
-  heaps, collectedness, cessation attainment, feeling, and release.
+  heaps, collectedness, quenching attainment, feeling, and release.
 - This is the first stable study edition of the repository's MN 44 translation
   surface.
 
@@ -239,68 +238,68 @@ is why thinking and pondering are what puts speech together.
 Recognition and feeling are mental things, bound up with the heart.
 That is why recognition and feeling are what puts the heart together."
 
-### Attainment of Cessation
+### Attainment of Quenching
 
-"Ayye, how does the attainment of cessation of recognition and feeling
+"Ayye, how does the attainment of quenching of recognition and feeling
 come to be?"
 
-"Friend Visākha, for a bhikkhu entering the attainment of cessation of
+"Friend Visākha, for a bhikkhu entering the attainment of quenching of
 recognition and feeling, it does not occur:
 
-'I will enter the attainment of cessation of recognition and feeling,'
-or 'I am entering the attainment of cessation of recognition and feeling,' or
-'I have entered the attainment of cessation of recognition and
+'I will enter the attainment of quenching of recognition and feeling,'
+or 'I am entering the attainment of quenching of recognition and feeling,' or
+'I have entered the attainment of quenching of recognition and
 feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
-"Ayye, for a bhikkhu entering the attainment of cessation of recognition and
+"Ayye, for a bhikkhu entering the attainment of quenching of recognition and
 feeling, which things are quenched first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
-"Friend Visākha, for a bhikkhu entering the attainment of cessation of
+"Friend Visākha, for a bhikkhu entering the attainment of quenching of
 recognition and feeling, what puts speech together is quenched first, then
 what puts the body together, then what puts the heart together."
 
-"Ayye, how does emergence from the attainment of cessation of recognition and
+"Ayye, how does emergence from the attainment of quenching of recognition and
 feeling come to be?"
 
-"Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
+"Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
 recognition and feeling, it does not occur:
 
-'I will emerge from the attainment of cessation of recognition and feeling,'
-or 'I am emerging from the attainment of cessation of recognition
-and feeling,' or 'I have emerged from the attainment of cessation of
+'I will emerge from the attainment of quenching of recognition and feeling,'
+or 'I am emerging from the attainment of quenching of recognition
+and feeling,' or 'I have emerged from the attainment of quenching of
 recognition and feeling.'
 
 Rather, that bhikkhu's heart has already been developed in such a way
 that it leads to that state."
 
-"Ayye, for a bhikkhu emerging from the attainment of cessation of recognition
+"Ayye, for a bhikkhu emerging from the attainment of quenching of recognition
 and feeling, which things arise first: what puts the body together, what
 puts speech together, or what puts the heart together?"
 
-"Friend Visākha, for a bhikkhu emerging from the attainment of cessation of
+"Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
 recognition and feeling, what puts the heart together arises first, then what
 puts the body together, then what puts speech together."
 
 "Ayye, how many contacts touch a bhikkhu who has emerged from the attainment
-of cessation of recognition and feeling?"
+of quenching of recognition and feeling?"
 
 "Friend Visākha, three contacts touch a bhikkhu who has emerged from the
-attainment of cessation of recognition and feeling:
+attainment of quenching of recognition and feeling:
 
 - emptiness contact
 - signless contact
 - wishless contact"
 
-"Ayye, for a bhikkhu who has emerged from the attainment of cessation of
+"Ayye, for a bhikkhu who has emerged from the attainment of quenching of
 recognition and feeling, toward what is the heart inclined,
 sloping, and leaning?"
 
 "Friend Visākha, for a bhikkhu who has emerged from the attainment of
-cessation of recognition and feeling, the heart is inclined to
+quenching of recognition and feeling, the heart is inclined to
 seclusion, slopes to seclusion, and leans to seclusion."
 
 ### Three Kinds of Feeling
