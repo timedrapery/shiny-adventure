@@ -549,6 +549,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/an5-161-aghatapativinaya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="an7_16",
+        label="AN 7.16",
+        main_relpath="docs/translations/an7-16-aniccanupassi-sutta.md",
+        notes_relpath="docs/translations/an7-16-aniccanupassi-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="an10_60",
         label="AN 10.60",
         main_relpath="docs/translations/an10-60-giriminanda-sutta.md",
@@ -1515,8 +1521,15 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "disciple, later in his practice.",
         reader_title="The Five Lower Fetters",
     ),
+    "an7_16": ReaderMeta(
+        "Aniccānupassī Sutta", 5, 7,
+        "Seven people worth giving to. All of them contemplate "
+        "impermanence without a break; they differ in how far it takes "
+        "them.",
+        reader_title="Seven Who Watch Impermanence",
+    ),
     "mn11": ReaderMeta(
-        "Cūḷasīhanāda Sutta", 5, 7,
+        "Cūḷasīhanāda Sutta", 5, 8,
         "Who counts as a genuine practitioner? The answer turns on "
         "whether a teaching can account for all four ways of taking "
         "things personally, including taking a doctrine of self "
@@ -1524,77 +1537,77 @@ READER_METADATA: dict[str, ReaderMeta] = {
         reader_title="Who Counts as a Genuine Practitioner?",
     ),
     "mn137": ReaderMeta(
-        "Saḷāyatanavibhaṅga Sutta", 5, 8,
+        "Saḷāyatanavibhaṅga Sutta", 5, 9,
         "A technical analysis of the six sense gates.",
         reader_title="The Six Sense Gates",
     ),
     "mn141": ReaderMeta(
-        "Saccavibhaṅga Sutta", 5, 9,
+        "Saccavibhaṅga Sutta", 5, 10,
         "The four noble truths again, now in full analytical detail rather "
         "than the compressed form from Stage 2.",
         reader_title="The Four Truths in Detail",
     ),
     "mn117": ReaderMeta(
-        "Mahācattārīsaka Sutta", 5, 10,
+        "Mahācattārīsaka Sutta", 5, 11,
         "A technical analysis of the eightfold path, factor by factor.",
         reader_title="The Eightfold Path in Detail",
     ),
     "an6_63": ReaderMeta(
-        "Nibbedhika Sutta", 5, 11,
+        "Nibbedhika Sutta", 5, 12,
         "One analytical frame applied six times over, to sensuality, feeling, "
         "recognition, the outflows, action, and dissatisfaction. Includes the "
         "line that defines action as intention.",
         reader_title="Six Things Examined",
     ),
     "sn35_28": ReaderMeta(
-        "Āditta Sutta", 5, 12,
+        "Āditta Sutta", 5, 13,
         "The fire sermon. Iconic imagery carrying a genuinely abstract point "
         "about the senses.",
         reader_title="The Fire Sermon",
     ),
     "mn18": ReaderMeta(
-        "Madhupiṇḍika Sutta", 5, 13,
+        "Madhupiṇḍika Sutta", 5, 14,
         "The honey-ball sutta, on how recognition snowballs into proliferating "
         "thought. Famously dense even by this collection's standards.",
         reader_title="How Thought Snowballs",
     ),
     "mn99": ReaderMeta(
-        "Subha Sutta", 5, 14,
+        "Subha Sutta", 5, 15,
         "A dialogue defending renunciant life against a brahmin's claim that "
         "household life is better. Good late-stage read for weighing the whole "
         "path against the alternative.",
         reader_title="Household Life or Renunciant Life?",
     ),
     "mn1": ReaderMeta(
-        "Mūlapariyāya Sutta", 5, 15,
+        "Mūlapariyāya Sutta", 5, 16,
         "\"The root of all things.\" Traditionally regarded as one of the most "
         "difficult texts in the collection. Deliberately last: it rewards "
         "everything that came before it and rewards very little read cold.",
         reader_title="The Root of All Things",
     ),
     "iti44": ReaderMeta(
-        "Nibbānadhātu Sutta", 5, 16,
+        "Nibbānadhātu Sutta", 5, 17,
         "A short reference text defining the two nibbāna elements. Read it "
         "for one distinction: what has already happened to a living arahant's "
         "mind, and what happens to everything they feel.",
         reader_title="The Two Nibbāna Elements",
     ),
     "ud8_3": ReaderMeta(
-        "Tatiyanibbānapaṭisaṁyutta Sutta", 5, 17,
+        "Tatiyanibbānapaṭisaṁyutta Sutta", 5, 18,
         "One minute, and one argument: there would be no way out of what is "
         "born, made and conditioned unless there were something that is not. "
         "It says that there is, and nothing more about it.",
         reader_title="Why There Is a Way Out",
     ),
     "dn16": ReaderMeta(
-        "Mahāparinibbāna Sutta", 5, 18,
+        "Mahāparinibbāna Sutta", 5, 19,
         "The longest text in the set: the Buddha's last journey, his last "
         "teachings, and his death. Read it last, when the lists it recalls "
         "are already familiar.",
         reader_title="The Buddha's Last Days",
     ),
     "an8_51": ReaderMeta(
-        "Gotamī Sutta", 5, 19,
+        "Gotamī Sutta", 5, 20,
         "Mahāpajāpatī Gotamī asks for women to go forth, and the order of "
         "bhikkhunīs begins under eight rules of respect. A much-discussed "
         "text, best read with its notes.",
@@ -1623,7 +1636,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_1",
+        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_1", "an7_16",
     ),
     "Not-self": (
         "sn22_59", "sn22_95", "mn62", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -1653,7 +1666,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

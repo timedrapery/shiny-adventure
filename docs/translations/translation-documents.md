@@ -427,6 +427,11 @@ Current AN 5.161 surfaces:
 - [an5-161-aghatapativinaya-sutta.md](an5-161-aghatapativinaya-sutta.md): main shareable translation text
 - [an5-161-aghatapativinaya-sutta-notes.md](an5-161-aghatapativinaya-sutta-notes.md): companion translator notes and rationale
 
+Current AN 7.16 surfaces:
+
+- [an7-16-aniccanupassi-sutta.md](an7-16-aniccanupassi-sutta.md): main shareable translation text
+- [an7-16-aniccanupassi-sutta-notes.md](an7-16-aniccanupassi-sutta-notes.md): companion translator notes and rationale
+
 Current AN 10.60 surfaces:
 
 - [an10-60-giriminanda-sutta.md](an10-60-giriminanda-sutta.md): main shareable translation text

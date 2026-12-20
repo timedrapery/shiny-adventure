@@ -11,7 +11,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in [t
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) is the latest
 completed one. **Wave 17 is under way.** The owner approved the
 [Wave 17 execution plan](archive/wave-17-execution-plan.md) on 2026-12-20.
-One of its eight texts is published, and AN 7.16 is next.
+Two of its eight texts are published, and AN 3.33 is next.
 
 ## How we choose the next texts
 
@@ -53,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (107 texts)
+## Done so far (108 texts)
 
 ### Before the roadmap
 
@@ -202,6 +202,7 @@ Then apply these lessons from earlier waves:
 - `MN 41` Sāleyyaka Sutta (Ten Ways of Acting Well)
 - `MN 135` Cūḷakammavibhaṅga Sutta (Heirs to Our Actions)
 - `AN 5.161` Āghātapaṭivinaya Sutta (Five Ways to Let Go of Animosity)
+- `AN 7.16` Aniccānupassī Sutta (Seven Who Watch Impermanence)
 
 ### Requested directly
 

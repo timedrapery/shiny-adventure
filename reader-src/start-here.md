@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 107 translations in this collection, for someone new to this material.
+A suggested order for reading the 108 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -145,6 +145,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**The Five Faculties**](suttas/sn48-10-dutiyavibhanga-sutta.md) (SN 48.10, Dutiyavibhaṅga Sutta) — about 4 min · 641 words. Five definitions, one per faculty, each written as something a person does rather than something they have. The shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set.
 - [**The Five Strengths**](suttas/an5-14-vitthata-sutta.md) (AN 5.14, Vitthata Sutta) — about 3 min · 400 words. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
 - [**The Five Lower Fetters**](suttas/mn64-mahamalukya-sutta.md) (MN 64, Mahāmālukya Sutta) — about 14 min · 2,400 words. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
+- [**Seven Who Watch Impermanence**](suttas/an7-16-aniccanupassi-sutta.md) (AN 7.16, Aniccānupassī Sutta) — about 4 min · 630 words. Seven people worth giving to. All of them contemplate impermanence without a break; they differ in how far it takes them.
 - [**Who Counts as a Genuine Practitioner?**](suttas/mn11-culasihanada-sutta.md) (MN 11, Cūḷasīhanāda Sutta) — about 11 min · 1,826 words. Who counts as a genuine practitioner? The answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally.
 - [**The Six Sense Gates**](suttas/mn137-salayatanavibhanga-sutta.md) (MN 137, Saḷāyatanavibhaṅga Sutta) — about 14 min · 2,425 words. A technical analysis of the six sense gates.
 - [**The Four Truths in Detail**](suttas/mn141-saccavibhanga-sutta.md) (MN 141, Saccavibhaṅga Sutta) — about 9 min · 1,490 words. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.

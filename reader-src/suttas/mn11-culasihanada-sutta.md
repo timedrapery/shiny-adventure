@@ -379,7 +379,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Five Lower Fetters](mn64-mahamalukya-sutta.md)
+- [← Seven Who Watch Impermanence](an7-16-aniccanupassi-sutta.md)
 - [All suttas](index.md)
 - [The Six Sense Gates →](mn137-salayatanavibhanga-sutta.md)
 

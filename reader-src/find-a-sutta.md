@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 107 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 108 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -703,6 +703,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,400 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="seven who watch impermanence an 7.16 aniccānupassī sutta seven people worth giving to. all of them contemplate impermanence without a break; they differ in how far it takes them. four truths and path">
+<h2><a href="../suttas/an7-16-aniccanupassi-sutta/">Seven Who Watch Impermanence</a></h2>
+<p class="sutta-card__reference">AN 7.16 · <span lang="pi">Aniccānupassī Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 4 min · 630 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Seven people worth giving to. All of them contemplate impermanence without a break; they differ in how far it takes them.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="who counts as a genuine practitioner? mn 11 cūḷasīhanāda sutta who counts as a genuine practitioner? the answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally. ethics and conduct">
 <h2><a href="../suttas/mn11-culasihanada-sutta/">Who Counts as a Genuine Practitioner?</a></h2>

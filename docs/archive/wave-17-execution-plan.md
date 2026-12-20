@@ -61,6 +61,7 @@ Majjhima texts.
 2. **AN 7.16, Aniccānupassī Sutta.** 133 Pali words. Seven people worthy of
    gifts, each contemplating impermanence (`aniccānupass-` verified three
    times, `parinibb-` four). Anchors the orphan `aniccānupassanā` record.
+   **Published 2026-12-20** as "Seven Who Watch Impermanence".
 3. **AN 3.33, Sāriputta Sutta (VRI numbering).** 164 Pali words. The Buddha
    says he could teach briefly or in detail, but few understand. Sāriputta asks
    him to teach. The training is to have no I-making, mine-making, or

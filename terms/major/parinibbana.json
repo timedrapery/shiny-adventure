@@ -80,7 +80,8 @@
     "DN 16",
     "SN 1.1",
     "SN 6.15",
-    "Ud 1.10"
+    "Ud 1.10",
+    "AN 7.16"
   ],
   "tags": [
     "core-doctrine",
