@@ -60,8 +60,9 @@
     }
   ],
   "sutta_references": [
-    "MN 43",
-    "AN 3.32"
+    "AN 3.32",
+    "MN 41",
+    "MN 43"
   ],
   "tags": [
     "core-doctrine",

@@ -507,5 +507,5 @@ homepage is then rebuilt from the merged text.
 Status, 2026-12-20: all 19 steps are merged. Step 18 went out as four pull
 requests, one for each family of slips.
 
-MN 41 waits until these steps finish, so that it goes out with the new
-wording.
+MN 41 waited until these steps finished, so that it went out with the new
+wording. It is now published.

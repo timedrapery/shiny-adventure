@@ -163,7 +163,7 @@ The ninth discourse is finished.
 
 - [← What Keeps the World Human](an2-9-cariya-sutta.md)
 - [All suttas](index.md)
-- [The Dirty Cloth →](mn7-vattha-sutta.md)
+- [Ten Ways of Acting Well →](mn41-saleyyaka-sutta.md)
 
 </nav>
 
