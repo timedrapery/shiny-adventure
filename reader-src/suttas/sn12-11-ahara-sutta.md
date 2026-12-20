@@ -7,7 +7,7 @@
 
 *SN 12.11, the Āhāra Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 633 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 629 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -107,8 +107,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -123,8 +123,8 @@ When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, taking personally quenches.
-When taking personally quenches, becoming quenches.
+When ignorant wanting quenches, grasping quenches.
+When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
 When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.
@@ -150,6 +150,8 @@ The first discourse is finished.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -164,8 +166,6 @@ The first discourse is finished.
 <dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 </dl>
 </details>
 
@@ -174,7 +174,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-11-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `38f16b2a`
+- **Text last revised:** 2026-12-20 · body version `772796fa`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -198,6 +198,7 @@ The first discourse is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
@@ -205,4 +206,3 @@ The first discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."

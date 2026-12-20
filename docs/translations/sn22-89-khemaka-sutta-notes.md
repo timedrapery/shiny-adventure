@@ -16,15 +16,15 @@ source-audit calls, and edition notes that govern it.
   `āsava`, `anupādāya`, and the standard selfing and de-appropriation
   formulas.
 - Working method: the discourse was governed as one argument about residual
-  "I am" conceit in relation to the five clung-to heaps, not as a denial of the
+  "I am" conceit in relation to the five grasped-at heaps, not as a denial of the
   earlier SN 22.59 not-self surface.
 
 ## Governing Decisions
 
-- `pañcupādānakkhandhā` is rendered `five clung-to heaps`, following the fixed
+- `pañcupādānakkhandhā` is rendered `five grasped-at heaps`, following the fixed
   collective expression rather than mechanically combining the headword
   defaults.
-- The five constituent clung-to heaps are rendered with the same heap-family
+- The five constituent grasped-at heaps are rendered with the same heap-family
   English as SN 22.59: form, feeling, recognition,
   putting-together activities, and knowing.
 - `attaṃ vā attaniyaṃ vā` is rendered `as self or as belonging to self`.
@@ -45,7 +45,7 @@ source-audit calls, and edition notes that govern it.
   uprooting language already used for underlying tendencies in the live
   translation surface.
 - The closing `anupādāya āsavehi cittāni vimucciṃsu` line follows SN 22.59:
-  `were released from the outflows through not taking anything personally`.
+  `were released from the outflows through not grasping at anything`.
 
 ## Re-audit Calls
 
@@ -82,14 +82,14 @@ source-audit calls, and edition notes that govern it.
   arahant. Khemaka's reply shows why that inference is premature.
 - The remaining "I am" is not a claim that form is self, that knowing is self,
   or that there is a self apart from the heaps. It is a subtler residue still
-  found in relation to the five clung-to heaps.
+  found in relation to the five grasped-at heaps.
 - The flower simile blocks both reduction and separation. The scent is not the
   petal, color, or pollen, but neither is it meaningfully apart from the
   flower.
 - The cloth simile explains how something can be clean and bright while a
   lingering trace remains. That is the discourse's practical bridge between
   abandoning lower fetters and uprooting the subtler conceit "I am."
-- Observing the arising and passing away of the five clung-to heaps is the
+- Observing the arising and passing away of the five grasped-at heaps is the
   practice context in which the remaining conceit, desire, and underlying
   tendency "I am" go to uprooting.
 

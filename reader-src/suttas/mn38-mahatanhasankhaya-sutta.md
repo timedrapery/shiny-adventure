@@ -7,7 +7,7 @@
 
 *MN 38, the Mahātaṇhāsaṅkhaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,407 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 30 min · 5,379 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -301,8 +301,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -320,16 +320,16 @@ birth, or not?"
 
 "Becoming is the condition for birth, Bhante. That is how it stands here."
 
-"'Taking personally is the condition for becoming.' Is taking personally indeed
+"'Grasping is the condition for becoming.' Is grasping indeed
 the condition for becoming, or not?"
 
-"Taking personally is the condition for becoming, Bhante. That is how it stands
+"Grasping is the condition for becoming, Bhante. That is how it stands
 here."
 
-"'Ignorant wanting is the condition for taking personally.' Is ignorant wanting
-indeed the condition for taking personally, or not?"
+"'Ignorant wanting is the condition for grasping.' Is ignorant wanting
+indeed the condition for grasping, or not?"
 
-"Ignorant wanting is the condition for taking personally, Bhante. That is how
+"Ignorant wanting is the condition for grasping, Bhante. That is how
 it stands here."
 
 "'Feeling is the condition for ignorant wanting.' Is feeling
@@ -384,8 +384,8 @@ Name-and-form is the condition for the six sense fields.
 The six sense fields are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and death, sorrow, lamentation, pain,
 distress, and despair to arise.
@@ -400,8 +400,8 @@ With the cessation of knowing, name-and-form ceases. With the cessation of
 name-and-form, the six sense fields cease. With the cessation of the six sense
 fields, contact ceases. With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, taking personally ceases. With the cessation of
-taking personally, becoming ceases. With the cessation of becoming, birth
+cessation of ignorant wanting, grasping ceases. With the cessation of
+grasping, becoming ceases. With the cessation of becoming, birth
 ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 
@@ -418,16 +418,16 @@ or not?"
 
 "When becoming ceases, birth ceases, Bhante. That is how it stands here."
 
-"'When taking personally ceases, becoming ceases.' When taking personally
+"'When grasping ceases, becoming ceases.' When grasping
 ceases, does becoming cease, or not?"
 
-"When taking personally ceases, becoming ceases, Bhante. That is how it stands
+"When grasping ceases, becoming ceases, Bhante. That is how it stands
 here."
 
-"'When ignorant wanting ceases, taking personally ceases.' When ignorant
-wanting ceases, does taking personally cease, or not?"
+"'When ignorant wanting ceases, grasping ceases.' When ignorant
+wanting ceases, does grasping cease, or not?"
 
-"When ignorant wanting ceases, taking personally ceases, Bhante. That is how
+"When ignorant wanting ceases, grasping ceases, Bhante. That is how
 it stands here."
 
 "'When feeling ceases, ignorant wanting ceases.' When feeling
@@ -482,8 +482,8 @@ With the cessation of name-and-form, the six sense fields cease.
 With the cessation of the six sense fields, contact ceases.
 With the cessation of contact, feeling ceases.
 With the cessation of feeling, ignorant wanting ceases.
-With the cessation of ignorant wanting, taking personally ceases.
-With the cessation of taking personally, becoming ceases.
+With the cessation of ignorant wanting, grasping ceases.
+With the cessation of grasping, becoming ceases.
 With the cessation of becoming, birth ceases.
 With the cessation of birth, ageing and death, sorrow, lamentation, pain,
 distress, and despair cease.
@@ -579,7 +579,7 @@ unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever feeling he
 experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is taking personally. Taking personally is the condition for
+that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
 ageing and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
@@ -595,7 +595,7 @@ arisen bad, unwholesome qualities cease without remainder.
 Being full of favoring and opposing in this way, whatever feeling he
 experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is taking personally. Taking personally is the condition for
+that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
 ageing and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
@@ -747,8 +747,7 @@ unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling
 they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, taking
-personally ceases; with the cessation of taking personally, becoming ceases;
+relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.
@@ -764,8 +763,7 @@ those arisen bad, unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling
 they experience — pleasant, unpleasant, or mixed — they do not approve
 of it, do not welcome it, do not keep clinging to it. As a result, the
-relishing of feeling ceases. With the cessation of relishing, taking
-personally ceases; with the cessation of taking personally, becoming ceases;
+relishing of feeling ceases. With the cessation of relishing, grasping ceases; with the cessation of grasping, becoming ceases;
 with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.
@@ -799,7 +797,7 @@ The eighth discourse is finished.
 <dt><dfn>born of seclusion</dfn></dt>
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>burden</dfn></dt>
-<dd>The five clung-to heaps pictured as a load: experience taken personally. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
+<dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
 <dt><dfn>cessation</dfn></dt>
 <dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clarity</dfn></dt>
@@ -834,6 +832,8 @@ The eighth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -868,8 +868,6 @@ The eighth discourse is finished.
 <dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -894,7 +892,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `112c3c38`
+- **Text last revised:** 2026-12-20 · body version `df469d5c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -918,7 +916,7 @@ The eighth discourse is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
-*[burden]: The five clung-to heaps pictured as a load: experience taken personally. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
+*[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
@@ -936,6 +934,7 @@ The eighth discourse is finished.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -952,7 +951,6 @@ The eighth discourse is finished.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[those with discernment]: People whose judgment is sound enough to trust as a check on your own -- not an appeal to authority, but a practical reference point.

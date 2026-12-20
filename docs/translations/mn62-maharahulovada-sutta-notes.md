@@ -39,7 +39,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   be`.
 - `pathavī-`, `āpo-`, `tejo-`, `vāyo-`, and `ākāsa-dhātu` are the `earth`,
   `water`, `fire`, `air`, and `space` element. `ajjhattaṁ paccattaṁ` is
-  `internal, belonging to oneself`, and `upādinnaṁ` is `clung to`.
+  `internal, belonging to oneself`, and `upādinnaṁ` is `grasped at`, from the same root as `upādāna` (`grasping`).
 - **`nibbindati … cittaṁ virājeti` is `grows disenchanted with … and the
   heart's passion for … fades`.** `virājeti` is the causative of `virajjati`;
   the English keeps the `fading` of the `viraga` record.

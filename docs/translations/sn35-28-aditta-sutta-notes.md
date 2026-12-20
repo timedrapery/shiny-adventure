@@ -45,9 +45,10 @@ source-audit calls, and edition notes that govern it.
 - `vimutti` is rendered `release` (house default).
 - `āsava` is rendered `outflow` (house default).
 - `citta` is rendered `heart` in the final verse: `the hearts of
-  those thousand bhikkhus were released from outflows without clinging`.
-- `anupādāya` is rendered `without clinging`. The term names non-appropriation
-  — not grasping at anything as the basis for continued becoming.
+  those thousand bhikkhus were released from outflows without grasping`.
+- `anupādāya` is rendered `without grasping`, matching the `upādāna` house
+  default. The term names not grasping at anything as the basis for continued
+  becoming.
 - The burning formula adds `jātiyā jarāmaraṇena sokaparidevadukkhadomanassupāyāsehi`
   — rendered `burning with birth, ageing, death, sorrow, lamentation, pain,
   distress, and despair`. These eight terms round out the full weight of

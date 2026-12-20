@@ -2,7 +2,7 @@
 
 | Pali | Default | Allowed alternates | Discouraged |
 | --- | --- | --- | --- |
-| upādāna | taking personally | ignorantly holding, clinging, grasping, fuel, appropriation | attachment, desire |
+| upādāna | grasping | taking personally, ignorantly holding, clinging, fuel, appropriation | attachment, desire |
 | taṇhā | ignorant wanting | craving, thirst, excitement about getting things, wanting something you can't have right now | desire, attachment |
 | chanda | desire | motivation, interest | craving, attachment |
 | rāga | passion | attachment, coloring | lust, desire, craving |
@@ -12,6 +12,6 @@
 | kāma-rāga | passion for sensuality | sensual passion | lust, sexual desire, pleasure |
 | chandarāga | desire and passion | desire with passion | craving, attachment |
 | chandiddhipāda | basis of power grounded in desire | - | - |
-| upādānakkhandha | clung-to heap | heap taken personally, appropriated heap | heap of attachment |
-| pañcupādānakkhandhā | five clung-to heaps | five heaps taken personally, five appropriated heaps, five heaps of clinging | five aggregates of attachment |
+| upādānakkhandha | grasped-at heap | clung-to heap, heap taken personally, appropriated heap | heap of attachment |
+| pañcupādānakkhandhā | five grasped-at heaps | five clung-to heaps, five heaps taken personally, five appropriated heaps, five heaps of clinging | five aggregates of attachment |
 

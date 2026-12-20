@@ -9,8 +9,7 @@
 - Source basis: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana edition
   (VRI).
 - House choices that most affect this sutta: the dependent-arising links
-  follow SN 12.2: `jarāmaraṇa` is `ageing and dying`, `upādāna` is `taking
-  personally`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six fields
+  follow SN 12.2: `jarāmaraṇa` is `ageing and dying`, `upādāna` is `grasping`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six fields
   of experience`, `nāmarūpa` is `name-and-form`, `viññāṇa` is `knowing`, and
   `saṅkhārā` is `putting things together`. `yoniso manasikāra` is `wise
   attention`; `paññā` is `discernment`; `nirodha` is `quenching`; and
@@ -43,7 +42,7 @@ there came the penetration by discernment: 'When birth exists, ageing and
 dying come to be. Birth is the condition for ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
-becoming … taking personally … ignorant wanting … feeling … contact … the six
+becoming … grasping … ignorant wanting … feeling … contact … the six
 fields of experience … name-and-form? What is the condition for
 name-and-form?' Then, through wise attention, there came the penetration by
 discernment: 'When knowing exists, name-and-form comes to be. Knowing is the
@@ -75,7 +74,7 @@ discernment: 'When birth does not exist, ageing and dying do not come to be.
 With the quenching of birth comes the quenching of ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
-be? … becoming … taking personally … ignorant wanting … feeling … contact …
+be? … becoming … grasping … ignorant wanting … feeling … contact …
 the six fields of experience … name-and-form? With the quenching of what is
 there the quenching of name-and-form?' Then, through wise attention, there
 came the penetration by discernment: 'When knowing does not exist,
@@ -132,8 +131,7 @@ knew the origin of ageing and dying, I directly knew the quenching of ageing
 and dying, and I directly knew the practice that leads to the quenching of
 ageing and dying.
 
-I followed it. Following it, I directly knew birth … becoming … taking
-personally … ignorant wanting … feeling … contact … the six fields of
+I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
 experience … name-and-form … knowing.
 
 I followed it. Following it, I directly knew putting things together, I

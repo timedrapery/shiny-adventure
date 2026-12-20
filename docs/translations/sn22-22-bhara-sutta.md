@@ -9,7 +9,7 @@
 - Source basis: the Pali text of SN 22.22 as segmented in SuttaCentral's
   Bilara data.
 - House choices that most affect this sutta: `bhāra` is rendered `burden`;
-  `pañcupādānakkhandhā` is rendered `five clung-to heaps`; `puggala` is
+  `pañcupādānakkhandhā` is rendered `five grasped-at heaps`; `puggala` is
   rendered `individual`; `taṇhā` is rendered `ignorant wanting`; the origin
   and quenching formulas follow SN 56.11 word for word; `virāga` is rendered
   `fading`; `nirodha` is rendered `quenching`; and `parinibbuta` is rendered
@@ -28,14 +28,14 @@ up of the burden, and the putting down of the burden. Listen.
 
 ### The Burden
 
-"And what is the burden, bhikkhus? It should be said: the five clung-to heaps.
+"And what is the burden, bhikkhus? It should be said: the five grasped-at heaps.
 Which five?
 
-- the form clung-to heap
-- the feeling clung-to heap
-- the recognition clung-to heap
-- the putting-together-activities clung-to heap
-- the knowing clung-to heap
+- the form grasped-at heap
+- the feeling grasped-at heap
+- the recognition grasped-at heap
+- the putting-together-activities grasped-at heap
+- the knowing grasped-at heap
 
 Bhikkhus, this is called the burden.
 

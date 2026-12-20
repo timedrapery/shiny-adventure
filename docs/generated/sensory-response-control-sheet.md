@@ -16,8 +16,8 @@ This sheet summarizes the current governed control lines for the linked MN 137 /
 | `nekkhammasita-upekkha` | dynamic balance tied to renunciation | MN 137 |
 | `mn137-supported-by-this-give-up-that` | here, supported by this, give up that | MN 137 |
 | `mn137-three-establishments-of-sati` | three establishments of sati | MN 137 |
-| `sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati` | when pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally | MN 148 |
-| `mn148-pleasant-feeling-trained-response` | when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally | MN 148 |
+| `sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati` | when pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it | MN 148 |
+| `mn148-pleasant-feeling-trained-response` | when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it | MN 148 |
 | `mn148-painful-feeling-untrained-response` | when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings | MN 148, SN 36.6 |
 | `mn148-painful-feeling-trained-response` | when unpleasant feeling touches them, they do not grieve, do not wear themselves out, do not wail, do not beat their chest and cry, and do not lose their bearings | MN 148, SN 36.6 |
 | `mn148-mixed-feeling-undiscerned-response` | when mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be | MN 148 |

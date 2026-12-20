@@ -119,6 +119,6 @@ done has been done, there is no more of this state of being.'"
 
 That is what the Buddha said. Satisfied, those bhikkhus approved of the
 Buddha's words. And while this discourse was being spoken, the hearts of those
-thousand bhikkhus were released from outflows without clinging.
+thousand bhikkhus were released from outflows without grasping.
 
 The sixth discourse is finished.

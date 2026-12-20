@@ -7,7 +7,7 @@
 
 *MN 9, the Sammādiṭṭhi Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,477 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,468 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -202,7 +202,7 @@ Birth is dissatisfaction. Ageing is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction.
 Association with what is disliked is dissatisfaction. Separation from what is
 liked is dissatisfaction. Wanting something and not getting it is
-dissatisfaction. In brief, the five clung-to heaps are dissatisfaction.
+dissatisfaction. In brief, the five grasped-at heaps are dissatisfaction.
 
 This is called dissatisfaction.
 
@@ -303,26 +303,26 @@ There are these three kinds of becoming:
 
 This is called becoming.
 
-With the origin of taking personally, the origin of becoming comes to be. With
-the quenching of taking personally, the quenching of becoming comes to be. This
+With the origin of grasping, the origin of becoming comes to be. With
+the quenching of grasping, the quenching of becoming comes to be. This
 same noble eightfold path is how to quench becoming again.
 
-### Taking Personally
+### Grasping
 
-What is taking personally?
+What is grasping?
 
-There are these four ways of taking personally:
+There are these four ways of grasping:
 
-- taking sensuality personally
-- taking views personally
-- taking habits and observances personally
-- taking self-doctrine personally
+- grasping at sensuality
+- grasping at views
+- grasping at habits and observances
+- grasping at self-doctrine
 
-This is called taking personally.
+This is called grasping.
 
-With the origin of ignorant wanting, the origin of taking personally comes to
-be. With the quenching of ignorant wanting, the quenching of taking personally
-comes to be. This same noble eightfold path is how to quench taking personally
+With the origin of ignorant wanting, the origin of grasping comes to
+be. With the quenching of ignorant wanting, the quenching of grasping
+comes to be. This same noble eightfold path is how to quench grasping
 again.
 
 ### Ignorant Wanting
@@ -543,8 +543,6 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
-<dt><dfn>clung-to heaps</dfn></dt>
-<dd>The five categories experience gets sorted into and then grasped as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>delusion</dfn></dt>
@@ -561,6 +559,10 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasped-at heaps</dfn></dt>
+<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>greed</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.</dd>
 <dt><dfn>heaps</dfn></dt>
@@ -613,8 +615,6 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>six fields of experience</dfn></dt>
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>underlying tendency</dfn></dt>
 <dd>A reactive pattern that isn&#x27;t necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -631,7 +631,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn9-sammaditthi-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `14600910`
+- **Text last revised:** 2026-12-20 · body version `4ba72064`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%209) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -653,7 +653,6 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
-*[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -661,6 +660,8 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[greed]: One of the three "roots" behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
@@ -684,7 +685,6 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[right unification of mind]: The path factor in which the mind gathers together and becomes unified, supported and directed by the rest of the noble path. The thinking mind and the heart work as one whole; nobody forces them into a trance.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[underlying tendency]: A reactive pattern that isn't necessarily active right now but is ready to reassert itself given the right conditions -- lying underneath rather than gone.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

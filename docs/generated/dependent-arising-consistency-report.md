@@ -10,7 +10,7 @@
 - `phassa`: default `contact`; alternates `touch`; discouraged `sensation, touching, encounter`
 - `vedanā`: default `feeling`; alternates `felt experience, feeling tone, sensation`; discouraged `emotion, mood, affect`
 - `taṇhā`: default `ignorant wanting`; alternates `craving, thirst, excitement about getting things, wanting something you can't have right now`; discouraged `desire, attachment`
-- `upādāna`: default `taking personally`; alternates `ignorantly holding, clinging, grasping, fuel, appropriation`; discouraged `attachment, desire`
+- `upādāna`: default `grasping`; alternates `taking personally, ignorantly holding, clinging, fuel, appropriation`; discouraged `attachment, desire`
 - `bhava`: default `becoming`; alternates `being, existence, state of existence, form of becoming, development, well-being, prosperity`; discouraged `life`
 - `jāti`: default `birth`; alternates `rebirth, conception, arising`; discouraged `mere biological birth`
 - `jarāmaraṇa`: default `ageing and dying`; alternates `aging-and-death, old age and death`; discouraged `mortality`
@@ -28,8 +28,8 @@
 - `saḷāyatanapaccayā phasso`: `the six fields of experience are the condition for contact`
 - `phassapaccayā vedanā`: `contact is the condition for feeling`
 - `vedanāpaccayā taṇhā`: `feeling is the condition for ignorant wanting`
-- `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for taking personally`
-- `upādānapaccayā bhavo`: `taking personally is the condition for becoming`
+- `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for grasping`
+- `upādānapaccayā bhavo`: `grasping is the condition for becoming`
 - `bhavapaccayā jāti`: `becoming is the condition for birth`
 - `jātipaccayā jarāmaraṇaṃ`: `birth is the condition for ageing and dying`
 - `imasmiṃ sati idaṃ hoti`: `when this is, this comes to be`

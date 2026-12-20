@@ -46,7 +46,7 @@ source-audit calls, and edition notes that govern it.
   imported rebirth rhetoric. The line stays open to the repo's broader
   practical handling of `bhava`.
 - `ettha ce natthi abhinanditabbaṁ abhivaditabbaṁ ajjhositabbaṁ` is rendered
-  `if there is nothing there to delight in, to affirm, or to take personally`.
+  `if there is nothing there to delight in, to affirm, or to grasp`.
   The point is not merely emotional liking. The line marks a practical cut in
   the movement into appropriation and proliferation.
 - `cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṁ` is rendered
@@ -74,7 +74,7 @@ source-audit calls, and edition notes that govern it.
   recognition becomes thinking, and how thinking can become proliferation.
 - The summary line is therefore not handled as a condemnation of all thinking.
   It is about what happens when the process is fed rather than understood.
-- The line about there being nothing to delight in, affirm, or take personally
+- The line about there being nothing to delight in, affirm, or grasp
   is a practical stopping point, not an ornamental doctrinal slogan.
 - The six-door treatment matters because the process is not confined to visual
   thought. The same structure applies across the whole field of contact.

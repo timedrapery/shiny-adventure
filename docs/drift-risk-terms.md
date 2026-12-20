@@ -51,7 +51,7 @@ Risk: The term is easily flattened into generic defilement-language or rotated a
 
 ### `upādāna`
 
-Risk: The term often collapses into generic attachment-language. In this repository it must stay distinct from `taṇhā`, preserve its appropriative force, and still allow the fixed `clung-to heaps` expressions to remain stable.
+Risk: The term often collapses into generic attachment-language. In this repository it must stay distinct from `taṇhā`, preserve its appropriative force, and still allow the fixed `grasped-at heaps` expressions to remain stable.
 
 ### `anusaya`
 

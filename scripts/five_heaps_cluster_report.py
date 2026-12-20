@@ -68,10 +68,10 @@ def thin_collective_terms(terms: dict[str, dict[str, object]]) -> list[str]:
 def inconsistent_clung_to_heap_terms(terms: dict[str, dict[str, object]]) -> list[str]:
     flagged: list[str] = []
     expected = {
-        "pancupadanakkhandha": "five clung-to heaps",
-        "katame-ca-bhikkhave-pancupadanakkhandha": "and what, bhikkhus, are the five clung-to heaps",
-        "katamo-ca-bhikkhave-sakkayo": "and what, bhikkhus, is identity, the five clung-to heaps",
-        "imesam-pancannam-upadanakkhandhanam-assadanca-adinavanca-nissarananca": "of these five clung-to heaps, the gratification as gratification, the danger as danger, and the escape as escape",
+        "pancupadanakkhandha": "five grasped-at heaps",
+        "katame-ca-bhikkhave-pancupadanakkhandha": "and what, bhikkhus, are the five grasped-at heaps",
+        "katamo-ca-bhikkhave-sakkayo": "and what, bhikkhus, is identity, the five grasped-at heaps",
+        "imesam-pancannam-upadanakkhandhanam-assadanca-adinavanca-nissarananca": "of these five grasped-at heaps, the gratification as gratification, the danger as danger, and the escape as escape",
     }
     for stem, expected_rendering in expected.items():
         data = terms.get(stem)
@@ -168,14 +168,14 @@ def render_formula_sheet(terms: dict[str, dict[str, object]]) -> str:
 
 def render_translator_brief(terms: dict[str, dict[str, object]]) -> str:
     lines = [
-        "# Heaps vs. Clung-To Heaps Brief",
+        "# Heaps vs. Grasped-at Heaps Brief",
         "",
         "## Defaults",
         "",
         f"- Keep `{terms['khandha']['term']}` as `{terms['khandha']['preferred_translation']}`.",
         f"- Keep `{terms['pancakkhandha']['term']}` as `{terms['pancakkhandha']['preferred_translation']}`.",
         f"- Keep `{terms['pancupadanakkhandha']['term']}` as `{terms['pancupadanakkhandha']['preferred_translation']}`.",
-        f"- Keep `{terms['sakkaya']['term']}` as `{terms['sakkaya']['preferred_translation']}` and read it through the five clung-to heaps.",
+        f"- Keep `{terms['sakkaya']['term']}` as `{terms['sakkaya']['preferred_translation']}` and read it through the five grasped-at heaps.",
         "",
         "## Practical Distinctions",
         "",

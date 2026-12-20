@@ -4,11 +4,11 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "taking near",
-  "preferred_translation": "taking personally",
+  "preferred_translation": "grasping",
   "alternative_translations": [
+    "taking personally",
     "ignorantly holding",
     "clinging",
-    "grasping",
     "fuel",
     "appropriation"
   ],
@@ -17,12 +17,12 @@
     "desire"
   ],
   "untranslated_preferred": false,
-  "definition": "Appropriation: taking experience, views, habits, or identity personally as I or mine.",
-  "notes": "The project uses taking personally as the house default. The literal force is taking near, and the project default makes the appropriating movement explicit in English. Ignorantly holding remains a close alternate when the emphasis is on sustained holding, while clinging and grasping remain available in more familiar doctrinal prose. The term should be heard as appropriation into I and mine rather than as generic emotional attachment. In this repository, upādāna must stay distinct from taṇhā: taṇhā is ignorant wanting, while upādāna is the step of taking personally or appropriating. It also differs from chanda, which can be wholesome, from rāga, which is passion or coloring, and from nandī, which is relishing or delighting. The Idappaccayatā practical talk profile reinforces that progression by stressing the practical sequence from feeling to wanting to appropriation rather than reducing the whole family to vague attachment-language. The wider family now follows a single inheritance pattern: kāmupādāna defaults to taking sensuality personally, diṭṭhupādāna to taking views personally, sīlabbatupādāna to taking habits and observances personally, and attavādupādāna to taking self-doctrine personally, each retaining its clinging rendering as a controlled continuity alternate, while the heap-family compounds upādānakkhandha and pañcupādānakkhandhā remain fixed-expression overrides governed as clung-to heap and five clung-to heaps. The OSF glossary's practical treatment of appropriation supports preserving taking personally as the governed default in this family, and SN 22.22 supports the fixed heap-family compounds.",
+  "definition": "Appropriation: grasping at experience, views, habits, or identity as I or mine.",
+  "notes": "The project uses grasping as the house default. The editor fixed this in the December 2026 house term decisions: upādāna is grasping, and what you grasp you carry into the next moment. It is an act of maintenance, keeping hold of something that is not yours; the SN 22.22 burden image shows the same carrying. The literal force is taking near. Taking personally was the earlier house default and remains an alternate when the personalizing side matters most. Ignorantly holding remains a close alternate when the emphasis is on sustained holding, and clinging remains available in more familiar doctrinal prose. The term should be heard as appropriation into I and mine rather than as generic emotional attachment. In this repository, upādāna must stay distinct from taṇhā: taṇhā is ignorant wanting, while upādāna is the step of grasping or appropriating. It also differs from chanda, which can be wholesome, from rāga, which is passion or coloring, and from nandī, which is relishing or delighting. The Idappaccayatā practical talk profile reinforces that progression by stressing the practical sequence from feeling to wanting to appropriation rather than reducing the whole family to vague attachment-language. The wider family now follows a single inheritance pattern: kāmupādāna defaults to grasping at sensuality, diṭṭhupādāna to grasping at views, sīlabbatupādāna to grasping at habits and observances, and attavādupādāna to grasping at self-doctrine, each retaining its clinging rendering as a controlled continuity alternate, while the heap-family compounds upādānakkhandha and pañcupādānakkhandhā remain fixed-expression overrides governed as grasped-at heap and five grasped-at heaps. The OSF glossary's practical treatment of appropriation supports preserving grasping as the governed default in this family, and SN 22.22 supports the fixed heap-family compounds.",
   "context_rules": [
     {
       "context": "In most doctrinal and dependent-arising contexts",
-      "rendering": "taking personally",
+      "rendering": "grasping",
       "notes": "Use this by default."
     },
     {
@@ -48,22 +48,22 @@
     {
       "context": "In SN 12.23's compact dependent-arising chain",
       "rendering": "appropriation",
-      "notes": "A concise analytical noun retained on that governed surface; do not displace the default taking personally."
+      "notes": "A concise analytical noun retained on that governed surface; do not displace the default grasping."
     },
     {
       "context": "In compounds such as kāmupādāna, diṭṭhupādāna, sīlabbatupādāna, and attavādupādāna",
-      "rendering": "taking personally",
+      "rendering": "grasping",
       "notes": "Keep the family aligned with the headword's appropriative force unless a compound records a different emphasis."
     },
     {
       "context": "In the singular heap compound upādānakkhandha",
       "rendering": "clung-to",
-      "notes": "Use the fixed whole-compound default clung-to heap rather than mechanically recomposing the headword defaults."
+      "notes": "Use the fixed whole-compound default grasped-at heap rather than mechanically recomposing the headword defaults."
     },
     {
       "context": "In the fixed expression pañcupādānakkhandhā",
       "rendering": "clung-to",
-      "notes": "Use the whole-expression default five clung-to heaps unless the passage specifically needs the explicit alternate five heaps taken personally."
+      "notes": "Use the whole-expression default five grasped-at heaps unless the passage specifically needs the explicit alternate five heaps taken personally."
     }
   ],
   "related_terms": [
@@ -101,19 +101,19 @@
   "example_phrases": [
     {
       "pali": "taṇhāpaccayā upādānaṁ",
-      "translation": "ignorant wanting is the condition for taking personally",
+      "translation": "ignorant wanting is the condition for grasping",
       "notes": "Shows the key dependent-arising link. Keep wanting and appropriation distinct.",
       "source": "SN 12.2"
     },
     {
       "pali": "pañcupādānakkhandhā",
-      "translation": "the five clung-to heaps",
+      "translation": "the five grasped-at heaps",
       "notes": "Shows an important heap-family expression with a fixed whole-expression default.",
       "source": "SN 56.11"
     },
     {
       "pali": "rūpupādānakkhandho",
-      "translation": "the form clung-to heap",
+      "translation": "the form grasped-at heap",
       "notes": "Shows the same appropriative force in constituent heap analysis.",
       "source": "SN 22.22"
     }
@@ -156,12 +156,12 @@
       "source": "Idappaccayatā practical talk profile",
       "priority": "buddhadasa-support",
       "kind": "rationale",
-      "scope": "Supports keeping upādāna as the appropriative step in the lived sequence from feeling to wanting to taking personally."
+      "scope": "Supports keeping upādāna as the appropriative step in the lived sequence from feeling to wanting to grasping."
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'taking personally' as the default rendering in the entry's governed translation contexts unless a recorded context rule or fixed expression overrides it.",
-    "when_not_to_apply": "Do not mechanically carry the headword default into upādānakkhandha or pañcupādānakkhandhā, where the whole compounds are governed as clung-to heap and five clung-to heaps. Do not replace upādāna with generic attachment language by habit.",
+    "default_scope": "Use 'grasping' as the default rendering in the entry's governed translation contexts unless a recorded context rule or fixed expression overrides it.",
+    "when_not_to_apply": "Do not mechanically carry the headword default into upādānakkhandha or pañcupādānakkhandhā, where the whole compounds are governed as grasped-at heap and five grasped-at heaps. Do not replace upādāna with generic attachment language by habit.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift between appropriation language, generic attachment language, dependent-arising usage, and the fixed clung-to-heaps expressions."
   }

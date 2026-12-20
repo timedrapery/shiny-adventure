@@ -50,8 +50,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   elevated abstract gloss.
 - `sammappaññāya` is rendered `with right discernment` so the refrain stays
   tied to the repository's `paññā` policy.
-- The closing `anupādāya` line is rendered `through not taking anything
-  personally` so the release close stays aligned with the `upādāna` family and
+- The closing `anupādāya` line is rendered `through not grasping at anything` so the release close stays aligned with the `upādāna` family and
   with the live de-appropriation handling already used in MN 148.
 
 ## Practice Clarifications

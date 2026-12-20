@@ -55,7 +55,7 @@ readability status that govern the
   arises`.
 - `udayabbayānupassī viharati` and the five-heap formula follow MN 122 and
   SN 22.89 exactly: `remains observing arising and passing away in the five
-  clung-to heaps`, `Such is form. Such is the arising of form. Such is the
+  grasped-at heaps`, `Such is form. Such is the arising of form. Such is the
   vanishing of form.`, with `saṅkhārā` as `putting-together activities`.
 
 ## The Verse

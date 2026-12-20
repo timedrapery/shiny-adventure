@@ -83,8 +83,8 @@ stands out, as it does in the Pali.
   Dhamma`. `rāga`, `dosa`, and `moha` keep `passion`, `aversion`, and
   `delusion`. `sammappajāno` is `know rightly`, and `suvimuttacitto` is
   `with the heart well released` (`vimutti` as `release`).
-- `anupādiyāno` is `take nothing personally`, following the `upādāna`
-  record's default `taking personally`.
+- `anupādiyāno` is `grasp at nothing`, following the `upādāna`
+  record's default `grasping`.
 
 ## Practice Clarifications
 

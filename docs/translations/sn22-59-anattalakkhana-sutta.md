@@ -199,5 +199,4 @@ That is what the Buddha said.
 The group of five bhikkhus were glad and welcomed what the Buddha said.
 
 And while this exposition was being spoken, the minds of the group of five
-bhikkhus were released from the outflows through not taking anything
-personally.
+bhikkhus were released from the outflows through not grasping at anything.

@@ -32,7 +32,7 @@ source-audit calls, and edition notes that govern it.
   also the long-standing English wording of this formula.
 - The five heaps keep their governed names: `form`, `feeling`,
   `recognition`, `putting-together activities` (the heap context rule for
-  `saṅkhārā`), and `knowing`. `pañcupādānakkhandhā` is `five clung-to heaps`.
+  `saṅkhārā`), and `knowing`. `pañcupādānakkhandhā` is `five grasped-at heaps`.
 - `sukhaṁ somanassaṁ` is `satisfaction and gladness`, keeping the governed
   `sukha` and `somanassa`.
 - `aniccaṁ dukkhaṁ vipariṇāmadhammaṁ` is `impermanent, dissatisfactory, and
@@ -83,5 +83,5 @@ source-audit calls, and edition notes that govern it.
 ## Wave 11 Role
 
 SN 22.26 is the fourth Wave 11 queue item. It anchors the gratification,
-danger, and escape formula for the five clung-to heaps with an exact
+danger, and escape formula for the five grasped-at heaps with an exact
 quotation, and it sits naturally beside SN 22.48, SN 22.22, and SN 22.59.

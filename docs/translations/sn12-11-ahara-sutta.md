@@ -112,8 +112,8 @@ Name-and-form is the condition for the six fields of experience.
 The six fields of experience are the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -128,8 +128,8 @@ When name-and-form quenches, the six fields of experience quench.
 When the six fields of experience quench, contact quenches.
 When contact quenches, feeling quenches.
 When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, taking personally quenches.
-When taking personally quenches, becoming quenches.
+When ignorant wanting quenches, grasping quenches.
+When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
 When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.

@@ -25,7 +25,7 @@ source-audit calls, and edition notes that govern it.
 ## Governing Decisions
 
 - **The chain follows SN 12.2 exactly.** `jarāmaraṇa` is `ageing and dying`,
-  `upādāna` `taking personally`, `taṇhā` `ignorant wanting`, `saḷāyatana`
+  `upādāna` `grasping`, `taṇhā` `ignorant wanting`, `saḷāyatana`
   `the six fields of experience`, `nāmarūpa` `name-and-form`, `viññāṇa`
   `knowing`, and `saṅkhārā` `putting things together`.
 - `kicchaṁ vatāyaṁ loko āpanno` is `This world has fallen into trouble`.

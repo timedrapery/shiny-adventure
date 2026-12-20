@@ -7,7 +7,7 @@
 
 *MN 18, the Madhupiṇḍika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,460 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,459 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -89,7 +89,7 @@ with ignorant wanting worn away in every kind of becoming?"
 "Bhikkhu, from the source by which the recognitions and notions of
 proliferation sweep over a person:
 
-if there is nothing there to delight in, to affirm, or to take personally,
+if there is nothing there to delight in, to affirm, or to grasp,
 this is the end of the underlying tendency to passion, the end of the
 underlying tendency to aversion, the end of the underlying tendency to views,
 the end of the underlying tendency to doubt, the end of the underlying
@@ -323,7 +323,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `63eeeef6`
+- **Text last revised:** 2026-12-20 · body version `b6607071`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

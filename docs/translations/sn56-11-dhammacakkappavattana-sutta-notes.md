@@ -50,7 +50,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   path as the governed alternative.
 - `majjhimā paṭipadā` is kept as `middle path of practice`, not collapsed into
   bare `middle path`, so `paṭipadā` remains distinct from `magga`.
-- The first truth keeps `five clung-to heaps` rather than reopening aggregate
+- The first truth keeps `five grasped-at heaps` rather than reopening aggregate
   vocabulary locally.
 - The second-truth definition line keeps `renewed becoming` instead of
   rebirth-shorthand so `ponobbhavikā` does not narrow prematurely.

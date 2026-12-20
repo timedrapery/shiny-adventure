@@ -37,8 +37,7 @@ source-audit calls, and edition notes that govern it.
 - The four-truth section stays aligned with the SN 56.11 and MN 141 surfaces:
   `dissatisfaction`, `origin`, `quenching`, and `path of practice`.
 - The dependent-arising links stay aligned with SN 12.2: `name-and-form`,
-  `six fields of experience`, `feeling`, `ignorant wanting`, `taking
-  personally`, `becoming`, `birth`, and `ageing and dying`.
+  `six fields of experience`, `feeling`, `ignorant wanting`, `grasping`, `becoming`, `birth`, and `ageing and dying`.
 - The outflow close stays aligned with MN 2: `sensual outflow`, `outflow of
   becoming`, `outflow of ignorance`, and `quenching of outflows`.
 

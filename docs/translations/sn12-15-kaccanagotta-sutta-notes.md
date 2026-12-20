@@ -38,8 +38,8 @@ choices, source-audit calls, and edition notes that govern it.
   if you see things ceasing dependently, you cannot hold "everything exists
   permanently."
 - `upayupādānābhinivesavinibandha` (mn22:15:2.4) is rendered "bound by
-  approach, taking personally, and insistence." The compound parses as:
-  `upaya` (going toward, approach) + `upādāna` (taking personally) +
+  approach, grasping, and insistence." The compound parses as:
+  `upaya` (going toward, approach) + `upādāna` (grasping) +
   `abhinivesa` (insisting, leaning in hard) + `vinibandha` (bond, binding).
   These are three progressive layers of attachment: the initial movement
   toward experience, the grasping of it as personal, and the refusal to
@@ -52,7 +52,7 @@ choices, source-audit calls, and edition notes that govern it.
   a standing commitment.
 - `abhinivesa` is rendered `insistence` (no lexicon entry; local rendering).
   `Abhinivesa` = leaning into, insisting on, the strong grasping at a position.
-  Distinct from `upādāna` (taking personally) in that `abhinivesa` is the
+  Distinct from `upādāna` (grasping) in that `abhinivesa` is the
   holding-hard gesture that follows grasping.
 - `aparapaccayā ñāṇamevassa ettha hoti` is rendered "their knowledge of this
   is independent of others." `Apara` = other, `paccayā` = dependent upon,
@@ -84,7 +84,7 @@ choices, source-audit calls, and edition notes that govern it.
 - `phassa` → `contact` (major)
 - `vedanā` → `feeling` (major)
 - `taṇhā` → `ignorant wanting` (major)
-- `upādāna` → `taking personally` (major)
+- `upādāna` → `grasping` (major)
 - `bhava` → `becoming` (major)
 - `jāti` → `birth` (major)
 - `paññā` → `discernment` (major)

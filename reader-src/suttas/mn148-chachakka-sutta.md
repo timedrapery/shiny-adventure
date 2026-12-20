@@ -411,7 +411,7 @@ is not my self.'"
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
+When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -439,7 +439,7 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
+When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -466,7 +466,7 @@ dissatisfaction in this very life."
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
+When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 
@@ -495,7 +495,7 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
+When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 
@@ -545,10 +545,10 @@ That is what the Buddha said.
 The bhikkhus were glad and welcomed what the Buddha had said.
 
 And while this exposition was being spoken, the minds of sixty bhikkhus were
-released from the outflows through not taking anything personally.
+released from the outflows through not grasping at anything.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (27)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -574,6 +574,8 @@ released from the outflows through not taking anything personally.
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -610,7 +612,7 @@ released from the outflows through not taking anything personally.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `cbceeb85`
+- **Text last revised:** 2026-12-20 · body version `0cb1751c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -637,6 +639,7 @@ released from the outflows through not taking anything personally.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.

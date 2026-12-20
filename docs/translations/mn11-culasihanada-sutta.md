@@ -10,8 +10,7 @@
   data.
 - House choices that most affect this sutta: the four `upādāna` types keep
   their governed compound renderings, which are not currently consistent with
-  each other; see the re-audit call in the notes. `upādāna` itself is `taking
-  personally`; `samaṇa` is `renunciant`; `paribbājaka` is `wanderer`; `papañca` is
+  each other; see the re-audit call in the notes. `upādāna` itself is `grasping`; `samaṇa` is `renunciant`; `paribbājaka` is `wanderer`; `papañca` is
   `proliferation`; `pariññā` is `full understanding`; `pasāda` takes its
   recorded alternate `confidence` rather than the `clarity` default; and the
   fourfold source question reuses the wording established in
@@ -102,11 +101,11 @@ ignorant wanting?'
 Answering rightly, they would answer: 'That goal is for someone free of
 ignorant wanting, friends, not for someone with ignorant wanting.'
 
-'And is that goal for someone who takes things personally, or for someone who
+'And is that goal for someone who grasps at things, or for someone who
 does not?'
 
 Answering rightly, they would answer: 'That goal is for someone who does not
-take things personally, friends, not for someone who does.'
+grasp at things, friends, not for someone who does.'
 
 'And is that goal for someone who understands, or for someone who does not?'
 
@@ -140,7 +139,7 @@ over to it and hold to it, are opposed to the view of becoming.
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they have passion, they have aversion, they have delusion, they
-have ignorant wanting, they take things personally, they do not understand,
+have ignorant wanting, they grasp at things, they do not understand,
 they favour and oppose, they enjoy and delight in proliferation. They are not
 freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
@@ -148,38 +147,37 @@ distress, and despair. They are not freed from dissatisfaction, I say.
 Any renunciants or brahmins who do discern, as they have come to be, the arising,
 the vanishing, the gratification, the danger, and the escape of these two
 views — they are free of passion, free of aversion, free of delusion, free of
-ignorant wanting, they do not take things personally, they understand, they
+ignorant wanting, they do not grasp at things, they understand, they
 neither favour nor oppose, they enjoy and delight in non-proliferation. They
 are freed from birth, ageing, and death, from sorrow, lamentation,
 dissatisfaction, distress, and despair. They are freed from dissatisfaction, I
 say.
 
-### The Four Kinds of Taking Personally
+### The Four Kinds of Grasping
 
-There are these four kinds of taking personally, bhikkhus.
+There are these four kinds of grasping, bhikkhus.
 
 What four?
 
-Taking sensuality personally, taking views personally, taking habits and
-observances personally, and taking self-doctrine personally.
+Grasping at sensuality, grasping at views, grasping at habits and
+observances, and grasping at self-doctrine.
 
 There are some renunciants and brahmins, bhikkhus, who claim to teach the full
-understanding of all taking personally. They do not rightly describe the
-full understanding of all taking personally: they describe the full
-understanding of taking sensuality personally, but not of taking views
-personally, not of taking habits and observances personally, not of taking
-self-doctrine personally.
+understanding of all grasping. They do not rightly describe the
+full understanding of all grasping: they describe the full
+understanding of grasping at sensuality, but not of grasping at views, not of grasping at habits and observances, not of grasping at
+self-doctrine.
 
 Why is that?
 
 Because those good renunciants and brahmins do not discern three of these as they
 have come to be. So although they claim to teach the full understanding of all
-taking personally, they do not rightly describe it.
+grasping, they do not rightly describe it.
 
 There are some renunciants and brahmins who claim to teach the full understanding
-of all taking personally. They describe the full understanding of taking
-sensuality personally and of taking views personally, but not of taking habits
-and observances personally, not of taking self-doctrine personally.
+of all grasping. They describe the full understanding of grasping at
+sensuality and of grasping at views, but not of grasping at habits
+and observances, not of grasping at self-doctrine.
 
 Why is that?
 
@@ -187,9 +185,9 @@ Because those good renunciants and brahmins do not discern two of these as they
 have come to be.
 
 There are some renunciants and brahmins who claim to teach the full understanding
-of all taking personally. They describe the full understanding of taking
-sensuality personally, of taking views personally, and of taking habits and
-observances personally, but not of taking self-doctrine personally.
+of all grasping. They describe the full understanding of grasping at
+sensuality, of grasping at views, and of grasping at habits and
+observances, but not of grasping at self-doctrine.
 
 Why is that?
 
@@ -211,10 +209,8 @@ declared, badly proclaimed, not leading out, not conducive to peace, not
 declared by a fully awakened one.
 
 But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming
-to teach the full understanding of all taking personally, does rightly
-describe it: he describes the full understanding of taking sensuality
-personally, of taking views personally, of taking habits and observances
-personally, and of taking self-doctrine personally.
+to teach the full understanding of all grasping, does rightly
+describe it: he describes the full understanding of grasping at sensuality, of grasping at views, of grasping at habits and observances, and of grasping at self-doctrine.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said to be rightly directed; confidence in the Dhamma is said to be rightly
@@ -229,7 +225,7 @@ fully awakened one.
 
 ### Where They Come From
 
-And these four kinds of taking personally, bhikkhus — what is their source?
+And these four kinds of grasping, bhikkhus — what is their source?
 What is their origin? What are they born from? What produces them?
 
 Ignorant wanting is their source, ignorant wanting is their origin; they are
@@ -283,11 +279,11 @@ and ignorance produces it.
 
 When a bhikkhu has given up ignorance, bhikkhus, and clear knowledge has
 arisen, then with the fading of ignorance and the arising of clear knowledge
-they no longer take sensuality personally, no longer take views personally,
-no longer take habits and observances personally, no longer take
-self-doctrine personally.
+they no longer grasp at sensuality, no longer grasp at views,
+no longer grasp at habits and observances, no longer grasp at
+self-doctrine.
 
-Not taking anything personally, they are not agitated. Not agitated, they
+Not grasping at anything, they are not agitated. Not agitated, they
 personally reach final nibbāna.
 
 They discern: 'Birth is worn away, the spiritual life has been lived, what had

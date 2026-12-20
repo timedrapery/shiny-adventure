@@ -406,7 +406,7 @@ is not my self.'"
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
+When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -434,7 +434,7 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally.
+When pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it.
 
 The underlying tendency toward passion lies underneath that.
 
@@ -461,7 +461,7 @@ dissatisfaction in this very life."
 three is contact. Contact is the condition for feeling, as pleasant,
 unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
+When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 
@@ -490,7 +490,7 @@ Dependent on the thinking mind and dhammas, mind-knowing arises. The meeting
 of the three is contact. Contact is the condition for feeling, as
 pleasant, unpleasant, or mixed.
 
-When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep taking it personally.
+When pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it.
 
 The underlying tendency toward passion does not lie underneath that.
 
@@ -540,4 +540,4 @@ That is what the Buddha said.
 The bhikkhus were glad and welcomed what the Buddha had said.
 
 And while this exposition was being spoken, the minds of sixty bhikkhus were
-released from the outflows through not taking anything personally.
+released from the outflows through not grasping at anything.

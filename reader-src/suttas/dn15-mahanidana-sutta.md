@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,403 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,384 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -69,14 +69,13 @@ is the condition for birth.'
 If, when asked, 'Is there becoming because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for becoming?' they should answer, 'Taking
-personally is the condition for becoming.'
+If they ask, 'What is the condition for becoming?' they should answer, 'Grasping is the condition for becoming.'
 
-If, when asked, 'Is there taking personally because of this conditionality?'
+If, when asked, 'Is there grasping because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'What is the condition for taking personally?' they should
-answer, 'Ignorant wanting is the condition for taking personally.'
+If they ask, 'What is the condition for grasping?' they should
+answer, 'Ignorant wanting is the condition for grasping.'
 
 If, when asked, 'Is there ignorant wanting because of this conditionality?'
 they should answer, 'There is.'
@@ -115,8 +114,8 @@ Knowing is the condition for name-and-form.
 Name-and-form is the condition for contact.
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -156,40 +155,38 @@ absent, with the quenching of becoming, would birth be found?"
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for birth, namely becoming.
 
-### Taking Personally as Condition for Becoming
+### Grasping as Condition for Becoming
 
-"It was said, 'Taking personally is the condition for becoming.'
+"It was said, 'Grasping is the condition for becoming.'
 
-This is the way to understand how taking personally is the condition for
+This is the way to understand how grasping is the condition for
 becoming.
 
-If there were no taking personally at all, in any way, of anyone anywhere -
-taking sensuality personally, taking views personally, taking habits and
-observances personally, or taking self-doctrine personally - then with taking
-personally wholly absent, with the quenching of taking personally, would
+If there were no grasping at all, in any way, of anyone anywhere -
+grasping at sensuality, grasping at views, grasping at habits and
+observances, or grasping at self-doctrine - then with grasping wholly absent, with the quenching of grasping, would
 becoming be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for becoming, namely taking personally.
+this is the condition for becoming, namely grasping.
 
-### Ignorant Wanting as Condition for Taking Personally
+### Ignorant Wanting as Condition for Grasping
 
-"It was said, 'Ignorant wanting is the condition for taking personally.'
+"It was said, 'Ignorant wanting is the condition for grasping.'
 
-This is the way to understand how ignorant wanting is the condition for taking
-personally.
+This is the way to understand how ignorant wanting is the condition for grasping.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for forms, sounds, smells, tastes, tangibles, or dhammas -
 then with ignorant wanting wholly absent, with the quenching of ignorant
-wanting, would taking personally be found?"
+wanting, would grasping be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for taking personally, namely ignorant wanting.
+this is the condition for grasping, namely ignorant wanting.
 
 ### Feeling as Condition for Ignorant Wanting
 
@@ -631,9 +628,9 @@ feels, for my self has the nature of feeling.'
 "Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
 self feels, for my self has the nature of feeling' - then, not
-regarding in this way, they do not take anything personally in the world.
+regarding in this way, they do not grasp at anything in the world.
 
-Not taking anything personally, they are not agitated.
+Not grasping at anything, they are not agitated.
 
 Not agitated, one personally reaches final nibbāna.
 
@@ -743,7 +740,7 @@ delight in it?"
 
 "Ānanda, when a bhikkhu has known as they have come to be the arising,
 vanishing, gratification, danger, and escape of these seven stations of knowing
-and these two fields, and is released through not taking personally, this
+and these two fields, and is released through not grasping, this
 bhikkhu is called one released through discernment.
 
 ### The Eight Releases
@@ -852,6 +849,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
 <dt><dfn>higher knowing</dfn></dt>
@@ -884,8 +883,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>A deep meditative state in which awareness rests on space without limit.</dd>
 <dt><dfn>sphere of nothingness</dfn></dt>
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -902,7 +899,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `8fec8fe8`
+- **Text last revised:** 2026-12-20 · body version `2b1bdf9c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -937,6 +934,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -953,7 +951,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

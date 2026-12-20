@@ -10,13 +10,13 @@
   Bilara data.
 - House choices that most affect this sutta: `khandha` is rendered `heap`;
   `pañcakkhandhā` is rendered `five heaps`; `pañcupādānakkhandhā` is rendered
-  `five clung-to heaps`; `rūpa` is rendered `form`; `vedanā` is rendered
+  `five grasped-at heaps`; `rūpa` is rendered `form`; `vedanā` is rendered
   `feeling`; `saññā` is rendered `recognition`; `saṅkhārā` in heap
   contexts is rendered `putting-together activities`; `viññāṇa` is rendered
   `knowing`; `āsava` is rendered `outflow`; and `upādāniya` is rendered here
-  as `fit to be taken personally`.
+  as `fit to be grasped`.
 - This edition treats SN 22.48 as the plain control passage for distinguishing
-  the five heaps from the five clung-to heaps.
+  the five heaps from the five grasped-at heaps.
 - This is the first stable study edition of the repository's SN 22.48
   translation surface.
 
@@ -26,7 +26,7 @@
 
 At Sāvatthī.
 
-"Bhikkhus, I will teach the five heaps and the five clung-to heaps.
+"Bhikkhus, I will teach the five heaps and the five grasped-at heaps.
 
 Listen to this.
 
@@ -61,38 +61,37 @@ this is called the knowing heap.
 
 These are called the five heaps.
 
-### The Five Clung-To Heaps
+### The Five Grasped-at Heaps
 
-"And what are the five clung-to heaps, bhikkhus?
+"And what are the five grasped-at heaps, bhikkhus?
 
 Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near, with outflows and fit to be taken
-personally:
+or subtle, inferior or superior, far or near, with outflows and fit to be grasped:
 
-this is called the form clung-to heap.
+this is called the form grasped-at heap.
 
 Whatever feeling there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near, with outflows
-and fit to be taken personally:
+and fit to be grasped:
 
-this is called the feeling clung-to heap.
+this is called the feeling grasped-at heap.
 
 Whatever recognition there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be taken personally:
+be grasped:
 
-this is called the recognition clung-to heap.
+this is called the recognition grasped-at heap.
 
 Whatever putting-together activities there are, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near, with
-outflows and fit to be taken personally:
+outflows and fit to be grasped:
 
-this is called the putting-together-activities clung-to heap.
+this is called the putting-together-activities grasped-at heap.
 
 Whatever knowing there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be taken personally:
+be grasped:
 
-this is called the knowing clung-to heap.
+this is called the knowing grasped-at heap.
 
-These are called the five clung-to heaps."
+These are called the five grasped-at heaps."

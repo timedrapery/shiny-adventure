@@ -3,22 +3,22 @@
   "normalized_term": "upadana-samudaya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "origin of taking personally",
-  "definition": "The arising or originating condition of taking personally within dependent-arising analysis.",
+  "preferred_translation": "origin of grasping",
+  "definition": "The arising or originating condition of grasping within dependent-arising analysis.",
   "notes": "Use this record when the origin-side compound is named compactly as upadana-samudaya rather than quoted as a fuller origin-line sentence. Keep the compound aligned with the headword defaults for upadana and samudaya, and do not let it collapse into generic attachment-language.",
   "related_terms": [],
   "status": "reviewed",
-  "literal_meaning": "origin of taking personally",
+  "literal_meaning": "origin of grasping",
   "example_phrases": [
     {
       "pali": "upādānasamudaya",
-      "translation": "origin of taking personally",
+      "translation": "origin of grasping",
       "notes": "Compact origin-side compound in the dependent-arising family.",
       "source": "SN 12.43"
     },
     {
       "pali": "Upādānasamudayā bhavasamudayo",
-      "translation": "with taking personally as origin, becoming originates",
+      "translation": "with grasping as origin, becoming originates",
       "notes": "MN 9 states the whole -samudaya chain in full and is a governed surface.",
       "source": "MN 9"
     }

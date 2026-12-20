@@ -1,8 +1,8 @@
 # Identity-Construction Contrast Sheet
 
 - `diṭṭhi`: `view`
-- `diṭṭhupādāna`: `taking views personally`
-- `attavādupādāna`: `taking self-doctrine personally`
+- `diṭṭhupādāna`: `grasping at views`
+- `attavādupādāna`: `grasping at self-doctrine`
 - `sakkāya`: `identity`
 - `sakkāya-diṭṭhi`: `identity view`
 - `māna`: `conceit`

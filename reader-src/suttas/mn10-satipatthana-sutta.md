@@ -106,8 +106,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally."
+stay without depending on anything and do not grasp at anything in the world."
 
 #### Postures
 
@@ -120,8 +119,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally."
+stay without depending on anything and do not grasp at anything in the world."
 
 #### Clear Knowing in Activities
 
@@ -133,8 +131,7 @@ waking, speaking, and keeping silent.
 
 [The same body refrain follows here: internal, external, and both; arising,
 vanishing, and both; 'There is body,' just enough for knowing and remembering;
-without depending on anything and without taking anything in the world
-personally.]"
+without depending on anything and without grasping at anything in the world.]"
 
 #### Reviewing the Body
 
@@ -199,8 +196,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally.
+stay without depending on anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing the body in relation to the body."
 
@@ -232,7 +228,7 @@ external. They remain observing arising qualities in feeling, vanishing
 qualities in feeling, and both arising and vanishing qualities in feeling. Or
 remembering is simply present: 'There is feeling,' just
 enough for knowing and for remembering. They stay without depending on anything
-and do not take anything in the world personally.
+and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing feeling in relation to feeling."
 
@@ -272,7 +268,7 @@ They remain observing arising qualities in the heart, vanishing
 qualities in the heart, and both arising and vanishing qualities in the
 heart. Or remembering is simply present: 'There is the heart,'
 just enough for knowing and for remembering. They stay without depending on
-anything and do not take anything in the world personally.
+anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing the heart in relation to the
 heart."
@@ -324,14 +320,14 @@ and observing dhammas as both internal and external. They remain observing
 arising qualities in dhammas, vanishing qualities in dhammas, and both arising
 and vanishing qualities in dhammas. Or remembering is simply present: 'There
 are dhammas,' just enough for knowing and for remembering. They stay without
-depending on anything and do not take anything in the world personally."
+depending on anything and do not grasp at anything in the world."
 
-#### The Five Clung-To Heaps
+#### The Five Grasped-at Heaps
 
 "Again, a bhikkhu remains observing dhammas among dhammas in the five
-clung-to heaps.
+grasped-at heaps.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five clung-to
+And how does a bhikkhu remain observing dhammas among dhammas in the five grasped-at
 heaps?
 
 A bhikkhu discerns:
@@ -349,8 +345,8 @@ A bhikkhu discerns:
 
 [The same dhammas refrain follows here: internal, external, and both;
 arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
-remembering; without depending on anything and without taking anything in the
-world personally.]"
+remembering; without depending on anything and without grasping at anything in the
+world.]"
 
 #### The Six Internal and External Sense Fields
 
@@ -414,7 +410,7 @@ and observing dhammas as both internal and external. They remain observing
 arising qualities in dhammas, vanishing qualities in dhammas, and both arising
 and vanishing qualities in dhammas. Or remembering is simply present: 'There
 are dhammas,' just enough for knowing and for remembering. They stay without
-depending on anything and do not take anything in the world personally.
+depending on anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing dhammas among dhammas."
 
@@ -446,7 +442,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (33)</summary>
+<summary>Words used in this translation (34)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -464,8 +460,6 @@ Buddha had said.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
-<dt><dfn>clung-to heaps</dfn></dt>
-<dd>The five categories experience gets sorted into and then grasped as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
@@ -482,6 +476,10 @@ Buddha had said.
 <dd>The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasped-at heaps</dfn></dt>
+<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ill will</dfn></dt>
@@ -522,7 +520,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `44587f87`
+- **Text last revised:** 2026-12-20 · body version `a8548026`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -546,7 +544,6 @@ Buddha had said.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
-*[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -555,6 +552,8 @@ Buddha had said.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.

@@ -17,7 +17,7 @@ source-audit calls, and edition notes that govern it.
   disenchantment formula; DN 2 for the Tathāgata's epithets, the list of low
   talk, and the knowing and seeing of release; MN 99 for the five kinds of
   sensual stimulation; SN 22.89 for observing arising and passing away in the
-  five clung-to heaps and for `asmimāna`.
+  five grasped-at heaps and for `asmimāna`.
 - Working method: the discourse has three movements. First, why a bhikkhu who
   loves company cannot reach the satisfactions of seclusion. Second, the
   Tathāgata's own way of dwelling in emptiness and how a bhikkhu trains toward

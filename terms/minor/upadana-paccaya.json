@@ -3,18 +3,18 @@
   "normalized_term": "upadana-paccaya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "taking personally as condition",
+  "preferred_translation": "grasping as condition",
   "definition": "A standard dependent-origination link expressed as a conditional relation.",
   "notes": "Use this record when the dependent-arising link is named compactly as upadana-paccaya rather than quoted as the full upadanapaccaya-bhavo line. Keep the relation aligned with the repository's stable condition-language and prefer the dedicated full-line formula record when the canonical line itself is present.",
   "related_terms": [
     "upadana"
   ],
   "status": "reviewed",
-  "literal_meaning": "taking personally as condition",
+  "literal_meaning": "grasping as condition",
   "example_phrases": [
     {
       "pali": "upādānapaccayā bhavo",
-      "translation": "taking personally is the condition for becoming",
+      "translation": "grasping is the condition for becoming",
       "notes": "Shows the forward-chain usage.",
       "source": "SN 12.2"
     }

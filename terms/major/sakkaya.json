@@ -15,8 +15,8 @@
     "ego"
   ],
   "untranslated_preferred": false,
-  "definition": "The appropriated identity built around the five clung-to heaps and taken as self or as belonging to self.",
-  "notes": "The project keeps identity as the primary default because it is compact, technical enough for doctrinal passages, and less misleading than personality, self, or ego. Personal identity remains the controlled explanatory alternate when English needs a fuller phrase, especially for general-audience prose where bare identity may sound too abstract. Identity-body is kept only for source-facing explanation of the compound. In canonical heap analysis sakkāya is not a hidden self behind the heaps; it names the appropriated identity built around the five clung-to heaps. This means translators should keep the term closely aligned with pañcupādānakkhandhā, upādāna, attā, anattā, and sakkāya-diṭṭhi. The OSF glossary supports identity-language here, and SN 22.105 gives the crucial governing formulation that identifies sakkāya with the five clung-to heaps. The main drift risk is flattening sakkāya into generic self-language or psychologized personality-language and so losing its specific relation to appropriated identity.",
+  "definition": "The appropriated identity built around the five grasped-at heaps and taken as self or as belonging to self.",
+  "notes": "The project keeps identity as the primary default because it is compact, technical enough for doctrinal passages, and less misleading than personality, self, or ego. Personal identity remains the controlled explanatory alternate when English needs a fuller phrase, especially for general-audience prose where bare identity may sound too abstract. Identity-body is kept only for source-facing explanation of the compound. In canonical heap analysis sakkāya is not a hidden self behind the heaps; it names the appropriated identity built around the five grasped-at heaps. This means translators should keep the term closely aligned with pañcupādānakkhandhā, upādāna, attā, anattā, and sakkāya-diṭṭhi. The OSF glossary supports identity-language here, and SN 22.105 gives the crucial governing formulation that identifies sakkāya with the five grasped-at heaps. The main drift risk is flattening sakkāya into generic self-language or psychologized personality-language and so losing its specific relation to appropriated identity.",
   "context_rules": [
     {
       "context": "In technical doctrinal contexts such as sakkāya-diṭṭhi, fetter analysis, and direct heap analysis",
@@ -26,7 +26,7 @@
     {
       "context": "In formulaic contexts such as katamo ca, bhikkhave, sakkāyo? pañcupādānakkhandhā",
       "rendering": "identity",
-      "notes": "Keep the technical default so the formula stays compact and tightly linked to the five clung-to heaps."
+      "notes": "Keep the technical default so the formula stays compact and tightly linked to the five grasped-at heaps."
     },
     {
       "context": "In explanatory prose where plain identity may sound too abstract",
@@ -63,7 +63,7 @@
   "example_phrases": [
     {
       "pali": "katamo ca, bhikkhave, sakkāyo? pañcupādānakkhandhā",
-      "translation": "and what, bhikkhus, is identity? the five clung-to heaps",
+      "translation": "and what, bhikkhus, is identity? the five grasped-at heaps",
       "notes": "Canonical equation tying sakkāya directly to the appropriated heaps.",
       "source": "SN 22.105"
     },
@@ -104,7 +104,7 @@
     {
       "source": "SN 22.105",
       "kind": "context-rule",
-      "scope": "Supports the direct equation of sakkāya with the five clung-to heaps and governs its relation to appropriation, arising, and quenching."
+      "scope": "Supports the direct equation of sakkāya with the five grasped-at heaps and governs its relation to appropriation, arising, and quenching."
     }
   ],
   "translation_policy": {

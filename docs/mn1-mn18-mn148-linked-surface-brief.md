@@ -6,7 +6,7 @@ This brief defines the current translator-facing linked surface across MN 1,
 MN 18, and MN 148.
 
 Use it when a passage moves through recognition, thinking, proliferation,
-selfing, taking personally, identity, or practical de-appropriation.
+selfing, grasping, identity, or practical de-appropriation.
 
 The source of truth remains the live records in `terms/` and the translation
 notes for the three discourses. This brief is a compact working map, not a
@@ -28,7 +28,7 @@ replacement for those sources.
   delight.
 - MN 18 is the control passage for the sequence
   `phassa -> vedana -> sanna -> vitakka -> papanca` and for the
-  `delight / affirm / take personally` line.
+  `delight / affirm / grasp` line.
 - MN 148 widens the same pressure across the six fields and adds the trained /
   untrained response lines, the arising and quenching of `sakkaya`, and the
   practical de-appropriation formula.
@@ -43,7 +43,7 @@ replacement for those sources.
 - `vinnana` -> `knowing`
 - `tanha` -> `ignorant wanting`
 - `mannati` -> `thinks of`
-- `upadana` -> `taking personally`
+- `upadana` -> `grasping`
 - `sakkaya` -> `identity`
 
 ## How To Read The Three Texts Together
@@ -64,7 +64,7 @@ replacement for those sources.
 - Do not let `upadana` collapse into generic attachment language. Keep the
   appropriative force explicit.
 - Do not let `sakkaya` drift into vague self, personality, or ego language.
-- Keep the `delight / affirm / take personally` family aligned between MN 18
+- Keep the `delight / affirm / grasp` family aligned between MN 18
   and MN 148.
 - Read the MN 148 not-self formula as practical de-appropriation, not as a
   freestanding metaphysical slogan.

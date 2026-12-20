@@ -47,7 +47,7 @@ FORMULA_TERMS = [
 def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
     warnings: list[str] = []
     expected = {
-        "upadana": "taking personally",
+        "upadana": "grasping",
         "tanha": "ignorant wanting",
         "chanda": "desire",
         "raga": "passion",
@@ -55,8 +55,8 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
         "kamacchanda": "sensual desire",
         "kama-tanha": "ignorant wanting for sensuality",
         "kama-raga": "passion for sensuality",
-        "upadanakkhandha": "clung-to heap",
-        "pancupadanakkhandha": "five clung-to heaps",
+        "upadanakkhandha": "grasped-at heap",
+        "pancupadanakkhandha": "five grasped-at heaps",
     }
     for stem, expected_rendering in expected.items():
         data = terms.get(stem)
@@ -125,7 +125,7 @@ def render_contrast_sheet(terms: dict[str, dict[str, object]]) -> str:
         "- `taṇhā` is thirsty ignorant wanting and should not default to generic desire-language.",
         "- `rāga` is passion or affective coloring, not merely wanting.",
         "- `nandī` is relishing or delighting, not generic happiness, pleasure, or wholesome joy.",
-        "- `upādāna` is appropriation or taking personally, not a vague emotional attachment label.",
+        "- `upādāna` is appropriation or grasping, not a vague emotional attachment label.",
         "",
         "## Formula Guardrails",
         "",

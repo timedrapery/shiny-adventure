@@ -3,9 +3,10 @@
   "normalized_term": "attavadupadana",
   "entry_type": "major",
   "part_of_speech": "compound",
-  "literal_meaning": "taking self-doctrine personally",
-  "preferred_translation": "taking self-doctrine personally",
+  "literal_meaning": "grasping at self-doctrine",
+  "preferred_translation": "grasping at self-doctrine",
   "alternative_translations": [
+    "taking self-doctrine personally",
     "clinging to self-doctrine",
     "appropriating self-theories",
     "self-doctrine clinging"
@@ -16,11 +17,11 @@
   ],
   "untranslated_preferred": false,
   "definition": "Appropriating doctrines, narratives, or theories of self as something to hold, defend, or identify with.",
-  "notes": "The project now keeps taking self-doctrine personally as the default because it aligns the compound with the upādāna headword while preserving the doctrinal specificity of self-theory. Clinging to self-doctrine remains the familiar comparative alternate and is still acceptable where continuity with established Buddhist-English usage matters. Appropriating self-theories and self-doctrine clinging remain controlled explanatory alternates. The term belongs to the fourfold upādāna framework and should not be blurred into generic self-concern, self-esteem, or pop-psych self-image language. It must also stay distinct from sakkāya, which names appropriated identity, and from asmimāna, which names the residual conceit 'I am' rather than an explicit self-doctrine. Compared with diṭṭhupādāna, this compound is narrower: the content being appropriated is specifically self-doctrine. The OSF glossary supports this specific appropriative reading, while MN 11 and SN 22.59 support its relation to self-view and not-self analysis.",
+  "notes": "The project now keeps grasping at self-doctrine as the default because it aligns the compound with the upādāna headword while preserving the doctrinal specificity of self-theory. Clinging to self-doctrine remains the familiar comparative alternate and is still acceptable where continuity with established Buddhist-English usage matters. Appropriating self-theories and self-doctrine clinging remain controlled explanatory alternates. The term belongs to the fourfold upādāna framework and should not be blurred into generic self-concern, self-esteem, or pop-psych self-image language. It must also stay distinct from sakkāya, which names appropriated identity, and from asmimāna, which names the residual conceit 'I am' rather than an explicit self-doctrine. Compared with diṭṭhupādāna, this compound is narrower: the content being appropriated is specifically self-doctrine. The OSF glossary supports this specific appropriative reading, while MN 11 and SN 22.59 support its relation to self-view and not-self analysis.",
   "context_rules": [
     {
       "context": "In the four clinging-types framework",
-      "rendering": "taking self-doctrine personally",
+      "rendering": "grasping at self-doctrine",
       "notes": "Use this by default."
     },
     {
@@ -55,7 +56,7 @@
   "example_phrases": [
     {
       "pali": "attavādupādānaṃ",
-      "translation": "taking self-doctrine personally",
+      "translation": "grasping at self-doctrine",
       "notes": "Shows one member of the fourfold set.",
       "source": "MN 11"
     },
@@ -93,7 +94,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'taking self-doctrine personally' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
+    "default_scope": "Use 'grasping at self-doctrine' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
     "when_not_to_apply": "Use 'clinging to self-doctrine' only when continuity-sensitive prose makes it the clearer choice. Do not flatten the term into self-esteem, self-image, or generic self-concern.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift between explicit self-doctrine, broader view-clinging, appropriated identity, and the residual conceit 'I am'."

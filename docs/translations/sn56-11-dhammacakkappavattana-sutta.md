@@ -12,7 +12,7 @@
   `noble truth`; `dukkha` is rendered `dissatisfaction`; `samudaya` is
   rendered `origin`; `nirodha` is rendered `quenching`; `magga` is rendered
   `path`; `patipada` is rendered `path of practice`; `taṇhā` is rendered
-  `ignorant wanting`; `pañcupādānakkhandhā` is rendered `five clung-to heaps`;
+  `ignorant wanting`; `pañcupādānakkhandhā` is rendered `five grasped-at heaps`;
   `sammā-sati` is rendered `right remembering`; and `sammā-samādhi` is
   rendered `right unification of mind`.
 - This edition treats SN 56.11 as a control passage for the middle-path
@@ -77,7 +77,7 @@ birth is dissatisfaction; ageing is dissatisfaction; illness is
 dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain, distress,
 and despair are dissatisfaction; association with what is disliked is
 dissatisfaction; separation from what is liked is dissatisfaction; wanting
-something and not getting it is dissatisfaction; in brief, the five clung-to
+something and not getting it is dissatisfaction; in brief, the five grasped-at
 heaps are dissatisfaction.
 
 ### The Noble Truth of the Origin of Dissatisfaction

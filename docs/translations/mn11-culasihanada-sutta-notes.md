@@ -15,7 +15,7 @@ source-audit calls, and edition notes that govern it.
   with the fourfold source question established in SN 12.11.
 - Working method: the discourse was governed as one argument that starts from a
   claim about who counts as a renunciant and ends by grounding that claim in the
-  full understanding of taking personally, rather than as a polemic with a
+  full understanding of grasping, rather than as a polemic with a
   doctrinal appendix.
 
 ## Governing Decisions
@@ -73,6 +73,13 @@ source-audit calls, and edition notes that govern it.
   aligned. That reached MN 2 and MN 64 as well, which carry the fetter
   wording.
 
+  **Updated 2026-12-20.** Under the December 2026 house term decisions, the
+  `upādāna` headword moved from `taking personally` to `grasping`. The four
+  compounds moved with it, so the list now reads:
+
+  > grasping at sensuality, grasping at views, grasping at habits and
+  > observances, and grasping at self-doctrine
+
 - The fourfold source question now has two surfaces (SN 12.11 and this one)
   using identical wording. It should be promoted to a formula record so a third
   surface does not re-solve it. **Resolved 2026-08-21.** The record is
@@ -91,16 +98,15 @@ source-audit calls, and edition notes that govern it.
 
 - The lion's roar is not a claim that other traditions have nothing. The
   argument that follows grounds it in one specific thing: whether a teaching
-  can give a full account of all four kinds of taking personally, including the
-  taking of self-doctrine personally. A teaching that stops short of that last
+  can give a full account of all four kinds of grasping, including the
+  grasping at self-doctrine. A teaching that stops short of that last
   one is described as leaving its followers' confidence pointed somewhere that
   does not lead out.
 - The two views, becoming and non-becoming, are presented as a trap that works
   by opposition: holding either one puts a person in conflict with the other,
   and the way out is not to pick the better one but to see how both arise and
   cease.
-- The final passage is the point of the whole discourse. What ends the taking
-  personally is not effort against each of the four in turn but the giving up
+- The final passage is the point of the whole discourse. What ends the grasping is not effort against each of the four in turn but the giving up
   of ignorance, after which none of the four is taken up.
 
 ## Readability Review
@@ -109,10 +115,10 @@ source-audit calls, and edition notes that govern it.
 - Status: `provisional`
 - Review result: the setting, the other wanderers' possible objections, and
   the two causal answers now move in shorter spoken units; the goal contrasts,
-  four kinds of taking personally, and repeated source questions remain
+  four kinds of grasping, and repeated source questions remain
   intact.
 - Governed wording left unchanged: the fourfold `source / origin / born from /
-  produces` question and the four `taking ... personally` compounds must stay
+  produces` question and the four `grasping at ...` compounds must stay
   synchronized with their controlling records.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.

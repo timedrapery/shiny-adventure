@@ -7,7 +7,7 @@
 
 *SN 12.65, the Nagara Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,029 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,026 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -52,7 +52,7 @@ there came the penetration by discernment: 'When birth exists, ageing and
 dying come to be. Birth is the condition for ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
-becoming … taking personally … ignorant wanting … feeling … contact … the six
+becoming … grasping … ignorant wanting … feeling … contact … the six
 fields of experience … name-and-form? What is the condition for
 name-and-form?' Then, through wise attention, there came the penetration by
 discernment: 'When knowing exists, name-and-form comes to be. Knowing is the
@@ -84,7 +84,7 @@ discernment: 'When birth does not exist, ageing and dying do not come to be.
 With the quenching of birth comes the quenching of ageing and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
-be? … becoming … taking personally … ignorant wanting … feeling … contact …
+be? … becoming … grasping … ignorant wanting … feeling … contact …
 the six fields of experience … name-and-form? With the quenching of what is
 there the quenching of name-and-form?' Then, through wise attention, there
 came the penetration by discernment: 'When knowing does not exist,
@@ -141,8 +141,7 @@ knew the origin of ageing and dying, I directly knew the quenching of ageing
 and dying, and I directly knew the practice that leads to the quenching of
 ageing and dying.
 
-I followed it. Following it, I directly knew birth … becoming … taking
-personally … ignorant wanting … feeling … contact … the six fields of
+I followed it. Following it, I directly knew birth … becoming … grasping … ignorant wanting … feeling … contact … the six fields of
 experience … name-and-form … knowing.
 
 I followed it. Following it, I directly knew putting things together, I
@@ -178,6 +177,8 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>grasping</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -200,8 +201,6 @@ The fifth discourse is finished.
 <dd>The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
-<dt><dfn>taking personally</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot; -- treating some piece of experience as &quot;me&quot; or &quot;mine&quot; and holding on to it. Usually translated &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -212,7 +211,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-65-nagara-sutta-notes.md)
-- **Text last revised:** 2026-12-18 · body version `68573533`
+- **Text last revised:** 2026-12-20 · body version `f244b851`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -238,6 +237,7 @@ The fifth discourse is finished.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
@@ -249,5 +249,4 @@ The fifth discourse is finished.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[six fields of experience]: The six channels through which you experience anything at all: seeing, hearing, smelling, tasting, touching, and thinking. Other translations often say "sense bases".
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
-*[taking personally]: This project's rendering of "upādāna" -- treating some piece of experience as "me" or "mine" and holding on to it. Usually translated "clinging" or "attachment."
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

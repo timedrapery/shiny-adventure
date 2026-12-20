@@ -7,7 +7,7 @@
 
 *SN 22.48, the Khandha Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 361 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 356 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -30,7 +30,7 @@ which assume you already have this vocabulary.
 
 At Sāvatthī.
 
-"Bhikkhus, I will teach the five heaps and the five clung-to heaps.
+"Bhikkhus, I will teach the five heaps and the five grasped-at heaps.
 
 Listen to this.
 
@@ -65,53 +65,52 @@ this is called the knowing heap.
 
 These are called the five heaps.
 
-### The Five Clung-To Heaps
+### The Five Grasped-at Heaps
 
-"And what are the five clung-to heaps, bhikkhus?
+"And what are the five grasped-at heaps, bhikkhus?
 
 Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near, with outflows and fit to be taken
-personally:
+or subtle, inferior or superior, far or near, with outflows and fit to be grasped:
 
-this is called the form clung-to heap.
+this is called the form grasped-at heap.
 
 Whatever feeling there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near, with outflows
-and fit to be taken personally:
+and fit to be grasped:
 
-this is called the feeling clung-to heap.
+this is called the feeling grasped-at heap.
 
 Whatever recognition there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be taken personally:
+be grasped:
 
-this is called the recognition clung-to heap.
+this is called the recognition grasped-at heap.
 
 Whatever putting-together activities there are, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near, with
-outflows and fit to be taken personally:
+outflows and fit to be grasped:
 
-this is called the putting-together-activities clung-to heap.
+this is called the putting-together-activities grasped-at heap.
 
 Whatever knowing there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be taken personally:
+be grasped:
 
-this is called the knowing clung-to heap.
+this is called the knowing grasped-at heap.
 
-These are called the five clung-to heaps."
+These are called the five grasped-at heaps."
 
 <details class="reader-terms">
 <summary>Words used in this translation (9)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
-<dt><dfn>clung-to heaps</dfn></dt>
-<dd>The five categories experience gets sorted into and then grasped as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>grasped-at heaps</dfn></dt>
+<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;) -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -130,7 +129,7 @@ These are called the five clung-to heaps."
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-48-khandha-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `a5fe2090`
+- **Text last revised:** 2026-12-20 · body version `8b552929`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.48) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -147,9 +146,9 @@ These are called the five clung-to heaps."
 
 
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[clung-to heaps]: The five categories experience gets sorted into and then grasped as "me" or "mine" -- body, feeling, recognition, mental activity, and awareness. Not clinging to the categories themselves, but to the sense of ownership placed on top of them.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates") -- the five piles experience gets sorted into: form, feeling, recognition, putting-together activities, and knowing.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

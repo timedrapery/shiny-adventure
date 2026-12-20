@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `assāda`, `ādīnava`, and
   `nissaraṇa` are rendered `gratification`, `danger`, and `escape`, as in
   DN 15 and MN 11; the five heaps keep their governed names; `pañcupādānakkhandhā`
-  is `five clung-to heaps`; `sukha` is `satisfaction` and `somanassa`
+  is `five grasped-at heaps`; `sukha` is `satisfaction` and `somanassa`
   `gladness`; and the opening and closing formulas follow MN 19 and SN 56.11
   word for word.
 - This is the first stable study edition of the repository's SN 22.26
@@ -76,13 +76,13 @@ the escape from knowing.'
 ### The Buddha's Declaration
 
 "As long as I did not directly know, as they really are, the gratification in
-these five clung-to heaps as gratification, the danger in them as danger, and
+these five grasped-at heaps as gratification, the danger in them as danger, and
 the escape from them as escape, I did not claim unsurpassed full awakening in
 the world with its devas, Māras, and Brahmās, in this generation with its
 renunciants and brahmins, its rulers and its people.
 
 But when I directly knew, as they really are, the gratification in these five
-clung-to heaps as gratification, the danger in them as danger, and the escape
+grasped-at heaps as gratification, the danger in them as danger, and the escape
 from them as escape, then I did claim unsurpassed full awakening in the world
 with its devas, Māras, and Brahmās, in this generation with its renunciants
 and

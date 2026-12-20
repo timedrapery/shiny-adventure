@@ -13,7 +13,7 @@
   rendered `clear knowing`; `vedanā` is rendered `feeling`; `citta` is
   rendered `heart`; `dhamma` remains untranslated where English would
   narrow it too quickly; `nīvaraṇa` family language uses `hindrance`;
-  `upādāna` remains `taking personally`; and `nibbāna` remains untranslated.
+  `upādāna` remains `grasping`; and `nibbāna` remains untranslated.
 - Repeated refrain material is laid out in full when the pattern first needs to
   be heard clearly, then compacted where later repetitions add no new policy.
 - This is the first stable study edition of the repository's MN 10 translation
@@ -101,8 +101,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally."
+stay without depending on anything and do not grasp at anything in the world."
 
 #### Postures
 
@@ -115,8 +114,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally."
+stay without depending on anything and do not grasp at anything in the world."
 
 #### Clear Knowing in Activities
 
@@ -128,8 +126,7 @@ waking, speaking, and keeping silent.
 
 [The same body refrain follows here: internal, external, and both; arising,
 vanishing, and both; 'There is body,' just enough for knowing and remembering;
-without depending on anything and without taking anything in the world
-personally.]"
+without depending on anything and without grasping at anything in the world.]"
 
 #### Reviewing the Body
 
@@ -194,8 +191,7 @@ external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
 present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not take anything in the world
-personally.
+stay without depending on anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing the body in relation to the body."
 
@@ -227,7 +223,7 @@ external. They remain observing arising qualities in feeling, vanishing
 qualities in feeling, and both arising and vanishing qualities in feeling. Or
 remembering is simply present: 'There is feeling,' just
 enough for knowing and for remembering. They stay without depending on anything
-and do not take anything in the world personally.
+and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing feeling in relation to feeling."
 
@@ -267,7 +263,7 @@ They remain observing arising qualities in the heart, vanishing
 qualities in the heart, and both arising and vanishing qualities in the
 heart. Or remembering is simply present: 'There is the heart,'
 just enough for knowing and for remembering. They stay without depending on
-anything and do not take anything in the world personally.
+anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing the heart in relation to the
 heart."
@@ -319,14 +315,14 @@ and observing dhammas as both internal and external. They remain observing
 arising qualities in dhammas, vanishing qualities in dhammas, and both arising
 and vanishing qualities in dhammas. Or remembering is simply present: 'There
 are dhammas,' just enough for knowing and for remembering. They stay without
-depending on anything and do not take anything in the world personally."
+depending on anything and do not grasp at anything in the world."
 
-#### The Five Clung-To Heaps
+#### The Five Grasped-at Heaps
 
 "Again, a bhikkhu remains observing dhammas among dhammas in the five
-clung-to heaps.
+grasped-at heaps.
 
-And how does a bhikkhu remain observing dhammas among dhammas in the five clung-to
+And how does a bhikkhu remain observing dhammas among dhammas in the five grasped-at
 heaps?
 
 A bhikkhu discerns:
@@ -344,8 +340,8 @@ A bhikkhu discerns:
 
 [The same dhammas refrain follows here: internal, external, and both;
 arising, vanishing, and both; 'There are dhammas,' just enough for knowing and
-remembering; without depending on anything and without taking anything in the
-world personally.]"
+remembering; without depending on anything and without grasping at anything in the
+world.]"
 
 #### The Six Internal and External Sense Fields
 
@@ -409,7 +405,7 @@ and observing dhammas as both internal and external. They remain observing
 arising qualities in dhammas, vanishing qualities in dhammas, and both arising
 and vanishing qualities in dhammas. Or remembering is simply present: 'There
 are dhammas,' just enough for knowing and for remembering. They stay without
-depending on anything and do not take anything in the world personally.
+depending on anything and do not grasp at anything in the world.
 
 That is how a bhikkhu remains observing dhammas among dhammas."
 

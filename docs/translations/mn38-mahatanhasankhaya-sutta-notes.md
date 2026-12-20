@@ -16,9 +16,9 @@ choices, source-audit calls, and edition notes that govern it.
 - Working method: the discourse was governed as the repository's control
   surface for the conditioned arising of knowing, the four nutriments as
   doorways into dependent arising, and the structured parallel between the
-  ordinary person's response to sense contact (relishing → taking personally →
+  ordinary person's response to sense contact (relishing → grasping →
   suffering) and the trained practitioner's response (no relishing → cessation
-  of taking personally → cessation of suffering).
+  of grasping → cessation of suffering).
 
 ## Governing Decisions
 
@@ -46,11 +46,9 @@ choices, source-audit calls, and edition notes that govern it.
   hinge between the Sāti episode and the full dependent-arising exposition:
   each nutriment traces back through the chain to ignorant wanting, and
   ignorant wanting traces back through feeling and contact to ignorance.
-- `upādāna` is rendered `taking personally` (house default). The dependent-
-  arising chain reads: `ignorant wanting is the condition for taking
-  personally; taking personally is the condition for becoming`. The ordinary
-  person's response pattern: `The relishing of feeling — that is taking
-  personally`. This rendering captures the self-referential grip — taking the
+- `upādāna` is rendered `grasping` (house default). The dependent-
+  arising chain reads: `ignorant wanting is the condition for grasping; grasping is the condition for becoming`. The ordinary
+  person's response pattern: `The relishing of feeling — that is grasping`. This rendering captures the self-referential grip — taking the
   feeling as mine, as belonging to me.
 - `nīvaraṇa` is rendered `hindrance` (house default). The five are named
   individually: coveting (`abhijjhā`), ill will and malevolence
@@ -60,9 +58,9 @@ choices, source-audit calls, and edition notes that govern it.
   the heart that weaken discernment."
 - `nandī` is rendered `relishing` (major lexicon entry). The key pivot in
   the ordinary-course section: "From this, relishing arises. The relishing of
-  feeling — that is taking personally." And the cessation arc: "As a
+  feeling — that is grasping." And the cessation arc: "As a
   result, the relishing of feeling ceases. With the cessation of
-  relishing, taking personally ceases."
+  relishing, grasping ceases."
 - `cetovimutti` is rendered `release of mind` (major lexicon entry).
   `paññāvimutti` is rendered `release through discernment` (major lexicon
   entry). The formula appears in both the ordinary-person passage (does not
@@ -110,7 +108,7 @@ All governing terms for MN 38 are covered by existing lexicon records:
 - `viññāṇa` → `knowing` (major)
 - `taṇhā` → `ignorant wanting` (major)
 - `āhāra` → `nutriment` (major)
-- `upādāna` → `taking personally` (major)
+- `upādāna` → `grasping` (major)
 - `nīvaraṇa` → `hindrance` (major)
 - `nandī` → `relishing` (major)
 - `abhijjhā` → `coveting` (minor)

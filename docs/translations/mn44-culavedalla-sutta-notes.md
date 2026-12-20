@@ -22,20 +22,20 @@ source-audit calls, and edition notes that govern it.
 - Working method: the dialogue was governed as one chain of definitions rather
   than as independent doctrinal snippets, because later answers about
   attainment, feeling, and release depend on the opening analysis of
-  identity and taking personally.
+  identity and grasping.
 
 ## Governing Decisions
 
 - `sakkāya` is rendered `identity`, not body, personality, or self as an
   abstract doctrine.
 - `sakkāyadiṭṭhi` remains `identity view`.
-- `pañcupādānakkhandhā` remains `five clung-to heaps`, and the individual
-  members are rendered as `clung-to heap of form`, `clung-to heap of feeling`,
-  `clung-to heap of recognition`, `clung-to heap of putting
-  things together`, and `clung-to heap of knowing`.
-- `upādāna` remains `taking personally`, so the answer about
+- `pañcupādānakkhandhā` remains `five grasped-at heaps`, and the individual
+  members are rendered as `grasped-at heap of form`, `grasped-at heap of feeling`,
+  `grasped-at heap of recognition`, `grasped-at heap of putting
+  things together`, and `grasped-at heap of knowing`.
+- `upādāna` remains `grasping`, so the answer about
   `chandarāga` reads as the desire-and-passion movement inside the five
-  clung-to heaps rather than as a separate substance called clinging.
+  grasped-at heaps rather than as a separate substance called clinging.
 - The ignorant-wanting formula stays aligned with SN 56.11, MN 9, and MN 141:
   `that ignorant wanting that leads to renewed becoming, accompanied by
   relishing and passion, delighting here and there`.
@@ -68,11 +68,11 @@ source-audit calls, and edition notes that govern it.
   `Venerable sir`.
 - Dhammadinnā's address `āvuso visākha` is rendered `friend Visākha`, matching
   the repository's handling of peer and non-Buddha dialogue address.
-- The opening identity analysis keeps the five clung-to heaps explicit rather
+- The opening identity analysis keeps the five grasped-at heaps explicit rather
   than reducing the answer to a summary. MN 44 is valuable precisely because it
-  says identity is the five clung-to heaps and then distinguishes that from
-  taking personally.
-- The answer on taking personally is deliberately not rendered as "clinging is
+  says identity is the five grasped-at heaps and then distinguishes that from
+  grasping.
+- The answer on grasping is deliberately not rendered as "clinging is
   neither the same as nor different from the aggregates." The local policy
   requires both `upādāna` and `pañcupādānakkhandhā` to stay audible in their
   governed forms.
@@ -110,9 +110,8 @@ source-audit calls, and edition notes that govern it.
 ## Practice Clarifications
 
 - MN 44 is one of the repository's strongest surfaces for distinguishing
-  identity from taking personally. The five clung-to heaps are what the Buddha
-  calls identity; the desire and passion in regard to them is the taking
-  personally there.
+  identity from grasping. The five grasped-at heaps are what the Buddha
+  calls identity; the desire and passion in regard to them is the grasping there.
 - The path is not presented as unconditioned. It is conditioned training that
   leads to the quenching of identity.
 - The path factors are also not a fourth structure standing outside conduct,

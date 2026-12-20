@@ -3,9 +3,10 @@
   "normalized_term": "ditthupadana",
   "entry_type": "major",
   "part_of_speech": "compound",
-  "literal_meaning": "taking views personally",
-  "preferred_translation": "taking views personally",
+  "literal_meaning": "grasping at views",
+  "preferred_translation": "grasping at views",
   "alternative_translations": [
+    "taking views personally",
     "clinging to views",
     "view appropriation",
     "view-clinging"
@@ -16,11 +17,11 @@
   ],
   "untranslated_preferred": false,
   "definition": "Appropriating views as something to hold, defend, or identify with; the view-member of the fourfold upādāna framework.",
-  "notes": "The project now keeps taking views personally as the default because it aligns the compound more tightly with the upādāna headword while preserving the practical point: not merely having views, but appropriating them into identity and insistence. Clinging to views remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose. View appropriation and view-clinging are controlled explanatory alternates. The term should not be reduced to merely having opinions. It belongs to the four clinging-types framework and should be heard as a stronger, more appropriative movement than plain diṭṭhi. It also needs to stay distinct from attavādupādāna: the latter narrows the content to self-doctrine, while diṭṭhupādāna can range more broadly across held views. The OSF glossary supports the appropriative reading of this compound, and MN 11 supports its place in the fourfold upādāna structure.",
+  "notes": "The project now keeps grasping at views as the default because it aligns the compound more tightly with the upādāna headword while preserving the practical point: not merely having views, but appropriating them into identity and insistence. Clinging to views remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose. View appropriation and view-clinging are controlled explanatory alternates. The term should not be reduced to merely having opinions. It belongs to the four clinging-types framework and should be heard as a stronger, more appropriative movement than plain diṭṭhi. It also needs to stay distinct from attavādupādāna: the latter narrows the content to self-doctrine, while diṭṭhupādāna can range more broadly across held views. The OSF glossary supports the appropriative reading of this compound, and MN 11 supports its place in the fourfold upādāna structure.",
   "context_rules": [
     {
       "context": "In the four clinging-types framework",
-      "rendering": "taking views personally",
+      "rendering": "grasping at views",
       "notes": "Use this by default."
     },
     {
@@ -55,13 +56,13 @@
   "example_phrases": [
     {
       "pali": "diṭṭhupādānaṃ",
-      "translation": "taking views personally",
+      "translation": "grasping at views",
       "notes": "Shows one member of the fourfold set.",
       "source": "MN 11"
     },
     {
       "pali": "na diṭṭhupādānassa pariññaṁ paññapenti",
-      "translation": "they do not describe the full understanding of taking views personally",
+      "translation": "they do not describe the full understanding of grasping at views",
       "notes": "Shows the term as something to be fully understood rather than merely possessed. MN 11 contains no pahāya alongside it.",
       "source": "MN 11"
     }
@@ -93,7 +94,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'taking views personally' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
+    "default_scope": "Use 'grasping at views' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
     "when_not_to_apply": "Use 'clinging to views' only when continuity-sensitive prose or source-facing expectations make it the clearer choice. Do not reduce the term to mere opinions or beliefs.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift between plain view-language, upādāna-language, and the narrower self-doctrine compound."

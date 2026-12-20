@@ -55,8 +55,8 @@ source-audit calls, and edition notes that govern it.
   `dependent on eye and visible forms, eye-knowing arises` to keep both the
   conditioned structure and the visual-object force of `rūpa`.
 - `abhinandati abhivadati ajjhosāya tiṭṭhati` is rendered
-  `delights in it, affirms it, and keeps taking it personally`. That keeps the
-  line aligned with the MN 18 `delight / affirm / take personally` family
+  `delights in it, affirms it, and keeps grasping at it`. That keeps the
+  line aligned with the MN 18 `delight / affirm / grasp` family
   rather than turning it into generic approval or clinging language.
 - The inverse pleasant- and painful-feeling response lines are now governed by
   dedicated records rather than remaining translation-local negations of the

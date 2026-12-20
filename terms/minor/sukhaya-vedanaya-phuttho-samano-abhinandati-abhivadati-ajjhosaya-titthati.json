@@ -3,15 +3,15 @@
   "normalized_term": "sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati",
   "entry_type": "minor",
   "part_of_speech": "phrase",
-  "preferred_translation": "when pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally",
+  "preferred_translation": "when pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it",
   "alternative_translations": [
-    "when pleasant feeling touches them, they delights in it, affirms it, and remains taking it personally"
+    "when pleasant feeling touches them, they delights in it, affirms it, and remains grasping at it"
   ],
   "discouraged_translations": [
     "when one experiences pleasure, one approves, welcomes, and clings to it"
   ],
   "definition": "MN 148 formula for the pleasant-feeling response that feeds the passion tendency.",
-  "notes": "This line should be read together with the repository's MN 18 delight-and-taking-personally family. The point is not pleasant feeling by itself, but the movement of delighting, affirming, and continuing to take it personally.",
+  "notes": "This line should be read together with the repository's MN 18 delight-and-taking-personally family. The point is not pleasant feeling by itself, but the movement of delighting, affirming, and continuing to grasp at it.",
   "related_terms": [
     "nandi",
     "raga",
@@ -22,7 +22,7 @@
   "example_phrases": [
     {
       "pali": "sukhāya vedanāya phuṭṭho samāno abhinandati abhivadati ajjhosāya tiṭṭhati",
-      "translation": "when pleasant feeling touches them, they delight in it, they affirm it, and they keep taking it personally",
+      "translation": "when pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it",
       "notes": "Pleasant-feeling response pattern in MN 148.",
       "source": "MN 148"
     }

@@ -13,7 +13,7 @@
   `discerns`; `akusala` is rendered `unwholesome`; `kusala` is rendered
   `wholesome`; `āhāra` is rendered `nutriment`; `dukkha` is rendered
   `dissatisfaction`; `nirodha` is rendered `quenching`; `taṇhā` is rendered
-  `ignorant wanting`; `upādāna` is rendered `taking personally`; `viññāṇa` is
+  `ignorant wanting`; `upādāna` is rendered `grasping`; `viññāṇa` is
   rendered `knowing`; `saṅkhārā` is rendered `putting things together`; and
   `āsava` is rendered `outflow`.
 - This edition treats MN 9 as a control passage for right-view analysis across
@@ -198,7 +198,7 @@ Birth is dissatisfaction. Ageing is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction.
 Association with what is disliked is dissatisfaction. Separation from what is
 liked is dissatisfaction. Wanting something and not getting it is
-dissatisfaction. In brief, the five clung-to heaps are dissatisfaction.
+dissatisfaction. In brief, the five grasped-at heaps are dissatisfaction.
 
 This is called dissatisfaction.
 
@@ -299,26 +299,26 @@ There are these three kinds of becoming:
 
 This is called becoming.
 
-With the origin of taking personally, the origin of becoming comes to be. With
-the quenching of taking personally, the quenching of becoming comes to be. This
+With the origin of grasping, the origin of becoming comes to be. With
+the quenching of grasping, the quenching of becoming comes to be. This
 same noble eightfold path is how to quench becoming again.
 
-### Taking Personally
+### Grasping
 
-What is taking personally?
+What is grasping?
 
-There are these four ways of taking personally:
+There are these four ways of grasping:
 
-- taking sensuality personally
-- taking views personally
-- taking habits and observances personally
-- taking self-doctrine personally
+- grasping at sensuality
+- grasping at views
+- grasping at habits and observances
+- grasping at self-doctrine
 
-This is called taking personally.
+This is called grasping.
 
-With the origin of ignorant wanting, the origin of taking personally comes to
-be. With the quenching of ignorant wanting, the quenching of taking personally
-comes to be. This same noble eightfold path is how to quench taking personally
+With the origin of ignorant wanting, the origin of grasping comes to
+be. With the quenching of ignorant wanting, the quenching of grasping
+comes to be. This same noble eightfold path is how to quench grasping
 again.
 
 ### Ignorant Wanting

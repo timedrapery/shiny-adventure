@@ -3,9 +3,10 @@
   "normalized_term": "kamupadana",
   "entry_type": "major",
   "part_of_speech": "compound",
-  "literal_meaning": "taking sensuality personally",
-  "preferred_translation": "taking sensuality personally",
+  "literal_meaning": "grasping at sensuality",
+  "preferred_translation": "grasping at sensuality",
   "alternative_translations": [
+    "taking sensuality personally",
     "clinging to sensuality",
     "sensual appropriation",
     "sensual clinging"
@@ -16,11 +17,11 @@
   ],
   "untranslated_preferred": false,
   "definition": "Appropriating sensuality and sensual pleasures as something to possess, pursue, or identify with; the sensuality-member of the fourfold upādāna framework.",
-  "notes": "The project now keeps taking sensuality personally as the default because it aligns the compound with the upādāna headword, whose compound context rule directs kāmupādāna, diṭṭhupādāna, sīlabbatupādāna, and attavādupādāna to carry the headword’s appropriative force. The practical point is preserved: not merely enjoying sensuality, but appropriating it into I and mine. Clinging to sensuality remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose. Sensual appropriation is the explanatory alternate when the taking-hold side needs emphasis, and sensual clinging is retained as a compact alternate for list form. In this repository, kāmupādāna should stay tied to the broader sensuality field rather than drifting into mere pleasure-language or narrow sexualized English. It belongs to the fourfold clinging framework and should be linked directly to taṇhā, kāmataṇhā, and dependent arising. The OSF glossary supports this by treating kāmupādāna as a specific appropriation mode within the fourfold upādāna analysis, and MN 11 supports the framework use.",
+  "notes": "The project now keeps grasping at sensuality as the default because it aligns the compound with the upādāna headword, whose compound context rule directs kāmupādāna, diṭṭhupādāna, sīlabbatupādāna, and attavādupādāna to carry the headword’s appropriative force. The practical point is preserved: not merely enjoying sensuality, but appropriating it into I and mine. Clinging to sensuality remains the familiar comparative alternate and is still acceptable in source-facing or continuity-sensitive prose. Sensual appropriation is the explanatory alternate when the taking-hold side needs emphasis, and sensual clinging is retained as a compact alternate for list form. In this repository, kāmupādāna should stay tied to the broader sensuality field rather than drifting into mere pleasure-language or narrow sexualized English. It belongs to the fourfold clinging framework and should be linked directly to taṇhā, kāmataṇhā, and dependent arising. The OSF glossary supports this by treating kāmupādāna as a specific appropriation mode within the fourfold upādāna analysis, and MN 11 supports the framework use.",
   "context_rules": [
     {
       "context": "In the four clinging-types framework",
-      "rendering": "taking sensuality personally",
+      "rendering": "grasping at sensuality",
       "notes": "Use this by default."
     },
     {
@@ -51,13 +52,13 @@
   "example_phrases": [
     {
       "pali": "cattārimāni upādānāni",
-      "translation": "there are these four kinds of taking personally",
+      "translation": "there are these four kinds of grasping",
       "notes": "Shows the enumeration line as the source actually reads it.",
       "source": "MN 11"
     },
     {
       "pali": "kāmupādānaṃ",
-      "translation": "taking sensuality personally",
+      "translation": "grasping at sensuality",
       "notes": "Shows one member of the fourfold set.",
       "source": "MN 11"
     }
@@ -73,7 +74,7 @@
     "translation-sensitive"
   ],
   "status": "stable",
-  "version_notes": "Harmonised with the upādāna headword and the rest of the fourfold family: the default moves from sensual clinging to taking sensuality personally, with the former retained as a compact controlled alternate.",
+  "version_notes": "Harmonised with the upādāna headword and the rest of the fourfold family: the default moves from sensual clinging to grasping at sensuality, with the former retained as a compact controlled alternate.",
   "authority_basis": [
     {
       "source": "OSF glossary",
@@ -88,7 +89,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'taking sensuality personally' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
+    "default_scope": "Use 'grasping at sensuality' as the default rendering in the fourfold upādāna framework unless a recorded context rule overrides it.",
     "when_not_to_apply": "Use 'clinging to sensuality' only when continuity-sensitive prose or source-facing expectations make it the clearer choice. Do not collapse the term into pleasure-language or sexualized English by default.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift between the sensuality headword kāma, the appropriative headword upādāna, weaker pleasure-language, and the compact clinging alternate."

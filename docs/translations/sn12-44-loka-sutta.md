@@ -10,7 +10,7 @@
   thinking—not the creation or destruction of a planet.
 - The sense-contact wording follows MN 148, and the dependent-arising tail
   follows the repository's governed renderings: `feeling`, `ignorant
-  wanting`, `taking personally`, `becoming`, `birth`, and `quenching`.
+  wanting`, `grasping`, `becoming`, `birth`, and `quenching`.
 - The source writes the eye and mind cases and abbreviates the four between
   them. This edition names all six sense doors, then prints their shared
   sequence once in each half instead of repeating the same tail six times.
@@ -45,8 +45,8 @@ In every case, the meeting of the three is contact.
 
 Contact is the condition for feeling.
 Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for taking personally.
-Taking personally is the condition for becoming.
+Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming.
 Becoming is the condition for birth.
 Birth is the condition for ageing and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
@@ -73,9 +73,8 @@ In every case, the meeting of the three is contact.
 Contact is the condition for feeling. Feeling is the condition
 for ignorant wanting.
 
-When that very ignorant wanting completely fades and quenches, taking
-personally quenches.
-When taking personally quenches, becoming quenches.
+When that very ignorant wanting completely fades and quenches, grasping quenches.
+When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
 When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.

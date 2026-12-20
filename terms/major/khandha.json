@@ -14,7 +14,7 @@
   ],
   "untranslated_preferred": false,
   "definition": "A heap or piled-up mass used in the five-heap analysis of experience, especially where appropriation, self-view, and dissatisfaction are in play.",
-  "notes": "The project prefers heap because it preserves the rough, non-essential character of the analysis better than the smoother and more scholastic aggregate. Aggregate remains acceptable in explanatory prose where reader orientation matters, but it should not silently replace the house term in direct translation. The term is especially important in the family of pañcakkhandhā and pañcupādānakkhandhā, where the point is not a metaphysical person made of parts, but a set of unstable heaps that become the basis for appropriation, self-view, and dissatisfaction. Translators should keep the heap rule stable across the five constituent members and compounds, should not smooth the family back into aggregate language without an explicit explanatory reason, and should respect the formula-level override that keeps pañcupādānakkhandhā as five clung-to heaps rather than mechanically expanding the upādāna headword. The OSF glossary establishes heap as the default house rendering and records aggregate as a tolerated alternate. SN 22.48 supports the coordinated five-heap and constituent-compound usage that governs this family.",
+  "notes": "The project prefers heap because it preserves the rough, non-essential character of the analysis better than the smoother and more scholastic aggregate. Aggregate remains acceptable in explanatory prose where reader orientation matters, but it should not silently replace the house term in direct translation. The term is especially important in the family of pañcakkhandhā and pañcupādānakkhandhā, where the point is not a metaphysical person made of parts, but a set of unstable heaps that become the basis for appropriation, self-view, and dissatisfaction. Translators should keep the heap rule stable across the five constituent members and compounds, should not smooth the family back into aggregate language without an explicit explanatory reason, and should respect the formula-level override that keeps pañcupādānakkhandhā as five grasped-at heaps rather than mechanically expanding the upādāna headword. The OSF glossary establishes heap as the default house rendering and records aggregate as a tolerated alternate. SN 22.48 supports the coordinated five-heap and constituent-compound usage that governs this family.",
   "context_rules": [
     {
       "context": "In direct doctrinal translation of the fivefold analysis",
@@ -34,7 +34,7 @@
     {
       "context": "In the fixed doctrinal expression pañcupādānakkhandhā",
       "rendering": "heap",
-      "notes": "Keep the compound in the heap family; the full expression is governed by its own whole-expression rendering as five clung-to heaps."
+      "notes": "Keep the compound in the heap family; the full expression is governed by its own whole-expression rendering as five grasped-at heaps."
     },
     {
       "context": "When the point is the unstable, piled-up character of experience",

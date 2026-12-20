@@ -46,13 +46,13 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
     expected = {
         "sakkaya": "identity",
         "ditthi": "view",
-        "ditthupadana": "taking views personally",
-        "attavadupadana": "taking self-doctrine personally",
+        "ditthupadana": "grasping at views",
+        "attavadupadana": "grasping at self-doctrine",
         "mana": "conceit",
         "asmimana": "conceit 'I am'",
-        "upadana": "taking personally",
-        "pancupadanakkhandha": "five clung-to heaps",
-        "upadanakkhandha": "clung-to heap",
+        "upadana": "grasping",
+        "pancupadanakkhandha": "five grasped-at heaps",
+        "upadanakkhandha": "grasped-at heap",
     }
     for stem, expected_rendering in expected.items():
         data = terms.get(stem)

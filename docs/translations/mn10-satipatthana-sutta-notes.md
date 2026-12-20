@@ -51,7 +51,7 @@ source-audit calls, and edition notes that govern it.
   versus objective or as self versus other.
 - `'Atthi kāyo'ti ... anissito ca viharati, na ca kiñci loke upādiyati` is
   handled as a practical anchor: `'There is body,' just enough for knowing and
-  for remembering ... does not take anything in the world personally.` It is
+  for remembering ... does not grasp at anything in the world.` It is
   not treated as a metaphysical existence statement.
 - The citta-state list now uses `contracted / scattered`, `expanded /
   unexpanded`, `surpassable / unsurpassable`, `unified / ununified`, and
@@ -59,8 +59,8 @@ source-audit calls, and edition notes that govern it.
   are still more translation-local than the stronger cluster-governed families.
 - `dhammesu dhammānupassī viharati` remains `one remains observing dhammas
   among dhammas`, in line with the current `dhamma` record.
-- `upādāna` force in the refrain ending is carried through as `does not take
-  anything in the world personally`, not generic non-attachment rhetoric.
+- `upādāna` force in the refrain ending is carried through as `does not grasp at
+  anything in the world`, not generic non-attachment rhetoric.
 
 ## Practice Clarifications
 
@@ -71,7 +71,7 @@ source-audit calls, and edition notes that govern it.
 - The body branch is not isolated from MN 118. The breathing subsection is
   translated so the family relation remains visible.
 - The dhamma branch is not reduced to doctrinal study. The discourse keeps the
-  hindrances, clung-to heaps, sense fields, awakening factors, and noble truths
+  hindrances, grasped-at heaps, sense fields, awakening factors, and noble truths
   inside active observation and discernment.
 - The closing fruit formula is kept plain and practical rather than inflated
   into attainment rhetoric.

@@ -74,7 +74,7 @@ or jhāna prose.
   and
   [generated/four-noble-truths-cluster-glossary.md](generated/four-noble-truths-cluster-glossary.md).
 - Watch for: the truth-task sequence, the `taṇhā` definition formula, and the
-  governed `five clung-to heaps` expression.
+  governed `five grasped-at heaps` expression.
 - Likely update targets after translation: only truth-task or whole-expression
   notes that prove unstable in repeated truth-context use.
 
