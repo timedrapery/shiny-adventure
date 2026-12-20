@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 141 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 142 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -115,6 +115,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Analysis · Short · about 3 min · 515 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Good habits need no wishing to bring a clear conscience. One good quality leads to the next, all the way to release.</p>
+</article>
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four kinds of happiness an 4.62 ānaṇya sutta four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four. getting started · ethics and conduct">
+<h2><a href="../suttas/an4-62-ananya-sutta/">Four Kinds of Happiness</a></h2>
+<p class="sutta-card__reference">AN 4.62 · <span lang="pi">Ānaṇya Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 450 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
+<p>Four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>

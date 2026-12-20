@@ -132,7 +132,7 @@ The second discourse is finished.
 
 - [← The One Quality That Holds the Rest](sn3-17-appamada-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Four Kinds of Happiness →](an4-62-ananya-sutta.md)
 
 </nav>
 

@@ -122,6 +122,11 @@ Current AN 10.2 surfaces:
 - [an10-2-cetanakaraniya-sutta.md](an10-2-cetanakaraniya-sutta.md): main shareable translation text
 - [an10-2-cetanakaraniya-sutta-notes.md](an10-2-cetanakaraniya-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.62 surfaces:
+
+- [an4-62-ananya-sutta.md](an4-62-ananya-sutta.md): main shareable translation text
+- [an4-62-ananya-sutta-notes.md](an4-62-ananya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

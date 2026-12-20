@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 141 translations in this collection, for someone new to this material.
+A suggested order for reading the 142 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -41,6 +41,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**Three Kinds of Pride**](suttas/an3-39-sukhumala-sutta.md) (AN 3.39, Sukhumāla Sutta) — about 5 min · 808 words. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
 - [**The One Quality That Holds the Rest**](suttas/sn3-17-appamada-sutta.md) (SN 3.17, Appamāda Sutta) — about 2 min · 244 words. A king asks for one quality that brings good now and later. The Buddha names heedfulness, the footprint that holds all others.
 - [**No Need to Wish**](suttas/an10-2-cetanakaraniya-sutta.md) (AN 10.2, Cetanākaraṇīya Sutta) — about 3 min · 515 words. Good habits need no wishing to bring a clear conscience. One good quality leads to the next, all the way to release.
+- [**Four Kinds of Happiness**](suttas/an4-62-ananya-sutta.md) (AN 4.62, Ānaṇya Sutta) — about 3 min · 450 words. Four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four.
 
 ## Set 2 — The Basic Diagnosis and the Path
 
