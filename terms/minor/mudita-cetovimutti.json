@@ -3,29 +3,29 @@
   "normalized_term": "mudita-cetovimutti",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "liberation of mind through gladness",
+  "preferred_translation": "release of heart through gladness",
   "discouraged_translations": [
     "liberation of mind through ...",
     "liberation of mind through excitement"
   ],
-  "definition": "A liberation of mind cultivated through one of the brahmaviharas.",
+  "definition": "A release of heart cultivated through one of the brahmaviharas.",
   "notes": "The project keeps muditā audible as gladness in this compound, following the live muditā headword. The phrase should be written out rather than abbreviated with an ellipsis in translation notes or control surfaces. Excitement-language remains too reactive for the cultivated brahmavihāra quality.",
   "context_rules": [
     {
       "context": "In brahmavihāra and liberation-of-mind contexts",
-      "rendering": "liberation of mind through gladness",
+      "rendering": "release of heart through gladness",
       "notes": "Use this by default."
     },
     {
       "context": "When discussing the four brahmavihāra liberations as a list",
-      "rendering": "liberation of mind through gladness",
+      "rendering": "release of heart through gladness",
       "notes": "Write the full rendering rather than using an ellipsis placeholder."
     }
   ],
   "example_phrases": [
     {
       "pali": "muditā cetovimutti",
-      "translation": "the liberation of mind through gladness",
+      "translation": "the release of heart through gladness",
       "notes": "Shows the brahmavihāra compound with the governed muditā rendering.",
       "source": "MN 99"
     }
@@ -38,5 +38,8 @@
   "tags": [
     "liberation",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "release of mind through gladness"
   ]
 }

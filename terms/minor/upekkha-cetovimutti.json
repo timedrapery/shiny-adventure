@@ -3,29 +3,29 @@
   "normalized_term": "upekkha-cetovimutti",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "liberation of mind through dynamic balance",
+  "preferred_translation": "release of heart through dynamic balance",
   "discouraged_translations": [
     "liberation of mind through ...",
     "liberation of mind through equanimity"
   ],
-  "definition": "A liberation of mind cultivated through one of the brahmaviharas.",
+  "definition": "A release of heart cultivated through one of the brahmaviharas.",
   "notes": "The project keeps upekkhā audible as dynamic balance in this compound, following the live upekkhā headword. The phrase should be written out rather than abbreviated with an ellipsis in translation notes or control surfaces. Equanimity remains too inherited and too static for this repository's default brahmavihāra language.",
   "context_rules": [
     {
       "context": "In brahmavihāra and liberation-of-mind contexts",
-      "rendering": "liberation of mind through dynamic balance",
+      "rendering": "release of heart through dynamic balance",
       "notes": "Use this by default."
     },
     {
       "context": "When discussing the four brahmavihāra liberations as a list",
-      "rendering": "liberation of mind through dynamic balance",
+      "rendering": "release of heart through dynamic balance",
       "notes": "Write the full rendering rather than using an ellipsis placeholder."
     }
   ],
   "example_phrases": [
     {
       "pali": "upekkhā cetovimutti",
-      "translation": "the liberation of mind through dynamic balance",
+      "translation": "the release of heart through dynamic balance",
       "notes": "Shows the brahmavihāra compound with the governed upekkhā rendering.",
       "source": "MN 99"
     }
@@ -38,5 +38,8 @@
   "tags": [
     "liberation",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "release of mind through dynamic balance"
   ]
 }

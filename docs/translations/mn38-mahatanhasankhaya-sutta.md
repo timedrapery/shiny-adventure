@@ -16,7 +16,7 @@
   rendered `relishing`; `jhāna` is rendered `mental theme`; `pīti` is rendered
   `joy`; `sukha` is rendered `satisfaction`; `sati` is rendered
   `remembering`; `sampajañña` is rendered `clear knowing`; `citta` is rendered
-  `heart`; `cetovimutti` is rendered `release of mind`; `paññāvimutti`
+  `heart`; `cetovimutti` is rendered `release of heart`; `paññāvimutti`
   is rendered `release through discernment`; `paññā` is rendered
   `discernment`; `āsava` is rendered `outflow`; `gandhabba` is rendered
   `gandhabba`.
@@ -576,7 +576,7 @@ pleasure, arousing.
 When he sees a sight with his eyes, he is drawn toward what is pleasing and
 repelled by what is displeasing. He lives with remembering of the body
 unestablished, with a diminished heart. He does not truly understand
-that release of mind and release through discernment where those arisen bad,
+that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Being full of favoring and opposing in this way, whatever feeling he
@@ -592,7 +592,7 @@ when he tastes a taste with his tongue... when he feels a touch with his
 body... when he cognizes an idea with his thinking mind, he is drawn toward
 what is pleasing and repelled by what is displeasing. He lives with remembering
 of the body unestablished, with a diminished heart. He does not truly
-understand that release of mind and release through discernment where those
+understand that release of heart and release through discernment where those
 arisen bad, unwholesome qualities cease without remainder.
 
 Being full of favoring and opposing in this way, whatever feeling he
@@ -726,7 +726,7 @@ unwholesome dhammas, they enter and remain in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme, without
+singleness of heart, they enter and remain in the second mental theme, without
 thinking and pondering, with joy and satisfaction born of collectedness.
 
 With the fading of joy they remain in dynamic balance, remembering and
@@ -739,12 +739,12 @@ ending of gladness and distress, they enter and remain in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-### Freedom Through the Ending of Craving
+### Release Through the Ending of Ignorant Wanting
 
 When they see a sight with their eyes, they are not drawn toward what is
 pleasing and not repelled by what is displeasing. They live with remembering
 of the body established, with a boundless heart. They truly understand
-that release of mind and release through discernment where those arisen bad,
+that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling
@@ -760,7 +760,7 @@ nose... when they taste a taste with their tongue... when they feel a touch
 with their body... when they cognize an idea with their thinking mind, they are
 not drawn toward what is pleasing and not repelled by what is displeasing. They
 live with remembering of the body established, with a boundless heart.
-They truly understand that release of mind and release through discernment where
+They truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling
@@ -771,7 +771,7 @@ with the cessation of becoming, birth ceases; with the cessation of birth,
 ageing and death, sorrow, lamentation, pain, distress, and despair cease. This
 is how this entire mass of dissatisfaction ceases.
 
-Bhikkhus, hold this brief statement on freedom through the ending of ignorant
+Bhikkhus, hold this brief statement on release through the ending of ignorant
 wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
 of ignorant wanting, entangled in a tangle of ignorant wanting."
 

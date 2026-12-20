@@ -639,7 +639,7 @@ They discern:
 'Birth is worn away. The holy life has been lived. What had to be done has
 been done. There is no more of this state of being.'
 
-"If someone were to say of a bhikkhu whose mind is released in this way, 'It is
+"If someone were to say of a bhikkhu whose heart is released in this way, 'It is
 their view that the Tathāgata exists after death,' that would be unsuitable.
 
 If someone were to say, 'It is their view that the Tathāgata does not exist
@@ -796,7 +796,7 @@ reverse, enters them forward and reverse, and, wherever they wish, however they
 wish, and as long as they wish, enters them and emerges from them;
 
 and when, through the wearing away of the outflows, one personally realizes the
-outflow-free release of mind and release through discernment in this very life,
+outflow-free release of heart and release through discernment in this very life,
 and enters and remains in it:
 
 this, Ānanda, is called a bhikkhu with two-sided release.
@@ -809,7 +809,7 @@ That is what the Buddha said.
 Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (40)</summary>
+<summary>Words used in this translation (41)</summary>
 <dl>
 <dt><dfn>ageing and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -853,6 +853,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -871,10 +873,10 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>release of mind</dfn></dt>
-<dd>Release described from the mind or heart side of experience, often paired with release through discernment.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
-<dd>Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.</dd>
+<dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
@@ -899,7 +901,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2b1bdf9c`
+- **Text last revised:** 2026-12-20 · body version `50719e29`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -936,6 +938,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
+*[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
@@ -945,8 +948,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
-*[release through discernment]: Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
+*[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.

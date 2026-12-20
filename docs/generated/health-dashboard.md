@@ -24,7 +24,7 @@ example phrases carried by the records themselves.
 | Governed surfaces | 1035 |
 | Ungoverned surfaces | 2395 |
 | Coverage by surface | 30.2% |
-| Coverage by occurrence | 53.9% |
+| Coverage by occurrence | 53.8% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -43,10 +43,10 @@ single row as a lead rather than a fact.
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
+| `cetaso` | 45 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
 | `samma` | 37 | an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md, mn141-saccavibhanga-sutta-notes.md |
 | `paticca` | 22 | mn121-culasunnata-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, terms/ |
 | `uppajjati` | 21 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, terms/ |
-| `cetaso` | 20 | dn16-mahaparinibbana-sutta-notes.md, dn2-samannaphala-sutta-notes.md, mn119-kayagatasati-sutta-notes.md, mn122-mahasunnata-sutta-notes.md, mn141-saccavibhanga-sutta-notes.md |
 | `panca` | 15 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `sabbe` | 15 | an3-136-uppada-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, terms/ |
 | `cetasa` | 14 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, mn20-vitakkasanthana-sutta-notes.md, mn21-kakacupama-sutta-notes.md |

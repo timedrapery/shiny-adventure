@@ -150,7 +150,7 @@ and remained in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, I entered and remained in the second mental theme,
+singleness of heart, I entered and remained in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
@@ -200,9 +200,9 @@ understood as it really is: 'This is the quenching of the outflows.' I
 directly understood as it really is: 'This is the way of practice leading to
 the quenching of the outflows.'
 
-Knowing and seeing in this way, the heart was freed from the outflow of
+Knowing and seeing in this way, the heart was released from the outflow of
 sensuality, from the outflow of becoming, and from the outflow of ignorance.
-When it was freed, there came the knowledge: 'It is freed.' I directly
+When it was released, there came the knowledge: 'It is released.' I directly
 understood: 'Birth is worn away, the spiritual life has been lived, what had
 to be done has been done, there is no more of this state of being.'
 

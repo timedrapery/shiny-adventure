@@ -45,7 +45,7 @@ train in them.
 ### How Far the Training Can Lead
 
 With the wearing away of the outflows, they realize for themselves release of
-mind and release through discernment, both free of outflows. They enter and
+heart and release through discernment, both free of outflows. They enter and
 live in these releases here and now.
 
 If they do not get that far, then with the complete wearing away of the five

@@ -175,7 +175,7 @@ This too is how a bhikkhu develops kāyagatā sati.
 ### The Second Mental Theme
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, a bhikkhu enters and remains in the second mental theme,
+singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
@@ -291,18 +291,18 @@ can be expected.
    the sun and moon, and exercising bodily mastery as far as the Brahmā worlds.
 6. With the divine ear, purified and beyond the human, they hear human and
    divine sounds, whether far or near.
-7. They encompass the minds of others with their own and know a heart with or
+7. They encompass the hearts of others with their own and know a heart with or
    without passion, aversion, or delusion; contracted or distracted; expansive
-   or unexpansive; surpassable or unsurpassable; collected or uncollected; freed
-   or unfreed.
+   or unexpansive; surpassable or unsurpassable; collected or uncollected; released
+   or unreleased.
 8. They recollect many past lives, from one or two births through many eons of
    world-contraction and expansion, remembering their circumstances and how
    they passed from one life to another.
 9. With the divine eye, purified and beyond the human, they see beings passing
    away and reappearing, low and high, beautiful and ugly, in good and bad
    destinations, and understand how beings move on according to their actions.
-10. With the outflows worn away, they realize and enter the freedom of heart
-    and freedom through discernment in this very life by their own higher
+10. With the outflows worn away, they realize and enter the release of heart
+    and release through discernment in this very life by their own higher
     knowing.
 
 These are the ten benefits that can be expected when kāyagatā sati has been
@@ -315,7 +315,7 @@ words.
 The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (27)</summary>
+<summary>Words used in this translation (29)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -361,10 +361,14 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
+<dt><dfn>release through discernment</dfn></dt>
+<dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -379,7 +383,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b6b7612f`
+- **Text last revised:** 2026-12-20 · body version `951f8aec`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -417,8 +421,10 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
+*[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

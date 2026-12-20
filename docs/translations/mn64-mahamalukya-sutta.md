@@ -16,7 +16,7 @@
   `sensual desire`; `kāma-rāga` is rendered `passion for sensuality`;
   `byāpāda` is rendered `ill will`; `jhāna` is rendered `mental
   theme`; `viññāṇa` is rendered `knowing`; `amata` is rendered `deathless`;
-  `nibbāna` remains untranslated; `cetovimutti` is rendered `release of mind`;
+  `nibbāna` remains untranslated; `cetovimutti` is rendered `release of heart`;
   and `paññāvimutti` is rendered `release through discernment`.
 - This edition treats MN 64 as a control passage for distinguishing lower
   fetters from underlying tendencies, and for showing how mental-theme and
@@ -393,10 +393,10 @@ not liable to return from that world.
 Ānanda, this too is the path, this is the way of practice for abandoning the
 five lower fetters."
 
-### Release of Mind and Release Through Discernment
+### Release of Heart and Release Through Discernment
 
 "Bhante, if this is the path and the way of practice for abandoning the five
-lower fetters, why do some bhikkhus have release of mind while others have
+lower fetters, why do some bhikkhus have release of heart while others have
 release through discernment?"
 
 "Ānanda, I say the difference is in their faculties."

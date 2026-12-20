@@ -168,7 +168,7 @@ This too is how a bhikkhu develops kāyagatā sati.
 ### The Second Mental Theme
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, a bhikkhu enters and remains in the second mental theme,
+singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
@@ -284,18 +284,18 @@ can be expected.
    the sun and moon, and exercising bodily mastery as far as the Brahmā worlds.
 6. With the divine ear, purified and beyond the human, they hear human and
    divine sounds, whether far or near.
-7. They encompass the minds of others with their own and know a heart with or
+7. They encompass the hearts of others with their own and know a heart with or
    without passion, aversion, or delusion; contracted or distracted; expansive
-   or unexpansive; surpassable or unsurpassable; collected or uncollected; freed
-   or unfreed.
+   or unexpansive; surpassable or unsurpassable; collected or uncollected; released
+   or unreleased.
 8. They recollect many past lives, from one or two births through many eons of
    world-contraction and expansion, remembering their circumstances and how
    they passed from one life to another.
 9. With the divine eye, purified and beyond the human, they see beings passing
    away and reappearing, low and high, beautiful and ugly, in good and bad
    destinations, and understand how beings move on according to their actions.
-10. With the outflows worn away, they realize and enter the freedom of heart
-    and freedom through discernment in this very life by their own higher
+10. With the outflows worn away, they realize and enter the release of heart
+    and release through discernment in this very life by their own higher
     knowing.
 
 These are the ten benefits that can be expected when kāyagatā sati has been

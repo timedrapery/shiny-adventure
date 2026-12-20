@@ -43,7 +43,7 @@ The Buddha said this:
 
 "And what is noble right collectedness with its supports and requisites,
 bhikkhus? It is this: right view, right attitude, right speech, right action,
-right livelihood, right effort, and right remembering. The directness of mind
+right livelihood, right effort, and right remembering. The directness of heart
 furnished with these seven factors is called noble right collectedness
 with supports, and also with requisites."
 

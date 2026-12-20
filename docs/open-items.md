@@ -65,6 +65,9 @@ change in `CHANGELOG.md`.
      neither unpleasant nor pleasant, purified by dynamic balance and
      remembering.`
   `check_translation_formula_consistency.py` flags the old variants.
+  Updated 2026-12-20: the December 2026 house term decisions change
+  `rejoicing` to `joy`, `unification` to `collectedness`, and `singleness of
+  mind` to `singleness of heart` inside these formulas.
 - **Old GitHub records stay** (2026-12-16). Pull requests #1 to #46 and the
   early workflow runs keep their pre-rewrite details. Recreating the
   repository to clear them is not worth losing Pages, stars, and issues.

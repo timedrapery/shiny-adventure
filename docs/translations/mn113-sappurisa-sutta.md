@@ -295,7 +295,7 @@ themselves or put others down because of attaining the first mental theme.
 Bhikkhus, this too is a quality of a good person.
 
 Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
-pondering, with inner clarity and singleness of mind, enters and remains in
+pondering, with inner clarity and singleness of heart, enters and remains in
 the second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the

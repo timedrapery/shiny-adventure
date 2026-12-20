@@ -304,7 +304,7 @@ pondering, and with joy and satisfaction born of seclusion. This too is
 delight apart from sensuality and apart from unskillful dhammas.
 
 Again, with the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, a bhikkhu enters and remains in the second mental theme,
+singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness. This too is delight apart from sensuality and apart from
 unskillful dhammas."
@@ -461,13 +461,13 @@ way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with friendliness: vast,
 expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through friendliness has been developed in this
+When the release of heart through friendliness has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through friendliness has been developed in this way, any deed measured
+four directions without difficulty. In the same way, when the release of
+heart through friendliness has been developed in this way, any deed measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -478,13 +478,13 @@ way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with kindness towards others:
 vast, expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through kindness towards others has been developed
+When the release of heart through kindness towards others has been developed
 in this way, any deed measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through kindness towards others has been developed in this way, any deed
+four directions without difficulty. In the same way, when the release of
+heart through kindness towards others has been developed in this way, any deed
 measured out in a limited way does not remain there and does not persist
 there.
 
@@ -496,13 +496,13 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with gladness: vast, expansive, measureless,
 without enmity and without ill will.
 
-When the liberation of mind through gladness has been developed in this way,
+When the release of heart through gladness has been developed in this way,
 any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through gladness has been developed in this way, any deed measured out in
+four directions without difficulty. In the same way, when the release of
+heart through gladness has been developed in this way, any deed measured out in
 a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -513,13 +513,13 @@ above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with dynamic balance: vast,
 expansive, measureless, without enmity and without ill will.
 
-When the liberation of mind through dynamic balance has been developed in this
+When the release of heart through dynamic balance has been developed in this
 way, any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the liberation of
-mind through dynamic balance has been developed in this way, any deed measured
+four directions without difficulty. In the same way, when the release of
+heart through dynamic balance has been developed in this way, any deed measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity."
@@ -581,7 +581,7 @@ whose realm the Tathāgata lives, the arahant, the rightly self-awakened
 Buddha!"
 
 <details class="reader-terms">
-<summary>Words used in this translation (33)</summary>
+<summary>Words used in this translation (34)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -631,6 +631,8 @@ Buddha!"
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
+<dt><dfn>release of heart</dfn></dt>
+<dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>restlessness and worry</dfn></dt>
@@ -639,8 +641,8 @@ Buddha!"
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>sensual desire</dfn></dt>
 <dd>When wanting something pleasant pulls you off track. One of the five hindrances.</dd>
-<dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sloth and torpor</dfn></dt>
 <dd>When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -657,7 +659,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0d17fb11`
+- **Text last revised:** 2026-12-20 · body version `65c19079`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -697,10 +699,11 @@ Buddha!"
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
+*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[restlessness and worry]: When agitation and nagging worry or regret pull you off track. One of the five hindrances.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sloth and torpor]: When sluggishness, heaviness, and sinking energy pull you off track. One of the five hindrances.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

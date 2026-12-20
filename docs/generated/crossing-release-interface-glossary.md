@@ -8,7 +8,7 @@
 | tarati | crosses over | gets across, crosses | escapes, is liberated, is free |
 | tiṇṇa | crossed over | gone beyond, got across | liberated, freed, escaped |
 | nissaraṇa-dhātu | element of escape | escape element | liberation element, freedom element |
-| cetovimutti | release of mind | mental release | emotional freedom |
+| cetovimutti | release of heart | release of mind, liberation of mind, mental release | emotional freedom |
 | paññāvimutti | release through discernment | release through understanding | intellectual freedom |
 | vimutti-ñāṇadassana | knowing and seeing of release | knowledge and vision of release, knowledge-and-vision of liberation | mystical experience |
 | yogakkhema | security from the yoke | security from bondage | peace, safety, freedom |

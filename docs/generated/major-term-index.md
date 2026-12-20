@@ -76,7 +76,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [cakkhu-vinnana](../../terms/major/cakkhu-vinnana.json) | cakkhuviññāṇa | eye-knowing | reviewed | sense-fields, core-doctrine |
 | [cakkhu](../../terms/major/cakkhu.json) | cakkhu | eye | reviewed | sense-fields, core-doctrine |
 | [cetana](../../terms/major/cetana.json) | cetanā | intention | stable | core-doctrine, mental-qualities, dependent-origination, translation-sensitive |
-| [cetovimutti](../../terms/major/cetovimutti.json) | cetovimutti | release of mind | reviewed | core-doctrine, liberation |
+| [cetovimutti](../../terms/major/cetovimutti.json) | cetovimutti | release of heart | reviewed | core-doctrine, liberation |
 | [chanda](../../terms/major/chanda.json) | chanda | desire | stable | core-doctrine, core-practice, mental-qualities, translation-sensitive, context-sensitive |
 | [citta](../../terms/major/citta.json) | citta | heart | reviewed | core-doctrine, core-practice, mental-qualities |
 

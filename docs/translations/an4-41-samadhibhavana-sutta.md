@@ -48,7 +48,7 @@ thinking and pondering, and with joy and satisfaction born of
 seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
-singleness of mind, they enter and remain in the second mental theme,
+singleness of heart, they enter and remain in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness.
 

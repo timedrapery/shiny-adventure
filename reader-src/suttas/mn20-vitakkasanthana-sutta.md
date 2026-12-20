@@ -41,7 +41,7 @@ Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus:
 
 ### Five Signs
 
-"Bhikkhus, a bhikkhu committed to the higher mind should give attention to
+"Bhikkhus, a bhikkhu committed to the higher heart should give attention to
 five signs from time to time. What five?
 
 ### A Different Sign
@@ -245,7 +245,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn20-vitakkasanthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `42ad410c`
+- **Text last revised:** 2026-12-20 · body version `290ef3eb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2020) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

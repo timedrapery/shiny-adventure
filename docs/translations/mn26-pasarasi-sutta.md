@@ -456,7 +456,7 @@ I replied to Upaka in verse:
 
 > I am the all-conqueror, the knower of all,  
 > unstained in the midst of all things.  
-> I have given up all and am freed through the ending of ignorant wanting.  
+> I have given up all and am released through the ending of ignorant wanting.  
 > I know this for myself, so whose follower should I be?  
 >  
 > I have no teacher;  
@@ -610,7 +610,7 @@ This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
-inner clarity and singleness of mind, a bhikkhu enters and remains in the
+inner clarity and singleness of heart, a bhikkhu enters and remains in the
 second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 

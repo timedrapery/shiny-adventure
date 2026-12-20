@@ -304,7 +304,7 @@ this very body with joy and satisfaction born of seclusion, so that no part
 of the whole body goes undrenched with joy and satisfaction born of seclusion.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
-inner clarity and singleness of mind, a bhikkhu enters and remains in the
+inner clarity and singleness of heart, a bhikkhu enters and remains in the
 second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 

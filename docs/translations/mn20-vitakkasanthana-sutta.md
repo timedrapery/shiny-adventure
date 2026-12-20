@@ -9,7 +9,7 @@
 - Source basis: the Pali text of MN 20 in the Chaṭṭha Saṅgāyana edition
   (VRI). The passages the source abbreviates are written out in full.
 - House choices that most affect this sutta: `vitakka` is `thinking`;
-  `adhicitta` is `higher mind`; `nimitta` is `sign`; `citta` is `heart`;
+  `adhicitta` is `higher heart`; `nimitta` is `sign`; `citta` is `heart`;
   `chanda`, `dosa`, and `moha` are `desire`, `aversion`, and `delusion`;
   `sati` is `remembering` and `manasikāra` `attention`; the settling refrain
   follows MN 19.
@@ -30,7 +30,7 @@ Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus:
 
 ### Five Signs
 
-"Bhikkhus, a bhikkhu committed to the higher mind should give attention to
+"Bhikkhus, a bhikkhu committed to the higher heart should give attention to
 five signs from time to time. What five?
 
 ### A Different Sign
