@@ -8,7 +8,7 @@ Structured Pali-to-English translation infrastructure for early Buddhist transla
 This repository stores translation policy as versioned data so term decisions stay explicit, reviewable, machine-checkable, and stable across texts.
 
 **[Read the public sutta edition](https://readings.brickwallunlimited.com/)** —
-106 early Buddhist discourses in clear, common English, with newcomer guidance,
+107 early Buddhist discourses in clear, common English, with newcomer guidance,
 reading times, and visible term definitions.
 
 The reader now uses the Brickwall Unlimited visual design.
@@ -209,16 +209,16 @@ translations:
 - [docs/open-items.md](docs/open-items.md) lists the standing editorial
   rulings, the decisions still waiting, and the next work.
 
-The repository has 106 registered translation surfaces and a plain-English
+The repository has 107 registered translation surfaces and a plain-English
 standard applied across all of them. A program builds the public reading
 edition from that corpus and publishes it to GitHub Pages; see
 [docs/reader-architecture.md](docs/reader-architecture.md).
 
 Wave 16 is complete: all eight of its texts are published (see the
 [Wave 16 execution plan](docs/archive/wave-16-execution-plan.md), approved on
-2026-12-18). The
-[Wave 17 execution plan](docs/archive/wave-17-execution-plan.md) is proposed
-and waits for the owner's approval.
+2026-12-18). The owner approved the
+[Wave 17 execution plan](docs/archive/wave-17-execution-plan.md) on
+2026-12-20. One of its eight texts is published, and AN 7.16 is next.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

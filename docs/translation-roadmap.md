@@ -6,14 +6,12 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 
 ## Where we are
 
-**Wave 15 is complete.** The owner approved its queue on 2026-12-17. All eight of
+**Wave 16 is complete.** The owner approved its queue on 2026-12-18. All eight of
 its texts are published. Each wave since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
-completed one. **Wave 16 is published.** The owner approved the
-[Wave 16 execution plan](archive/wave-16-execution-plan.md) on 2026-12-18.
-All eight of its texts are published. The fresh audit is done, and the
-[Wave 17 execution plan](archive/wave-17-execution-plan.md) waits for the
-owner's approval.
+[Wave 16 execution plan](archive/wave-16-execution-plan.md) is the latest
+completed one. **Wave 17 is under way.** The owner approved the
+[Wave 17 execution plan](archive/wave-17-execution-plan.md) on 2026-12-20.
+One of its eight texts is published, and AN 7.16 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (106 texts)
+## Done so far (107 texts)
 
 ### Before the roadmap
 
@@ -203,6 +201,7 @@ Then apply these lessons from earlier waves:
 - `MN 62` Mahārāhulovāda Sutta (A Mind Like the Earth)
 - `MN 41` Sāleyyaka Sutta (Ten Ways of Acting Well)
 - `MN 135` Cūḷakammavibhaṅga Sutta (Heirs to Our Actions)
+- `AN 5.161` Āghātapaṭivinaya Sutta (Five Ways to Let Go of Animosity)
 
 ### Requested directly
 

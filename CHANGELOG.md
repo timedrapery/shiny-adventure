@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 5.161, the Āghātapaṭivinaya Sutta, translated from the Chaṭṭha
+  Saṅgāyana text and published on the reader as "Five Ways to Let Go of
+  Animosity", with an introduction, in set 2 after MN 21. The corpus is now
+  107 texts. Wave 17 item 1 is complete.
 - MN 135, the Cūḷakammavibhaṅga Sutta, translated from the Chaṭṭha Saṅgāyana
   text and published on the reader as "Heirs to Our Actions", with an
   introduction, in set 2 after MN 41. The corpus is now 106 texts. Wave 16
@@ -771,7 +775,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 106 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 107 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
