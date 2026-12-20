@@ -111,9 +111,16 @@ def label_refs(label: str) -> set[str]:
 
     Most labels name one discourse (`SN 22.22`). A verse surface can name a
     range (`Dhp 21-32`), which covers each verse in it, since term records cite
-    single verses (`Dhp 21`).
+    single verses (`Dhp 21`). A surface can also join numbered suttas in one
+    book (`AN 1.49-52`); it covers each sutta and the range as written, since
+    a record may cite either.
     """
     label = label.strip()
+    sub = re.fullmatch(r"([A-Za-z]+) (\d+)\.(\d+)-(\d+)", label)
+    if sub:
+        prefix, book = sub.group(1), sub.group(2)
+        start, end = int(sub.group(3)), int(sub.group(4))
+        return {label} | {f"{prefix} {book}.{number}" for number in range(start, end + 1)}
     match = re.fullmatch(r"([A-Za-z]+) (\d+)-(\d+)", label)
     if not match:
         return {label}

@@ -258,7 +258,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 - [← Two Kinds of Thinking](mn19-dvedhavitakka-sutta.md)
 - [All suttas](index.md)
-- [Before You Go Off Alone →](ud4-1-meghiya-sutta.md)
+- [The Mind Is Luminous →](an1-49-52-pabhassara-suttas.md)
 
 </nav>
 

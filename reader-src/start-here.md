@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 138 translations in this collection, for someone new to this material.
+A suggested order for reading the 139 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -96,6 +96,7 @@ Practical method. This is where the material stops being about ideas and starts 
 
 - [**Two Kinds of Thinking**](suttas/mn19-dvedhavitakka-sutta.md) (MN 19, Dvedhāvitakka Sutta) — about 10 min · 1,770 words. Sorting thoughts into two bins and learning what to do with each. The simplest possible entry point into mind-training.
 - [**Five Ways to Still a Thought**](suttas/mn20-vitakkasanthana-sutta.md) (MN 20, Vitakkasaṇṭhāna Sutta) — about 10 min · 1,628 words. Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. The practical sequel to MN 19.
+- [**The Mind Is Luminous**](suttas/an1-49-52-pabhassara-suttas.md) (AN 1.49-52, Pabhassara Suttas) — about 1 min · 137 words. This mind is luminous, and its corruptions are visitors. Four very short teachings on why that matters for practice.
 - [**Before You Go Off Alone**](suttas/ud4-1-meghiya-sutta.md) (Ud 4.1, Meghiya Sutta) — about 9 min · 1,443 words. Meghiya goes off to meditate alone and is overrun by thoughts. The Buddha names what has to be in place first, starting with a good friend.
 - [**Could This Be the Path to Awakening?**](suttas/mn36-mahasaccaka-sutta.md) (MN 36, Mahāsaccaka Sutta) — about 36 min · 6,319 words. A debater says some people train the body and others the mind. The Buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. Through all of it, neither pain nor pleasure took over his heart.
 - [**Why His Disciples Honor Him**](suttas/mn77-mahasakuludayi-sutta.md) (MN 77, Mahāsakuludāyi Sutta) — about 34 min · 6,095 words. Why the Buddha's disciples honor him. Not for his austerity, but for what he has taught them to do: a full map of the practices.

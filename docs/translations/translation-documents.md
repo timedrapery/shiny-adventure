@@ -67,6 +67,11 @@ Current MN 20 surfaces:
 - [mn20-vitakkasanthana-sutta.md](mn20-vitakkasanthana-sutta.md): main shareable translation text
 - [mn20-vitakkasanthana-sutta-notes.md](mn20-vitakkasanthana-sutta-notes.md): companion translator notes and rationale
 
+Current AN 1.49-52 surfaces:
+
+- [an1-49-52-pabhassara-suttas.md](an1-49-52-pabhassara-suttas.md): main shareable translation text
+- [an1-49-52-pabhassara-suttas-notes.md](an1-49-52-pabhassara-suttas-notes.md): companion translator notes and rationale
+
 Current Ud 4.1 surfaces:
 
 - [ud4-1-meghiya-sutta.md](ud4-1-meghiya-sutta.md): main shareable translation text

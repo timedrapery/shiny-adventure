@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 21 is under way.** The owner approved the
 [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-None of its eight texts are published, and AN 1.49-52 is next.
+One of its eight texts is published, and SN 3.17 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (138 texts)
+## Done so far (139 texts)
 
 ### Before the roadmap
 
@@ -235,6 +235,7 @@ Then apply these lessons from earlier waves:
 - `SN 22.1` Nakulapitā Sutta (Sick in Body, Not in Heart)
 - `MN 27` Cūḷahatthipadopama Sutta (The Elephant's Footprint)
 - `MN 77` Mahāsakuludāyi Sutta (Why His Disciples Honor Him)
+- `AN 1.49-52` Pabhassara Suttas (The Mind Is Luminous)
 
 ### Requested directly
 

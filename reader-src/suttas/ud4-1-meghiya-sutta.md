@@ -276,7 +276,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Five Ways to Still a Thought](mn20-vitakkasanthana-sutta.md)
+- [← The Mind Is Luminous](an1-49-52-pabhassara-suttas.md)
 - [All suttas](index.md)
 - [Could This Be the Path to Awakening? →](mn36-mahasaccaka-sutta.md)
 
