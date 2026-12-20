@@ -851,7 +851,7 @@ Buddha answered them. That is why this discourse is called Sakka's
 Questions.
 
 <details class="reader-terms">
-<summary>Words used in this translation (47)</summary>
+<summary>Words used in this translation (52)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -860,7 +860,7 @@ Questions.
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>becoming</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;bhava&quot; -- the settling of experience into a way of being that feels like somebody being something. Often translated &quot;existence.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
@@ -876,33 +876,35 @@ Questions.
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn></dt>
-<dd>Knowing plainly what you are doing while you are doing it.</dd>
+<dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
-<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>crossed over</dfn></dt>
 <dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 <dt><dfn>deathless</dfn></dt>
 <dd>A name for nibbāna: what does not die, because it was never born.</dd>
 <dt><dfn>Dhamma</dfn></dt>
-<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>disenchantment</dfn></dt>
-<dd>A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.</dd>
+<dd>This project&#x27;s rendering of &quot;nibbidā&quot;: no longer having passion for maintaining things.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
-<dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
+<dt><dfn>fetters</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>flood</dfn></dt>
 <dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>heart</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
@@ -916,15 +918,21 @@ Questions.
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>nibbāna</dfn></dt>
-<dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
+<dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
+<dt><dfn>noble</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>nāgas</dfn></dt>
 <dd>Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.</dd>
+<dt><dfn>passion</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
+<dt><dfn>proliferation</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;papañca&quot;: making mountains out of molehills.</dd>
 <dt><dfn>quenching</dfn></dt>
-<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
+<dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>remembering</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -937,6 +945,8 @@ Questions.
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
+<dt><dfn>thinking and pondering</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
 <dt><dfn>thinking mind</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -944,7 +954,7 @@ Questions.
 <dt><dfn>wearing away</dfn></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -974,7 +984,7 @@ Questions.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[arrow]: A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person's pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
-*[becoming]: This project's rendering of "bhava" -- the settling of experience into a way of being that feels like somebody being something. Often translated "existence."
+*[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
@@ -982,39 +992,44 @@ Questions.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[calming]: A settling and quieting of the mind on the way toward full release.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
-*[clear knowing]: Knowing plainly what you are doing while you are doing it.
+*[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
-*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[deathless]: A name for nibbāna: what does not die, because it was never born.
-*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
-*[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
+*[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
+*[disenchantment]: This project's rendering of "nibbidā": no longer having passion for maintaining things.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
-*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
+*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
-*[fading]: The fading away of attraction and investment in experience, as passion cools.
+*[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
+*[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
-*[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
-*[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
+*[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
+*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[nāgas]: Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.
-*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
+*[passion]: This project's rendering of "rāga": I want to get it.
+*[proliferation]: This project's rendering of "papañca": making mountains out of molehills.
+*[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[security from the yoke]: A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
+*[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
-*[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

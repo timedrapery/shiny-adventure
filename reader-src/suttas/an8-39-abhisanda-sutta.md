@@ -127,7 +127,7 @@ The ninth discourse is finished.
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>Dhamma</dfn></dt>
-<dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>heedlessness</dfn></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -143,7 +143,7 @@ The ninth discourse is finished.
 <dt><dfn>streams of benefit</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;puññābhisanda&quot; -- benefit flowing in, the way water flows into a low place. &quot;Benefit&quot; is the house rendering of &quot;puñña&quot;, more often translated &quot;merit&quot;.</dd>
 <dt><dfn>wholesome</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 </dl>
 </details>
 
@@ -169,7 +169,7 @@ The ninth discourse is finished.
 
 
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
@@ -177,4 +177,4 @@ The ninth discourse is finished.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[stream of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
 *[streams of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
-*[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.

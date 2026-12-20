@@ -504,5 +504,8 @@ homepage is then rebuilt from the merged text.
 19. Explanations: reader introductions and glossary definitions use the
     meanings above.
 
+Status, 2026-12-20: all 19 steps are merged. Step 18 went out as four pull
+requests, one for each family of slips.
+
 MN 41 waits until these steps finish, so that it goes out with the new
 wording.
