@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 27, the Cūḷahatthipadopama Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "The Elephant's Footprint", with an
+  introduction, in set 3 after DN 2. The corpus is now 137 texts. Wave 20 item
+  7 is complete.
 - SN 22.1, the Nakulapitā Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Sick in Body, Not in Heart", with an
   introduction, in set 2 after SN 36.6. The corpus is now 136 texts. Wave 20
@@ -897,7 +901,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 136 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 137 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

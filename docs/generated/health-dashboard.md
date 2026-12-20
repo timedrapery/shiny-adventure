@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4248 |
-| Governed surfaces | 1132 |
-| Ungoverned surfaces | 3116 |
-| Coverage by surface | 26.6% |
-| Coverage by occurrence | 51.6% |
+| Distinct surfaces | 4300 |
+| Governed surfaces | 1137 |
+| Ungoverned surfaces | 3163 |
+| Coverage by surface | 26.4% |
+| Coverage by occurrence | 51.4% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -36,14 +36,14 @@ single row as a lead rather than a fact.
 | --- | --- |
 | `compound` | 125 |
 | `exact` | 470 |
-| `inflected` | 537 |
-| `none` | 3116 |
+| `inflected` | 542 |
+| `none` | 3163 |
 
-### Ungoverned surfaces by frequency (3116 total)
+### Ungoverned surfaces by frequency (3163 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
-| `cetaso` | 46 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
+| `cetaso` | 47 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
 | `samma` | 41 | an3-100-lonakapalla-sutta-notes.md, an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md |
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
 | `pathamam` | 22 | an4-111-kesi-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-161-aghatapativinaya-sutta-notes.md, an6-55-sona-sutta-notes.md, an8-41-sankhittuposatha-sutta-notes.md |
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 149 |
-| Declared renderings | 904 |
+| Documents declaring renderings | 150 |
+| Declared renderings | 905 |
 | Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |

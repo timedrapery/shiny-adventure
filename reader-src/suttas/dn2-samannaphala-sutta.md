@@ -1169,7 +1169,7 @@ Buddha had said.
 
 - [← Emptiness, Step by Step](mn121-culasunnata-sutta.md)
 - [All suttas](index.md)
-- [Where Enmity Comes From →](dn21-sakkapanha-sutta.md)
+- [The Elephant's Footprint →](mn27-culahatthipadopama-sutta.md)
 
 </nav>
 

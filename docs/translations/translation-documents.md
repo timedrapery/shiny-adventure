@@ -577,6 +577,11 @@ Current DN 2 surfaces:
 - [dn2-samannaphala-sutta.md](dn2-samannaphala-sutta.md): main shareable translation text
 - [dn2-samannaphala-sutta-notes.md](dn2-samannaphala-sutta-notes.md): companion translator notes and rationale
 
+Current MN 27 surfaces:
+
+- [mn27-culahatthipadopama-sutta.md](mn27-culahatthipadopama-sutta.md): main shareable translation text
+- [mn27-culahatthipadopama-sutta-notes.md](mn27-culahatthipadopama-sutta-notes.md): companion translator notes and rationale
+
 Current DN 15 surfaces:
 
 - [dn15-mahanidana-sutta.md](dn15-mahanidana-sutta.md): main shareable translation text

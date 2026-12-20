@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 136 translations in this collection, for someone new to this material.
+A suggested order for reading the 137 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -114,6 +114,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**Dwelling in Emptiness**](suttas/mn122-mahasunnata-sutta.md) (MN 122, Mahāsuññata Sutta) — about 19 min · 3,243 words. The Buddha's own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.
 - [**Emptiness, Step by Step**](suttas/mn121-culasunnata-sutta.md) (MN 121, Cūḷasuññata Sutta) — about 12 min · 2,053 words. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
 - [**What Does a Renunciant Gain?**](suttas/dn2-samannaphala-sutta.md) (DN 2, Sāmaññaphala Sutta) — about 39 min · 6,947 words. A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider's curious, slightly skeptical point of view.
+- [**The Elephant's Footprint**](suttas/mn27-culahatthipadopama-sutta.md) (MN 27, Cūḷahatthipadopama Sutta) — about 18 min · 3,166 words. One big footprint does not prove the elephant. The Buddha walks the whole training and shows where the disciple is finally sure.
 - [**Where Enmity Comes From**](suttas/dn21-sakkapanha-sutta.md) (DN 21, Sakkapañha Sutta) — about 34 min · 6,021 words. Sakka, king of the devas, asks why beings live with enmity. The Buddha traces it back through envy and stinginess to thinking.
 - [**Ten Recognitions for a Sick Monk**](suttas/an10-60-giriminanda-sutta.md) (AN 10.60, Girimānanda Sutta) — about 9 min · 1,458 words. Ten recognitions taught to a sick monk. Practical and, unusually for this stage, comforting.
 - [**Recollecting Death, One Breath at a Time**](suttas/an6-19-maranassati-sutta.md) (AN 6.19, Maraṇassati Sutta) — about 5 min · 750 words. Six monks say how they recollect death, each with less time than the last. The Buddha sorts the heedless from the heedful.
