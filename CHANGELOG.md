@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Snp 2.1, the Ratana Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "The Three Jewels", with an introduction, in set
+  2 after Snp 2.4. The corpus is now 112 texts. Wave 17 item 6 is complete.
 - SN 48.43, the Sāketa Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "One Stream or Two", with an introduction, in set
   5 after AN 5.14. The corpus is now 111 texts. Wave 17 item 5 is complete.
@@ -789,7 +792,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 111 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 112 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

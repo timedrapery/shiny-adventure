@@ -474,7 +474,7 @@ The Kakacūpama Sutta, the first, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Highest Blessings](snp2-4-mangala-sutta.md)
+- [← The Three Jewels](snp2-1-ratana-sutta.md)
 - [All suttas](index.md)
 - [Five Ways to Let Go of Animosity →](an5-161-aghatapativinaya-sutta.md)
 
