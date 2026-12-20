@@ -1,4 +1,4 @@
-# SN 51.13: Chandasamādhi Sutta (Unification Through Desire)
+# SN 51.13: Chandasamādhi Sutta (Collectedness Through Desire)
 
 ## Editorial Note
 
@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `chanda` is rendered `desire`;
   `iddhipāda` is rendered `basis of power`; `vīmaṁsā` is rendered
   `investigation`; `vīriya` is rendered `energy`; `citta` is rendered `heart`;
-  `samādhi` is rendered `unification of mind`; `ekaggatā` is rendered
+  `samādhi` is rendered `collectedness`; `ekaggatā` is rendered
   `directness`; `padhāna` is rendered `exertion`, so `padhānasaṅkhārā` are
   `exertion conditioners`; and `kusala` and `akusala` are rendered
   `wholesome` and `unwholesome`.
@@ -26,10 +26,10 @@
 
 ## Translation
 
-### Unification Through Desire
+### Collectedness Through Desire
 
-"Bhikkhus, if a bhikkhu gains unification of mind in dependence on desire, gains
-directness of heart, this is called unification through desire.
+"Bhikkhus, if a bhikkhu gains collectedness in dependence on desire, gains
+directness of heart, this is called collectedness through desire.
 
 They generate desire for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
@@ -50,16 +50,16 @@ themselves.
 
 These are called the exertion conditioners.
 
-So there is this desire, and this unification through desire, and these exertion
+So there is this desire, and this collectedness through desire, and these exertion
 conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through desire
+Bhikkhus, this is called the basis of power that has collectedness through desire
 together with the exertion conditioners.
 
-### Unification Through Energy
+### Collectedness Through Energy
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on energy, gains
-directness of heart, this is called unification through energy.
+Bhikkhus, if a bhikkhu gains collectedness in dependence on energy, gains
+directness of heart, this is called collectedness through energy.
 
 They generate desire for the non-arising of unarisen ... they generate desire
 for the continuation, non-confusion, increase, abundance, development, and
@@ -68,16 +68,16 @@ take hold of the heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this energy, and this unification through energy, and these exertion
+So there is this energy, and this collectedness through energy, and these exertion
 conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through energy
+Bhikkhus, this is called the basis of power that has collectedness through energy
 together with the exertion conditioners.
 
-### Unification Through the Heart
+### Collectedness Through the Heart
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on the heart,
-gains directness of heart, this is called unification through the
+Bhikkhus, if a bhikkhu gains collectedness in dependence on the heart,
+gains directness of heart, this is called collectedness through the
 heart.
 
 They generate desire for the non-arising of unarisen harmful ... they generate
@@ -87,16 +87,16 @@ energy, take hold of the heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this heart, and this unification through the heart,
+So there is this heart, and this collectedness through the heart,
 and these exertion conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through the
+Bhikkhus, this is called the basis of power that has collectedness through the
 heart together with the exertion conditioners.
 
-### Unification Through Investigation
+### Collectedness Through Investigation
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on investigation,
-gains directness of heart, this is called unification through
+Bhikkhus, if a bhikkhu gains collectedness in dependence on investigation,
+gains directness of heart, this is called collectedness through
 investigation.
 
 They generate desire for the non-arising of unarisen harmful, unwholesome
@@ -108,8 +108,8 @@ heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this investigation, and this unification through investigation, and
+So there is this investigation, and this collectedness through investigation, and
 these exertion conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through
+Bhikkhus, this is called the basis of power that has collectedness through
 investigation together with the exertion conditioners."

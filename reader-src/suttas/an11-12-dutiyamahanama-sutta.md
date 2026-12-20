@@ -7,7 +7,7 @@
 
 *AN 11.12, the Dutiyamahānāma Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 552 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 550 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -33,7 +33,7 @@ What can you keep in mind and develop while working, moving around, and living a
 
 ### Main point
 
-First, stand on five qualities, among them remembering and a steady, collected mind, which the text calls unification of mind. Then call to mind six good things again and again: the Buddha, the Dhamma, the Saṅgha, your conduct, your generosity, and the devas. Each one points the heart straight, and the heart grows glad, relaxed, and unified.
+First, stand on five qualities, among them remembering and a steady, collected mind, which the text calls collectedness. Then call to mind six good things again and again: the Buddha, the Dhamma, the Saṅgha, your conduct, your generosity, and the devas. Each one points the heart straight, and the heart grows glad, relaxed, and unified.
 
 ### Reading tip
 
@@ -51,8 +51,8 @@ The text does not limit practice to formal meditation, solitude, or monastic lif
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -96,7 +96,7 @@ People who have aroused their energy succeed; lazy people do not.
 
 People who keep remembering succeed; forgetful people do not.
 
-People who are unified succeed; people who are not unified do not.
+People who are collected succeed; people who are not collected do not.
 
 People with discernment succeed; people without discernment do not.
 
@@ -124,7 +124,7 @@ Remember the Saṅgha:
 > reverential greeting—the unsurpassed field of merit for the world.
 
 Remember your own conduct: conduct that is unbroken, intact, spotless, and
-freeing; praised by the wise, not clung to, and leading to unification of mind.
+freeing; praised by the wise, not clung to, and leading to collectedness.
 
 Remember your own generosity:
 
@@ -150,7 +150,7 @@ the Dhamma. An actively happy state connected with the Dhamma arises.
 
 From that active gladness comes rejoicing. With a rejoicing heart, the body
 relaxes. A relaxed body feels satisfaction. With satisfaction, the heart
-becomes unified.
+becomes collected.
 
 ### Practice Anywhere
 
@@ -175,6 +175,8 @@ The second discourse is finished.
 <dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -191,8 +193,6 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -203,7 +203,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-12-dutiyamahanama-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `624d0587`
+- **Text last revised:** 2026-12-20 · body version `4fe07fb9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.12) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -225,6 +225,7 @@ The second discourse is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
@@ -233,5 +234,4 @@ The second discourse is finished.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

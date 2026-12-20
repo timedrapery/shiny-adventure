@@ -25,7 +25,7 @@
     },
     {
       "context": "When the relation to gathered samādhi (unification of mind) needs to be explicit",
-      "rendering": "unification",
+      "rendering": "collectedness",
       "notes": "Use this in explanatory prose only."
     },
     {
@@ -55,13 +55,13 @@
     },
     {
       "pali": "cittassa ekaggatā ayaṁ samādhi",
-      "translation": "one-pointedness of mind is unification of mind",
+      "translation": "one-pointedness of mind is collectedness",
       "notes": "Shows the headword form in technical explanation. DN 2, formerly cited, contains no ekaggatā; MN 44 defines samādhi by it.",
       "source": "MN 44"
     },
     {
       "pali": "samāhitaṃ cittaṃ ekaggaṃ",
-      "translation": "a mentally unified mind, direct in aim",
+      "translation": "a mentally collected mind, direct in aim",
       "notes": "Shows the close relation of ekaggatā and samādhi.",
       "source": "MN 19"
     }

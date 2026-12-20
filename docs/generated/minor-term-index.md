@@ -75,8 +75,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [anicca-sabbe-sankhara](../../terms/minor/anicca-sabbe-sankhara.json) | aniccā sabbasaṅkhārā | all that has been put together is impermanent | reviewed | three-marks, formula, translation-sensitive |
 | [anicca-sanna](../../terms/minor/anicca-sanna.json) | anicca-sanna | recognition of impermanence | reviewed | meditative-development, liberation, three-marks |
 | [aniccanupassana](../../terms/minor/aniccanupassana.json) | aniccānupassanā | contemplation of impermanence | reviewed | core-practice, meditative-development, three-marks |
-| [animitta-cetosamadhi](../../terms/minor/animitta-cetosamadhi.json) | animitta-cetosamadhi | signless unification of mind | reviewed | liberation, meditative-development, emptiness-interface |
-| [animitta-samadhi](../../terms/minor/animitta-samadhi.json) | animitta-samadhi | signless unification | reviewed | liberation, meditative-development, emptiness-interface |
+| [animitta-cetosamadhi](../../terms/minor/animitta-cetosamadhi.json) | animitta-cetosamadhi | signless collectedness | reviewed | liberation, meditative-development, emptiness-interface |
+| [animitta-samadhi](../../terms/minor/animitta-samadhi.json) | animitta-samadhi | signless collectedness | reviewed | liberation, meditative-development, emptiness-interface |
 | [animitta-vimokkha](../../terms/minor/animitta-vimokkha.json) | animitta-vimokkha | signless release | reviewed | liberation, meditative-development, emptiness-interface |
 | [anissita](../../terms/minor/anissita.json) | anissita | not depending | reviewed | liberation |
 | [annamanya-paccaya](../../terms/minor/annamanya-paccaya.json) | annamanya-paccaya | mutuality condition | reviewed | causality |
@@ -103,8 +103,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [apo](../../terms/minor/apo.json) | apo | water | reviewed | embodiment, core-doctrine |
 | [appamana](../../terms/minor/appamana.json) | appamana | measureless state | reviewed | core-practice |
 | [appana-samadhi](../../terms/minor/appana-samadhi.json) | appana-samadhi | absorption samadhi | reviewed | meditative-development |
-| [appanihita-cetosamadhi](../../terms/minor/appanihita-cetosamadhi.json) | appanihita-cetosamadhi | wishless unification of mind | reviewed | liberation, meditative-development, emptiness-interface |
-| [appanihita-samadhi](../../terms/minor/appanihita-samadhi.json) | appanihita-samadhi | wishless unification | reviewed | liberation, meditative-development, emptiness-interface |
+| [appanihita-cetosamadhi](../../terms/minor/appanihita-cetosamadhi.json) | appanihita-cetosamadhi | wishless collectedness | reviewed | liberation, meditative-development, emptiness-interface |
+| [appanihita-samadhi](../../terms/minor/appanihita-samadhi.json) | appanihita-samadhi | wishless collectedness | reviewed | liberation, meditative-development, emptiness-interface |
 | [appanihita-vimokkha](../../terms/minor/appanihita-vimokkha.json) | appanihita-vimokkha | wishless release | reviewed | liberation, meditative-development, emptiness-interface |
 | [appicchata](../../terms/minor/appicchata.json) | appicchatā | fewness of wishes | reviewed | core-practice |
 | [apunnabhisankhara](../../terms/minor/apunnabhisankhara.json) | apuññābhisaṅkhāra | harm-producing constructing | reviewed | core-doctrine, dependent-origination, causality |
@@ -231,7 +231,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [cetaso-ekodibhava](../../terms/minor/cetaso-ekodibhava.json) | cetaso-ekodibhava | singleness of mind | reviewed | jhana-factors, meditative-development |
 | [ceto-vimutti](../../terms/minor/ceto-vimutti.json) | ceto-vimutti | release of mind | reviewed | liberation |
 | [ceto-viveka](../../terms/minor/ceto-viveka.json) | ceto-viveka | mental seclusion | reviewed | meditative-development |
-| [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamadhi | unification of mind | reviewed | meditative-development |
+| [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamadhi | collectedness | reviewed | meditative-development |
 | [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
 | [cha-dvarani](../../terms/minor/cha-dvarani.json) | cha-dvarani | six doors | reviewed | core-doctrine, core-practice |
 | [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in desire | reviewed | core-practice, meditative-development, translation-sensitive |
@@ -511,7 +511,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [miccha-ditthi](../../terms/minor/miccha-ditthi.json) | micchā-diṭṭhi | wrong view | reviewed | core-doctrine |
 | [miccha-kammanta](../../terms/minor/miccha-kammanta.json) | micchā-kammanta | wrong action | reviewed | ethics |
 | [miccha-nana](../../terms/minor/miccha-nana.json) | micchā-ñāṇa | wrong knowledge | reviewed | core-practice, knowledge-cluster |
-| [miccha-samadhi](../../terms/minor/miccha-samadhi.json) | micchā-samādhi | wrong unification of mind | reviewed | core-practice |
+| [miccha-samadhi](../../terms/minor/miccha-samadhi.json) | micchā-samādhi | wrong collectedness | reviewed | core-practice |
 | [miccha-sankappa](../../terms/minor/miccha-sankappa.json) | micchāsaṅkappa | wrong attitude | reviewed | core-practice |
 | [miccha-sati](../../terms/minor/miccha-sati.json) | micchā-sati | wrong sati | reviewed | core-practice |
 | [miccha-vaca](../../terms/minor/miccha-vaca.json) | micchā-vācā | wrong speech | reviewed | ethics |
@@ -762,13 +762,13 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [salayatanapaccaya-phasso](../../terms/minor/salayatanapaccaya-phasso.json) | saḷāyatanapaccayā phasso | the six fields of experience are the condition for contact | reviewed | dependent-origination, causality, translation-sensitive |
 | [salla](../../terms/minor/salla.json) | salla | arrow | reviewed | simile, translation-sensitive |
 | [sallekha](../../terms/minor/sallekha.json) | sallekha | self-effacement | reviewed | mental-qualities |
-| [samadahati](../../terms/minor/samadahati.json) | samādahati | unifies | reviewed | meditative-development |
-| [samadhi-sambojjhanga](../../terms/minor/samadhi-sambojjhanga.json) | samādhisambojjhaṅga | unification awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
-| [samadhibala](../../terms/minor/samadhibala.json) | samādhibala | strength of unification | reviewed | core-practice, mental-qualities |
-| [samadhija-piti-sukha](../../terms/minor/samadhija-piti-sukha.json) | samadhija-piti-sukha | rejoicing and satisfaction born of unification | reviewed | jhana-factors, meditative-development |
-| [samadhindriya](../../terms/minor/samadhindriya.json) | samādhindriya | faculty of unification | reviewed | core-practice, mental-qualities |
+| [samadahati](../../terms/minor/samadahati.json) | samādahati | collects | reviewed | meditative-development |
+| [samadhi-sambojjhanga](../../terms/minor/samadhi-sambojjhanga.json) | samādhisambojjhaṅga | collectedness awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
+| [samadhibala](../../terms/minor/samadhibala.json) | samādhibala | strength of collectedness | reviewed | core-practice, mental-qualities |
+| [samadhija-piti-sukha](../../terms/minor/samadhija-piti-sukha.json) | samadhija-piti-sukha | rejoicing and satisfaction born of collectedness | reviewed | jhana-factors, meditative-development |
+| [samadhindriya](../../terms/minor/samadhindriya.json) | samādhindriya | faculty of collectedness | reviewed | core-practice, mental-qualities |
 | [samagga](../../terms/minor/samagga.json) | samagga | harmonious | reviewed | core-practice |
-| [samahita](../../terms/minor/samahita.json) | samāhita | unified | reviewed | meditative-development |
+| [samahita](../../terms/minor/samahita.json) | samāhita | collected | reviewed | meditative-development |
 | [samaja](../../terms/minor/samaja.json) | samāja | gathering | reviewed | core-doctrine |
 | [samanantara-paccaya](../../terms/minor/samanantara-paccaya.json) | samanantara-paccaya | contiguity condition | reviewed | causality |
 | [samanantara](../../terms/minor/samanantara.json) | samanantara | contiguity | reviewed | causality |
@@ -851,8 +851,8 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sugati](../../terms/minor/sugati.json) | sugati | good destination | reviewed | core-doctrine |
 | [sukha-vedana](../../terms/minor/sukha-vedana.json) | sukhavedanā | pleasant feeling | reviewed | aggregates |
 | [sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati](../../terms/minor/sukhaya-vedanaya-phuttho-samano-abhinandati-abhivadati-ajjhosaya-titthati.json) | sukhāya vedanāya phuṭṭho samāno abhinandati abhivadati ajjhosāya tiṭṭhati | when pleasant feeling touches them, they delight in it, they affirm it, and they keep grasping at it | reviewed | core-practice, translation-sensitive, sense-fields |
-| [sunnata-cetosamadhi](../../terms/minor/sunnata-cetosamadhi.json) | sunnata-cetosamadhi | emptiness unification of mind | reviewed | liberation, meditative-development, emptiness-interface |
-| [sunnata-samadhi](../../terms/minor/sunnata-samadhi.json) | sunnata-samadhi | emptiness unification | reviewed | liberation, meditative-development, emptiness-interface |
+| [sunnata-cetosamadhi](../../terms/minor/sunnata-cetosamadhi.json) | sunnata-cetosamadhi | emptiness collectedness | reviewed | liberation, meditative-development, emptiness-interface |
+| [sunnata-samadhi](../../terms/minor/sunnata-samadhi.json) | sunnata-samadhi | emptiness collectedness | reviewed | liberation, meditative-development, emptiness-interface |
 | [sunnata-vimokkha](../../terms/minor/sunnata-vimokkha.json) | sunnata-vimokkha | emptiness release | reviewed | liberation, meditative-development, emptiness-interface |
 | [sunyata](../../terms/minor/sunyata.json) | śūnyatā | śūnyatā | reviewed | core-doctrine, translation-sensitive |
 | [surameraya-majjapamadatthana-veramani](../../terms/minor/surameraya-majjapamadatthana-veramani.json) | surameraya-majjapamadatthana-veramani | abstaining from intoxicants | reviewed | ethics |

@@ -10,7 +10,7 @@
 - House choices that most affect this sutta: `ānāpānasati` and `bhikkhu`
   remain untranslated, but `ānāpānasati` is glossed here as `remembering the
   Dhamma while breathing in and out`; `sati` is rendered `remembering`;
-  `samādhi` is rendered `unification of mind`; `citta` is usually rendered
+  `samādhi` is rendered `collectedness`; `citta` is usually rendered
   `heart`; `upekkhā` is rendered `dynamic balance`; `vossagga` and
   `paṭinissagga` are rendered `relinquishment`.
 - The sixteen ānāpānasati lines are laid out here as trainings in four tetrads,
@@ -144,8 +144,8 @@ Heart trainings:
   'Breathing out, I will experience the heart.'
 - They train: 'Breathing in, I will gladden the heart.' They train:
   'Breathing out, I will gladden the heart.'
-- They train: 'Breathing in, I will bring the heart to unification of mind.' They train:
-  'Breathing out, I will bring the heart to unification of mind.'
+- They train: 'Breathing in, I will bring the heart to collectedness.' They train:
+  'Breathing out, I will bring the heart to collectedness.'
 - They train: 'Breathing in, I will free the heart.' They train:
   'Breathing out, I will free the heart.'
 
@@ -184,7 +184,7 @@ feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing the heart, or gladdening the heart,
-or bringing the heart to unification of mind, or freeing the heart, then they
+or bringing the heart to collectedness, or freeing the heart, then they
 remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
 aside. Bhikkhus, I do not call it ānāpānasati when remembering has slipped and
@@ -233,10 +233,10 @@ relaxation awakening factor is aroused. They develop it, and it comes to
 fulfillment through development.
 
 "When the body is relaxed and they experience ease, the heart comes to
-unification of mind. Then the awakening factor of unification is aroused.
+collectedness. Then the awakening factor of collectedness is aroused.
 They develop it, and it comes to fulfillment through development.
 
-"They then look carefully with dynamic balance at that well-unified heart.
+"They then look carefully with dynamic balance at that well collected heart.
 Then the dynamic balance awakening factor is aroused. They develop it,
 and it comes to fulfillment through development.
 
@@ -265,7 +265,7 @@ to fulfill knowledge and release?
   quenching, culminating in relinquishment;
 - the relaxation awakening factor, based on seclusion, based on fading, based
   on quenching, culminating in relinquishment;
-- the awakening factor of unification, based on seclusion, based on
+- the awakening factor of collectedness, based on seclusion, based on
   fading, based on quenching, culminating in relinquishment;
 - the dynamic balance awakening factor, based on seclusion, based on fading,
   based on quenching, culminating in relinquishment.

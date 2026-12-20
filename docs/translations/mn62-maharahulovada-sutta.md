@@ -219,8 +219,8 @@ breathe out remembering.
   'Breathing out, I will experience the heart.'
 - They train: 'Breathing in, I will gladden the heart.' They train:
   'Breathing out, I will gladden the heart.'
-- They train: 'Breathing in, I will bring the heart to unification of mind.'
-  They train: 'Breathing out, I will bring the heart to unification of mind.'
+- They train: 'Breathing in, I will bring the heart to collectedness.'
+  They train: 'Breathing out, I will bring the heart to collectedness.'
 - They train: 'Breathing in, I will free the heart.' They train:
   'Breathing out, I will free the heart.'
 - They train: 'Breathing in, I will observe impermanence.' They train:

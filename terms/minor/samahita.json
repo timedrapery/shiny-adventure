@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "participle",
   "literal_meaning": "put together, gathered",
-  "preferred_translation": "unified",
+  "preferred_translation": "collected",
   "alternative_translations": [
+    "unified",
     "well-unified",
     "composed"
   ],
@@ -22,7 +23,7 @@
   "example_phrases": [
     {
       "pali": "samāhitaṁ vā cittaṁ",
-      "translation": "a unified heart",
+      "translation": "a collected heart",
       "notes": "MN 10's contemplation of the heart.",
       "source": "MN 10"
     }

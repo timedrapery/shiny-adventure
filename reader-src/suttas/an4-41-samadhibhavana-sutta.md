@@ -7,14 +7,14 @@
 
 *AN 4.41, the Samādhibhāvanā Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 722 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 694 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
 ## Before you read
 
 Why meditate? This short sutta gives four answers. The Buddha names four ways
-to develop a unified mind, and each leads somewhere different.
+to develop a collected mind, and each leads somewhere different.
 
 The first is deep calm, which brings ease in this life. The second is a mind
 that stays bright and open, day and night. The third is steady awareness of
@@ -29,24 +29,24 @@ stir. That person has crossed beyond birth and ageing.
 
 ### Four Developments
 
-"Bhikkhus, there are these four developments of unification of mind. What
+"Bhikkhus, there are these four developments of collectedness. What
 are the four?
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to living in satisfaction in this very life.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to gaining knowing and seeing.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to remembering and clear knowing.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to the wearing away of the outflows.
 
 ### Living in Satisfaction in This Very Life
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
 life?
 
@@ -58,7 +58,7 @@ seclusion.
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme,
 without thinking and pondering, with rejoicing and satisfaction born of
-unification.
+collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering
 and clearly knowing, and experience satisfaction in the body. They enter
@@ -70,13 +70,13 @@ earlier ending of gladness and distress, they enter and remain in the
 fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
 balance and remembering.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
 life.
 
 ### Gaining Knowing and Seeing
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to gaining knowing and seeing?
 
 Here, bhikkhus, a bhikkhu attends to the recognition of light and resolves
@@ -84,12 +84,12 @@ on the recognition of day: as by day, so by night; as by night, so by day.
 In this way, with a mind that is open and unenclosed, they develop a heart
 full of brightness.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to gaining knowing and seeing.
 
 ### Remembering and Clear Knowing
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to remembering and clear knowing?
 
 Here, bhikkhus, a bhikkhu knows feelings as they arise, knows them as they
@@ -98,12 +98,12 @@ as they arise, know them as they stay present, and know them as they come
 to an end. They know thinking as it arises, know it as it stays present,
 and know it as it comes to an end.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to remembering and clear knowing.
 
 ### The Wearing Away of the Outflows
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to the wearing away of the outflows?
 
 Here, bhikkhus, a bhikkhu remains observing arising and passing away in the
@@ -123,10 +123,10 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to the wearing away of the outflows.
 
-These, bhikkhus, are the four developments of unification of mind.
+These, bhikkhus, are the four developments of collectedness.
 
 ### Puṇṇaka's Question
 
@@ -141,7 +141,7 @@ Puṇṇaka's Question:
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (32)</summary>
+<summary>Words used in this translation (31)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
@@ -159,6 +159,8 @@ The first discourse is finished.
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>crossed over</dfn></dt>
 <dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -196,11 +198,7 @@ The first discourse is finished.
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
-<dt><dfn>unification</dfn></dt>
-<dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
+<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wearing away</dfn></dt>
@@ -215,7 +213,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-41-samadhibhavana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `62a655c8`
+- **Text last revised:** 2026-12-20 · body version `80a092ba`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.41) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -239,6 +237,7 @@ The first discourse is finished.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
@@ -256,9 +255,7 @@ The first discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
-*[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
+*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

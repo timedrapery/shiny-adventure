@@ -80,6 +80,11 @@ readability status that govern the
 - The result of the training is freedom of choice, not the absence of
   thinking: the bhikkhu thinks whatever they want to think.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

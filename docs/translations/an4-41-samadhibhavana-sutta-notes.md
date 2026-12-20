@@ -85,6 +85,11 @@ readability status that govern the
   who has seen every heap arise and vanish is no longer stirred by anything
   in the world.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

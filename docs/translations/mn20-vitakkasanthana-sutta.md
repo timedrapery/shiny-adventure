@@ -42,7 +42,7 @@ different sign, one connected with the wholesome. When they give attention to
 that different sign connected with the wholesome, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, it is like a skilled carpenter or a carpenter's apprentice who
 knocks out, drives out, and removes a coarse peg with a fine one. In the same
@@ -53,7 +53,7 @@ different sign, one connected with the wholesome. When they give attention to
 that different sign connected with the wholesome, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### The Danger in That Thinking
 
@@ -65,7 +65,7 @@ thinking is blameworthy, this thinking ripens in pain.' When they examine the
 danger in that thinking, that bad, unwholesome thinking connected with desire,
 with aversion, or with delusion is abandoned and comes to an end. With its
 abandoning, the heart becomes still inwardly, settles down, becomes direct,
-and comes into unification of mind.
+and comes into collectedness.
 
 Bhikkhus, it is like a young woman or man, fond of adornment, who would be
 horrified, humiliated, and disgusted if the carcass of a snake, a dog, or a
@@ -78,7 +78,7 @@ this thinking ripens in pain.' When they examine the danger in that thinking,
 that bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 ### Not Remembering, Not Attending
 
@@ -89,7 +89,7 @@ thinking and not giving it attention. When they practice not remembering that
 thinking and not giving it attention, that bad, unwholesome thinking connected
 with desire, with aversion, or with delusion is abandoned and comes to an end.
 With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 Bhikkhus, it is like a person with good eyes who does not want to see the
 forms that come into view. They would close their eyes or look away. In the
@@ -100,7 +100,7 @@ remembering that thinking and not giving it attention. When they practice not
 remembering that thinking and not giving it attention, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### Stilling What Puts the Thinking Together
 
@@ -111,7 +111,7 @@ give attention to stilling what puts that thinking together. When they give
 attention to stilling what puts that thinking together, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, it is like a person walking fast. They might think, 'Why am I
 walking fast? What if I walk slowly?' So they walk slowly. Then they might
@@ -129,7 +129,7 @@ When they give attention to stilling what puts that thinking together, that
 bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 ### Holding Down the Heart
 
@@ -142,7 +142,7 @@ down, and beat down the heart with the mind, teeth clenched and tongue pressed
 against the roof of the mouth, that bad, unwholesome thinking connected with
 desire, with aversion, or with delusion is abandoned and comes to an end. With
 its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 Bhikkhus, it is like a strong man who seizes a weaker man by the head, the
 throat, or the shoulders, and holds him down, presses him down, and beats him
@@ -155,7 +155,7 @@ hold down, press down, and beat down the heart with the mind, teeth clenched
 and tongue pressed against the roof of the mouth, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### A Master of the Ways of Thinking
 
@@ -165,30 +165,30 @@ with aversion, or with delusion, gives attention to a different sign, one
 connected with the wholesome, and that bad, unwholesome thinking connected
 with desire, with aversion, or with delusion is abandoned and comes to an end.
 With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 When they examine the danger in that thinking, that bad, unwholesome thinking
 connected with desire, with aversion, or with delusion is abandoned and comes
 to an end. With its abandoning, the heart becomes still inwardly, settles
-down, becomes direct, and comes into unification of mind.
+down, becomes direct, and comes into collectedness.
 
 When they practice not remembering that thinking and not giving it attention,
 that bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 When they give attention to stilling what puts that thinking together, that
 bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 When they hold down, press down, and beat down the heart with the mind, teeth
 clenched and tongue pressed against the roof of the mouth, that bad,
 unwholesome thinking connected with desire, with aversion, or with delusion is
 abandoned and comes to an end. With its abandoning, the heart becomes still
-inwardly, settles down, becomes direct, and comes into unification of mind.
+inwardly, settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, this is called a bhikkhu who is a master of the ways of thinking.
 They will think whatever thought they want to think, and they will not think

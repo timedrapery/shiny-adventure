@@ -3,8 +3,9 @@
   "normalized_term": "samadhindriya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "faculty of unification",
+  "preferred_translation": "faculty of collectedness",
   "alternative_translations": [
+    "faculty of unification",
     "unification faculty"
   ],
   "definition": "One of the five faculties that governs and steadies practice.",
@@ -13,19 +14,19 @@
   "context_rules": [
     {
       "context": "In direct translation of running prose",
-      "rendering": "faculty of unification",
+      "rendering": "faculty of collectedness",
       "notes": "Use this by default in a sentence. The compound reads as an English noun phrase here, not as a label."
     },
     {
       "context": "In lists, headings, and cluster tables",
-      "rendering": "unification faculty",
+      "rendering": "collectedness faculty",
       "notes": "Use the compact form where the phrase is a label rather than part of a sentence."
     }
   ],
   "example_phrases": [
     {
       "pali": "idaṁ vuccati, bhikkhave, samādhindriyaṁ",
-      "translation": "this, bhikkhus, is called the faculty of unification",
+      "translation": "this, bhikkhus, is called the faculty of collectedness",
       "notes": "SN 48.10 defines each faculty by name and closes each definition with this line.",
       "source": "SN 48.10"
     }

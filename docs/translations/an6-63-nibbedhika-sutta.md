@@ -105,7 +105,7 @@ And what is the quenching of sensuality?
 Bhikkhus, the quenching of contact is the quenching of sensuality. And this
 noble eightfold path is how to quench sensuality again: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
-remembering, right unification of mind.
+remembering, right collectedness.
 
 When a noble disciple understands sensuality this way, understands where it
 comes from this way, understands the differences among its kinds this way,
@@ -146,7 +146,7 @@ And what is the quenching of feeling?
 Bhikkhus, the quenching of contact is the quenching of feeling. And
 this noble eightfold path is how to quench feeling again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right unification of mind.
+right remembering, right collectedness.
 
 When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
@@ -184,7 +184,7 @@ And what is the quenching of recognition?
 Bhikkhus, the quenching of contact is the quenching of recognition. And this
 noble eightfold path is how to quench recognition again: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
-remembering, right unification of mind.
+remembering, right collectedness.
 
 When a noble disciple understands recognition this way, and so on through to
 how to quench it again, then they understand this
@@ -223,7 +223,7 @@ And what is the quenching of the outflows?
 The quenching of ignorance, bhikkhus, is the quenching of the outflows. And
 this noble eightfold path is how to quench the outflows again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right unification of mind.
+right remembering, right collectedness.
 
 When a noble disciple understands the outflows this way, and so on through to
 how to quench them again, then they understand this
@@ -261,7 +261,7 @@ And what is the quenching of action?
 Bhikkhus, the quenching of contact is the quenching of action. And this noble
 eightfold path is how to quench action again:
 right view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right unification of mind.
+effort, right remembering, right collectedness.
 
 When a noble disciple understands action this way, and so on through to how to
 quench it again, then they understand this penetrating spiritual life as the
@@ -309,7 +309,7 @@ And what is the quenching of dissatisfaction?
 The quenching of ignorant wanting, bhikkhus, is the quenching of
 dissatisfaction. And this noble eightfold path is how to quench dissatisfaction
 again: right view, right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right unification of mind.
+livelihood, right effort, right remembering, right collectedness.
 
 When a noble disciple understands dissatisfaction this way, understands where
 it comes from this way, understands the differences among its kinds this way,

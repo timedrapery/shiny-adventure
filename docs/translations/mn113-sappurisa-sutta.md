@@ -297,7 +297,7 @@ Bhikkhus, this too is a quality of a good person.
 Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
 pondering, with inner clarity and singleness of mind, enters and remains in
 the second mental theme, without thinking and pondering, with rejoicing and
-satisfaction born of unification. They reflect: 'I have attained the second
+satisfaction born of collectedness. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the
 second mental theme, they praise themselves and put others down. Bhikkhus,
 this too is a quality of a bad person.

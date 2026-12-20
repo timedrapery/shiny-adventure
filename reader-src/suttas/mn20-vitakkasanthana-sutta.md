@@ -7,7 +7,7 @@
 
 *MN 20, the Vitakkasaṇṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,658 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,628 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -53,7 +53,7 @@ different sign, one connected with the wholesome. When they give attention to
 that different sign connected with the wholesome, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, it is like a skilled carpenter or a carpenter's apprentice who
 knocks out, drives out, and removes a coarse peg with a fine one. In the same
@@ -64,7 +64,7 @@ different sign, one connected with the wholesome. When they give attention to
 that different sign connected with the wholesome, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### The Danger in That Thinking
 
@@ -76,7 +76,7 @@ thinking is blameworthy, this thinking ripens in pain.' When they examine the
 danger in that thinking, that bad, unwholesome thinking connected with desire,
 with aversion, or with delusion is abandoned and comes to an end. With its
 abandoning, the heart becomes still inwardly, settles down, becomes direct,
-and comes into unification of mind.
+and comes into collectedness.
 
 Bhikkhus, it is like a young woman or man, fond of adornment, who would be
 horrified, humiliated, and disgusted if the carcass of a snake, a dog, or a
@@ -89,7 +89,7 @@ this thinking ripens in pain.' When they examine the danger in that thinking,
 that bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 ### Not Remembering, Not Attending
 
@@ -100,7 +100,7 @@ thinking and not giving it attention. When they practice not remembering that
 thinking and not giving it attention, that bad, unwholesome thinking connected
 with desire, with aversion, or with delusion is abandoned and comes to an end.
 With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 Bhikkhus, it is like a person with good eyes who does not want to see the
 forms that come into view. They would close their eyes or look away. In the
@@ -111,7 +111,7 @@ remembering that thinking and not giving it attention. When they practice not
 remembering that thinking and not giving it attention, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### Stilling What Puts the Thinking Together
 
@@ -122,7 +122,7 @@ give attention to stilling what puts that thinking together. When they give
 attention to stilling what puts that thinking together, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, it is like a person walking fast. They might think, 'Why am I
 walking fast? What if I walk slowly?' So they walk slowly. Then they might
@@ -140,7 +140,7 @@ When they give attention to stilling what puts that thinking together, that
 bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 ### Holding Down the Heart
 
@@ -153,7 +153,7 @@ down, and beat down the heart with the mind, teeth clenched and tongue pressed
 against the roof of the mouth, that bad, unwholesome thinking connected with
 desire, with aversion, or with delusion is abandoned and comes to an end. With
 its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 Bhikkhus, it is like a strong man who seizes a weaker man by the head, the
 throat, or the shoulders, and holds him down, presses him down, and beats him
@@ -166,7 +166,7 @@ hold down, press down, and beat down the heart with the mind, teeth clenched
 and tongue pressed against the roof of the mouth, that bad, unwholesome
 thinking connected with desire, with aversion, or with delusion is abandoned
 and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind.
+settles down, becomes direct, and comes into collectedness.
 
 ### A Master of the Ways of Thinking
 
@@ -176,30 +176,30 @@ with aversion, or with delusion, gives attention to a different sign, one
 connected with the wholesome, and that bad, unwholesome thinking connected
 with desire, with aversion, or with delusion is abandoned and comes to an end.
 With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into unification of mind.
+direct, and comes into collectedness.
 
 When they examine the danger in that thinking, that bad, unwholesome thinking
 connected with desire, with aversion, or with delusion is abandoned and comes
 to an end. With its abandoning, the heart becomes still inwardly, settles
-down, becomes direct, and comes into unification of mind.
+down, becomes direct, and comes into collectedness.
 
 When they practice not remembering that thinking and not giving it attention,
 that bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 When they give attention to stilling what puts that thinking together, that
 bad, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
 becomes still inwardly, settles down, becomes direct, and comes into
-unification of mind.
+collectedness.
 
 When they hold down, press down, and beat down the heart with the mind, teeth
 clenched and tongue pressed against the roof of the mouth, that bad,
 unwholesome thinking connected with desire, with aversion, or with delusion is
 abandoned and comes to an end. With its abandoning, the heart becomes still
-inwardly, settles down, becomes direct, and comes into unification of mind.
+inwardly, settles down, becomes direct, and comes into collectedness.
 
 Bhikkhus, this is called a bhikkhu who is a master of the ways of thinking.
 They will think whatever thought they want to think, and they will not think
@@ -221,6 +221,8 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 <dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -231,8 +233,6 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -245,7 +245,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn20-vitakkasanthana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `9f1a40c5`
+- **Text last revised:** 2026-12-20 · body version `42ad410c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2020) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -264,11 +264,11 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 *[aversion]: One of the three "roots" behind unwholesome action, alongside greed and delusion -- the pushback against what's unwanted or unpleasant.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

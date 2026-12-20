@@ -7,7 +7,7 @@
 
 *DN 21, the Sakkapañha Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 34 min · 6,027 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 34 min · 6,021 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -150,7 +150,7 @@ and love:
 > may it ripen for me together with you.
 
 > "As the Sakyan son, through mental theme,
-> unified, wise, and remembering,
+> collected, wise, and remembering,
 > the sage, seeks the deathless,
 > so I seek you, Lady Sunshine.
 
@@ -238,7 +238,7 @@ could not come.
 
 "Bhante, at one time the Buddha was staying near Sāvatthī, in the Saḷaḷa
 hut. I went to Sāvatthī to see the Buddha. At that time the Buddha was
-sitting in a certain unification of mind. Bhūjati, a servant of the great
+sitting in a certain collectedness. Bhūjati, a servant of the great
 king Vessavaṇa, was attending on the Buddha, standing with her palms joined,
 paying homage. I said to Bhūjati, 'Sister, greet the Buddha for me: "Bhante,
 Sakka, lord of devas, with his ministers and retinue, bows his head at the
@@ -247,15 +247,14 @@ Buddha's feet."'
 "When I had said this, Bhūjati said to me, 'Good sir, it is not the right
 time to see the Buddha. The Buddha is in seclusion.'
 
-"'Well then, sister, when the Buddha has come out of that unification of
-mind, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
+"'Well then, sister, when the Buddha has come out of that collectedness, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
 ministers and retinue, bows his head at the Buddha's feet."'
 
 "I hope that sister greeted the Buddha for me, Bhante? Does the Buddha
 remember what that sister said?"
 
 "Lord of devas, that sister did greet me, and I remember what she said. In
-fact, I came out of that unification of mind at the sound of your chariot
+fact, I came out of that collectedness at the sound of your chariot
 wheels."
 
 "Bhante, I heard this from the devas who were reborn in the host of the
@@ -372,7 +371,7 @@ But one deva stayed settled in sensuality.
 > "'Of those three, one still lives here,
 > settled in the host of gandhabbas.
 > But two follow the path to awakening.
-> Unified in mind, they look down even on the devas.
+> Collected in mind, they look down even on the devas.
 
 > "'Such is the teaching of the Dhamma here
 > that no disciple has any doubt about it.
@@ -877,6 +876,8 @@ Questions.
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
 <dt><dfn>crossed over</dfn></dt>
@@ -894,7 +895,7 @@ Questions.
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;) -- a steadiness that stays engaged rather than checking out, distinct from indifference.</dd>
 <dt><dfn>faculties</dfn></dt>
-<dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
+<dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -937,8 +938,6 @@ Questions.
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>thinking mind</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wearing away</dfn></dt>
@@ -955,7 +954,7 @@ Questions.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn21-sakkapanha-sutta-notes.md)
-- **Text last revised:** 2026-12-18 · body version `c3d1225b`
+- **Text last revised:** 2026-12-20 · body version `1f44e77d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2021) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -983,6 +982,7 @@ Questions.
 *[calming]: A settling and quieting of the mind on the way toward full release.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[deathless]: A name for nibbāna: what does not die, because it was never born.
@@ -991,7 +991,7 @@ Questions.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
-*[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
+*[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
@@ -1013,7 +1013,6 @@ Questions.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

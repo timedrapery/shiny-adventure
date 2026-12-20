@@ -7,7 +7,7 @@
 
 *MN 121, the Cūḷasuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,069 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,057 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -201,13 +201,13 @@ whatever is not there, and of what remains they discern: 'This is present.'
 Ānanda, this too is how they come into emptiness genuinely, without distortion,
 and purely.
 
-### The Signless Unification of Mind
+### The Signless Collectedness
 
 Then again, Ānanda, not attending to the recognition of the sphere of
 nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
-depends on the signless unification of mind. Their heart leaps forward into the
-signless unification of mind, becomes clear, settles, and commits to it.
+depends on the signless collectedness. Their heart leaps forward into the
+signless collectedness, becomes clear, settles, and commits to it.
 
 They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of nothingness are not present here. Whatever
@@ -231,10 +231,10 @@ and purely.
 Then again, Ānanda, not attending to the recognition of the sphere of
 nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
-depends on the signless unification of mind. Their heart leaps forward into the
-signless unification of mind, becomes clear, settles, and commits to it.
+depends on the signless collectedness. Their heart leaps forward into the
+signless collectedness, becomes clear, settles, and commits to it.
 
-They discern: 'This signless unification of mind too is constructed and
+They discern: 'This signless collectedness too is constructed and
 intended.' They discern: 'Whatever is constructed and intended is impermanent
 and subject to cessation.'
 
@@ -303,6 +303,8 @@ The first discourse is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>cessation</dfn></dt>
 <dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conditioned</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
 <dt><dfn>emptiness</dfn></dt>
@@ -331,8 +333,6 @@ The first discourse is finished.
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
 <dt><dfn>spiritual life</dfn></dt>
 <dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 </dl>
 </details>
 
@@ -341,7 +341,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn121-culasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `87aaf85d`
+- **Text last revised:** 2026-12-20 · body version `f0418a91`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -363,6 +363,7 @@ The first discourse is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
@@ -377,4 +378,3 @@ The first discourse is finished.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.

@@ -16,7 +16,7 @@
   is rendered `disenchantment`; `virāga` is rendered `fading`; `upasama` is
   rendered `calming`; `saddhā` is rendered `confidence`; `viriya` is rendered
   `energy`; `sati` is rendered `remembering`; `samādhi` is rendered
-  `unification of mind`; `paññā` is rendered `discernment`; `jhāna` is rendered `mental
+  `collectedness`; `paññā` is rendered `discernment`; `jhāna` is rendered `mental
   theme`; `pīti` is rendered `rejoicing`; `sukha` is rendered `satisfaction`;
   `saññā` is rendered `recognition`; `āsava` is rendered `outflow`;
   `ākiñcaññāyatana` is rendered `sphere of nothingness`;
@@ -202,7 +202,7 @@ When I said this, he declared the sphere of nothingness.
 
 Then it occurred to me: 'It is not only Āḷāra Kālāma who has confidence — I
 too have confidence. It is not only Āḷāra Kālāma who has energy, remembering,
-unification of mind, and discernment — I too have these. What if I were to make
+collectedness, and discernment — I too have these. What if I were to make
 the effort to realize the teaching that Āḷāra Kālāma proclaims he has realized
 with his own higher knowing?'
 
@@ -253,7 +253,7 @@ and entered into it?"
 When I said this, he declared the sphere of neither-recognition-nor-non-recognition.
 
 Then it occurred to me: 'It was not only Rāma who had confidence — I too have
-confidence. It was not only Rāma who had energy, remembering, unification of mind,
+confidence. It was not only Rāma who had energy, remembering, collectedness,
 and discernment — I too have these. What if I were to make the effort to
 realize the teaching that Rāma proclaims he had realized with his own higher
 knowing?'
@@ -612,7 +612,7 @@ a trace, and to have gone where the Wicked One cannot see.
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
 inner clarity and singleness of mind, a bhikkhu enters and remains in the
 second mental theme, without thinking and pondering, with rejoicing and
-satisfaction born of unification.
+satisfaction born of collectedness.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.

@@ -7,7 +7,7 @@
 - Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
 - The eight factors follow the repository's governed renderings: `right view`,
   `right attitude`, `right speech`, `right action`, `right livelihood`, `right
-  effort`, `right remembering`, and `right unification of mind`.
+  effort`, `right remembering`, and `right collectedness`.
 - `ariya` is rendered `noble`. This is the first reader surface that directly
   anchors the repository's main `ariya` term record.
 - The Pali abbreviates the opening list and three of the four right-effort
@@ -41,7 +41,7 @@ It is:
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind
+- right collectedness
 
 ### Right View
 
@@ -120,9 +120,9 @@ remembering, and with coveting and distress about the world put aside.
 
 This is called right remembering.
 
-### Right Unification of Mind
+### Right Collectedness
 
-And what is right unification of mind?
+And what is right collectedness?
 
 A bhikkhu, quite secluded from sensuality, secluded from unwholesome dhammas,
 enters and remains in the first mental theme, with thinking and pondering, and
@@ -130,7 +130,7 @@ with rejoicing and satisfaction born of seclusion.
 
 With thinking and pondering subsiding, the heart settles within and becomes
 single. They enter and remain in the second mental theme. It is without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+thinking and pondering, with rejoicing and satisfaction born of collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body. They enter and
@@ -142,6 +142,6 @@ ending of gladness and distress, they enter and remain in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-This is called right unification of mind."
+This is called right collectedness."
 
 The eighth discourse is finished.

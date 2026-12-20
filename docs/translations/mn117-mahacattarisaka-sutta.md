@@ -10,7 +10,7 @@
   data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `sammā-saṅkappa` is rendered `right attitude`; `sammā-sati` is rendered
-  `right remembering`; `sammā-samādhi` is rendered `right unification of mind`;
+  `right remembering`; `sammā-samādhi` is rendered `right collectedness`;
   `sammā-ñāṇa` is rendered `right knowledge`; `sammāvimutti` is rendered
   `right release`; `lokiya` is rendered `worldly`; `lokuttara` is rendered
   `beyond-the-world`; and `ekaggatā` is rendered here as `directness`.
@@ -32,19 +32,19 @@ There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 The Buddha said this:
 
-### Noble Right Unification of Mind With Its Supports
+### Noble Right Collectedness With Its Supports
 
-"Bhikkhus, I will teach you noble right unification of mind with its supports and
+"Bhikkhus, I will teach you noble right collectedness with its supports and
 its requisites. Listen carefully, attend well, and I will speak."
 
 "Yes, bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"And what is noble right unification of mind with its supports and requisites,
+"And what is noble right collectedness with its supports and requisites,
 bhikkhus? It is this: right view, right attitude, right speech, right action,
 right livelihood, right effort, and right remembering. The directness of mind
-furnished with these seven factors is called noble right unification of mind
+furnished with these seven factors is called noble right collectedness
 with supports, and also with requisites."
 
 ### Right View
@@ -309,9 +309,9 @@ right view, right effort, and right remembering.
 
 "For someone with right effort, right remembering comes forth.
 
-"For someone with right remembering, right unification of mind comes forth.
+"For someone with right remembering, right collectedness comes forth.
 
-"For someone with right unification of mind, right knowledge comes forth.
+"For someone with right collectedness, right knowledge comes forth.
 
 "For someone with right knowledge, right release comes forth.
 
@@ -335,7 +335,7 @@ worn away.
 development.
 
 "The same pattern applies to right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right unification of mind, right
+livelihood, right effort, right remembering, right collectedness, right
 knowledge, and right release: the corresponding wrong factor is worn away, the
 many bad and unwholesome qualities that arise because of that wrong factor are
 worn away, and through the right factor many wholesome qualities come to
@@ -382,9 +382,9 @@ brahmins of wrong effort.
 and
 brahmins of wrong remembering.
 
-"If they criticize right unification of mind, then they honor and praise
+"If they criticize right collectedness, then they honor and praise
 renunciants
-and brahmins of wrong unification of mind.
+and brahmins of wrong collectedness.
 
 "If they criticize right knowledge, then they honor and praise renunciants and
 brahmins of wrong knowledge.

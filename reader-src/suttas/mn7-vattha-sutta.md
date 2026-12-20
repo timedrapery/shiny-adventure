@@ -167,7 +167,7 @@ and relinquished, they think:
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
 connected with the Dhamma. When they are gladdened, rejoicing arises. When the
 mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes unified.
+When they feel ease, the heart becomes collected.
 
 "They think:
 
@@ -176,7 +176,7 @@ When they feel ease, the heart becomes unified.
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
 connected with the Dhamma. When they are gladdened, rejoicing arises. When the
 mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes unified.
+When they feel ease, the heart becomes collected.
 
 "They think:
 
@@ -185,7 +185,7 @@ When they feel ease, the heart becomes unified.
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
 connected with the Dhamma. When they are gladdened, rejoicing arises. When the
 mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes unified.
+When they feel ease, the heart becomes collected.
 
 "They think:
 
@@ -195,7 +195,7 @@ and relinquished.'
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
 connected with the Dhamma. When they are gladdened, rejoicing arises. When the
 mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes unified.
+When they feel ease, the heart becomes collected.
 
 ### No Obstacle
 
@@ -414,7 +414,7 @@ The seventh discourse, the Vattha Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn7-vattha-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `c5ae97da`
+- **Text last revised:** 2026-12-20 · body version `aa502f7e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%207) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

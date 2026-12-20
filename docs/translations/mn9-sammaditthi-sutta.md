@@ -166,7 +166,7 @@ This same noble eightfold path is how to quench nutriment again:
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind
+- right collectedness
 
 When a noble disciple discerns nutriment in this way, discerns the origin of
 nutriment in this way, discerns the quenching of nutriment in this way, and
@@ -231,7 +231,7 @@ It is just this noble eightfold path:
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind
+- right collectedness
 
 This is called how to quench dissatisfaction again.
 
@@ -502,7 +502,7 @@ eightfold path is how to quench outflows again:
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind
+- right collectedness
 
 When a noble disciple discerns outflow in this way, discerns the origin of
 outflow in this way, discerns the quenching of outflow in this way, and

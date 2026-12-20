@@ -7,7 +7,7 @@
 
 *MN 119, the Kāyagatāsati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,093 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,083 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -16,7 +16,7 @@
 This is a long practice text built around one question: what changes when you
 direct remembering to the body again and again? It moves from breathing and
 ordinary movement through the body's contents, its elements, death, deep
-unification of mind, resilience, and ten claimed results. You do not need to
+collectedness, resilience, and ten claimed results. You do not need to
 settle how to interpret every extraordinary result before following that
 practical arc.
 
@@ -61,7 +61,7 @@ They train: 'Breathing in, I will calm the body conditioner.' They train:
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This is how a bhikkhu develops kāyagatā sati.
 
@@ -73,7 +73,7 @@ However the body is placed, they know it that way.
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -84,7 +84,7 @@ sitting, falling asleep, waking, speaking, and keeping silent.
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -106,7 +106,7 @@ body and identifies what is inside it.
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -124,7 +124,7 @@ bhikkhu reviews this body in terms of its elements.
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -150,7 +150,7 @@ same nature. It will become like that and has not gone beyond it.'
 
 As they remain diligent, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is mentally unified.
+becomes single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -168,7 +168,7 @@ kneads it until the whole ball is saturated inside and out without dripping.
 
 As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
-single, and is mentally unified.
+single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -177,17 +177,17 @@ This too is how a bhikkhu develops kāyagatā sati.
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with rejoicing and satisfaction born of
-unification.
+collectedness.
 
 They fill and suffuse this very body with rejoicing and satisfaction born of
-unification, so no part remains untouched.
+collectedness, so no part remains untouched.
 
 It is like a deep lake fed by a cool spring from within, with no outside inlet
 and no rain. The cool water fills and suffuses the whole lake.
 
 As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
-single, and is mentally unified.
+single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -206,7 +206,7 @@ fills and suffuses them from root to tip.
 
 As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
-single, and is mentally unified.
+single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -225,7 +225,7 @@ part of the body left uncovered.
 
 As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
-single, and is mentally unified.
+single, and is collected.
 
 This too is how a bhikkhu develops kāyagatā sati.
 
@@ -293,7 +293,7 @@ can be expected.
    divine sounds, whether far or near.
 7. They encompass the minds of others with their own and know a heart with or
    without passion, aversion, or delusion; contracted or distracted; expansive
-   or unexpansive; surpassable or unsurpassable; unified or ununified; freed
+   or unexpansive; surpassable or unsurpassable; collected or uncollected; freed
    or unfreed.
 8. They recollect many past lives, from one or two births through many eons of
    world-contraction and expansion, remembering their circumstances and how
@@ -337,6 +337,8 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -362,9 +364,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
-<dt><dfn>unification</dfn></dt>
-<dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
+<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -379,7 +379,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `9a353904`
+- **Text last revised:** 2026-12-20 · body version `e49c3ae2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -405,6 +405,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -417,8 +418,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
-*[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
+*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

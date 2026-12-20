@@ -251,8 +251,8 @@ an unexpanded heart as 'unexpanded heart.'
 They discern a surpassable heart as 'surpassable heart.' They
 discern an unsurpassable heart as 'unsurpassable heart.'
 
-They discern a unified heart as 'unified heart.' They discern
-an ununified heart as 'ununified heart.'
+They discern a collected heart as 'collected heart.' They discern
+an uncollected heart as 'uncollected heart.'
 
 They discern a released heart as 'released heart.' They discern
 an unreleased heart as 'unreleased heart.'
@@ -380,7 +380,7 @@ arisen remembering awakening factor comes to fulfillment through development.
 
 The same pattern applies for the awakening factor of discernment of qualities,
 the energy awakening factor, the rejoicing awakening factor, the relaxation
-awakening factor, the unification awakening factor, and the dynamic
+awakening factor, the collectedness awakening factor, and the dynamic
 balance awakening factor.
 
 [The same dhammas refrain follows here.]"

@@ -10,7 +10,7 @@
   Bilara data.
 - House choices that most affect this sutta: `indriya` is rendered `faculty`;
   `saddhā` is rendered `confidence`; `vīriya` is rendered `energy`; `sati` is
-  rendered `remembering`; `samādhi` is rendered `unification of mind`; `paññā` is
+  rendered `remembering`; `samādhi` is rendered `collectedness`; `paññā` is
   rendered `discernment`; `jhāna` is rendered `mental theme`; `pīti` and
   `sukha` are rendered `rejoicing` and `satisfaction`; `ekaggatā` is rendered
   `directness`; `upekkhā` is rendered `dynamic balance`; `citta` is rendered
@@ -97,11 +97,11 @@ remembering, and with coveting and distress about the world put aside.
 
 Bhikkhus, this is called the faculty of remembering.
 
-### The Faculty of Unification
+### The Faculty of Collectedness
 
-And what is the faculty of unification, bhikkhus?
+And what is the faculty of collectedness, bhikkhus?
 
-A noble disciple makes relinquishment the object, gains unification of mind,
+A noble disciple makes relinquishment the object, gains collectedness,
 gains directness of heart.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, they enter
@@ -110,7 +110,7 @@ rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+thinking and pondering, with rejoicing and satisfaction born of collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body. They enter and
@@ -122,7 +122,7 @@ ending of gladness and distress, they enter and remain in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-Bhikkhus, this is called the faculty of unification.
+Bhikkhus, this is called the faculty of collectedness.
 
 ### The Faculty of Discernment
 

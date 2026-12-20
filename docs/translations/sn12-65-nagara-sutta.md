@@ -123,7 +123,7 @@ travelled by the fully awakened ones of the past.
 
 And what is that ancient path, that ancient road, travelled by the fully
 awakened ones of the past? It is just this noble eightfold path, that is:
-right view … right unification of mind. This is the ancient path, the
+right view … right collectedness. This is the ancient path, the
 ancient road, travelled by the fully awakened ones of the past.
 
 I followed it. Following it, I directly knew ageing and dying, I directly

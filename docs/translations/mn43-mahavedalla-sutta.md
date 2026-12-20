@@ -481,7 +481,7 @@ Friend, this is called the release of mind through emptiness.
 And what is the signless release of mind, friend?
 
 Friend, by not attending to any signs, a bhikkhu enters and remains in the
-signless unification of mind.
+signless collectedness.
 
 Friend, this is called the signless release of mind.
 

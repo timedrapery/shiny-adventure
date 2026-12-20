@@ -4,12 +4,12 @@
   "entry_type": "major",
   "part_of_speech": "compound",
   "literal_meaning": "right unification of mind",
-  "preferred_translation": "right unification of mind",
+  "preferred_translation": "right collectedness",
   "alternative_translations": [
+    "right unification of mind",
     "right unification",
     "right noble unification of mind",
     "right composure",
-    "right collectedness",
     "right inner accord",
     "right noble composure",
     "harmonious equilibrium"
@@ -23,17 +23,17 @@
   "context_rules": [
     {
       "context": "In most path-factor and practical OSF contexts",
-      "rendering": "right unification of mind",
+      "rendering": "right collectedness",
       "notes": "Use this as the OSF house default."
     },
     {
       "context": "In compact path-factor lists",
-      "rendering": "right unification",
+      "rendering": "right collectedness",
       "notes": "Use only where the list already makes the mental reference clear."
     },
     {
       "context": "In Dhammarato heading style for the noble path factor (Samma Arya Samadhi)",
-      "rendering": "right noble unification of mind",
+      "rendering": "right noble collectedness",
       "notes": "Use for source-backed headings and close paraphrase of his teaching idiom."
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "context": "When the factor is being defined in doctrinal prose by its fourfold path expression",
-      "rendering": "right unification of mind",
+      "rendering": "right collectedness",
       "notes": "Keep explicit that the factor is the first, second, third, and fourth jhāna."
     },
     {
@@ -78,7 +78,7 @@
   "example_phrases": [
     {
       "pali": "sammā-samādhi",
-      "translation": "right unification of mind",
+      "translation": "right collectedness",
       "notes": "Shows the OSF house-style path-factor form.",
       "source": "MN 117"
     },
@@ -90,7 +90,7 @@
     },
     {
       "pali": "ariyo sammāsamādhi saupaniso saparikkhāro",
-      "translation": "noble right unification of mind, with its supports and its equipment",
+      "translation": "noble right collectedness, with its supports and its equipment",
       "notes": "MN 117 defines the factor by its supports and equipment, not through the fourfold jhāna sequence -- it contains no jhāna in any form.",
       "source": "MN 117"
     }
@@ -136,7 +136,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'right unification of mind' as the default rendering for the path factor while keeping explicit that ariya sammā samādhi is the first, second, third, and fourth jhāna.",
+    "default_scope": "Use 'right collectedness' as the default rendering for the path factor while keeping explicit that ariya sammā samādhi is the first, second, third, and fourth jhāna.",
     "when_not_to_apply": "Do not widen the factor into a vague broader meditation category or revert to right concentration. Use controlled alternates only where a recorded context rule or source-specific house idiom justifies them.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward right concentration and prevents separation of the path factor from the fourfold jhāna sequence."
