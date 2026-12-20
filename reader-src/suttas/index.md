@@ -1,6 +1,6 @@
 # All Suttas
 
-All 118 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 119 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -102,6 +102,7 @@ All 118 translations, grouped by collection. If you would rather be guided, use 
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
 - [**Five Ways to Let Go of Animosity**](an5-161-aghatapativinaya-sutta.md) — AN 5.161 · Āghātapaṭivinaya Sutta · about 2 min · 205 words · Set 2. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 750 words · Set 3. Six monks say how they recollect death, each with less time than the last.
+- [**Tuning the Strings**](an6-55-sona-sutta.md) — AN 6.55 · Soṇa Sutta · about 11 min · 1,857 words · Set 3. Soṇa has worked so hard he is ready to quit.
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 11 min · 1,945 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 630 words · Set 5. Seven people worth giving to.
 - [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 5 min · 824 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.

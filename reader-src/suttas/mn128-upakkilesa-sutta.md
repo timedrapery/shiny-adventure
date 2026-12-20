@@ -497,7 +497,7 @@ The eighth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← One Step at a Time](mn107-ganakamoggallana-sutta.md)
+- [← Tuning the Strings](an6-55-sona-sutta.md)
 - [All suttas](index.md)
 - [The Good Person and the Bad Person →](mn113-sappurisa-sutta.md)
 

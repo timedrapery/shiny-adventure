@@ -84,6 +84,7 @@ Majjhima texts.
    when its strings are too tight or too loose (`vīṇ-` verified seven
    times, `vīriy-` six, `samat-` four). It pairs with MN 128's quail similes
    on too much and too little energy.
+   **Published 2026-12-20** as "Tuning the Strings".
 6. **AN 3.100, Loṇakapalla Sutta.** 822 Pali words. A pinch of salt makes a
    cup of water undrinkable but does nothing to the river Ganges: the same
    bad action weighs differently on different people (`loṇ-` verified ten
