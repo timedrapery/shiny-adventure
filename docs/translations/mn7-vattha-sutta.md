@@ -242,7 +242,7 @@ outflow, from the outflow of becoming, and from the outflow of ignorance.
 When it is released, there is the knowledge:
 'It is released.'
 
-They discern: 'Birth is worn away, the spiritual life has been lived, what had
+They discern: 'Birth is worn away, the holy life has been lived, what had
 to be done has been done, there is no more of this state of being.'
 
 "Bhikkhus, this is called a bhikkhu bathed by inner bathing."
@@ -315,13 +315,13 @@ presence. He also received full ordination.
 
 Soon after his full ordination, Venerable Bhāradvāja, dwelling alone,
 secluded, heedful, ardent, and resolute, soon personally realized with direct
-knowledge, in this very life, the unsurpassed goal of the spiritual life for
+knowledge, in this very life, the unsurpassed goal of the holy life for
 the sake of which sons of good family rightly go forth from the household life
 to homelessness, and he entered and remained in it.
 
 He directly knew:
 
-'Birth is worn away, the spiritual life has been lived, what had to be done
+'Birth is worn away, the holy life has been lived, what had to be done
 has been done, there is no more of this state of being.'
 
 And Venerable Bhāradvāja became one of the arahants.

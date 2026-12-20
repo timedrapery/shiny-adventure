@@ -324,7 +324,7 @@ that a disciple is worthy to follow the teacher, even when told to go away.
 ### Three Kinds of Ruin
 
 That being so, Ānanda, there can be the ruin of a teacher, the ruin of a
-pupil, and the ruin of someone who lives the spiritual life.
+pupil, and the ruin of someone who lives the holy life.
 
 And how does a teacher come to ruin, Ānanda? Ānanda, some teacher resorts to a
 secluded lodging: a forest, the root of a tree, a mountain, a ravine, a
@@ -348,7 +348,7 @@ pupil's ruin. Bad, unwholesome dhammas strike him down: defiling, leading to
 renewed becoming, troubling, ripening in dissatisfaction, and leading to future
 birth, ageing, and death. This is how a pupil comes to ruin.
 
-And how does someone who lives the spiritual life come to ruin, Ānanda? Ānanda,
+And how does someone who lives the holy life come to ruin, Ānanda? Ānanda,
 a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
 accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
 guide for those fit for training, teacher of gods and humans, awakened,
@@ -365,13 +365,13 @@ mountain, a ravine, a hillside cave, a charnel ground, a jungle thicket, the
 open air, a heap of straw. While he lives withdrawn like this, brahmins and
 householders from town and country come flocking to him. When they come
 flocking to him, he becomes infatuated, falls into greed, and turns back to
-luxury. This is called someone who lives the spiritual life ruined by the ruin
-of the spiritual life. Bad, unwholesome dhammas strike him down: defiling,
+luxury. This is called someone who lives the holy life ruined by the ruin
+of the holy life. Bad, unwholesome dhammas strike him down: defiling,
 leading to renewed becoming, troubling, ripening in dissatisfaction, and
 leading to future birth, ageing, and death. This is how someone who lives the
-spiritual life comes to ruin.
+holy life comes to ruin.
 
-And here, Ānanda, the ruin of someone who lives the spiritual life has a more
+And here, Ānanda, the ruin of someone who lives the holy life has a more
 painful and more bitter result than the ruin of a teacher or the ruin of a
 pupil. It even leads to a downfall state.
 
@@ -474,6 +474,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
@@ -504,8 +506,6 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>the imperturbable</dfn></dt>
@@ -524,7 +524,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b5416253`
+- **Text last revised:** 2026-12-20 · body version `54d9d0cf`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -571,6 +571,7 @@ The second discourse is finished.
 *[greed]: One of the three "roots" behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
@@ -586,7 +587,6 @@ The second discourse is finished.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[the imperturbable]: This project's rendering of "āneñja" -- a state of mind that does not waver. MN 122 names it as something a bhikkhu attends to, without saying which attainment it means.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

@@ -261,7 +261,7 @@ reptiles, and only for covering the private parts.
 
 Reflecting wisely, he uses almsfood not for amusement, not for intoxication,
 not for adornment, and not for beautification, but only for the maintenance and
-continuance of this body, for ending harm, and for supporting the spiritual
+continuance of this body, for ending harm, and for supporting the holy
 life, thinking:
 
 "In this way I will put down old feeling and not give rise to new feeling. I
@@ -304,7 +304,7 @@ horse, a dangerous ox, a dangerous dog, a snake, a stump, a thorny place, a
 pit, a cliff, a cesspit, and a sewer.
 
 Reflecting wisely, he avoids an unsuitable seat, an unsuitable resort, and bad
-friends. Such situations could make knowledgeable companions in the spiritual
+friends. Such situations could make knowledgeable companions in the holy
 life suspect him of wrongdoing.
 
 If he did not avoid these things, outflows, distress, and fever might arise.

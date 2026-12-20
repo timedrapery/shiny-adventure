@@ -152,6 +152,11 @@ source-audit calls, and edition notes that govern it.
   minor entries; the ten-undeclared-points formula record; the roadmap
   wording correction; and the `Bhagavā` harmonization against MN 64.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -161,8 +166,9 @@ source-audit calls, and edition notes that govern it.
   contrast, the seven-term formula, and intentional repetition.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-11); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-11 read was for an
+  earlier body; the December 2026 `holy life` decision reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 - Source-sensitive wording retained: `who are you, and what promise are you
   accusing of being broken?` remains unchanged because a smoother local

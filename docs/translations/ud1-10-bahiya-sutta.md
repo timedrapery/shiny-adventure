@@ -104,7 +104,7 @@ When the Buddha had walked for alms in Sāvatthī and come back from his
 almsround after the meal, he left the city with a number of bhikkhus. He saw
 that Bāhiya had died, and he said to the bhikkhus: "Bhikkhus, take up Bāhiya's
 body. Put it on a bier, carry it out, and cremate it, and build a stupa for
-him. Bhikkhus, a companion of yours in the spiritual life has died."
+him. Bhikkhus, a companion of yours in the holy life has died."
 
 "Yes, Bhante," the bhikkhus replied. They put Bāhiya's body on a bier,
 carried it out, cremated it, and built a stupa for him. Then they went to the

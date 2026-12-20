@@ -111,7 +111,7 @@ When a noble disciple understands sensuality this way, understands where it
 comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
 understands how to quench it again this way, then they
-understand this penetrating spiritual life as the quenching of sensuality.
+understand this penetrating holy life as the quenching of sensuality.
 
 'Sensuality should be understood, and so on through to how to quench sensuality
 again.' That is what was said, and this is why it was said.
@@ -150,7 +150,7 @@ right remembering, right collectedness.
 
 When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
-penetrating spiritual life as the quenching of feeling.
+penetrating holy life as the quenching of feeling.
 
 'Feeling should be understood, and so on through to how to quench feeling
 again.' That is what was said, and this is why it was said.
@@ -188,7 +188,7 @@ remembering, right collectedness.
 
 When a noble disciple understands recognition this way, and so on through to
 how to quench it again, then they understand this
-penetrating spiritual life as the quenching of recognition.
+penetrating holy life as the quenching of recognition.
 
 'Recognition should be understood, and so on through to how to quench
 recognition again.' That is what was said, and this is why it was said.
@@ -227,7 +227,7 @@ right remembering, right collectedness.
 
 When a noble disciple understands the outflows this way, and so on through to
 how to quench them again, then they understand this
-penetrating spiritual life as the quenching of the outflows.
+penetrating holy life as the quenching of the outflows.
 
 'The outflows should be understood, and so on through to how to quench the
 outflows again.' That is what was said, and this is why it was said.
@@ -264,7 +264,7 @@ right view, right attitude, right speech, right action, right livelihood, right
 effort, right remembering, right collectedness.
 
 When a noble disciple understands action this way, and so on through to how to
-quench it again, then they understand this penetrating spiritual life as the
+quench it again, then they understand this penetrating holy life as the
 quenching of action.
 
 'Action should be understood, and so on through to how to quench action again.'
@@ -315,7 +315,7 @@ When a noble disciple understands dissatisfaction this way, understands where
 it comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
 understands how to quench it again this way, then they
-understand this penetrating spiritual life as the quenching of dissatisfaction.
+understand this penetrating holy life as the quenching of dissatisfaction.
 
 'Dissatisfaction should be understood; where dissatisfaction comes from should
 be understood; the differences among kinds of dissatisfaction should be

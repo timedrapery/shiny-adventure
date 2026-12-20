@@ -59,7 +59,7 @@ Who is the person who goes against the stream?
 
 It is someone who does not indulge in sensual pleasures or do harmful
 actions. Even while suffering and distressed—weeping, with tears on their
-face—they live the full and pure spiritual life.
+face—they live the full and pure holy life.
 
 This is called a person who goes against the stream.
 
@@ -106,7 +106,7 @@ is called a person who stands firm.
 
 Whoever has fully understood things high and low
 has swept them away; they have ended and are no more.
-That sage has completed the spiritual life,
+That sage has completed the holy life,
 gone to the world's end, and reached the far shore."
 
 The fifth discourse is finished.
@@ -134,6 +134,8 @@ The fifth discourse is finished.
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>outflows</dfn></dt>
@@ -146,8 +148,6 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>spontaneously reborn</dfn></dt>
 <dd>Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.</dd>
 <dt><dfn>stands firm</dfn></dt>
@@ -170,7 +170,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-5-anusota-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4170b8df`
+- **Text last revised:** 2026-12-20 · body version `f69926a5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.5) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -195,13 +195,13 @@ The fifth discourse is finished.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.
 *[stands firm]: AN 4.5's river image for a non-returner: someone no longer being swept back into ordinary sensual existence, though the crossing is not yet complete.
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.

@@ -7,7 +7,7 @@
 - Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
 - `kalyāṇamittatā`, `kalyāṇasahāyatā`, and `kalyāṇasampavaṅkatā` are rendered
   `good friendship, good companionship, and good fellowship`.
-- `brahmacariya` is rendered `spiritual life`; the text's point is the whole
+- `brahmacariya` is rendered `holy life`; the text's point is the whole
   path of practice, not celibacy by itself.
 - The eight path factors follow the repository's existing governed renderings.
 - Bilara's abbreviated middle factors are expanded so readers can see the same
@@ -23,14 +23,14 @@ town of Nagaraka.
 Then Venerable Ānanda went to the Buddha, bowed, sat to one side, and said:
 
 "Bhante, good friendship, good companionship, and good fellowship are half of
-the spiritual life."
+the holy life."
 
-### The Whole Spiritual Life
+### The Whole Holy Life
 
 "Don't say that, Ānanda. Don't say that.
 
 Good friendship, good companionship, and good fellowship are the whole of the
-spiritual life.
+holy life.
 
 You can expect a bhikkhu who has good friends, companions, and fellows to
 develop the noble eightfold path and to keep developing it.
@@ -67,7 +67,7 @@ noble eightfold path and keeps developing it.
 ### The Buddha as a Good Friend
 
 Here is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the spiritual life.
+good fellowship are the whole of the holy life.
 
 By relying on me as a good friend, beings subject to birth are freed from
 birth. Beings subject to ageing are freed from ageing. Beings subject to death
@@ -75,6 +75,6 @@ are freed from death. Beings subject to sorrow, lamentation, pain, sadness, and
 distress are freed from sorrow, lamentation, pain, sadness, and distress.
 
 This is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the spiritual life."
+good fellowship are the whole of the holy life."
 
 The second discourse is finished.

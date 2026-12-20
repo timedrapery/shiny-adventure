@@ -51,8 +51,8 @@ The text does not reject every kind of question. It separates questions that do 
 <dd>A question the Buddha deliberately left unanswered -- not because he didn&#x27;t know, but because answering it wouldn&#x27;t help anyone actually practice.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>cessation</dfn></dt>
@@ -86,7 +86,7 @@ the soul and the body are the same, or that the soul is one thing and the body
 another, or that the Tathāgata exists after death, or that the Tathāgata does
 not exist after death, or that the Tathāgata both exists and does not exist
 after death, or that the Tathāgata neither exists nor does not exist after
-death — then I will continue to live the spiritual life under the Buddha.
+death — then I will continue to live the holy life under the Buddha.
 But if the Buddha does not declare these to me, then I will renounce the
 training and return to the lower life of a layperson."
 
@@ -122,7 +122,7 @@ know, let him say so.]"
 ### Not Promised, Not Agreed
 
 "What do you think, Mālukyaputta — did I ever say to you, 'Come, Mālukyaputta,
-live the spiritual life under me, and I will declare to you that the world is
+live the holy life under me, and I will declare to you that the world is
 eternal, or that the world is not eternal, or that the world is finite, or
 infinite, or that the soul and the body are the same or different, or that the
 Tathāgata exists after death, does not exist after death, both exists and does
@@ -130,7 +130,7 @@ not exist after death, or neither exists nor does not exist after death'?"
 
 "No, Bhante."
 
-"Or did you say to me, 'Bhante, I will live the spiritual life under the
+"Or did you say to me, 'Bhante, I will live the holy life under the
 Buddha, and the Buddha will declare to me that the world is
 eternal...' and so on through all ten points?"
 
@@ -139,7 +139,7 @@ eternal...' and so on through all ten points?"
 "That being so, stupid man, who are you, and what promise are you accusing of
 being broken?
 
-Mālukyaputta, if anyone were to say, 'I will not live the spiritual life under
+Mālukyaputta, if anyone were to say, 'I will not live the holy life under
 the Buddha until the Buddha declares to me that the world is
 eternal' — that would still be undeclared by the Tathāgata, and meanwhile that
 person would die.
@@ -168,7 +168,7 @@ like a calf's tooth, or one shaped like an oleander thorn.'
 
 That man would die, Mālukyaputta, before he ever knew these things.
 
-In the same way, if anyone were to say, 'I will not live the spiritual life
+In the same way, if anyone were to say, 'I will not live the holy life
 under the Buddha until the Buddha declares to me that the world is
 eternal, or that the world is not eternal, or that the world is finite, or
 infinite, or that the soul and the body are the same or different, or that the
@@ -179,27 +179,27 @@ would die.
 
 ### Not Dependent On These Views
 
-Mālukyaputta, the spiritual life does not depend on the view that the world
-is eternal. Nor does the spiritual life depend on the view that the world is
+Mālukyaputta, the holy life does not depend on the view that the world
+is eternal. Nor does the holy life depend on the view that the world is
 not eternal. Whether the view is held that the world is eternal, or that the
 world is not eternal, there is still birth, ageing and death, sorrow,
 lamentation, pain, distress, and despair — and it is the ending of these,
 here and now, that I declare.
 
-The spiritual life does not depend on the view that the world is finite, nor
+The holy life does not depend on the view that the world is finite, nor
 on the view that the world is infinite. Whether the view is held that the
 world is finite, or that the world is infinite, there is still birth, ageing
 and death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
-The spiritual life does not depend on the view that the soul and the body are
+The holy life does not depend on the view that the soul and the body are
 the same, nor on the view that the soul is one thing and the body another.
 Whether the view is held that the soul and the body are the same, or that the
 soul is one thing and the body another, there is still birth, ageing and
 death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
-The spiritual life does not depend on the view that the Tathāgata exists
+The holy life does not depend on the view that the Tathāgata exists
 after death, nor on the view that the Tathāgata does not exist after death,
 nor on the view that the Tathāgata both exists and does not exist after
 death, nor on the view that the Tathāgata neither exists nor does not exist
@@ -224,7 +224,7 @@ I have left undeclared. 'The Tathāgata neither exists nor does not exist
 after death' — this I have left undeclared.
 
 Why have I left this undeclared? Because it is not beneficial, it is not
-relevant to the fundamentals of the spiritual life, and it does not lead to
+relevant to the fundamentals of the holy life, and it does not lead to
 disenchantment, fading, cessation, calming, higher knowing, awakening, or
 nibbāna. That is why I have left it undeclared.
 
@@ -234,7 +234,7 @@ cessation of dissatisfaction' — this I have declared. 'This is the way
 leading to the cessation of dissatisfaction' — this I have declared.
 
 Why have I declared this? Because it is beneficial, it is relevant to the
-fundamentals of the spiritual life, and it leads to disenchantment, fading,
+fundamentals of the holy life, and it leads to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna. That is why I have
 declared it.
 
@@ -271,6 +271,8 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>nibbāna</dfn></dt>
@@ -279,8 +281,6 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>soul</dfn></dt>
 <dd>This translation&#x27;s rendering of &quot;jīva&quot; -- the felt sense of an inner self or life-essence. Whether it exists, and whether it&#x27;s the same as the body, is one of the questions MN 63 leaves undeclared.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>undeclared</dfn></dt>
@@ -295,7 +295,7 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn63-culamalukya-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `efa71b5f`
+- **Text last revised:** 2026-12-20 · body version `4be998c6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2063) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -322,11 +322,11 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[soul]: This translation's rendering of "jīva" -- the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[undeclared]: A question the Buddha deliberately left unanswered -- not because he didn't know, but because answering it wouldn't help anyone actually practice.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

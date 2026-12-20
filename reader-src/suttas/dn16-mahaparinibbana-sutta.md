@@ -242,7 +242,7 @@ As long as the bhikkhus value lodgings in the wilderness, they can expect
 only growth, not decline.
 
 As long as each bhikkhu keeps this in remembering for themselves: 'How might
-good-hearted companions in the spiritual life who have not yet come here
+good-hearted companions in the holy life who have not yet come here
 come, and how might those who have come live at ease?' they can expect only
 growth, not decline.
 
@@ -397,32 +397,32 @@ pay close attention. I will speak."
 
 The Buddha said this:
 
-"Bhikkhus, as long as the bhikkhus treat their companions in the spiritual
+"Bhikkhus, as long as the bhikkhus treat their companions in the holy
 life with friendliness in what they do with the body, both in public and in
 private, they can expect only growth, not decline.
 
-As long as the bhikkhus treat their companions in the spiritual life with
+As long as the bhikkhus treat their companions in the holy life with
 friendliness in what they say, both in public and in private, they can
 expect only growth, not decline.
 
-As long as the bhikkhus treat their companions in the spiritual life with
+As long as the bhikkhus treat their companions in the holy life with
 friendliness in what they think, both in public and in private, they can
 expect only growth, not decline.
 
 Bhikkhus may receive things by proper means, even just the food in their
 bowls. As long as they do not keep such things for themselves, but share
-them with their companions in the spiritual life who have good habits, they
+them with their companions in the holy life who have good habits, they
 can expect only growth, not decline.
 
 Some habits are unbroken, untorn, unspotted, and unblemished. They free a
 person. Wise people praise them. They are not held onto wrongly, and they lead to
 collectedness. As long as the bhikkhus share such habits with their
-companions in the spiritual life, both in public and in private, they can
+companions in the holy life, both in public and in private, they can
 expect only growth, not decline.
 
 There is a view that is noble and leads out. It leads whoever acts on it
 to the complete ending of dissatisfaction. As long as the bhikkhus share
-such a view with their companions in the spiritual life, both in public and
+such a view with their companions in the holy life, both in public and
 in private, they can expect only growth, not decline.
 
 As long as these six conditions that prevent decline last among the
@@ -741,7 +741,7 @@ them with these verses:
 > "In whatever place a wise person
 > makes their home,
 > they feed the people of good conduct there,
-> the restrained, who live the spiritual life.
+> the restrained, who live the holy life.
 >
 > They should dedicate the offering
 > to the devas who live in that place.
@@ -1442,10 +1442,10 @@ Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
 nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until
-this spiritual life of mine is successful, prosperous, extensive, popular,
+this holy life of mine is successful, prosperous, extensive, popular,
 widespread, and well proclaimed among gods and humans.'
 
-But now, Bhante, the Buddha's spiritual life is successful, prosperous,
+But now, Bhante, the Buddha's holy life is successful, prosperous,
 extensive, popular, widespread, and well proclaimed among gods and humans.
 
 Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
@@ -1751,7 +1751,7 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this spiritual life of mine
+Wicked One, I will not reach final nibbāna until this holy life of mine
 is successful, prosperous, extensive, popular, widespread, and well proclaimed
 among gods and humans.'
 
@@ -1792,9 +1792,9 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this spiritual life of mine
+Wicked One, I will not reach final nibbāna until this holy life of mine
 is successful, prosperous, extensive, popular, widespread, and well proclaimed
-among gods and humans." But now, Bhante, the Buddha's spiritual life is
+among gods and humans." But now, Bhante, the Buddha's holy life is
 successful, prosperous, extensive, popular, widespread, and well proclaimed
 among gods and humans. Bhante, let the Buddha reach final nibbāna now! Let the
 Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.'
@@ -2186,13 +2186,13 @@ for him. He said to the bhikkhus:
 
 "So, bhikkhus, I have taught you the teachings I directly know. You should
 learn them well, practice them, develop them, and cultivate them, so that this
-spiritual life may last long and endure. That will be for the welfare and
+holy life may last long and endure. That will be for the welfare and
 happiness of many people, out of compassion for the world, for the good,
 welfare, and happiness of gods and humans.
 
 And what are the teachings I have taught from my own direct knowing, which you
 should learn well, practice, develop, and cultivate, so
-that this spiritual life may last long and endure. That will be for the
+that this holy life may last long and endure. That will be for the
 welfare and happiness of many people, out of compassion for the world, for the
 good, welfare, and happiness of gods and humans?
 
@@ -2202,7 +2202,7 @@ factors, and the noble eightfold path.
 
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
 which you should learn well, practice, develop, and cultivate, so that this
-spiritual life may last long and endure. That will be for
+holy life may last long and endure. That will be for
 the welfare and happiness of many people, out of compassion for the world, for
 the good, welfare, and happiness of gods and humans."
 
@@ -3322,9 +3322,9 @@ And Subhadda received the going forth and the full ordination in the Buddha's
 presence. Not long after his full ordination, Venerable Subhadda, living
 alone, withdrawn, heedful, ardent, and resolute, soon realized the goal for
 which people of good family rightly go forth from the home life into
-homelessness: the unsurpassed end of the spiritual life. He realized it for
+homelessness: the unsurpassed end of the holy life. He realized it for
 himself here and now with his own higher knowing, entered it, and lived in it.
-He knew: 'Birth is worn away. The spiritual life has been lived. What had to
+He knew: 'Birth is worn away. The holy life has been lived. What had to
 be done has been done. There is no more of this state of being.'
 
 And Venerable Subhadda became one of the arahants. He was the last personal
@@ -3934,6 +3934,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -3992,8 +3994,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>A deep meditative state in which awareness rests on space without limit.</dd>
 <dt><dfn>sphere of nothingness</dfn></dt>
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>spontaneously reborn</dfn></dt>
 <dd>Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -4014,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a7c2bae3`
+- **Text last revised:** 2026-12-20 · body version `83efb3ad`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4071,6 +4071,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[heedfulness]: This project's rendering of "appamāda" -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated "diligence" or "vigilance."
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
@@ -4100,7 +4101,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.

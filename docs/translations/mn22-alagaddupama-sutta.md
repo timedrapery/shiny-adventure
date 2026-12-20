@@ -388,7 +388,7 @@ grows disenchanted with feeling, grows disenchanted with recognition,
 grows disenchanted with what is put together, grows disenchanted with knowing.
 As they grow disenchanted, their passion fades. Through its fading, they are
 released. When it is released, there is the knowledge: 'It is released.' They
-discern: 'Birth is worn away, the spiritual life has been lived, what had to be
+discern: 'Birth is worn away, the holy life has been lived, what had to be
 done has been done, there is no more of this state of being.'
 
 ### The Five Epithets of Release
@@ -489,7 +489,7 @@ welfare and happiness.
 
 The teaching I have explained so well is open, laid bare, illuminated, and
 without patchwork. In this well-explained teaching, those bhikkhus who are
-arahants — with outflows exhausted, who have lived the spiritual life, done
+arahants — with outflows exhausted, who have lived the holy life, done
 what had to be done, laid down the burden, reached the highest goal, with the
 fetter of becoming fully exhausted, and fully released through right
 understanding — for them there is no further cycle to be found.

@@ -335,7 +335,7 @@ is still aspiring to the unsurpassed security from the yoke:
 ### The Arahant: Fully Understood
 
 "Bhikkhus, a bhikkhu who is an arahant, whose outflows are worn away, who has
-lived the spiritual life, done what had to be done, laid down the burden,
+lived the holy life, done what had to be done, laid down the burden,
 reached the goal, worn away the fetters of becoming, and is rightly released
 through final knowledge:
 
@@ -356,7 +356,7 @@ through final knowledge:
 ### The Arahant: Lust Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 
@@ -368,7 +368,7 @@ released through final knowledge:
 ### The Arahant: Aversion Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 
@@ -380,7 +380,7 @@ released through final knowledge:
 ### The Arahant: Delusion Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 
@@ -444,6 +444,8 @@ had said.
 <dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
@@ -468,8 +470,6 @@ had said.
 <dd>A deep meditative state in which awareness rests on space without limit.</dd>
 <dt><dfn>sphere of nothingness</dfn></dt>
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>trainee</dfn></dt>
@@ -484,7 +484,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn1-mulapariyaya-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `de3c8da7`
+- **Text last revised:** 2026-12-20 · body version `fe7998e0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%201) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -514,6 +514,7 @@ had said.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
@@ -526,7 +527,6 @@ had said.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

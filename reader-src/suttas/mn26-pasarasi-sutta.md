@@ -178,7 +178,7 @@ beard, put on ochre robes, and went forth from home into homelessness.
 
 Once I had gone forth in search of the good, seeking the supreme resting-place
 of peace, I went to Āḷāra Kālāma and said: "Reverend Kālāma, I wish to live
-the spiritual life in this teaching and training."
+the holy life in this teaching and training."
 
 Āḷāra Kālāma replied: "Stay, venerable. This teaching is such that a sensible
 person can soon realize their own teacher's tradition with their own higher
@@ -229,7 +229,7 @@ Not finding this teaching satisfying, I turned away from it and left.
 ### Uddaka Rāmaputta
 
 Still in search of the good, seeking the supreme resting-place of peace, I
-went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the spiritual
+went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the holy
 life in this teaching and training."
 
 Uddaka, son of Rāma, replied: "Stay, venerable. This teaching is such that a
@@ -496,7 +496,7 @@ So I said to them: "Bhikkhus, do not address the Tathāgata by name and as
 'reverend.' The Tathāgata is an arahant, perfectly and fully awakened. Listen,
 bhikkhus: the deathless has been reached! I will instruct you. I will teach you
 the Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the spiritual life —
+with your own higher knowing the supreme culmination of the holy life —
 that for which gentlemen rightly go forth from home into homelessness — and
 enter it and live in it."
 
@@ -509,7 +509,7 @@ I said: "Bhikkhus, the Tathāgata has not turned to abundance, has not given up
 the struggle. The Tathāgata is an arahant, perfectly and fully awakened.
 Listen, bhikkhus: the deathless has been reached! I will instruct you. I will
 teach you the Dhamma. Practicing as instructed, you will soon realize the
-supreme culmination of the spiritual life and enter it and live in it."
+supreme culmination of the holy life and enter it and live in it."
 
 A second time the bhikkhus said the same. A second time I replied in the same
 way.
@@ -526,7 +526,7 @@ I said to them: "Bhikkhus, have you ever known me to speak like this before?"
 "The Tathāgata is an arahant, perfectly and fully awakened. Listen, bhikkhus:
 the deathless has been reached! I will instruct you. I will teach you the
 Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the spiritual life —
+with your own higher knowing the supreme culmination of the holy life —
 that for which gentlemen rightly go forth from home into homelessness — and
 enter it and live in it."
 
@@ -743,6 +743,8 @@ The sixth discourse is finished.
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>joy</dfn></dt>
@@ -777,8 +779,6 @@ The sixth discourse is finished.
 <dd>A deep meditative state in which awareness rests on space without limit.</dd>
 <dt><dfn>sphere of nothingness</dfn></dt>
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -795,7 +795,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5d3500a3`
+- **Text last revised:** 2026-12-20 · body version `5e02f9f1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -845,6 +845,7 @@ The sixth discourse is finished.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
@@ -862,7 +863,6 @@ The sixth discourse is finished.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

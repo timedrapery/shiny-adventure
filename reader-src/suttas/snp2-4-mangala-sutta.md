@@ -96,7 +96,7 @@ approached the Buddha, bowed, stood to one side, and addressed him in verse:
 <span class="verse-line verse-line--last">this is the highest blessing.</span>
 {: .verse }
 
-<span class="verse-number">10</span><span class="verse-line">"Ardent effort and the spiritual life,</span>
+<span class="verse-number">10</span><span class="verse-line">"Ardent effort and the holy life,</span>
 <span class="verse-line">seeing the noble truths,</span>
 <span class="verse-line">realizing nibbāna:</span>
 <span class="verse-line verse-line--last">this is the highest blessing.</span>
@@ -127,12 +127,12 @@ The fourth discourse, on blessings, is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>heedfulness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;appamāda&quot; -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated &quot;diligence&quot; or &quot;vigilance.&quot;</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 </dl>
 </details>
 
@@ -141,7 +141,7 @@ The fourth discourse, on blessings, is finished.
 
 - **Pali text:** Khuddakanikāya, Suttanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/snp2-4-mangala-sutta-notes.md)
-- **Text last revised:** 2026-12-18 · body version `a8ac9427`
+- **Text last revised:** 2026-12-20 · body version `d90397c0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Snp%202.4) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -161,6 +161,6 @@ The fourth discourse, on blessings, is finished.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[heedfulness]: This project's rendering of "appamāda" -- staying awake to what you are doing, keeping up the effort, and coming back when attention slips. Often translated "diligence" or "vigilance."
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.

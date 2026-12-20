@@ -4,15 +4,16 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "holy life, spiritual life",
-  "preferred_translation": "spiritual life",
+  "preferred_translation": "holy life",
   "alternative_translations": [
-    "holy life"
+    "spiritual life",
+    "celibate life"
   ],
   "discouraged_translations": [
     "celibacy"
   ],
   "untranslated_preferred": false,
-  "definition": "The spiritual life or life of practice as a whole.",
+  "definition": "The holy life: the whole life of practice. Nothing is more holy than to see dissatisfaction and bring it to an end.",
   "sutta_references": [
     "AN 6.63",
     "DN 21",
@@ -27,9 +28,10 @@
   "example_phrases": [
     {
       "pali": "imaṁ nibbedhikaṁ brahmacariyaṁ pajānāti",
-      "translation": "they discern this penetrative spiritual life",
+      "translation": "they discern this penetrative holy life",
       "notes": "The refrain closing each section of the penetrative exposition.",
       "source": "AN 6.63"
     }
-  ]
+  ],
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): brahmacariya is 'holy life', replacing 'spiritual life'. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life. 'Celibate life' stays where the Pali means abstaining from sex (AN 8.41, DN 2). The paragraph below records the earlier reasoning. "
 }

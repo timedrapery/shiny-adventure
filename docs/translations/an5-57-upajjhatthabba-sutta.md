@@ -179,6 +179,6 @@ as I saw nibbāna clearly.
 Now I am not able to indulge in sensual pleasures.
 
 I will not turn back.
-The spiritual life is my goal."
+The holy life is my goal."
 
 The seventh discourse is finished.

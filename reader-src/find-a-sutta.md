@@ -53,12 +53,12 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>A practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. Examine what happens when a teaching is put into practice.</p>
 </article>
-<article class="sutta-card" data-topic="getting started|four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="good friendship is the whole path sn 45.2 upaḍḍha sutta ānanda calls good friendship half the spiritual life; the buddha calls it the whole. a short, social bridge from testing a teaching to actually developing the path. getting started · four truths and path">
+<article class="sutta-card" data-topic="getting started|four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="good friendship is the whole path sn 45.2 upaḍḍha sutta ānanda calls good friendship half the holy life; the buddha calls it the whole. a short, social bridge from testing a teaching to actually developing the path. getting started · four truths and path">
 <h2><a href="../suttas/sn45-2-upaddha-sutta/">Good Friendship Is the Whole Path</a></h2>
 <p class="sutta-card__reference">SN 45.2 · <span lang="pi">Upaḍḍha Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 329 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Four truths and path</p>
-<p>Ānanda calls good friendship half the spiritual life; the Buddha calls it the whole. A short, social bridge from testing a teaching to actually developing the path.</p>
+<p>Ānanda calls good friendship half the holy life; the Buddha calls it the whole. A short, social bridge from testing a teaching to actually developing the path.</p>
 </article>
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="the man struck by a poisoned arrow mn 63 cūḷamālukya sutta why the teaching refuses to answer certain metaphysical questions. directly answers the objection a skeptical reader will already be forming after the first text. getting started">
 <h2><a href="../suttas/mn63-culamalukya-sutta/">The Man Struck by a Poisoned Arrow</a></h2>
@@ -700,7 +700,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the four truths in detail mn 141 saccavibhaṅga sutta the four noble truths again, now in full analytical detail rather than the compressed form from stage 2. four truths and path">
 <h2><a href="../suttas/mn141-saccavibhanga-sutta/">The Four Truths in Detail</a></h2>
 <p class="sutta-card__reference">MN 141 · <span lang="pi">Saccavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,483 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,486 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.</p>
 </article>

@@ -11,7 +11,7 @@
   Mālukyaputta), paired with MN 64 `Mahāmālukyasutta` (the longer discourse to
   the same disciple).
 - House choices that most affect this sutta: `brahmacariya` is rendered
-  `spiritual life`; `loka` is rendered `world`; `tathāgata` remains
+  `holy life`; `loka` is rendered `world`; `tathāgata` remains
   untranslated as `Tathāgata`; `nibbidā` is rendered `disenchantment`;
   `virāga` is rendered `fading`; `nirodha` is rendered `cessation`; `upasama`
   is rendered `calming`; `abhiññā` is rendered `higher knowing`; `sambodha` is
@@ -47,7 +47,7 @@ the soul and the body are the same, or that the soul is one thing and the body
 another, or that the Tathāgata exists after death, or that the Tathāgata does
 not exist after death, or that the Tathāgata both exists and does not exist
 after death, or that the Tathāgata neither exists nor does not exist after
-death — then I will continue to live the spiritual life under the Buddha.
+death — then I will continue to live the holy life under the Buddha.
 But if the Buddha does not declare these to me, then I will renounce the
 training and return to the lower life of a layperson."
 
@@ -83,7 +83,7 @@ know, let him say so.]"
 ### Not Promised, Not Agreed
 
 "What do you think, Mālukyaputta — did I ever say to you, 'Come, Mālukyaputta,
-live the spiritual life under me, and I will declare to you that the world is
+live the holy life under me, and I will declare to you that the world is
 eternal, or that the world is not eternal, or that the world is finite, or
 infinite, or that the soul and the body are the same or different, or that the
 Tathāgata exists after death, does not exist after death, both exists and does
@@ -91,7 +91,7 @@ not exist after death, or neither exists nor does not exist after death'?"
 
 "No, Bhante."
 
-"Or did you say to me, 'Bhante, I will live the spiritual life under the
+"Or did you say to me, 'Bhante, I will live the holy life under the
 Buddha, and the Buddha will declare to me that the world is
 eternal...' and so on through all ten points?"
 
@@ -100,7 +100,7 @@ eternal...' and so on through all ten points?"
 "That being so, stupid man, who are you, and what promise are you accusing of
 being broken?
 
-Mālukyaputta, if anyone were to say, 'I will not live the spiritual life under
+Mālukyaputta, if anyone were to say, 'I will not live the holy life under
 the Buddha until the Buddha declares to me that the world is
 eternal' — that would still be undeclared by the Tathāgata, and meanwhile that
 person would die.
@@ -129,7 +129,7 @@ like a calf's tooth, or one shaped like an oleander thorn.'
 
 That man would die, Mālukyaputta, before he ever knew these things.
 
-In the same way, if anyone were to say, 'I will not live the spiritual life
+In the same way, if anyone were to say, 'I will not live the holy life
 under the Buddha until the Buddha declares to me that the world is
 eternal, or that the world is not eternal, or that the world is finite, or
 infinite, or that the soul and the body are the same or different, or that the
@@ -140,27 +140,27 @@ would die.
 
 ### Not Dependent On These Views
 
-Mālukyaputta, the spiritual life does not depend on the view that the world
-is eternal. Nor does the spiritual life depend on the view that the world is
+Mālukyaputta, the holy life does not depend on the view that the world
+is eternal. Nor does the holy life depend on the view that the world is
 not eternal. Whether the view is held that the world is eternal, or that the
 world is not eternal, there is still birth, ageing and death, sorrow,
 lamentation, pain, distress, and despair — and it is the ending of these,
 here and now, that I declare.
 
-The spiritual life does not depend on the view that the world is finite, nor
+The holy life does not depend on the view that the world is finite, nor
 on the view that the world is infinite. Whether the view is held that the
 world is finite, or that the world is infinite, there is still birth, ageing
 and death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
-The spiritual life does not depend on the view that the soul and the body are
+The holy life does not depend on the view that the soul and the body are
 the same, nor on the view that the soul is one thing and the body another.
 Whether the view is held that the soul and the body are the same, or that the
 soul is one thing and the body another, there is still birth, ageing and
 death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
-The spiritual life does not depend on the view that the Tathāgata exists
+The holy life does not depend on the view that the Tathāgata exists
 after death, nor on the view that the Tathāgata does not exist after death,
 nor on the view that the Tathāgata both exists and does not exist after
 death, nor on the view that the Tathāgata neither exists nor does not exist
@@ -185,7 +185,7 @@ I have left undeclared. 'The Tathāgata neither exists nor does not exist
 after death' — this I have left undeclared.
 
 Why have I left this undeclared? Because it is not beneficial, it is not
-relevant to the fundamentals of the spiritual life, and it does not lead to
+relevant to the fundamentals of the holy life, and it does not lead to
 disenchantment, fading, cessation, calming, higher knowing, awakening, or
 nibbāna. That is why I have left it undeclared.
 
@@ -195,7 +195,7 @@ cessation of dissatisfaction' — this I have declared. 'This is the way
 leading to the cessation of dissatisfaction' — this I have declared.
 
 Why have I declared this? Because it is beneficial, it is relevant to the
-fundamentals of the spiritual life, and it leads to disenchantment, fading,
+fundamentals of the holy life, and it leads to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna. That is why I have
 declared it.
 

@@ -141,7 +141,7 @@ leads to the quenching of putting things together.
 
 Having directly known it, I explained it to the bhikkhus, the bhikkhunīs,
 the men lay followers, and the women lay followers. And so, bhikkhus, this
-spiritual life is successful and prosperous, widespread, well populated, and
+holy life is successful and prosperous, widespread, well populated, and
 wide-reaching, so far as it is well proclaimed among devas and humans."
 
 The fifth discourse is finished.

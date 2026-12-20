@@ -76,6 +76,11 @@ readability status that govern the
   and knowing leave it, it lies discarded. Seeing that clearly is what makes
   disenchantment possible.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

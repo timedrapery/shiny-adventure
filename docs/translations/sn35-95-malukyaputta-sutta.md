@@ -280,9 +280,9 @@ his right, and left.
 Then Venerable Mālukyaputta, living alone, withdrawn, heedful, ardent, and
 resolute, soon realized the goal for which people of good family rightly go
 forth from the home life into homelessness: the unsurpassed end of the
-spiritual life. He realized it for himself here and now with his own higher
+holy life. He realized it for himself here and now with his own higher
 knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
-spiritual life has been lived. What had to be done has been done. There is no
+holy life has been lived. What had to be done has been done. There is no
 more of this state of being.'
 
 And Venerable Mālukyaputta became one of the arahants.

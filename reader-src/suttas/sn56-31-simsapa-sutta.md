@@ -46,7 +46,7 @@ not taught you is far more.
 ### What Was Not Taught
 
 And why, bhikkhus, have I not taught it? Because it is not beneficial, it is
-not relevant to the fundamentals of the spiritual life, and it does not lead
+not relevant to the fundamentals of the holy life, and it does not lead
 to disenchantment, fading, cessation, calming, higher knowing, awakening, or
 nibbāna. That is why I have not taught it.
 
@@ -58,7 +58,7 @@ is the cessation of dissatisfaction' — this I have taught. 'This is the way
 leading to the cessation of dissatisfaction' — this I have taught.
 
 And why, bhikkhus, have I taught this? Because it is beneficial, it is
-relevant to the fundamentals of the spiritual life, and it leads to
+relevant to the fundamentals of the holy life, and it leads to
 disenchantment, fading, cessation, calming, higher knowing, awakening, and
 nibbāna. That is why I have taught it.
 
@@ -91,10 +91,10 @@ The first discourse is finished.
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 </dl>
 </details>
 
@@ -103,7 +103,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-31-simsapa-sutta-notes.md)
-- **Text last revised:** 2026-12-17 · body version `c211e801`
+- **Text last revised:** 2026-12-20 · body version `3b5e7f88`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.31) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -128,5 +128,5 @@ The first discourse is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.

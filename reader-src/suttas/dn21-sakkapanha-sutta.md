@@ -273,7 +273,7 @@ death, when the body broke up, she was reborn in a good destination, a
 heavenly world, in the company of the devas of the Thirty-Three, as one of
 our sons. There they know him as Gopaka, the young deva Gopaka.
 
-"Bhante, three other bhikkhus lived the spiritual life under the Buddha, and
+"Bhante, three other bhikkhus lived the holy life under the Buddha, and
 were reborn in the lowly host of gandhabbas. Supplied and furnished with the
 five kinds of sensual pleasure, they amused themselves, and they came to wait
 on us and serve us. When they came to wait on us and serve us, Gopaka
@@ -285,7 +285,7 @@ conduct in full. I let my womanhood fade and developed manhood. After death,
 when the body broke up, I was reborn in a good destination, a heavenly
 world, in the company of the devas of the Thirty-Three, as a son of Sakka,
 lord of devas. Here they know me as Gopaka, the young deva Gopaka. But you,
-good sirs, lived the spiritual life under the Buddha, and were reborn in the
+good sirs, lived the holy life under the Buddha, and were reborn in the
 lowly host of gandhabbas. It is a sorry sight we have seen: our own
 companions in the Dhamma reborn in the lowly host of gandhabbas.'
 
@@ -321,7 +321,7 @@ But one deva stayed settled in sensuality.
 > "'Now I am a son of Sakka, of great power,
 > reborn in the heaven of the Thirty, full of splendor.
 > But you attended on the best of men
-> and lived the unsurpassed spiritual life,
+> and lived the unsurpassed holy life,
 
 > "'and you, gentlemen, were reborn in a lowly host.
 > Your rebirth does not fit.
@@ -634,22 +634,22 @@ That is why not all renunciants and brahmins teach the same doctrine, keep
 the same conduct, have the same desire, and hold the same final aim."
 
 "Good sir, are all renunciants and brahmins at the ultimate end, at the
-ultimate security from the yoke, living the ultimate spiritual life, at the
+ultimate security from the yoke, living the ultimate holy life, at the
 ultimate conclusion?"
 
 "No, lord of devas, not all renunciants and brahmins are at the ultimate end,
-at the ultimate security from the yoke, living the ultimate spiritual life,
+at the ultimate security from the yoke, living the ultimate holy life,
 at the ultimate conclusion."
 
 "But good sir, why are not all renunciants and brahmins at the ultimate end,
-at the ultimate security from the yoke, living the ultimate spiritual life,
+at the ultimate security from the yoke, living the ultimate holy life,
 at the ultimate conclusion?"
 
 "Lord of devas, the bhikkhus who are released through the wearing away of
 ignorant wanting are at the ultimate end, at the ultimate security from the
-yoke, living the ultimate spiritual life, at the ultimate conclusion. That is
+yoke, living the ultimate holy life, at the ultimate conclusion. That is
 why not all renunciants and brahmins are at the ultimate end, at the ultimate
-security from the yoke, living the ultimate spiritual life, at the ultimate
+security from the yoke, living the ultimate holy life, at the ultimate
 conclusion."
 
 That is how the Buddha answered Sakka's question. Pleased, Sakka welcomed
@@ -906,6 +906,8 @@ Questions.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>ill will</dfn></dt>
@@ -934,8 +936,6 @@ Questions.
 <dd>A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -956,7 +956,7 @@ Questions.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn21-sakkapanha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1f44e77d`
+- **Text last revised:** 2026-12-20 · body version `5bf270e0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2021) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -999,6 +999,7 @@ Questions.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
@@ -1013,7 +1014,6 @@ Questions.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[security from the yoke]: A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

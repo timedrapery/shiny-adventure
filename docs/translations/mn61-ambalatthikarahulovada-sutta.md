@@ -133,7 +133,7 @@ result?' If, on reflection, you know: 'This bodily action I have done led to my
 own affliction, or to the affliction of others, or to the affliction of both;
 it was an unwholesome bodily action, with dissatisfaction as its outcome,
 dissatisfaction as its result' — then you should confess it, reveal it, lay it
-open to the Teacher or to a wise companion in the spiritual life, and undertake
+open to the Teacher or to a wise companion in the holy life, and undertake
 restraint in the future.
 
 But if, on reflection, you know: 'This bodily action I have done did not lead
@@ -181,7 +181,7 @@ result?' If, on reflection, you know: 'This verbal action I have done led to my
 own affliction, or to the affliction of others, or to the affliction of both;
 it was an unwholesome verbal action, with dissatisfaction as its outcome,
 dissatisfaction as its result' — then you should confess it, reveal it, lay it
-open to the Teacher or to a wise companion in the spiritual life, and undertake
+open to the Teacher or to a wise companion in the holy life, and undertake
 restraint in the future.
 
 But if, on reflection, you know: 'This verbal action I have done did not lead

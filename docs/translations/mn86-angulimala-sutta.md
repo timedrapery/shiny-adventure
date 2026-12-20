@@ -162,7 +162,7 @@ a garland. Bhante, I am going to put a stop to him."
 "Great king, suppose you were to see Aṅgulimāla with his hair and beard
 shaved off, wearing ochre robes, gone forth from home into homelessness.
 Suppose he refrained from killing, from stealing, and from lying, ate one
-meal a day, lived the spiritual life, and was ethical and of good character.
+meal a day, lived the holy life, and was ethical and of good character.
 What would you do to him?"
 
 "Bhante, we would bow to him, rise for him, and invite him to sit. We would
@@ -249,9 +249,9 @@ And the woman was well, and her baby was well.
 Then Venerable Aṅgulimāla, living alone, withdrawn, heedful, ardent, and
 resolute, soon realized the goal for which people of good family rightly go
 forth from the home life into homelessness: the unsurpassed end of the
-spiritual life. He realized it for himself here and now with his own higher
+holy life. He realized it for himself here and now with his own higher
 knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
-spiritual life has been lived. What had to be done has been done. There is
+holy life has been lived. What had to be done has been done. There is
 no more of this state of being.'
 
 And Venerable Aṅgulimāla became one of the arahants.

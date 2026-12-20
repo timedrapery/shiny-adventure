@@ -199,7 +199,7 @@ They experience pleasure and pain through the six classes of rebirth.
 The fool and the wise alike wander on through fixed rounds of births, deeds,
 realms, and great eons before they make an end of dissatisfaction. There is
 no such thing as:
-'By these habits, observances, austerity, or spiritual practice I will ripen
+'By these habits, observances, austerity, or holy life I will ripen
 unripened kamma or wear away old kamma little by little.'
 That cannot be. Pleasure and pain are allotted. There is no increase and no
 decrease, no better and no worse. It is like a ball of string that rolls away
@@ -422,13 +422,13 @@ He has realized with direct knowledge this world, with its gods, Māras, and
 Brahmās, this generation with its renunciants and brahmins, rulers and people, and
 he makes it known to others. He teaches a Dhamma that is good in the beginning,
 good in the middle, and good in the end, meaningful and well-phrased. He
-reveals a spiritual life that is completely full and pure.
+reveals a holy life that is completely full and pure.
 
 A householder, a householder's child, or someone born in a good family hears
 that Dhamma. Hearing it, they gain confidence in the Tathāgata and reflect:
 
 'Life at home is crowded and dusty. Going forth is wide open. It is not easy
-for someone living at home to live the spiritual life utterly full and pure, as
+for someone living at home to live the holy life utterly full and pure, as
 if polished like a shell. Why don't I shave off hair and beard, put on ocher
 robes, and go forth from the lay life to homelessness?'
 
@@ -940,7 +940,7 @@ sensuality, the outflow of becoming, and the outflow of ignorance.
 When it is released, there comes the knowledge:
 'It is released.'
 
-They discern: 'Birth is worn away, the spiritual life has been lived, what had
+They discern: 'Birth is worn away, the holy life has been lived, what had
 to be done has been done, there is no more of this state of being.'
 
 It is like a mountain lake, transparent, clear, and stainless. A person with

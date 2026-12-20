@@ -612,7 +612,7 @@ awakened, blessed. He has realized for himself, with direct knowledge, this
 world with its gods, Māras, and Brahmās, this population with its renunciants and
 brahmins, its gods and humans, and he makes it known to others. He teaches a
 Dhamma that is good in the beginning, good in the middle, and good in the end,
-with meaning and with phrasing. He reveals a spiritual life that is utterly
+with meaning and with phrasing. He reveals a holy life that is utterly
 full and utterly pure.
 
 ### Going Forth and the Training
@@ -620,7 +620,7 @@ full and utterly pure.
 A householder hears that Dhamma, or a householder's child, or someone born into
 a family. When they hear it, they gain confidence in the Tathāgata. With that
 confidence, they reflect: 'Household life is cramped and dusty; the going-forth
-is wide open. It is not easy for someone living at home to live the spiritual
+is wide open. It is not easy for someone living at home to live the holy
 life perfectly full and perfectly pure, like a polished shell. Why not shave
 off hair and beard, put on ochre robes, and go forth from home into
 homelessness?'
@@ -635,7 +635,7 @@ Abandoning the taking of life, they refrain from taking life — laying down the
 rod and the sword, scrupulous, full of care, compassionate toward all living
 beings. Abandoning the taking of what is not given, they refrain — taking only
 what is given, expecting only what is given, they live cleanly without
-stealing. Abandoning unchastity, they live the spiritual life, celibate, set
+stealing. Abandoning unchastity, they live the holy life, celibate, set
 apart, refraining from the vulgar act of sex. Abandoning false speech, they
 refrain — speaking the truth, holding to the truth, trustworthy, reliable, not
 deceiving the world. Abandoning divisive speech, they refrain — not repeating

@@ -9,7 +9,7 @@
 - Source basis: the Pali text of Snp 2.4 in the Chaṭṭha Saṅgāyana edition.
 - House choices that most affect this discourse: `maṅgala` is `blessing`;
   `puñña` is `benefit`; `appamāda` is `heedfulness`; `khanti` is
-  `patience`; `santuṭṭhi` is `contentment`; `brahmacariya` is `the spiritual
+  `patience`; `santuṭṭhi` is `contentment`; `brahmacariya` is `the holy
   life`; `ariyasacca` is `noble truth`; `lokadhamma` is `worldly condition`;
   and `samaṇa` is `renunciant`.
 - The twelve verses are numbered within the discourse, as in Snp 1.8 and
@@ -74,7 +74,7 @@ seeing renunciants,
 discussing the Dhamma at the right time:
 this is the highest blessing.
 
-**10** "Ardent effort and the spiritual life,
+**10** "Ardent effort and the holy life,
 seeing the noble truths,
 realizing nibbāna:
 this is the highest blessing.

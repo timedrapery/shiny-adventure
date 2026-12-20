@@ -144,7 +144,7 @@ And what more is there to do?
 You should train like this: 'We will know measure in eating. Reflecting wisely,
 we will take food — not for fun, not for indulgence, not for adornment, not
 for decoration, but only to sustain this body, to keep it going, to prevent
-harm, and to support the spiritual life. In this way we will put an end to the
+harm, and to support the holy life. In this way we will put an end to the
 old feeling and not give rise to a new one, and we will live in health,
 blamelessness, and ease.'
 
@@ -414,7 +414,7 @@ of sensual desire, released from the outflow of becoming, released from the
 outflow of ignorance.
 
 When it is released, there is the knowledge: 'It is released.' They discern:
-'Birth is worn away, the spiritual life has been lived, what had to be done has
+'Birth is worn away, the holy life has been lived, what had to be done has
 been done, there is no more of this state of being.'
 
 Bhikkhus, suppose in a mountain glen there were a lake, clear, limpid, and

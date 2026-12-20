@@ -887,7 +887,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "sn45_2": ReaderMeta(
         "Upaḍḍha Sutta", 1, 2,
-        "Ānanda calls good friendship half the spiritual life; the Buddha calls "
+        "Ānanda calls good friendship half the holy life; the Buddha calls "
         "it the whole. A short, social bridge from testing a teaching to "
         "actually developing the path.",
         reader_title="Good Friendship Is the Whole Path",

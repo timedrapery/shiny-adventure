@@ -199,6 +199,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>higher knowing</dfn> <span class="glossary-pali" lang="pi">(abhiññā)</span></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn> <span class="glossary-pali" lang="pi">(brahmacariya)</span></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 </dl>
 
 ## I
@@ -377,8 +379,6 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>A deep meditative state in which awareness rests on space without limit.</dd>
 <dt><dfn>sphere of nothingness</dfn> <span class="glossary-pali" lang="pi">(ākiñcaññāyatana)</span></dt>
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
-<dt><dfn>spiritual life</dfn> <span class="glossary-pali" lang="pi">(brahmacariya)</span></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>spontaneously reborn</dfn> <span class="glossary-pali" lang="pi">(opapātika)</span></dt>
 <dd>Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.</dd>
 <dt><dfn>stability of the pattern</dfn> <span class="glossary-pali" lang="pi">(dhammatthiti)</span></dt>

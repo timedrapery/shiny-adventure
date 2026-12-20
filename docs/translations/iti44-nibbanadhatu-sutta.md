@@ -38,7 +38,7 @@ with remainder, and the nibbāna element without remainder.
 And what is the nibbāna element with remainder, bhikkhus?
 
 Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the spiritual life, done what had to be done, laid down the burden, reached the
+the holy life, done what had to be done, laid down the burden, reached the
 goal, worn away the fetters of becoming, and is rightly released through final
 knowledge.
 
@@ -55,7 +55,7 @@ remainder.
 And what is the nibbāna element without remainder, bhikkhus?
 
 Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the spiritual life, done what had to be done, laid down the burden, reached the
+the holy life, done what had to be done, laid down the burden, reached the
 goal, worn away the fetters of becoming, and is rightly released through final
 knowledge.
 
