@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 3863 |
-| Governed surfaces | 1081 |
-| Ungoverned surfaces | 2782 |
+| Distinct surfaces | 3889 |
+| Governed surfaces | 1090 |
+| Ungoverned surfaces | 2799 |
 | Coverage by surface | 28.0% |
 | Coverage by occurrence | 53.0% |
 
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 116 |
-| `exact` | 457 |
-| `inflected` | 508 |
-| `none` | 2782 |
+| `compound` | 117 |
+| `exact` | 462 |
+| `inflected` | 511 |
+| `none` | 2799 |
 
-### Ungoverned surfaces by frequency (2782 total)
+### Ungoverned surfaces by frequency (2799 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -53,11 +53,11 @@ single row as a lead rather than a fact.
 | `panca` | 16 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `sabbe` | 16 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, terms/ |
 | `cetasa` | 15 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, mn20-vitakkasanthana-sutta-notes.md |
+| `yathabhutam` | 14 | an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md |
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `mama` | 13 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, sn12-61-assutava-sutta-notes.md, sn22-59-anattalakkhana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
-| `yathabhutam` | 13 | dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn64-mahamalukya-sutta-notes.md, sn12-20-paccaya-sutta-notes.md, sn22-26-assada-sutta-notes.md |
 | `kinci` | 12 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/, ud4-1-meghiya-sutta-notes.md |
 | `carana` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `final` | 11 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
@@ -66,8 +66,8 @@ single row as a lead rather than a fact.
 | `catuttham` | 10 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
 | `pahaya` | 10 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
+| `adinavanca` | 9 | an4-10-yoga-sutta-notes.md, mn148-chachakka-sutta-notes.md, terms/ |
 | `apajjati` | 9 | an3-88-tatiyasikkha-sutta-notes.md, an4-113-patoda-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn21-kakacupama-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md |
-| `loko` | 9 | an2-9-cariya-sutta-notes.md, dn21-sakkapanha-sutta-notes.md, mn63-culamalukya-sutta-notes.md, sn12-65-nagara-sutta-notes.md, terms/ |
 
 ## Drift
 
@@ -82,8 +82,8 @@ That was measured and abandoned — see the note in
 
 | Measure | Value |
 | --- | --- |
-| Documents declaring renderings | 137 |
-| Declared renderings | 891 |
+| Documents declaring renderings | 138 |
+| Declared renderings | 892 |
 | Findings | 2 |
 
 | Document | Headword | Kind | Declared | Preferred |

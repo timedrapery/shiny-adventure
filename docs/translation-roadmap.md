@@ -12,8 +12,8 @@ its texts are published. Each wave since Wave 9 has its own execution plan in
 [Wave 18 execution plan](archive/wave-18-execution-plan.md) is the latest
 completed one. **Wave 19 is under way.** The owner approved the
 [Wave 19 execution plan](archive/wave-19-execution-plan.md) on 2026-12-20.
-Its citation repair is done. None of its eight texts are published, and
-AN 4.10 is next.
+Its citation repair is done.
+One of its eight texts is published, and Dhp 44-59 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (122 texts)
+## Done so far (123 texts)
 
 ### Before the roadmap
 
@@ -219,6 +219,7 @@ Then apply these lessons from earlier waves:
 - `AN 3.100` Loṇakapalla Sutta (A Pinch of Salt)
 - `MN 58` Abhayarājakumāra Sutta (True, Helpful, and Well Timed)
 - `MN 72` Aggivaccha Sutta (The Fire That Went Out)
+- `AN 4.10` Yoga Sutta (The Four Yokes)
 
 ### Requested directly
 

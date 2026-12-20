@@ -132,6 +132,11 @@ Current MN 64 surfaces:
 - [mn64-mahamalukya-sutta.md](mn64-mahamalukya-sutta.md): main shareable translation text
 - [mn64-mahamalukya-sutta-notes.md](mn64-mahamalukya-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.10 surfaces:
+
+- [an4-10-yoga-sutta.md](an4-10-yoga-sutta.md): main shareable translation text
+- [an4-10-yoga-sutta-notes.md](an4-10-yoga-sutta-notes.md): companion translator notes and rationale
+
 Current MN 86 surfaces:
 
 - [mn86-angulimala-sutta.md](mn86-angulimala-sutta.md): main shareable translation text

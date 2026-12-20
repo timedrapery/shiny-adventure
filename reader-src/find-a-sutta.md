@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 122 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 123 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -801,6 +801,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,400 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.</p>
+</article>
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="the four yokes an 4.10 yoga sutta four yokes tie a person to the round of birth and death: sensual pleasures, becoming, views, and ignorance. seeing clearly unyokes them. mind and senses">
+<h2><a href="../suttas/an4-10-yoga-sutta/">The Four Yokes</a></h2>
+<p class="sutta-card__reference">AN 4.10 · <span lang="pi">Yoga Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 6 min · 980 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
+<p>Four yokes tie a person to the round of birth and death: sensual pleasures, becoming, views, and ignorance. Seeing clearly unyokes them.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="seven who watch impermanence an 7.16 aniccānupassī sutta seven people worth giving to. all of them contemplate impermanence without a break; they differ in how far it takes them. four truths and path">
 <h2><a href="../suttas/an7-16-aniccanupassi-sutta/">Seven Who Watch Impermanence</a></h2>

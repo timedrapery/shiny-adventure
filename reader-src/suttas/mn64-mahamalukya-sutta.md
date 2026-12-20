@@ -541,7 +541,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - [← One Stream or Two](sn48-43-saketa-sutta.md)
 - [All suttas](index.md)
-- [Seven Who Watch Impermanence →](an7-16-aniccanupassi-sutta.md)
+- [The Four Yokes →](an4-10-yoga-sutta.md)
 
 </nav>
 

@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.10, the Yoga Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "The Four Yokes", with an introduction, in set 5
+  after MN 64. The corpus is now 123 texts. Wave 19 item 1 is complete.
 - Seven orphan term records now cite the published text that already shows
   them in running text: `paṭigha-anusaya` and `avijjā-anusaya` (MN 44),
   `kāmarāga-anusaya` and `vicikicchā-anusaya` (MN 64), and
@@ -841,7 +844,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 122 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 123 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

@@ -85,6 +85,7 @@ longer Majjhima texts.
    them (`yogo` verified 44 times, `visaṃyog-` 24, `sānuseti` four). It
    anchors five orphans and pairs with MN 2 and MN 64 on what binds and
    what lies latent.
+   **Published 2026-12-20** as "The Four Yokes".
 3. **Dhp 44-59, Pupphavagga.** 180 Pali words across 16 verses. The
    Dhammapada chapter on flowers: the bee takes nectar without harming the
    flower, and the scent of virtue goes against the wind (`puppha-` verified

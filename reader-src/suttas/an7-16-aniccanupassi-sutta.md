@@ -138,7 +138,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Five Lower Fetters](mn64-mahamalukya-sutta.md)
+- [← The Four Yokes](an4-10-yoga-sutta.md)
 - [All suttas](index.md)
 - [Who Counts as a Genuine Practitioner? →](mn11-culasihanada-sutta.md)
 
