@@ -244,9 +244,9 @@ heart without passion as 'heart without passion.'
 They discern a heart with aversion as 'heart with aversion.' They
 discern a heart without aversion as 'heart without aversion.'
 
-They discern a heart with confusion as 'heart with confusion.'
-They discern a heart without confusion as 'heart without
-confusion.'
+They discern a heart with delusion as 'heart with delusion.'
+They discern a heart without delusion as 'heart without
+delusion.'
 
 They discern a contracted heart as 'contracted heart.' They
 discern a scattered heart as 'scattered heart.'
@@ -445,7 +445,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (35)</summary>
+<summary>Words used in this translation (36)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -469,6 +469,8 @@ Buddha had said.
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>delusion</dfn></dt>
+<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -525,7 +527,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6261e647`
+- **Text last revised:** 2026-12-20 · body version `06883c3f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -552,6 +554,7 @@ Buddha had said.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.

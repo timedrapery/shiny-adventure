@@ -221,8 +221,8 @@ had been told, I spoke the language of knowledge and the language of the
 elders, and I claimed, 'I know, I see.' So did others.
 
 "Then I thought: 'Āḷāra Kālāma does not declare that he has realized this
-teaching for himself with direct knowledge, and entered and remains in it,
-on faith alone. Surely Āḷāra Kālāma lives knowing and seeing this teaching.'
+teaching for himself with direct knowledge, and entered and remains in it, on
+confidence alone. Surely Āḷāra Kālāma lives knowing and seeing this teaching.'
 
 "So I went to Āḷāra Kālāma and said: 'Reverend Kālāma, how far do you
 declare that you have realized this teaching for yourself with direct
@@ -282,7 +282,7 @@ had been told, I spoke the language of knowledge and the language of the
 elders, and I claimed, 'I know, I see.' So did others.
 
 "Then I thought: 'Rāma did not declare that he had realized this teaching for
-himself with direct knowledge, and entered and remained in it, on faith
+himself with direct knowledge, and entered and remained in it, on confidence
 alone. Surely Rāma lived knowing and seeing this teaching.'
 
 "So I went to Uddaka, son of Rāma, and said: 'Reverend, how far did Rāma
@@ -649,7 +649,7 @@ past lives, with their aspects and particulars.
 "This was the first clear knowledge I reached, Aggivessana, in the first
 watch of the night. Ignorance was dispelled and clear knowledge arose;
 darkness was dispelled and light arose, as happens for someone who lives
-diligent, ardent, and resolved. But even pleasant feeling like that, once it
+heedful, ardent, and resolved. But even pleasant feeling like that, once it
 arose, did not take over my heart.
 
 "With my heart collected like this, purified, bright, stainless, free from
@@ -661,7 +661,7 @@ I understood how beings move on according to their actions.
 
 "This was the second clear knowledge I reached in the middle watch of the
 night. Ignorance was dispelled and clear knowledge arose; darkness was
-dispelled and light arose, as happens for someone who lives diligent,
+dispelled and light arose, as happens for someone who lives heedful,
 ardent, and resolved. But even pleasant feeling like that, once it arose,
 did not take over my heart.
 
@@ -689,7 +689,7 @@ done has been done, there is no more of this state of being.'
 
 "This was the third clear knowledge I reached in the last watch of the
 night. Ignorance was dispelled and clear knowledge arose; darkness was
-dispelled and light arose, as happens for someone who lives diligent,
+dispelled and light arose, as happens for someone who lives heedful,
 ardent, and resolved. But even pleasant feeling like that, once it arose,
 did not take over my heart.
 
@@ -781,7 +781,7 @@ his seat, and left.
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (48)</summary>
+<summary>Words used in this translation (49)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -827,6 +827,8 @@ The sixth discourse is finished.
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>heedful</dfn></dt>
+<dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
@@ -887,7 +889,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `9dce4cb8`
+- **Text last revised:** 2026-12-20 · body version `8d7494e2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -924,6 +926,7 @@ The sixth discourse is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.

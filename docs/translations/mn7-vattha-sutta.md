@@ -260,7 +260,7 @@ Then he said to the Buddha:
 
 "Master Gotama, many people regard the Bāhuka River as purification. Many
 people regard the Bāhuka River as merit. And many people wash away the evil
-kamma they have done in the Bāhuka River."
+action they have done in the Bāhuka River."
 
 Then the Buddha addressed the brahmin Sundarika Bhāradvāja in verses:
 

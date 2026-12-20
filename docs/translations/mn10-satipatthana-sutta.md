@@ -239,9 +239,9 @@ heart without passion as 'heart without passion.'
 They discern a heart with aversion as 'heart with aversion.' They
 discern a heart without aversion as 'heart without aversion.'
 
-They discern a heart with confusion as 'heart with confusion.'
-They discern a heart without confusion as 'heart without
-confusion.'
+They discern a heart with delusion as 'heart with delusion.'
+They discern a heart without delusion as 'heart without
+delusion.'
 
 They discern a contracted heart as 'contracted heart.' They
 discern a scattered heart as 'scattered heart.'

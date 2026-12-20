@@ -52,7 +52,7 @@ They train: 'Breathing in, I will experience the whole body.' They train:
 They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -64,7 +64,7 @@ Again, a bhikkhu knows 'I am walking' when walking, 'I am standing' when
 standing, 'I am sitting' when sitting, and 'I am lying down' when lying down.
 However the body is placed, they know it that way.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -75,7 +75,7 @@ ahead and looking away, bending and stretching, carrying robe and bowl, eating,
 drinking, chewing, and tasting, urinating and defecating, walking, standing,
 sitting, falling asleep, waking, speaking, and keeping silent.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -97,7 +97,7 @@ mung beans, peas, sesame seeds, and rice grains. A person with good sight could
 open it and identify what is inside. In the same way, the bhikkhu reviews this
 body and identifies what is inside it.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -115,7 +115,7 @@ It is like a skilled butcher or butcher's apprentice who has killed a cow, cut
 it into portions, and sits with them at a crossroads. In the same way, the
 bhikkhu reviews this body in terms of its elements.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -141,7 +141,7 @@ Again, suppose a bhikkhu were to see a corpse thrown away in a charnel ground:
 At each stage they apply what they see to this body: 'This body too is of the
 same nature. It will become like that and has not gone beyond it.'
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -159,7 +159,7 @@ satisfaction born of seclusion, so no part of the whole body remains untouched.
 It is like a skilled bath attendant who sprinkles bath powder with water and
 kneads it until the whole ball is saturated inside and out without dripping.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -178,7 +178,7 @@ collectedness, so no part remains untouched.
 It is like a deep lake fed by a cool spring from within, with no outside inlet
 and no rain. The cool water fills and suffuses the whole lake.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -197,7 +197,7 @@ part remains untouched.
 It is like blue, red, or white lotuses born and growing underwater. Cool water
 fills and suffuses them from root to tip.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -216,7 +216,7 @@ whole body remains untouched.
 It is like a person sitting wrapped from head to foot in a white cloth, with no
 part of the body left uncovered.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 

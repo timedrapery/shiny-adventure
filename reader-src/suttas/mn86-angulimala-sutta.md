@@ -292,7 +292,7 @@ of release. At that time he spoke these inspired words:
 > like the moon freed from a cloud.
 >
 > Whoever covers over
-> a bad deed they have done with a wholesome one
+> a bad action they have done with a wholesome one
 > lights up this world
 > like the moon freed from a cloud.
 >
@@ -341,9 +341,9 @@ of release. At that time he spoke these inspired words:
 > See my going for refuge:
 > the conduit to becoming is uprooted.
 >
-> I did many deeds
+> I did many actions
 > of the kind that lead to a bad destination.
-> The result of those deeds has touched me,
+> The result of those actions has touched me,
 > and I eat my food free of debt.
 >
 > Fools, people of poor understanding,
@@ -419,7 +419,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn86-angulimala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `9dbcb1d0`
+- **Text last revised:** 2026-12-20 · body version `166c4cc1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2086) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

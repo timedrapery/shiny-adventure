@@ -58,7 +58,7 @@ lower fetters, they may reach final nibbāna in one of five ways:
 - by heading upstream to Akaniṭṭha, the Highest Realm
 
 If they do not get that far, then with the complete wearing away of three
-fetters and the thinning of passion, aversion, and confusion, they are a
+fetters and the thinning of passion, aversion, and delusion, they are a
 once-returner. They return to this world just one more time and then make an
 end of dissatisfaction.
 

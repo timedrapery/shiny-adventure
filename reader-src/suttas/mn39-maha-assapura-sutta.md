@@ -7,7 +7,7 @@
 
 *MN 39, the Mahā-Assapura Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,345 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,355 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -56,11 +56,11 @@ So you should train, bhikkhus.
 
 And what qualities are expected of a renunciant and a brahmin?
 
-You should train like this: 'We will have conscience and concern.'
+You should train like this: 'We will have conscience and moral caution.'
 
-But bhikkhus, you might think: 'We have conscience and concern. That is enough
-— enough has been done; the renunciant's goal has been reached; there is nothing
-more for us to do.' And you might settle for just that much.
+But bhikkhus, you might think: 'We have conscience and moral caution. That is
+enough — enough has been done; the renunciant's goal has been reached; there is
+nothing more for us to do.' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
 goal — do not let the renunciant's goal decline while there is still more to
@@ -72,7 +72,7 @@ You should train like this: 'Our bodily conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure bodily conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily
+But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
 conduct is pure. That is enough …' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
@@ -85,7 +85,7 @@ You should train like this: 'Our verbal conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure verbal conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily
+But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
 conduct is pure; our verbal conduct is pure. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
@@ -97,8 +97,8 @@ You should train like this: 'Our mental conduct will be pure — open, disclosed
 neither inconsistent nor concealed. And on account of our pure mental conduct
 we will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -109,8 +109,9 @@ You should train like this: 'Our livelihood will be pure — open, disclosed,
 neither inconsistent nor concealed. And on account of our pure livelihood we
 will neither praise ourselves nor look down on others.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure. That is
+enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -119,7 +120,7 @@ And what more is there to do?
 
 You should train like this: 'We will be guarded at the faculty doors. On
 seeing a sight with the eye, we will not grasp at the overall sign or at its
-details. Since living with the eye-faculty unguarded would let bad, unskillful
+details. Since living with the eye-faculty unguarded would let bad, unwholesome
 qualities of coveting and distress overwhelm us, we will practice
 restraint, guard the eye-faculty, and reach restraint of the eye-faculty.
 
@@ -133,13 +134,13 @@ On touching a contact with the body …
 
 On knowing an idea with the mind, we will not grasp at the overall sign or at
 its details. Since living with the mind-faculty unguarded would let bad,
-unskillful qualities of coveting and distress overwhelm us, we will
+unwholesome qualities of coveting and distress overwhelm us, we will
 practice restraint, guard the mind-faculty, and reach restraint of the
 mind-faculty.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -153,9 +154,9 @@ harm, and to support the holy life. In this way we will put an end to the
 old feeling and not give rise to a new one, and we will live in health,
 blamelessness, and ease.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating. That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -171,10 +172,10 @@ the other, with remembering and clear knowing, intending to get up. In the
 last watch of the night, getting up and walking and sitting, we will purify
 the heart from obstructing qualities.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating; we are devoted to wakefulness.
-That is enough …'
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating; we are devoted to
+wakefulness. That is enough …'
 
 I declare to you: do not let the renunciant's goal decline while there is still
 more to do.
@@ -188,12 +189,12 @@ bowl, and robes; when eating, drinking, chewing, and tasting; when using the
 toilet; when walking, standing, sitting, lying down, waking, speaking, and
 keeping silent.'
 
-But bhikkhus, you might think: 'We have conscience and concern; our bodily,
-verbal, and mental conduct is pure; our livelihood is pure; we are guarded at
-the faculty doors; we know measure in eating; we are devoted to wakefulness; we
-have remembering and clear knowing. That is enough — enough has been done; the
-renunciant's goal has been reached; there is nothing more for us to do.' And you
-might settle for just that much.
+But bhikkhus, you might think: 'We have conscience and moral caution; our
+bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
+guarded at the faculty doors; we know measure in eating; we are devoted to
+wakefulness; we have remembering and clear knowing. That is enough — enough has
+been done; the renunciant's goal has been reached; there is nothing more for us
+to do.' And you might settle for just that much.
 
 I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
 goal — do not let the renunciant's goal decline while there is still more to
@@ -227,7 +228,7 @@ Giving up anxious thinking, they remain without agitation, the heart
 inwardly stilled, and purify the heart of anxious thinking.
 
 Giving up doubtful thinking, they have crossed over uncertainty. They do
-not waver over skillful qualities, and they purify the heart of
+not waver over wholesome qualities, and they purify the heart of
 doubtful thinking.
 
 ### Five Similes for the Hindrances
@@ -441,27 +442,27 @@ understand: 'These are the outflows … there is no more of this state of being.
 Bhikkhus, this bhikkhu is called a renunciant, a brahmin, a bathed one, a
 knowledge-master, one cleansed, a noble one, a perfected one.
 
-And how is a bhikkhu a renunciant, bhikkhus? Their bad, unskillful qualities —
+And how is a bhikkhu a renunciant, bhikkhus? Their bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — have been calmed. That
 is how a bhikkhu is a renunciant.
 
-And how is a bhikkhu a brahmin? Those same bad, unskillful qualities have been
+And how is a bhikkhu a brahmin? Those same bad, unwholesome qualities have been
 expelled. That is how a bhikkhu is a brahmin.
 
-And how is a bhikkhu a bathed one? Those same bad, unskillful qualities have
+And how is a bhikkhu a bathed one? Those same bad, unwholesome qualities have
 been bathed away. That is how a bhikkhu is a bathed one.
 
-And how is a bhikkhu a knowledge-master? Those same bad, unskillful qualities
+And how is a bhikkhu a knowledge-master? Those same bad, unwholesome qualities
 have been fully known. That is how a bhikkhu is a knowledge-master.
 
-And how is a bhikkhu one cleansed? Those same bad, unskillful qualities have
+And how is a bhikkhu one cleansed? Those same bad, unwholesome qualities have
 been scoured off. That is how a bhikkhu is one cleansed.
 
-And how is a bhikkhu a noble one? Those same bad, unskillful qualities are
+And how is a bhikkhu a noble one? Those same bad, unwholesome qualities are
 kept far away. That is how a bhikkhu is a noble one.
 
-And how is a bhikkhu a perfected one? Those same bad, unskillful qualities —
+And how is a bhikkhu a perfected one? Those same bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
 painful fruit, causing future birth, ageing, and death — are kept impeccably
 far away. That is how a bhikkhu is a perfected one."
@@ -472,7 +473,7 @@ Buddha's words.
 The Greater Discourse at Assapura is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (46)</summary>
+<summary>Words used in this translation (48)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -544,6 +545,8 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
+<dt><dfn>moral caution</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;ottappa&quot; -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.</dd>
 <dt><dfn>outflow</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
 <dt><dfn>outflows</dfn></dt>
@@ -564,6 +567,8 @@ The Greater Discourse at Assapura is finished.
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -574,7 +579,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8080c12e`
+- **Text last revised:** 2026-12-20 · body version `555c404e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -624,6 +629,7 @@ The Greater Discourse at Assapura is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
+*[moral caution]: This project's rendering of "ottappa" -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
@@ -633,4 +639,5 @@ The Greater Discourse at Assapura is finished.
 *[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

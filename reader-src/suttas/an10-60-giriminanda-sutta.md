@@ -135,7 +135,7 @@ abandon it, expel it, bring it to an end, and bring it to non-existence. They
 do not tolerate an aversive thought that has arisen — they abandon it, expel
 it, bring it to an end, and bring it to non-existence. They do not tolerate a
 cruel thought that has arisen — they abandon it, expel it, bring it to an end,
-and bring it to non-existence. They do not tolerate any bad, unskillful quality
+and bring it to non-existence. They do not tolerate any bad, unwholesome quality
 that has arisen — they abandon it, expel it, bring it to an end, and bring it
 to non-existence.
 
@@ -266,7 +266,7 @@ was abandoned just so.
 The tenth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (20)</summary>
+<summary>Words used in this translation (21)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -306,6 +306,8 @@ The tenth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>thinking mind</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
+<dt><dfn>unwholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -316,7 +318,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `72acbde6`
+- **Text last revised:** 2026-12-20 · body version `6a20012b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -350,4 +352,5 @@ The tenth discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
+*[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

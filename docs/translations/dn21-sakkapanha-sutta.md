@@ -679,7 +679,7 @@ venerable one's name?'
 
 "When they ask, I answer, 'Good sir, I am Sakka, lord of devas.'
 
-"Then they ask me a further question: 'But what deed did the venerable lord
+"Then they ask me a further question: 'But what action did the venerable lord
 of devas do to reach this position?'
 
 "I teach them the Dhamma as I have heard it and learned it. And they are

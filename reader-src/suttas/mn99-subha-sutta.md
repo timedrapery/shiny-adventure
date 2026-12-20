@@ -55,8 +55,8 @@ finished, he sat down to one side and said to the Buddha:
 
 "Master Gotama, the brahmins say:
 
-'A householder succeeds in this skillful Dhamma. A renunciate does not
-succeed in this skillful Dhamma.'
+'A householder succeeds in this wholesome Dhamma. A renunciate does not
+succeed in this wholesome Dhamma.'
 
 What does Master Gotama say about this?"
 
@@ -64,10 +64,10 @@ What does Master Gotama say about this?"
 
 I do not praise wrong practice in either householders or renunciates. Because
 of wrong practice, neither householders nor renunciates succeed in this
-skillful Dhamma.
+wholesome Dhamma.
 
 I praise right practice in both householders and renunciates. Because of right
-practice, both householders and renunciates succeed in this skillful Dhamma."
+practice, both householders and renunciates succeed in this wholesome Dhamma."
 
 ### Work With Many Or Few Responsibilities
 
@@ -116,18 +116,18 @@ it fails it bears little fruit, but when it succeeds it bears great fruit."
 ### The Brahmins' Five Grounds
 
 "Master Gotama, the brahmins lay down five things for making merit and for
-succeeding in what is skillful."
+succeeding in what is wholesome."
 
 "If you do not mind, tell this assembly about them."
 
 "Not at all, Master Gotama, when you or someone like you is sitting here."
 
 "Master Gotama, the brahmins lay down truth as the first thing for making
-merit and for succeeding in what is skillful. They lay down austerity as the
+merit and for succeeding in what is wholesome. They lay down austerity as the
 second. They lay down chaste conduct as the third. They lay down recitation as
 the fourth. They lay down generosity as the fifth. These are the five things
 that the brahmins lay down for making merit and for succeeding in what is
-skillful. What does Master Gotama say about this?"
+wholesome. What does Master Gotama say about this?"
 
 "Student, is there even one brahmin who says:
 
@@ -294,26 +294,26 @@ speak of the delight that depends on the five kinds of sensual stimulation.
 
 And just as a fire burns without depending on grass and wood as fuel, in the
 same way I speak of the delight that is apart from sensuality and apart from
-unskillful things.
+unwholesome things.
 
 And what is the delight that is apart from sensuality and apart from
-unskillful things?
+unwholesome things?
 
 Student, a bhikkhu, quite secluded from sensuality, secluded from unwholesome
 things, enters and remains in the first mental theme, with thinking and
 pondering, and with joy and satisfaction born of seclusion. This too is
-delight apart from sensuality and apart from unskillful things.
+delight apart from sensuality and apart from unwholesome things.
 
 Again, with the subsiding of thinking and pondering, with inner clarity and
 singleness of heart, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with joy and satisfaction born of
 collectedness. This too is delight apart from sensuality and apart from
-unskillful things."
+unwholesome things."
 
 ### A Sixth Ground For Merit
 
 "Of those five things that the brahmins lay down for making merit and for
-succeeding in what is skillful, which do they say bears the greatest fruit?"
+succeeding in what is wholesome, which do they say bears the greatest fruit?"
 
 "Generosity, Master Gotama."
 
@@ -349,11 +349,11 @@ merit for the brahmins: what is of the nature of care."
 ### Found More Among Renunciates
 
 "Of those five things that the brahmins lay down for making merit and for
-succeeding in what is skillful, where do you see them more often, among
+succeeding in what is wholesome, where do you see them more often, among
 householders or among renunciates?"
 
 "Master Gotama, of those five things that the brahmins lay down for making
-merit and for succeeding in what is skillful, I see them more often among
+merit and for succeeding in what is wholesome, I see them more often among
 renunciates and only a little among householders.
 
 For a householder has many responsibilities, many duties, many claims, and
@@ -367,44 +367,44 @@ is constantly and consistently austere, living by chaste conduct, devoted to
 recitation, and abundant in generosity.
 
 So of those five things that the brahmins lay down for making merit and for
-succeeding in what is skillful, I see them more often among renunciates and
+succeeding in what is wholesome, I see them more often among renunciates and
 only a little among householders."
 
 ### Supports For A Free Mind
 
 "Student, I call those five things that the brahmins lay down for making merit
-and for succeeding in what is skillful supports of the mind for
+and for succeeding in what is wholesome supports of the mind for
 developing a mind free of enmity and ill will.
 
 Student, a bhikkhu is truthful. Thinking, 'I am truthful,' he gains a sense of
 the meaning, a sense of the Dhamma, and gladness connected with the Dhamma.
-That gladness connected with what is skillful, I call a support of the mind for
+That gladness connected with what is wholesome, I call a support of the mind for
 developing a mind free of enmity and ill will.
 
 Again, a bhikkhu is austere. Thinking, 'I am austere,' he gains a sense of the
 meaning, a sense of the Dhamma, and gladness connected with the Dhamma. That
-gladness connected with what is skillful, I call a support of the mind for
+gladness connected with what is wholesome, I call a support of the mind for
 developing a mind free of enmity and ill will.
 
 Again, a bhikkhu lives by chaste conduct. Thinking, 'I live by chaste
 conduct,' he gains a sense of the meaning, a sense of the Dhamma, and gladness
-connected with the Dhamma. That gladness connected with what is skillful, I
+connected with the Dhamma. That gladness connected with what is wholesome, I
 call a support of the mind for developing a mind free of enmity and ill will.
 
 Again, a bhikkhu is devoted to recitation. Thinking, 'I am devoted to
 recitation,' he gains a sense of the meaning, a sense of the Dhamma, and
 gladness connected with the Dhamma. That gladness connected with what is
-skillful, I call a support of the mind for developing a mind free of enmity
+wholesome, I call a support of the mind for developing a mind free of enmity
 and ill will.
 
 Again, a bhikkhu is abundant in generosity. Thinking, 'I am abundant in
 generosity,' he gains a sense of the meaning, a sense of the Dhamma, and
 gladness connected with the Dhamma. That gladness connected with what is
-skillful, I call a support of the mind for developing a mind free of enmity
+wholesome, I call a support of the mind for developing a mind free of enmity
 and ill will.
 
 So, student, I call those five things that the brahmins lay down for making
-merit and for succeeding in what is skillful supports of the mind for
+merit and for succeeding in what is wholesome supports of the mind for
 developing a mind free of enmity and ill will."
 
 ### The Path To Company With Divinity
@@ -463,12 +463,12 @@ pervading the entire world with a heart filled with friendliness: vast,
 expansive, measureless, without enmity and without ill will.
 
 When the release of heart through friendliness has been developed in this
-way, any deed measured out in a limited way does not remain there and does not
+way, any action measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of
-heart through friendliness has been developed in this way, any deed measured
+heart through friendliness has been developed in this way, any action measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -480,12 +480,12 @@ pervading the entire world with a heart filled with kindness towards others:
 vast, expansive, measureless, without enmity and without ill will.
 
 When the release of heart through kindness towards others has been developed
-in this way, any deed measured out in a limited way does not remain there and
+in this way, any action measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of
-heart through kindness towards others has been developed in this way, any deed
+heart through kindness towards others has been developed in this way, any action
 measured out in a limited way does not remain there and does not persist
 there.
 
@@ -498,12 +498,12 @@ entire world with a heart filled with gladness for others: vast, expansive,
 measureless, without enmity and without ill will.
 
 When the release of heart through gladness for others has been developed in this
-way, any deed measured out in a limited way does not remain there and does not
+way, any action measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of heart
-through gladness for others has been developed in this way, any deed measured
+through gladness for others has been developed in this way, any action measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
@@ -515,13 +515,13 @@ pervading the entire world with a heart filled with dynamic balance: vast,
 expansive, measureless, without enmity and without ill will.
 
 When the release of heart through dynamic balance has been developed in this
-way, any deed measured out in a limited way does not remain there and does not
+way, any action measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through dynamic balance has been developed in this way, any deed measured
-out in a limited way does not remain there and does not persist there.
+four directions without difficulty. In the same way, when the release of heart
+through dynamic balance has been developed in this way, any action measured out
+in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity."
 
@@ -570,7 +570,7 @@ understanding? Anyone who knew it would have to be like him."
 are praised as the best among gods and humans.
 
 And those five things that the brahmins lay down for making merit and for
-succeeding in what is skillful, the renunciant Gotama says are supports of the
+succeeding in what is wholesome, the renunciant Gotama says are supports of the
 mind for developing a mind free of enmity and ill will."
 
 When this was said, Jānussoṇi got down from his all-white chariot, arranged
@@ -582,7 +582,7 @@ whose realm the Tathāgata lives, the arahant, the rightly self-awakened
 Buddha!"
 
 <details class="reader-terms">
-<summary>Words used in this translation (37)</summary>
+<summary>Words used in this translation (38)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -654,6 +654,8 @@ Buddha!"
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>wishful thinking</dfn></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>world</dfn></dt>
@@ -666,7 +668,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6b20a1dc`
+- **Text last revised:** 2026-12-20 · body version `2c33d91d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -717,4 +719,5 @@ Buddha!"
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

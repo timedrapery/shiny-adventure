@@ -212,8 +212,8 @@ had been told, I spoke the language of knowledge and the language of the
 elders, and I claimed, 'I know, I see.' So did others.
 
 "Then I thought: 'Āḷāra Kālāma does not declare that he has realized this
-teaching for himself with direct knowledge, and entered and remains in it,
-on faith alone. Surely Āḷāra Kālāma lives knowing and seeing this teaching.'
+teaching for himself with direct knowledge, and entered and remains in it, on
+confidence alone. Surely Āḷāra Kālāma lives knowing and seeing this teaching.'
 
 "So I went to Āḷāra Kālāma and said: 'Reverend Kālāma, how far do you
 declare that you have realized this teaching for yourself with direct
@@ -273,7 +273,7 @@ had been told, I spoke the language of knowledge and the language of the
 elders, and I claimed, 'I know, I see.' So did others.
 
 "Then I thought: 'Rāma did not declare that he had realized this teaching for
-himself with direct knowledge, and entered and remained in it, on faith
+himself with direct knowledge, and entered and remained in it, on confidence
 alone. Surely Rāma lived knowing and seeing this teaching.'
 
 "So I went to Uddaka, son of Rāma, and said: 'Reverend, how far did Rāma
@@ -640,7 +640,7 @@ past lives, with their aspects and particulars.
 "This was the first clear knowledge I reached, Aggivessana, in the first
 watch of the night. Ignorance was dispelled and clear knowledge arose;
 darkness was dispelled and light arose, as happens for someone who lives
-diligent, ardent, and resolved. But even pleasant feeling like that, once it
+heedful, ardent, and resolved. But even pleasant feeling like that, once it
 arose, did not take over my heart.
 
 "With my heart collected like this, purified, bright, stainless, free from
@@ -652,7 +652,7 @@ I understood how beings move on according to their actions.
 
 "This was the second clear knowledge I reached in the middle watch of the
 night. Ignorance was dispelled and clear knowledge arose; darkness was
-dispelled and light arose, as happens for someone who lives diligent,
+dispelled and light arose, as happens for someone who lives heedful,
 ardent, and resolved. But even pleasant feeling like that, once it arose,
 did not take over my heart.
 
@@ -680,7 +680,7 @@ done has been done, there is no more of this state of being.'
 
 "This was the third clear knowledge I reached in the last watch of the
 night. Ignorance was dispelled and clear knowledge arose; darkness was
-dispelled and light arose, as happens for someone who lives diligent,
+dispelled and light arose, as happens for someone who lives heedful,
 ardent, and resolved. But even pleasant feeling like that, once it arose,
 did not take over my heart.
 

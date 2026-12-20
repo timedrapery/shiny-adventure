@@ -320,7 +320,7 @@ right view, right effort, and right remembering.
 "And here too, through right knowledge, many bad, unwholesome qualities wear
 away, and development reaches fulfillment.
 
-### Twenty Skillful and Twenty Unskillful Sides
+### Twenty Wholesome and Twenty Unwholesome Sides
 
 "In this case, bhikkhus, right view comes first.
 

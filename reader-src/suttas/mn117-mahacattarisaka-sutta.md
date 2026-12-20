@@ -328,7 +328,7 @@ right view, right effort, and right remembering.
 "And here too, through right knowledge, many bad, unwholesome qualities wear
 away, and development reaches fulfillment.
 
-### Twenty Skillful and Twenty Unskillful Sides
+### Twenty Wholesome and Twenty Unwholesome Sides
 
 "In this case, bhikkhus, right view comes first.
 
@@ -483,7 +483,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn117-mahacattarisaka-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0d9c16d2`
+- **Text last revised:** 2026-12-20 · body version `70a4d4db`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20117) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

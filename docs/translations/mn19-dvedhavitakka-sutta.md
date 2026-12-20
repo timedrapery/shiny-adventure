@@ -45,7 +45,7 @@ and thinking of non-harming in the second.
 
 ### The Unwholesome Class
 
-"Then, while I was diligent, ardent, and resolved, thinking of sensuality arose
+"Then, while I was heedful, ardent, and resolved, thinking of sensuality arose
 in me. I understood:
 
 'This thinking of sensuality has arisen in me. It leads to harming myself, to
@@ -95,7 +95,7 @@ side of cleansing.
 
 ### The Wholesome Class
 
-"Then, while I was diligent, ardent, and resolved, thinking of renunciation
+"Then, while I was heedful, ardent, and resolved, thinking of renunciation
 arose in me. I understood:
 
 'This thinking of renunciation has arisen in me. It does not lead to harming
@@ -176,18 +176,18 @@ their aspects and particulars.
 
 This was the first knowledge I attained in the first watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 With the heart well collected, purified, bright, stainless, free
 from corruption, pliable, workable, steady, and unshakable, I inclined it
 toward the knowledge of the passing away and reappearance of beings. With the
 purified divine eye, surpassing the human, I saw beings passing away and
 reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations. I understood beings as moving on according to their kamma.
+destinations. I understood beings as moving on according to their actions.
 
 This was the second knowledge I attained in the middle watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 With the heart well collected, purified, bright, stainless, free
 from corruption, pliable, workable, steady, and unshakable, I inclined it
@@ -213,7 +213,7 @@ to be done has been done, there is no more of this state of being.'
 
 This was the third knowledge I attained in the last watch of the night.
 Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone diligent, ardent, and resolved.
+as happens for someone heedful, ardent, and resolved.
 
 ### The Deer Simile
 
@@ -267,7 +267,7 @@ decoy.
 kindness towards them, has been done for you by me.
 
 Here are these roots of trees, bhikkhus; here are these empty huts. Think like
-this, bhikkhus; do not be negligent; do not later become regretful. This is
+this, bhikkhus; do not be heedless; do not later become regretful. This is
 our instruction to you."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the

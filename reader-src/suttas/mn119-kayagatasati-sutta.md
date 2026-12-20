@@ -59,7 +59,7 @@ They train: 'Breathing in, I will experience the whole body.' They train:
 They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -71,7 +71,7 @@ Again, a bhikkhu knows 'I am walking' when walking, 'I am standing' when
 standing, 'I am sitting' when sitting, and 'I am lying down' when lying down.
 However the body is placed, they know it that way.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -82,7 +82,7 @@ ahead and looking away, bending and stretching, carrying robe and bowl, eating,
 drinking, chewing, and tasting, urinating and defecating, walking, standing,
 sitting, falling asleep, waking, speaking, and keeping silent.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -104,7 +104,7 @@ mung beans, peas, sesame seeds, and rice grains. A person with good sight could
 open it and identify what is inside. In the same way, the bhikkhu reviews this
 body and identifies what is inside it.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -122,7 +122,7 @@ It is like a skilled butcher or butcher's apprentice who has killed a cow, cut
 it into portions, and sits with them at a crossroads. In the same way, the
 bhikkhu reviews this body in terms of its elements.
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -148,7 +148,7 @@ Again, suppose a bhikkhu were to see a corpse thrown away in a charnel ground:
 At each stage they apply what they see to this body: 'This body too is of the
 same nature. It will become like that and has not gone beyond it.'
 
-As they remain diligent, ardent, and committed, thoughts tied to household life
+As they remain heedful, ardent, and committed, thoughts tied to household life
 are given up. With those thoughts gone, the heart settles within, grows quiet,
 becomes single, and is collected.
 
@@ -166,7 +166,7 @@ satisfaction born of seclusion, so no part of the whole body remains untouched.
 It is like a skilled bath attendant who sprinkles bath powder with water and
 kneads it until the whole ball is saturated inside and out without dripping.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -185,7 +185,7 @@ collectedness, so no part remains untouched.
 It is like a deep lake fed by a cool spring from within, with no outside inlet
 and no rain. The cool water fills and suffuses the whole lake.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -204,7 +204,7 @@ part remains untouched.
 It is like blue, red, or white lotuses born and growing underwater. Cool water
 fills and suffuses them from root to tip.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -223,7 +223,7 @@ whole body remains untouched.
 It is like a person sitting wrapped from head to foot in a white cloth, with no
 part of the body left uncovered.
 
-As the bhikkhu remains diligent, ardent, and committed, thoughts tied to
+As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
 household life are given up. The heart settles within, grows quiet, becomes
 single, and is collected.
 
@@ -315,7 +315,7 @@ words.
 The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (29)</summary>
+<summary>Words used in this translation (30)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -353,6 +353,8 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>heedful</dfn></dt>
+<dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>joy</dfn></dt>
@@ -383,7 +385,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b58df4e3`
+- **Text last revised:** 2026-12-20 · body version `cd439375`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -417,6 +419,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.

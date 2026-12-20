@@ -883,7 +883,7 @@ was spontaneously reborn. She will reach final nibbāna there, and is not
 liable to return from that world.
 
 Sudatta the lay follower, with the complete wearing away of three fetters and
-the thinning of passion, aversion, and confusion, is a once-returner. He will
+the thinning of passion, aversion, and delusion, is a once-returner. He will
 return to this world just one more time and then make an end of
 dissatisfaction.
 
@@ -930,7 +930,7 @@ world.
 
 More than ninety lay followers have died at Nātika who, with the complete
 wearing away of three fetters and the thinning of passion, aversion, and
-confusion, are once-returners. They will return to this world just one more
+delusion, are once-returners. They will return to this world just one more
 time and then make an end of dissatisfaction.
 
 More than five hundred lay followers have died at Nātika who, with the
@@ -1805,7 +1805,7 @@ on for the eon! Let the Sugata live on for the eon, for the welfare and
 happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!"
 
-"Ānanda, do you have faith in the Tathāgata's awakening?"
+"Ānanda, do you have confidence in the Tathāgata's awakening?"
 
 "Yes, Bhante."
 
@@ -1820,7 +1820,7 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon.'"
 
-"Ānanda, do you have faith?"
+"Ānanda, do you have confidence?"
 
 "Yes, Bhante."
 
@@ -2742,7 +2742,7 @@ at that time:
 > "For one who gives, benefit grows.
 > For one who restrains themselves, no enmity builds up.
 > A wholesome person gives up what is harmful.
-> With passion, aversion, and confusion ended, they are fully quenched."
+> With passion, aversion, and delusion ended, they are fully quenched."
 
 The fourth recitation section is finished.
 
@@ -2851,27 +2851,27 @@ bhikkhus and spend time with them. But when the Buddha has passed, Bhante, we
 will not get to see those inspiring bhikkhus or spend time with them."
 
 "Ānanda, there are these four places that a person of good family who has
-faith should see, places that inspire urgency. What are the four?
+confidence should see, places that inspire urgency. What are the four?
 
 'Here the Tathāgata was born.' This is a place that a person of good family
-who has faith should see, a place that inspires urgency.
+who has confidence should see, a place that inspires urgency.
 
 'Here the Tathāgata awoke to the unsurpassed full awakening.' This is a place
-that a person of good family who has faith should see, a place that inspires
-urgency.
+that a person of good family who has confidence should see, a place that
+inspires urgency.
 
 'Here the Tathāgata set rolling the unsurpassed wheel of the Dhamma.' This is
-a place that a person of good family who has faith should see, a place that
+a place that a person of good family who has confidence should see, a place that
 inspires urgency.
 
 'Here the Tathāgata reached final nibbāna in the nibbāna element without
-remainder.' This is a place that a person of good family who has faith should
-see, a place that inspires urgency.
+remainder.' This is a place that a person of good family who has confidence
+should see, a place that inspires urgency.
 
-These, Ānanda, are the four places that a person of good family who has faith
-should see, places that inspire urgency.
+These, Ānanda, are the four places that a person of good family who has
+confidence should see, places that inspire urgency.
 
-Ānanda, bhikkhus and bhikkhunīs, lay men and lay women who have faith will
+Ānanda, bhikkhus and bhikkhunīs, lay men and lay women who have confidence will
 come to these places, thinking: 'Here the Tathāgata was born.', 'Here the
 Tathāgata awoke to the unsurpassed full awakening.', 'Here the Tathāgata set
 rolling the unsurpassed wheel of the Dhamma.', and 'Here the Tathāgata reached

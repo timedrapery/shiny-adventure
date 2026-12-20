@@ -906,7 +906,7 @@ was spontaneously reborn. She will reach final nibbāna there, and is not
 liable to return from that world.
 
 Sudatta the lay follower, with the complete wearing away of three fetters and
-the thinning of passion, aversion, and confusion, is a once-returner. He will
+the thinning of passion, aversion, and delusion, is a once-returner. He will
 return to this world just one more time and then make an end of
 dissatisfaction.
 
@@ -953,7 +953,7 @@ world.
 
 More than ninety lay followers have died at Nātika who, with the complete
 wearing away of three fetters and the thinning of passion, aversion, and
-confusion, are once-returners. They will return to this world just one more
+delusion, are once-returners. They will return to this world just one more
 time and then make an end of dissatisfaction.
 
 More than five hundred lay followers have died at Nātika who, with the
@@ -1828,7 +1828,7 @@ on for the eon! Let the Sugata live on for the eon, for the welfare and
 happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!"
 
-"Ānanda, do you have faith in the Tathāgata's awakening?"
+"Ānanda, do you have confidence in the Tathāgata's awakening?"
 
 "Yes, Bhante."
 
@@ -1843,7 +1843,7 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon.'"
 
-"Ānanda, do you have faith?"
+"Ānanda, do you have confidence?"
 
 "Yes, Bhante."
 
@@ -2765,7 +2765,7 @@ at that time:
 > "For one who gives, benefit grows.
 > For one who restrains themselves, no enmity builds up.
 > A wholesome person gives up what is harmful.
-> With passion, aversion, and confusion ended, they are fully quenched."
+> With passion, aversion, and delusion ended, they are fully quenched."
 
 The fourth recitation section is finished.
 
@@ -2874,27 +2874,27 @@ bhikkhus and spend time with them. But when the Buddha has passed, Bhante, we
 will not get to see those inspiring bhikkhus or spend time with them."
 
 "Ānanda, there are these four places that a person of good family who has
-faith should see, places that inspire urgency. What are the four?
+confidence should see, places that inspire urgency. What are the four?
 
 'Here the Tathāgata was born.' This is a place that a person of good family
-who has faith should see, a place that inspires urgency.
+who has confidence should see, a place that inspires urgency.
 
 'Here the Tathāgata awoke to the unsurpassed full awakening.' This is a place
-that a person of good family who has faith should see, a place that inspires
-urgency.
+that a person of good family who has confidence should see, a place that
+inspires urgency.
 
 'Here the Tathāgata set rolling the unsurpassed wheel of the Dhamma.' This is
-a place that a person of good family who has faith should see, a place that
+a place that a person of good family who has confidence should see, a place that
 inspires urgency.
 
 'Here the Tathāgata reached final nibbāna in the nibbāna element without
-remainder.' This is a place that a person of good family who has faith should
-see, a place that inspires urgency.
+remainder.' This is a place that a person of good family who has confidence
+should see, a place that inspires urgency.
 
-These, Ānanda, are the four places that a person of good family who has faith
-should see, places that inspire urgency.
+These, Ānanda, are the four places that a person of good family who has
+confidence should see, places that inspire urgency.
 
-Ānanda, bhikkhus and bhikkhunīs, lay men and lay women who have faith will
+Ānanda, bhikkhus and bhikkhunīs, lay men and lay women who have confidence will
 come to these places, thinking: 'Here the Tathāgata was born.', 'Here the
 Tathāgata awoke to the unsurpassed full awakening.', 'Here the Tathāgata set
 rolling the unsurpassed wheel of the Dhamma.', and 'Here the Tathāgata reached
@@ -3850,7 +3850,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > to the world systems beyond.
 
 <details class="reader-terms">
-<summary>Words used in this translation (76)</summary>
+<summary>Words used in this translation (77)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -3886,6 +3886,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead; it is kept only where it reads better.</dd>
 <dt><dfn>conscience</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;hiri&quot; -- the inward ethical sense that recoils from an action because it would violate one&#x27;s integrity. It does not mean guilt or toxic shame.</dd>
+<dt><dfn>delusion</dfn></dt>
+<dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
 <dt><dfn>discernment-of-qualities</dfn></dt>
@@ -4012,7 +4014,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `fde8d38d`
+- **Text last revised:** 2026-12-20 · body version `16acff93`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4045,6 +4047,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead; it is kept only where it reads better.
 *[conscience]: This project's rendering of "hiri" -- the inward ethical sense that recoils from an action because it would violate one's integrity. It does not mean guilt or toxic shame.
+*[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.

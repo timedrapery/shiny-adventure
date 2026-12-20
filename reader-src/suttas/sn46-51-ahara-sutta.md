@@ -90,7 +90,7 @@ it has not yet arisen, or, if it has arisen, its development and fulfillment.
 when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
 attention there feeds the arising of the discernment-of-qualities awakening
 factor when it has not yet arisen, or, if it has arisen, its development and
@@ -167,7 +167,7 @@ it has arisen, its increase and expansion.
 "And what starves the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated wise
 attention there starves the arising of doubtful thinking when it has not
 yet arisen, or, if it has arisen, its increase and expansion.
@@ -186,7 +186,7 @@ fulfillment.
 when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
-There are qualities that are skillful and unskillful, blameworthy and
+There are qualities that are wholesome and unwholesome, blameworthy and
 blameless, low and refined, dark and bright counterparts. Repeated
 non-attention there starves the arising of the discernment-of-qualities
 awakening factor when it has not yet arisen, or, if it has arisen, its
@@ -232,7 +232,7 @@ fulfillment."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (19)</summary>
+<summary>Words used in this translation (21)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -270,6 +270,10 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
+<dt><dfn>unwholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>wishful thinking</dfn></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 </dl>
@@ -280,7 +284,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn46-51-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `adb3a95d`
+- **Text last revised:** 2026-12-20 · body version `a465a576`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2046.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -314,4 +318,6 @@ The first discourse is finished.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
+*[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.

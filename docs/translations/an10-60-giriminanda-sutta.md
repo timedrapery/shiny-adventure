@@ -132,7 +132,7 @@ abandon it, expel it, bring it to an end, and bring it to non-existence. They
 do not tolerate an aversive thought that has arisen — they abandon it, expel
 it, bring it to an end, and bring it to non-existence. They do not tolerate a
 cruel thought that has arisen — they abandon it, expel it, bring it to an end,
-and bring it to non-existence. They do not tolerate any bad, unskillful quality
+and bring it to non-existence. They do not tolerate any bad, unwholesome quality
 that has arisen — they abandon it, expel it, bring it to an end, and bring it
 to non-existence.
 

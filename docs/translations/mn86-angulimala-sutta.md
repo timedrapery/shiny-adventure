@@ -282,7 +282,7 @@ of release. At that time he spoke these inspired words:
 > like the moon freed from a cloud.
 >
 > Whoever covers over
-> a bad deed they have done with a wholesome one
+> a bad action they have done with a wholesome one
 > lights up this world
 > like the moon freed from a cloud.
 >
@@ -331,9 +331,9 @@ of release. At that time he spoke these inspired words:
 > See my going for refuge:
 > the conduit to becoming is uprooted.
 >
-> I did many deeds
+> I did many actions
 > of the kind that lead to a bad destination.
-> The result of those deeds has touched me,
+> The result of those actions has touched me,
 > and I eat my food free of debt.
 >
 > Fools, people of poor understanding,
