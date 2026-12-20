@@ -7,7 +7,7 @@
 
 *MN 117, the Mahācattārīsaka Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,122 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,104 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -40,19 +40,19 @@ There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 The Buddha said this:
 
-### Noble Right Unification of Mind With Its Supports
+### Noble Right Collectedness With Its Supports
 
-"Bhikkhus, I will teach you noble right unification of mind with its supports and
+"Bhikkhus, I will teach you noble right collectedness with its supports and
 its requisites. Listen carefully, attend well, and I will speak."
 
 "Yes, bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"And what is noble right unification of mind with its supports and requisites,
+"And what is noble right collectedness with its supports and requisites,
 bhikkhus? It is this: right view, right attitude, right speech, right action,
 right livelihood, right effort, and right remembering. The directness of mind
-furnished with these seven factors is called noble right unification of mind
+furnished with these seven factors is called noble right collectedness
 with supports, and also with requisites."
 
 ### Right View
@@ -317,9 +317,9 @@ right view, right effort, and right remembering.
 
 "For someone with right effort, right remembering comes forth.
 
-"For someone with right remembering, right unification of mind comes forth.
+"For someone with right remembering, right collectedness comes forth.
 
-"For someone with right unification of mind, right knowledge comes forth.
+"For someone with right collectedness, right knowledge comes forth.
 
 "For someone with right knowledge, right release comes forth.
 
@@ -343,7 +343,7 @@ worn away.
 development.
 
 "The same pattern applies to right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right unification of mind, right
+livelihood, right effort, right remembering, right collectedness, right
 knowledge, and right release: the corresponding wrong factor is worn away, the
 many bad and unwholesome qualities that arise because of that wrong factor are
 worn away, and through the right factor many wholesome qualities come to
@@ -390,9 +390,9 @@ brahmins of wrong effort.
 and
 brahmins of wrong remembering.
 
-"If they criticize right unification of mind, then they honor and praise
+"If they criticize right collectedness, then they honor and praise
 renunciants
-and brahmins of wrong unification of mind.
+and brahmins of wrong collectedness.
 
 "If they criticize right knowledge, then they honor and praise renunciants and
 brahmins of wrong knowledge.
@@ -431,6 +431,8 @@ Buddha had said.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>brahmin</dfn></dt>
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>dhamma</dfn></dt>
 <dd>Depending on the sentence, either the Buddha&#x27;s teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
@@ -449,6 +451,8 @@ Buddha had said.
 <dd>Acting without harming -- a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
 <dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; -- the underlying motivation a person brings to their actions.</dd>
+<dt><dfn>right collectedness</dfn></dt>
+<dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right effort</dfn></dt>
 <dd>Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.</dd>
 <dt><dfn>right livelihood</dfn></dt>
@@ -457,14 +461,10 @@ Buddha had said.
 <dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; -- keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
 <dt><dfn>right speech</dfn></dt>
 <dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
-<dt><dfn>right unification of mind</dfn></dt>
-<dd>The path factor in which the mind gathers together and becomes unified, supported and directed by the rest of the noble path. The thinking mind and the heart work as one whole; nobody forces them into a trance.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>trainee</dfn></dt>
 <dd>Someone who has entered the noble path and is still completing the training; not a beginner.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -481,7 +481,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn117-mahacattarisaka-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `86db9ead`
+- **Text last revised:** 2026-12-20 · body version `539d3272`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20117) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -503,6 +503,7 @@ Buddha had said.
 *[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[dhamma]: Depending on the sentence, either the Buddha's teaching or simply a thing, quality, or state of affairs. These texts use one word for both, and each passage makes clear which it means.
 *[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
@@ -512,14 +513,13 @@ Buddha had said.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right action]: Acting without harming -- a factor of the eightfold path.
 *[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
 *[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
 *[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
-*[right unification of mind]: The path factor in which the mind gathers together and becomes unified, supported and directed by the rest of the noble path. The thinking mind and the heart work as one whole; nobody forces them into a trance.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -216,6 +216,11 @@ All governing terms for MN 26 are covered by existing lexicon records:
   lexicon-backlog pass; see Re-audit Calls above. The `ālaya` motif
   (clinging-as-home) also now has a minor entry, `terms/minor/alaya.json`.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

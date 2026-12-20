@@ -85,6 +85,11 @@ source's abbreviation.
 - The participle `samāhita` and the verb `samādahati` follow it: `unified`
   and `unifying` in place of `composed` and `composing`.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -94,8 +99,9 @@ source's abbreviation.
   `reviews/newcomer-review-ledger.json`.
 - Automated governance review: complete; the full repository suite passed on
   2026-08-25.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-10); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-10 read was for an
+  earlier body; the December 2026 `collectedness` decision reopened it. See
+  `reviews/newcomer-review-ledger.json`.
 - Read-aloud finding, 2026-11-10: sentence 16, "ununified people do not",
   was hard to say aloud. It now reads "people who are not unified do not",
   matching the plain negative of the next line. The revised text was then

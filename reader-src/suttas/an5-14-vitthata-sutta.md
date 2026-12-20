@@ -17,14 +17,14 @@ The *five strengths* come up again and again in the texts, usually as a bare
 list. This short discourse says what each one is.
 
 They are the same five qualities as the five faculties in SN 48.10:
-confidence, energy, remembering, unification, and discernment. The two texts
+confidence, energy, remembering, collectedness, and discernment. The two texts
 define them in nearly the same words. The traditional explanation: the
 faculties are the capacities, and the strengths are those capacities once they
 hold. Then their opposites cannot shake them.
 
 Each definition is practical. Confidence is confidence in the Buddha's
 awakening. Energy is not putting down the burden. Remembering is calling to
-mind what you did and said long ago. Unification is the four mental themes.
+mind what you did and said long ago. Collectedness is the four mental themes.
 Discernment is the kind of understanding that sees things arise and pass away,
 and leads to the end of dissatisfaction.
 
@@ -35,7 +35,7 @@ and leads to the end of dissatisfaction.
 "Bhikkhus, there are these five strengths.
 
 What five? The confidence strength, the energy strength, the remembering
-strength, the unification strength, and the discernment strength.
+strength, the collectedness strength, and the discernment strength.
 
 ### The Confidence Strength
 
@@ -68,9 +68,9 @@ and they recall and call to mind what was done and said long ago.
 
 Bhikkhus, this is called the remembering strength.
 
-### The Unification Strength
+### The Collectedness Strength
 
-And what is the unification strength, bhikkhus?
+And what is the collectedness strength, bhikkhus?
 
 A noble disciple, quite secluded from sensuality, secluded from unwholesome
 dhammas, enters and remains in the first mental theme, with thinking and
@@ -78,7 +78,7 @@ pondering, and with rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+thinking and pondering, with rejoicing and satisfaction born of collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body. They enter and
@@ -90,7 +90,7 @@ ending of gladness and distress, they enter and remain in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-Bhikkhus, this is called the unification strength.
+Bhikkhus, this is called the collectedness strength.
 
 ### The Discernment Strength
 
@@ -125,6 +125,8 @@ The fourth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
@@ -134,7 +136,7 @@ The fourth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>five strengths</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pañca balāni&quot; -- confidence, energy, remembering, unification, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
+<dd>This project&#x27;s rendering of &quot;pañca balāni&quot; -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>mental theme</dfn></dt>
@@ -146,11 +148,9 @@ The fourth discourse is finished.
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>singleness of mind</dfn></dt>
-<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).</dd>
+<dd>The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
-<dt><dfn>unification</dfn></dt>
-<dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wearing away</dfn></dt>
@@ -167,7 +167,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-14-vitthata-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `98c6bcd7`
+- **Text last revised:** 2026-12-20 · body version `e2867ac3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.14) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -191,19 +191,19 @@ The fourth discourse is finished.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
-*[five strengths]: This project's rendering of "pañca balāni" -- confidence, energy, remembering, unification, and discernment. The same five qualities as the five faculties, named as strengths.
+*[five strengths]: This project's rendering of "pañca balāni" -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
-*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from unification of mind (samādhi).
+*[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
-*[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

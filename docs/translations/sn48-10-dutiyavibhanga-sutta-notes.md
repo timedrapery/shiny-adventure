@@ -152,6 +152,11 @@ surface quote text the source writes out in full.
   best-ranked candidate left standing once the repair work was done: two
   orphan majors in 297 words, the best ratio in the audit.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

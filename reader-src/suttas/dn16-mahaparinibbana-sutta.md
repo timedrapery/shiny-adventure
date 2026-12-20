@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,253 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,193 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -19,7 +19,7 @@ Kusinārā, teaching along the way, and he dies there.
 
 The text has six parts. The first parts are a journey. The Buddha teaches the
 conditions that keep a community strong. In town after town he repeats one
-short teaching: ethics, unification of mind, and wisdom. At Vesālī he
+short teaching: ethics, collectedness, and wisdom. At Vesālī he
 falls ill, and he tells the monks to be their own island, with the Dhamma as
 their island.
 
@@ -344,7 +344,7 @@ expect only growth, not decline.
 As long as the bhikkhus develop the relaxation awakening factor, they can
 expect only growth, not decline.
 
-As long as the bhikkhus develop the unification-of-mind awakening factor,
+As long as the bhikkhus develop the collectedness awakening factor,
 they can expect only growth, not decline.
 
 As long as the bhikkhus develop the dynamic-balance awakening factor, they
@@ -416,7 +416,7 @@ can expect only growth, not decline.
 
 Some conduct is unbroken, untorn, unspotted, and unblemished. It frees a
 person. Wise people praise it. It is not held onto wrongly, and it leads to
-unification of mind. As long as the bhikkhus share such conduct with their
+collectedness. As long as the bhikkhus share such conduct with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
@@ -434,9 +434,9 @@ expect only growth, not decline."
 While the Buddha was staying near Rājagaha on the Vulture's Peak, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -454,9 +454,9 @@ Then the Buddha went to Ambalaṭṭhikā together with a large bhikkhu sangha.
 There he stayed in the royal rest house. While he was staying there, he
 often gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -553,9 +553,9 @@ he has awoken to the unsurpassed full awakening."
 While the Buddha was staying at Nāḷandā in Pāvārika's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -839,9 +839,9 @@ on to say:
 While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -1005,7 +1005,7 @@ They have verified confidence in the Saṅgha:
 
 They have the conduct that the noble ones love. That conduct is unbroken,
 untorn, unspotted, and unblemished. It frees a person. Wise people praise it.
-It is not held onto wrongly, and it leads to unification of mind.
+It is not held onto wrongly, and it leads to collectedness.
 
 This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
 disciple who has it could, if they wished, declare of themselves:
@@ -1018,9 +1018,9 @@ bound for awakening.'"
 While the Buddha was staying at Nātika in the brick house, he often gave this
 Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -1165,9 +1165,9 @@ up from his seat and left.
 While the Buddha was staying at Vesālī in Ambapālī's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -1234,7 +1234,7 @@ by being strapped together.
 
 Ānanda, there are times when the Tathāgata gives no attention to any signs,
 and certain feelings are quenched. Then he enters and lives in the
-signless unification of mind. At those times the Tathāgata's body is more
+signless collectedness. At those times the Tathāgata's body is more
 comfortable.
 
 ### Be Your Own Island
@@ -1466,7 +1466,7 @@ saying at that time:
 
 > "The sage gave up the putting-together of becoming,
 > the measured and the unmeasured, the source of existence.
-> Delighting within, unified,
+> Delighting within, collected,
 > he burst the shell of self-existence like armor."
 
 ### Eight Causes of a Great Earthquake
@@ -2223,7 +2223,7 @@ on to say:
 >
 > Be heedful, bhikkhus,
 > remembering, and of good conduct.
-> With your intentions well unified,
+> With your intentions well collected,
 > look after your own mind.
 >
 > Whoever lives heedfully
@@ -2256,7 +2256,7 @@ have wandered and roamed for such a long time. Which four?
 Bhikkhus, because we did not understand and penetrate noble conduct, you and I
 have wandered and roamed for such a long time.
 
-Because we did not understand and penetrate noble unification of mind, you and
+Because we did not understand and penetrate noble collectedness, you and
 I have wandered and roamed for such a long time.
 
 Because we did not understand and penetrate noble discernment, you and I have
@@ -2266,7 +2266,7 @@ Because we did not understand and penetrate noble release, you and I have
 wandered and roamed for such a long time.
 
 But now, bhikkhus, noble conduct has been understood and penetrated. Noble
-unification of mind has been understood and penetrated. Noble discernment has
+collectedness has been understood and penetrated. Noble discernment has
 been understood and penetrated. Noble release has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
 becoming is worn away. Now there is no more renewed becoming."
@@ -2274,7 +2274,7 @@ becoming is worn away. Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Conduct, unification of mind, discernment,
+> "Conduct, collectedness, discernment,
 > and unsurpassed release:
 > these things were understood
 > by Gotama the renowned.
@@ -2287,9 +2287,9 @@ on to say:
 While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -2396,9 +2396,9 @@ Bhikkhus, you should remember these four great references."
 While the Buddha was staying at Bhoganagara at the Ānanda shrine, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -3850,7 +3850,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > to the world systems beyond.
 
 <details class="reader-terms">
-<summary>Words used in this translation (76)</summary>
+<summary>Words used in this translation (75)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -3880,6 +3880,8 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conditioned</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
 <dt><dfn>conduct</dfn></dt>
@@ -3895,7 +3897,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>faculties</dfn></dt>
-<dd>The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.</dd>
+<dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>far shore</dfn></dt>
@@ -3909,7 +3911,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.</dd>
 <dt><dfn>five strengths</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pañca balāni&quot; -- confidence, energy, remembering, unification, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
+<dd>This project&#x27;s rendering of &quot;pañca balāni&quot; -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -3943,7 +3945,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
-<dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right unification of mind.</dd>
+<dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>noble truth</dfn></dt>
 <dd>One of four core observations this teaching rests on. It is true not because you must take it on faith, but because you can check it against direct experience.</dd>
 <dt><dfn>not-self</dfn></dt>
@@ -3967,7 +3969,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>rejoicing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>relaxation</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into unification of mind.</dd>
+<dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>release of mind</dfn></dt>
 <dd>Release described from the mind or heart side of experience, often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
@@ -3994,10 +3996,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>trainee</dfn></dt>
 <dd>Someone who has entered the noble path and is still completing the training; not a beginner.</dd>
-<dt><dfn>unification</dfn></dt>
-<dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>wearing away</dfn></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -4012,7 +4010,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `2b793605`
+- **Text last revised:** 2026-12-20 · body version `b2876856`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4042,6 +4040,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
 *[conduct]: This project's rendering of "sīla", often translated "morality" or "virtue". It means how a person actually behaves. The rest of the practice grows from it; it is not a set of rules to obey.
 *[conscience]: This project's rendering of "hiri" -- the inward ethical sense that recoils from an action because it would violate one's integrity. It does not mean guilt or toxic shame.
@@ -4049,14 +4048,14 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
-*[faculties]: The capacities used in practice, especially confidence, energy, remembering, unification of mind, and discernment. You can train them and bring them into balance.
+*[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five hindrances]: The five things that reliably hinder the mind and pull it off task: sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: self-view, doubt, grasping at rules and observances, sensual passion, and aversion.
-*[five strengths]: This project's rendering of "pañca balāni" -- confidence, energy, remembering, unification, and discernment. The same five qualities as the five faculties, named as strengths.
+*[five strengths]: This project's rendering of "pañca balāni" -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[going forth]: Leaving household life to live as a monastic.
@@ -4073,7 +4072,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[moral caution]: This project's rendering of "ottappa" -- alertness to the harm and consequences of an unwholesome action. It is the outward-looking partner of conscience, not ordinary fear.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
-*[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right unification of mind.
+*[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[noble truth]: One of four core observations this teaching rests on. It is true not because you must take it on faith, but because you can check it against direct experience.
 *[not-self]: This project's rendering of "anattā". It does not claim that you don't exist. It says that, when you actually look, nothing in experience holds up as a fixed self you could own.
 *[nāgas]: Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.
@@ -4085,7 +4084,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
-*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into unification of mind.
+*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
 *[release of mind]: Release described from the mind or heart side of experience, often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of mind rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
@@ -4099,8 +4098,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.
-*[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

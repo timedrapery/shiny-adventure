@@ -10,7 +10,7 @@
   edition of the Vipassana Research Institute (Dīgha Nikāya, Mahāvagga,
   "3. Mahāparinibbānasuttaṃ"), read from <https://tipitaka.org/romn/>.
 - House choices that most affect this sutta: `sīla` is rendered `conduct`;
-  `samādhi` is rendered `unification of mind`; `paññā` is rendered
+  `samādhi` is rendered `collectedness`; `paññā` is rendered
   `discernment`; `sati` is rendered `remembering`; `satipaṭṭhāna` is rendered
   `establishment of sati`; `āsava` is rendered `outflow`; `nīvaraṇa` is
   rendered `hindrance`; `taṇhā` is rendered `ignorant wanting`; `saññā` is
@@ -320,7 +320,7 @@ expect only growth, not decline.
 As long as the bhikkhus develop the relaxation awakening factor, they can
 expect only growth, not decline.
 
-As long as the bhikkhus develop the unification-of-mind awakening factor,
+As long as the bhikkhus develop the collectedness awakening factor,
 they can expect only growth, not decline.
 
 As long as the bhikkhus develop the dynamic-balance awakening factor, they
@@ -392,7 +392,7 @@ can expect only growth, not decline.
 
 Some conduct is unbroken, untorn, unspotted, and unblemished. It frees a
 person. Wise people praise it. It is not held onto wrongly, and it leads to
-unification of mind. As long as the bhikkhus share such conduct with their
+collectedness. As long as the bhikkhus share such conduct with their
 companions in the spiritual life, both in public and in private, they can
 expect only growth, not decline.
 
@@ -410,9 +410,9 @@ expect only growth, not decline."
 While the Buddha was staying near Rājagaha on the Vulture's Peak, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -430,9 +430,9 @@ Then the Buddha went to Ambalaṭṭhikā together with a large bhikkhu sangha.
 There he stayed in the royal rest house. While he was staying there, he
 often gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -529,9 +529,9 @@ he has awoken to the unsurpassed full awakening."
 While the Buddha was staying at Nāḷandā in Pāvārika's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great
 fruit and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming,
 and the outflow of ignorance."
@@ -815,9 +815,9 @@ on to say:
 While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -981,7 +981,7 @@ They have verified confidence in the Saṅgha:
 
 They have the conduct that the noble ones love. That conduct is unbroken,
 untorn, unspotted, and unblemished. It frees a person. Wise people praise it.
-It is not held onto wrongly, and it leads to unification of mind.
+It is not held onto wrongly, and it leads to collectedness.
 
 This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
 disciple who has it could, if they wished, declare of themselves:
@@ -994,9 +994,9 @@ bound for awakening.'"
 While the Buddha was staying at Nātika in the brick house, he often gave this
 Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -1141,9 +1141,9 @@ up from his seat and left.
 While the Buddha was staying at Vesālī in Ambapālī's mango grove, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -1210,7 +1210,7 @@ by being strapped together.
 
 Ānanda, there are times when the Tathāgata gives no attention to any signs,
 and certain feelings are quenched. Then he enters and lives in the
-signless unification of mind. At those times the Tathāgata's body is more
+signless collectedness. At those times the Tathāgata's body is more
 comfortable.
 
 ### Be Your Own Island
@@ -1442,7 +1442,7 @@ saying at that time:
 
 > "The sage gave up the putting-together of becoming,
 > the measured and the unmeasured, the source of existence.
-> Delighting within, unified,
+> Delighting within, collected,
 > he burst the shell of self-existence like armor."
 
 ### Eight Causes of a Great Earthquake
@@ -2199,7 +2199,7 @@ on to say:
 >
 > Be heedful, bhikkhus,
 > remembering, and of good conduct.
-> With your intentions well unified,
+> With your intentions well collected,
 > look after your own mind.
 >
 > Whoever lives heedfully
@@ -2232,7 +2232,7 @@ have wandered and roamed for such a long time. Which four?
 Bhikkhus, because we did not understand and penetrate noble conduct, you and I
 have wandered and roamed for such a long time.
 
-Because we did not understand and penetrate noble unification of mind, you and
+Because we did not understand and penetrate noble collectedness, you and
 I have wandered and roamed for such a long time.
 
 Because we did not understand and penetrate noble discernment, you and I have
@@ -2242,7 +2242,7 @@ Because we did not understand and penetrate noble release, you and I have
 wandered and roamed for such a long time.
 
 But now, bhikkhus, noble conduct has been understood and penetrated. Noble
-unification of mind has been understood and penetrated. Noble discernment has
+collectedness has been understood and penetrated. Noble discernment has
 been understood and penetrated. Noble release has been understood and
 penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
 becoming is worn away. Now there is no more renewed becoming."
@@ -2250,7 +2250,7 @@ becoming is worn away. Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Conduct, unification of mind, discernment,
+> "Conduct, collectedness, discernment,
 > and unsurpassed release:
 > these things were understood
 > by Gotama the renowned.
@@ -2263,9 +2263,9 @@ on to say:
 While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
 to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."
@@ -2372,9 +2372,9 @@ Bhikkhus, you should remember these four great references."
 While the Buddha was staying at Bhoganagara at the Ānanda shrine, he often
 gave this Dhamma talk to the bhikkhus:
 
-"This is conduct. This is unification of mind. This is discernment.
-Unification of mind that is steeped in conduct bears great fruit and great
-benefit. Discernment that is steeped in unification of mind bears great fruit
+"This is conduct. This is collectedness. This is discernment.
+Collectedness that is steeped in conduct bears great fruit and great
+benefit. Discernment that is steeped in collectedness bears great fruit
 and great benefit. A mind that is steeped in discernment is completely
 released from the outflows: the sensual outflow, the outflow of becoming, and
 the outflow of ignorance."

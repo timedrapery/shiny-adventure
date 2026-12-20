@@ -51,7 +51,7 @@ Bhikkhus, a bhikkhu develops:
   on quenching, culminating in relinquishment;
 - the relaxation awakening factor, based on seclusion, based on fading, based
   on quenching, culminating in relinquishment;
-- the unification awakening factor, based on seclusion, based on fading, based
+- the collectedness awakening factor, based on seclusion, based on fading, based
   on quenching, culminating in relinquishment;
 - the dynamic-balance awakening factor, based on seclusion, based on fading,
   based on quenching, culminating in relinquishment.

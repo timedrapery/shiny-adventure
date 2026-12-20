@@ -24,7 +24,7 @@ example phrases carried by the records themselves.
 | Governed surfaces | 1035 |
 | Ungoverned surfaces | 2395 |
 | Coverage by surface | 30.2% |
-| Coverage by occurrence | 53.1% |
+| Coverage by occurrence | 53.5% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -144,7 +144,7 @@ state is visible rather than inferred from silence.
 | --- | --- |
 | Surfaces in the cohort | 12 |
 | Source fidelity signed off | 0 |
-| Human read-aloud complete | 6 |
+| Human read-aloud complete | 4 |
 | Newcomer reviews recorded | 0 |
 | Newcomer reviews counting for the current body | 0 |
 | Surfaces validated | 0 |

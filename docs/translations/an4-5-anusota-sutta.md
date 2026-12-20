@@ -10,7 +10,7 @@
 - `tiṇṇo pāraṅgato` is rendered `crossed over, gone to the far shore`,
   preserving completed-crossing language rather than replacing it with an
   abstract word such as "liberated."
-- `sati` is `remembering`; `samāhita` is expressed through `unified`.
+- `sati` is `remembering`; `samāhita` is expressed through `collected`.
 
 ## Translation
 
@@ -85,7 +85,7 @@ Such a person is said to go against the stream.
 
 Someone who has abandoned five stains,
 a fully developed trainee who cannot fall back,
-master of their heart, with their faculties unified,
+master of their heart, with their faculties collected,
 is called a person who stands firm.
 
 Whoever has fully understood things high and low

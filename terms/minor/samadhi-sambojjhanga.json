@@ -3,7 +3,7 @@
   "normalized_term": "samadhi-sambojjhanga",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "unification awakening factor",
+  "preferred_translation": "collectedness awakening factor",
   "definition": "One of the seven awakening factors, named here in its specific form.",
   "status": "reviewed",
   "literal_meaning": "awakening factor of unification",
@@ -12,5 +12,8 @@
     "meditative-development",
     "mental-qualities"
   ],
-  "version_notes": "Revised 2026-11-08 by explicit editorial decision to follow Dhammarato's spoken usage in the 2014–2026 talk transcripts: follows the samādhi headword in its compact form."
+  "version_notes": "Revised 2026-11-08 by explicit editorial decision to follow Dhammarato's spoken usage in the 2014–2026 talk transcripts: follows the samādhi headword in its compact form.",
+  "alternative_translations": [
+    "unification awakening factor"
+  ]
 }

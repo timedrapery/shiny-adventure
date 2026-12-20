@@ -4,8 +4,9 @@
   "entry_type": "minor",
   "part_of_speech": "verb",
   "literal_meaning": "puts together, gathers",
-  "preferred_translation": "unifies",
+  "preferred_translation": "collects",
   "alternative_translations": [
+    "unifies",
     "composes"
   ],
   "discouraged_translations": [
@@ -21,7 +22,7 @@
   "example_phrases": [
     {
       "pali": "samādahaṁ cittaṁ",
-      "translation": "unifying the heart",
+      "translation": "collecting the heart",
       "notes": "Step 11 of ānāpānasati.",
       "source": "MN 118"
     }

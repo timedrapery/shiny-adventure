@@ -3,7 +3,7 @@
   "normalized_term": "animitta-cetosamadhi",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "signless unification of mind",
+  "preferred_translation": "signless collectedness",
   "definition": "Unification of mind governed by the signless side of the emptiness / signless / wishless family.",
   "notes": "Keep this compound tied to animitta's signless force rather than turning it into vague imageless or blank meditation language.",
   "status": "reviewed",
@@ -21,15 +21,18 @@
   "example_phrases": [
     {
       "pali": "bhikkhu sabbanimittānaṁ amanasikārā animittaṁ cetosamādhiṁ upasampajja viharati",
-      "translation": "by not attending to any signs, a bhikkhu enters and remains in the signless unification of mind",
+      "translation": "by not attending to any signs, a bhikkhu enters and remains in the signless collectedness",
       "notes": "MN 43 defines the signless release of mind by this attainment.",
       "source": "MN 43"
     },
     {
       "pali": "animittaṁ cetosamādhiṁ paṭicca manasi karoti ekattaṁ",
-      "translation": "attends to the oneness that depends on the signless unification of mind",
+      "translation": "attends to the oneness that depends on the signless collectedness",
       "notes": "MN 121's last step before the outflows are seen to be absent.",
       "source": "MN 121"
     }
+  ],
+  "alternative_translations": [
+    "signless unification of mind"
   ]
 }

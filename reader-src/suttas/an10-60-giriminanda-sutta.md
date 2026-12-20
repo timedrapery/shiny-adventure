@@ -229,8 +229,8 @@ train like this: 'I will breathe out experiencing the heart.'
 They train like this: 'I will breathe in gladdening the heart.' They
 train like this: 'I will breathe out gladdening the heart.'
 
-They train like this: 'I will breathe in unifying the heart.' They
-train like this: 'I will breathe out unifying the heart.'
+They train like this: 'I will breathe in collecting the heart.' They
+train like this: 'I will breathe out collecting the heart.'
 
 They train like this: 'I will breathe in releasing the heart.' They
 train like this: 'I will breathe out releasing the heart.'
@@ -315,7 +315,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c8420b41`
+- **Text last revised:** 2026-12-20 · body version `e9dbc0a4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

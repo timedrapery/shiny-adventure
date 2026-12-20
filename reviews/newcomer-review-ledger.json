@@ -55,7 +55,7 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
+        "status": "pending",
         "body_sha256": "f7169dd225fb465f4cd7d88207fedf8283bfd4a93d3a66e930224054e3398b50",
         "reviewers": [
           {
@@ -65,7 +65,8 @@
             "observations": [],
             "note": "Full text read aloud after sentence 2 was revised; nothing caught. An earlier full read of the previous body the same day found sentence 2 ('among the Sakyans, near a Sakyan town called Nagaraka') repetitive, which prompted the revision."
           }
-        ]
+        ],
+        "reopened_note": "Reopened 2026-12-20: the body changed when the December 2026 house term decisions were applied (samādhi is now collectedness). The reviewers below read the earlier body; a fresh read-aloud of the current text is needed."
       },
       "newcomer_reviews": []
     },
@@ -130,7 +131,7 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
+        "status": "pending",
         "body_sha256": "624d05878e5fd1f91de55f8ef2a6a17782b5afaa27488f3320968ead470a774e",
         "reviewers": [
           {
@@ -140,7 +141,8 @@
             "observations": [],
             "note": "Full text read aloud after sentence 16 was revised; nothing caught. An earlier full read of the previous body the same day found sentence 16 ('ununified people do not') hard to say, which prompted the revision."
           }
-        ]
+        ],
+        "reopened_note": "Reopened 2026-12-20: the body changed when the December 2026 house term decisions were applied (samādhi is now collectedness). The reviewers below read the earlier body; a fresh read-aloud of the current text is needed."
       },
       "newcomer_reviews": []
     },

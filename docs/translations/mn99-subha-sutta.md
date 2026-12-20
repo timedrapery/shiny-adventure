@@ -295,7 +295,7 @@ delight apart from sensuality and apart from unskillful dhammas.
 Again, with the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
 without thinking and pondering, with rejoicing and satisfaction born of
-unification. This too is delight apart from sensuality and apart from
+collectedness. This too is delight apart from sensuality and apart from
 unskillful dhammas."
 
 ### A Sixth Ground For Merit

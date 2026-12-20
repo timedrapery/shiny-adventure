@@ -7,7 +7,7 @@
 
 *SN 51.13, the Chandasamādhi Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 493 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 485 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,10 +27,10 @@ it everywhere else in the collection.
 
 ## Translation
 
-### Unification Through Desire
+### Collectedness Through Desire
 
-"Bhikkhus, if a bhikkhu gains unification of mind in dependence on desire, gains
-directness of heart, this is called unification through desire.
+"Bhikkhus, if a bhikkhu gains collectedness in dependence on desire, gains
+directness of heart, this is called collectedness through desire.
 
 They generate desire for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
@@ -51,16 +51,16 @@ themselves.
 
 These are called the exertion conditioners.
 
-So there is this desire, and this unification through desire, and these exertion
+So there is this desire, and this collectedness through desire, and these exertion
 conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through desire
+Bhikkhus, this is called the basis of power that has collectedness through desire
 together with the exertion conditioners.
 
-### Unification Through Energy
+### Collectedness Through Energy
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on energy, gains
-directness of heart, this is called unification through energy.
+Bhikkhus, if a bhikkhu gains collectedness in dependence on energy, gains
+directness of heart, this is called collectedness through energy.
 
 They generate desire for the non-arising of unarisen ... they generate desire
 for the continuation, non-confusion, increase, abundance, development, and
@@ -69,16 +69,16 @@ take hold of the heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this energy, and this unification through energy, and these exertion
+So there is this energy, and this collectedness through energy, and these exertion
 conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through energy
+Bhikkhus, this is called the basis of power that has collectedness through energy
 together with the exertion conditioners.
 
-### Unification Through the Heart
+### Collectedness Through the Heart
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on the heart,
-gains directness of heart, this is called unification through the
+Bhikkhus, if a bhikkhu gains collectedness in dependence on the heart,
+gains directness of heart, this is called collectedness through the
 heart.
 
 They generate desire for the non-arising of unarisen harmful ... they generate
@@ -88,16 +88,16 @@ energy, take hold of the heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this heart, and this unification through the heart,
+So there is this heart, and this collectedness through the heart,
 and these exertion conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through the
+Bhikkhus, this is called the basis of power that has collectedness through the
 heart together with the exertion conditioners.
 
-### Unification Through Investigation
+### Collectedness Through Investigation
 
-Bhikkhus, if a bhikkhu gains unification of mind in dependence on investigation,
-gains directness of heart, this is called unification through
+Bhikkhus, if a bhikkhu gains collectedness in dependence on investigation,
+gains directness of heart, this is called collectedness through
 investigation.
 
 They generate desire for the non-arising of unarisen harmful, unwholesome
@@ -109,25 +109,23 @@ heart, and exert themselves.
 
 These are called the exertion conditioners.
 
-So there is this investigation, and this unification through investigation, and
+So there is this investigation, and this collectedness through investigation, and
 these exertion conditioners.
 
-Bhikkhus, this is called the basis of power that has unification through
+Bhikkhus, this is called the basis of power that has collectedness through
 investigation together with the exertion conditioners."
 
 <details class="reader-terms">
-<summary>Words used in this translation (7)</summary>
+<summary>Words used in this translation (6)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
-<dt><dfn>unification</dfn></dt>
-<dd>Short for unification of mind (samādhi) inside a longer phrase, such as &quot;born of unification&quot; or &quot;the faculty of unification.&quot;</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -140,7 +138,7 @@ investigation together with the exertion conditioners."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn51-13-chandasamadhi-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `bcc9fa51`
+- **Text last revised:** 2026-12-20 · body version `79e7a72a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2051.13) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -157,8 +155,7 @@ investigation together with the exertion conditioners."
 
 
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
-*[unification]: Short for unification of mind (samādhi) inside a longer phrase, such as "born of unification" or "the faculty of unification."
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.

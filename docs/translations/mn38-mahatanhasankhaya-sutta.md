@@ -727,7 +727,7 @@ thinking and pondering, and with rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+thinking and pondering, with rejoicing and satisfaction born of collectedness.
 
 With the fading of rejoicing they remain in dynamic balance, remembering and
 clearly knowing, and experience satisfaction in the body, and they enter and

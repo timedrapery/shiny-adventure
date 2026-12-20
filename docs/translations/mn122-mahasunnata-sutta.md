@@ -10,7 +10,7 @@
   data. The passages the source abbreviates are written out in full.
 - House choices that most affect this sutta: `suññatā` is rendered
   `emptiness`; `nimitta` is `sign`; `āneñja` is `the imperturbable`; `citta`
-  is `heart`; `samādhi` is `unification`; `sampajāna` is `clearly knowing`;
+  is `heart`; `samādhi` is `collectedness`; `sampajāna` is `clearly knowing`;
   `sukha` is `satisfaction`; `appicchatā` is `fewness of wishes`, `paviveka`
   `deep seclusion`, and `asaṁsagga` `non-entanglement`; `upaddava` is
   `ruin`; and the mental themes, the ten topics of talk, and the five
@@ -90,10 +90,10 @@ sending them on their way.
 
 So, Ānanda, if a bhikkhu should wish, 'May I enter and remain in emptiness
 internally,' they should steady their heart within, settle it, make it single,
-and unify it.
+and collect it.
 
 And how does a bhikkhu steady the heart within, settle it, make it single, and
-unify it?
+collect it?
 
 Ānanda, quite secluded from sensuality, secluded from unwholesome dhammas, a
 bhikkhu enters and remains in the first mental theme, with thinking and
@@ -101,7 +101,7 @@ pondering, and with rejoicing and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme, without
-thinking and pondering, with rejoicing and satisfaction born of unification.
+thinking and pondering, with rejoicing and satisfaction born of collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering and
 clearly knowing, and they experience satisfaction in the body. They enter and
@@ -114,7 +114,7 @@ theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 Ānanda, this is how a bhikkhu steadies the heart within, settles it, makes it
-single, and unifies it.
+single, and collects it.
 
 ### Attending to Emptiness
 
@@ -148,7 +148,7 @@ imperturbable, does not become clear, does not settle, and is not released.' In
 this way they clearly know it.
 
 Then, Ānanda, that bhikkhu should steady their heart within, settle it, make
-it single, and unify it in that same earlier sign of unification.
+it single, and collect it in that same earlier sign of collectedness.
 
 They attend to emptiness internally. As they attend to emptiness internally,
 their heart leaps forward into emptiness internally, becomes clear, settles,
@@ -212,7 +212,7 @@ In this way they clearly know it.
 heart come free of hindrances, and that leads only to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on conduct, on unification, on discernment, on release, and on the
+energy, on conduct, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. I will engage in talk like that.' In this way
 they clearly know it.
 
@@ -300,7 +300,7 @@ But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
 come free of hindrances, and that leads only to disenchantment, fading,
 cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on conduct, on unification, on discernment, on release, and on the
+energy, on conduct, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. It is for the sake of talk like that, Ānanda,
 that a disciple is worthy to follow the teacher, even when told to go away.
 

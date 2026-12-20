@@ -13,13 +13,13 @@
   rendered `grasping`; `pañcupādānakkhandhā` is rendered `five
   grasped-at heaps`; `vedanā` is rendered `feeling`; `saññā` is rendered
   `recognition`; `viññāṇa` is rendered `knowing`; `samādhi` is rendered
-  `unification of mind`; `ekaggatā` is rendered `directness`; `sati` is rendered
+  `collectedness`; `ekaggatā` is rendered `directness`; `sati` is rendered
   `remembering`; `taṇhā` is rendered `ignorant wanting`; and `nirodha` is
   rendered `quenching` except in the governed technical compound `attainment
   of cessation`.
 - This edition treats MN 44 as a control passage for the relation between
   identity, the five grasped-at heaps, the path factors, the three training
-  heaps, unification of mind, cessation attainment, feeling, and release.
+  heaps, collectedness, cessation attainment, feeling, and release.
 - This is the first stable study edition of the repository's MN 44 translation
   surface.
 
@@ -96,7 +96,7 @@ What does the Buddha call how to quench identity again?"
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind
+- right collectedness
 
 This, friend Visākha, is what the Buddha calls how to quench identity again."
 
@@ -172,7 +172,7 @@ This, friend Visākha, is how identity view does not come to be."
 - right livelihood
 - right effort
 - right remembering
-- right unification of mind"
+- right collectedness"
 
 "Ayye, is the noble eightfold path conditioned or unconditioned?"
 
@@ -187,25 +187,24 @@ path. Rather, the noble eightfold path is included within the three heaps.
 Right speech, right action, and right livelihood are included within the
 conduct heap.
 
-Right effort, right remembering, and right unification of mind are included
-within the unification heap.
+Right effort, right remembering, and right collectedness are included
+within the collectedness heap.
 
 Right view and right attitude are included within the discernment heap."
 
-### Unification of Mind
+### Collectedness
 
-"Ayye, what is unification of mind? What dhammas are signs of unification of mind?
-What dhammas are its equipment? What is the development of unification of
-mind?"
+"Ayye, what is collectedness? What dhammas are signs of collectedness?
+What dhammas are its equipment? What is the development of collectedness?"
 
-"Friend Visākha, directness of the heart is unification of mind.
+"Friend Visākha, directness of the heart is collectedness.
 
-The four establishments of sati are signs of unification of mind.
+The four establishments of sati are signs of collectedness.
 
 The four right exertions are its equipment.
 
 The repetition, development, and making-much of these same dhammas is the
-development of unification of mind here."
+development of collectedness here."
 
 ### Three Conditioners
 

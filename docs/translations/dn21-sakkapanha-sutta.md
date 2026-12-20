@@ -137,7 +137,7 @@ and love:
 > may it ripen for me together with you.
 
 > "As the Sakyan son, through mental theme,
-> unified, wise, and remembering,
+> collected, wise, and remembering,
 > the sage, seeks the deathless,
 > so I seek you, Lady Sunshine.
 
@@ -225,7 +225,7 @@ could not come.
 
 "Bhante, at one time the Buddha was staying near Sāvatthī, in the Saḷaḷa
 hut. I went to Sāvatthī to see the Buddha. At that time the Buddha was
-sitting in a certain unification of mind. Bhūjati, a servant of the great
+sitting in a certain collectedness. Bhūjati, a servant of the great
 king Vessavaṇa, was attending on the Buddha, standing with her palms joined,
 paying homage. I said to Bhūjati, 'Sister, greet the Buddha for me: "Bhante,
 Sakka, lord of devas, with his ministers and retinue, bows his head at the
@@ -234,15 +234,14 @@ Buddha's feet."'
 "When I had said this, Bhūjati said to me, 'Good sir, it is not the right
 time to see the Buddha. The Buddha is in seclusion.'
 
-"'Well then, sister, when the Buddha has come out of that unification of
-mind, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
+"'Well then, sister, when the Buddha has come out of that collectedness, greet the Buddha with my words: "Bhante, Sakka, lord of devas, with his
 ministers and retinue, bows his head at the Buddha's feet."'
 
 "I hope that sister greeted the Buddha for me, Bhante? Does the Buddha
 remember what that sister said?"
 
 "Lord of devas, that sister did greet me, and I remember what she said. In
-fact, I came out of that unification of mind at the sound of your chariot
+fact, I came out of that collectedness at the sound of your chariot
 wheels."
 
 "Bhante, I heard this from the devas who were reborn in the host of the
@@ -359,7 +358,7 @@ But one deva stayed settled in sensuality.
 > "'Of those three, one still lives here,
 > settled in the host of gandhabbas.
 > But two follow the path to awakening.
-> Unified in mind, they look down even on the devas.
+> Collected in mind, they look down even on the devas.
 
 > "'Such is the teaching of the Dhamma here
 > that no disciple has any doubt about it.

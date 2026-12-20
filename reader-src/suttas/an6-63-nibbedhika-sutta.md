@@ -7,7 +7,7 @@
 
 *AN 6.63, the Nibbedhika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,957 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,945 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -109,7 +109,7 @@ And what is the quenching of sensuality?
 Bhikkhus, the quenching of contact is the quenching of sensuality. And this
 noble eightfold path is how to quench sensuality again: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
-remembering, right unification of mind.
+remembering, right collectedness.
 
 When a noble disciple understands sensuality this way, understands where it
 comes from this way, understands the differences among its kinds this way,
@@ -150,7 +150,7 @@ And what is the quenching of feeling?
 Bhikkhus, the quenching of contact is the quenching of feeling. And
 this noble eightfold path is how to quench feeling again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right unification of mind.
+right remembering, right collectedness.
 
 When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
@@ -188,7 +188,7 @@ And what is the quenching of recognition?
 Bhikkhus, the quenching of contact is the quenching of recognition. And this
 noble eightfold path is how to quench recognition again: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
-remembering, right unification of mind.
+remembering, right collectedness.
 
 When a noble disciple understands recognition this way, and so on through to
 how to quench it again, then they understand this
@@ -227,7 +227,7 @@ And what is the quenching of the outflows?
 The quenching of ignorance, bhikkhus, is the quenching of the outflows. And
 this noble eightfold path is how to quench the outflows again: right view,
 right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right unification of mind.
+right remembering, right collectedness.
 
 When a noble disciple understands the outflows this way, and so on through to
 how to quench them again, then they understand this
@@ -265,7 +265,7 @@ And what is the quenching of action?
 Bhikkhus, the quenching of contact is the quenching of action. And this noble
 eightfold path is how to quench action again:
 right view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right unification of mind.
+effort, right remembering, right collectedness.
 
 When a noble disciple understands action this way, and so on through to how to
 quench it again, then they understand this penetrating spiritual life as the
@@ -313,7 +313,7 @@ And what is the quenching of dissatisfaction?
 The quenching of ignorant wanting, bhikkhus, is the quenching of
 dissatisfaction. And this noble eightfold path is how to quench dissatisfaction
 again: right view, right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right unification of mind.
+livelihood, right effort, right remembering, right collectedness.
 
 When a noble disciple understands dissatisfaction this way, understands where
 it comes from this way, understands the differences among its kinds this way,
@@ -362,7 +362,7 @@ The ninth discourse is finished.
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
-<dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right unification of mind.</dd>
+<dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>outflow</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsava&quot; -- a deep-running habit that keeps seeping out and driving behaviour. Often translated &quot;taint&quot; or &quot;defilement.&quot;</dd>
 <dt><dfn>outflows</dfn></dt>
@@ -375,6 +375,8 @@ The ninth discourse is finished.
 <dd>Acting without harming -- a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
 <dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; -- the underlying motivation a person brings to their actions.</dd>
+<dt><dfn>right collectedness</dfn></dt>
+<dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right effort</dfn></dt>
 <dd>Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.</dd>
 <dt><dfn>right livelihood</dfn></dt>
@@ -383,8 +385,6 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; -- keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
 <dt><dfn>right speech</dfn></dt>
 <dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
-<dt><dfn>right unification of mind</dfn></dt>
-<dd>The path factor in which the mind gathers together and becomes unified, supported and directed by the rest of the noble path. The thinking mind and the heart work as one whole; nobody forces them into a trance.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>spiritual life</dfn></dt>
@@ -399,7 +399,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3458127e`
+- **Text last revised:** 2026-12-20 · body version `1f8f3cf3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -427,18 +427,18 @@ The ninth discourse is finished.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
-*[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right unification of mind.
+*[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[right action]: Acting without harming -- a factor of the eightfold path.
 *[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
 *[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
 *[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
-*[right unification of mind]: The path factor in which the mind gathers together and becomes unified, supported and directed by the rest of the noble path. The thinking mind and the heart work as one whole; nobody forces them into a trance.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

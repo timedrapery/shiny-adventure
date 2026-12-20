@@ -3,8 +3,9 @@
   "normalized_term": "animitta-samadhi",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "signless unification",
+  "preferred_translation": "signless collectedness",
   "alternative_translations": [
+    "signless unification",
     "signless samadhi",
     "without-sign unification"
   ],
@@ -24,7 +25,7 @@
   "example_phrases": [
     {
       "pali": "Suññato samādhi, animitto samādhi, appaṇihito samādhi",
-      "translation": "emptiness unification, signless unification, wishless unification",
+      "translation": "emptiness collectedness, signless collectedness, wishless collectedness",
       "notes": "SN 43.4 names the three together as the path to the unconditioned; DN 33 lists them among the threes. Cited in the 2026-11-09 Wave 12 emptiness-cluster citation pass.",
       "source": "SN 43.4"
     }

@@ -51,7 +51,7 @@ underlying tendencies are ended.
 
 "Again, friends, a bhikkhu's mind is gripped by restlessness about the
 Dhamma. But there comes a time when their heart becomes still inwardly,
-settles down, becomes direct, and comes into unification of mind. Then the
+settles down, becomes direct, and comes into collectedness. Then the
 path is born in them. They pursue that path, develop it, and keep developing
 it. As they pursue that path, develop it, and keep developing it, the fetters
 are abandoned and the underlying tendencies are ended.

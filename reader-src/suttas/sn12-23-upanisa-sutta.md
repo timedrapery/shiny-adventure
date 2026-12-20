@@ -7,7 +7,7 @@
 
 *SN 12.23, the Upanisa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,284 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,270 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -80,11 +80,10 @@ Bhikkhus, I say that seeing things as they are has a vital condition — it does
 not lack a vital condition. And what is the vital condition for seeing things
 as they are, bhikkhus?
 
-You should say: 'Unification of mind.'
+You should say: 'Collectedness.'
 
-Bhikkhus, I say that unification of mind has a vital condition — it does not
-lack a vital condition. And what is the vital condition for unification of
-mind, bhikkhus?
+Bhikkhus, I say that collectedness has a vital condition — it does not
+lack a vital condition. And what is the vital condition for collectedness, bhikkhus?
 
 You should say: 'Satisfaction.'
 
@@ -192,8 +191,8 @@ Confidence is the vital condition for an actively happy state.
 An actively happy state is the vital condition for rejoicing.
 Rejoicing is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
-Satisfaction is the vital condition for unification of mind.
-Unification of mind is the vital condition for seeing things as they are.
+Satisfaction is the vital condition for collectedness.
+Collectedness is the vital condition for seeing things as they are.
 Seeing things as they are is the vital condition for disenchantment.
 Disenchantment is the vital condition for fading.
 Fading is the vital condition for release.
@@ -227,8 +226,8 @@ Confidence is the vital condition for an actively happy state.
 An actively happy state is the vital condition for rejoicing.
 Rejoicing is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
-Satisfaction is the vital condition for unification of mind.
-Unification of mind is the vital condition for seeing things as they are.
+Satisfaction is the vital condition for collectedness.
+Collectedness is the vital condition for seeing things as they are.
 Seeing things as they are is the vital condition for disenchantment.
 Disenchantment is the vital condition for fading.
 Fading is the vital condition for release.
@@ -246,6 +245,8 @@ The third discourse is finished.
 <dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>disenchantment</dfn></dt>
@@ -279,9 +280,7 @@ The third discourse is finished.
 <dt><dfn>rejoicing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>relaxation</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into unification of mind.</dd>
-<dt><dfn>unification of mind</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated &quot;concentration,&quot; which this project avoids because it suggests forcing and strain.</dd>
+<dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 </dl>
 </details>
 
@@ -290,7 +289,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-23-upanisa-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `5cf2102a`
+- **Text last revised:** 2026-12-20 · body version `49cf3dc2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.23) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -309,6 +308,7 @@ The third discourse is finished.
 *[becoming]: This project's rendering of "bhava" -- the settling of experience into a way of being that feels like somebody being something. Often translated "existence."
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
+*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[disenchantment]: A cooling of fascination with ordinary experience -- not depression, but the natural next step once you see clearly how things actually work.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -323,5 +323,4 @@ The third discourse is finished.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
-*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into unification of mind.
-*[unification of mind]: This project's rendering of "samādhi" -- the thinking mind and heart gathered together into one organized, workable whole instead of pulling against each other. It does not mean narrowing attention onto one point. Usually translated "concentration," which this project avoids because it suggests forcing and strain.
+*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.

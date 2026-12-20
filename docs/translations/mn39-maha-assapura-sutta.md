@@ -306,11 +306,11 @@ of the whole body goes undrenched with rejoicing and satisfaction born of seclus
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
 inner clarity and singleness of mind, a bhikkhu enters and remains in the
 second mental theme, without thinking and pondering, with rejoicing and
-satisfaction born of unification.
+satisfaction born of collectedness.
 
 They drench, saturate, fill, and spread this very body with rejoicing and
-satisfaction born of unification, so that no part of the whole body goes
-undrenched with rejoicing and satisfaction born of unification.
+satisfaction born of collectedness, so that no part of the whole body goes
+undrenched with rejoicing and satisfaction born of collectedness.
 
 Bhikkhus, suppose there were a lake with spring water welling up inside it,
 with no inlet from the east, west, north, or south, and the sky giving no
@@ -319,9 +319,9 @@ that lake and drench, saturate, fill, and spread throughout the lake, so that
 no part of the whole lake went undrenched with cool water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with rejoicing and satisfaction born of unification, so that no
+this very body with rejoicing and satisfaction born of collectedness, so that no
 part of the whole body goes undrenched with rejoicing and satisfaction born of
-unification.
+collectedness.
 
 Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
 dynamic balance, remembering and clearly knowing, and experiences satisfaction
@@ -360,7 +360,7 @@ with a pure, bright heart.
 
 ### Three Higher Knowledges
 
-With the heart so concentrated, purified, bright, without blemish, free
+With the heart so collected, purified, bright, without blemish, free
 from corruption, pliable, workable, steady, and imperturbable, they direct it
 toward the knowledge of remembering past lives.
 
@@ -377,7 +377,7 @@ that village I returned to my home village.'
 In the same way, bhikkhus, a bhikkhu remembers many kinds of past lives in
 their various modes and details.
 
-With the heart so concentrated, purified, bright, without blemish, free
+With the heart so collected, purified, bright, without blemish, free
 from corruption, pliable, workable, steady, and imperturbable, they direct it
 toward the knowledge of the death and rebirth of beings.
 
@@ -395,7 +395,7 @@ bhikkhu sees beings passing away and being reborn, lower and higher, beautiful
 and ugly, fortunate and unfortunate, and understands how beings pass on
 according to their actions.
 
-With the heart so concentrated, purified, bright, without blemish, free
+With the heart so collected, purified, bright, without blemish, free
 from corruption, pliable, workable, steady, and imperturbable, they direct it
 toward the knowledge of the destruction of outflows.
 

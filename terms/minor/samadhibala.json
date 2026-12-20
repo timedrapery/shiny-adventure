@@ -3,8 +3,9 @@
   "normalized_term": "samadhibala",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "strength of unification",
+  "preferred_translation": "strength of collectedness",
   "alternative_translations": [
+    "strength of unification",
     "unification strength"
   ],
   "definition": "One of the five strengths that stabilizes practice beyond wavering.",
@@ -21,7 +22,7 @@
   "example_phrases": [
     {
       "pali": "Katamañca, bhikkhave, samādhibalaṁ?",
-      "translation": "And what is the unification strength, bhikkhus?",
+      "translation": "And what is the collectedness strength, bhikkhus?",
       "notes": "AN 5.14 defines it by the four mental themes. The record default is `strength of unification`; the surface uses the listed alternate `unification strength` to keep the five names parallel.",
       "source": "AN 5.14"
     }

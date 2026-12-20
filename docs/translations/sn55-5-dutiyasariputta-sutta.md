@@ -53,11 +53,11 @@ They speak of 'the stream, the stream.' What is the stream?"
 
 "Bhante, this noble eightfold path is itself the stream: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
-remembering, right unification of mind."
+remembering, right collectedness."
 
 "Good, good, Sāriputta. This noble eightfold path is itself the stream: right
 view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right unification of mind.
+effort, right remembering, right collectedness.
 
 ### The Stream-Enterer
 

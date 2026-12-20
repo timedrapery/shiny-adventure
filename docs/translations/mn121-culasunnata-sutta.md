@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `suññatā` is `emptiness` and
   `suñña` `empty`; `saññā` is `recognition`; `ekatta` is `oneness`;
   `daratha` is `disturbance`; the formless spheres keep MN 26's names; `citta`
-  is `heart`; `animitta cetosamādhi` is `signless unification of mind`, as in
+  is `heart`; `animitta cetosamādhi` is `signless collectedness`, as in
   MN 43; and the release and its knowledge follow MN 36.
 - This is the first stable study edition of the repository's MN 121
   translation surface.
@@ -182,13 +182,13 @@ whatever is not there, and of what remains they discern: 'This is present.'
 Ānanda, this too is how they come into emptiness genuinely, without distortion,
 and purely.
 
-### The Signless Unification of Mind
+### The Signless Collectedness
 
 Then again, Ānanda, not attending to the recognition of the sphere of
 nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
-depends on the signless unification of mind. Their heart leaps forward into the
-signless unification of mind, becomes clear, settles, and commits to it.
+depends on the signless collectedness. Their heart leaps forward into the
+signless collectedness, becomes clear, settles, and commits to it.
 
 They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of nothingness are not present here. Whatever
@@ -212,10 +212,10 @@ and purely.
 Then again, Ānanda, not attending to the recognition of the sphere of
 nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
-depends on the signless unification of mind. Their heart leaps forward into the
-signless unification of mind, becomes clear, settles, and commits to it.
+depends on the signless collectedness. Their heart leaps forward into the
+signless collectedness, becomes clear, settles, and commits to it.
 
-They discern: 'This signless unification of mind too is constructed and
+They discern: 'This signless collectedness too is constructed and
 intended.' They discern: 'Whatever is constructed and intended is impermanent
 and subject to cessation.'
 

@@ -1,4 +1,4 @@
-# AN 4.41: Samādhibhāvanā Sutta (Four Ways to Develop Unification of Mind)
+# AN 4.41: Samādhibhāvanā Sutta (Four Ways to Develop Collectedness)
 
 ## Editorial Note
 
@@ -10,8 +10,7 @@
   (VRI). The discourse has no opening setting. The four mental themes and
   the recognition passage, which the source abbreviates, are written out in
   full.
-- House choices that most affect this sutta: `samādhi` is `unification of
-  mind` and `bhāvanā` is `development`; `jhāna` is `mental theme`;
+- House choices that most affect this sutta: `samādhi` is `collectedness` and `bhāvanā` is `development`; `jhāna` is `mental theme`;
   `ñāṇadassana` is `knowing and seeing`; `sati` is `remembering` and
   `sampajañña` `clear knowing`; `āsava` is `outflow`; `upādānakkhandha` is
   `grasped-at heap`; `sukha` is `satisfaction`.
@@ -22,24 +21,24 @@
 
 ### Four Developments
 
-"Bhikkhus, there are these four developments of unification of mind. What
+"Bhikkhus, there are these four developments of collectedness. What
 are the four?
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to living in satisfaction in this very life.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to gaining knowing and seeing.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to remembering and clear knowing.
 
-There is a development of unification of mind that, when developed and
+There is a development of collectedness that, when developed and
 kept developing, leads to the wearing away of the outflows.
 
 ### Living in Satisfaction in This Very Life
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
 life?
 
@@ -51,7 +50,7 @@ seclusion.
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, they enter and remain in the second mental theme,
 without thinking and pondering, with rejoicing and satisfaction born of
-unification.
+collectedness.
 
 With the fading of rejoicing, they remain in dynamic balance, remembering
 and clearly knowing, and experience satisfaction in the body. They enter
@@ -63,13 +62,13 @@ earlier ending of gladness and distress, they enter and remain in the
 fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
 balance and remembering.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
 life.
 
 ### Gaining Knowing and Seeing
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to gaining knowing and seeing?
 
 Here, bhikkhus, a bhikkhu attends to the recognition of light and resolves
@@ -77,12 +76,12 @@ on the recognition of day: as by day, so by night; as by night, so by day.
 In this way, with a mind that is open and unenclosed, they develop a heart
 full of brightness.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to gaining knowing and seeing.
 
 ### Remembering and Clear Knowing
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to remembering and clear knowing?
 
 Here, bhikkhus, a bhikkhu knows feelings as they arise, knows them as they
@@ -91,12 +90,12 @@ as they arise, know them as they stay present, and know them as they come
 to an end. They know thinking as it arises, know it as it stays present,
 and know it as it comes to an end.
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to remembering and clear knowing.
 
 ### The Wearing Away of the Outflows
 
-And what, bhikkhus, is the development of unification of mind that, when
+And what, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to the wearing away of the outflows?
 
 Here, bhikkhus, a bhikkhu remains observing arising and passing away in the
@@ -116,10 +115,10 @@ activities. Such is the vanishing of putting-together activities.
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-This, bhikkhus, is the development of unification of mind that, when
+This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to the wearing away of the outflows.
 
-These, bhikkhus, are the four developments of unification of mind.
+These, bhikkhus, are the four developments of collectedness.
 
 ### Puṇṇaka's Question
 
