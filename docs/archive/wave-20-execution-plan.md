@@ -104,6 +104,7 @@ longer Majjhima texts.
    outside its own ground; a bhikkhu's own ground is the four
    establishments of remembering (`gocar-` verified 12 times, `pettik-`
    six). It pairs with SN 47.19 and SN 47.20, held from Wave 19.
+   **Published 2026-12-20** as "The Quail and the Hawk".
 5. **AN 4.111, Kesi Sutta.** 340 Pali words. A horse trainer asks how the
    Buddha trains people: gently, harshly, or both, and someone who cannot
    be trained is "killed" by no longer being spoken to (`saṇh-` verified 16

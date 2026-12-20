@@ -382,6 +382,11 @@ Current SN 47.20 surfaces:
 - [sn47-20-janapadakalyani-sutta.md](sn47-20-janapadakalyani-sutta.md): main shareable translation text
 - [sn47-20-janapadakalyani-sutta-notes.md](sn47-20-janapadakalyani-sutta-notes.md): companion translator notes and rationale
 
+Current SN 47.6 surfaces:
+
+- [sn47-6-sakunagghi-sutta.md](sn47-6-sakunagghi-sutta.md): main shareable translation text
+- [sn47-6-sakunagghi-sutta-notes.md](sn47-6-sakunagghi-sutta-notes.md): companion translator notes and rationale
+
 Current SN 48.10 surfaces:
 
 - [sn48-10-dutiyavibhanga-sutta.md](sn48-10-dutiyavibhanga-sutta.md): main shareable translation text
