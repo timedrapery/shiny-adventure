@@ -1432,7 +1432,7 @@ When he had said this, the Buddha said to Māra the Wicked One:
 "Relax, Wicked One. The Tathāgata's final nibbāna will not be long. Three
 months from now, the Tathāgata will reach final nibbāna."
 
-### The Buddha Lets Go of the Vitality Conditioner
+### The Buddha Lets Go of the Force of Vitality
 
 Then at the Cāpāla shrine the Buddha, with remembering and clear knowing, let
 go of the force of vitality. When he had let it go, there was a great

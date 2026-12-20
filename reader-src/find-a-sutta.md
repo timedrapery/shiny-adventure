@@ -329,7 +329,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|not-self" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="a mind like the earth mn 62 mahārāhulovāda sutta the longer advice to rāhula. the buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation. meditation · not-self">
 <h2><a href="../suttas/mn62-maharahulovada-sutta/">A Mind Like the Earth</a></h2>
 <p class="sutta-card__reference">MN 62 · <span lang="pi">Mahārāhulovāda Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,023 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,035 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Not-self</p>
 <p>The longer advice to Rāhula. The Buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation.</p>
 </article>
@@ -350,14 +350,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering the dhamma while breathing in and out mn 118 ānāpānasati sutta step-by-step instructions for remembering the dhamma while breathing in and out. the first text on this list that is a practice manual rather than a teaching about practice. meditation">
 <h2><a href="../suttas/mn118-anapanasati-sutta/">Remembering the Dhamma While Breathing In and Out</a></h2>
 <p class="sutta-card__reference">MN 118 · <span lang="pi">Ānāpānasati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,015 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,033 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="the four foundations of remembering mn 10 satipaṭṭhāna sutta the four foundations of remembering, and the longest, densest text so far. not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing. meditation">
 <h2><a href="../suttas/mn10-satipatthana-sutta/">The Four Foundations of Remembering</a></h2>
 <p class="sutta-card__reference">MN 10 · <span lang="pi">Satipaṭṭhāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,813 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 16 min · 2,821 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The four foundations of remembering, and the longest, densest text so far. Not really a one-sitting read: it is the reference manual for the pieces above, worth returning to rather than finishing.</p>
 </article>
@@ -378,7 +378,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering directed to the body mn 119 kāyagatāsati sutta a long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results. meditation">
 <h2><a href="../suttas/mn119-kayagatasati-sutta/">Remembering Directed to the Body</a></h2>
 <p class="sutta-card__reference">MN 119 · <span lang="pi">Kāyagatāsati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,083 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,087 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results.</p>
 </article>
@@ -644,21 +644,21 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="questions and answers on the teaching mn 44 cūḷavedalla sutta a systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently. mind and senses">
 <h2><a href="../suttas/mn44-culavedalla-sutta/">Questions and Answers on the Teaching</a></h2>
 <p class="sutta-card__reference">MN 44 · <span lang="pi">Cūḷavedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,383 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,431 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>A systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the longer questions and answers mn 43 mahāvedalla sutta the longer companion to mn 44, and the same format: two senior disciples working through the vocabulary point by point. read it second — it assumes more. mind and senses">
 <h2><a href="../suttas/mn43-mahavedalla-sutta/">The Longer Questions and Answers</a></h2>
 <p class="sutta-card__reference">MN 43 · <span lang="pi">Mahāvedalla Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,885 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 17 min · 2,895 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The longer companion to MN 44, and the same format: two senior disciples working through the vocabulary point by point. Read it second — it assumes more.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the four bases of power sn 51.13 chandasamādhi sutta one short formula, stated four times, defining the four bases of power. useful mainly as a reference for how the effort formula is built. meditation">
 <h2><a href="../suttas/sn51-13-chandasamadhi-sutta/">The Four Bases of Power</a></h2>
 <p class="sutta-card__reference">SN 51.13 · <span lang="pi">Chandasamādhi Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 485 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 521 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>One short formula, stated four times, defining the four bases of power. Useful mainly as a reference for how the effort formula is built.</p>
 </article>
@@ -763,7 +763,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,193 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,194 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

@@ -77,8 +77,8 @@ know: 'I breathe out short.'
 They train: 'Breathing in, I will experience the whole body.' They train:
 'Breathing out, I will experience the whole body.'
 
-They train: 'Breathing in, I will calm the body conditioner.' They train:
-'Breathing out, I will calm the body conditioner.'
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
 Just as a skilled turner or a turner's apprentice, when making a long turn,
 knows 'I am making a long turn,' and when making a short turn, knows 'I am
@@ -93,8 +93,8 @@ know: 'I breathe out short.'
 They train: 'Breathing in, I will experience the whole body.' They train:
 'Breathing out, I will experience the whole body.'
 
-They train: 'Breathing in, I will calm the body conditioner.' They train:
-'Breathing out, I will calm the body conditioner.'
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
 Then they remain observing the body as internal, observing the body as
 external, and observing the body as both internal and external. They remain

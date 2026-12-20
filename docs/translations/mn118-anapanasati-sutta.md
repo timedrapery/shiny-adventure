@@ -126,18 +126,18 @@ Body-related trainings:
   know: 'I breathe out short.'
 - They train: 'Breathing in, I will experience the whole body.' They train:
   'Breathing out, I will experience the whole body.'
-- They train: 'Breathing in, I will calm the body conditioner.' They train:
-  'Breathing out, I will calm the body conditioner.'
+- They train: 'Breathing in, I will calm what puts the body together.' They train:
+  'Breathing out, I will calm what puts the body together.'
 
 Feeling trainings:
 - They train: 'Breathing in, I will experience joy.' They train:
   'Breathing out, I will experience joy.'
 - They train: 'Breathing in, I will experience satisfaction.' They train:
   'Breathing out, I will experience satisfaction.'
-- They train: 'Breathing in, I will experience the mind conditioner.' They train:
-  'Breathing out, I will experience the mind conditioner.'
-- They train: 'Breathing in, I will calm the mind conditioner.' They train:
-  'Breathing out, I will calm the mind conditioner.'
+- They train: 'Breathing in, I will experience what puts the heart together.' They train:
+  'Breathing out, I will experience what puts the heart together.'
+- They train: 'Breathing in, I will calm what puts the heart together.' They train:
+  'Breathing out, I will calm what puts the heart together.'
 
 Heart trainings:
 - They train: 'Breathing in, I will experience the heart.' They train:
@@ -166,7 +166,7 @@ great benefit."
 
 "Whenever a bhikkhu knows, 'I breathe in long,' or knows, 'I breathe out long,'
 or knows, 'I breathe in short,' or knows, 'I breathe out short,' or trains in
-experiencing the whole body, or in calming the body conditioner, then they
+experiencing the whole body, or in calming what puts the body together, then they
 remain observing the body in relation to the body, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 Bhikkhus, this is because I say that the in-breaths and out-breaths are one
@@ -174,8 +174,8 @@ kind of body. Therefore they remain observing the body in relation to the body,
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-"Whenever a bhikkhu trains in experiencing joy, or satisfaction, or the mind
-conditioner, or in calming the mind conditioner, then they remain observing
+"Whenever a bhikkhu trains in experiencing joy, or satisfaction, or what puts
+the heart together, or in calming what puts the heart together, then they remain observing
 feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
 Bhikkhus, this is because I say that careful attention to the in-breaths and

@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,813 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,821 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -82,8 +82,8 @@ know: 'I breathe out short.'
 They train: 'Breathing in, I will experience the whole body.' They train:
 'Breathing out, I will experience the whole body.'
 
-They train: 'Breathing in, I will calm the body conditioner.' They train:
-'Breathing out, I will calm the body conditioner.'
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
 Just as a skilled turner or a turner's apprentice, when making a long turn,
 knows 'I am making a long turn,' and when making a short turn, knows 'I am
@@ -98,8 +98,8 @@ know: 'I breathe out short.'
 They train: 'Breathing in, I will experience the whole body.' They train:
 'Breathing out, I will experience the whole body.'
 
-They train: 'Breathing in, I will calm the body conditioner.' They train:
-'Breathing out, I will calm the body conditioner.'
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
 Then they remain observing the body as internal, observing the body as
 external, and observing the body as both internal and external. They remain
@@ -520,7 +520,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5fe21ce5`
+- **Text last revised:** 2026-12-20 · body version `ea34b5e1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

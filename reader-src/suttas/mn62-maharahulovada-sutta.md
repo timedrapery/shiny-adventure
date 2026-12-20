@@ -7,7 +7,7 @@
 
 *MN 62, the Mahārāhulovāda Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,023 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,035 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -217,16 +217,16 @@ breathe out remembering.
   they know: 'I breathe out short.'
 - They train: 'Breathing in, I will experience the whole body.' They train:
   'Breathing out, I will experience the whole body.'
-- They train: 'Breathing in, I will calm the body conditioner.' They train:
-  'Breathing out, I will calm the body conditioner.'
+- They train: 'Breathing in, I will calm what puts the body together.' They train:
+  'Breathing out, I will calm what puts the body together.'
 - They train: 'Breathing in, I will experience joy.' They train:
   'Breathing out, I will experience joy.'
 - They train: 'Breathing in, I will experience satisfaction.' They train:
   'Breathing out, I will experience satisfaction.'
-- They train: 'Breathing in, I will experience the mind conditioner.' They
-  train: 'Breathing out, I will experience the mind conditioner.'
-- They train: 'Breathing in, I will calm the mind conditioner.' They train:
-  'Breathing out, I will calm the mind conditioner.'
+- They train: 'Breathing in, I will experience what puts the heart together.' They
+  train: 'Breathing out, I will experience what puts the heart together.'
+- They train: 'Breathing in, I will calm what puts the heart together.' They train:
+  'Breathing out, I will calm what puts the heart together.'
 - They train: 'Breathing in, I will experience the heart.' They train:
   'Breathing out, I will experience the heart.'
 - They train: 'Breathing in, I will gladden the heart.' They train:
@@ -313,7 +313,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn62-maharahulovada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6e5b6274`
+- **Text last revised:** 2026-12-20 · body version `bdf4eadf`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2062) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

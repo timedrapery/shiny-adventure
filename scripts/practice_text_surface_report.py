@@ -74,7 +74,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "anapanasati": "ānāpānasati",
     "sati": "remembering",
     "sampajanna": "clear knowing",
-    "kaya-sankhara": "body conditioner",
+    "kaya-sankhara": "what puts the body together",
     "vedananupassana": "contemplation of feeling",
     "mn10-direct-path-opening": "Bhikkhus, this is the direct path for the purification of beings, for going beyond sorrow and lamentation, for ending pain and distress, for reaching the right way, for directly realizing nibbāna: the four establishments of sati",
     "mn10-satipatthana-qualifier": "ardent, with clear knowing, with remembering, and with coveting and distress about the world put aside",
@@ -82,7 +82,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "mn10-kayo-anchor-nonappropriation": "or remembering is simply present: 'There is body,' just enough for knowing and for remembering. They stay without depending on anything and do not take anything in the world personally",
     "mn118-breathing-remembrance-line": "they breathe in remembering the Dhamma; they breathe out remembering the Dhamma",
     "mn118-whole-body-training": "they train: 'Breathing in, I will experience the whole body.' They train: 'Breathing out, I will experience the whole body.'",
-    "mn118-body-conditioner-training": "they train: 'Breathing in, I will calm the body conditioner.' They train: 'Breathing out, I will calm the body conditioner.'",
+    "mn118-body-conditioner-training": "they train: 'Breathing in, I will calm what puts the body together.' They train: 'Breathing out, I will calm what puts the body together.'",
 }
 
 

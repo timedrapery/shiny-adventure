@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,885 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,895 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -365,14 +365,14 @@ cast aside like an unfeeling log?"
 "Friend, what is the difference between someone who has died and passed away,
 and a bhikkhu who has entered the cessation of recognition and feeling?"
 
-"Friend, for someone who has died and passed away, the body conditioner has
-ceased and subsided, the verbal conditioner has ceased and subsided, the mind
-conditioner has ceased and subsided, vitality is exhausted, warmth is stilled,
+"Friend, for someone who has died and passed away, what puts the body together has
+ceased and subsided, what puts speech together has ceased and subsided, what puts
+the heart together has ceased and subsided, vitality is exhausted, warmth is stilled,
 and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and feeling, the
-body conditioner has ceased and subsided, the verbal
-conditioner has ceased and subsided, the mind conditioner has ceased and
+For a bhikkhu who has entered the cessation of recognition and feeling, what
+puts the body together has ceased and subsided, what puts
+speech together has ceased and subsided, what puts the heart together has ceased and
 subsided, but vitality is not exhausted, warmth is not stilled, and the
 faculties are bright.
 
@@ -643,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d07fdcd9`
+- **Text last revised:** 2026-12-20 · body version `facf28b3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

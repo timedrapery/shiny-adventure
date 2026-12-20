@@ -3,8 +3,8 @@
   "normalized_term": "citta-sankhara",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "mind conditioner",
-  "definition": "The mental conditioner named in meditative analysis, especially feeling and recognition.",
+  "preferred_translation": "what puts the heart together",
+  "definition": "What puts the heart together: recognition and feeling, which are bound up with the heart, named in meditative analysis.",
   "status": "reviewed",
   "literal_meaning": "mind formation",
   "tags": [
@@ -13,5 +13,9 @@
   ],
   "related_terms": [
     "ayu-sankhara"
-  ]
+  ],
+  "alternative_translations": [
+    "mind conditioner"
+  ],
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): cittasaṅkhāra is 'what puts the heart together' (citta is heart), so the triad reads as one family with what puts the body together and what puts speech together."
 }
