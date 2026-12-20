@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 133 translations in this collection, for someone new to this material.
+A suggested order for reading the 134 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -69,6 +69,7 @@ The core claim and the practical response to it, kept concrete.
 - [**The Highest Blessings**](suttas/snp2-4-mangala-sutta.md) (Snp 2.4, Maṅgala Sutta) — about 2 min · 302 words. A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.
 - [**The Three Jewels**](suttas/snp2-1-ratana-sutta.md) (Snp 2.1, Ratana Sutta) — about 4 min · 670 words. The Jewel verses, a protection chant: the Buddha, the Dhamma, and the Saṅgha praised as truths that bring well-being.
 - [**The Simile of the Saw**](suttas/mn21-kakacupama-sutta.md) (MN 21, Kakacūpama Sutta) — about 20 min · 3,478 words. How to keep friendliness when people criticize you, or even hurt you. Five similes, ending with bandits and a saw.
+- [**The Horse Trainer**](suttas/an4-111-kesi-sutta.md) (AN 4.111, Kesi Sutta) — about 5 min · 732 words. A horse trainer asks how the Buddha trains people: gently, harshly, or both. And someone who will not learn at all is simply not taught.
 - [**Five Ways to Let Go of Animosity**](suttas/an5-161-aghatapativinaya-sutta.md) (AN 5.161, Āghātapaṭivinaya Sutta) — about 2 min · 205 words. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Living Like an Arahant for a Day**](suttas/an8-41-sankhittuposatha-sutta.md) (AN 8.41, Saṅkhittūposatha Sutta) — about 5 min · 802 words. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**A Good Life Now and Later**](suttas/an8-54-dighajanu-sutta.md) (AN 8.54, Dīghajāṇu Sutta) — about 7 min · 1,155 words. A householder asks how to live well now and later. Four things for this life, four drains on wealth, and four things for the life to come.

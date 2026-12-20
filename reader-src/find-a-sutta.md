@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 133 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 134 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -276,6 +276,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching · Long · about 20 min · 3,478 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>How to keep friendliness when people criticize you, or even hurt you. Five similes, ending with bandits and a saw.</p>
+</article>
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="the horse trainer an 4.111 kesi sutta a horse trainer asks how the buddha trains people: gently, harshly, or both. and someone who will not learn at all is simply not taught. ethics and conduct">
+<h2><a href="../suttas/an4-111-kesi-sutta/">The Horse Trainer</a></h2>
+<p class="sutta-card__reference">AN 4.111 · <span lang="pi">Kesi Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 5 min · 732 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
+<p>A horse trainer asks how the Buddha trains people: gently, harshly, or both. And someone who will not learn at all is simply not taught.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="practice instructions" data-length="short" data-search="five ways to let go of animosity an 5.161 āghātapaṭivinaya sutta five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions. ethics and conduct">
 <h2><a href="../suttas/an5-161-aghatapativinaya-sutta/">Five Ways to Let Go of Animosity</a></h2>
