@@ -33,8 +33,9 @@ translation choices, source-audit calls, and edition notes that govern it.
   `the quenching of personality`. Each follows its record's default.
 - **`sugataṃ subhāvitaṃ suvuṭṭhitaṃ suvimuttaṃ suvisaṃyuttaṃ` is `well gone,
   well developed, well risen, well released, and well detached`.**
-- **`āsavā vighātapariḷāhā` is `the outflows, distress, and fever`.**
-  `āsava` is `outflow`, as elsewhere.
+- **`āsavā vighātapariḷāhā` is `the outflows, vexation, and fever`.**
+  `āsava` is `outflow`; `vighāta` is `vexation` and `pariḷāha` `fever`, as
+  in MN 72 and SN 14.12.
 - **`nandī … nānuseti` is `relishing … does not lie latent`,** and
   `niranusayo` `free of underlying tendencies`, after the `nandi` and
   `anusaya` records.

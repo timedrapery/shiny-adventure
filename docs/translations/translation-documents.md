@@ -77,6 +77,11 @@ Current AN 5.200 surfaces:
 - [an5-200-nissaraniya-sutta.md](an5-200-nissaraniya-sutta.md): main shareable translation text
 - [an5-200-nissaraniya-sutta-notes.md](an5-200-nissaraniya-sutta-notes.md): companion translator notes and rationale
 
+Current SN 14.12 surfaces:
+
+- [sn14-12-sanidana-sutta.md](sn14-12-sanidana-sutta.md): main shareable translation text
+- [sn14-12-sanidana-sutta-notes.md](sn14-12-sanidana-sutta-notes.md): companion translator notes and rationale
+
 Current Ud 4.1 surfaces:
 
 - [ud4-1-meghiya-sutta.md](ud4-1-meghiya-sutta.md): main shareable translation text

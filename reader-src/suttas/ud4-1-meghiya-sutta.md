@@ -276,7 +276,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Five Ways Out](an5-200-nissaraniya-sutta.md)
+- [← Put Out the Grass Torch](sn14-12-sanidana-sutta.md)
 - [All suttas](index.md)
 - [Could This Be the Path to Awakening? →](mn36-mahasaccaka-sutta.md)
 
