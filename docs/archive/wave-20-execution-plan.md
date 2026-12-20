@@ -93,6 +93,7 @@ longer Majjhima texts.
    the all: the eye is to be given up, forms are to be given up, and so on
    through the mind (`pahātabb-` verified 18 times, `sabbappahān-` three).
    It is the natural sequel to SN 35.23, held from Wave 19.
+   **Published 2026-12-20** as "Abandoning the All".
 3. **Ud 5.1, Piyatara Sutta.** 168 Pali words. King Pasenadi and Queen
    Mallikā agree that no one is dearer to them than themselves; the Buddha
    answers that so it is for everyone, so one who loves himself should not

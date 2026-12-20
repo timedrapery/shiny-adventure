@@ -182,7 +182,7 @@ The sixth discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What Is the All?](sn35-23-sabba-sutta.md)
+- [← Abandoning the All](sn35-24-pahana-sutta.md)
 - [All suttas](index.md)
 - [The End of the World →](an4-45-rohitassa-sutta.md)
 

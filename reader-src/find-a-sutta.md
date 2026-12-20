@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 130 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 131 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -892,6 +892,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Analysis · Short · about 1 min · 118 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>What is the all? The six senses and what they meet. Anything else, the Buddha says, would be beyond anyone&#x27;s range.</p>
+</article>
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="abandoning the all sn 35.24 pahāna sutta the dhamma for abandoning the all: each sense, its objects, its knowing, its contact, and the feeling that comes from it. mind and senses">
+<h2><a href="../suttas/sn35-24-pahana-sutta/">Abandoning the All</a></h2>
+<p class="sutta-card__reference">SN 35.24 · <span lang="pi">Pahāna Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 2 min · 278 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
+<p>The Dhamma for abandoning the all: each sense, its objects, its knowing, its contact, and the feeling that comes from it.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="teaching" data-length="short" data-search="the fire sermon sn 35.28 āditta sutta the fire sermon. iconic imagery carrying a genuinely abstract point about the senses. mind and senses">
 <h2><a href="../suttas/sn35-28-aditta-sutta/">The Fire Sermon</a></h2>
