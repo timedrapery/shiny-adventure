@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.111, the Kesi Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "The Horse Trainer", with an introduction, in set
+  2 after MN 21. The corpus is now 134 texts. Wave 20 item 4 is complete.
 - SN 47.6, the Sakuṇagghi Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "The Quail and the Hawk", with an
   introduction, in set 3 after SN 47.20. The corpus is now 133 texts. Wave 20
@@ -887,7 +890,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 133 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 134 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

@@ -88,7 +88,7 @@ The first discourse is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Simile of the Saw](mn21-kakacupama-sutta.md)
+- [← The Horse Trainer](an4-111-kesi-sutta.md)
 - [All suttas](index.md)
 - [Living Like an Arahant for a Day →](an8-41-sankhittuposatha-sutta.md)
 

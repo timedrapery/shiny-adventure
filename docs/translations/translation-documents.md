@@ -77,6 +77,11 @@ Current MN 21 surfaces:
 - [mn21-kakacupama-sutta.md](mn21-kakacupama-sutta.md): main shareable translation text
 - [mn21-kakacupama-sutta-notes.md](mn21-kakacupama-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.111 surfaces:
+
+- [an4-111-kesi-sutta.md](an4-111-kesi-sutta.md): main shareable translation text
+- [an4-111-kesi-sutta-notes.md](an4-111-kesi-sutta-notes.md): companion translator notes and rationale
+
 Current MN 22 surfaces:
 
 - [mn22-alagaddupama-sutta.md](mn22-alagaddupama-sutta.md): main shareable translation text

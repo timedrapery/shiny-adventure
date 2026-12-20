@@ -476,7 +476,7 @@ The Kakacūpama Sutta, the first, is finished.
 
 - [← The Three Jewels](snp2-1-ratana-sutta.md)
 - [All suttas](index.md)
-- [Five Ways to Let Go of Animosity →](an5-161-aghatapativinaya-sutta.md)
+- [The Horse Trainer →](an4-111-kesi-sutta.md)
 
 </nav>
 

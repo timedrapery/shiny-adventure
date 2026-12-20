@@ -109,6 +109,7 @@ longer Majjhima texts.
    Buddha trains people: gently, harshly, or both, and someone who cannot
    be trained is "killed" by no longer being spoken to (`saṇh-` verified 16
    times, `pharus-` 16, `assadamm-` seven). It pairs with MN 21 on speech.
+   **Published 2026-12-20** as "The Horse Trainer".
 6. **AN 3.39, Sukhumāla Sutta.** 426 Pali words. The Buddha remembers his
    delicate youth, then the three intoxications of youth, health, and life
    that aging, illness, and death undo (`mad-` verified 15 times, `maraṇ-`
