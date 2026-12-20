@@ -3,9 +3,9 @@
   "normalized_term": "sannavedayitanirodha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "cessation of recognition and feeling",
+  "preferred_translation": "quenching of recognition and feeling",
   "definition": "The attainment in which recognition and feeling both cease, the furthest of the formless attainments reached in the deepening sequence of unification.",
-  "literal_meaning": "saññā (recognition) + vedayita (felt) + nirodha (cessation)",
+  "literal_meaning": "saññā (recognition) + vedayita (felt) + nirodha (quenching)",
   "related_terms": [
     "ayu-sankhara",
     "jhana",
@@ -20,5 +20,9 @@
     "core-practice",
     "mental-theme"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "cessation of recognition and feeling"
+  ],
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): nirodha is 'quenching' throughout, so this is the 'quenching of recognition and feeling'. The paragraph below records the earlier reasoning. "
 }

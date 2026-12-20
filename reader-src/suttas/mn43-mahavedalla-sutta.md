@@ -349,11 +349,11 @@ are felt.
 
 For if the forces of vitality were the very same as the things that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
-the cessation of recognition and feeling.
+the quenching of recognition and feeling.
 
 It is because the forces of vitality are one thing and the things that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
-entered the cessation of recognition and feeling."
+entered the quenching of recognition and feeling."
 
 ### When the Body Is Left Behind
 
@@ -364,20 +364,20 @@ cast aside like an unfeeling log?"
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
-and a bhikkhu who has entered the cessation of recognition and feeling?"
+and a bhikkhu who has entered the quenching of recognition and feeling?"
 
 "Friend, for someone who has died and passed away, what puts the body together
 has ceased and subsided, what puts speech together has ceased and subsided, what
 puts the heart together has ceased and subsided, vitality is exhausted, warmth
 is stilled, and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and feeling, what
+For a bhikkhu who has entered the quenching of recognition and feeling, what
 puts the body together has ceased and subsided, what puts speech together has
 ceased and subsided, what puts the heart together has ceased and subsided, but
 vitality is not exhausted, warmth is not stilled, and the faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
-a bhikkhu who has entered the cessation of recognition and feeling."
+a bhikkhu who has entered the quenching of recognition and feeling."
 
 ### The Neither-Dissatisfying-Nor-Satisfying Release of Heart
 
@@ -543,7 +543,7 @@ Venerable Mahākoṭṭhika was satisfied and delighted in what Venerable Sārip
 had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (46)</summary>
+<summary>Words used in this translation (45)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -559,8 +559,6 @@ had said.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>delusion</dfn></dt>
@@ -645,7 +643,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a44f7942`
+- **Text last revised:** 2026-12-20 · body version `ccceaeae`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -668,7 +666,6 @@ had said.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.

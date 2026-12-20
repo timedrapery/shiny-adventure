@@ -17,7 +17,7 @@ This is one of the shortest texts in the collection, and one of the most
 quoted.
 
 It makes three claims. Everything that has been *put together* is
-impermanent. Everything that has been put together is unsatisfactory. And
+impermanent. Everything that has been put together is dissatisfying. And
 all things are not-self.
 
 The frame around each claim matters as much as the claim. These things hold
@@ -40,10 +40,10 @@ impermanent.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern. All that has been put together is
-unsatisfactory. A Tathāgata awakens to this and breaks through to it. Once he
+dissatisfying. A Tathāgata awakens to this and breaks through to it. Once he
 has, he tells it, teaches it, makes it known, sets it out, reveals it, breaks
 it down, and makes it plain: 'All that has been put together is
-unsatisfactory.'
+dissatisfying.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern. All things are not-self. A
@@ -76,7 +76,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-136-uppada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0885e027`
+- **Text last revised:** 2026-12-20 · body version `b114dd79`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.136) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

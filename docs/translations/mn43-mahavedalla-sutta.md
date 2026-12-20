@@ -24,7 +24,7 @@
 - MN 43 and [MN 44](mn44-culavedalla-sutta.md) are the paired Vedalla
   discourses and share the threefold set of what puts body, speech, and heart
   together and the attainment of
-  cessation. Wording is held in common between them deliberately.
+  quenching. Wording is held in common between them deliberately.
 - This is the first stable study edition of the repository's MN 43 translation
   surface.
 
@@ -351,11 +351,11 @@ are felt.
 
 For if the forces of vitality were the very same as the things that are
 felt, friend, no emergence would be discerned for a bhikkhu who had entered
-the cessation of recognition and feeling.
+the quenching of recognition and feeling.
 
 It is because the forces of vitality are one thing and the things that are
 felt another, friend, that emergence is discerned for a bhikkhu who has
-entered the cessation of recognition and feeling."
+entered the quenching of recognition and feeling."
 
 ### When the Body Is Left Behind
 
@@ -366,20 +366,20 @@ cast aside like an unfeeling log?"
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
-and a bhikkhu who has entered the cessation of recognition and feeling?"
+and a bhikkhu who has entered the quenching of recognition and feeling?"
 
 "Friend, for someone who has died and passed away, what puts the body together
 has ceased and subsided, what puts speech together has ceased and subsided, what
 puts the heart together has ceased and subsided, vitality is exhausted, warmth
 is stilled, and the faculties are broken up.
 
-For a bhikkhu who has entered the cessation of recognition and feeling, what
+For a bhikkhu who has entered the quenching of recognition and feeling, what
 puts the body together has ceased and subsided, what puts speech together has
 ceased and subsided, what puts the heart together has ceased and subsided, but
 vitality is not exhausted, warmth is not stilled, and the faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
-a bhikkhu who has entered the cessation of recognition and feeling."
+a bhikkhu who has entered the quenching of recognition and feeling."
 
 ### The Neither-Dissatisfying-Nor-Satisfying Release of Heart
 

@@ -118,13 +118,13 @@ beings: this is called death.
 
 And what is sorrow, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the sorrowing, grieving, inner sorrow, and inner grief that arise: this is
 called sorrow.
 
 And what is lamentation, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the crying out, lamenting, and wailing that arise: this is called lamentation.
 
 And what is pain, friends?
@@ -139,7 +139,7 @@ of mind-contact there is: this is called distress.
 
 And what is despair, friends?
 
-When someone is affected by some loss or struck by some dissatisfactory thing,
+When someone is affected by some loss or struck by some dissatisfying thing,
 the exhaustion, despair, and desperate affliction that arise: this is called
 despair.
 

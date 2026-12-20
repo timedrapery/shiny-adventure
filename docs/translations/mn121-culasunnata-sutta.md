@@ -217,7 +217,7 @@ signless collectedness, becomes clear, settles, and commits to it.
 
 They discern: 'This signless collectedness too is constructed and
 intended.' They discern: 'Whatever is constructed and intended is impermanent
-and subject to cessation.'
+and subject to quenching.'
 
 As they know and see like this, the heart is released from the sensual outflow,
 from the outflow of becoming, and from the outflow of ignorance. When it is

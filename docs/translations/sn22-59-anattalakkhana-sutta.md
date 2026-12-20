@@ -97,7 +97,7 @@ be like that.'"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -110,7 +110,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -123,7 +123,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -136,7 +136,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -149,7 +149,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."

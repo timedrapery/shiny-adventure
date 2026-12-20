@@ -1682,7 +1682,7 @@ the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and
+recognition, they enter and remain in the quenching of recognition and
 feeling. This is the eighth release.
 
 These, Ānanda, are the eight releases.
@@ -3403,15 +3403,15 @@ boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
 from the sphere of nothingness, he entered the sphere of neither-recognition-
 nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
-recognition, he entered the cessation of recognition and feeling.
+recognition, he entered the quenching of recognition and feeling.
 
 Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
 Buddha has reached final nibbāna."
 
 "No, friend Ānanda, the Buddha has not reached final nibbāna. He has entered
-the cessation of recognition and feeling."
+the quenching of recognition and feeling."
 
-Then, emerging from the cessation of recognition and feeling, the
+Then, emerging from the quenching of recognition and feeling, the
 Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
 from the sphere of neither-recognition-nor-non-recognition, he entered the
 sphere of nothingness. Emerging from the sphere of nothingness, he entered the

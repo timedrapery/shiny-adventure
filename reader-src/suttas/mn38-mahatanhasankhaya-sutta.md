@@ -96,7 +96,7 @@ of wholesome and unwholesome actions here and there."
 man, have I not said in many ways that knowing is dependently arisen? Without a
 condition there is no arising of knowing. But you, stupid man, by your wrong
 grasp, misrepresent me, harm yourself, and accumulate much demerit. That will
-be for your long-lasting harm and suffering."
+be for your long-lasting harm and dissatisfaction."
 
 Then the Buddha said to the bhikkhus: "What do you think, bhikkhus? Has
 this bhikkhu Sāti kindled even a spark of warmth in this teaching and
@@ -123,7 +123,7 @@ dependently arisen. Without a condition there is no arising of knowing."
 In many ways I have told you that knowing is dependently arisen. Without a
 condition there is no arising of knowing. But still this bhikkhu Sāti
 misrepresents me by his wrong grasp, harms himself, and accumulates much
-demerit. That will be for his long-lasting harm and suffering.
+demerit. That will be for his long-lasting harm and dissatisfaction.
 
 Bhikkhus, whatever knowing arises depending on a condition, it is reckoned by
 that very condition. Knowing that arises in dependence on eye and sights is
@@ -163,7 +163,7 @@ Do you see, bhikkhus, that this has come to be?"
 "Yes, Bhante."
 
 "Do you see that when that nutriment ceases, what has come to be is subject to
-cessation?"
+quenching?"
 
 "Yes, Bhante."
 
@@ -176,7 +176,7 @@ cessation?"
 "Yes, Bhante."
 
 "Does doubt arise in someone who is uncertain whether, when that nutriment
-ceases, what has come to be is subject to cessation?"
+ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -191,7 +191,7 @@ arose from nutriment?"
 "Yes, Bhante."
 
 "Is doubt given up in someone who sees clearly with right discernment that when
-that nutriment ceases, what has come to be is subject to cessation?"
+that nutriment ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -204,7 +204,7 @@ that nutriment ceases, what has come to be is subject to cessation?"
 "Yes, Bhante."
 
 "Are you without doubt as to whether, when that nutriment ceases, what has
-come to be is subject to cessation?"
+come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -218,7 +218,7 @@ nutriment?"
 "Yes, Bhante."
 
 "Have you truly seen clearly with right discernment that when that nutriment
-ceases, what has come to be is subject to cessation?"
+ceases, what has come to be is subject to quenching?"
 
 "Yes, Bhante."
 
@@ -392,17 +392,17 @@ distress, and despair to arise.
 
 This is how this entire mass of dissatisfaction originates.
 
-### The Cessation Chain
+### The Quenching Chain
 
-With the remainderless fading and cessation of ignorance, putting things
-together ceases. With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases. With the cessation of
-name-and-form, the six sense gates cease. With the cessation of the six sense
-gates, contact ceases. With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases. With the
-cessation of ignorant wanting, grasping ceases. With the cessation of
-grasping, becoming ceases. With the cessation of becoming, birth
-ceases. With the cessation of birth, ageing and death, sorrow, lamentation,
+With the remainderless fading and quenching of ignorance, putting things
+together ceases. With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases. With the quenching of
+name-and-form, the six sense gates cease. With the quenching of the six sense
+gates, contact ceases. With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases. With the
+quenching of ignorant wanting, grasping ceases. With the quenching of
+grasping, becoming ceases. With the quenching of becoming, birth
+ceases. With the quenching of birth, ageing and death, sorrow, lamentation,
 pain, distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
@@ -473,19 +473,19 @@ ceases, does putting things together cease, or not?"
 stands here."
 
 "Well said, bhikkhus! Both you and I say this. When this does not exist, this
-does not come to be; from the cessation of this, this ceases — that is:
+does not come to be; from the quenching of this, this ceases — that is:
 
-With the cessation of ignorance, putting things together ceases.
-With the cessation of putting things together, knowing ceases.
-With the cessation of knowing, name-and-form ceases.
-With the cessation of name-and-form, the six sense gates cease.
-With the cessation of the six sense gates, contact ceases.
-With the cessation of contact, feeling ceases.
-With the cessation of feeling, ignorant wanting ceases.
-With the cessation of ignorant wanting, grasping ceases.
-With the cessation of grasping, becoming ceases.
-With the cessation of becoming, birth ceases.
-With the cessation of birth, ageing and death, sorrow, lamentation, pain,
+With the quenching of ignorance, putting things together ceases.
+With the quenching of putting things together, knowing ceases.
+With the quenching of knowing, name-and-form ceases.
+With the quenching of name-and-form, the six sense gates cease.
+With the quenching of the six sense gates, contact ceases.
+With the quenching of contact, feeling ceases.
+With the quenching of feeling, ignorant wanting ceases.
+With the quenching of ignorant wanting, grasping ceases.
+With the quenching of grasping, becoming ceases.
+With the quenching of becoming, birth ceases.
+With the quenching of birth, ageing and death, sorrow, lamentation, pain,
 distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
@@ -745,9 +745,9 @@ unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling they
 experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the cessation of relishing, grasping ceases; with the cessation of
-grasping, becoming ceases; with the cessation of becoming, birth ceases; with
-the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+ceases. With the quenching of relishing, grasping ceases; with the quenching of
+grasping, becoming ceases; with the quenching of becoming, birth ceases; with
+the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
@@ -761,9 +761,9 @@ those arisen bad, unwholesome qualities cease without remainder.
 Once they have given up favoring and opposing in this way, whatever feeling they
 experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the cessation of relishing, grasping ceases; with the cessation of
-grasping, becoming ceases; with the cessation of becoming, birth ceases; with
-the cessation of birth, ageing and death, sorrow, lamentation, pain, distress,
+ceases. With the quenching of relishing, grasping ceases; with the quenching of
+grasping, becoming ceases; with the quenching of becoming, birth ceases; with
+the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 Bhikkhus, hold this brief statement on release through the ending of ignorant
@@ -800,8 +800,6 @@ The eighth discourse is finished.
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>burden</dfn></dt>
 <dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn></dt>
@@ -864,6 +862,8 @@ The eighth discourse is finished.
 <dd>The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>release of heart</dfn></dt>
 <dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
@@ -900,7 +900,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f5713e54`
+- **Text last revised:** 2026-12-20 · body version `8ed48320`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -927,7 +927,6 @@ The eighth discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
@@ -958,6 +957,7 @@ The eighth discourse is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.

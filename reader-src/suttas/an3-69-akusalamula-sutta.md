@@ -92,16 +92,17 @@ That is why they are said to speak at the wrong time, falsely, harmfully,
 against the Dhamma, and against the training.
 
 Overwhelmed by harmful, unwholesome qualities born of greed, with the heart
-taken over by them, such a person lives in suffering here and now—troubled,
-distressed, and feverish. After death, a bad destination can be expected.
+taken over by them, such a person lives in dissatisfaction here and
+now—troubled, distressed, and feverish. After death, a bad destination can be
+expected.
 
 The same is true of qualities born of aversion and delusion.
 
 Suppose a large forest tree were smothered and wrapped in three choking vines.
 The tree would come to ruin and destruction. In the same way, a person
 overwhelmed by harmful, unwholesome qualities born of greed, aversion, and
-delusion lives in suffering here and now—troubled, distressed, and feverish.
-After death, a bad destination can be expected.
+delusion lives in dissatisfaction here and now—troubled, distressed, and
+feverish. After death, a bad destination can be expected.
 
 These are the three roots of what is unwholesome.
 
@@ -203,7 +204,7 @@ These are the three roots of what is wholesome."
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (13)</summary>
+<summary>Words used in this translation (14)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -219,6 +220,8 @@ The ninth discourse is finished.
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dt><dfn>dissatisfaction</dfn></dt>
+<dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>greed</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -239,7 +242,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-69-akusalamula-sutta-notes.md)
-- **Text last revised:** 2026-08-24 · body version `70ab99be`
+- **Text last revised:** 2026-12-20 · body version `e5596ae8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.69) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -261,6 +264,7 @@ The ninth discourse is finished.
 *[complete quenching]: The complete going out of greed, aversion, and delusion. In AN 3.69 and SN 1.1 it describes something a person reaches while alive, not death.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[greed]: One of the three "roots" behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[non-aversion]: The absence of hostility and of the reflex to push away what you do not want. One of the three roots of wholesome action.

@@ -10,8 +10,7 @@
   Bilara data.
 - House choices that most affect this sutta: the three lines keep their
   governed formula wording, `all that has been put together is impermanent`,
-  `all that has been put together is unsatisfactory`, and `all phenomena are
-  not-self`; and the frame around them is copied from SN 12.20, where the same
+  `all that has been put together is dissatisfying`, and `all things are not-self`; and the frame around them is copied from SN 12.20, where the same
   words describe dependent arising.
 - This is the first stable study edition of the repository's AN 3.136
   translation surface.
@@ -29,10 +28,10 @@ impermanent.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern. All that has been put together is
-unsatisfactory. A Tathāgata awakens to this and breaks through to it. Once he
+dissatisfying. A Tathāgata awakens to this and breaks through to it. Once he
 has, he tells it, teaches it, makes it known, sets it out, reveals it, breaks
 it down, and makes it plain: 'All that has been put together is
-unsatisfactory.'
+dissatisfying.'
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern. All things are not-self. A

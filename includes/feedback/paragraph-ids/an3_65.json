@@ -1,6 +1,6 @@
 {
   "surface_key": "an3_65",
-  "body_sha256": "efb45ea94926314565ad9037b7dfa6e3a32baf29ef4a3a3931a483acf6f41a23",
+  "body_sha256": "e57fb16685647e6b83796140efaa367933eced394e36163d3aeb1cbc9f2e4cb5",
   "next_id": 64,
   "passages": [
     {
@@ -54,10 +54,12 @@
     },
     {
       "id": "p007",
-      "fingerprint": "caf99400dca49772",
+      "fingerprint": "3352bce4c76f7683",
       "section": "The Ten Criteria",
       "preview": "But when you know for yourselves: 'These things are unwholesome, blamew…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "caf99400dca49772"
+      ]
     },
     {
       "id": "p008",
@@ -75,10 +77,12 @@
     },
     {
       "id": "p010",
-      "fingerprint": "1f97d372ea2dafb5",
+      "fingerprint": "31cecf4d4effbd5e",
       "section": "The Three Roots of Harm",
       "preview": "\"When greed seizes a person and takes over their heart, they kill livin…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "1f97d372ea2dafb5"
+      ]
     },
     {
       "id": "p011",
@@ -103,10 +107,12 @@
     },
     {
       "id": "p014",
-      "fingerprint": "fea7edb431e557f4",
+      "fingerprint": "4976c28821550766",
       "section": "The Three Roots of Harm",
       "preview": "\"When aversion seizes a person and takes over their heart, they kill li…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "fea7edb431e557f4"
+      ]
     },
     {
       "id": "p015",
@@ -131,10 +137,12 @@
     },
     {
       "id": "p018",
-      "fingerprint": "4cb7f0a1c6e82018",
+      "fingerprint": "4bd5388e3d316ff2",
       "section": "The Three Roots of Harm",
       "preview": "\"When delusion seizes a person and takes over their heart, they kill li…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "4cb7f0a1c6e82018"
+      ]
     },
     {
       "id": "p019",
@@ -187,25 +195,30 @@
     },
     {
       "id": "p026",
-      "fingerprint": "e10fe688e8b6099c",
+      "fingerprint": "e1542b15af943eb0",
       "section": "The Three Roots of Harm",
-      "preview": "\"When taken up and undertaken, do they lead to harm and suffering, or n…",
-      "previous_fingerprints": []
+      "preview": "\"When taken up and undertaken, do they lead to harm and dissatisfaction…",
+      "previous_fingerprints": [
+        "e10fe688e8b6099c"
+      ]
     },
     {
       "id": "p027",
-      "fingerprint": "ca44a1ef66be82be",
+      "fingerprint": "d6b827b1f6a4abbb",
       "section": "The Three Roots of Harm",
-      "preview": "\"When taken up and undertaken, they lead to harm and suffering. That is…",
-      "previous_fingerprints": []
+      "preview": "\"When taken up and undertaken, they lead to harm and dissatisfaction. T…",
+      "previous_fingerprints": [
+        "ca44a1ef66be82be"
+      ]
     },
     {
       "id": "p028",
-      "fingerprint": "8d89bc694faaa7e0",
+      "fingerprint": "ad8c9c865cb3a40b",
       "section": "The Three Roots of Harm",
       "preview": "\"So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmissi…",
       "previous_fingerprints": [
-        "b305b84e56b2f88e"
+        "b305b84e56b2f88e",
+        "8d89bc694faaa7e0"
       ]
     },
     {
@@ -399,10 +412,12 @@
     },
     {
       "id": "p053",
-      "fingerprint": "84dd932be3d38c5f",
+      "fingerprint": "d8a38bb1e1afa46b",
       "section": "The Four Consolations",
       "preview": "'If bad things do come to those who do bad — I have no harmful intentio…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "84dd932be3d38c5f"
+      ]
     },
     {
       "id": "p054",
@@ -445,10 +460,12 @@
     },
     {
       "id": "p059",
-      "fingerprint": "84dd932be3d38c5f",
+      "fingerprint": "d8a38bb1e1afa46b",
       "section": "The Four Consolations",
       "preview": "'If bad things do come to those who do bad — I have no harmful intentio…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "84dd932be3d38c5f"
+      ]
     },
     {
       "id": "p060",

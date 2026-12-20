@@ -222,7 +222,7 @@ And so Āḷāra Kālāma, my teacher, placed me his student on equal footing wi
 himself and honored me with high honor.
 
 Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna — only as far as
+quenching, calming, higher knowing, awakening, or nibbāna — only as far as
 rebirth in the sphere of nothingness.'
 
 Not finding this teaching satisfying, I turned away from it and left.
@@ -275,7 +275,7 @@ And so Uddaka, son of Rāma — my fellow practitioner — placed me in the
 position of teacher and honored me with high honor.
 
 Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-cessation, calming, higher knowing, awakening, or nibbāna — only as far as
+quenching, calming, higher knowing, awakening, or nibbāna — only as far as
 rebirth in the sphere of neither-recognition-nor-non-recognition.'
 
 Not finding this teaching satisfying, I turned away from it and left.
@@ -321,7 +321,7 @@ is pleased with its resting-place, rejoices in its resting-place. It is hard
 for this generation to see this truth: conditionality, dependent arising. And
 this too is hard to see: the calming of all putting-things-together, the
 relinquishing of all supports, the ending of ignorant wanting, fading,
-cessation, nibbāna. If I were to teach this Dhamma and others did not
+quenching, nibbāna. If I were to teach this Dhamma and others did not
 understand me, that would be wearisome and troublesome for me.'
 
 And then these verses, unheard before, arose in me spontaneously:
@@ -660,7 +660,7 @@ a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, going completely beyond the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu enters and remains in the
-cessation of recognition and feeling. When they see this with
+quenching of recognition and feeling. When they see this with
 discernment, their outflows are exhausted.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without a
@@ -702,8 +702,6 @@ The sixth discourse is finished.
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
@@ -762,6 +760,8 @@ The sixth discourse is finished.
 <dd>The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; &quot;quenching&quot; is the closest one-word gloss.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>remembering</dfn></dt>
@@ -798,7 +798,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3bed04cd`
+- **Text last revised:** 2026-12-20 · body version `37d227fc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -827,7 +827,6 @@ The sixth discourse is finished.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
@@ -856,6 +855,7 @@ The sixth discourse is finished.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[nibbāna]: The end of greed, hatred, and confusion -- the traditional goal of Buddhist practice. Left untranslated because no single English word covers it; "quenching" is the closest one-word gloss.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.

@@ -2,7 +2,7 @@
 
 - `aniccā sabbasaṅkhārā` -> `all that has been put together is impermanent`
   Keep `saṅkhārā` on its result-side reading here rather than the dependent-arising process sense.
-- `dukkhā sabbasaṅkhārā` -> `all that has been put together is unsatisfactory`
+- `dukkhā sabbasaṅkhārā` -> `all that has been put together is dissatisfying`
   Let the formula use adjective-grade English without silently resetting the headword policy elsewhere.
 - `sabbe dhammā anattā` -> `all things are not-self`
   This line is a controlled override of the headword-level preference to leave `dhamma` untranslated.

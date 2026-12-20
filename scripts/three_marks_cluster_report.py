@@ -61,7 +61,7 @@ EXPECTED_PREFERRED_TRANSLATIONS = {
     "dukkhanupassana": "contemplation of dissatisfaction",
     "anattanupassana": "contemplation of not-self",
     "anicca-sabbe-sankhara": "all that has been put together is impermanent",
-    "dukkha-sabbe-sankhara": "all that has been put together is unsatisfactory",
+    "dukkha-sabbe-sankhara": "all that has been put together is dissatisfying",
     "sabbe-dhamma-anatta": "all things are not-self",
     "yam-aniccam-tam-dukkham-yam-dukkham-tad-anatta": (
         "what is impermanent is dissatisfaction; what is dissatisfaction is not-self"

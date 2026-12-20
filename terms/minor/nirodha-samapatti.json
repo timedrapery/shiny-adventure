@@ -3,12 +3,16 @@
   "normalized_term": "nirodha-samapatti",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "attainment of cessation",
+  "preferred_translation": "attainment of quenching",
   "definition": "A deep attainment in which feeling and perception cease temporarily.",
   "status": "reviewed",
-  "literal_meaning": "cessation attainment",
+  "literal_meaning": "quenching attainment",
   "tags": [
     "liberation",
     "meditative-development"
-  ]
+  ],
+  "alternative_translations": [
+    "attainment of cessation"
+  ],
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): nirodha is 'quenching' throughout, so this is the 'attainment of quenching'. The paragraph below records the earlier reasoning. "
 }

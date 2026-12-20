@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `sappurisa` is `good person` and
   `asappurisa` `bad person`; `atammayatā` is `non-identification`; `maññati`
   is `thinks of`; the mental themes follow MN 19 and the formless spheres and
-  cessation follow MN 26; `lobha`, `dosa`, and `moha` are `greed`,
+  quenching follow MN 26; `lobha`, `dosa`, and `moha` are `greed`,
   `aversion`, and `delusion`.
 - This is the first stable study edition of the repository's MN 113
   translation surface.
@@ -395,7 +395,7 @@ Bhikkhus, this too is a quality of a good person.
 ### Beyond All Conceiving
 
 Furthermore, bhikkhus, a good person, going completely beyond the sphere of
-neither-recognition-nor-non-recognition, enters and remains in the cessation of
+neither-recognition-nor-non-recognition, enters and remains in the quenching of
 recognition and feeling. When they see this with discernment, their
 outflows are exhausted.
 

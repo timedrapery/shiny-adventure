@@ -143,17 +143,17 @@ These are the six gladnesses tied to the household life.
 
 And what are the six gladnesses tied to renunciation?
 
-Knowing the inconstancy, change, fading, and quenching of forms, someone sees
+Knowing the impermanence, change, fading, and quenching of forms, someone sees
 with right discernment as they have come to be: 'Forms before and forms now,
-all of them are inconstant, dissatisfactory, and subject to change.' Gladness
+all of them are impermanent, dissatisfying, and subject to change.' Gladness
 arises from that. That kind of gladness is called gladness tied to
 renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of things, someone sees
+Knowing the impermanence, change, fading, and quenching of things, someone sees
 with right discernment as they have come to be: 'Things before and things
-now, all of them are inconstant, dissatisfactory, and subject to change.'
+now, all of them are impermanent, dissatisfying, and subject to change.'
 Gladness arises from that. That kind of gladness is called gladness tied to
 renunciation.
 
@@ -183,9 +183,9 @@ These are the six distresses tied to the household life.
 
 And what are the six distresses tied to renunciation?
 
-Knowing the inconstancy, change, fading, and quenching of forms, someone sees
+Knowing the impermanence, change, fading, and quenching of forms, someone sees
 with right discernment as they have come to be: 'Forms before and forms now,
-all of them are inconstant, dissatisfactory, and subject to change.' Then they
+all of them are impermanent, dissatisfying, and subject to change.' Then they
 arouse longing for the unsurpassed releases: 'When will I enter and remain in
 that field where the noble ones now enter and remain?'
 
@@ -195,9 +195,9 @@ renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of things, someone sees
+Knowing the impermanence, change, fading, and quenching of things, someone sees
 with right discernment as they have come to be: 'Things before and things
-now, all of them are inconstant, dissatisfactory, and subject to change.' Then
+now, all of them are impermanent, dissatisfying, and subject to change.' Then
 they arouse longing for the unsurpassed releases: 'When will I enter and remain
 in that field where the noble ones now enter and remain?'
 
@@ -229,17 +229,17 @@ These are the six dynamic balances tied to the household life.
 
 And what are the six dynamic balances tied to renunciation?
 
-Knowing the inconstancy, change, fading, and quenching of forms, someone sees
+Knowing the impermanence, change, fading, and quenching of forms, someone sees
 with right discernment as they have come to be: 'Forms before and forms now,
-all of them are inconstant, dissatisfactory, and subject to change.' Dynamic
+all of them are impermanent, dissatisfying, and subject to change.' Dynamic
 balance arises from that. That dynamic balance goes beyond the form. So it is
 called dynamic balance tied to renunciation.
 
 The same pattern applies for sounds, smells, tastes, and tangibles.
 
-Knowing the inconstancy, change, fading, and quenching of things, someone sees
+Knowing the impermanence, change, fading, and quenching of things, someone sees
 with right discernment as they have come to be: 'Things before and things
-now, all of them are inconstant, dissatisfactory, and subject to change.'
+now, all of them are impermanent, dissatisfying, and subject to change.'
 Dynamic balance arises from that. That dynamic balance goes beyond the thing.
 So it is called dynamic balance tied to renunciation.
 

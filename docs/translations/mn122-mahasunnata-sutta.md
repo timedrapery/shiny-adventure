@@ -201,7 +201,7 @@ know it.
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 talking, they resolve: 'I will not engage in talk that is low, vulgar,
 ordinary, ignoble, and unbeneficial, that does not lead to disenchantment,
-fading, cessation, calming, higher knowing, awakening, or nibbāna: talk about
+fading, quenching, calming, higher knowing, awakening, or nibbāna: talk about
 kings, robbers, and ministers; armies, dangers, and battles; food, drink,
 clothes, and beds; garlands and scents; relatives, vehicles, villages, towns,
 cities, and countries; women and heroes; the street and the well; the dead;
@@ -210,7 +210,7 @@ In this way they clearly know it.
 
 'But there is talk, Ānanda, that is wholly self-effacing, that helps the
 heart come free of hindrances, and that leads only to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. I will engage in talk like that.' In this way
@@ -221,7 +221,7 @@ they clearly know it.
 Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
 thinking, they resolve: 'I will not think the kinds of thinking that are low,
 vulgar, ordinary, ignoble, and unbeneficial, that do not lead to
-disenchantment, fading, cessation, calming, higher knowing, awakening, or
+disenchantment, fading, quenching, calming, higher knowing, awakening, or
 nibbāna: thinking of sensuality, thinking of ill will, and thinking of
 harming.' In this way they clearly know it.
 
@@ -298,7 +298,7 @@ with the mind, and penetrated them well by view.
 
 But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
 come free of hindrances, and that leads only to disenchantment, fading,
-cessation, calming, higher knowing, awakening, and nibbāna: talk on fewness of
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
 wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. It is for the sake of talk like that, Ānanda,

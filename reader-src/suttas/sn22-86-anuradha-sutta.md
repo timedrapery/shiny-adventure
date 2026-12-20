@@ -99,7 +99,7 @@ happened.
 
 "Dissatisfaction, Bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
@@ -112,7 +112,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, Bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
@@ -125,7 +125,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, Bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
@@ -138,7 +138,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, Bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
@@ -151,7 +151,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, Bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
@@ -331,7 +331,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-86-anuradha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `9579bb12`
+- **Text last revised:** 2026-12-20 · body version `490dae8e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.86) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

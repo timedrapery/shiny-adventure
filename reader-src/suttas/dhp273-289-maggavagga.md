@@ -22,7 +22,7 @@ yourselves must make the effort; Tathāgatas only tell the way.*
 
 Verses 277 to 279 are the heart of it. Each takes one of three facts:
 everything put together is impermanent; everything put together is
-unsatisfactory; all things are not-self. Each verse then says the same
+dissatisfying; all things are not-self. Each verse then says the same
 thing: when you see this with discernment, you grow disenchanted, and that is
 the path. AN 3.136 states the same three facts in prose.
 
@@ -65,7 +65,7 @@ The numbers beside the verses are the Dhammapada's own verse numbers.
 <span class="verse-line verse-line--last">This is the path to purity.</span>
 {: .verse }
 
-<span class="verse-number">278</span><span class="verse-line">'All that has been put together is unsatisfactory':</span>
+<span class="verse-number">278</span><span class="verse-line">'All that has been put together is dissatisfying':</span>
 <span class="verse-line">when someone sees this with discernment,</span>
 <span class="verse-line">they grow disenchanted with dissatisfaction.</span>
 <span class="verse-line verse-line--last">This is the path to purity.</span>
@@ -176,7 +176,7 @@ The twentieth chapter, on the path, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp273-289-maggavagga-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6457343c`
+- **Text last revised:** 2026-12-20 · body version `a01f1e9c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%20273-289) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

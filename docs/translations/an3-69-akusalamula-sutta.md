@@ -77,16 +77,17 @@ That is why they are said to speak at the wrong time, falsely, harmfully,
 against the Dhamma, and against the training.
 
 Overwhelmed by harmful, unwholesome qualities born of greed, with the heart
-taken over by them, such a person lives in suffering here and now—troubled,
-distressed, and feverish. After death, a bad destination can be expected.
+taken over by them, such a person lives in dissatisfaction here and
+now—troubled, distressed, and feverish. After death, a bad destination can be
+expected.
 
 The same is true of qualities born of aversion and delusion.
 
 Suppose a large forest tree were smothered and wrapped in three choking vines.
 The tree would come to ruin and destruction. In the same way, a person
 overwhelmed by harmful, unwholesome qualities born of greed, aversion, and
-delusion lives in suffering here and now—troubled, distressed, and feverish.
-After death, a bad destination can be expected.
+delusion lives in dissatisfaction here and now—troubled, distressed, and
+feverish. After death, a bad destination can be expected.
 
 These are the three roots of what is unwholesome.
 

@@ -788,7 +788,7 @@ the sphere of neither-recognition-nor-non-recognition.
 This is the seventh release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and
+recognition, they enter and remain in the quenching of recognition and
 feeling.
 
 This is the eighth release.

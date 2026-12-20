@@ -1705,7 +1705,7 @@ the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
 By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the cessation of recognition and
+recognition, they enter and remain in the quenching of recognition and
 feeling. This is the eighth release.
 
 These, Ānanda, are the eight releases.
@@ -3426,15 +3426,15 @@ boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
 from the sphere of nothingness, he entered the sphere of neither-recognition-
 nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
-recognition, he entered the cessation of recognition and feeling.
+recognition, he entered the quenching of recognition and feeling.
 
 Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
 Buddha has reached final nibbāna."
 
 "No, friend Ānanda, the Buddha has not reached final nibbāna. He has entered
-the cessation of recognition and feeling."
+the quenching of recognition and feeling."
 
-Then, emerging from the cessation of recognition and feeling, the
+Then, emerging from the quenching of recognition and feeling, the
 Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
 from the sphere of neither-recognition-nor-non-recognition, he entered the
 sphere of nothingness. Emerging from the sphere of nothingness, he entered the
@@ -3850,7 +3850,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > to the world systems beyond.
 
 <details class="reader-terms">
-<summary>Words used in this translation (77)</summary>
+<summary>Words used in this translation (76)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -3876,8 +3876,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>brahmin</dfn></dt>
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>Knowing plainly what you are doing while you are doing it.</dd>
 <dt><dfn>collectedness</dfn></dt>
@@ -4014,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2786fd33`
+- **Text last revised:** 2026-12-20 · body version `f131e2f6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -4042,7 +4040,6 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[clear knowing]: Knowing plainly what you are doing while you are doing it.
 *[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.

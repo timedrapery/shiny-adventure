@@ -11,8 +11,7 @@
   Bilara data. The verse titles from the later commentary are not translated.
 - House choices that most affect this chapter: `magga` is `path`; verses 277
   to 279 keep the formula wording of AN 3.136, `all that has been put
-  together is impermanent`, `... is unsatisfactory`, and `all phenomena are
-  not-self`; `nibbidā` is `disenchantment`; `virāga` is `fading`; `jhāyin` is
+  together is impermanent`, `... is dissatisfying`, and `all things are not-self`; `nibbidā` is `disenchantment`; `virāga` is `fading`; `jhāyin` is
   `those who practice the mental themes`, as in Dhp 21-32; `salla` is
   `arrow`; and `santi` is `peace`.
 - Each verse carries its Dhammapada number.
@@ -48,7 +47,7 @@ when someone sees this with discernment,
 they grow disenchanted with dissatisfaction.
 This is the path to purity.
 
-**278** 'All that has been put together is unsatisfactory':
+**278** 'All that has been put together is dissatisfying':
 when someone sees this with discernment,
 they grow disenchanted with dissatisfaction.
 This is the path to purity.

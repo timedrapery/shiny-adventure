@@ -41,34 +41,34 @@ is the danger in it, and what is the escape from it?'
 "Then this thought arose in me:
 
 'The satisfaction and gladness that arise dependent on form: this is the
-gratification in form. That form is impermanent, dissatisfactory, and subject
+gratification in form. That form is impermanent, dissatisfying, and subject
 to change: this is the danger in form. The removal of desire and passion for
 form, the abandoning of desire and passion for form: this is the escape from
 form.
 
 The satisfaction and gladness that arise dependent on feeling: this is
 the gratification in feeling. That feeling is impermanent,
-dissatisfactory, and subject to change: this is the danger in feeling. The
+dissatisfying, and subject to change: this is the danger in feeling. The
 removal of desire and passion for feeling, the
 abandoning of desire and passion for feeling: this is the escape from
 feeling.
 
 The satisfaction and gladness that arise dependent on recognition: this is the
 gratification in recognition. That recognition is impermanent,
-dissatisfactory, and subject to change: this is the danger in recognition.
+dissatisfying, and subject to change: this is the danger in recognition.
 The removal of desire and passion for recognition, the abandoning of desire
 and passion for recognition: this is the escape from recognition.
 
 The satisfaction and gladness that arise dependent on putting-together
 activities: this is the gratification in putting-together activities. That
-putting-together activities are impermanent, dissatisfactory, and subject to
+putting-together activities are impermanent, dissatisfying, and subject to
 change: this is the danger in putting-together activities. The removal of
 desire and passion for putting-together activities, the abandoning of desire
 and passion for putting-together activities: this is the escape from
 putting-together activities.
 
 The satisfaction and gladness that arise dependent on knowing: this is the
-gratification in knowing. That knowing is impermanent, dissatisfactory, and
+gratification in knowing. That knowing is impermanent, dissatisfying, and
 subject to change: this is the danger in knowing. The removal of desire and
 passion for knowing, the abandoning of desire and passion for knowing: this is
 the escape from knowing.'

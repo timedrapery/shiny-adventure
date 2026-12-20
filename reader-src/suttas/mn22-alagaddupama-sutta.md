@@ -7,7 +7,7 @@
 
 *MN 22, the Alagaddūpama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 24 min · 4,181 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 24 min · 4,182 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -52,15 +52,15 @@ in them."
 
 Then, wishing to dissuade the bhikkhu Ariṭṭha from this pernicious view, those
 bhikkhus pressed him, challenged him, and argued with him: "Do not say that,
-Reverend Ariṭṭha. Do not misrepresent the Buddha — misrepresenting the Buddha
-is not good, and the Buddha would not say that. In many ways, Reverend Ariṭṭha,
-the Buddha has named the obstructing qualities as obstructing, and they do
-obstruct anyone who engages in them. The Buddha has said that sensual pleasures
-offer little gratification and much suffering and distress, and the danger in
+Reverend Ariṭṭha. Do not misrepresent the Buddha — misrepresenting the Buddha is
+not good, and the Buddha would not say that. In many ways, Reverend Ariṭṭha, the
+Buddha has named the obstructing qualities as obstructing, and they do obstruct
+anyone who engages in them. The Buddha has said that sensual pleasures offer
+little gratification and much dissatisfaction and distress, and the danger in
 them is even greater — comparing them to: a skeleton of bones; a scrap of meat;
 a grass torch held against the wind; a pit of glowing coals; a dream; borrowed
-goods; fruit on a tree; a butcher's knife and chopping board; swords and
-spears; and a snake's head."
+goods; fruit on a tree; a butcher's knife and chopping board; swords and spears;
+and a snake's head."
 
 But even when pressed in this way, the bhikkhu Ariṭṭha held to that pernicious
 view stubbornly, insisting on it. When those bhikkhus were unable to dissuade
@@ -83,13 +83,13 @@ qualities named by the Buddha do not obstruct anyone who engages in them'?"
 "Stupid man, who on earth have you ever known me to teach in that way? Stupid
 man, have I not said in many ways that obstructing qualities obstruct and do
 obstruct anyone who engages in them? I have said that sensual pleasures offer
-little gratification and much suffering and distress, and the danger in them is
-even greater — comparing them to a skeleton of bones; a scrap of meat; a grass
-torch held against the wind; a pit of glowing coals; a dream; borrowed goods;
-fruit on a tree; a butcher's knife and chopping board; swords and spears; and a
-snake's head. But you, stupid man, by your wrong grasp, misrepresent me, harm
-yourself, and accumulate much demerit. That will be for your long-lasting harm
-and suffering."
+little gratification and much dissatisfaction and distress, and the danger in
+them is even greater — comparing them to a skeleton of bones; a scrap of meat; a
+grass torch held against the wind; a pit of glowing coals; a dream; borrowed
+goods; fruit on a tree; a butcher's knife and chopping board; swords and spears;
+and a snake's head. But you, stupid man, by your wrong grasp, misrepresent me,
+harm yourself, and accumulate much demerit. That will be for your long-lasting
+harm and dissatisfaction."
 
 Then the Buddha said to the bhikkhus: "What do you think, bhikkhus? Has
 this bhikkhu Ariṭṭha kindled even a spark of warmth in this teaching and
@@ -109,22 +109,22 @@ himself, and accumulates much demerit?"
 
 "No, Bhante. In many ways the Buddha has named the obstructing qualities as
 obstructing, and they do obstruct anyone who engages in them. The Buddha has
-said that sensual pleasures offer little gratification and much suffering and
-distress, and the danger in them is even greater — comparing them to a skeleton
-of bones; a scrap of meat; a grass torch; a pit of glowing coals; a dream;
-borrowed goods; fruit on a tree; a butcher's knife and chopping board; swords
-and spears; and a snake's head."
+said that sensual pleasures offer little gratification and much dissatisfaction
+and distress, and the danger in them is even greater — comparing them to a
+skeleton of bones; a scrap of meat; a grass torch; a pit of glowing coals; a
+dream; borrowed goods; fruit on a tree; a butcher's knife and chopping board;
+swords and spears; and a snake's head."
 
 "Good, good, bhikkhus! It is good that you understand my teaching in this way.
-For in many ways I have named the obstructing qualities as obstructing, and
-they do obstruct anyone who engages in them. I have said that sensual pleasures
-offer little gratification and much suffering and distress, and the danger in
-them is even greater — comparing them to a skeleton of bones; a scrap of meat;
-a grass torch; a pit of glowing coals; a dream; borrowed goods; fruit on a
-tree; a butcher's knife and chopping board; swords and spears; and a snake's
-head. But still this bhikkhu Ariṭṭha misrepresents me by his wrong grasp, harms
-himself, and accumulates much demerit. That will be for his long-lasting harm
-and suffering.
+For in many ways I have named the obstructing qualities as obstructing, and they
+do obstruct anyone who engages in them. I have said that sensual pleasures offer
+little gratification and much dissatisfaction and distress, and the danger in
+them is even greater — comparing them to a skeleton of bones; a scrap of meat; a
+grass torch; a pit of glowing coals; a dream; borrowed goods; fruit on a tree; a
+butcher's knife and chopping board; swords and spears; and a snake's head. But
+still this bhikkhu Ariṭṭha misrepresents me by his wrong grasp, harms himself,
+and accumulates much demerit. That will be for his long-lasting harm and
+dissatisfaction.
 
 Bhikkhus, it is quite impossible to engage in sensual pleasures without
 sensual desire, sensual recognition, and sensual thinking.
@@ -139,7 +139,7 @@ examine the meaning with discernment, they do not arrive at a considered
 acceptance of those teachings. They learn the teaching for the sake of finding
 fault and winning arguments. They do not experience the goal for which they
 learned. Those teachings, being wrongly grasped, lead to their long-lasting
-harm and suffering. Why is that? Because of wrong grasp.
+harm and dissatisfaction. Why is that? Because of wrong grasp.
 
 Suppose, bhikkhus, a person wants a cobra and goes searching for one. They find
 a large cobra and grasp it by the coil or the tail. That cobra twists back and
@@ -150,8 +150,8 @@ In the same way, those stupid persons learn the teaching — suttas, mixed texts
 analyses, and the rest. Once they have learned it, they do not examine the
 meaning with discernment and do not arrive at a considered acceptance. They
 learn for the sake of finding fault and winning arguments. Those teachings,
-being wrongly grasped, lead to their long-lasting harm and suffering. Why is
-that? Because of wrong grasp.
+being wrongly grasped, lead to their long-lasting harm and dissatisfaction. Why
+is that? Because of wrong grasp.
 
 But here, some gentlemen learn the teaching — suttas, mixed texts, analyses,
 verses, inspired utterances, 'thus it was said' texts, birth stories,
@@ -272,7 +272,7 @@ to change, lasting as long as eternity itself.' They hear the Tathāgata or a
 disciple of the Tathāgata teaching the Dhamma for the uprooting of all grounds
 for views, fixations, obsessions, insistences, and underlying tendencies; for
 the calming of all putting-things-together; for the relinquishing of all
-supports; for the ending of ignorant wanting; for fading, cessation, nibbāna.
+supports; for the ending of ignorant wanting; for fading, quenching, nibbāna.
 They think: 'I will be cut off! I will be destroyed! I will not exist at all!'
 They sorrow, wail, and lament, beating their breast and falling into confusion.
 That is how there is anxiety about what does not exist internally."
@@ -286,7 +286,7 @@ or a disciple of the Tathāgata teaching the Dhamma for the uprooting of all
 grounds for views, fixations, obsessions, insistences, and underlying
 tendencies; for the calming of all putting-things-together; for the
 relinquishing of all supports; for the ending of ignorant wanting; for fading,
-cessation, nibbāna. They do not think: 'I will be cut off! I will be destroyed!
+quenching, nibbāna. They do not think: 'I will be cut off! I will be destroyed!
 I will not exist at all!' They do not sorrow, wail, or lament, beating their
 breast and falling into confusion. That is how there is no anxiety about what
 does not exist internally.
@@ -332,18 +332,18 @@ not subject to change, lasting as long as eternity itself'?"
 
 "It could not be otherwise, Bhante — it is an utterly foolish teaching."
 
-### Impermanent, Suffering, Not Self
+### Impermanent, Dissatisfying, Not Self
 
 What do you think, bhikkhus — is form permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"And what is impermanent — is it suffering or satisfaction?"
+"And what is impermanent — is it dissatisfying or satisfying?"
 
-"Suffering, Bhante."
+"Dissatisfying, Bhante."
 
-"And what is impermanent, suffering, and subject to change — is it fitting to
-regard it as: 'This is mine, I am this, this is my self'?"
+"And what is impermanent, dissatisfying, and subject to change — is it fitting
+to regard it as: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
@@ -353,12 +353,12 @@ or impermanent?... Is knowing permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"And what is impermanent — is it suffering or satisfaction?"
+"And what is impermanent — is it dissatisfying or satisfying?"
 
-"Suffering, Bhante."
+"Dissatisfying, Bhante."
 
-"And what is impermanent, suffering, and subject to change — is it fitting to
-regard it as: 'This is mine, I am this, this is my self'?"
+"And what is impermanent, dissatisfying, and subject to change — is it fitting
+to regard it as: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
@@ -433,14 +433,14 @@ with Indra, with the Brahmā, and with Pajāpati, searching, cannot find it:
 'This is what the Tathāgata's knowing rests upon.' Why is that? Even in this
 very life, bhikkhus, I say the Tathāgata is not to be traced.
 
-### What I Describe Is Suffering and Its Cessation
+### What I Describe Is Dissatisfaction and Its Quenching
 
 Although I state and assert this, some renunciants and brahmins misrepresent me
 with a false and untrue claim: 'The renunciant Gotama is an annihilationist — he
-describes the cutting off, destruction, and non-existence of an existing
-being.' That is not what I am, and not what I say — yet those venerable
-renunciants and brahmins misrepresent me in this way. In the past, as today,
-bhikkhus, what I describe is suffering and the cessation of suffering.
+describes the cutting off, destruction, and non-existence of an existing being.'
+That is not what I am, and not what I say — yet those venerable renunciants and
+brahmins misrepresent me in this way. In the past, as today, bhikkhus, what I
+describe is dissatisfaction and the quenching of dissatisfaction.
 
 If others abuse, attack, harass, and trouble the Tathāgata because of this,
 the Tathāgata feels no resentment, no irritation, no bitterness of heart
@@ -497,13 +497,13 @@ fetter of becoming fully exhausted, and fully released through right
 understanding — for them there is no further cycle to be found.
 
 In this well-explained teaching, those bhikkhus who have abandoned the five
-lower fetters are all spontaneously reborn — they are extinguished there, not
+lower fetters are all spontaneously reborn — they are fully cooled there, not
 liable to return from that world.
 
 In this well-explained teaching, those bhikkhus who have abandoned three
 fetters and whose passion, aversion, and delusion are weakened — all of them
 are once-returners, who will return to this world one more time and then make
-an end of suffering.
+an end of dissatisfaction.
 
 In this well-explained teaching, those bhikkhus who have abandoned three
 fetters — all of them are stream-enterers, not liable to fall into the lower
@@ -521,7 +521,7 @@ Buddha's words.
 The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (40)</summary>
+<summary>Words used in this translation (41)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and delusion -- the pushback against what&#x27;s unwanted or unpleasant.</dd>
@@ -541,12 +541,12 @@ The second discourse is finished.
 <dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
-<dt><dfn>cessation</dfn></dt>
-<dd>The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as &quot;quenching&quot;. Both render the same Pali word, &quot;nirodha&quot;, in different sentences.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>One of the three &quot;roots&quot; behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what&#x27;s actually happening.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dt><dfn>dissatisfaction</dfn></dt>
+<dd>This translation&#x27;s rendering of &quot;dukkha,&quot; the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated &quot;suffering,&quot; but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
 <dt><dfn>far shore</dfn></dt>
@@ -585,6 +585,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>renunciants</dfn></dt>
@@ -611,7 +613,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn22-alagaddupama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `750ef4f6`
+- **Text last revised:** 2026-12-20 · body version `24861891`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2022) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -636,9 +638,9 @@ The second discourse is finished.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[calming]: A settling and quieting of the mind on the way toward full release.
-*[cessation]: The ending of dissatisfaction and its causes: what practice is finally for. Elsewhere on this site the same idea appears as "quenching". Both render the same Pali word, "nirodha", in different sentences.
 *[delusion]: One of the three "roots" behind unwholesome action, alongside greed and aversion -- the confusion that keeps you from seeing what's actually happening.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
@@ -658,6 +660,7 @@ The second discourse is finished.
 *[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
+*[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.

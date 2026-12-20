@@ -142,7 +142,7 @@ be like that.'"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -155,7 +155,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -168,7 +168,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -181,7 +181,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -194,7 +194,7 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "Dissatisfaction, bhante."
 
-"And what is impermanent, dissatisfactory, and subject to change: is it fit to
+"And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, bhante."
@@ -295,7 +295,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-59-anattalakkhana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `af3a63a7`
+- **Text last revised:** 2026-12-20 · body version `0b54644c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.59) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
