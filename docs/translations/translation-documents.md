@@ -312,6 +312,11 @@ Current SN 35.28 surfaces:
 - [sn35-28-aditta-sutta.md](sn35-28-aditta-sutta.md): main shareable translation text
 - [sn35-28-aditta-sutta-notes.md](sn35-28-aditta-sutta-notes.md): companion translator notes and rationale
 
+Current SN 35.23 surfaces:
+
+- [sn35-23-sabba-sutta.md](sn35-23-sabba-sutta.md): main shareable translation text
+- [sn35-23-sabba-sutta-notes.md](sn35-23-sabba-sutta-notes.md): companion translator notes and rationale
+
 Current SN 45.2 surfaces:
 
 - [sn45-2-upaddha-sutta.md](sn45-2-upaddha-sutta.md): main shareable translation text

@@ -96,6 +96,7 @@ longer Majjhima texts.
    forms, the ear and sounds, through the mind and mental objects; anything
    else is beyond reach (`sabbaṃ` verified five times, `avisay-` once). It
    pairs with SN 35.28, the Fire Sermon, which sets the same all on fire.
+   **Published 2026-12-20** as "What Is the All?".
 5. **AN 4.45, Rohitassa Sutta.** 294 Pali words. A deity who once walked for
    a hundred years to find the end of the world. The Buddha answers that
    the world, its origin, its ending, and the way are found in this

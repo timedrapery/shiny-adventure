@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 124 translations in this collection, for someone new to this material.
+A suggested order for reading the 125 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -167,6 +167,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**The Four Truths in Detail**](suttas/mn141-saccavibhanga-sutta.md) (MN 141, Saccavibhaṅga Sutta) — about 9 min · 1,490 words. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
 - [**The Eightfold Path in Detail**](suttas/mn117-mahacattarisaka-sutta.md) (MN 117, Mahācattārīsaka Sutta) — about 12 min · 2,104 words. A technical analysis of the eightfold path, factor by factor.
 - [**Six Things Examined**](suttas/an6-63-nibbedhika-sutta.md) (AN 6.63, Nibbedhika Sutta) — about 11 min · 1,945 words. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. Includes the line that defines action as intention.
+- [**What Is the All?**](suttas/sn35-23-sabba-sutta.md) (SN 35.23, Sabba Sutta) — about 1 min · 118 words. What is the all? The six senses and what they meet. Anything else, the Buddha says, would be beyond anyone's range.
 - [**The Fire Sermon**](suttas/sn35-28-aditta-sutta.md) (SN 35.28, Āditta Sutta) — about 4 min · 677 words. The fire sermon. Iconic imagery carrying a genuinely abstract point about the senses.
 - [**How Thought Snowballs**](suttas/mn18-madhupindika-sutta.md) (MN 18, Madhupiṇḍika Sutta) — about 9 min · 1,459 words. The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection's standards.
 - [**Household Life or Renunciant Life?**](suttas/mn99-subha-sutta.md) (MN 99, Subha Sutta) — about 22 min · 3,870 words. A dialogue defending renunciant life against a brahmin's claim that household life is better. Good late-stage read for weighing the whole path against the alternative.
