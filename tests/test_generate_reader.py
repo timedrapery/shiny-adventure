@@ -226,8 +226,11 @@ class CorpusCountTests(unittest.TestCase):
             text = self._read(name)
             for stale in ("36 translations", "36 suttas", "five readings",
                           "Five readings"):
-                self.assertNotIn(stale, text, f"{name} has stale count {stale!r}")
-            for match in re.findall(r"\b(\d{2})\s+(?:translations|texts)\b", text):
+                self.assertIsNone(
+                    re.search(rf"\b{re.escape(stale)}\b", text),
+                    f"{name} has stale count {stale!r}",
+                )
+            for match in re.findall(r"\b(\d{2,4})\s+(?:translations|texts)\b", text):
                 self.assertEqual(int(match), total, name)
 
     def test_all_suttas_index_lists_every_surface(self) -> None:

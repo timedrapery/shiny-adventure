@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 135 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 136 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -164,6 +164,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 783 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it. Concrete, bodily, and immediately recognizable.</p>
+</article>
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="sick in body, not in heart sn 22.1 nakulapitā sutta an old, sick man is told to train so that, though his body is sick, his heart is not. sāriputta explains how. mind and senses">
+<h2><a href="../suttas/sn22-1-nakulapita-sutta/">Sick in Body, Not in Heart</a></h2>
+<p class="sutta-card__reference">SN 22.1 · <span lang="pi">Nakulapitā Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,508 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
+<p>An old, sick man is told to train so that, though his body is sick, his heart is not. Sāriputta explains how.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="when life goes up and down an 8.6 dutiyalokadhamma sutta gain and loss, praise and blame, pleasure and pain happen to everyone. the difference is whether they take over the heart. four truths and path · mind and senses">
 <h2><a href="../suttas/an8-6-dutiyalokadhamma-sutta/">When Life Goes Up and Down</a></h2>

@@ -291,7 +291,7 @@ The sixth discourse is finished.
 
 - [← Three Trainings Cover Everything](an3-88-tatiyasikkha-sutta.md)
 - [All suttas](index.md)
-- [When Life Goes Up and Down →](an8-6-dutiyalokadhamma-sutta.md)
+- [Sick in Body, Not in Heart →](sn22-1-nakulapita-sutta.md)
 
 </nav>
 

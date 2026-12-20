@@ -120,6 +120,7 @@ longer Majjhima texts.
    is told to keep his mind well though his body is ill, and Sāriputta
    explains how (`ātur-` verified 20 times, `nakulapit-` six, `sāriputt-`
    nine). It pairs with SN 36.6, the two arrows.
+   **Published 2026-12-20** as "Sick in Body, Not in Heart".
 8. **MN 27, Cūḷahatthipadopama Sutta.** 1,793 Pali words. The elephant's
    footprint: the gradual training from hearing the Dhamma to release, and
    why only then is the disciple sure (`hatthipad-` verified nine times,
