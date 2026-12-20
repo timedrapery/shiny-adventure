@@ -632,8 +632,8 @@ from home into homelessness.
 Once they have gone forth, they take up the training and livelihood of the
 bhikkhus.
 Abandoning the taking of life, they refrain from taking life — laying down the
-rod and the sword, scrupulous, full of care, compassionate toward all living
-beings. Abandoning the taking of what is not given, they refrain — taking only
+rod and the sword, scrupulous, kind, and full of care for all
+living beings. Abandoning the taking of what is not given, they refrain — taking only
 what is given, expecting only what is given, they live cleanly without
 stealing. Abandoning unchastity, they live the holy life, celibate, set
 apart, refraining from the vulgar act of sex. Abandoning false speech, they
@@ -710,7 +710,7 @@ their body erect, and establish remembering in front.
 Abandoning coveting for the world, they live with a heart rid of
 coveting, cleansing the heart of coveting. Abandoning angry
 thinking and malevolence, they live with a heart free of angry
-thinking, full of compassion toward all living beings, cleansing the heart
+thinking, full of care for all living beings, cleansing the heart
 of angry thinking. Abandoning depressive thinking, they live
 rid of depressive thinking, perceiving light, remembering and clearly
 knowing, cleansing the heart of depressive thinking. Abandoning

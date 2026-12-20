@@ -449,7 +449,7 @@ And how is a bhikkhu accomplished in good habits, great king?
 They live like this:
 
 - They give up killing living beings. They set aside rod and sword and live
-  scrupulously and kindly, full of sympathy for all living beings.
+  scrupulously and kindly, full of care for all living beings.
 - They give up taking what is not given. They take only what is given, expect
   only what is given, and live cleanly, without stealing.
 - They give up unchaste conduct. They live the celibate life, set apart,
@@ -593,7 +593,7 @@ Giving up coveting for the world, they stay with a heart free of coveting,
 cleansing the heart of coveting.
 
 Giving up angry thinking and malice, they stay with a heart free of angry
-thinking, full of sympathy for all living beings, cleansing the heart of angry
+thinking, full of care for all living beings, cleansing the heart of angry
 thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,

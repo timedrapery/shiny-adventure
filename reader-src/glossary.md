@@ -166,8 +166,10 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 ## G
 
 <dl class="glossary-list">
-<dt><dfn>gladness</dfn> <span class="glossary-pali" lang="pi">(muditā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dt><dfn>gladness</dfn> <span class="glossary-pali" lang="pi">(somanassa)</span></dt>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
+<dt><dfn>gladness for others</dfn> <span class="glossary-pali" lang="pi">(muditā)</span></dt>
+<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means loving the game even when you are not winning: still cheering for others when the win is not yours.</dd>
 <dt><dfn>going forth</dfn> <span class="glossary-pali" lang="pi">(pabbajjā)</span></dt>
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>good habits</dfn></dt>
@@ -227,7 +229,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dt><dfn>kamma</dfn></dt>
 <dd>Intentional action, and the way it shapes what follows. Better known by its Sanskrit form &quot;karma,&quot; and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.</dd>
 <dt><dfn>kindness towards others</dfn> <span class="glossary-pali" lang="pi">(karuṇā)</span></dt>
-<dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
+<dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of dissatisfaction. It is not &quot;compassion&quot;, which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
 <dt><dfn>knowing</dfn> <span class="glossary-pali" lang="pi">(viññāṇa)</span></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>knowing and seeing</dfn> <span class="glossary-pali" lang="pi">(ñāṇadassana)</span></dt>

@@ -83,9 +83,11 @@
 
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 
-*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.
+*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness for others]: This project's rendering of "muditā", often translated "sympathetic joy". It means loving the game even when you are not winning: still cheering for others when the win is not yours.
+
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity") -- a steadiness that stays engaged rather than checking out, distinct from indifference.
 

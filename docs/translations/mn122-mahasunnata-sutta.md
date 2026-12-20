@@ -364,16 +364,16 @@ So, Ānanda, treat me as a friend, not as an enemy. That will be for your
 welfare and satisfaction for a long time.
 
 Ānanda, how do disciples treat the teacher as an enemy and not as a friend?
-Ānanda, out of sympathy, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by sympathy: 'This is for your welfare. This is for your
+Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
+their welfare, moved by care: 'This is for your welfare. This is for your
 satisfaction.' His disciples do not want to listen. They do not lend an ear,
 they do not apply their hearts to understanding, and they turn away from the
 teacher's instruction. This is how disciples treat the teacher as an enemy and
 not as a friend.
 
 Ānanda, how do disciples treat the teacher as a friend and not as an enemy?
-Ānanda, out of sympathy, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by sympathy: 'This is for your welfare. This is for your
+Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
+their welfare, moved by care: 'This is for your welfare. This is for your
 satisfaction.' His disciples want to listen. They lend an ear, they apply their
 hearts to understanding, and they do not turn away from the teacher's
 instruction. This is how disciples treat the teacher as a friend and not as an

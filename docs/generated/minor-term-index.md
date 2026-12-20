@@ -537,7 +537,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [moghapurisa](../../terms/minor/moghapurisa.json) | moghapurisa | stupid man | reviewed | persons, translation-sensitive |
 | [moha-mula](../../terms/minor/moha-mula.json) | mohamūla | rooted in delusion | reviewed | ethics, mental-qualities, causality |
 | [mohagati](../../terms/minor/mohagati.json) | mohagati | bias through confusion | reviewed | ethics |
-| [mudita-cetovimutti](../../terms/minor/mudita-cetovimutti.json) | muditācetovimutti | release of heart through gladness | reviewed | liberation, meditative-development |
+| [mudita-cetovimutti](../../terms/minor/mudita-cetovimutti.json) | muditācetovimutti | release of heart through gladness for others | reviewed | liberation, meditative-development |
 | [mudra](../../terms/minor/mudra.json) | mudrā | mudrā | reviewed | translation-sensitive |
 | [muducitta](../../terms/minor/muducitta.json) | muducitta | malleable mind | reviewed | core-practice |
 | [muncitukamyata-nana](../../terms/minor/muncitukamyata-nana.json) | muncitukamyata-nana | knowledge of the wish for release | reviewed | meditative-development, liberation |

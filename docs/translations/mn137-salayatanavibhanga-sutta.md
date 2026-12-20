@@ -303,7 +303,7 @@ That is why it was said.
 cultivating which a teacher is fit to instruct a group' was said. Why was that
 said?
 
-Bhikkhus, out of compassion and seeking their welfare, a teacher teaches
+Bhikkhus, out of care and seeking their welfare, a teacher teaches
 the Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 
@@ -316,7 +316,7 @@ untroubled, remembering, with clear knowing.
 This is called the first establishment of sati that a noble person cultivates,
 cultivating which a teacher is fit to instruct a group.
 
-Again, out of compassion and seeking their welfare, a teacher teaches the
+Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 
@@ -332,7 +332,7 @@ pleasure aside, he stays in dynamic balance, remembering, with clear knowing.
 This is called the second establishment of sati that a noble person cultivates,
 cultivating which a teacher is fit to instruct a group.
 
-Again, out of compassion and seeking their welfare, a teacher teaches the
+Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 

@@ -7,7 +7,7 @@
 
 *MN 118, the Ānāpānasati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,033 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,035 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -101,7 +101,7 @@ five faculties, the five powers, the seven awakening factors, and the noble
 eightfold path. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus devoted to developing friendliness,
-kindness towards others, gladness, dynamic balance, contemplation of the unattractive, and
+kindness towards others, gladness for others, dynamic balance, contemplation of the unattractive, and
 the recognition of impermanence. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus devoted to developing ānāpānasati
@@ -328,14 +328,14 @@ Buddha had said.
 <dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>friendliness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;) -- an intentionally cultivated goodwill extended outward, including to people you don&#x27;t know.</dd>
-<dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dt><dfn>gladness for others</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means loving the game even when you are not winning: still cheering for others when the win is not yours.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>kindness towards others</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
+<dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of dissatisfaction. It is not &quot;compassion&quot;, which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
@@ -368,7 +368,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn118-anapanasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `78e1b762`
+- **Text last revised:** 2026-12-20 · body version `1b173954`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20118) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -405,10 +405,10 @@ Buddha had said.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness for others]: This project's rendering of "muditā", often translated "sympathetic joy". It means loving the game even when you are not winning: still cheering for others when the win is not yours.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.
+*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths -- something done here and now, not a journey to somewhere else.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

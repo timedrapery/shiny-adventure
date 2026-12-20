@@ -76,7 +76,7 @@ This is what the Buddha said. And in reference to this, it was said:
 <span class="verse-line">"If with a heart free of ill will</span>
 <span class="verse-line">one feels friendliness for even one living being,</span>
 <span class="verse-line">one becomes wholesome by that.</span>
-<span class="verse-line">But a noble one, with a heart of sympathy for all living beings,</span>
+<span class="verse-line">But a noble one, with a heart of care for all living beings,</span>
 <span class="verse-line verse-line--last">makes abundant benefit.</span>
 {: .verse }
 
@@ -129,7 +129,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Itivuttakapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/iti27-mettabhavana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `37534df3`
+- **Text last revised:** 2026-12-20 · body version `1ddea720`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Iti%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

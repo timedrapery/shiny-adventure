@@ -12,7 +12,7 @@
   `upakkilesa` is rendered `corruption`; `kilesa` is rendered
   `defilement`; `aveccappasada` is rendered `verified confidence`; `metta` is
   rendered `friendliness`; `karuna` is rendered `kindness towards others`;
-  `mudita` is rendered `gladness`; `upekkha` is rendered `dynamic balance`;
+  `mudita` is rendered `gladness for others`; `upekkha` is rendered `dynamic balance`;
   and `asava` is rendered `outflow`.
 - This edition treats MN 7 as the repository's control surface for the cloth
   simile, the corruptions of the heart, the inner bathing contrast, and
@@ -217,10 +217,10 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with kindness towards others: vast,
 expansive, measureless, without enmity and without ill will.
 
-"They pervade one direction with a heart filled with gladness, then the
+"They pervade one direction with a heart filled with gladness for others, then the
 second, then the third, then the fourth. In the same way above, below, across,
 everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness: vast, expansive, measureless, without
+with a heart filled with gladness for others: vast, expansive, measureless, without
 enmity and without ill will.
 
 "They pervade one direction with a heart filled with dynamic balance, then the

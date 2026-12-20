@@ -38,7 +38,7 @@ Sitting to one side, Venerable Ānanda said this to the Buddha:
 
 "Bhante, Venerable Girimānanda is sick, in pain, gravely ill. It would be
 good, Bhante, if the Buddha would go to Venerable Girimānanda out of
-compassion."
+care."
 
 "Ānanda, if you were to recite to the bhikkhu Girimānanda these ten
 recognitions, it is possible that after hearing the ten recognitions his

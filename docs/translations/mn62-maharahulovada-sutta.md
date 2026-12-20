@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `dhātu` is `element`;
   `sammappaññā` is `right discernment`; the not-self formula follows SN 22.59;
   `nibbidā` is `disenchantment` and `virāga` `fading`; `mettā` is
-  `friendliness`, `karuṇā` `kindness towards others`, `muditā` `gladness`,
+  `friendliness`, `karuṇā` `kindness towards others`, `muditā` `gladness for others`,
   and `upekkhā` `dynamic balance`; `ānāpānasati` (VRI `ānāpānassati`) remains in Pali, and its
   sixteen trainings follow MN 118; `sati` is `remembering`, and `citta` is
   usually `heart`.
@@ -175,7 +175,7 @@ given up.
 "Rāhula, develop kindness towards others. When you develop kindness towards
 others, cruelty will be given up.
 
-"Rāhula, develop gladness. When you develop gladness, discontent will be given
+"Rāhula, develop gladness for others. When you develop gladness for others, discontent will be given
 up.
 
 "Rāhula, develop dynamic balance. When you develop dynamic balance, resistance

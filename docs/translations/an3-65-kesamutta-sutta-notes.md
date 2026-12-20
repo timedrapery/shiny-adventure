@@ -164,6 +164,11 @@ source-audit calls, and edition notes that govern it.
   formula in this sutta should be cross-linked to any future brahmavihāra
   cluster report.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -7,7 +7,7 @@
 
 *MN 38, the Mahātaṇhāsaṅkhaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 30 min · 5,377 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 30 min · 5,378 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -629,8 +629,8 @@ from home into homelessness.
 Once they have gone forth, they take up the training and livelihood of the
 bhikkhus.
 Abandoning the taking of life, they refrain from taking life — laying down the
-rod and the sword, scrupulous, full of care, compassionate toward all living
-beings. Abandoning the taking of what is not given, they refrain — taking only
+rod and the sword, scrupulous, kind, and full of care for all
+living beings. Abandoning the taking of what is not given, they refrain — taking only
 what is given, expecting only what is given, they live cleanly without
 stealing. Abandoning unchastity, they live the holy life, celibate, set
 apart, refraining from the vulgar act of sex. Abandoning false speech, they
@@ -707,7 +707,7 @@ their body erect, and establish remembering in front.
 Abandoning coveting for the world, they live with a heart rid of
 coveting, cleansing the heart of coveting. Abandoning angry
 thinking and malevolence, they live with a heart free of angry
-thinking, full of compassion toward all living beings, cleansing the heart
+thinking, full of care for all living beings, cleansing the heart
 of angry thinking. Abandoning depressive thinking, they live
 rid of depressive thinking, perceiving light, remembering and clearly
 knowing, cleansing the heart of depressive thinking. Abandoning
@@ -839,7 +839,7 @@ The eighth discourse is finished.
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -900,7 +900,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7603e4e6`
+- **Text last revised:** 2026-12-20 · body version `07e95f3f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -946,7 +946,7 @@ The eighth discourse is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.

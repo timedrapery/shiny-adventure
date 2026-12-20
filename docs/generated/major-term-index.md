@@ -30,7 +30,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [anicca](../../terms/major/anicca.json) | anicca | impermanent | stable | core-doctrine, three-marks |
 | [animitta](../../terms/major/animitta.json) | animitta | signless | stable | core-doctrine, core-practice, translation-sensitive, liberation, emptiness-interface |
 | [anna](../../terms/major/anna.json) | aññā | final knowledge | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster, verbal-knowing-cluster, liberation |
-| [anukampa](../../terms/major/anukampa.json) | anukampā | sympathy | reviewed | core-practice, mental-qualities |
+| [anukampa](../../terms/major/anukampa.json) | anukampā | care | reviewed | core-practice, mental-qualities |
 | [anusaya](../../terms/major/anusaya.json) | anusaya | underlying tendency | stable | core-doctrine, mental-qualities, translation-sensitive |
 | [appamada](../../terms/major/appamada.json) | appamāda | heedfulness | stable | core-practice, mental-qualities, ethics |
 | [appanihita](../../terms/major/appanihita.json) | appaṇihita | wishless | stable | core-doctrine, core-practice, translation-sensitive, liberation, emptiness-interface |
@@ -183,7 +183,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [metta](../../terms/major/metta.json) | mettā | friendliness | stable | core-practice, mental-qualities, meditative-development |
 | [middha](../../terms/major/middha.json) | middha | drowsiness | reviewed | core-practice, meditative-development, mental-qualities |
 | [moha](../../terms/major/moha.json) | moha | delusion | stable | core-doctrine, mental-qualities, ethics |
-| [mudita](../../terms/major/mudita.json) | muditā | gladness | stable | core-practice, mental-qualities, meditative-development |
+| [mudita](../../terms/major/mudita.json) | muditā | gladness for others | stable | core-practice, mental-qualities, meditative-development |
 | [mutti](../../terms/major/mutti.json) | mutti | freedom | stable | core-doctrine, translation-sensitive, liberation |
 
 ## N

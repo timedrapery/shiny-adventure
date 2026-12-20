@@ -309,7 +309,7 @@ That is why it was said.
 cultivating which a teacher is fit to instruct a group' was said. Why was that
 said?
 
-Bhikkhus, out of compassion and seeking their welfare, a teacher teaches
+Bhikkhus, out of care and seeking their welfare, a teacher teaches
 the Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 
@@ -322,7 +322,7 @@ untroubled, remembering, with clear knowing.
 This is called the first establishment of sati that a noble person cultivates,
 cultivating which a teacher is fit to instruct a group.
 
-Again, out of compassion and seeking their welfare, a teacher teaches the
+Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 
@@ -338,7 +338,7 @@ pleasure aside, he stays in dynamic balance, remembering, with clear knowing.
 This is called the second establishment of sati that a noble person cultivates,
 cultivating which a teacher is fit to instruct a group.
 
-Again, out of compassion and seeking their welfare, a teacher teaches the
+Again, out of care and seeking their welfare, a teacher teaches the
 Dhamma to disciples:
 'This is for your benefit; this is for your happiness.'
 
@@ -420,7 +420,7 @@ Buddha had said.
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>oneness</dfn></dt>
@@ -451,7 +451,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn137-salayatanavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-11-10 · body version `b7e7ecdc`
+- **Text last revised:** 2026-12-20 · body version `d5e5176c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20137) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -480,7 +480,7 @@ Buddha had said.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
