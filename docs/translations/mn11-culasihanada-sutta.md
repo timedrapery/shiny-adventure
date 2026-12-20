@@ -286,7 +286,7 @@ self-doctrine.
 Not grasping at anything, they are not agitated. Not agitated, they
 personally reach final nibbāna.
 
-They discern: 'Birth is worn away, the spiritual life has been lived, what had
+They discern: 'Birth is worn away, the holy life has been lived, what had
 to be done has been done, there is no more of this state of being.'"
 
 That is what the Buddha said. Those bhikkhus were glad and welcomed what the

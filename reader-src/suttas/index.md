@@ -42,7 +42,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,241 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
 - [**The Six Fields of Experience**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,424 words · Set 5. A technical analysis of the six fields of experience.
-- [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,483 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
+- [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,486 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
 - [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 17 min · 3,060 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
@@ -67,7 +67,7 @@ All 104 translations, grouped by collection. If you would rather be guided, use 
 - [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
-- [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the spiritual life; the Buddha calls it the whole.
+- [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 523 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
 - [**What Feeds and Starves the Hindrances**](sn46-51-ahara-sutta.md) — SN 46.51 · Āhāra Sutta · about 9 min · 1,533 words · Set 3. What feeds the hindrances that block practice, and what starves them.

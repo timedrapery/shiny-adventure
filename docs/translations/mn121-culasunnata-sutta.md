@@ -222,7 +222,7 @@ and subject to cessation.'
 As they know and see like this, the heart is released from the sensual outflow,
 from the outflow of becoming, and from the outflow of ignorance. When it is
 released, there is the knowledge: 'It is released.' They discern: 'Birth is
-worn away, the spiritual life has been lived, what had to be done has been
+worn away, the holy life has been lived, what had to be done has been
 done, there is no more of this state of being.'
 
 They discern: 'Whatever disturbances there would be dependent on the sensual

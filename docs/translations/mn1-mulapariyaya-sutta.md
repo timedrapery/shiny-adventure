@@ -319,7 +319,7 @@ is still aspiring to the unsurpassed security from the yoke:
 ### The Arahant: Fully Understood
 
 "Bhikkhus, a bhikkhu who is an arahant, whose outflows are worn away, who has
-lived the spiritual life, done what had to be done, laid down the burden,
+lived the holy life, done what had to be done, laid down the burden,
 reached the goal, worn away the fetters of becoming, and is rightly released
 through final knowledge:
 
@@ -340,7 +340,7 @@ through final knowledge:
 ### The Arahant: Lust Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 
@@ -352,7 +352,7 @@ released through final knowledge:
 ### The Arahant: Aversion Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 
@@ -364,7 +364,7 @@ released through final knowledge:
 ### The Arahant: Delusion Worn Away
 
 "Bhikkhus, again, a bhikkhu who is an arahant, whose outflows are worn away,
-who has lived the spiritual life, done what had to be done, laid down the
+who has lived the holy life, done what had to be done, laid down the
 burden, reached the goal, worn away the fetters of becoming, and is rightly
 released through final knowledge:
 

@@ -219,7 +219,7 @@ As long as the bhikkhus value lodgings in the wilderness, they can expect
 only growth, not decline.
 
 As long as each bhikkhu keeps this in remembering for themselves: 'How might
-good-hearted companions in the spiritual life who have not yet come here
+good-hearted companions in the holy life who have not yet come here
 come, and how might those who have come live at ease?' they can expect only
 growth, not decline.
 
@@ -374,32 +374,32 @@ pay close attention. I will speak."
 
 The Buddha said this:
 
-"Bhikkhus, as long as the bhikkhus treat their companions in the spiritual
+"Bhikkhus, as long as the bhikkhus treat their companions in the holy
 life with friendliness in what they do with the body, both in public and in
 private, they can expect only growth, not decline.
 
-As long as the bhikkhus treat their companions in the spiritual life with
+As long as the bhikkhus treat their companions in the holy life with
 friendliness in what they say, both in public and in private, they can
 expect only growth, not decline.
 
-As long as the bhikkhus treat their companions in the spiritual life with
+As long as the bhikkhus treat their companions in the holy life with
 friendliness in what they think, both in public and in private, they can
 expect only growth, not decline.
 
 Bhikkhus may receive things by proper means, even just the food in their
 bowls. As long as they do not keep such things for themselves, but share
-them with their companions in the spiritual life who have good habits, they
+them with their companions in the holy life who have good habits, they
 can expect only growth, not decline.
 
 Some habits are unbroken, untorn, unspotted, and unblemished. They free a
 person. Wise people praise them. They are not held onto wrongly, and they lead to
 collectedness. As long as the bhikkhus share such habits with their
-companions in the spiritual life, both in public and in private, they can
+companions in the holy life, both in public and in private, they can
 expect only growth, not decline.
 
 There is a view that is noble and leads out. It leads whoever acts on it
 to the complete ending of dissatisfaction. As long as the bhikkhus share
-such a view with their companions in the spiritual life, both in public and
+such a view with their companions in the holy life, both in public and
 in private, they can expect only growth, not decline.
 
 As long as these six conditions that prevent decline last among the
@@ -718,7 +718,7 @@ them with these verses:
 > "In whatever place a wise person
 > makes their home,
 > they feed the people of good conduct there,
-> the restrained, who live the spiritual life.
+> the restrained, who live the holy life.
 >
 > They should dedicate the offering
 > to the devas who live in that place.
@@ -1419,10 +1419,10 @@ Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
 nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until
-this spiritual life of mine is successful, prosperous, extensive, popular,
+this holy life of mine is successful, prosperous, extensive, popular,
 widespread, and well proclaimed among gods and humans.'
 
-But now, Bhante, the Buddha's spiritual life is successful, prosperous,
+But now, Bhante, the Buddha's holy life is successful, prosperous,
 extensive, popular, widespread, and well proclaimed among gods and humans.
 
 Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
@@ -1728,7 +1728,7 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this spiritual life of mine
+Wicked One, I will not reach final nibbāna until this holy life of mine
 is successful, prosperous, extensive, popular, widespread, and well proclaimed
 among gods and humans.'
 
@@ -1769,9 +1769,9 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this spiritual life of mine
+Wicked One, I will not reach final nibbāna until this holy life of mine
 is successful, prosperous, extensive, popular, widespread, and well proclaimed
-among gods and humans." But now, Bhante, the Buddha's spiritual life is
+among gods and humans." But now, Bhante, the Buddha's holy life is
 successful, prosperous, extensive, popular, widespread, and well proclaimed
 among gods and humans. Bhante, let the Buddha reach final nibbāna now! Let the
 Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.'
@@ -2163,13 +2163,13 @@ for him. He said to the bhikkhus:
 
 "So, bhikkhus, I have taught you the teachings I directly know. You should
 learn them well, practice them, develop them, and cultivate them, so that this
-spiritual life may last long and endure. That will be for the welfare and
+holy life may last long and endure. That will be for the welfare and
 happiness of many people, out of compassion for the world, for the good,
 welfare, and happiness of gods and humans.
 
 And what are the teachings I have taught from my own direct knowing, which you
 should learn well, practice, develop, and cultivate, so
-that this spiritual life may last long and endure. That will be for the
+that this holy life may last long and endure. That will be for the
 welfare and happiness of many people, out of compassion for the world, for the
 good, welfare, and happiness of gods and humans?
 
@@ -2179,7 +2179,7 @@ factors, and the noble eightfold path.
 
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
 which you should learn well, practice, develop, and cultivate, so that this
-spiritual life may last long and endure. That will be for
+holy life may last long and endure. That will be for
 the welfare and happiness of many people, out of compassion for the world, for
 the good, welfare, and happiness of gods and humans."
 
@@ -3299,9 +3299,9 @@ And Subhadda received the going forth and the full ordination in the Buddha's
 presence. Not long after his full ordination, Venerable Subhadda, living
 alone, withdrawn, heedful, ardent, and resolute, soon realized the goal for
 which people of good family rightly go forth from the home life into
-homelessness: the unsurpassed end of the spiritual life. He realized it for
+homelessness: the unsurpassed end of the holy life. He realized it for
 himself here and now with his own higher knowing, entered it, and lived in it.
-He knew: 'Birth is worn away. The spiritual life has been lived. What had to
+He knew: 'Birth is worn away. The holy life has been lived. What had to
 be done has been done. There is no more of this state of being.'
 
 And Venerable Subhadda became one of the arahants. He was the last personal

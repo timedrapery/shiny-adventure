@@ -203,7 +203,7 @@ the quenching of the outflows.'
 Knowing and seeing in this way, the heart was released from the outflow of
 sensuality, from the outflow of becoming, and from the outflow of ignorance.
 When it was released, there came the knowledge: 'It is released.' I directly
-understood: 'Birth is worn away, the spiritual life has been lived, what had
+understood: 'Birth is worn away, the holy life has been lived, what had
 to be done has been done, there is no more of this state of being.'
 
 This was the third knowledge I attained in the last watch of the night.

@@ -115,7 +115,7 @@ When a noble disciple understands sensuality this way, understands where it
 comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
 understands how to quench it again this way, then they
-understand this penetrating spiritual life as the quenching of sensuality.
+understand this penetrating holy life as the quenching of sensuality.
 
 'Sensuality should be understood, and so on through to how to quench sensuality
 again.' That is what was said, and this is why it was said.
@@ -154,7 +154,7 @@ right remembering, right collectedness.
 
 When a noble disciple understands feeling this way, and so on through
 to how to quench it again, then they understand this
-penetrating spiritual life as the quenching of feeling.
+penetrating holy life as the quenching of feeling.
 
 'Feeling should be understood, and so on through to how to quench feeling
 again.' That is what was said, and this is why it was said.
@@ -192,7 +192,7 @@ remembering, right collectedness.
 
 When a noble disciple understands recognition this way, and so on through to
 how to quench it again, then they understand this
-penetrating spiritual life as the quenching of recognition.
+penetrating holy life as the quenching of recognition.
 
 'Recognition should be understood, and so on through to how to quench
 recognition again.' That is what was said, and this is why it was said.
@@ -231,7 +231,7 @@ right remembering, right collectedness.
 
 When a noble disciple understands the outflows this way, and so on through to
 how to quench them again, then they understand this
-penetrating spiritual life as the quenching of the outflows.
+penetrating holy life as the quenching of the outflows.
 
 'The outflows should be understood, and so on through to how to quench the
 outflows again.' That is what was said, and this is why it was said.
@@ -268,7 +268,7 @@ right view, right attitude, right speech, right action, right livelihood, right
 effort, right remembering, right collectedness.
 
 When a noble disciple understands action this way, and so on through to how to
-quench it again, then they understand this penetrating spiritual life as the
+quench it again, then they understand this penetrating holy life as the
 quenching of action.
 
 'Action should be understood, and so on through to how to quench action again.'
@@ -319,7 +319,7 @@ When a noble disciple understands dissatisfaction this way, understands where
 it comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
 understands how to quench it again this way, then they
-understand this penetrating spiritual life as the quenching of dissatisfaction.
+understand this penetrating holy life as the quenching of dissatisfaction.
 
 'Dissatisfaction should be understood; where dissatisfaction comes from should
 be understood; the differences among kinds of dissatisfaction should be
@@ -353,6 +353,8 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
 <dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -387,8 +389,6 @@ The ninth discourse is finished.
 <dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -399,7 +399,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1f8f3cf3`
+- **Text last revised:** 2026-12-20 · body version `a1e0af8f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -423,6 +423,7 @@ The ninth discourse is finished.
 *[dissatisfaction]: This translation's rendering of "dukkha," the Buddhist term for the unsatisfying, unstable quality of ordinary experience. Often translated "suffering," but that can sound more dramatic than the everyday sense of things not quite being right.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
@@ -440,5 +441,4 @@ The ninth discourse is finished.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

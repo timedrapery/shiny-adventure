@@ -14,7 +14,7 @@
   `mātugāma` is `women`; `dhammavinaya` is `teaching and discipline`;
   `pabbajjā` is `going forth`; `upasampadā` is `higher ordination`;
   `garudhamma` is `rule of respect`; `saddhamma` is `true Dhamma`;
-  `brahmacariya` is `spiritual life`.
+  `brahmacariya` is `holy life`.
 - The text is given as it stands in the source. The translator notes record
   the long discussion about its history.
 - This is the first stable study edition of the repository's AN 8.51
@@ -244,27 +244,27 @@ Sitting there, he said to the Buddha: "Bhante, Mahāpajāpatī Gotamī has
 accepted the eight rules of respect, not to be broken as long as she lives."
 
 "Ānanda, if women had not gone forth from home into homelessness in the
-teaching and discipline proclaimed by the Tathāgata, the spiritual life
+teaching and discipline proclaimed by the Tathāgata, the holy life
 would have lasted long. The true Dhamma would have stood for a thousand
 years. But now that women have gone forth from home into homelessness in the
-teaching and discipline proclaimed by the Tathāgata, the spiritual life will
+teaching and discipline proclaimed by the Tathāgata, the holy life will
 not last long. Now, Ānanda, the true Dhamma will stand for only five hundred
 years.
 
 Ānanda, families with many women and few men are easily attacked by robbers
 and pot-thieves. In the same way, in whatever teaching and discipline women
-get to go forth from home into homelessness, the spiritual life does not
+get to go forth from home into homelessness, the holy life does not
 last long.
 
 Ānanda, when the disease called white-bones strikes a healthy field of rice,
 that field of rice does not last long. In the same way, in whatever teaching
 and discipline women get to go forth from home into homelessness, the
-spiritual life does not last long.
+holy life does not last long.
 
 Ānanda, when the disease called red-rot strikes a healthy field of
 sugarcane, that field of sugarcane does not last long. In the same way, in
 whatever teaching and discipline women get to go forth from home into
-homelessness, the spiritual life does not last long.
+homelessness, the holy life does not last long.
 
 Ānanda, suppose a man were to build a dyke around a large reservoir in
 advance, so that the water would not overflow. In the same way, I have laid

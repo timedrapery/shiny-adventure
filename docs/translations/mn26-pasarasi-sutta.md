@@ -185,7 +185,7 @@ beard, put on ochre robes, and went forth from home into homelessness.
 
 Once I had gone forth in search of the good, seeking the supreme resting-place
 of peace, I went to Āḷāra Kālāma and said: "Reverend Kālāma, I wish to live
-the spiritual life in this teaching and training."
+the holy life in this teaching and training."
 
 Āḷāra Kālāma replied: "Stay, venerable. This teaching is such that a sensible
 person can soon realize their own teacher's tradition with their own higher
@@ -236,7 +236,7 @@ Not finding this teaching satisfying, I turned away from it and left.
 ### Uddaka Rāmaputta
 
 Still in search of the good, seeking the supreme resting-place of peace, I
-went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the spiritual
+went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the holy
 life in this teaching and training."
 
 Uddaka, son of Rāma, replied: "Stay, venerable. This teaching is such that a
@@ -503,7 +503,7 @@ So I said to them: "Bhikkhus, do not address the Tathāgata by name and as
 'reverend.' The Tathāgata is an arahant, perfectly and fully awakened. Listen,
 bhikkhus: the deathless has been reached! I will instruct you. I will teach you
 the Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the spiritual life —
+with your own higher knowing the supreme culmination of the holy life —
 that for which gentlemen rightly go forth from home into homelessness — and
 enter it and live in it."
 
@@ -516,7 +516,7 @@ I said: "Bhikkhus, the Tathāgata has not turned to abundance, has not given up
 the struggle. The Tathāgata is an arahant, perfectly and fully awakened.
 Listen, bhikkhus: the deathless has been reached! I will instruct you. I will
 teach you the Dhamma. Practicing as instructed, you will soon realize the
-supreme culmination of the spiritual life and enter it and live in it."
+supreme culmination of the holy life and enter it and live in it."
 
 A second time the bhikkhus said the same. A second time I replied in the same
 way.
@@ -533,7 +533,7 @@ I said to them: "Bhikkhus, have you ever known me to speak like this before?"
 "The Tathāgata is an arahant, perfectly and fully awakened. Listen, bhikkhus:
 the deathless has been reached! I will instruct you. I will teach you the
 Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the spiritual life —
+with your own higher knowing the supreme culmination of the holy life —
 that for which gentlemen rightly go forth from home into homelessness — and
 enter it and live in it."
 

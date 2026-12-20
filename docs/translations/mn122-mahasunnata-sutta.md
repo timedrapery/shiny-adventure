@@ -307,7 +307,7 @@ that a disciple is worthy to follow the teacher, even when told to go away.
 ### Three Kinds of Ruin
 
 That being so, Ānanda, there can be the ruin of a teacher, the ruin of a
-pupil, and the ruin of someone who lives the spiritual life.
+pupil, and the ruin of someone who lives the holy life.
 
 And how does a teacher come to ruin, Ānanda? Ānanda, some teacher resorts to a
 secluded lodging: a forest, the root of a tree, a mountain, a ravine, a
@@ -331,7 +331,7 @@ pupil's ruin. Bad, unwholesome dhammas strike him down: defiling, leading to
 renewed becoming, troubling, ripening in dissatisfaction, and leading to future
 birth, ageing, and death. This is how a pupil comes to ruin.
 
-And how does someone who lives the spiritual life come to ruin, Ānanda? Ānanda,
+And how does someone who lives the holy life come to ruin, Ānanda? Ānanda,
 a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
 accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
 guide for those fit for training, teacher of gods and humans, awakened,
@@ -348,13 +348,13 @@ mountain, a ravine, a hillside cave, a charnel ground, a jungle thicket, the
 open air, a heap of straw. While he lives withdrawn like this, brahmins and
 householders from town and country come flocking to him. When they come
 flocking to him, he becomes infatuated, falls into greed, and turns back to
-luxury. This is called someone who lives the spiritual life ruined by the ruin
-of the spiritual life. Bad, unwholesome dhammas strike him down: defiling,
+luxury. This is called someone who lives the holy life ruined by the ruin
+of the holy life. Bad, unwholesome dhammas strike him down: defiling,
 leading to renewed becoming, troubling, ripening in dissatisfaction, and
 leading to future birth, ageing, and death. This is how someone who lives the
-spiritual life comes to ruin.
+holy life comes to ruin.
 
-And here, Ānanda, the ruin of someone who lives the spiritual life has a more
+And here, Ānanda, the ruin of someone who lives the holy life has a more
 painful and more bitter result than the ruin of a teacher or the ruin of a
 pupil. It even leads to a downfall state.
 

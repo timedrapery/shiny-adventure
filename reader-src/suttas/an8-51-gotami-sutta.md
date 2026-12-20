@@ -251,27 +251,27 @@ Sitting there, he said to the Buddha: "Bhante, Mahāpajāpatī Gotamī has
 accepted the eight rules of respect, not to be broken as long as she lives."
 
 "Ānanda, if women had not gone forth from home into homelessness in the
-teaching and discipline proclaimed by the Tathāgata, the spiritual life
+teaching and discipline proclaimed by the Tathāgata, the holy life
 would have lasted long. The true Dhamma would have stood for a thousand
 years. But now that women have gone forth from home into homelessness in the
-teaching and discipline proclaimed by the Tathāgata, the spiritual life will
+teaching and discipline proclaimed by the Tathāgata, the holy life will
 not last long. Now, Ānanda, the true Dhamma will stand for only five hundred
 years.
 
 Ānanda, families with many women and few men are easily attacked by robbers
 and pot-thieves. In the same way, in whatever teaching and discipline women
-get to go forth from home into homelessness, the spiritual life does not
+get to go forth from home into homelessness, the holy life does not
 last long.
 
 Ānanda, when the disease called white-bones strikes a healthy field of rice,
 that field of rice does not last long. In the same way, in whatever teaching
 and discipline women get to go forth from home into homelessness, the
-spiritual life does not last long.
+holy life does not last long.
 
 Ānanda, when the disease called red-rot strikes a healthy field of
 sugarcane, that field of sugarcane does not last long. In the same way, in
 whatever teaching and discipline women get to go forth from home into
-homelessness, the spiritual life does not last long.
+homelessness, the holy life does not last long.
 
 Ānanda, suppose a man were to build a dyke around a large reservoir in
 advance, so that the water would not overflow. In the same way, I have laid
@@ -293,12 +293,12 @@ The first discourse is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>The Buddha&#x27;s teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>observance day</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;uposatha&quot;: the days of the lunar month when lay followers keep extra precepts for a night and a day. On these days monastics recite their code.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>trainee</dfn></dt>
@@ -311,7 +311,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-51-gotami-sutta-notes.md)
-- **Text last revised:** 2026-12-17 · body version `11b82d52`
+- **Text last revised:** 2026-12-20 · body version `f7d812f2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -331,8 +331,8 @@ The first discourse is finished.
 *[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[Dhamma]: The Buddha's teaching taken as a whole -- both what he taught and the way things actually are, which the teaching describes.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[observance day]: This project's rendering of "uposatha": the days of the lunar month when lay followers keep extra precepts for a night and a day. On these days monastics recite their code.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.

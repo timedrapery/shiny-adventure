@@ -43,7 +43,7 @@ Who is the person who goes against the stream?
 
 It is someone who does not indulge in sensual pleasures or do harmful
 actions. Even while suffering and distressed—weeping, with tears on their
-face—they live the full and pure spiritual life.
+face—they live the full and pure holy life.
 
 This is called a person who goes against the stream.
 
@@ -90,7 +90,7 @@ is called a person who stands firm.
 
 Whoever has fully understood things high and low
 has swept them away; they have ended and are no more.
-That sage has completed the spiritual life,
+That sage has completed the holy life,
 gone to the world's end, and reached the far shore."
 
 The fifth discourse is finished.

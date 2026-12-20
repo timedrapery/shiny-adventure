@@ -25,7 +25,7 @@
 
 ### What happens
 
-Ānanda tells the Buddha that good friendship seems to be half of the spiritual life. The Buddha corrects him: it is the whole of it.
+Ānanda tells the Buddha that good friendship seems to be half of the holy life. The Buddha corrects him: it is the whole of it.
 
 ### Central question
 
@@ -47,8 +47,8 @@ The text does not say that pleasant company by itself completes the path. Its go
 
 <p class="reader-guide__terms-intro">These definitions are here so you do not need to know Pali or Buddhist vocabulary before reading.</p>
 <dl class="reader-guide__terms">
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
 <dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>right remembering</dfn></dt>
@@ -71,14 +71,14 @@ town of Nagaraka.
 Then Venerable Ānanda went to the Buddha, bowed, sat to one side, and said:
 
 "Bhante, good friendship, good companionship, and good fellowship are half of
-the spiritual life."
+the holy life."
 
-### The Whole Spiritual Life
+### The Whole Holy Life
 
 "Don't say that, Ānanda. Don't say that.
 
 Good friendship, good companionship, and good fellowship are the whole of the
-spiritual life.
+holy life.
 
 You can expect a bhikkhu who has good friends, companions, and fellows to
 develop the noble eightfold path and to keep developing it.
@@ -115,7 +115,7 @@ noble eightfold path and keeps developing it.
 ### The Buddha as a Good Friend
 
 Here is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the spiritual life.
+good fellowship are the whole of the holy life.
 
 By relying on me as a good friend, beings subject to birth are freed from
 birth. Beings subject to ageing are freed from ageing. Beings subject to death
@@ -123,7 +123,7 @@ are freed from death. Beings subject to sorrow, lamentation, pain, sadness, and
 distress are freed from sorrow, lamentation, pain, sadness, and distress.
 
 This is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the spiritual life."
+good fellowship are the whole of the holy life."
 
 The second discourse is finished.
 
@@ -138,6 +138,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>The fading away of attraction and investment in experience, as passion cools.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
 <dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>quenching</dfn></dt>
@@ -162,8 +164,6 @@ The second discourse is finished.
 <dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
-<dt><dfn>spiritual life</dfn></dt>
-<dd>The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.</dd>
 </dl>
 </details>
 
@@ -172,7 +172,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn45-2-upaddha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `7f596cbe`
+- **Text last revised:** 2026-12-20 · body version `70016699`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2045.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -192,6 +192,7 @@ The second discourse is finished.
 *[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[birth]: This project's rendering of "jāti": birth, coming into being. In the dependent-arising sequence, ageing and dying depend on it. In MN 141 the word appears once in its everyday sense instead, in a simile about a mother.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
+*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[relinquishment]: This project's rendering of "vossagga" -- letting go, in the sense of releasing a hold rather than pushing something away.
@@ -204,4 +205,3 @@ The second discourse is finished.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
-*[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.

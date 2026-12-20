@@ -260,7 +260,7 @@ death, when the body broke up, she was reborn in a good destination, a
 heavenly world, in the company of the devas of the Thirty-Three, as one of
 our sons. There they know him as Gopaka, the young deva Gopaka.
 
-"Bhante, three other bhikkhus lived the spiritual life under the Buddha, and
+"Bhante, three other bhikkhus lived the holy life under the Buddha, and
 were reborn in the lowly host of gandhabbas. Supplied and furnished with the
 five kinds of sensual pleasure, they amused themselves, and they came to wait
 on us and serve us. When they came to wait on us and serve us, Gopaka
@@ -272,7 +272,7 @@ conduct in full. I let my womanhood fade and developed manhood. After death,
 when the body broke up, I was reborn in a good destination, a heavenly
 world, in the company of the devas of the Thirty-Three, as a son of Sakka,
 lord of devas. Here they know me as Gopaka, the young deva Gopaka. But you,
-good sirs, lived the spiritual life under the Buddha, and were reborn in the
+good sirs, lived the holy life under the Buddha, and were reborn in the
 lowly host of gandhabbas. It is a sorry sight we have seen: our own
 companions in the Dhamma reborn in the lowly host of gandhabbas.'
 
@@ -308,7 +308,7 @@ But one deva stayed settled in sensuality.
 > "'Now I am a son of Sakka, of great power,
 > reborn in the heaven of the Thirty, full of splendor.
 > But you attended on the best of men
-> and lived the unsurpassed spiritual life,
+> and lived the unsurpassed holy life,
 
 > "'and you, gentlemen, were reborn in a lowly host.
 > Your rebirth does not fit.
@@ -621,22 +621,22 @@ That is why not all renunciants and brahmins teach the same doctrine, keep
 the same conduct, have the same desire, and hold the same final aim."
 
 "Good sir, are all renunciants and brahmins at the ultimate end, at the
-ultimate security from the yoke, living the ultimate spiritual life, at the
+ultimate security from the yoke, living the ultimate holy life, at the
 ultimate conclusion?"
 
 "No, lord of devas, not all renunciants and brahmins are at the ultimate end,
-at the ultimate security from the yoke, living the ultimate spiritual life,
+at the ultimate security from the yoke, living the ultimate holy life,
 at the ultimate conclusion."
 
 "But good sir, why are not all renunciants and brahmins at the ultimate end,
-at the ultimate security from the yoke, living the ultimate spiritual life,
+at the ultimate security from the yoke, living the ultimate holy life,
 at the ultimate conclusion?"
 
 "Lord of devas, the bhikkhus who are released through the wearing away of
 ignorant wanting are at the ultimate end, at the ultimate security from the
-yoke, living the ultimate spiritual life, at the ultimate conclusion. That is
+yoke, living the ultimate holy life, at the ultimate conclusion. That is
 why not all renunciants and brahmins are at the ultimate end, at the ultimate
-security from the yoke, living the ultimate spiritual life, at the ultimate
+security from the yoke, living the ultimate holy life, at the ultimate
 conclusion."
 
 That is how the Buddha answered Sakka's question. Pleased, Sakka welcomed

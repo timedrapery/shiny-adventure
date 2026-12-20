@@ -198,7 +198,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bojjhanga-bhavana](../../terms/minor/bojjhanga-bhavana.json) | bojjhaṅgabhāvanā | development of the awakening factors | reviewed | core-practice, meditative-development |
 | [brahma-yoni](../../terms/minor/brahma-yoni.json) | brahma-yoni | brahmā birth | reviewed | core-doctrine |
 | [brahma](../../terms/minor/brahma.json) | brahma | brahma | reviewed | persons |
-| [brahmacariya](../../terms/minor/brahmacariya.json) | brahmacariya | spiritual life | reviewed | core-practice |
+| [brahmacariya](../../terms/minor/brahmacariya.json) | brahmacariya | holy life | reviewed | core-practice |
 | [brahmaloka](../../terms/minor/brahmaloka.json) | brahmaloka | brahmā world | reviewed | core-doctrine |
 | [brahmana](../../terms/minor/brahmana.json) | brāhmaṇa | brahmin | reviewed | persons |
 | [brahmavihara](../../terms/minor/brahmavihara.json) | brahmavihāra | divine abiding | reviewed | core-practice, meditative-development |

@@ -449,7 +449,7 @@ ignorance does not lie there."
 "You have gone too far with the question, friend Visākha. You could not grasp
 the limit of questions.
 
-Friend Visākha, the spiritual life is grounded in nibbāna, directed to
+Friend Visākha, the holy life is grounded in nibbāna, directed to
 nibbāna, and completed in nibbāna.
 
 If you wish, friend Visākha, you should go to the Buddha and ask him about

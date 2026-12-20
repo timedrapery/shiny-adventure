@@ -53,7 +53,7 @@ origin of dissatisfaction, the noble truth of the quenching of dissatisfaction,
 and the noble truth of how to quench dissatisfaction again.
 
 Bhikkhus, stay close to Sāriputta and Moggallāna. Keep company with them.
-Those wise bhikkhus support their spiritual companions.
+Those wise bhikkhus support their companions in the holy life.
 
 Sāriputta is like someone who brings a child into the world, and Moggallāna is
 like someone who raises that child.

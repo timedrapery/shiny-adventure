@@ -246,7 +246,7 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
+        "status": "pending",
         "body_sha256": "efa71b5f46cb6b95f295add3aed4632b26baaa7d4eecc91e5f56529a9827583c",
         "reviewers": [
           {
@@ -256,7 +256,8 @@
             "observations": [],
             "note": "Full text read aloud; nothing caught in delivery."
           }
-        ]
+        ],
+        "reopened_note": "Reopened 2026-12-20: the body changed when the December 2026 house term decisions were applied (brahmacariya is now holy life). The reviewers below read the earlier body; a fresh read-aloud of the current text is needed."
       },
       "newcomer_reviews": []
     },

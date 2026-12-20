@@ -38,7 +38,7 @@ return to good standing.
 Why is that? I do not say that a minor offense makes them incapable of
 success.
 
-But in the training rules that are fundamental and fitting to the spiritual
+But in the training rules that are fundamental and fitting to the holy
 life, their habits are constant and steady. They undertake those rules and
 train in them.
 

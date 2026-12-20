@@ -186,7 +186,7 @@ unpleasant feeling of the kind that could take over the heart once it arose."
 
 "Aggivessana, before my awakening, when I was still unawakened but intent on
 awakening, I thought: 'Life at home is crowded and dusty. Going forth is wide
-open. It is not easy for someone living at home to lead the spiritual life
+open. It is not easy for someone living at home to lead the holy life
 utterly full and utterly pure, as if polished like a shell. What if I were to
 shave off my hair and beard, put on ochre robes, and go forth from home into
 homelessness?'
@@ -200,7 +200,7 @@ father did not want it and were weeping, their faces wet with tears.
 
 "Once I had gone forth, I was searching for what is wholesome, seeking the
 unsurpassed state of peace. I went to Āḷāra Kālāma and said to him:
-'Reverend Kālāma, I want to live the spiritual life in this teaching and
+'Reverend Kālāma, I want to live the holy life in this teaching and
 training.'
 
 "Aggivessana, when I said this, Āḷāra Kālāma said to me: 'Stay, venerable. This
@@ -262,7 +262,7 @@ rebirth in the sphere of nothingness.'
 
 "Still searching for what is wholesome, seeking the unsurpassed state of
 peace, I went to Uddaka, son of Rāma, and said to him: 'Reverend, I want to
-live the spiritual life in this teaching and training.'
+live the holy life in this teaching and training.'
 
 "When I said this, Uddaka, son of Rāma, said to me: 'Stay, venerable. This
 teaching is such that a sensible person can soon realize their own teacher's
@@ -675,7 +675,7 @@ the quenching of the outflows.'
 "As I knew and saw like this, my heart was released from the sensual
 outflow, from the outflow of becoming, and from the outflow of ignorance.
 When it was released, there was the knowledge: 'It is released.' I directly
-knew: 'Birth is worn away, the spiritual life has been lived, what had to be
+knew: 'Birth is worn away, the holy life has been lived, what had to be
 done has been done, there is no more of this state of being.'
 
 "This was the third clear knowledge I reached in the last watch of the
