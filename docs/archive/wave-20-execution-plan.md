@@ -114,6 +114,7 @@ longer Majjhima texts.
    delicate youth, then the three intoxications of youth, health, and life
    that aging, illness, and death undo (`mad-` verified 15 times, `maraṇ-`
    nine, `sukhumāl-` four). It pairs with MN 26 and joins reading set 1.
+   **Published 2026-12-20** as "Three Kinds of Pride".
    VRI and SuttaCentral both number it AN 3.39.
 7. **SN 22.1, Nakulapitā Sutta.** 761 Pali words. An old, sick householder
    is told to keep his mind well though his body is ill, and Sāriputta

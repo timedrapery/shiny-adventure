@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. **Wave 20 is under way.** The owner approved the
 [Wave 20 execution plan](archive/wave-20-execution-plan.md) on 2026-12-20.
 Its citation repair is done.
-Four of its eight texts are published, and AN 3.39 is next.
+Five of its eight texts are published, and SN 22.1 is next.
 
 ## How we choose the next texts
 
@@ -55,7 +55,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (134 texts)
+## Done so far (135 texts)
 
 ### Before the roadmap
 
@@ -231,6 +231,7 @@ Then apply these lessons from earlier waves:
 - `Ud 5.1` Piyatara Sutta (No One Dearer Than Yourself)
 - `SN 47.6` Sakuṇagghi Sutta (The Quail and the Hawk)
 - `AN 4.111` Kesi Sutta (The Horse Trainer)
+- `AN 3.39` Sukhumāla Sutta (Three Kinds of Pride)
 
 ### Requested directly
 

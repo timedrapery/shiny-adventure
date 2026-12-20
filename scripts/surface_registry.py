@@ -159,6 +159,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/ud5-1-piyatara-sutta-notes.md",
     ),
     TranslationSurface(
+        key="an3_39",
+        label="AN 3.39",
+        main_relpath="docs/translations/an3-39-sukhumala-sutta.md",
+        notes_relpath="docs/translations/an3-39-sukhumala-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1106,6 +1112,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "so do not harm anyone.",
         reader_title="No One Dearer Than Yourself",
     ),
+    "an3_39": ReaderMeta(
+        "Sukhumāla Sutta", 1, 8,
+        "The Buddha remembers his delicate youth, and how his pride in "
+        "youth, health, and life fell away when he saw he would age, "
+        "sicken, and die too.",
+        reader_title="Three Kinds of Pride",
+    ),
     # Stage 2 -- The Basic Diagnosis and the Path
     "sn56_11": ReaderMeta(
         "Dhammacakkappavattana Sutta", 2, 1,
@@ -1953,7 +1966,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
 # more than one useful reader question.
 TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Getting started": (
-        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53", "mn72",
+        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53", "mn72", "an3_39",
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
@@ -2001,7 +2014,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39",
     ),
 }
 

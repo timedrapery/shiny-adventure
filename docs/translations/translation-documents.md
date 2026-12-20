@@ -102,6 +102,11 @@ Current Ud 5.1 surfaces:
 - [ud5-1-piyatara-sutta.md](ud5-1-piyatara-sutta.md): main shareable translation text
 - [ud5-1-piyatara-sutta-notes.md](ud5-1-piyatara-sutta-notes.md): companion translator notes and rationale
 
+Current AN 3.39 surfaces:
+
+- [an3-39-sukhumala-sutta.md](an3-39-sukhumala-sutta.md): main shareable translation text
+- [an3-39-sukhumala-sutta-notes.md](an3-39-sukhumala-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

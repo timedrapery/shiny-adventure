@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 134 translations in this collection, for someone new to this material.
+A suggested order for reading the 135 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -38,6 +38,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**The Fire That Went Out**](suttas/mn72-aggivaccha-sutta.md) (MN 72, Aggivaccha Sutta) — about 16 min · 2,826 words. A wanderer asks where a released person goes after death. The Buddha points to a fire that has gone out: it does not go east or west.
 - [**The Two Searches**](suttas/mn26-pasarasi-sutta.md) (MN 26, Pāsarāsi Sutta) — about 31 min · 5,431 words. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.
 - [**No One Dearer Than Yourself**](suttas/ud5-1-piyatara-sutta.md) (Ud 5.1, Piyatara Sutta) — about 2 min · 252 words. A king and queen admit no one is dearer to them than themselves. The Buddha answers that everyone feels the same, so do not harm anyone.
+- [**Three Kinds of Pride**](suttas/an3-39-sukhumala-sutta.md) (AN 3.39, Sukhumāla Sutta) — about 5 min · 808 words. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
 
 ## Set 2 — The Basic Diagnosis and the Path
 
