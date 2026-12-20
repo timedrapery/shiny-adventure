@@ -184,7 +184,7 @@ The sixth discourse is finished.
 
 - [← What Is the All?](sn35-23-sabba-sutta.md)
 - [All suttas](index.md)
-- [How Thought Snowballs →](mn18-madhupindika-sutta.md)
+- [The End of the World →](an4-45-rohitassa-sutta.md)
 
 </nav>
 

@@ -336,7 +336,7 @@ Buddha had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Fire Sermon](sn35-28-aditta-sutta.md)
+- [← The End of the World](an4-45-rohitassa-sutta.md)
 - [All suttas](index.md)
 - [Household Life or Renunciant Life? →](mn99-subha-sutta.md)
 

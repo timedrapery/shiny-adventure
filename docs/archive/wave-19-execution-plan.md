@@ -102,6 +102,7 @@ longer Majjhima texts.
    the world, its origin, its ending, and the way are found in this
    fathom-long body (`lok-` verified 18 times, `gaman-` seven). It pairs
    with SN 35.23.
+   **Published 2026-12-20** as "The End of the World".
 6. **SN 3.25, Pabbatūpama Sutta.** 393 Pali words. King Pasenadi is told of
    four mountains closing in from every side; aging and death close in the
    same way, and only the Dhamma is left to do (`pabbat-` verified four

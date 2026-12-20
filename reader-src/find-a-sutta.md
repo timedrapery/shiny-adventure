@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 125 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 126 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -871,6 +871,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Teaching · Short · about 4 min · 677 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The fire sermon. Iconic imagery carrying a genuinely abstract point about the senses.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="short" data-search="the end of the world an 4.45 rohitassa sutta a deva once walked for a hundred years to reach the end of the world. the buddha says the world and its end are found in this body. four truths and path">
+<h2><a href="../suttas/an4-45-rohitassa-sutta/">The End of the World</a></h2>
+<p class="sutta-card__reference">AN 4.45 · <span lang="pi">Rohitassa Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Dialogue · Short · about 4 min · 553 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>A deva once walked for a hundred years to reach the end of the world. The Buddha says the world and its end are found in this body.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="how thought snowballs mn 18 madhupiṇḍika sutta the honey-ball sutta, on how recognition snowballs into proliferating thought. famously dense even by this collection&#x27;s standards. mind and senses">
 <h2><a href="../suttas/mn18-madhupindika-sutta/">How Thought Snowballs</a></h2>
