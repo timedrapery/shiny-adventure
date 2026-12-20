@@ -126,6 +126,7 @@ longer than 519 Pali words.
    householder: owning, enjoying, being free of debt, and blamelessness, the
    best of the four (`sukh-` verified 22 times, `aṇaṇ-` four). It pairs with
    AN 8.54 and joins reading set 1.
+   **Published 2026-12-20** as "Four Kinds of Happiness".
 6. **SN 3.4, Piya Sutta.** 281 Pali words. Pasenadi asks who holds
    themselves dear. Those who do wrong are their own enemies, whatever they
    say; those who do good hold themselves dear (`piyo` verified 22 times,
