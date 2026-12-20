@@ -17,7 +17,7 @@
   rendered `calming`; `saddhā` is rendered `confidence`; `viriya` is rendered
   `energy`; `sati` is rendered `remembering`; `samādhi` is rendered
   `collectedness`; `paññā` is rendered `discernment`; `jhāna` is rendered `mental
-  theme`; `pīti` is rendered `rejoicing`; `sukha` is rendered `satisfaction`;
+  theme`; `pīti` is rendered `joy`; `sukha` is rendered `satisfaction`;
   `saññā` is rendered `recognition`; `āsava` is rendered `outflow`;
   `ākiñcaññāyatana` is rendered `sphere of nothingness`;
   `nevasaññānāsaññāyatana` is rendered `sphere of neither-recognition-nor-non-recognition`;
@@ -604,20 +604,20 @@ lying down in confidence. Why? Because it is beyond the hunter's range.
 
 In the same way, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded
 from unwholesome dhammas, enters and remains in the first mental theme, with
-thinking and pondering, and with rejoicing and satisfaction born of seclusion.
+thinking and pondering, and with joy and satisfaction born of seclusion.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
 inner clarity and singleness of mind, a bhikkhu enters and remains in the
-second mental theme, without thinking and pondering, with rejoicing and
+second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the fading of rejoicing, a bhikkhu remains in
+Furthermore, bhikkhus, with the fading of joy, a bhikkhu remains in
 dynamic balance, remembering and clearly knowing, and experiences satisfaction
 in the body, and enters and remains in the third mental theme, of which the
 noble ones say: 'Someone with dynamic balance and remembering lives in

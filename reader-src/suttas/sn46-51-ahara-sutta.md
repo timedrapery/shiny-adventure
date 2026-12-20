@@ -103,11 +103,11 @@ the energy of pressing on. Repeated wise attention there feeds the arising of
 the energy awakening factor when it has not yet arisen, or, if it has arisen,
 its development and fulfillment.
 
-"And what feeds the arising of the rejoicing awakening factor when it has not yet
+"And what feeds the arising of the joy awakening factor when it has not yet
 arisen, or, if it has arisen, its development and fulfillment?
 
-There are qualities that support the rejoicing awakening factor. Repeated wise
-attention there feeds the arising of the rejoicing awakening factor when it has
+There are qualities that support the joy awakening factor. Repeated wise
+attention there feeds the arising of the joy awakening factor when it has
 not yet arisen, or, if it has arisen, its development and fulfillment.
 
 "And what feeds the arising of the relaxation awakening factor when it has not
@@ -199,11 +199,11 @@ the energy of pressing on. Repeated non-attention there starves the arising of
 the energy awakening factor when it has not yet arisen, or, if it has arisen,
 its development and fulfillment.
 
-"And what starves the arising of the rejoicing awakening factor when it has not
+"And what starves the arising of the joy awakening factor when it has not
 yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are qualities that support the rejoicing awakening factor. Repeated
-non-attention there starves the arising of the rejoicing awakening factor when it
+There are qualities that support the joy awakening factor. Repeated
+non-attention there starves the arising of the joy awakening factor when it
 has not yet arisen, or, if it has arisen, its development and fulfillment.
 
 "And what starves the arising of the relaxation awakening factor when it has
@@ -255,8 +255,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>relaxation</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>remembering</dfn></dt>
@@ -277,7 +277,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn46-51-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e0b69708`
+- **Text last revised:** 2026-12-20 · body version `1f7c19e1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2046.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -304,7 +304,7 @@ The first discourse is finished.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.

@@ -24,7 +24,7 @@ example phrases carried by the records themselves.
 | Governed surfaces | 1035 |
 | Ungoverned surfaces | 2395 |
 | Coverage by surface | 30.2% |
-| Coverage by occurrence | 53.5% |
+| Coverage by occurrence | 53.7% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two

@@ -137,10 +137,10 @@ Body-related trainings:
   'Breathing out, I will calm the body conditioner.'
 
 Feeling trainings:
-- They train: 'Breathing in, I will experience rejoicing.' They train:
-  'Breathing out, I will experience rejoicing.'
-- They train: 'Breathing in, I will experience ease.' They train:
-  'Breathing out, I will experience ease.'
+- They train: 'Breathing in, I will experience joy.' They train:
+  'Breathing out, I will experience joy.'
+- They train: 'Breathing in, I will experience satisfaction.' They train:
+  'Breathing out, I will experience satisfaction.'
 - They train: 'Breathing in, I will experience the mind conditioner.' They train:
   'Breathing out, I will experience the mind conditioner.'
 - They train: 'Breathing in, I will calm the mind conditioner.' They train:
@@ -181,7 +181,7 @@ kind of body. Therefore they remain observing the body in relation to the body,
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-"Whenever a bhikkhu trains in experiencing rejoicing, or ease, or the mind
+"Whenever a bhikkhu trains in experiencing joy, or satisfaction, or the mind
 conditioner, or in calming the mind conditioner, then they remain observing
 feeling in relation to feeling, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
@@ -231,15 +231,15 @@ discernment, energy is aroused and does not slacken. Then the energy awakening
 factor is aroused. They develop it, and it comes to fulfillment
 through development.
 
-"When energy is aroused, unworldly rejoicing arises. Then the rejoicing
+"When energy is aroused, unworldly joy arises. Then the joy
 awakening factor is aroused. They develop it, and it comes to fulfillment
 through development.
 
-"When rejoicing fills them, their body and heart relax. Then the
+"When joy fills them, their body and heart relax. Then the
 relaxation awakening factor is aroused. They develop it, and it comes to
 fulfillment through development.
 
-"When the body is relaxed and they experience ease, the heart comes to
+"When the body is relaxed and they experience satisfaction, the heart comes to
 collectedness. Then the awakening factor of collectedness is aroused.
 They develop it, and it comes to fulfillment through development.
 
@@ -268,7 +268,7 @@ to fulfill knowledge and release?
   on fading, based on quenching, culminating in relinquishment;
 - the energy awakening factor, based on seclusion, based on fading, based on
   quenching, culminating in relinquishment;
-- the rejoicing awakening factor, based on seclusion, based on fading, based on
+- the joy awakening factor, based on seclusion, based on fading, based on
   quenching, culminating in relinquishment;
 - the relaxation awakening factor, based on seclusion, based on fading, based
   on quenching, culminating in relinquishment;
@@ -332,6 +332,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>kindness towards others</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
@@ -342,8 +344,6 @@ Buddha had said.
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>relaxation</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>relinquishment</dfn></dt>
@@ -366,7 +366,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn118-anapanasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2f299c95`
+- **Text last revised:** 2026-12-20 · body version `ee9fdaac`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20118) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -405,12 +405,12 @@ Buddha had said.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness") -- an intentionally cultivated goodwill extended outward, including to people you don't know.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
 *[relinquishment]: This project's rendering of "vossagga" -- letting go, in the sense of releasing a hold rather than pushing something away.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.

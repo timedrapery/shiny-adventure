@@ -704,7 +704,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pisuna-vaca](../../terms/minor/pisuna-vaca.json) | pisuna-vaca | divisive speech | reviewed | ethics, core-practice |
 | [pita-kasina](../../terms/minor/pita-kasina.json) | pīta-kasiṇa | yellow kasina | reviewed | meditative-development |
 | [pita](../../terms/minor/pita.json) | pitā | father | reviewed | persons |
-| [piti-sambojjhanga](../../terms/minor/piti-sambojjhanga.json) | pītisambojjhaṅga | rejoicing awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
+| [piti-sambojjhanga](../../terms/minor/piti-sambojjhanga.json) | pītisambojjhaṅga | joy awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [pitta](../../terms/minor/pitta.json) | pitta | bile | reviewed | embodiment, meditative-development |
 | [pokkharasati](../../terms/minor/pokkharasati.json) | Pokkharasāti | Pokkharasāti | reviewed | persons |
 | [prajna](../../terms/minor/prajna.json) | prajñā | prajñā | reviewed | core-doctrine, translation-sensitive |
@@ -765,7 +765,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [samadahati](../../terms/minor/samadahati.json) | samādahati | collects | reviewed | meditative-development |
 | [samadhi-sambojjhanga](../../terms/minor/samadhi-sambojjhanga.json) | samādhisambojjhaṅga | collectedness awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [samadhibala](../../terms/minor/samadhibala.json) | samādhibala | strength of collectedness | reviewed | core-practice, mental-qualities |
-| [samadhija-piti-sukha](../../terms/minor/samadhija-piti-sukha.json) | samadhija-piti-sukha | rejoicing and satisfaction born of collectedness | reviewed | jhana-factors, meditative-development |
+| [samadhija-piti-sukha](../../terms/minor/samadhija-piti-sukha.json) | samadhija-piti-sukha | joy and satisfaction born of collectedness | reviewed | jhana-factors, meditative-development |
 | [samadhindriya](../../terms/minor/samadhindriya.json) | samādhindriya | faculty of collectedness | reviewed | core-practice, mental-qualities |
 | [samagga](../../terms/minor/samagga.json) | samagga | harmonious | reviewed | core-practice |
 | [samahita](../../terms/minor/samahita.json) | samāhita | collected | reviewed | meditative-development |
@@ -1006,7 +1006,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [visaya](../../terms/minor/visaya.json) | visaya | domain | reviewed | core-doctrine |
 | [vivada](../../terms/minor/vivada.json) | vivāda | dispute | reviewed | core-practice |
 | [viveka](../../terms/minor/viveka.json) | viveka | seclusion | reviewed | core-practice |
-| [vivekaja-piti-sukha](../../terms/minor/vivekaja-piti-sukha.json) | vivekaja-piti-sukha | rejoicing and satisfaction born of seclusion | reviewed | jhana-factors, meditative-development |
+| [vivekaja-piti-sukha](../../terms/minor/vivekaja-piti-sukha.json) | vivekaja-piti-sukha | joy and satisfaction born of seclusion | reviewed | jhana-factors, meditative-development |
 | [vivekaja](../../terms/minor/vivekaja.json) | vivekaja | born of seclusion | reviewed | meditative-development |
 | [vivekanissita](../../terms/minor/vivekanissita.json) | vivekanissita | based on seclusion | reviewed | meditative-development |
 | [vivicceva-kamehi-vivicca-akusalehi-dhammehi](../../terms/minor/vivicceva-kamehi-vivicca-akusalehi-dhammehi.json) | vivicceva kāmehi vivicca akusalehi dhammehi | quite secluded from sensuality, secluded from unwholesome dhammas | reviewed | jhana-factors, meditative-development, translation-sensitive |

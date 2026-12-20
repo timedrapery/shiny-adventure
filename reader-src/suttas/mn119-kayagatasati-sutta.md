@@ -158,9 +158,9 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of seclusion, so no part of the whole body remains untouched.
 
 It is like a skilled bath attendant who sprinkles bath powder with water and
@@ -176,10 +176,10 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-They fill and suffuse this very body with rejoicing and satisfaction born of
+They fill and suffuse this very body with joy and satisfaction born of
 collectedness, so no part remains untouched.
 
 It is like a deep lake fed by a cool spring from within, with no outside inlet
@@ -193,12 +193,12 @@ This too is how a bhikkhu develops kāyagatā sati.
 
 ### The Third Mental Theme
 
-With the fading of rejoicing, a bhikkhu remains in dynamic balance,
+With the fading of joy, a bhikkhu remains in dynamic balance,
 remembering and clearly knowing, and experiences satisfaction in the body.
 They enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
-They fill and suffuse this very body with satisfaction free of rejoicing, so no
+They fill and suffuse this very body with satisfaction free of joy, so no
 part remains untouched.
 
 It is like blue, red, or white lotuses born and growing underwater. Cool water
@@ -355,12 +355,12 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>singleness of mind</dfn></dt>
@@ -379,7 +379,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e49c3ae2`
+- **Text last revised:** 2026-12-20 · body version `ee7b227e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -414,9 +414,9 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep concentration.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[singleness of mind]: The mind become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

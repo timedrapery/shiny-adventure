@@ -200,6 +200,13 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 </dl>
 
+## J
+
+<dl class="glossary-list">
+<dt><dfn>joy</dfn> <span class="glossary-pali" lang="pi">(pīti)</span></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
+</dl>
+
 ## K
 
 <dl class="glossary-list">
@@ -299,8 +306,6 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>regularity of the pattern</dfn></dt>
 <dd>That the same conditions reliably lead to the same results. Paired with the phrase above; the two say one thing from two sides.</dd>
-<dt><dfn>rejoicing</dfn> <span class="glossary-pali" lang="pi">(pīti)</span></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>relaxation</dfn> <span class="glossary-pali" lang="pi">(passaddhi)</span></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>release of mind</dfn> <span class="glossary-pali" lang="pi">(cetovimutti)</span></dt>

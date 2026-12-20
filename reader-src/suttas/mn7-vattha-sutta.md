@@ -165,27 +165,27 @@ and relinquished, they think:
 'I am equipped with verified confidence in the Buddha.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
 'I am equipped with verified confidence in the Dhamma.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
 'I am equipped with verified confidence in the Saṅgha.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 "They think:
 
@@ -193,9 +193,9 @@ When they feel ease, the heart becomes collected.
 and relinquished.'
 
 They gain a sense of the meaning, gain a sense of the Dhamma, and gain gladness
-connected with the Dhamma. When they are gladdened, rejoicing arises. When the
-mind is rejoicing, the body grows calm. With the body calm, they feel ease.
-When they feel ease, the heart becomes collected.
+connected with the Dhamma. When they are gladdened, joy arises. When the
+mind is joyful, the body grows calm. With the body calm, they feel satisfaction.
+When they feel satisfaction, the heart becomes collected.
 
 ### No Obstacle
 
@@ -384,6 +384,8 @@ The seventh discourse, the Vattha Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>kamma</dfn></dt>
 <dd>Intentional action, and the way it shapes what follows. Better known by its Sanskrit form &quot;karma,&quot; and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.</dd>
 <dt><dfn>kindness towards others</dfn></dt>
@@ -398,8 +400,6 @@ The seventh discourse, the Vattha Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>spiritual life</dfn></dt>
@@ -414,7 +414,7 @@ The seventh discourse, the Vattha Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn7-vattha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `aa502f7e`
+- **Text last revised:** 2026-12-20 · body version `58beaac1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%207) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -452,13 +452,13 @@ The seventh discourse, the Vattha Sutta, is finished.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.
 *[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of suffering. You cultivate it on purpose, not only when the feeling comes by itself.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[outflow]: This project's rendering of "āsava" -- a deep-running habit that keeps seeping out and driving behaviour. Often translated "taint" or "defilement."
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[spiritual life]: The Buddhist path of practice as a whole -- not just a set of beliefs, but a whole way of living.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -207,10 +207,10 @@ breathe out remembering.
   'Breathing out, I will experience the whole body.'
 - They train: 'Breathing in, I will calm the body conditioner.' They train:
   'Breathing out, I will calm the body conditioner.'
-- They train: 'Breathing in, I will experience rejoicing.' They train:
-  'Breathing out, I will experience rejoicing.'
-- They train: 'Breathing in, I will experience ease.' They train:
-  'Breathing out, I will experience ease.'
+- They train: 'Breathing in, I will experience joy.' They train:
+  'Breathing out, I will experience joy.'
+- They train: 'Breathing in, I will experience satisfaction.' They train:
+  'Breathing out, I will experience satisfaction.'
 - They train: 'Breathing in, I will experience the mind conditioner.' They
   train: 'Breathing out, I will experience the mind conditioner.'
 - They train: 'Breathing in, I will calm the mind conditioner.' They train:

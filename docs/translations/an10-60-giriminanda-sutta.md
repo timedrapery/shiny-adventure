@@ -14,7 +14,7 @@
   is put together` (in the recognition names and reflection formulas) and
   `bodily putting-together` / `mental putting-together` (in the ānāpānassati
   steps); `taṇhā` is rendered `ignorant wanting`; `sati` is rendered
-  `remembering`; `pīti` is rendered `rejoicing`; and `citta` is rendered
+  `remembering`; `pīti` is rendered `joy`; and `citta` is rendered
   `heart`.
 - This edition treats AN 10.60 as the repository's control surface for the
   ten recognition-contemplation formulas and for ānāpānassati as the closing
@@ -206,11 +206,11 @@ They train like this: 'I will breathe in stilling the bodily putting-together.'
 They train like this: 'I will breathe out stilling the bodily
 putting-together.'
 
-They train like this: 'I will breathe in experiencing rejoicing.' They train
-like this: 'I will breathe out experiencing rejoicing.'
+They train like this: 'I will breathe in experiencing joy.' They train
+like this: 'I will breathe out experiencing joy.'
 
-They train like this: 'I will breathe in experiencing happiness.' They train
-like this: 'I will breathe out experiencing happiness.'
+They train like this: 'I will breathe in experiencing satisfaction.' They train
+like this: 'I will breathe out experiencing satisfaction.'
 
 They train like this: 'I will breathe in experiencing the mental
 putting-together.' They train like this: 'I will breathe out experiencing the

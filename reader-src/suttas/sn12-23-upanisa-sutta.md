@@ -95,10 +95,10 @@ You should say: 'Relaxation.'
 Bhikkhus, I say that relaxation has a vital condition — it does not lack a
 vital condition. And what is the vital condition for relaxation, bhikkhus?
 
-You should say: 'Rejoicing.'
+You should say: 'Joy.'
 
-Bhikkhus, I say that rejoicing has a vital condition — it does not lack a vital
-condition. And what is the vital condition for rejoicing, bhikkhus?
+Bhikkhus, I say that joy has a vital condition — it does not lack a vital
+condition. And what is the vital condition for joy, bhikkhus?
 
 You should say: 'An actively happy state.'
 
@@ -188,8 +188,8 @@ Becoming is the vital condition for birth.
 Birth is the vital condition for dissatisfaction.
 Dissatisfaction is the vital condition for confidence.
 Confidence is the vital condition for an actively happy state.
-An actively happy state is the vital condition for rejoicing.
-Rejoicing is the vital condition for relaxation.
+An actively happy state is the vital condition for joy.
+Joy is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
 Satisfaction is the vital condition for collectedness.
 Collectedness is the vital condition for seeing things as they are.
@@ -223,8 +223,8 @@ Becoming is the vital condition for birth.
 Birth is the vital condition for dissatisfaction.
 Dissatisfaction is the vital condition for confidence.
 Confidence is the vital condition for an actively happy state.
-An actively happy state is the vital condition for rejoicing.
-Rejoicing is the vital condition for relaxation.
+An actively happy state is the vital condition for joy.
+Joy is the vital condition for relaxation.
 Relaxation is the vital condition for satisfaction.
 Satisfaction is the vital condition for collectedness.
 Collectedness is the vital condition for seeing things as they are.
@@ -263,6 +263,8 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>knowing and seeing</dfn></dt>
@@ -277,8 +279,6 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;, which this project avoids as needlessly opaque.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>relaxation</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
 </dl>
@@ -289,7 +289,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-23-upanisa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `49cf3dc2`
+- **Text last revised:** 2026-12-20 · body version `e82dbf11`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.23) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -316,11 +316,11 @@ The third discourse is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: The mental and physical sides of experience taken together: roughly, whatever you can name plus whatever has shape. One link in the dependent-arising sequence.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 *[putting things together]: This project's rendering of "saṅkhāra": the ongoing activity of assembling experience, and also what that activity assembles. Context shows which of the two the text means. Other translations often say "formations" or "fabrications", which this project avoids as needlessly opaque.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.

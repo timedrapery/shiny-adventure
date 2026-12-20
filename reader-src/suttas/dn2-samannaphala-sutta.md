@@ -541,7 +541,7 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless ease within. That is how a bhikkhu is accomplished in conduct.
+blameless satisfaction within. That is how a bhikkhu is accomplished in conduct.
 
 ### Guarding the Faculties
 
@@ -557,7 +557,7 @@ nose, tasting a flavor with the tongue, experiencing a touch with the body,
 and knowing a dhamma with the mind.
 
 When they have this noble guarding of the faculties, they experience unsullied
-ease within. That is how a bhikkhu guards the faculties.
+satisfaction within. That is how a bhikkhu guards the faculties.
 
 ### Remembering and Clear Knowing
 
@@ -632,19 +632,19 @@ regards that as:
 - a place of safety
 
 Seeing that the hindrances have been abandoned, gladness arises. For someone
-who is glad, rejoicing arises. When the mind is rejoicing, the body becomes
-calm. When the body is calm, they feel ease. Feeling ease, the mind becomes
+who is glad, joy arises. When the mind is joyful, the body becomes
+calm. When the body is calm, they feel satisfaction. Feeling satisfaction, the mind becomes
 collected.
 
 ### The First Mental Theme
 
 Quite secluded from sensuality, secluded from unwholesome dhammas, a bhikkhu
 enters and remains in the first mental theme, with thinking and pondering, and
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of seclusion, so that no part of the whole body remains
-untouched by rejoicing and satisfaction born of seclusion.
+untouched by joy and satisfaction born of seclusion.
 
 It is like a skilled bath attendant or apprentice who would pour bath powder
 into a bronze bowl and knead it, sprinkling it little by little with water,
@@ -652,7 +652,7 @@ until the ball of bath powder was soaked and saturated inside and out, yet not
 dripping.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with rejoicing and satisfaction born of seclusion.
+with joy and satisfaction born of seclusion.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
@@ -661,12 +661,12 @@ better and finer than the former ones.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of mind, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with rejoicing and satisfaction born of
+without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-They drench, steep, fill, and suffuse this very body with rejoicing and
+They drench, steep, fill, and suffuse this very body with joy and
 satisfaction born of collectedness, so that no part of the whole body
-remains untouched by rejoicing and satisfaction born of collectedness.
+remains untouched by joy and satisfaction born of collectedness.
 
 It is like a deep lake fed by spring water, with no inlet from east, west,
 north, or south, and with the heavens not sending rain from time to time; yet
@@ -675,21 +675,21 @@ and suffuses it, so that no part of the whole lake remains untouched by cool
 water.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with rejoicing and satisfaction born of collectedness.
+with joy and satisfaction born of collectedness.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
 
 ### The Third Mental Theme
 
-With the fading of rejoicing, a bhikkhu remains in dynamic balance,
+With the fading of joy, a bhikkhu remains in dynamic balance,
 remembering and clearly knowing, and experiences satisfaction in the body.
 They enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
 They drench, steep, fill, and suffuse this very body with satisfaction free of
-rejoicing, so that no part of the whole body remains untouched by satisfaction
-free of rejoicing.
+joy, so that no part of the whole body remains untouched by satisfaction
+free of joy.
 
 It is like a pool of blue, red, or white lotuses. Some lotuses are born and
 grow in the water without rising above it, and from tip to root they are
@@ -697,7 +697,7 @@ drenched, steeped, filled, and suffused by cool water, so that no part of
 them remains untouched by cool water.
 
 In the same way, a bhikkhu drenches, steeps, fills, and suffuses this very body
-with satisfaction free of rejoicing.
+with satisfaction free of joy.
 
 Great king, this too is a fruit of the renunciant life visible in this very life,
 better and finer than the former ones.
@@ -1081,6 +1081,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;avijjā&quot; -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>kamma</dfn></dt>
 <dd>Intentional action, and the way it shapes what follows. Better known by its Sanskrit form &quot;karma,&quot; and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -1097,8 +1099,6 @@ Buddha had said.
 <dd>An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
-<dt><dfn>rejoicing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;) -- the bright, uplifted gladness that shows up when practice is going well.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot;. It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.</dd>
 <dt><dfn>renunciants</dfn></dt>
@@ -1137,7 +1137,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `80eeae0c`
+- **Text last revised:** 2026-12-20 · body version `3a519464`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1185,6 +1185,7 @@ Buddha had said.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[ignorance]: This project's rendering of "avijjā" -- not general stupidity, but specifically not seeing how dissatisfaction works and how it ends. The first link in the dependent-arising sequence.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
@@ -1192,7 +1193,6 @@ Buddha had said.
 *[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: An extinguishing image for dissatisfaction and its causes going out. Different Pali words use this image on different pages, so the exact scope comes from the sentence.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
-*[rejoicing]: This project's rendering of "pīti" (often translated "rapture") -- the bright, uplifted gladness that shows up when practice is going well.
 *[remembering]: This project's rendering of "sati". It means actively keeping what matters in mind and coming back to it when you lose it. It is not bare attention to whatever happens to be present.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
 *[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.

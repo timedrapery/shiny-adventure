@@ -13,7 +13,7 @@
   `samādhi` is `collectedness`; and `sati` and its compounds keep their active
   sense of remembering.
 - `pāmojja`, `pīti`, `passaddhi`, and `sukha` remain distinct: an `actively
-  happy state`, `rejoicing`, `relaxation`, and `satisfaction`.
+  happy state`, `joy`, `relaxation`, and `satisfaction`.
 
 ## Translation
 
@@ -100,7 +100,7 @@ points their heart straight.
 With the heart pointed straight, they find inspiration in the meaning and in
 the Dhamma. An actively happy state connected with the Dhamma arises.
 
-From that active gladness comes rejoicing. With a rejoicing heart, the body
+From that active gladness comes joy. With a joyful heart, the body
 relaxes. A relaxed body feels satisfaction. With satisfaction, the heart
 becomes collected.
 
