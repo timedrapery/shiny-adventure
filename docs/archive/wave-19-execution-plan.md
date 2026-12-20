@@ -91,6 +91,7 @@ longer Majjhima texts.
    flower, and the scent of virtue goes against the wind (`puppha-` verified
    seven times, `gandh-` four). It is the next chapter after Dhp 33-43 and
    joins the six chapters already published.
+   **Published 2026-12-20** as "The Scent That Goes Against the Wind".
 4. **SN 35.23, Sabba Sutta.** 65 Pali words. "What is the all?" The eye and
    forms, the ear and sounds, through the mind and mental objects; anything
    else is beyond reach (`sabbaṃ` verified five times, `avisay-` once). It

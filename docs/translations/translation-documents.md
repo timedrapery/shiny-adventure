@@ -582,6 +582,11 @@ Current Dhp 33-43 surfaces:
 - [dhp33-43-cittavagga.md](dhp33-43-cittavagga.md): main shareable translation text
 - [dhp33-43-cittavagga-notes.md](dhp33-43-cittavagga-notes.md): companion translator notes and rationale
 
+Current Dhp 44-59 surfaces:
+
+- [dhp44-59-pupphavagga.md](dhp44-59-pupphavagga.md): main shareable translation text
+- [dhp44-59-pupphavagga-notes.md](dhp44-59-pupphavagga-notes.md): companion translator notes and rationale
+
 Current AN 8.51 surfaces:
 
 - [an8-51-gotami-sutta.md](an8-51-gotami-sutta.md): main shareable translation text

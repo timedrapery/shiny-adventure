@@ -735,6 +735,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/dhp33-43-cittavagga-notes.md",
     ),
     TranslationSurface(
+        key="dhp44_59",
+        label="Dhp 44-59",
+        main_relpath="docs/translations/dhp44-59-pupphavagga.md",
+        notes_relpath="docs/translations/dhp44-59-pupphavagga-notes.md",
+    ),
+    TranslationSurface(
         key="an8_51",
         label="AN 8.51",
         main_relpath="docs/translations/an8-51-gotami-sutta.md",
@@ -1276,26 +1282,33 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "father once it is pointed the right way.",
         reader_title="Guarding the Heart",
     ),
+    "dhp44_59": ReaderMeta(
+        "Pupphavagga", 2, 38,
+        "The flowers chapter: the bee that takes nectar without harming "
+        "the flower, and the scent of good conduct that travels against "
+        "the wind.",
+        reader_title="The Scent That Goes Against the Wind",
+    ),
     "dhp273_289": ReaderMeta(
-        "Maggavagga", 2, 38,
+        "Maggavagga", 2, 39,
         "Seventeen verses on the path: you must make the effort yourself, and "
         "seeing impermanence, unsatisfactoriness, and not-self is the way.",
         reader_title="The Path",
     ),
     "dhp179_196": ReaderMeta(
-        "Buddhavagga", 2, 39,
+        "Buddhavagga", 2, 40,
         "Eighteen verses on the Buddha, including the four-line summary of the "
         "whole teaching and what a real refuge is.",
         reader_title="The Teaching of the Buddhas",
     ),
     "dhp197_208": ReaderMeta(
-        "Sukhavagga", 2, 40,
+        "Sukhavagga", 2, 41,
         "Twelve verses on happiness: living without enmity among the "
         "hostile, and nibbāna as the highest satisfaction.",
         reader_title="We Live Very Happily",
     ),
     "dhp221_234": ReaderMeta(
-        "Kodhavagga", 2, 41,
+        "Kodhavagga", 2, 42,
         "Fourteen verses on anger: hold it back as it flares up, win it over "
         "with non-anger, and guard body, speech, and mind.",
         reader_title="Win Over Anger with Non-Anger",
@@ -1816,7 +1829,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
@@ -1860,7 +1873,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59",
     ),
 }
 
