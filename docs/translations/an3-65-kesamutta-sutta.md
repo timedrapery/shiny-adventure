@@ -14,7 +14,7 @@
   `dosa` is rendered `aversion`; `moha` is rendered `delusion`; `kusala` is
   rendered `wholesome`; `akusala` is rendered `unwholesome`; `mettā` is
   rendered `friendliness`; `karuṇā` is rendered `kindness towards others`;
-  `muditā` is rendered `gladness`; `upekkhā` is rendered `dynamic balance`;
+  `muditā` is rendered `gladness for others`; `upekkhā` is rendered `dynamic balance`;
   `citta` is rendered `heart`; `sampajañña` is rendered `clear knowing`;
   `sati` is rendered `remembering`.
 - This edition treats AN 3.65 as the repository's control surface for the
@@ -190,7 +190,7 @@ discernment; when taken up and undertaken they lead to welfare and happiness"
 — then take them up and live accordingly.' That is what I said, and this is
 why I said it.
 
-### Friendliness, Kindness, Gladness, and Dynamic Balance
+### Friendliness, Kindness, Gladness for Others, and Dynamic Balance
 
 Kālāmas, that noble disciple — free of coveting, free of ill will, unconfused,
 clearly knowing and remembering — pervades one direction with a heart filled
@@ -205,10 +205,10 @@ below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with kindness towards others: vast,
 expansive, measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with gladness, then the second,
+They pervade one direction with a heart filled with gladness for others, then the second,
 then the third, then the fourth. In the same way above, below, across,
 everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with gladness: vast, expansive, measureless, without
+with a heart filled with gladness for others: vast, expansive, measureless, without
 enmity and without ill will.
 
 They pervade one direction with a heart filled with dynamic balance, then the

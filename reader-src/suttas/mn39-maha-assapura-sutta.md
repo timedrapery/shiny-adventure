@@ -213,7 +213,7 @@ Giving up coveting for the world, they remain with a heart free of coveting,
 and purify the heart of coveting.
 
 Giving up angry thinking and malice, they remain with a heart free of angry
-thinking, full of compassion toward all living beings, and purify the heart
+thinking, full of care for all living beings, and purify the heart
 of angry thinking.
 
 Giving up depressive thinking, they remain with the heart free of depressive
@@ -522,7 +522,7 @@ The Greater Discourse at Assapura is finished.
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -571,7 +571,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `01c3413e`
+- **Text last revised:** 2026-12-20 · body version `c055cdf0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -612,7 +612,7 @@ The Greater Discourse at Assapura is finished.
 *[fading]: The fading away of attraction and investment in experience, as passion cools.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[going forth]: Leaving household life to live as a monastic.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.

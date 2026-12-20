@@ -1,6 +1,6 @@
 {
   "surface_key": "an3_65",
-  "body_sha256": "f9cd465b6d8262014cf9b7134ed8b97217e09966b91f8ab5fb165a0f4a6d15d4",
+  "body_sha256": "efb45ea94926314565ad9037b7dfa6e3a32baf29ef4a3a3931a483acf6f41a23",
   "next_id": 64,
   "passages": [
     {
@@ -334,7 +334,7 @@
     {
       "id": "p046",
       "fingerprint": "097ec0dd30fb4a20",
-      "section": "Friendliness, Kindness, Gladness, and Dynamic Balance",
+      "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance",
       "preview": "Kālāmas, that noble disciple — free of coveting, free of ill will, unco…",
       "previous_fingerprints": [
         "ede7a4c8ef5e2720",
@@ -346,7 +346,7 @@
     {
       "id": "p047",
       "fingerprint": "63a79435b1da7683",
-      "section": "Friendliness, Kindness, Gladness, and Dynamic Balance",
+      "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance",
       "preview": "They pervade one direction with a heart filled with kindness towards ot…",
       "previous_fingerprints": [
         "029478f1461beabf",
@@ -355,18 +355,19 @@
     },
     {
       "id": "p048",
-      "fingerprint": "0a713790abde57e1",
-      "section": "Friendliness, Kindness, Gladness, and Dynamic Balance",
-      "preview": "They pervade one direction with a heart filled with gladness, then the…",
+      "fingerprint": "ef01a51ab334e388",
+      "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance",
+      "preview": "They pervade one direction with a heart filled with gladness for others…",
       "previous_fingerprints": [
         "3d2dff0ef227e2fc",
-        "8d73658c3274617d"
+        "8d73658c3274617d",
+        "0a713790abde57e1"
       ]
     },
     {
       "id": "p049",
       "fingerprint": "2c3a418bf09f31dc",
-      "section": "Friendliness, Kindness, Gladness, and Dynamic Balance",
+      "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance",
       "preview": "They pervade one direction with a heart filled with dynamic balance, th…",
       "previous_fingerprints": [
         "31ddb0650b5e145e",

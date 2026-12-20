@@ -4,8 +4,9 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "gladness, appreciative joy",
-  "preferred_translation": "gladness",
+  "preferred_translation": "gladness for others",
   "alternative_translations": [
+    "gladness",
     "appreciative joy",
     "sympathetic joy"
   ],
@@ -13,12 +14,12 @@
     "excitement"
   ],
   "untranslated_preferred": false,
-  "definition": "Gladness at the wellbeing, success, or good fortune of others.",
-  "notes": "The project prefers gladness because it is straightforward and contemporary. Appreciative joy remains useful in explanatory prose, especially when distinguishing muditā from generic happiness or pleasure. The term should be heard as delight in others' wellbeing, not as excited self-investment in their success. The OSF glossary reinforces muditā as sympathetic joy and delight in others happiness or success, which is compatible with the current house handling.",
+  "definition": "Gladness for others: loving the game even when you are not winning; still cheering for others when the win is not yours.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): muditā is 'gladness for others', so it stays distinct from plain 'gladness' (pāmojja, somanassa). It means loving the game even when you are not winning, still hyped for others when the win is not yours. The paragraph below records the earlier reasoning. The project prefers gladness because it is straightforward and contemporary. Appreciative joy remains useful in explanatory prose, especially when distinguishing muditā from generic happiness or pleasure. The term should be heard as delight in others' wellbeing, not as excited self-investment in their success. The OSF glossary reinforces muditā as sympathetic joy and delight in others happiness or success, which is compatible with the current house handling.",
   "context_rules": [
     {
       "context": "In most practical and doctrinal contexts",
-      "rendering": "gladness",
+      "rendering": "gladness for others",
       "notes": "Use this by default."
     },
     {
@@ -33,7 +34,7 @@
     },
     {
       "context": "When the passage emphasizes the brahmavihāra of rejoicing in others' wellbeing",
-      "rendering": "gladness",
+      "rendering": "gladness for others",
       "notes": "Keep the quality relational and cultivated rather than generic happiness."
     }
   ],
@@ -47,13 +48,13 @@
   "example_phrases": [
     {
       "pali": "muditā cetovimutti",
-      "translation": "the release of heart through gladness",
+      "translation": "the release of heart through gladness for others",
       "notes": "Shows an important brahmavihāra expression.",
       "source": "DN 13"
     },
     {
       "pali": "muditāsahagatena cetasā",
-      "translation": "with a mind imbued with gladness",
+      "translation": "with a mind imbued with gladness for others",
       "notes": "Shows development-focused use. MN 7 has no `bhāvetabba`. Worth noting the record was right about the sutta: `muditā` is present, just inside the abbreviated run. Repaired 2026-08-21 in the inflected/inconclusive sweep.",
       "source": "MN 7"
     }
@@ -78,7 +79,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'gladness' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'gladness for others' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'excitement' or other unrecorded alternates."

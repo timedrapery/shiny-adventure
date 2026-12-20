@@ -457,7 +457,7 @@ And how is a bhikkhu accomplished in good habits, great king?
 They live like this:
 
 - They give up killing living beings. They set aside rod and sword and live
-  scrupulously and kindly, full of sympathy for all living beings.
+  scrupulously and kindly, full of care for all living beings.
 - They give up taking what is not given. They take only what is given, expect
   only what is given, and live cleanly, without stealing.
 - They give up unchaste conduct. They live the celibate life, set apart,
@@ -601,7 +601,7 @@ Giving up coveting for the world, they stay with a heart free of coveting,
 cleansing the heart of coveting.
 
 Giving up angry thinking and malice, they stay with a heart free of angry
-thinking, full of sympathy for all living beings, cleansing the heart of angry
+thinking, full of care for all living beings, cleansing the heart of angry
 thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,
@@ -1082,7 +1082,7 @@ Buddha had said.
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
 <dt><dfn>good habits</dfn></dt>
@@ -1149,7 +1149,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bf87c93e`
+- **Text last revised:** 2026-12-20 · body version `bd8fb529`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1197,7 +1197,7 @@ Buddha had said.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.

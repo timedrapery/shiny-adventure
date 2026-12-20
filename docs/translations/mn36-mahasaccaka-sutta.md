@@ -45,7 +45,7 @@ Buddha:
 "Bhante, here comes Saccaka, the son of the Jains. He is a debater and a
 clever speaker, and many people think highly of him. He wants to discredit
 the Buddha, the Dhamma, and the Saṅgha. It would be good if the Buddha sat
-down for a while, out of compassion."
+down for a while, out of care."
 
 The Buddha sat down on the seat that had been prepared.
 

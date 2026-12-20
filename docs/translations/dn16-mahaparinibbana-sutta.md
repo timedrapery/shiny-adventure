@@ -1281,7 +1281,7 @@ for an eon or for the rest of an eon."
 Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
 did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
 on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!" It was as if his mind were
 possessed by Māra.
 
@@ -1303,7 +1303,7 @@ for an eon or for the rest of an eon."
 Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
 did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
 on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!" It was as if his mind were
 possessed by Māra.
 
@@ -1325,7 +1325,7 @@ for an eon or for the rest of an eon."
 Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
 did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
 on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!" It was as if his mind were
 possessed by Māra.
 
@@ -1786,7 +1786,7 @@ force of vitality."
 
 When he had said this, Venerable Ānanda said to the Buddha: "Bhante, let the
 Buddha live on for the eon! Let the Sugata live on for the eon, for the
-welfare and happiness of many people, out of compassion for the world, for the
+welfare and happiness of many people, out of care for the world, for the
 good, welfare, and happiness of gods and humans!"
 
 "Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
@@ -1794,7 +1794,7 @@ Tathāgata."
 
 A second time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!"
 
 "Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
@@ -1802,7 +1802,7 @@ Tathāgata."
 
 A third time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha live
 on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!"
 
 "Ānanda, do you have faith in the Tathāgata's awakening?"
@@ -1828,7 +1828,7 @@ for an eon or for the rest of an eon.'"
 Tathāgata gave such an obvious sign, such a clear hint, you did not understand
 it. You did not beg the Tathāgata: 'Bhante, let the Buddha live on for the
 eon! Let the Sugata live on for the eon, for the welfare and happiness of many
-people, out of compassion for the world, for the good, welfare, and happiness
+people, out of care for the world, for the good, welfare, and happiness
 of gods and humans!' If you had begged the Tathāgata, he would have refused
 you twice, but agreed the third time. So, Ānanda, this is your own mistake,
 your own failure.
@@ -1847,7 +1847,7 @@ an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1865,7 +1865,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1883,7 +1883,7 @@ Tathāgata could live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1902,7 +1902,7 @@ live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1921,7 +1921,7 @@ for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1940,7 +1940,7 @@ or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1958,7 +1958,7 @@ live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1977,7 +1977,7 @@ live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -1995,7 +1995,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2014,7 +2014,7 @@ an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2032,7 +2032,7 @@ live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2050,7 +2050,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2068,7 +2068,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2086,7 +2086,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2104,7 +2104,7 @@ them up, consolidated them, and properly carried them out. If he wished,
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2124,7 +2124,7 @@ live on for an eon or for the rest of an eon.'
 Even though the Tathāgata gave such an obvious sign, such a clear hint, you
 did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
 live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
 he would have refused you twice, but agreed the third time. So, Ānanda, this
 is your own mistake, your own failure.
@@ -2164,13 +2164,13 @@ for him. He said to the bhikkhus:
 "So, bhikkhus, I have taught you the teachings I directly know. You should
 learn them well, practice them, develop them, and cultivate them, so that this
 holy life may last long and endure. That will be for the welfare and
-happiness of many people, out of compassion for the world, for the good,
+happiness of many people, out of care for the world, for the good,
 welfare, and happiness of gods and humans.
 
 And what are the teachings I have taught from my own direct knowing, which you
 should learn well, practice, develop, and cultivate, so
 that this holy life may last long and endure. That will be for the
-welfare and happiness of many people, out of compassion for the world, for the
+welfare and happiness of many people, out of care for the world, for the
 good, welfare, and happiness of gods and humans?
 
 They are the four establishments of sati, the four right exertions, the four
@@ -2180,7 +2180,7 @@ factors, and the noble eightfold path.
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
 which you should learn well, practice, develop, and cultivate, so that this
 holy life may last long and endure. That will be for
-the welfare and happiness of many people, out of compassion for the world, for
+the welfare and happiness of many people, out of care for the world, for
 the good, welfare, and happiness of gods and humans."
 
 Then the Buddha said to the bhikkhus:
@@ -2633,7 +2633,7 @@ of robes of gold cloth, polished and ready to wear."
 polished and ready to wear. Then Pukkusa offered them to the Buddha:
 
 "Bhante, here is a pair of robes of gold cloth, polished and ready to wear.
-Out of compassion, may the Buddha please accept them."
+Out of care, may the Buddha please accept them."
 
 "Well then, Pukkusa, clothe me in one and Ānanda in the other."
 

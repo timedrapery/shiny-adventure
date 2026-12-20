@@ -97,6 +97,11 @@ translation choices, source-audit calls, and edition notes that govern it.
   teacher-response language, the `satipaṭṭhāna` major record may need a narrow
   MN 137 context rule rather than relying only on the new phrase record.
 
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+- `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

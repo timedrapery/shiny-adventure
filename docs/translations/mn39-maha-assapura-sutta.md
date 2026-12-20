@@ -210,7 +210,7 @@ Giving up coveting for the world, they remain with a heart free of coveting,
 and purify the heart of coveting.
 
 Giving up angry thinking and malice, they remain with a heart free of angry
-thinking, full of compassion toward all living beings, and purify the heart
+thinking, full of care for all living beings, and purify the heart
 of angry thinking.
 
 Giving up depressive thinking, they remain with the heart free of depressive

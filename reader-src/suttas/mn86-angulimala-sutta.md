@@ -134,7 +134,7 @@ Then the bandit Aṅgulimāla addressed the Buddha in verse:
 > The bandit bowed at the Sugata's feet,
 > and asked him then and there for the going forth.
 >
-> Then the Buddha, the compassionate great sage,
+> Then the Buddha, the caring great sage,
 > teacher of the world with its devas,
 > said to him, 'Come, bhikkhu.'
 > And that was how he became a bhikkhu.
@@ -419,7 +419,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn86-angulimala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `10239800`
+- **Text last revised:** 2026-12-20 · body version `9dbcb1d0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2086) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

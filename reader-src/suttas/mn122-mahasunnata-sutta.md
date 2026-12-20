@@ -381,16 +381,16 @@ So, Ānanda, treat me as a friend, not as an enemy. That will be for your
 welfare and satisfaction for a long time.
 
 Ānanda, how do disciples treat the teacher as an enemy and not as a friend?
-Ānanda, out of sympathy, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by sympathy: 'This is for your welfare. This is for your
+Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
+their welfare, moved by care: 'This is for your welfare. This is for your
 satisfaction.' His disciples do not want to listen. They do not lend an ear,
 they do not apply their hearts to understanding, and they turn away from the
 teacher's instruction. This is how disciples treat the teacher as an enemy and
 not as a friend.
 
 Ānanda, how do disciples treat the teacher as a friend and not as an enemy?
-Ānanda, out of sympathy, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by sympathy: 'This is for your welfare. This is for your
+Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
+their welfare, moved by care: 'This is for your welfare. This is for your
 satisfaction.' His disciples want to listen. They lend an ear, they apply their
 hearts to understanding, and they do not turn away from the teacher's
 instruction. This is how disciples treat the teacher as a friend and not as an
@@ -463,7 +463,7 @@ The second discourse is finished.
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;muditā&quot;, often translated &quot;sympathetic joy&quot;. It means being truly glad at someone else&#x27;s good fortune. You cultivate it as a practice; you do not assume it comes naturally.</dd>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>good habits</dfn></dt>
 <dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -524,7 +524,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `54d9d0cf`
+- **Text last revised:** 2026-12-20 · body version `7bfd8bc6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -565,7 +565,7 @@ The second discourse is finished.
 *[fewness of wishes]: This project's rendering of "appicchatā" -- wanting little for oneself.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[gladness]: This project's rendering of "muditā", often translated "sympathetic joy". It means being truly glad at someone else's good fortune. You cultivate it as a practice; you do not assume it comes naturally.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[greed]: One of the three "roots" behind unwholesome action, alongside aversion and delusion -- the acquisitive pull toward what looks satisfying.

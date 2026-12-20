@@ -60,7 +60,7 @@ as they see the wearing away of support.
 "If with a heart free of ill will
 one feels friendliness for even one living being,
 one becomes wholesome by that.
-But a noble one, with a heart of sympathy for all living beings,
+But a noble one, with a heart of care for all living beings,
 makes abundant benefit.
 
 "The royal sages who conquered the earth

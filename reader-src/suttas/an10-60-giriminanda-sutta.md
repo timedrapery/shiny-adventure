@@ -41,7 +41,7 @@ Sitting to one side, Venerable Ānanda said this to the Buddha:
 
 "Bhante, Venerable Girimānanda is sick, in pain, gravely ill. It would be
 good, Bhante, if the Buddha would go to Venerable Girimānanda out of
-compassion."
+care."
 
 "Ānanda, if you were to recite to the bhikkhu Girimānanda these ten
 recognitions, it is possible that after hearing the ten recognitions his
@@ -315,7 +315,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `67c6dcb0`
+- **Text last revised:** 2026-12-20 · body version `5ba38723`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

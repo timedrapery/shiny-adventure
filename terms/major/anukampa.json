@@ -4,20 +4,23 @@
   "entry_type": "major",
   "part_of_speech": "noun",
   "literal_meaning": "sympathy, kind concern",
-  "preferred_translation": "sympathy",
+  "preferred_translation": "care",
   "alternative_translations": [
+    "caring",
+    "sympathy",
+    "compassion",
     "kind concern"
   ],
   "discouraged_translations": [
     "pity"
   ],
   "untranslated_preferred": false,
-  "definition": "Sympathetic concern that responds to another's condition with humane care.",
-  "notes": "The project prefers sympathy because it is plain contemporary English and retains the felt responsive quality of the term without overloading it with technical or sentimental baggage. Kind concern remains acceptable when explanatory prose needs a fuller phrase. The OSF glossary likewise treats anukampā as humane sympathetic concern rather than as sentimental pity, which supports the current handling.",
+  "definition": "Care for another's welfare.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): anukampā is 'care' (adjective 'caring'), replacing 'compassion', 'compassionate', and 'sympathy'. 'Compassion' is kept off the page because it carries the idea of suffering alongside others. The paragraph below records the earlier reasoning. The project prefers sympathy because it is plain contemporary English and retains the felt responsive quality of the term without overloading it with technical or sentimental baggage. Kind concern remains acceptable when explanatory prose needs a fuller phrase. The OSF glossary likewise treats anukampā as humane sympathetic concern rather than as sentimental pity, which supports the current handling.",
   "context_rules": [
     {
       "context": "In most practical and narrative contexts",
-      "rendering": "sympathy",
+      "rendering": "care",
       "notes": "Use this by default."
     },
     {
@@ -34,13 +37,13 @@
   "example_phrases": [
     {
       "pali": "anukampaṃ upādāya",
-      "translation": "out of sympathy",
+      "translation": "out of care",
       "notes": "Shows a compact source-facing use.",
       "source": "MN 122"
     },
     {
       "pali": "anukampaṁ upādāya",
-      "translation": "out of sympathy",
+      "translation": "out of care",
       "notes": "Shows the term in a broad caring register, in the wording MN 26 uses. The lokānukampāya form occurs nowhere in it.",
       "source": "MN 26"
     }
@@ -64,7 +67,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'sympathy' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'care' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward 'pity' or other unrecorded alternates."

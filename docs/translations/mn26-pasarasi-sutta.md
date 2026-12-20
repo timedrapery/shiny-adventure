@@ -67,7 +67,7 @@ to bathe."
 So the Buddha went with Ānanda to the eastern gate to bathe. After bathing, he
 came out of the water and stood in a single robe, drying his limbs. Then
 Venerable Ānanda said: "Bhante, the brahmin Rammaka's hermitage is nearby. It
-is delightful, beautiful. Bhante, may the Buddha visit it out of compassion."
+is delightful, beautiful. Bhante, may the Buddha visit it out of care."
 
 The Buddha consented with silence.
 
@@ -379,7 +379,7 @@ That is what Brahmā Sahampati said. Then he said further:
 
 ### The Lotus Simile
 
-Then, understanding Brahmā's invitation and out of compassion for beings, I
+Then, understanding Brahmā's invitation and out of care for beings, I
 surveyed the world with the eye of a Buddha.
 
 Surveying with the eye of a Buddha, I saw beings with little dust in their

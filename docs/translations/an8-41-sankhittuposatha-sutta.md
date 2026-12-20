@@ -35,12 +35,12 @@ great benefit, and is glorious and far-reaching?
 
 Bhikkhus, a noble disciple reflects: 'For as long as they live, the arahants
 give up killing living beings and refrain from it. They have set aside rod and
-sword. They are scrupulous and kind, and live full of sympathy for all living
+sword. They are scrupulous and kind, and live full of care for all living
 beings.
 
 'Today, for this night and day, I give up killing living beings and refrain
 from it. I set aside rod and sword. I am scrupulous and kind, and I live full
-of sympathy for all living beings.
+of care for all living beings.
 
 'In this factor I follow the example of the arahants, and I will have kept the
 observance day.'

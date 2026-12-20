@@ -12,7 +12,7 @@
   `householder`; `pabbajita` is rendered `renunciant`; `nīvaraṇa` is rendered
   `hindrance`; `jhāna` is rendered `mental theme`; `mettā` is rendered
   `friendliness`; `karuṇā` is rendered `kindness towards others`; `muditā` is
-  rendered `gladness`; and `upekkhā` is rendered `dynamic balance`.
+  rendered `gladness for others`; and `upekkhā` is rendered `dynamic balance`.
 - This is the first study edition of the repository's MN 99 translation
   surface.
 
@@ -327,13 +327,13 @@ What result do the brahmins lay down for that?"
 
 'Let another become angry and displeased because of this.'
 
-Rather, they give only with sympathy."
+Rather, they give only out of care."
 
 "If that is so, student, then this becomes a sixth ground for making merit for
-the brahmins: what is of the nature of sympathy."
+the brahmins: what is of the nature of care."
 
 "If that is so, Master Gotama, then this becomes a sixth ground for making
-merit for the brahmins: what is of the nature of sympathy."
+merit for the brahmins: what is of the nature of care."
 
 ### Found More Among Renunciates
 
@@ -480,19 +480,19 @@ there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu pervades one direction with a heart filled with gladness,
+Again, a bhikkhu pervades one direction with a heart filled with gladness for others,
 then the second, then the third, then the fourth. In the same way above,
 below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with gladness: vast, expansive, measureless,
+entire world with a heart filled with gladness for others: vast, expansive, measureless,
 without enmity and without ill will.
 
-When the release of heart through gladness has been developed in this way,
+When the release of heart through gladness for others has been developed in this way,
 any deed measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of
-heart through gladness has been developed in this way, any deed measured out in
+heart through gladness for others has been developed in this way, any deed measured out in
 a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.

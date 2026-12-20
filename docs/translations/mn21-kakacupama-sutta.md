@@ -80,21 +80,21 @@ So, Phagguna, even if someone speaks against those bhikkhunīs in your
 presence, you should abandon any desires tied to the household life and any
 thinking tied to the household life. This is how you should train,
 Phagguna: 'My heart will not be changed. I will not let out any bad words. I
-will live with sympathy for their welfare, with a heart of friendliness, and
+will live with care for their welfare, with a heart of friendliness, and
 with no aversion inside.' This is how you should train, Phagguna.
 
 So, Phagguna, even if someone in your presence strikes those bhikkhunīs with
 a fist, with a clod of earth, with a stick, or with a knife, you should
 abandon any desires tied to the household life and any thinking tied to the
 household life. This is how you should train, Phagguna: 'My heart will not
-be changed. I will not let out any bad words. I will live with sympathy for
+be changed. I will not let out any bad words. I will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside.'
 This is how you should train, Phagguna.
 
 So, Phagguna, even if someone speaks against you to your face, you should
 abandon any desires tied to the household life and any thinking tied to the
 household life. This is how you should train, Phagguna: 'My heart will not
-be changed. I will not let out any bad words. I will live with sympathy for
+be changed. I will not let out any bad words. I will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside.'
 This is how you should train, Phagguna.
 
@@ -102,7 +102,7 @@ So, Phagguna, even if someone strikes you with a fist, with a clod of earth,
 with a stick, or with a knife, you should abandon any desires tied to the
 household life and any thinking tied to the household life. This is how you
 should train, Phagguna: 'My heart will not be changed. I will not let out
-any bad words. I will live with sympathy for their welfare, with a heart of
+any bad words. I will live with care for their welfare, with a heart of
 friendliness, and with no aversion inside.' This is how you should train,
 Phagguna."
 
@@ -251,7 +251,7 @@ Bhikkhus, others may speak to you with a heart of friendliness or with
 aversion inside.
 
 Even then, bhikkhus, this is how you should train: 'Our hearts will not be
-changed. We will not let out any bad words. We will live with sympathy for
+changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
@@ -281,7 +281,7 @@ harmfully. Bhikkhus, others may speak to you with a heart of friendliness or
 with aversion inside.
 
 Even then, bhikkhus, this is how you should train: 'Our hearts will not be
-changed. We will not let out any bad words. We will live with sympathy for
+changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
@@ -310,7 +310,7 @@ harmfully. Bhikkhus, others may speak to you with a heart of friendliness or
 with aversion inside.
 
 Even then, bhikkhus, this is how you should train: 'Our hearts will not be
-changed. We will not let out any bad words. We will live with sympathy for
+changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
@@ -340,7 +340,7 @@ harmfully. Bhikkhus, others may speak to you with a heart of friendliness or
 with aversion inside.
 
 Even then, bhikkhus, this is how you should train: 'Our hearts will not be
-changed. We will not let out any bad words. We will live with sympathy for
+changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
@@ -376,7 +376,7 @@ harmfully. Bhikkhus, others may speak to you with a heart of friendliness or
 with aversion inside.
 
 Even then, bhikkhus, this is how you should train: 'Our hearts will not be
-changed. We will not let out any bad words. We will live with sympathy for
+changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
@@ -389,7 +389,7 @@ Bhikkhus, even if bandits were to cut you apart limb by limb with a
 two-handled saw, anyone who let their mind turn hostile because of that
 would not be carrying out my instruction. Even then, bhikkhus, this is how
 you should train: 'Our hearts will not be changed. We will not let out any
-bad words. We will live with sympathy for their welfare, with a heart of
+bad words. We will live with care for their welfare, with a heart of
 friendliness, and with no aversion inside. We will keep pervading that
 person with a heart filled with friendliness. And, starting from them, we
 will keep pervading the entire world with a heart filled with friendliness:

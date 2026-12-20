@@ -124,7 +124,7 @@ Then the bandit Aṅgulimāla addressed the Buddha in verse:
 > The bandit bowed at the Sugata's feet,
 > and asked him then and there for the going forth.
 >
-> Then the Buddha, the compassionate great sage,
+> Then the Buddha, the caring great sage,
 > teacher of the world with its devas,
 > said to him, 'Come, bhikkhu.'
 > And that was how he became a bhikkhu.
