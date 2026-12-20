@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 132 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 133 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -486,6 +486,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 276 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="the quail and the hawk sn 47.6 sakuṇagghi sutta a quail is safe on its own ground and caught off it. a bhikkhu&#x27;s own ground is the four establishments of remembering. meditation">
+<h2><a href="../suttas/sn47-6-sakunagghi-sutta/">The Quail and the Hawk</a></h2>
+<p class="sutta-card__reference">SN 47.6 · <span lang="pi">Sakuṇagghi Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 573 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>A quail is safe on its own ground and caught off it. A bhikkhu&#x27;s own ground is the four establishments of remembering.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering directed to the body mn 119 kāyagatāsati sutta a long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results. meditation">
 <h2><a href="../suttas/mn119-kayagatasati-sutta/">Remembering Directed to the Body</a></h2>

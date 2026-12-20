@@ -99,7 +99,7 @@ The tenth discourse is finished.
 
 - [← The Acrobats](sn47-19-sedaka-sutta.md)
 - [All suttas](index.md)
-- [Remembering Directed to the Body →](mn119-kayagatasati-sutta.md)
+- [The Quail and the Hawk →](sn47-6-sakunagghi-sutta.md)
 
 </nav>
 

@@ -16,6 +16,14 @@
     "proper domain"
   ],
   "sutta_references": [
-    "Dhp 11"
+    "SN 47.6"
+  ],
+  "example_phrases": [
+    {
+      "pali": "Gocare, bhikkhave, caratha sake pettike visaye",
+      "translation": "Bhikkhus, keep to your own range, the territory of your fathers",
+      "notes": "The quail's home ground becomes the bhikkhu's: the four establishments of remembering.",
+      "source": "SN 47.6"
+    }
   ]
 }
