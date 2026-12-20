@@ -11,7 +11,7 @@ its texts are published. Each wave since Wave 9 has its own execution plan in [t
 [Wave 15 execution plan](archive/wave-15-execution-plan.md) is the latest
 completed one. **Wave 16 is under way.** The owner approved the
 [Wave 16 execution plan](archive/wave-16-execution-plan.md) on 2026-12-18.
-Six of its eight texts are published, and MN 41 is next.
+Seven of its eight texts are published, and MN 135 is next.
 
 ## How we choose the next texts
 
@@ -53,7 +53,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (104 texts)
+## Done so far (105 texts)
 
 ### Before the roadmap
 
@@ -199,6 +199,7 @@ Then apply these lessons from earlier waves:
 - `Iti 27` Mettābhāvanā Sutta (Brighter Than All the Stars)
 - `SN 12.65` Nagara Sutta (The Ancient City)
 - `MN 62` Mahārāhulovāda Sutta (A Mind Like the Earth)
+- `MN 41` Sāleyyaka Sutta (Ten Ways of Acting Well)
 
 ### Requested directly
 
