@@ -1,6 +1,6 @@
 # All Suttas
 
-All 143 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 144 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -122,6 +122,7 @@ All 143 translations, grouped by collection. If you would rather be guided, use 
 - [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 3 min · 400 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
 - [**Five Ways to Let Go of Animosity**](an5-161-aghatapativinaya-sutta.md) — AN 5.161 · Āghātapaṭivinaya Sutta · about 2 min · 205 words · Set 2. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
+- [**Five Ways Out**](an5-200-nissaraniya-sutta.md) — AN 5.200 · Nissāraṇīya Sutta · about 4 min · 615 words · Set 3. Five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation.
 - [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 750 words · Set 3. Six monks say how they recollect death, each with less time than the last.
 - [**Tuning the Strings**](an6-55-sona-sutta.md) — AN 6.55 · Soṇa Sutta · about 11 min · 1,857 words · Set 3. Soṇa has worked so hard he is ready to quit.
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 11 min · 1,945 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
