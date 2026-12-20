@@ -234,7 +234,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamadhi | collectedness | reviewed | meditative-development |
 | [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
 | [cha-dvarani](../../terms/minor/cha-dvarani.json) | cha-dvarani | six doors | reviewed | core-doctrine, core-practice |
-| [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in desire | reviewed | core-practice, meditative-development, translation-sensitive |
+| [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in wise wanting | reviewed | core-practice, meditative-development, translation-sensitive |
 | [chandagati](../../terms/minor/chandagati.json) | chandagati | bias through desire | reviewed | ethics |
 | [chandaraga](../../terms/minor/chandaraga.json) | chandarāga | desire and passion | reviewed | mental-qualities, translation-sensitive |
 | [citta-iddhipada](../../terms/minor/citta-iddhipada.json) | cittiddhipāda | basis of power grounded in mind | reviewed | core-practice, meditative-development |

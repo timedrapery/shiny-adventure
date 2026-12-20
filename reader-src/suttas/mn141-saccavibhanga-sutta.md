@@ -7,7 +7,7 @@
 
 *MN 141, the Saccavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,486 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,487 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -252,8 +252,8 @@ livelihood. This is called right livelihood.
 
 And what is right effort, friends?
 
-A bhikkhu arouses desire, makes effort, stirs up energy, steadies the heart,
-and strives:
+A bhikkhu arouses wise wanting, makes effort, stirs up energy, steadies the
+heart, and strives:
 
 - so that unarisen harmful, unwholesome qualities do not arise
 - so that arisen harmful, unwholesome qualities are abandoned
@@ -314,7 +314,7 @@ That is what Venerable Sāriputta said. The bhikkhus were glad and welcomed
 what Venerable Sāriputta had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (50)</summary>
+<summary>Words used in this translation (51)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -414,6 +414,8 @@ what Venerable Sāriputta had said.
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise wanting</dfn></dt>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -424,7 +426,7 @@ what Venerable Sāriputta had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn141-saccavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `61df6d3a`
+- **Text last revised:** 2026-12-20 · body version `cc0f3d49`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20141) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -489,4 +491,5 @@ what Venerable Sāriputta had said.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wise wanting]: Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

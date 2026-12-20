@@ -7,7 +7,7 @@
 
 *SN 51.13, the Chandasamādhi Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 521 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 537 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,53 +27,53 @@ it everywhere else in the collection.
 
 ## Translation
 
-### Collectedness Through Desire
+### Collectedness Through Wise Wanting
 
-"Bhikkhus, if a bhikkhu gains collectedness in dependence on desire, gains
-directness of heart, this is called collectedness through desire.
+"Bhikkhus, if a bhikkhu gains collectedness in dependence on wise wanting, gains
+directness of heart, this is called collectedness through wise wanting.
 
-They generate desire for the non-arising of unarisen harmful, unwholesome
+They generate wise wanting for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves.
 
-They generate desire for the abandoning of arisen harmful, unwholesome
+They generate wise wanting for the abandoning of arisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves.
 
-They generate desire for the arising of unarisen wholesome qualities; they
+They generate wise wanting for the arising of unarisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
-They generate desire for the continuation, non-confusion, increase,
+They generate wise wanting for the continuation, non-confusion, increase,
 abundance, development, and fulfilment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 These are called the exertions that put it together.
 
-So there is this desire, and this collectedness through desire, and these exertions
-that put it together.
+So there is this wise wanting, and this collectedness through wise wanting, and
+these exertions that put it together.
 
-Bhikkhus, this is called the basis of power that has collectedness through desire
-along with the exertions that put it together.
+Bhikkhus, this is called the basis of power that has collectedness through wise
+wanting along with the exertions that put it together.
 
 ### Collectedness Through Energy
 
 Bhikkhus, if a bhikkhu gains collectedness in dependence on energy, gains
 directness of heart, this is called collectedness through energy.
 
-They generate desire for the non-arising of unarisen ... they generate desire
-for the continuation, non-confusion, increase, abundance, development, and
-fulfilment of arisen wholesome qualities; they make an effort, arouse energy,
-take hold of the heart, and exert themselves.
+They generate wise wanting for the non-arising of unarisen ... they generate
+wise wanting for the continuation, non-confusion, increase, abundance,
+development, and fulfilment of arisen wholesome qualities; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
 
-So there is this energy, and this collectedness through energy, and these exertions
-that put it together.
+So there is this energy, and this collectedness through energy, and these
+exertions that put it together.
 
-Bhikkhus, this is called the basis of power that has collectedness through energy
-along with the exertions that put it together.
+Bhikkhus, this is called the basis of power that has collectedness through
+energy along with the exertions that put it together.
 
 ### Collectedness Through the Heart
 
@@ -81,10 +81,10 @@ Bhikkhus, if a bhikkhu gains collectedness in dependence on the heart,
 gains directness of heart, this is called collectedness through the
 heart.
 
-They generate desire for the non-arising of unarisen harmful ... they generate
-desire for the continuation, non-confusion, increase, abundance, development,
-and fulfilment of arisen wholesome qualities; they make an effort, arouse
-energy, take hold of the heart, and exert themselves.
+They generate wise wanting for the non-arising of unarisen harmful ... they
+generate wise wanting for the continuation, non-confusion, increase, abundance,
+development, and fulfilment of arisen wholesome qualities; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
 
@@ -100,23 +100,23 @@ Bhikkhus, if a bhikkhu gains collectedness in dependence on investigation,
 gains directness of heart, this is called collectedness through
 investigation.
 
-They generate desire for the non-arising of unarisen harmful, unwholesome
+They generate wise wanting for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
-and exert themselves ... they generate desire for the continuation,
+and exert themselves ... they generate wise wanting for the continuation,
 non-confusion, increase, abundance, development, and fulfilment of arisen
 wholesome qualities; they make an effort, arouse energy, take hold of the
 heart, and exert themselves.
 
 These are called the exertions that put it together.
 
-So there is this investigation, and this collectedness through investigation, and
-these exertions that put it together.
+So there is this investigation, and this collectedness through investigation,
+and these exertions that put it together.
 
 Bhikkhus, this is called the basis of power that has collectedness through
 investigation along with the exertions that put it together."
 
 <details class="reader-terms">
-<summary>Words used in this translation (6)</summary>
+<summary>Words used in this translation (7)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
@@ -130,6 +130,8 @@ investigation along with the exertions that put it together."
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
 <dt><dfn>wholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise wanting</dfn></dt>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.</dd>
 </dl>
 </details>
 
@@ -138,7 +140,7 @@ investigation along with the exertions that put it together."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn51-13-chandasamadhi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5f36ce52`
+- **Text last revised:** 2026-12-20 · body version `8d9b3d0f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2051.13) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -159,3 +161,4 @@ investigation along with the exertions that put it together."
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala". Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wise wanting]: Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.

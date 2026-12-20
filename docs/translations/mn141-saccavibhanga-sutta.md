@@ -247,8 +247,8 @@ livelihood. This is called right livelihood.
 
 And what is right effort, friends?
 
-A bhikkhu arouses desire, makes effort, stirs up energy, steadies the heart,
-and strives:
+A bhikkhu arouses wise wanting, makes effort, stirs up energy, steadies the
+heart, and strives:
 
 - so that unarisen harmful, unwholesome qualities do not arise
 - so that arisen harmful, unwholesome qualities are abandoned

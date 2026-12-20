@@ -6,6 +6,7 @@
   "literal_meaning": "desire, intention, interest",
   "preferred_translation": "desire",
   "alternative_translations": [
+    "wise wanting",
     "motivation",
     "interest"
   ],
@@ -15,7 +16,7 @@
   ],
   "untranslated_preferred": false,
   "definition": "A wanting, intention, or directed interest that can be wholesome, neutral, or unwholesome depending on context.",
-  "notes": "The project keeps desire as the default because chanda really does name wanting or inclination, but the entry must carry the rule that chanda is broader than taṇhā and is not automatically blameworthy. In wholesome practice contexts, chanda often names the willing engagement or intentional drive that supports development, which is why motivation and interest remain controlled alternates. In this repository, chanda must stay distinct from taṇhā, which is ignorant wanting; from rāga, which is passion or affective coloring; from nandī, which is relishing or delighting; and from upādāna, which is appropriation or grasping. Translators should not let English desire silently drift into craving by habit. The OSF glossary supports keeping desire as the house default while protecting wholesome and practice-facing uses from being pulled into the taṇhā family, and SN 51.13 supports the term's wholesome practical role in the bases of power.",
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): where chanda is wholesome (right effort, the bases of power, MN 141) the page says 'wise wanting', meaning wanting something you can have right now. Where it is unwholesome (chandarāga 'desire and passion', the hindrance, chandagati) the page keeps 'desire'. One Pali word covers both senses; the English shows which one the passage means. The paragraph below records the earlier reasoning. The project keeps desire as the default because chanda really does name wanting or inclination, but the entry must carry the rule that chanda is broader than taṇhā and is not automatically blameworthy. In wholesome practice contexts, chanda often names the willing engagement or intentional drive that supports development, which is why motivation and interest remain controlled alternates. In this repository, chanda must stay distinct from taṇhā, which is ignorant wanting; from rāga, which is passion or affective coloring; from nandī, which is relishing or delighting; and from upādāna, which is appropriation or grasping. Translators should not let English desire silently drift into craving by habit. The OSF glossary supports keeping desire as the house default while protecting wholesome and practice-facing uses from being pulled into the taṇhā family, and SN 51.13 supports the term's wholesome practical role in the bases of power.",
   "context_rules": [
     {
       "context": "In general doctrinal contexts where the term simply names wanting or inclination",
@@ -23,12 +24,12 @@
       "notes": "Use this by default."
     },
     {
-      "context": "In wholesome practice contexts where English desire would sound misleadingly close to craving",
-      "rendering": "motivation",
-      "notes": "Use when the sentence points to skillful initiative rather than restless wanting."
+      "context": "In wholesome practice contexts such as right effort, the bases of power, and MN 141",
+      "rendering": "wise wanting",
+      "notes": "Use this wherever chanda is wholesome; it names wanting something you can have right now."
     },
     {
-      "context": "In lighter explanatory prose where the sense is one of willingness or directed engagement",
+      "context": "In lighter explanatory prose outside the fixed formulas where the sense is one of willingness or directed engagement",
       "rendering": "interest",
       "notes": "Use this as a controlled alternate if the volitional pull remains audible."
     },
@@ -53,13 +54,13 @@
   "example_phrases": [
     {
       "pali": "chandasamādhi",
-      "translation": "collectedness founded on desire",
+      "translation": "collectedness through wise wanting",
       "notes": "Shows a clearly practice-supportive use of the term.",
       "source": "SN 51.13"
     },
     {
       "pali": "kusalachando",
-      "translation": "wholesome desire",
+      "translation": "wise wanting",
       "notes": "Shows that the term is not synonymous with taṇhā.",
       "source": "SN 51.13"
     }
@@ -92,7 +93,7 @@
   ],
   "translation_policy": {
     "default_scope": "Use 'desire' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
-    "when_not_to_apply": "Use 'motivation' or 'interest' only when the wholesome or practical context clearly requires them. Do not collapse chanda into taṇhā, generic craving, or generic attachment language.",
+    "when_not_to_apply": "Use 'wise wanting' where chanda is wholesome (right effort, the bases of power). Use 'motivation' or 'interest' only in explanatory prose. Do not collapse chanda into taṇhā, generic craving, or generic attachment language.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents wholesome and neutral chanda from collapsing into taṇhā-language while still preserving the desire-family connection."
   }

@@ -436,6 +436,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn> <span class="glossary-pali" lang="pi">(kusala)</span></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;. Roughly: mentally and ethically healthy. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise wanting</dfn></dt>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. The same Pali word, chanda, is called desire when it is unwholesome.</dd>
 <dt><dfn>wishful thinking</dfn> <span class="glossary-pali" lang="pi">(kāmacchanda)</span></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>with the stream</dfn></dt>
