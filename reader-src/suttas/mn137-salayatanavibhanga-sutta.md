@@ -370,8 +370,8 @@ west, north, or south.
 But when a person is trained by the Tathāgata, the arahant, the fully awakened
 Buddha, that person runs in eight directions:
 
-- perceiving form internally, they see external forms
-- not perceiving form internally, they see external forms
+- recognizing form internally, they see external forms
+- not recognizing form internally, they see external forms
 - they are intent only on the beautiful
 - going beyond all form-recognition, with the ending of resistance-recognition
   and without attending to diversity-recognition, they enter and remain in the
@@ -449,7 +449,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn137-salayatanavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6f0ed69d`
+- **Text last revised:** 2026-12-20 · body version `439b6fb9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20137) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

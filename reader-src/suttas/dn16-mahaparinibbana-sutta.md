@@ -7,7 +7,7 @@
 
 *DN 16, the Mahāparinibbāna Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,211 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 174 min · 31,225 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -1465,7 +1465,7 @@ out. Then, understanding what this meant, the Buddha expressed this inspired
 saying at that time:
 
 > "The sage gave up the putting-together of becoming,
-> the measured and the unmeasured, the source of existence.
+> the measured and the unmeasured, the source of becoming.
 > Delighting within, collected,
 > he burst the shell of self-existence like armor."
 
@@ -2559,32 +2559,32 @@ that caravan of carts went to Āḷāra Kālāma and said:
 
 'No, friend, I was not asleep.'
 
-'Then, Bhante, were you conscious?'
+'Then, Bhante, was recognition present?'
 
 'Yes, friend.'
 
-'So, Bhante, while conscious and awake, you neither saw nor heard about five
-hundred carts going by very close to you. Yet your outer robe is covered with
-dust?'
+'So, Bhante, while awake and with recognition present, you neither saw nor heard
+about five hundred carts going by very close to you. Yet your outer robe is
+covered with dust?'
 
 'Yes, friend.'
 
 Then, Bhante, that man thought: 'How amazing, how incredible! Those who have
-gone forth live in such a peaceful way. For while conscious and awake, he
-neither saw nor heard about five hundred carts going by very close to him.' He
-declared his great confidence in Āḷāra Kālāma, and left."
+gone forth live in such a peaceful way. For while awake and with recognition
+present, he neither saw nor heard about five hundred carts going by very close
+to him.' He declared his great confidence in Āḷāra Kālāma, and left."
 
-"What do you think, Pukkusa? Which is harder to do, which is harder to
-achieve? To be conscious and awake, and neither see nor hear about five
-hundred carts going by very close to you? Or to be conscious and awake, and
-neither see nor hear anything while the sky rains and thunders, lightning
-flashes, and thunderbolts strike?"
+"What do you think, Pukkusa? Which is harder to do, which is harder to achieve?
+To have recognition present and be awake, and neither see nor hear about five
+hundred carts going by very close to you? Or to have recognition present and be
+awake, and neither see nor hear anything while the sky rains and thunders,
+lightning flashes, and thunderbolts strike?"
 
 "Bhante, what do five hundred carts amount to? Or six hundred, seven hundred,
-eight hundred, nine hundred, a thousand, or a hundred thousand carts? Surely
-it is much harder to do, and much harder to achieve, to be conscious and
-awake, and neither see nor hear anything while the sky rains and thunders,
-lightning flashes, and thunderbolts strike."
+eight hundred, nine hundred, a thousand, or a hundred thousand carts? Surely it
+is much harder to do, and much harder to achieve, to have recognition present
+and be awake, and neither see nor hear anything while the sky rains and
+thunders, lightning flashes, and thunderbolts strike."
 
 "Pukkusa, at one time I was staying at Ātumā, in a threshing house. At that
 time, while the sky rained and thundered, lightning flashed, and thunderbolts
@@ -2617,21 +2617,21 @@ Bhante?'
 
 'No, friend, I was not asleep.'
 
-'Then, Bhante, were you conscious?'
+'Then, Bhante, was recognition present?'
 
 'Yes, friend.'
 
-'So, Bhante, while conscious and awake, you neither saw nor heard anything
-while the sky rained and thundered, lightning flashed, and thunderbolts
+'So, Bhante, while awake and with recognition present, you neither saw nor heard
+anything while the sky rained and thundered, lightning flashed, and thunderbolts
 struck?'
 
 'Yes, friend.'
 
 Then, Pukkusa, that man thought: 'How amazing, how incredible! Those who have
-gone forth live in such a peaceful way. For while conscious and awake, he
-neither saw nor heard anything while the sky rained and thundered, lightning
-flashed, and thunderbolts struck.' He declared his great confidence in me,
-bowed, walked around me with his right side toward me, and left."
+gone forth live in such a peaceful way. For while awake and with recognition
+present, he neither saw nor heard anything while the sky rained and thundered,
+lightning flashed, and thunderbolts struck.' He declared his great confidence in
+me, bowed, walked around me with his right side toward me, and left."
 
 When he had said this, Pukkusa the Malla said to the Buddha:
 
@@ -2850,13 +2850,13 @@ to see the Tathāgata at the very end.'"
 
 "But Bhante, what are the devas doing that the Buddha is attending to?"
 
-"Ānanda, there are devas in the sky who perceive it as earth. They tear their
+"Ānanda, there are devas in the sky who recognize it as earth. They tear their
 hair and weep. They raise their arms and weep. They fall down as if their legs
 were cut off, and roll back and forth, crying: 'Too soon the Buddha will reach
 final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one
 with vision will vanish from the world!'
 
-Ānanda, there are devas on the earth who perceive it as earth. They tear their
+Ānanda, there are devas on the earth who recognize it as earth. They tear their
 hair and weep. They raise their arms and weep. They fall down as if their legs
 were cut off, and roll back and forth, crying: 'Too soon the Buddha will reach
 final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one
@@ -3512,13 +3512,13 @@ not possible. Friends, the devas are complaining."
 
 "But Bhante, what kind of devas is Venerable Anuruddha attending to?"
 
-"Friend Ānanda, there are devas in the sky who perceive it as earth. They tear
+"Friend Ānanda, there are devas in the sky who recognize it as earth. They tear
 their hair and weep. They raise their arms and weep. They fall down as if
 their legs were cut off, and roll back and forth, crying: 'Too soon the Buddha
 has reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too
 soon the one with vision has vanished from the world!'
 
-Friend Ānanda, there are devas on the earth who perceive it as earth. They
+Friend Ānanda, there are devas on the earth who recognize it as earth. They
 tear their hair and weep. They raise their arms and weep. They fall down as if
 their legs were cut off, and roll back and forth, crying: 'Too soon the Buddha
 has reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too
@@ -4012,7 +4012,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f131e2f6`
+- **Text last revised:** 2026-12-20 · body version `fde8d38d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

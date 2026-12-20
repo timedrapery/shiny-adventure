@@ -567,7 +567,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|dependent arising" data-difficulty="intermediate" data-form="teaching with verse" data-length="short" data-search="taken over by views iti 49 diṭṭhigata sutta two views can take over: clinging to continued becoming, or treating annihilation as peace. the alternative is to see what has come to be without turning it into something permanent. not-self · dependent arising">
 <h2><a href="../suttas/iti49-ditthigata-sutta/">Taken Over by Views</a></h2>
 <p class="sutta-card__reference">Iti 49 · <span lang="pi">Diṭṭhigata Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 2 min · 309 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 2 min · 310 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Dependent arising</p>
 <p>Two views can take over: clinging to continued becoming, or treating annihilation as peace. The alternative is to see what has come to be without turning it into something permanent.</p>
 </article>
@@ -700,7 +700,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the four truths in detail mn 141 saccavibhaṅga sutta the four noble truths again, now in full analytical detail rather than the compressed form from stage 2. four truths and path">
 <h2><a href="../suttas/mn141-saccavibhanga-sutta/">The Four Truths in Detail</a></h2>
 <p class="sutta-card__reference">MN 141 · <span lang="pi">Saccavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,487 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,490 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.</p>
 </article>
@@ -763,7 +763,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,211 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,225 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

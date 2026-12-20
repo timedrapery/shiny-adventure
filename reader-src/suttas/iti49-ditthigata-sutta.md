@@ -7,7 +7,7 @@
 
 *Iti 49, the Diṭṭhigata Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 309 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 310 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -77,7 +77,7 @@ This is what the Buddha said. And in reference to this, it was said:
 {: .verse }
 
 <span class="verse-line">"Fully understanding what has come to be,</span>
-<span class="verse-line">free of wanting for becoming or non-becoming,</span>
+<span class="verse-line">free of ignorant wanting for becoming or non-becoming,</span>
 <span class="verse-line">a bhikkhu does not come to further becoming</span>
 <span class="verse-line verse-line--last">when what has come to be is gone."</span>
 {: .verse }
@@ -117,7 +117,7 @@ The twelfth discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Itivuttakapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/iti49-ditthigata-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `d848f125`
+- **Text last revised:** 2026-12-20 · body version `d970c396`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Iti%2049) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

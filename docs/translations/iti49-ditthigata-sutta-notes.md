@@ -63,7 +63,7 @@ with `nirodha`, the quenching toward which the practice is directed, or with
   is flattened into a generic `ending`.
 - **The verse shortens `bhavataṇhā` only once.** Its first occurrence uses the
   governed `ignorant wanting for becoming`. The next line's
-  `bhavābhave vītataṇho` is rendered `free of wanting for becoming or
+  `bhavābhave vītataṇho` is rendered `free of ignorant wanting for becoming or
   non-becoming`, which makes the two-sided freedom audible without repeating
   a long doctrinal label.
 - **`bhūtassa vibhavā` is `when what has come to be is gone`.** This line
@@ -84,6 +84,11 @@ Iti 49 follows SN 12.15 in Stage 4. SN 12.15 identifies the middle between
 feel from the inside. One clings to becoming, the other mistakes destruction
 for peace, and the alternative is to see what has come to be without turning
 it into a permanent self.
+
+## Wording Revision: 2026-12-20
+
+- These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
+Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
 ## Readability Review
 

@@ -92,7 +92,7 @@ very knowing that roams and transmigrates, not another."
 
 "What knowing, Sāti?"
 
-"Bhante, this same consciousness speaks and knows. It experiences the results
+"Bhante, this same knowing speaks and knows. It experiences the results
 of wholesome and unwholesome actions here and there."
 
 "Stupid man, who on earth have you ever known me to teach in that way? Stupid
@@ -710,7 +710,7 @@ coveting, cleansing the heart of coveting. Abandoning angry
 thinking and malevolence, they live with a heart free of angry
 thinking, full of care for all living beings, cleansing the heart
 of angry thinking. Abandoning depressive thinking, they live
-rid of depressive thinking, perceiving light, remembering and clearly
+rid of depressive thinking, recognizing light, remembering and clearly
 knowing, cleansing the heart of depressive thinking. Abandoning
 anxious thinking, they live unrestless, with the heart inwardly
 at peace, cleansing the heart of anxious thinking. Abandoning

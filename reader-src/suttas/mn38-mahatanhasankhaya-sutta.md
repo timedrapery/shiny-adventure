@@ -89,7 +89,7 @@ very knowing that roams and transmigrates, not another."
 
 "What knowing, Sāti?"
 
-"Bhante, this same consciousness speaks and knows. It experiences the results
+"Bhante, this same knowing speaks and knows. It experiences the results
 of wholesome and unwholesome actions here and there."
 
 "Stupid man, who on earth have you ever known me to teach in that way? Stupid
@@ -707,7 +707,7 @@ coveting, cleansing the heart of coveting. Abandoning angry
 thinking and malevolence, they live with a heart free of angry
 thinking, full of care for all living beings, cleansing the heart
 of angry thinking. Abandoning depressive thinking, they live
-rid of depressive thinking, perceiving light, remembering and clearly
+rid of depressive thinking, recognizing light, remembering and clearly
 knowing, cleansing the heart of depressive thinking. Abandoning
 anxious thinking, they live unrestless, with the heart inwardly
 at peace, cleansing the heart of anxious thinking. Abandoning
@@ -900,7 +900,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8ed48320`
+- **Text last revised:** 2026-12-20 · body version `8745c5bc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

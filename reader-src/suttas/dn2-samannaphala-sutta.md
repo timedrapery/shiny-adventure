@@ -606,7 +606,7 @@ thinking, full of care for all living beings, cleansing the heart of angry
 thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,
-perceiving light, remembering and clearly knowing, cleansing the heart of
+recognizing light, remembering and clearly knowing, cleansing the heart of
 depressive thinking.
 
 Giving up anxious thinking, they stay unagitated, inwardly at peace,
@@ -1148,7 +1148,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `5bfb5374`
+- **Text last revised:** 2026-12-20 · body version `bc132a18`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

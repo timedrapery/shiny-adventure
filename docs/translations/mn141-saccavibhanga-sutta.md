@@ -177,9 +177,9 @@ And what is the noble truth of the origin of dissatisfaction, friends?
 It is that ignorant wanting that leads to renewed becoming, accompanied by
 relishing and passion, delighting here and there. That is:
 
-- wanting for sensuality
-- wanting for becoming
-- wanting for unbecoming
+- ignorant wanting for sensuality
+- ignorant wanting for becoming
+- ignorant wanting for unbecoming
 
 This is called the noble truth of the origin of dissatisfaction.
 

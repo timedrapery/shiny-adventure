@@ -78,7 +78,7 @@ they think on it, dwell on it, brood over it, and keep circling back to it.
 
 They hold earth as theme, water as theme, fire as theme, and air as theme.
 They hold the base of infinite space as theme, the base of infinite
-consciousness as theme, the base of nothingness as theme, and the base of
+knowing as theme, the base of nothingness as theme, and the base of
 neither-recognition-nor-non-recognition as theme. They hold this world as
 theme and the other world as theme. They hold as theme whatever is seen,
 heard, sensed, cognized, reached, sought, or explored by the thinking mind.
@@ -121,7 +121,7 @@ that has arisen.
 
 They do not hold earth as theme, water as theme, fire as theme, or air as
 theme. They do not hold the base of infinite space as theme, the base of
-infinite consciousness as theme, the base of nothingness as theme, or the
+infinite knowing as theme, the base of nothingness as theme, or the
 base of neither-recognition-nor-non-recognition as theme. They do not hold
 this world as theme or the other world as theme. They do not hold as theme
 whatever is seen, heard, sensed, cognized, reached, sought, or explored by
@@ -142,7 +142,7 @@ on what your thinking stands.'
 When this was said, Venerable Saddha asked the Buddha: "But Bhante, how
 does a fine thoroughbred person not hold earth as theme, water as theme, fire
 as theme, or air as theme; not hold the base of infinite space as theme, the
-base of infinite consciousness as theme, the base of nothingness as theme, or
+base of infinite knowing as theme, the base of nothingness as theme, or
 the base of neither-recognition-nor-non-recognition as theme; not hold this
 world as theme or the other world as theme; not hold as theme whatever is
 seen, heard, sensed, cognized, reached, sought, or explored by the thinking
@@ -165,8 +165,8 @@ in relation to earth. The recognition of water has vanished in relation to
 water. The recognition of fire has vanished in relation to fire. The
 recognition of air has vanished in relation to air. The recognition of the
 base of infinite space has vanished in relation to the base of infinite space.
-The recognition of the base of infinite consciousness has vanished in relation
-to the base of infinite consciousness. The recognition of the base of
+The recognition of the base of infinite knowing has vanished in relation
+to the base of infinite knowing. The recognition of the base of
 nothingness has vanished in relation to the base of nothingness. The
 recognition of the base of neither-recognition-nor-non-recognition has
 vanished in relation to the base of neither-recognition-nor-non-recognition.
@@ -177,7 +177,7 @@ or explored by the thinking mind — that recognition too has vanished.
 
 That is how a fine thoroughbred person does not hold earth as theme, water as
 theme, fire as theme, or air as theme; does not hold the base of infinite
-space as theme, the base of infinite consciousness as theme, the base of
+space as theme, the base of infinite knowing as theme, the base of
 nothingness as theme, or the base of
 neither-recognition-nor-non-recognition as theme; does not hold this world as
 theme or the other world as theme; does not hold as theme whatever is seen,
@@ -196,7 +196,7 @@ on what your thinking stands.'"
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (12)</summary>
+<summary>Words used in this translation (13)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -214,6 +214,8 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the &quot;heart-mind&quot; or &quot;feeling mind&quot;. Here &quot;heart&quot; does not mean only emotion, or the physical organ.</dd>
+<dt><dfn>knowing</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -230,7 +232,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-9-saddha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a18c18c6`
+- **Text last revised:** 2026-12-20 · body version `0cbd6d8b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.9) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -254,6 +256,7 @@ The ninth discourse is finished.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[heart]: This project's rendering of "citta": the feeling side of mind. It takes on moods, wants, leans, and reacts. Practice can gladden, steady, train, and release it. Some call it the "heart-mind" or "feeling mind". Here "heart" does not mean only emotion, or the physical organ.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.

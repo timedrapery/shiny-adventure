@@ -217,7 +217,7 @@ thinking, full of care for all living beings, and purify the heart
 of angry thinking.
 
 Giving up depressive thinking, they remain with the heart free of depressive
-thinking, with awareness of light, with remembering and clear knowing, and
+thinking, with recognition of light, with remembering and clear knowing, and
 purify the heart of depressive thinking.
 
 Giving up anxious thinking, they remain without agitation, the heart

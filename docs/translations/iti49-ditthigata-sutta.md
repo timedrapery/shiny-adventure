@@ -64,7 +64,7 @@ are released in line with reality
 when ignorant wanting for becoming is completely worn away.
 
 "Fully understanding what has come to be,
-free of wanting for becoming or non-becoming,
+free of ignorant wanting for becoming or non-becoming,
 a bhikkhu does not come to further becoming
 when what has come to be is gone."
 

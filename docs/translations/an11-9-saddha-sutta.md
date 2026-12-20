@@ -75,7 +75,7 @@ they think on it, dwell on it, brood over it, and keep circling back to it.
 
 They hold earth as theme, water as theme, fire as theme, and air as theme.
 They hold the base of infinite space as theme, the base of infinite
-consciousness as theme, the base of nothingness as theme, and the base of
+knowing as theme, the base of nothingness as theme, and the base of
 neither-recognition-nor-non-recognition as theme. They hold this world as
 theme and the other world as theme. They hold as theme whatever is seen,
 heard, sensed, cognized, reached, sought, or explored by the thinking mind.
@@ -118,7 +118,7 @@ that has arisen.
 
 They do not hold earth as theme, water as theme, fire as theme, or air as
 theme. They do not hold the base of infinite space as theme, the base of
-infinite consciousness as theme, the base of nothingness as theme, or the
+infinite knowing as theme, the base of nothingness as theme, or the
 base of neither-recognition-nor-non-recognition as theme. They do not hold
 this world as theme or the other world as theme. They do not hold as theme
 whatever is seen, heard, sensed, cognized, reached, sought, or explored by
@@ -139,7 +139,7 @@ on what your thinking stands.'
 When this was said, Venerable Saddha asked the Buddha: "But Bhante, how
 does a fine thoroughbred person not hold earth as theme, water as theme, fire
 as theme, or air as theme; not hold the base of infinite space as theme, the
-base of infinite consciousness as theme, the base of nothingness as theme, or
+base of infinite knowing as theme, the base of nothingness as theme, or
 the base of neither-recognition-nor-non-recognition as theme; not hold this
 world as theme or the other world as theme; not hold as theme whatever is
 seen, heard, sensed, cognized, reached, sought, or explored by the thinking
@@ -162,8 +162,8 @@ in relation to earth. The recognition of water has vanished in relation to
 water. The recognition of fire has vanished in relation to fire. The
 recognition of air has vanished in relation to air. The recognition of the
 base of infinite space has vanished in relation to the base of infinite space.
-The recognition of the base of infinite consciousness has vanished in relation
-to the base of infinite consciousness. The recognition of the base of
+The recognition of the base of infinite knowing has vanished in relation
+to the base of infinite knowing. The recognition of the base of
 nothingness has vanished in relation to the base of nothingness. The
 recognition of the base of neither-recognition-nor-non-recognition has
 vanished in relation to the base of neither-recognition-nor-non-recognition.
@@ -174,7 +174,7 @@ or explored by the thinking mind — that recognition too has vanished.
 
 That is how a fine thoroughbred person does not hold earth as theme, water as
 theme, fire as theme, or air as theme; does not hold the base of infinite
-space as theme, the base of infinite consciousness as theme, the base of
+space as theme, the base of infinite knowing as theme, the base of
 nothingness as theme, or the base of
 neither-recognition-nor-non-recognition as theme; does not hold this world as
 theme or the other world as theme; does not hold as theme whatever is seen,
