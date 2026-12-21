@@ -87,7 +87,7 @@ ease."
 
 - [← To Meet Again](an4-55-samajivi-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Like a Great Rain Cloud →](an8-38-sappurisa-sutta.md)
 
 </nav>
 

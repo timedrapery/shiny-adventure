@@ -139,6 +139,7 @@ words.
    workers, friends, the dead, the king, the devas, and contemplatives,
    like a great rain cloud for the crops (`sappuris-` verified twice,
    `mahāmegh-` once). It pairs with AN 8.54 and joins reading set 1.
+   **Published 2026-12-21** as "Like a Great Rain Cloud".
 5. **SN 3.5, Attarakkhita Sutta.** 224 Pali words. Pasenadi asks who
    protects themselves. Not those with armies who do wrong: only those who
    act well (`rakkhit-` verified 14 times, `arakkhit-` six). It pairs with

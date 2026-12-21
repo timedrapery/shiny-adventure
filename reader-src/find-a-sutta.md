@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 148 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 149 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -143,6 +143,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 214 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>King Pasenadi asks what arises inside a person to their harm. Greed, aversion, and delusion, which grow from within.</p>
+</article>
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="like a great rain cloud an 8.38 sappurisa sutta when a good person is born into a family, many people benefit, as all the crops do from a great rain cloud. getting started · ethics and conduct">
+<h2><a href="../suttas/an8-38-sappurisa-sutta/">Like a Great Rain Cloud</a></h2>
+<p class="sutta-card__reference">AN 8.38 · <span lang="pi">Sappurisa Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 271 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
+<p>When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>
