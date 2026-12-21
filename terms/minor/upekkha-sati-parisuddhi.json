@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "upekkhāsatipārisuddhiṃ",
+      "translation": "purified by dynamic balance and remembering",
+      "notes": "The fourth mental theme in DN 2's gradual training.",
+      "source": "DN 2"
+    }
+  ],
+  "sutta_references": [
+    "DN 2"
+  ]
 }

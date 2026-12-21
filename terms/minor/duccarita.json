@@ -9,5 +9,16 @@
   "literal_meaning": "bad conduct",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyena duccaritaṃ caranti",
+      "translation": "engage in bad conduct by body",
+      "notes": "SN 3.4: those who do so do not hold themselves dear.",
+      "source": "SN 3.4"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.4"
   ]
 }

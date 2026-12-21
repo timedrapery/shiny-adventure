@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development",
     "mental-qualities"
+  ],
+  "example_phrases": [
+    {
+      "pali": "upekkhāsambojjhaṅgo tasmiṃ samaye bhikkhuno āraddho hoti",
+      "translation": "the dynamic balance awakening factor is aroused",
+      "notes": "MN 118 shows the factor arising from remembering the breath.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

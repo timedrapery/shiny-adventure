@@ -9,5 +9,16 @@
   "literal_meaning": "based on quenching",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "nirodhanissitaṃ",
+      "translation": "based on quenching",
+      "notes": "MN 118: each awakening factor is developed based on quenching.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

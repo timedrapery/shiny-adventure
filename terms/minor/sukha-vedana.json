@@ -9,5 +9,16 @@
   "literal_meaning": "pleasant feeling",
   "tags": [
     "aggregates"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sukhā vedanā",
+      "translation": "pleasant feeling",
+      "notes": "MN 44 names the three kinds of feeling.",
+      "source": "MN 44"
+    }
+  ],
+  "sutta_references": [
+    "MN 44"
   ]
 }

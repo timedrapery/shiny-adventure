@@ -14,5 +14,16 @@
   "alternative_translations": [
     "attainment of cessation"
   ],
-  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): nirodha is 'quenching' throughout, so this is the 'attainment of quenching'. The paragraph below records the earlier reasoning. "
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): nirodha is 'quenching' throughout, so this is the 'attainment of quenching'. The paragraph below records the earlier reasoning. ",
+  "example_phrases": [
+    {
+      "pali": "saññāvedayitanirodhasamāpatti",
+      "translation": "the attainment of quenching of recognition and feeling",
+      "notes": "Visākha asks Dhammadinnā how it comes to be.",
+      "source": "MN 44"
+    }
+  ],
+  "sutta_references": [
+    "MN 44"
+  ]
 }

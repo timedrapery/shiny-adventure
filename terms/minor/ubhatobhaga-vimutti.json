@@ -15,5 +15,16 @@
     "liberation",
     "translation-sensitive"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "bhikkhu ubhatobhāgavimutto",
+      "translation": "a bhikkhu with two-sided release",
+      "notes": "DN 15 closes the eight releases with this name.",
+      "source": "DN 15"
+    }
+  ],
+  "sutta_references": [
+    "DN 15"
+  ]
 }

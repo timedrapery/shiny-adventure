@@ -9,5 +9,16 @@
   "literal_meaning": "calm and insight",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "samathavipassanaṃ yuganaddhaṃ bhāveti",
+      "translation": "develops tranquility and insight yoked together",
+      "notes": "AN 4.170 renders samatha as tranquility in this pairing; the record's calm and insight names the same practice.",
+      "source": "AN 4.170"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.170"
   ]
 }

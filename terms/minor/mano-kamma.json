@@ -9,5 +9,16 @@
   "literal_meaning": "mental action",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "manokammaṃ",
+      "translation": "mental action",
+      "notes": "MN 61: reflecting before, during, and after a mental action.",
+      "source": "MN 61"
+    }
+  ],
+  "sutta_references": [
+    "MN 61"
   ]
 }

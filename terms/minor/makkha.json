@@ -10,5 +10,16 @@
   "tags": [
     "mental-qualities"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "makkho cittassa upakkileso",
+      "translation": "Contempt is a corruption of the heart",
+      "notes": "One of MN 7's sixteen corruptions.",
+      "source": "MN 7"
+    }
+  ],
+  "sutta_references": [
+    "MN 7"
+  ]
 }

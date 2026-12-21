@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "no cittabhāvanaṃ",
+      "translation": "but not to development of heart",
+      "notes": "Saccaka's claim in MN 36; the published page renders citta as heart.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
+  ]
 }

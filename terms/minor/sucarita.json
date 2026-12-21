@@ -9,5 +9,16 @@
   "literal_meaning": "good conduct",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyena sucaritaṃ caranti",
+      "translation": "engage in good conduct by body",
+      "notes": "SN 3.4: those who do so hold themselves dear.",
+      "source": "SN 3.4"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.4"
   ]
 }

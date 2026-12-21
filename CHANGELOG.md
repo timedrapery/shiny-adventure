@@ -8,6 +8,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Thirty-three term records that cited no sutta now cite the published text
+  that already shows them, with an example quoting its Pali and English: the
+  three kinds of feeling (MN 44), four awakening factors (MN 118), the
+  jhāna and satipaṭṭhāna formula terms (DN 2 and MN 10), the three wholesome
+  elements (SN 14.12), MN 7's corruptions of the heart, and others. The
+  uncited count goes from 477 to 444. Wave 22 item 1 is complete.
 - SN 35.238, the Āsīvisopama Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Vipers, Killers, and a Raft", with an
   introduction, in set 4 after MN 22. The corpus is now 146 texts. Wave 21

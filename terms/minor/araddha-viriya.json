@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development",
     "mental-qualities"
+  ],
+  "example_phrases": [
+    {
+      "pali": "āraddhavīriyassa uppajjati pīti nirāmisā",
+      "translation": "When energy is aroused, unworldly joy arises",
+      "notes": "MN 118: aroused energy gives rise to the joy awakening factor.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

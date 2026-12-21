@@ -10,5 +10,16 @@
   "tags": [
     "core-practice",
     "meditative-development"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ātāpī",
+      "translation": "ardent",
+      "notes": "The satipaṭṭhāna formula: ardent, with clear knowing, with remembering.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

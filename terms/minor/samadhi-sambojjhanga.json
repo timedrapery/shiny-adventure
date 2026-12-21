@@ -15,5 +15,16 @@
   "version_notes": "Revised 2026-11-08 by explicit editorial decision to follow Dhammarato's spoken usage in the 2014–2026 talk transcripts: follows the samādhi headword in its compact form.",
   "alternative_translations": [
     "unification awakening factor"
+  ],
+  "example_phrases": [
+    {
+      "pali": "samādhisambojjhaṅgo tasmiṃ samaye bhikkhuno āraddho hoti",
+      "translation": "the awakening factor of collectedness is aroused",
+      "notes": "MN 118 shows the factor arising from remembering the breath.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

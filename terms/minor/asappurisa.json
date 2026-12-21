@@ -10,5 +10,16 @@
   "tags": [
     "persons",
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "asappurisadhammañca",
+      "translation": "the qualities of a bad person",
+      "notes": "MN 113 sets the qualities of a good person against these.",
+      "source": "MN 113"
+    }
+  ],
+  "sutta_references": [
+    "MN 113"
   ]
 }

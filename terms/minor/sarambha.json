@@ -14,5 +14,16 @@
   "alternative_translations": [
     "aggression",
     "contentiousness"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sārambho cittassa upakkileso",
+      "translation": "Contentious aggression is a corruption of the heart",
+      "notes": "One of MN 7's sixteen corruptions.",
+      "source": "MN 7"
+    }
+  ],
+  "sutta_references": [
+    "MN 7"
   ]
 }

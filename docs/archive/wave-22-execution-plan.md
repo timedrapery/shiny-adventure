@@ -8,7 +8,7 @@ It follows the [Wave 21 execution plan](wave-21-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-21, not by
 extending Wave 21's ranking.
 
-Status: waiting for the owner's approval.
+Status: approved by the owner on 2026-12-21. The queue is under way.
 
 ## Baseline
 
@@ -119,6 +119,8 @@ words.
    add the surface to `sutta_references`. No page changes. The strict
    source verifier must pass for every new example, and the same Pali
    phrase must have the same English in every record that quotes it.
+   **Done 2026-12-21** with 33 records. `dhammaniyama` is left out: SN 12.20
+   has `dhammaniyāmatā`, which has its own record. The uncited count is 444.
 2. **AN 4.55, Samajīvī Sutta.** 170 Pali words. Nakulapitā and Nakulamātā
    ask how they can see each other in the life to come. The Buddha says:
    by sharing confidence, good habits, generosity, and discernment
