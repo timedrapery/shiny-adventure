@@ -14,7 +14,7 @@ completed one. The orphan count fell from 33 to 22. **Wave 22 is under
 way.** The owner approved the
 [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
 Both its citation batches are done.
-Five of its eight texts are published, and AN 5.41 is next.
+Six of its eight texts are published, and AN 5.43 is next.
 
 ## How we choose the next texts
 
@@ -56,7 +56,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (151 texts)
+## Done so far (152 texts)
 
 ### Before the roadmap
 
@@ -249,6 +249,7 @@ Then apply these lessons from earlier waves:
 - `AN 8.38` Sappurisa Sutta (Like a Great Rain Cloud)
 - `SN 3.5` Attarakkhita Sutta (Protection from Within)
 - `AN 3.79` Gandha Sutta (The Scent That Goes Against the Wind)
+- `AN 5.41` Ādiya Sutta (Five Good Uses of Wealth)
 
 ### Requested directly
 

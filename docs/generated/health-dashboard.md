@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4577 |
-| Governed surfaces | 1207 |
-| Ungoverned surfaces | 3370 |
-| Coverage by surface | 26.4% |
-| Coverage by occurrence | 50.8% |
+| Distinct surfaces | 4614 |
+| Governed surfaces | 1210 |
+| Ungoverned surfaces | 3404 |
+| Coverage by surface | 26.2% |
+| Coverage by occurrence | 50.6% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -34,17 +34,17 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 136 |
+| `compound` | 137 |
 | `exact` | 476 |
-| `inflected` | 595 |
-| `none` | 3370 |
+| `inflected` | 597 |
+| `none` | 3404 |
 
-### Ungoverned surfaces by frequency (3370 total)
+### Ungoverned surfaces by frequency (3404 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
 | `cetaso` | 48 | an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, dn15-mahanidana-sutta-notes.md |
-| `samma` | 41 | an3-100-lonakapalla-sutta-notes.md, an5-14-vitthata-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md, mn118-anapanasati-sutta-notes.md |
+| `samma` | 42 | an3-100-lonakapalla-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an5-41-adiya-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn117-mahacattarisaka-sutta.md |
 | `uppajjati` | 27 | mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, mn38-mahatanhasankhaya-sutta-notes.md, sn12-61-assutava-sutta-notes.md, sn35-24-pahana-sutta-notes.md |
 | `paticca` | 26 | mn121-culasunnata-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn18-madhupindika-sutta-notes.md, terms/ |
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
@@ -66,8 +66,8 @@ single row as a lead rather than a fact.
 | `catuttham` | 11 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
 | `samacara` | 11 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `assutava` | 10 | an1-49-52-pabhassara-suttas-notes.md, an3-39-sukhumala-sutta-notes.md, an3-39-sukhumala-sutta.md, sn12-61-assutava-sutta-notes.md, sn14-12-sanidana-sutta-notes.md |
+| `karoti` | 10 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-62-ananya-sutta-notes.md, an5-41-adiya-sutta-notes.md, mn121-culasunnata-sutta-notes.md |
 | `ponobbhavika` | 10 | mn122-mahasunnata-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn56-11-dhammacakkappavattana-sutta-notes.md, terms/ |
-| `adinavanca` | 9 | an4-10-yoga-sutta-notes.md, mn148-chachakka-sutta-notes.md, terms/ |
 
 ## Drift
 

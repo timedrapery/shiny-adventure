@@ -356,7 +356,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Scent That Goes Against the Wind](an3-79-gandha-sutta.md)
+- [← Five Good Uses of Wealth](an5-41-adiya-sutta.md)
 - [All suttas](index.md)
 - [What Ignorance Means →](sn56-17-avijja-sutta.md)
 

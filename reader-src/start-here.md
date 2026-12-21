@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 151 translations in this collection, for someone new to this material.
+A suggested order for reading the 152 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -48,6 +48,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**Like a Great Rain Cloud**](suttas/an8-38-sappurisa-sutta.md) (AN 8.38, Sappurisa Sutta) — about 2 min · 271 words. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
 - [**Protection from Within**](suttas/sn3-5-attarakkhita-sutta.md) (SN 3.5, Attarakkhita Sutta) — about 2 min · 351 words. No army can protect a person who acts badly. Good conduct is the protection that comes from within.
 - [**The Scent That Goes Against the Wind**](suttas/an3-79-gandha-sutta.md) (AN 3.79, Gandha Sutta) — about 3 min · 497 words. The scent of flowers goes only with the wind. The good name of a person who keeps the precepts and gives goes against it.
+- [**Five Good Uses of Wealth**](suttas/an5-41-adiya-sutta.md) (AN 5.41, Ādiya Sutta) — about 4 min · 593 words. Wealth is for using well. The Buddha names five good uses, and the one who uses wealth this way has no regret.
 
 ## Set 2 — The Basic Diagnosis and the Path
 

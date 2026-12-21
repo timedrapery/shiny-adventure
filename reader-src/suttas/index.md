@@ -1,6 +1,6 @@
 # All Suttas
 
-All 151 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 152 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -126,6 +126,7 @@ All 151 translations, grouped by collection. If you would rather be guided, use 
 - [**Four Horses**](an4-113-patoda-sutta.md) — AN 4.113 · Patoda Sutta · about 5 min · 798 words · Set 2. Four kinds of horses, four kinds of people, and what it takes to move someone to practice.
 - [**Tranquility and Insight, Yoked Together**](an4-170-yuganaddha-sutta.md) — AN 4.170 · Yuganaddha Sutta · about 2 min · 317 words · Set 3. Four ways to the end of the path: tranquility first, insight first, both yoked together, or a restless mind that finally settles.
 - [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 3 min · 400 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
+- [**Five Good Uses of Wealth**](an5-41-adiya-sutta.md) — AN 5.41 · Ādiya Sutta · about 4 min · 593 words · Set 1. Wealth is for using well.
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
 - [**Five Ways to Let Go of Animosity**](an5-161-aghatapativinaya-sutta.md) — AN 5.161 · Āghātapaṭivinaya Sutta · about 2 min · 205 words · Set 2. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Five Ways Out**](an5-200-nissaraniya-sutta.md) — AN 5.200 · Nissāraṇīya Sutta · about 4 min · 615 words · Set 3. Five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation.

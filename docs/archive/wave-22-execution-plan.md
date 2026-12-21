@@ -158,6 +158,7 @@ words.
    wealth, from keeping oneself and one's family happy to giving to
    renunciants and brahmins (`ādiy-` verified 15 times, `bhog-` 23). It
    pairs with AN 4.62 and joins reading set 1.
+   **Published 2026-12-21** as "Five Good Uses of Wealth".
 9. **AN 5.43, Iṭṭha Sutta.** 307 Pali words. Long life, beauty, happiness,
    fame, and heaven are wished for and hard to get. They do not come from
    prayer, only from the practice that leads to them (`iṭṭh-` verified 10

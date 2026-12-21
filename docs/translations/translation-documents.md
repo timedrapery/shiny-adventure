@@ -172,6 +172,11 @@ Current AN 3.79 surfaces:
 - [an3-79-gandha-sutta.md](an3-79-gandha-sutta.md): main shareable translation text
 - [an3-79-gandha-sutta-notes.md](an3-79-gandha-sutta-notes.md): companion translator notes and rationale
 
+Current AN 5.41 surfaces:
+
+- [an5-41-adiya-sutta.md](an5-41-adiya-sutta.md): main shareable translation text
+- [an5-41-adiya-sutta-notes.md](an5-41-adiya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
