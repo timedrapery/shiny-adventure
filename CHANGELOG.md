@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 5.41, the Ādiya Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Five Good Uses of Wealth", with an introduction,
+  in set 1 after AN 3.79. The corpus is now 152 texts. Wave 22 item 6 is
+  complete.
 - AN 3.79, the Gandha Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "The Scent That Goes Against the Wind", with an
   introduction, in set 1 after SN 3.5. The corpus is now 151 texts. Wave 22
@@ -969,7 +973,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 151 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 152 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

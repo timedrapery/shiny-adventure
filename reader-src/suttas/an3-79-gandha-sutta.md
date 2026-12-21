@@ -114,7 +114,7 @@ The ninth discourse is finished.
 
 - [← Protection from Within](sn3-5-attarakkhita-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Five Good Uses of Wealth →](an5-41-adiya-sutta.md)
 
 </nav>
 
