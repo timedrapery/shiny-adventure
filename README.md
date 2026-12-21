@@ -218,7 +218,8 @@ Wave 21 is complete: its citation repair is done and all eight of its texts
 are published (see the
 [Wave 21 execution plan](docs/archive/wave-21-execution-plan.md), approved on
 2026-12-20). The orphan count fell from 33 to 22, as the plan expected. The
-next wave waits for an audit and the owner's approval.
+[Wave 22 execution plan](docs/archive/wave-22-execution-plan.md) waits for
+the owner's approval.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

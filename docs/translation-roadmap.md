@@ -10,8 +10,9 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 21 execution plan](archive/wave-21-execution-plan.md) is the latest
-completed one. The orphan count fell from 33 to 22. The next wave waits for
-an audit and the owner's approval.
+completed one. The orphan count fell from 33 to 22. The
+[Wave 22 execution plan](archive/wave-22-execution-plan.md) waits for the
+owner's approval.
 
 ## How we choose the next texts
 

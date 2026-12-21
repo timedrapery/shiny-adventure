@@ -94,7 +94,8 @@ checks establish structure and consistency, not accuracy or comprehension.
 1. Wave 21 is complete: the owner approved the
    [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
    Its citation repair is done, and all eight of its texts are published. The
-   orphan count fell from 33 to 22. The next wave waits for an audit and the
+   orphan count fell from 33 to 22. The
+   [Wave 22 execution plan](archive/wave-22-execution-plan.md) waits for the
    owner's approval.
 
 ### Tooling
