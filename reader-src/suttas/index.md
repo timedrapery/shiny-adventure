@@ -1,6 +1,6 @@
 # All Suttas
 
-All 147 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 148 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -58,6 +58,7 @@ All 147 translations, grouped by collection. If you would rather be guided, use 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 
 - [**How Do You Cross the Flood?**](sn1-1-oghatara-sutta.md) — SN 1.1 · Oghataraṇa Sutta · about 1 min · 170 words · Set 2. A deity asks how the Buddha crossed a flood.
+- [**Harm from Within**](sn3-2-purisa-sutta.md) — SN 3.2 · Purisa Sutta · about 2 min · 214 words · Set 1. King Pasenadi asks what arises inside a person to their harm.
 - [**Who Holds Themselves Dear**](sn3-4-piya-sutta.md) — SN 3.4 · Piya Sutta · about 3 min · 435 words · Set 1. King Pasenadi asks who truly holds themselves dear.
 - [**The One Quality That Holds the Rest**](sn3-17-appamada-sutta.md) — SN 3.17 · Appamāda Sutta · about 2 min · 244 words · Set 1. A king asks for one quality that brings good now and later.
 - [**Mountains Closing In**](sn3-25-pabbatupama-sutta.md) — SN 3.25 · Pabbatūpama Sutta · about 5 min · 832 words · Set 2. Four mountains as high as the clouds roll in from every side.

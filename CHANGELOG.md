@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 3.2, the Purisa Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Harm from Within", with an introduction, in set
+  1 after AN 4.55. The corpus is now 148 texts. Wave 22 item 2 is complete.
 - AN 4.55, the Samajīvī Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "To Meet Again", with an introduction, in set 1
   after SN 3.4. The corpus is now 147 texts. Wave 22 item 1 is complete.
@@ -949,7 +952,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 147 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 148 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
