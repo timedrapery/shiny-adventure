@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "avihiṃsādhātuṃ, bhikkhave, paṭicca uppajjati avihiṃsāsaññā",
+      "translation": "Because of the non-harming element, recognition of non-harming arises",
+      "notes": "SN 14.12 traces wholesome thinking from this element.",
+      "source": "SN 14.12"
+    }
+  ],
+  "sutta_references": [
+    "SN 14.12"
+  ]
 }

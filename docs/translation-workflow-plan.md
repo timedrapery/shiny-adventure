@@ -570,7 +570,7 @@ absent, unfetched, or unsupported matches.
 ### Phase 1: Translation Surface Expansion
 
 - Extend `docs/translations/` where the existing cluster policy can already support clean governed text work.
-- Use the [Wave 21 execution plan](archive/wave-21-execution-plan.md) as the current source of truth, [translation-roadmap.md](translation-roadmap.md) as the short active-queue view, and [the roadmap history](archive/translation-roadmap-history.md) for historical audit reasoning.
+- Use the [Wave 22 execution plan](archive/wave-22-execution-plan.md) as the current source of truth, [translation-roadmap.md](translation-roadmap.md) as the short active-queue view, and [the roadmap history](archive/translation-roadmap-history.md) for historical audit reasoning.
 - Use [first-wave-sutta-translation-prep.md](first-wave-sutta-translation-prep.md) as the completed first-wave operational packet, and use [asava-method-sequence-sheet.md](asava-method-sequence-sheet.md) when revising the completed `MN 2` outflow surface.
 - Waves 1 through 8 and the direct-request additions were complete at 55
   surfaces. All four items from the 2026-08-25 Wave 9 audit—SN 45.8,

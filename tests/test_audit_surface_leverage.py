@@ -193,11 +193,11 @@ class LiveDataTests(unittest.TestCase):
     def test_surfaces_that_anchor_no_governed_vocabulary_are_known(self) -> None:
         """A surface no term record cites shows no policy in running text.
 
-        MN 61 is the only one: it was translated by direct request rather than
-        drawn from a wave audit, so nothing was written to cite it. If this
-        list grows, surfaces are being added without lexicon follow-through;
-        if MN 61 leaves it, the citation pass has happened and this test
-        should be updated.
+        There are none. MN 61 was the last: it was translated by direct
+        request rather than drawn from a wave audit, and Wave 22's first
+        citation batch gave the `mano-kamma` record its example there. If
+        this list grows, surfaces are being added without lexicon
+        follow-through.
         """
         entries = audit.load_entries()
         all_refs = {ref for entry in entries for ref in entry["refs"]}
@@ -208,7 +208,7 @@ class LiveDataTests(unittest.TestCase):
             if not (audit.label_refs(surface.label) & all_refs)
         )
 
-        self.assertEqual(uncited_surfaces, ["MN 61"])
+        self.assertEqual(uncited_surfaces, [])
 
 
 class ClusterCoverageTests(unittest.TestCase):

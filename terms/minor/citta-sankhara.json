@@ -17,5 +17,16 @@
   "alternative_translations": [
     "mind conditioner"
   ],
-  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): cittasaṅkhāra is 'what puts the heart together' (citta is heart), so the triad reads as one family with what puts the body together and what puts speech together."
+  "notes": "The editor fixed this in the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): cittasaṅkhāra is 'what puts the heart together' (citta is heart), so the triad reads as one family with what puts the body together and what puts speech together.",
+  "example_phrases": [
+    {
+      "pali": "cittasaṅkhārapaṭisaṃvedī passasissāmī",
+      "translation": "Breathing out, I will experience what puts the heart together",
+      "notes": "The seventh step of remembering the breath.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
+  ]
 }

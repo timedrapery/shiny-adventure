@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "release of mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "anāsavaṃ cetovimuttiṃ paññāvimuttiṃ",
+      "translation": "the release of heart and release through discernment, both free of outflows",
+      "notes": "The person who has crossed over in AN 4.5.",
+      "source": "AN 4.5"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.5"
   ]
 }

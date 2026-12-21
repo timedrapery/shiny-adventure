@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "obstinacy"
+  ],
+  "example_phrases": [
+    {
+      "pali": "thambho cittassa upakkileso",
+      "translation": "Stubbornness is a corruption of the heart",
+      "notes": "One of MN 7's sixteen corruptions.",
+      "source": "MN 7"
+    }
+  ],
+  "sutta_references": [
+    "MN 7"
   ]
 }

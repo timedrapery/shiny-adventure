@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 21, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 22, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -481,14 +481,46 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-20; the vipers and the raft; anchors the four floods",
         published=True,
     ),
+    QueueItem(
+        "wave 22", "AN 4.55", "Samajīvī", 170, "—",
+        "a couple who wish to meet again; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "SN 3.2", "Purisa", 106, "—",
+        "greed, hatred, and delusion harm from within; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "AN 8.38", "Sappurisa", 158, "—",
+        "a good person is like a rain cloud; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "SN 3.5", "Attarakkhita", 224, "—",
+        "who protects themselves; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "AN 3.79", "Gandha", 267, "—",
+        "the scent that goes against the wind; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "AN 5.41", "Ādiya", 291, "—",
+        "five good uses of wealth; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "AN 5.43", "Iṭṭha", 307, "—",
+        "what is wished for is not won by prayer; reading set 1",
+    ),
+    QueueItem(
+        "wave 22", "SN 3.1", "Dahara", 365, "—",
+        "four things not to look down on; reading set 1",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Wave 21 opens with a citation repair: three orphans already shown on "
-    "published pages (MN 18 and DN 16) now cite them. Five short texts "
-    "anchor orphans in running text, and four join reading set 1. The two "
-    "orphan majors appear only in bare lists.",
-    "Every claimed word was counted in the VRI root text on 2026-12-20 "
+    "Wave 22 turns from orphans to records that cite nothing. The 22 "
+    "orphans left sit in bare lists, very long texts, or the Vinaya. Two "
+    "citation batches cite records already shown on published pages, and "
+    "eight short texts join reading set 1.",
+    "Every claimed word was counted in the VRI root text on 2026-12-21 "
     "before the item was given a position.",
 )
 
@@ -545,7 +577,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 21 execution plan](../archive/wave-21-execution-plan.md) for the",
+        "Use the [Wave 22 execution plan](../archive/wave-22-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",
