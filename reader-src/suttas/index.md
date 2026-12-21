@@ -1,6 +1,6 @@
 # All Suttas
 
-All 150 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 151 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -111,6 +111,7 @@ All 150 translations, grouped by collection. If you would rather be guided, use 
 - [**Three Kinds of Pride**](an3-39-sukhumala-sutta.md) — AN 3.39 · Sukhumāla Sutta · about 5 min · 808 words · Set 1. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
 - [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 10 min · 1,796 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
 - [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 7 min · 1,217 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
+- [**The Scent That Goes Against the Wind**](an3-79-gandha-sutta.md) — AN 3.79 · Gandha Sutta · about 3 min · 497 words · Set 1. The scent of flowers goes only with the wind.
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 366 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
 - [**A Pinch of Salt**](an3-100-lonakapalla-sutta.md) — AN 3.100 · Loṇakapalla Sutta · about 9 min · 1,577 words · Set 2. A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.

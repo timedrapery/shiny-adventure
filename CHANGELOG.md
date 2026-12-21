@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 3.79, the Gandha Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "The Scent That Goes Against the Wind", with an
+  introduction, in set 1 after SN 3.5. The corpus is now 151 texts. Wave 22
+  item 5 is complete.
 - Twenty-nine more term records that cited no sutta now cite the published
   text that already shows them: the observance-day precepts (AN 8.41), the
   bad rebirths (AN 3.39 and AN 6.63), heaven (AN 3.65), the parts of the
@@ -965,7 +969,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 150 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 151 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
