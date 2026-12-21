@@ -164,6 +164,7 @@ words.
    prayer, only from the practice that leads to them (`iṭṭh-` verified 10
    times, `āyācan-` and `patthan-` four). It pairs with AN 4.62 and joins
    reading set 1.
+   **Published 2026-12-21** as "Not by Prayer".
 10. **SN 3.1, Dahara Sutta.** 365 Pali words. Pasenadi doubts that a young
     teacher can be fully awakened. The Buddha names four things not to look
     down on for being young: a prince, a snake, a fire, and a bhikkhu

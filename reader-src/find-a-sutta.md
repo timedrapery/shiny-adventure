@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 152 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 153 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -171,6 +171,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 593 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Wealth is for using well. The Buddha names five good uses, and the one who uses wealth this way has no regret.</p>
+</article>
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="not by prayer an 5.43 iṭṭha sutta long life, beauty, happiness, fame, and heaven do not come from prayer. each comes from the practice that leads to it. getting started · ethics and conduct">
+<h2><a href="../suttas/an5-43-ittha-sutta/">Not by Prayer</a></h2>
+<p class="sutta-card__reference">AN 5.43 · <span lang="pi">Iṭṭha Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 571 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
+<p>Long life, beauty, happiness, fame, and heaven do not come from prayer. Each comes from the practice that leads to it.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>
