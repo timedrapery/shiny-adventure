@@ -162,6 +162,11 @@ Current AN 8.38 surfaces:
 - [an8-38-sappurisa-sutta.md](an8-38-sappurisa-sutta.md): main shareable translation text
 - [an8-38-sappurisa-sutta-notes.md](an8-38-sappurisa-sutta-notes.md): companion translator notes and rationale
 
+Current SN 3.5 surfaces:
+
+- [sn3-5-attarakkhita-sutta.md](sn3-5-attarakkhita-sutta.md): main shareable translation text
+- [sn3-5-attarakkhita-sutta-notes.md](sn3-5-attarakkhita-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

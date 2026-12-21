@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 149 translations in this collection, for someone new to this material.
+A suggested order for reading the 150 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -46,6 +46,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**To Meet Again**](suttas/an4-55-samajivi-sutta.md) (AN 4.55, Samajīvī Sutta) — about 2 min · 337 words. A faithful couple hope to meet again in the next life. Share the same confidence, conduct, generosity, and understanding.
 - [**Harm from Within**](suttas/sn3-2-purisa-sutta.md) (SN 3.2, Purisa Sutta) — about 2 min · 214 words. King Pasenadi asks what arises inside a person to their harm. Greed, aversion, and delusion, which grow from within.
 - [**Like a Great Rain Cloud**](suttas/an8-38-sappurisa-sutta.md) (AN 8.38, Sappurisa Sutta) — about 2 min · 271 words. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
+- [**Protection from Within**](suttas/sn3-5-attarakkhita-sutta.md) (SN 3.5, Attarakkhita Sutta) — about 2 min · 351 words. No army can protect a person who acts badly. Good conduct is the protection that comes from within.
 
 ## Set 2 — The Basic Diagnosis and the Path
 
