@@ -98,7 +98,7 @@ protection is inside, not outside. So they protect themselves."
 
 - [← Like a Great Rain Cloud](an8-38-sappurisa-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [The Scent That Goes Against the Wind →](an3-79-gandha-sutta.md)
 
 </nav>
 

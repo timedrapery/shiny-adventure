@@ -356,7 +356,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Protection from Within](sn3-5-attarakkhita-sutta.md)
+- [← The Scent That Goes Against the Wind](an3-79-gandha-sutta.md)
 - [All suttas](index.md)
 - [What Ignorance Means →](sn56-17-avijja-sutta.md)
 

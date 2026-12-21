@@ -167,6 +167,11 @@ Current SN 3.5 surfaces:
 - [sn3-5-attarakkhita-sutta.md](sn3-5-attarakkhita-sutta.md): main shareable translation text
 - [sn3-5-attarakkhita-sutta-notes.md](sn3-5-attarakkhita-sutta-notes.md): companion translator notes and rationale
 
+Current AN 3.79 surfaces:
+
+- [an3-79-gandha-sutta.md](an3-79-gandha-sutta.md): main shareable translation text
+- [an3-79-gandha-sutta-notes.md](an3-79-gandha-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
