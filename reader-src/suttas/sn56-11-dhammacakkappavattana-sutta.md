@@ -356,7 +356,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Not by Prayer](an5-43-ittha-sutta.md)
+- [← Four Not to Look Down On](sn3-1-dahara-sutta.md)
 - [All suttas](index.md)
 - [What Ignorance Means →](sn56-17-avijja-sutta.md)
 

@@ -78,7 +78,7 @@ None open.
 
 ## Human review
 
-All 153 surfaces are `provisional`. Against the published bodies the ledger
+All 154 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 6 of 12
 read-aloud reviews (AN 3.65, SN 12.44, SN 36.6, SN 22.59, SN 56.11, and MN 19
 reopened 2026-12-16), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN
@@ -94,10 +94,12 @@ checks establish structure and consistency, not accuracy or comprehension.
 1. Wave 21 is complete: the owner approved the
    [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
    Its citation repair is done, and all eight of its texts are published. The
-   orphan count fell from 33 to 22. The
-   [Wave 22 execution plan](archive/wave-22-execution-plan.md) is approved
-   (2026-12-21). Both its citation batches are done.
-   Seven of its eight texts are published; SN 3.1 is next.
+   orphan count fell from 33 to 22.
+2. Wave 22 is complete: the owner approved the
+   [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
+   Both its citation batches are done, and all eight of its texts are
+   published. The uncited count fell from 477 to 415, and reading set 1 grew
+   from 12 texts to 20. The next step is a Wave 23 audit.
 
 ### Tooling
 

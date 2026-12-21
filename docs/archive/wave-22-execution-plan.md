@@ -8,7 +8,8 @@ It follows the [Wave 21 execution plan](wave-21-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-21, not by
 extending Wave 21's ranking.
 
-Status: approved by the owner on 2026-12-21. The queue is under way.
+Status: approved by the owner on 2026-12-21. Complete on 2026-12-21: all ten
+queue items are done.
 
 ## Baseline
 
@@ -170,10 +171,15 @@ words.
     down on for being young: a prince, a snake, a fire, and a bhikkhu
     (`dahar-` verified 16 times). It pairs with SN 3.25 and joins reading
     set 1.
+    **Published 2026-12-21** as "Four Not to Look Down On".
 
 Expected result: the uncited count falls from 477 to 414, the
 sensory-response cluster has no dark terms, and reading set 1 grows from 12
 texts to 20. The 22 orphans stay, for the reasons given above.
+
+Result: the uncited count fell from 477 to 415, one short of the target
+because `dhammaniyama` was left out of batch A. Reading set 1 grew from 12
+texts to 20, and the 22 orphans stay.
 
 ## Off The Queue, And Why
 

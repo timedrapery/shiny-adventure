@@ -122,7 +122,7 @@ The third discourse is finished.
 
 - [← Five Good Uses of Wealth](an5-41-adiya-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Four Not to Look Down On →](sn3-1-dahara-sutta.md)
 
 </nav>
 

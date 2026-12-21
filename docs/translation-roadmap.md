@@ -9,12 +9,12 @@ replaces two older roadmaps. Their full audit history, wave by wave, is in
 **Wave 21 is complete.** The owner approved its queue on 2026-12-20. Its
 citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
-[Wave 21 execution plan](archive/wave-21-execution-plan.md) is the latest
-completed one. The orphan count fell from 33 to 22. **Wave 22 is under
-way.** The owner approved the
-[Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
-Both its citation batches are done.
-Seven of its eight texts are published, and SN 3.1 is next.
+[Wave 21 execution plan](archive/wave-21-execution-plan.md) cut the orphan
+count from 33 to 22. **Wave 22 is complete.** The owner approved the
+[Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21,
+and it is the latest completed one. Both its citation batches are done, and
+all eight of its texts are published. The uncited count fell from 477 to 415,
+and reading set 1 grew from 12 texts to 20.
 
 ## How we choose the next texts
 
@@ -56,7 +56,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (153 texts)
+## Done so far (154 texts)
 
 ### Before the roadmap
 
@@ -251,6 +251,7 @@ Then apply these lessons from earlier waves:
 - `AN 3.79` Gandha Sutta (The Scent That Goes Against the Wind)
 - `AN 5.41` Ādiya Sutta (Five Good Uses of Wealth)
 - `AN 5.43` Iṭṭha Sutta (Not by Prayer)
+- `SN 3.1` Dahara Sutta (Four Not to Look Down On)
 
 ### Requested directly
 

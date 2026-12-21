@@ -182,6 +182,11 @@ Current AN 5.43 surfaces:
 - [an5-43-ittha-sutta.md](an5-43-ittha-sutta.md): main shareable translation text
 - [an5-43-ittha-sutta-notes.md](an5-43-ittha-sutta-notes.md): companion translator notes and rationale
 
+Current SN 3.1 surfaces:
+
+- [sn3-1-dahara-sutta.md](sn3-1-dahara-sutta.md): main shareable translation text
+- [sn3-1-dahara-sutta-notes.md](sn3-1-dahara-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
