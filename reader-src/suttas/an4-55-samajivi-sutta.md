@@ -104,7 +104,7 @@ The fifth discourse is finished.
 
 - [← Who Holds Themselves Dear](sn3-4-piya-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Harm from Within →](sn3-2-purisa-sutta.md)
 
 </nav>
 

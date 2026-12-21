@@ -129,10 +129,11 @@ words.
    reading set 1.
    **Published 2026-12-21** as "To Meet Again".
 3. **SN 3.2, Purisa Sutta.** 106 Pali words. Pasenadi asks what arises
-   inside a person to their harm. Greed, hatred, and delusion, which
+   inside a person to their harm. Greed, aversion, and delusion, which
    destroy a person as a bamboo is destroyed by its own fruit (`lobh-`,
    `dos-`, and `moh-` verified twice each, `ahitāya` six times). It pairs
    with AN 3.65 and joins reading set 1.
+   **Published 2026-12-21** as "Harm from Within".
 4. **AN 8.38, Sappurisa Sutta.** 158 Pali words. A good person born into a
    family is for the welfare of many: parents, partner and children,
    workers, friends, the dead, the king, the devas, and contemplatives,

@@ -14,7 +14,7 @@ completed one. The orphan count fell from 33 to 22. **Wave 22 is under
 way.** The owner approved the
 [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
 Its first citation batch is done.
-One of its eight texts is published, and SN 3.2 is next.
+Two of its eight texts are published, and AN 8.38 is next.
 
 ## How we choose the next texts
 
@@ -56,7 +56,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (147 texts)
+## Done so far (148 texts)
 
 ### Before the roadmap
 
@@ -245,6 +245,7 @@ Then apply these lessons from earlier waves:
 - `SN 14.12` Sanidāna Sutta (Put Out the Grass Torch)
 - `SN 35.238` Āsīvisopama Sutta (Vipers, Killers, and a Raft)
 - `AN 4.55` Samajīvī Sutta (To Meet Again)
+- `SN 3.2` Purisa Sutta (Harm from Within)
 
 ### Requested directly
 
