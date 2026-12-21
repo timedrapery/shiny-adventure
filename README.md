@@ -220,7 +220,7 @@ are published (see the
 2026-12-20). The orphan count fell from 33 to 22, as the plan expected. The
 owner approved the
 [Wave 22 execution plan](docs/archive/wave-22-execution-plan.md) on
-2026-12-21. Its first citation batch is done.
+2026-12-21. Both its citation batches are done.
 Four of its eight texts are published, and AN 3.79 is next.
 
 Translation and review run side by side. A translation goes live once its

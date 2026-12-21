@@ -13,7 +13,7 @@ since Wave 9 has its own execution plan in [the archive](archive/), and the
 completed one. The orphan count fell from 33 to 22. **Wave 22 is under
 way.** The owner approved the
 [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
-Its first citation batch is done.
+Both its citation batches are done.
 Four of its eight texts are published, and AN 3.79 is next.
 
 ## How we choose the next texts

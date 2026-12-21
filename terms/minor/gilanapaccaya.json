@@ -10,5 +10,16 @@
   "tags": [
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhārānaṃ",
+      "translation": "robes, almsfood, lodgings, and medicines and supplies for the sick",
+      "notes": "The four requisites Bāhiya received.",
+      "source": "Ud 1.10"
+    }
+  ],
+  "sutta_references": [
+    "Ud 1.10"
+  ]
 }

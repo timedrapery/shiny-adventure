@@ -13,5 +13,16 @@
   "status": "reviewed",
   "discouraged_translations": [
     "paradise"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sugatiṃ saggaṃ lokaṃ",
+      "translation": "a good destination, a heavenly world",
+      "notes": "The first of the Kālāmas' four consolations.",
+      "source": "AN 3.65"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.65"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "core-practice",
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "agārasmā anagāriyaṃ pabbajitānaṃ",
+      "translation": "who have gone forth from home into homelessness",
+      "notes": "MN 26: the Buddha finds the bhikkhus talking about the Dhamma.",
+      "source": "MN 26"
+    }
+  ],
+  "sutta_references": [
+    "MN 26"
   ]
 }

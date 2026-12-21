@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "apāyaṃ duggatiṃ vinipātaṃ nirayaṃ",
+      "translation": "a woeful state, a bad destination, a downfall state, a hell realm",
+      "notes": "The standard list of bad rebirths, as AN 3.39 gives it.",
+      "source": "AN 3.39"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.39"
+  ]
 }

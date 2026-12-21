@@ -9,5 +9,16 @@
   "literal_meaning": "female lay follower",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "upāsakā upāsikāyo",
+      "translation": "male and female lay followers",
+      "notes": "MN 122: those who come to see the Tathāgata.",
+      "source": "MN 122"
+    }
+  ],
+  "sutta_references": [
+    "MN 122"
   ]
 }

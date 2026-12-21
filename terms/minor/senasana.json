@@ -14,5 +14,16 @@
   "alternative_translations": [
     "resting place",
     "quarters"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yoniso senāsanaṃ paṭisevati",
+      "translation": "reflecting wisely, he uses lodging",
+      "notes": "MN 2: the outflows to be abandoned by using.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
   ]
 }

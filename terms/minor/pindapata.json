@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "almsfood"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yoniso piṇḍapātaṃ paṭisevati",
+      "translation": "reflecting wisely, he uses almsfood",
+      "notes": "MN 2: the outflows to be abandoned by using.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
   ]
 }
