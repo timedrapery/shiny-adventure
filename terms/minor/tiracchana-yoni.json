@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "āsavā tiracchānayonigamanīyā",
+      "translation": "outflows that lead to the animal realm",
+      "notes": "AN 6.63: the differences among the outflows.",
+      "source": "AN 6.63"
+    }
+  ],
+  "sutta_references": [
+    "AN 6.63"
+  ]
 }

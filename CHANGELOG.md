@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Twenty-nine more term records that cited no sutta now cite the published
+  text that already shows them: the observance-day precepts (AN 8.41), the
+  bad rebirths (AN 3.39 and AN 6.63), heaven (AN 3.65), the parts of the
+  body (MN 10), the four requisites (MN 2 and Ud 1.10), and the lay-life
+  terms. The uncited count goes from 444 to 415. Wave 22 item 6 is complete.
 - SN 3.5, the Attarakkhita Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Protection from Within", with an
   introduction, in set 1 after AN 8.38. The corpus is now 150 texts. Wave 22

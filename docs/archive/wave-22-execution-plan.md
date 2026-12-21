@@ -147,6 +147,7 @@ words.
    **Published 2026-12-21** as "Protection from Within".
 6. **Citation repair, batch B: 29 records.** The precept, rebirth, body,
    requisite, and lay-life records named above, done as in item 1.
+   **Done 2026-12-21** with all 29 records. The uncited count is 415.
 7. **AN 3.79, Gandha Sutta.** 267 Pali words. Ānanda asks whether any
    scent goes against the wind. The scent of a good person does: one who
    has gone for refuge, keeps the precepts, and gives freely (`gandh-`

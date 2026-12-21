@@ -9,5 +9,16 @@
   "literal_meaning": "son of a good family",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kulaputtassa",
+      "translation": "son of good family",
+      "notes": "AN 8.54's four things for a son of good family's welfare in this life.",
+      "source": "AN 8.54"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.54"
   ]
 }

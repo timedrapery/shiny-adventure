@@ -96,7 +96,7 @@ checks establish structure and consistency, not accuracy or comprehension.
    Its citation repair is done, and all eight of its texts are published. The
    orphan count fell from 33 to 22. The
    [Wave 22 execution plan](archive/wave-22-execution-plan.md) is approved
-   (2026-12-21). Its first citation batch is done.
+   (2026-12-21). Both its citation batches are done.
    Four of its eight texts are published; AN 3.79 is next.
 
 ### Tooling

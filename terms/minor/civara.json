@@ -10,5 +10,16 @@
   "tags": [
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "yoniso cīvaraṃ paṭisevati",
+      "translation": "reflecting wisely, a bhikkhu uses a robe",
+      "notes": "MN 2: the outflows to be abandoned by using.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
+  ]
 }

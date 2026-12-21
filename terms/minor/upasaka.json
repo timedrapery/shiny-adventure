@@ -9,5 +9,16 @@
   "literal_meaning": "attendant, lay follower",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "upāsakaṃ maṃ bhavaṃ gotamo dhāretu",
+      "translation": "Let Master Gotama remember me as a lay follower",
+      "notes": "The brahmin's refuge at the close of MN 135.",
+      "source": "MN 135"
+    }
+  ],
+  "sutta_references": [
+    "MN 135"
   ]
 }

@@ -9,5 +9,16 @@
   "literal_meaning": "dancing, singing, and music",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "naccagītavāditavisūkadassana",
+      "translation": "dancing, singing, music, and shows",
+      "notes": "The sixth factor of the observance day in AN 8.41.",
+      "source": "AN 8.41"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.41"
   ]
 }
