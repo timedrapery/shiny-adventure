@@ -127,6 +127,7 @@ words.
    (`samasaddh-` verified once, `samasīl-` three times, `abhisamparāy-`
    four). It pairs with SN 22.1, Nakulapitā's other visit, and joins
    reading set 1.
+   **Published 2026-12-21** as "To Meet Again".
 3. **SN 3.2, Purisa Sutta.** 106 Pali words. Pasenadi asks what arises
    inside a person to their harm. Greed, hatred, and delusion, which
    destroy a person as a bamboo is destroyed by its own fruit (`lobh-`,

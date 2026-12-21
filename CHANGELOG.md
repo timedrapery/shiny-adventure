@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.55, the Samajīvī Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "To Meet Again", with an introduction, in set 1
+  after SN 3.4. The corpus is now 147 texts. Wave 22 item 1 is complete.
 - Thirty-three term records that cited no sutta now cite the published text
   that already shows them, with an example quoting its Pali and English: the
   three kinds of feeling (MN 44), four awakening factors (MN 118), the
@@ -946,7 +949,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 146 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 147 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

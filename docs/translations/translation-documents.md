@@ -147,6 +147,11 @@ Current SN 3.4 surfaces:
 - [sn3-4-piya-sutta.md](sn3-4-piya-sutta.md): main shareable translation text
 - [sn3-4-piya-sutta-notes.md](sn3-4-piya-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.55 surfaces:
+
+- [an4-55-samajivi-sutta.md](an4-55-samajivi-sutta.md): main shareable translation text
+- [an4-55-samajivi-sutta-notes.md](an4-55-samajivi-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
