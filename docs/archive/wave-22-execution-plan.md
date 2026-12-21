@@ -144,6 +144,7 @@ words.
    protects themselves. Not those with armies who do wrong: only those who
    act well (`rakkhit-` verified 14 times, `arakkhit-` six). It pairs with
    SN 3.4 and joins reading set 1.
+   **Published 2026-12-21** as "Protection from Within".
 6. **Citation repair, batch B: 29 records.** The precept, rebirth, body,
    requisite, and lay-life records named above, done as in item 1.
 7. **AN 3.79, Gandha Sutta.** 267 Pali words. Ānanda asks whether any

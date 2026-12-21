@@ -100,7 +100,7 @@ The eighth discourse is finished.
 
 - [← Harm from Within](sn3-2-purisa-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Protection from Within →](sn3-5-attarakkhita-sutta.md)
 
 </nav>
 

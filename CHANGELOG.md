@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 3.5, the Attarakkhita Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "Protection from Within", with an
+  introduction, in set 1 after AN 8.38. The corpus is now 150 texts. Wave 22
+  item 4 is complete.
 - AN 8.38, the Sappurisa Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Like a Great Rain Cloud", with an introduction,
   in set 1 after SN 3.2. The corpus is now 149 texts. Wave 22 item 3 is
@@ -956,7 +960,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 149 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 150 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
