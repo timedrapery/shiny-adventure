@@ -387,6 +387,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Wrote the Wave 23 execution plan from a fresh audit. It found 94 uncited
+  records that published pages already show, which the Wave 22 search missed
+  because the records are spelled without diacritics.
 - Spelling is now American on every page, in the glossary, and in the term
   records: `aging`, `practice`, `fulfillment`, `toward`, and others. Some pages
   had `ageing` and some had `aging`. No word was added, removed, or moved. The
