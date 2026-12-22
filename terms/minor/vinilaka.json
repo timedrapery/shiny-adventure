@@ -1,14 +1,28 @@
 {
-  "term": "vinilaka",
+  "term": "vinīlaka",
   "normalized_term": "vinilaka",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "discolored corpse",
+  "preferred_translation": "livid",
   "definition": "An unattractive body image used to cool lust and attachment.",
   "status": "reviewed",
-  "literal_meaning": "discolored corpse",
+  "literal_meaning": "livid",
   "tags": [
     "meditative-development",
     "embodiment"
+  ],
+  "alternative_translations": [
+    "discolored corpse"
+  ],
+  "example_phrases": [
+    {
+      "pali": "uddhumātakaṃ vinīlakaṃ vipubbakajātaṃ",
+      "translation": "bloated, livid, and oozing",
+      "notes": "MN 10 says this of a corpse one, two, or three days dead.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

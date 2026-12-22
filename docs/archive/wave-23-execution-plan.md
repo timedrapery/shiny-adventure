@@ -85,7 +85,7 @@ python scripts/audit_term_coverage.py
   | `ditthadhamma-sukha-vihara` | pleasant abiding here and now | living in satisfaction in this very life | AN 4.41 |
   | `patisankha-yoniso` | wise reflection | reflecting wisely | MN 2 |
   | `yoniso-patisankha` | careful consideration | reflecting wisely | MN 2 |
-  | `satima-sampajano` | remembering and clearly aware | remembering and clearly knowing | MN 107 |
+  | `satima-sampajano` | remembering and clearly aware | remembering and clearly knowing | SN 45.8 |
   | `upadhi-viveka` | seclusion from acquisitions | seclusion from supports | MN 64 |
   | `puggala` | individual | person | AN 3.100 |
   | `anagara` | homeless life | homelessness | AN 8.51 |
@@ -133,6 +133,8 @@ python scripts/audit_term_coverage.py
 4. **Drift repair, batch B: the 27 records that do not agree.** Change each
    record to the published wording, keep the old wording as an alternative or
    discouraged rendering, then cite the page as in item 1. No page changes.
+   **Done 2026-12-22.** The six kinds of craving moved to discouraged
+   renderings. The other old wordings stay as alternatives.
 5. **AN 4.37, Aparihāniya Sutta.** 277 Pali words. Four practices that keep a
    bhikkhu from falling away: good habits, guarded senses, moderation in
    eating, and wakefulness (`mattaññ-` and `jāgariy-` verified four times

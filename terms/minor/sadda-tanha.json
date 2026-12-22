@@ -1,14 +1,28 @@
 {
-  "term": "sadda-tanha",
+  "term": "sadda-taṇhā",
   "normalized_term": "sadda-tanha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "craving for sounds",
+  "preferred_translation": "ignorant wanting for sounds",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "craving for sounds",
+  "literal_meaning": "ignorant wanting for sounds",
   "tags": [
     "core-doctrine",
     "mental-qualities"
+  ],
+  "discouraged_translations": [
+    "craving for sounds"
+  ],
+  "example_phrases": [
+    {
+      "pali": "saddataṇhā",
+      "translation": "ignorant wanting for sounds",
+      "notes": "Second of the six kinds of ignorant wanting in MN 9.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

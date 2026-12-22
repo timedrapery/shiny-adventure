@@ -1,14 +1,28 @@
 {
-  "term": "rasa-tanha",
+  "term": "rasa-taṇhā",
   "normalized_term": "rasa-tanha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "craving for tastes",
+  "preferred_translation": "ignorant wanting for tastes",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "craving for tastes",
+  "literal_meaning": "ignorant wanting for tastes",
   "tags": [
     "core-doctrine",
     "mental-qualities"
+  ],
+  "discouraged_translations": [
+    "craving for tastes"
+  ],
+  "example_phrases": [
+    {
+      "pali": "rasataṇhā",
+      "translation": "ignorant wanting for tastes",
+      "notes": "Fourth of the six kinds of ignorant wanting in MN 9.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

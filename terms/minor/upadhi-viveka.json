@@ -3,11 +3,25 @@
   "normalized_term": "upadhi-viveka",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "seclusion from acquisitions",
+  "preferred_translation": "seclusion from supports",
   "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
   "status": "reviewed",
-  "literal_meaning": "seclusion from acquisitions",
+  "literal_meaning": "seclusion from supports",
   "tags": [
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "seclusion from acquisitions"
+  ],
+  "example_phrases": [
+    {
+      "pali": "upadhivivekā akusalānaṃ dhammānaṃ pahānā",
+      "translation": "with seclusion from supports, with the abandoning of unwholesome",
+      "notes": "The way into the first mental theme in MN 64.",
+      "source": "MN 64"
+    }
+  ],
+  "sutta_references": [
+    "MN 64"
   ]
 }

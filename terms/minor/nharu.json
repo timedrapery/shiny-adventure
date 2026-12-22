@@ -1,14 +1,28 @@
 {
-  "term": "nharu",
+  "term": "nhāru",
   "normalized_term": "nharu",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "sinews",
+  "preferred_translation": "tendons",
   "definition": "One of the body parts commonly used in contemplation of the body.",
   "status": "reviewed",
-  "literal_meaning": "sinews",
+  "literal_meaning": "tendons",
   "tags": [
     "embodiment",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "sinews"
+  ],
+  "example_phrases": [
+    {
+      "pali": "nhāru",
+      "translation": "tendons",
+      "notes": "One of the parts of the body in MN 10's reflection on what is unclean.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

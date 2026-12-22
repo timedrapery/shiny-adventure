@@ -1,14 +1,28 @@
 {
-  "term": "gandha-tanha",
+  "term": "gandha-taṇhā",
   "normalized_term": "gandha-tanha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "craving for smells",
+  "preferred_translation": "ignorant wanting for smells",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "craving for smells",
+  "literal_meaning": "ignorant wanting for smells",
   "tags": [
     "core-doctrine",
     "mental-qualities"
+  ],
+  "discouraged_translations": [
+    "craving for smells"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gandhataṇhā",
+      "translation": "ignorant wanting for smells",
+      "notes": "Third of the six kinds of ignorant wanting in MN 9.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

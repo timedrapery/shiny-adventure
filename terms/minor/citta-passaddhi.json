@@ -3,11 +3,25 @@
   "normalized_term": "citta-passaddhi",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "tranquility of mind",
-  "definition": "Tranquility of the mind itself.",
+  "preferred_translation": "relaxation of the heart",
+  "definition": "Relaxation of the mind itself.",
   "status": "reviewed",
-  "literal_meaning": "tranquility of mind",
+  "literal_meaning": "relaxation of the heart",
   "tags": [
     "mental-qualities"
+  ],
+  "alternative_translations": [
+    "tranquility of mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyappassaddhi cittappassaddhi",
+      "translation": "bodily relaxation and relaxation of the heart",
+      "notes": "What feeds the relaxation awakening factor in SN 46.51.",
+      "source": "SN 46.51"
+    }
+  ],
+  "sutta_references": [
+    "SN 46.51"
   ]
 }
