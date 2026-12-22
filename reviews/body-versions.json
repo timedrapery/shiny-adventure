@@ -2,7 +2,7 @@
   "_comment": "One record per translation surface: the SHA-256 of its published translation body and the date that body was last revised. The two always change together. Do not edit by hand: run `python scripts/refresh_derived.py --write` after changing a translation. Human review evidence lives in newcomer-review-ledger.json and is bound to these hashes; this file is a version record, not evidence of review.",
   "surfaces": {
     "mn1": {
-      "body_sha256": "ca60f3d8485aa73c084d1a08dddf80847e7fee0c8df241d1cdfd537f64d75289",
+      "body_sha256": "d70bef160d024f798ac907485ac9ec5c17878a856b386850350cd79d036eee24",
       "revised_on": "2026-12-22"
     },
     "mn2": {
@@ -146,7 +146,7 @@
       "revised_on": "2026-12-22"
     },
     "mn38": {
-      "body_sha256": "5e998b6e586eb0563777c572d5279943468d282454bb6b099cc12c08f88dcbe5",
+      "body_sha256": "d9e5cbc43cc77db5e87a7e98e85843f344456fe39b2ee32706a26183758a8be8",
       "revised_on": "2026-12-22"
     },
     "mn39": {
@@ -242,7 +242,7 @@
       "revised_on": "2026-12-22"
     },
     "sn12_15": {
-      "body_sha256": "350e18c981b3e4fae91c3dfc657a74a8acd211fd66318b8e1d3be0fad46fd941",
+      "body_sha256": "fb34ba4ad8b82602d1056c4f2daf3a7b2bf4a9f9d7fd3d29c4f3619e622e5b8b",
       "revised_on": "2026-12-22"
     },
     "sn12_44": {
@@ -306,8 +306,8 @@
       "revised_on": "2026-12-17"
     },
     "sn3_25": {
-      "body_sha256": "74681b041797d5ec9ed35e40af6ac439ed26198dc2b790f34ec522f98175217b",
-      "revised_on": "2026-12-20"
+      "body_sha256": "57b8e079ff00c9c3dd3246215dab4862d9fe102de9cbe0ecf838e98f77250f1d",
+      "revised_on": "2026-12-22"
     },
     "sn22_22": {
       "body_sha256": "3a5892dd89f24e2ca3f390ab80cc78fea48ea6d062462667d411095a0cccb911",

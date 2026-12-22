@@ -8,7 +8,7 @@ It follows the [Wave 22 execution plan](wave-22-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-22, not by
 extending Wave 22's ranking.
 
-Status: waiting for the owner's approval.
+Status: approved by the owner on 2026-12-22.
 
 ## Baseline
 
@@ -157,13 +157,14 @@ Expected result: the uncited count falls from 415 to 309. Items 1 and 4 cite
 remains, and the next audit cannot miss one for this reason. The 22 orphans
 stay.
 
-## Decision For The Owner
+## Decision From The Owner
 
-**`jarāmaraṇa` has two wordings.** The record says `aging and dying`. DN 15 and
-most of the SN 12 texts use it, but MN 38, MN 1, MN 63, SN 3.25, and SN 12.15
-say `aging and death`. This plan recommends `aging and dying` wherever the Pali is the
-compound `jarāmaraṇa`, because that is the ruling on record. No page changes
-until the owner agrees.
+**`jarāmaraṇa` is `aging and dying` on every page.** Most pages had it, but
+MN 38, MN 1, SN 3.25, and SN 12.15 said `aging and death`. The owner approved
+this plan's recommendation on 2026-12-22, and those pages changed the same
+day. Two places keep `aging and death`, because their Pali is two separate
+words: MN 63 (`atthi jarā, atthi maraṇaṃ`), which this plan first listed by
+mistake, and the closing verse of SN 3.25 (`jarā ca maccu ca`).
 
 ## Off The Queue, And Why
 

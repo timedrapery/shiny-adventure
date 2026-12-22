@@ -100,9 +100,9 @@ checks establish structure and consistency, not accuracy or comprehension.
    Both its citation batches are done, and all eight of its texts are
    published. The uncited count fell from 477 to 415, and reading set 1 grew
    from 12 texts to 20.
-3. The [Wave 23 execution plan](archive/wave-23-execution-plan.md) is written
-   from a fresh audit on 2026-12-22. It waits for the owner's approval, and for
-   a ruling on `aging and dying` or `aging and death` for `jarāmaraṇa`.
+3. The [Wave 23 execution plan](archive/wave-23-execution-plan.md) is active.
+   The owner approved it on 2026-12-22, and ruled that `jarāmaraṇa` is
+   `aging and dying` on every page.
 
 ### Tooling
 

@@ -80,7 +80,7 @@ def render_mismatch_warnings(terms: dict[str, dict[str, object]]) -> list[str]:
         ),
         "nandi-dukkhassa-mulan": "delight is the root of dissatisfaction",
         "bhava-jati-bhutassa-jaramaranam": (
-            "with becoming there is birth, and for whatever has come to be there are aging and death"
+            "with becoming there is birth, and for whatever has come to be there are aging and dying"
         ),
     }
     for stem, expected_rendering in expected.items():

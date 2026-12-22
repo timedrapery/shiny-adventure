@@ -1338,7 +1338,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
     "sn3_25": ReaderMeta(
         "Pabbatūpama Sutta", 2, 5,
         "Four mountains as high as the clouds roll in from every side. "
-        "Aging and death close in the same way, and only living well is "
+        "Aging and dying close in the same way, and only living well is "
         "left to do.",
         reader_title="Mountains Closing In",
     ),
