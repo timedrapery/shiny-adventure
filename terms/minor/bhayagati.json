@@ -1,5 +1,5 @@
 {
-  "term": "bhayagati",
+  "term": "bhayāgati",
   "normalized_term": "bhayagati",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "bias through fear",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhayāgatiṃ gacchati",
+      "translation": "Bias through fear leads people wrong.",
+      "notes": "Fourth of the four ways of going wrong in AN 4.19. The Pali says the person goes this wrong way; the English makes the bias the subject.",
+      "source": "AN 4.19"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.19"
   ]
 }

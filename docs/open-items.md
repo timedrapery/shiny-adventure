@@ -78,7 +78,7 @@ None open.
 
 ## Human review
 
-All 154 surfaces are `provisional`. Against the published bodies the ledger
+All 155 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 2 of 12
 read-aloud reviews (AN 2.9 and SN 56.17; the other ten reopened in December 2026
 when their wording or spelling changed), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN
@@ -102,7 +102,7 @@ checks establish structure and consistency, not accuracy or comprehension.
    from 12 texts to 20.
 3. The [Wave 23 execution plan](archive/wave-23-execution-plan.md) is active.
    The owner approved it on 2026-12-22, and ruled that `jarāmaraṇa` is
-   `aging and dying` on every page.
+   `aging and dying` on every page. Its first citation batch is done.
 
 ### Tooling
 

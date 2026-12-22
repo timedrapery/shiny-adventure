@@ -1,5 +1,5 @@
 {
-  "term": "dosagati",
+  "term": "dosāgati",
   "normalized_term": "dosagati",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "bias through aversion",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "dosāgatiṃ gacchati",
+      "translation": "Bias through aversion leads people wrong.",
+      "notes": "Second of the four ways of going wrong in AN 4.19. The Pali says the person goes this wrong way; the English makes the bias the subject.",
+      "source": "AN 4.19"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.19"
   ]
 }

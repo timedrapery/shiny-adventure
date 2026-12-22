@@ -16,7 +16,7 @@ and it is the latest completed one. Both its citation batches are done, and
 all eight of its texts are published. The uncited count fell from 477 to 415,
 and reading set 1 grew from 12 texts to 20. The
 [Wave 23 execution plan](archive/wave-23-execution-plan.md) is active: the
-owner approved it on 2026-12-22.
+owner approved it on 2026-12-22. Its first citation batch is done.
 
 ## How we choose the next texts
 
@@ -58,7 +58,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (154 texts)
+## Done so far (155 texts)
 
 ### Before the roadmap
 
@@ -254,6 +254,7 @@ Then apply these lessons from earlier waves:
 - `AN 5.41` Ādiya Sutta (Five Good Uses of Wealth)
 - `AN 5.43` Iṭṭha Sutta (Not by Prayer)
 - `SN 3.1` Dahara Sutta (Four Not to Look Down On)
+- `AN 4.19` Tatiyaagati Sutta (Four Ways Bias Leads Us Wrong)
 
 ### Requested directly
 

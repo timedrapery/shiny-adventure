@@ -185,7 +185,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bhavogha](../../terms/minor/bhavogha.json) | bhavogha | flood of becoming | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [bhaya-nana](../../terms/minor/bhaya-nana.json) | bhaya-nana | knowledge of fear | reviewed | meditative-development, liberation |
 | [bhaya](../../terms/minor/bhaya.json) | bhaya | fear | reviewed | mental-qualities |
-| [bhayagati](../../terms/minor/bhayagati.json) | bhayagati | bias through fear | reviewed | ethics |
+| [bhayagati](../../terms/minor/bhayagati.json) | bhayāgati | bias through fear | reviewed | ethics |
 | [bhesajja](../../terms/minor/bhesajja.json) | bhesajja | medicine | reviewed | core-practice |
 | [bhikkhu-sangha](../../terms/minor/bhikkhu-sangha.json) | bhikkhu-sangha | bhikkhu sangha | reviewed | persons |
 | [bhikkhuni-sangha](../../terms/minor/bhikkhuni-sangha.json) | bhikkhuni-sangha | bhikkhuni sangha | reviewed | persons |
@@ -235,7 +235,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
 | [cha-dvarani](../../terms/minor/cha-dvarani.json) | cha-dvarani | six doors | reviewed | core-doctrine, core-practice |
 | [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in wise wanting | reviewed | core-practice, meditative-development, translation-sensitive |
-| [chandagati](../../terms/minor/chandagati.json) | chandagati | bias through desire | reviewed | ethics |
+| [chandagati](../../terms/minor/chandagati.json) | chandāgati | bias through desire | reviewed | ethics |
 | [chandaraga](../../terms/minor/chandaraga.json) | chandarāga | desire and passion | reviewed | mental-qualities, translation-sensitive |
 | [citta-iddhipada](../../terms/minor/citta-iddhipada.json) | cittiddhipāda | basis of power grounded in mind | reviewed | core-practice, meditative-development |
 | [citta-kammannata](../../terms/minor/citta-kammannata.json) | citta-kammannata | workableness of mind | reviewed | mental-qualities |
@@ -292,7 +292,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [ditthiyoga](../../terms/minor/ditthiyoga.json) | diṭṭhiyoga | yoke of views | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [ditthogha](../../terms/minor/ditthogha.json) | diṭṭhogha | flood of views | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [dosa-mula](../../terms/minor/dosa-mula.json) | dosamūla | rooted in aversion | reviewed | ethics, mental-qualities, causality |
-| [dosagati](../../terms/minor/dosagati.json) | dosagati | bias through aversion | reviewed | ethics |
+| [dosagati](../../terms/minor/dosagati.json) | dosāgati | bias through aversion | reviewed | ethics |
 | [duccarita](../../terms/minor/duccarita.json) | duccarita | bad conduct | reviewed | ethics |
 | [duggati](../../terms/minor/duggati.json) | duggati | bad destination | reviewed | core-doctrine |
 | [dukkha-ariyasacca](../../terms/minor/dukkha-ariyasacca.json) | dukkha-ariyasacca | noble truth of dissatisfaction | reviewed | core-doctrine, four-noble-truths |
@@ -536,7 +536,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [moggallana](../../terms/minor/moggallana.json) | Moggallāna | Moggallāna | reviewed | persons |
 | [moghapurisa](../../terms/minor/moghapurisa.json) | moghapurisa | stupid man | reviewed | persons, translation-sensitive |
 | [moha-mula](../../terms/minor/moha-mula.json) | mohamūla | rooted in delusion | reviewed | ethics, mental-qualities, causality |
-| [mohagati](../../terms/minor/mohagati.json) | mohagati | bias through confusion | reviewed | ethics |
+| [mohagati](../../terms/minor/mohagati.json) | mohāgati | bias through delusion | reviewed | ethics |
 | [mudita-cetovimutti](../../terms/minor/mudita-cetovimutti.json) | muditācetovimutti | release of heart through gladness for others | reviewed | liberation, meditative-development |
 | [mudra](../../terms/minor/mudra.json) | mudrā | mudrā | reviewed | translation-sensitive |
 | [muducitta](../../terms/minor/muducitta.json) | muducitta | malleable mind | reviewed | core-practice |

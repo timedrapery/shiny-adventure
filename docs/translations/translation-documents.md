@@ -187,6 +187,11 @@ Current SN 3.1 surfaces:
 - [sn3-1-dahara-sutta.md](sn3-1-dahara-sutta.md): main shareable translation text
 - [sn3-1-dahara-sutta-notes.md](sn3-1-dahara-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.19 surfaces:
+
+- [an4-19-tatiyaagati-sutta.md](an4-19-tatiyaagati-sutta.md): main shareable translation text
+- [an4-19-tatiyaagati-sutta-notes.md](an4-19-tatiyaagati-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
