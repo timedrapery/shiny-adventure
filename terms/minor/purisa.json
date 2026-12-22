@@ -14,5 +14,16 @@
   "alternative_translations": [
     "person",
     "male"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ekacco itthī vā puriso vā",
+      "translation": "some woman or man",
+      "notes": "The person whose actions MN 135 follows.",
+      "source": "MN 135"
+    }
+  ],
+  "sutta_references": [
+    "MN 135"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "term": "ajiva",
+  "term": "ājīva",
   "normalized_term": "ajiva",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sammāājīvo",
+      "translation": "right livelihood",
+      "notes": "Fifth of the path factors that MN 117 lists as the supports of right collectedness.",
+      "source": "MN 117"
+    }
+  ],
+  "sutta_references": [
+    "MN 117"
   ]
 }

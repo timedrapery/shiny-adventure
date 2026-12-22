@@ -17,11 +17,11 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [abhisamaya](../../terms/minor/abhisamaya.json) | abhisamaya | penetration | reviewed | core-doctrine |
 | [abhisandeti-parisandeti-paripureti-parippharati](../../terms/minor/abhisandeti-parisandeti-paripureti-parippharati.json) | abhisandeti parisandeti paripūreti parippharati | drenches, saturates, fills, and spreads | reviewed | core-practice, formula, mental-theme |
 | [abhisankhara](../../terms/minor/abhisankhara.json) | abhisaṅkhāra | active constructing | reviewed | core-doctrine, dependent-origination |
-| [abrahmacariya-veramani](../../terms/minor/abrahmacariya-veramani.json) | abrahmacariya-veramani | abstaining from sexual activity | reviewed | ethics |
+| [abrahmacariya-veramani](../../terms/minor/abrahmacariya-veramani.json) | abrahmacariyā-veramaṇī | abstaining from sexual activity | reviewed | ethics |
 | [abrahmacariya](../../terms/minor/abrahmacariya.json) | abrahmacariya | unchastity | reviewed | ethics |
 | [abyapada-dhatu](../../terms/minor/abyapada-dhatu.json) | abyāpāda-dhātu | element of non-ill-will | reviewed | core-doctrine |
 | [abyapada-vitakka](../../terms/minor/abyapada-vitakka.json) | abyāpādavitakka | thinking of non-ill-will | reviewed | core-practice, mental-qualities, ethics |
-| [acariya](../../terms/minor/acariya.json) | acariya | teacher | reviewed | persons |
+| [acariya](../../terms/minor/acariya.json) | ācariya | teacher | reviewed | persons |
 | [addha](../../terms/minor/addha.json) | aḍḍha | wealthy | reviewed | core-doctrine |
 | [adhikarana](../../terms/minor/adhikarana.json) | adhikaraṇa | case | reviewed | core-practice |
 | [adhimokkha](../../terms/minor/adhimokkha.json) | adhimokkha | decision | reviewed | mental-qualities |
@@ -30,7 +30,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [adhitthana](../../terms/minor/adhitthana.json) | adhiṭṭhāna | resolution | reviewed | core-practice |
 | [adhivasana](../../terms/minor/adhivasana.json) | adhivāsanā | enduring | reviewed | core-practice, formula, translation-sensitive |
 | [adinava-nana](../../terms/minor/adinava-nana.json) | adinava-nana | knowledge of danger | reviewed | meditative-development, liberation |
-| [adinnadana-veramani](../../terms/minor/adinnadana-veramani.json) | adinnadana-veramani | abstaining from taking what is not given | reviewed | ethics |
+| [adinnadana-veramani](../../terms/minor/adinnadana-veramani.json) | adinnādānā-veramaṇī | abstaining from taking what is not given | reviewed | ethics |
 | [adinnadana](../../terms/minor/adinnadana.json) | adinnādāna | taking what is not given | reviewed | ethics |
 | [aditta](../../terms/minor/aditta.json) | āditta | burning | reviewed | core-doctrine, simile |
 | [adosa-mula](../../terms/minor/adosa-mula.json) | adosamūla | rooted in non-aversion | reviewed | ethics, mental-qualities, causality |
@@ -42,9 +42,9 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [ahetuka](../../terms/minor/ahetuka.json) | ahetuka | rootless | reviewed | core-practice |
 | [ahirika](../../terms/minor/ahirika.json) | ahirika | lack of conscience | reviewed | mental-qualities |
 | [ajatasattu](../../terms/minor/ajatasattu.json) | Ajātasattu | Ajātasattu | reviewed | persons |
-| [ajiva](../../terms/minor/ajiva.json) | ajiva | livelihood | reviewed | ethics, core-practice |
+| [ajiva](../../terms/minor/ajiva.json) | ājīva | livelihood | reviewed | ethics, core-practice |
 | [ajjhatta-sampasadana](../../terms/minor/ajjhatta-sampasadana.json) | ajjhatta-sampasadana | inner clarity | reviewed | jhana-factors, meditative-development |
-| [akasa-dhatu](../../terms/minor/akasa-dhatu.json) | akasa-dhatu | space element | reviewed | embodiment, core-doctrine |
+| [akasa-dhatu](../../terms/minor/akasa-dhatu.json) | ākāsa-dhātu | space element | reviewed | embodiment, core-doctrine |
 | [akasa-kasina](../../terms/minor/akasa-kasina.json) | ākāsa-kasiṇa | space kasina | reviewed | meditative-development |
 | [akasanancayatana](../../terms/minor/akasanancayatana.json) | ākāsānañcāyatana | sphere of boundless space | reviewed | meditative-development |
 | [akincannayatana](../../terms/minor/akincannayatana.json) | ākiñcaññāyatana | sphere of nothingness | reviewed | meditative-development |
@@ -83,7 +83,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [annamanya](../../terms/minor/annamanya.json) | annamanya | mutuality | reviewed | causality |
 | [anottappa](../../terms/minor/anottappa.json) | anottappa | lack of caution | reviewed | mental-qualities |
 | [anta](../../terms/minor/anta.json) | anta | intestines | reviewed | embodiment, meditative-development |
-| [antaguna](../../terms/minor/antaguna.json) | antaguna | mesentery | reviewed | embodiment, meditative-development |
+| [antaguna](../../terms/minor/antaguna.json) | antaguṇa | mesentery | reviewed | embodiment, meditative-development |
 | [antevasika](../../terms/minor/antevasika.json) | antevāsika | resident pupil | reviewed | persons |
 | [antevasin](../../terms/minor/antevasin.json) | antevasin | resident pupil | reviewed | persons |
 | [anubyanjana](../../terms/minor/anubyanjana.json) | anubyañjana | secondary feature | reviewed | core-doctrine |
@@ -98,7 +98,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [anussati](../../terms/minor/anussati.json) | anussati | recollection | reviewed | core-practice, meditative-development |
 | [apatti](../../terms/minor/apatti.json) | āpatti | offense | reviewed | vinaya, translation-sensitive |
 | [apaya](../../terms/minor/apaya.json) | apāya | woeful state | reviewed | core-doctrine |
-| [apo-dhatu](../../terms/minor/apo-dhatu.json) | apo-dhatu | water element | reviewed | embodiment, core-doctrine |
+| [apo-dhatu](../../terms/minor/apo-dhatu.json) | āpo-dhātu | water element | reviewed | embodiment, core-doctrine |
 | [apo-kasina](../../terms/minor/apo-kasina.json) | āpo-kasiṇa | water kasina | reviewed | meditative-development |
 | [apo](../../terms/minor/apo.json) | apo | water | reviewed | embodiment, core-doctrine |
 | [appamana](../../terms/minor/appamana.json) | appamana | measureless state | reviewed | core-practice |
@@ -130,7 +130,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [asevana](../../terms/minor/asevana.json) | asevana | repetition | reviewed | causality |
 | [assasa](../../terms/minor/assasa.json) | assāsa | consolation | reviewed | practice, epistemology |
 | [assu](../../terms/minor/assu.json) | assu | tears | reviewed | embodiment, meditative-development |
-| [asubha-sanna](../../terms/minor/asubha-sanna.json) | asubha-sanna | recognizing what is unattractive | reviewed | meditative-development, liberation |
+| [asubha-sanna](../../terms/minor/asubha-sanna.json) | asubha-saññā | recognizing what is unattractive | reviewed | meditative-development, liberation |
 | [asubha](../../terms/minor/asubha.json) | asubha | unattractive | reviewed | meditative-development |
 | [asubhanupassana](../../terms/minor/asubhanupassana.json) | asubhānupassanā | contemplation of the unattractive | reviewed | core-practice, meditative-development |
 | [asura](../../terms/minor/asura.json) | asura | asura | reviewed | persons |
@@ -141,11 +141,11 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [atappa](../../terms/minor/atappa.json) | ātappa | ardency | reviewed | core-practice, meditative-development |
 | [atthalokadhamma](../../terms/minor/atthalokadhamma.json) | atthalokadhamma | eight worldly conditions | reviewed | core-doctrine |
 | [atthi-paccaya](../../terms/minor/atthi-paccaya.json) | atthi-paccaya | presence condition | reviewed | causality |
-| [atthi](../../terms/minor/atthi.json) | atthi | bones | reviewed | embodiment, meditative-development |
+| [atthi](../../terms/minor/atthi.json) | aṭṭhi | bones | reviewed | embodiment, meditative-development |
 | [atthika-asubha](../../terms/minor/atthika-asubha.json) | atthika-asubha | skeleton contemplation | reviewed | meditative-development, embodiment |
-| [atthiminja](../../terms/minor/atthiminja.json) | atthiminja | bone marrow | reviewed | embodiment, meditative-development |
+| [atthiminja](../../terms/minor/atthiminja.json) | aṭṭhimiñja | bone marrow | reviewed | embodiment, meditative-development |
 | [atthita](../../terms/minor/atthita.json) | atthitā | the view of existence | reviewed | core-doctrine, translation-sensitive |
-| [aveccappasada](../../terms/minor/aveccappasada.json) | aveccappasada | verified confidence | reviewed | core-practice |
+| [aveccappasada](../../terms/minor/aveccappasada.json) | aveccappasāda | verified confidence | reviewed | core-practice |
 | [avigata-paccaya](../../terms/minor/avigata-paccaya.json) | avigata-paccaya | non-disappearance condition | reviewed | causality |
 | [avigata](../../terms/minor/avigata.json) | avigata | non-disappearance | reviewed | causality |
 | [avihimsa-dhatu](../../terms/minor/avihimsa-dhatu.json) | avihiṃsā-dhātu | element of harmlessness | reviewed | core-doctrine |
@@ -160,7 +160,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [avitakka-avicara](../../terms/minor/avitakka-avicara.json) | avitakka-avicara | without thinking and pondering | reviewed | jhana-factors, meditative-development |
 | [avyakata](../../terms/minor/avyakata.json) | avyākata | undeclared | reviewed | core-doctrine, epistemology, translation-sensitive |
 | [ayasa](../../terms/minor/ayasa.json) | ayasa | disrepute | reviewed | worldly-conditions |
-| [ayonisomanasikara](../../terms/minor/ayonisomanasikara.json) | ayonisomanasikara | unwise attention | reviewed | core-practice |
+| [ayonisomanasikara](../../terms/minor/ayonisomanasikara.json) | ayonisomanasikāra | unwise attention | reviewed | core-practice |
 | [ayu-sankhara](../../terms/minor/ayu-sankhara.json) | āyusaṅkhāra | force of vitality | reviewed | embodiment, meditative-development, translation-sensitive |
 | [ayu](../../terms/minor/ayu.json) | āyu | vitality | reviewed | embodiment, translation-sensitive |
 
@@ -216,7 +216,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [cakkhayatana](../../terms/minor/cakkhayatana.json) | cakkhāyatana | eye gate | reviewed | sense-fields |
 | [cakkhu-dvara](../../terms/minor/cakkhu-dvara.json) | cakkhu-dvara | eye door | reviewed | sense-fields |
 | [cakkhu-samphassa](../../terms/minor/cakkhu-samphassa.json) | cakkhusamphassa | eye-contact | reviewed | sense-fields |
-| [cattaro-iddhipada](../../terms/minor/cattaro-iddhipada.json) | cattaro-iddhipada | four bases of power | reviewed | core-doctrine, core-practice |
+| [cattaro-iddhipada](../../terms/minor/cattaro-iddhipada.json) | cattāro-iddhipādā | four bases of power | reviewed | core-doctrine, core-practice |
 | [cattaro-sammappadhana](../../terms/minor/cattaro-sammappadhana.json) | cattāro sammappadhānā | four right exertions | reviewed | core-doctrine, core-practice |
 | [cattaro-satipatthana](../../terms/minor/cattaro-satipatthana.json) | cattāro satipaṭṭhānā | four establishments of remembering | reviewed | core-doctrine, core-practice |
 | [cattarome-bhikkhave-gantha](../../terms/minor/cattarome-bhikkhave-gantha.json) | cattārome, bhikkhave, ganthā | bhikkhus, there are these four knots | stable | formula, core-doctrine, bondage-imagery |
@@ -231,7 +231,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [cetaso-ekodibhava](../../terms/minor/cetaso-ekodibhava.json) | cetaso-ekodibhava | singleness of heart | reviewed | jhana-factors, meditative-development |
 | [ceto-vimutti](../../terms/minor/ceto-vimutti.json) | ceto-vimutti | release of heart | reviewed | liberation |
 | [ceto-viveka](../../terms/minor/ceto-viveka.json) | ceto-viveka | mental seclusion | reviewed | meditative-development |
-| [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamadhi | collectedness | reviewed | meditative-development |
+| [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamādhi | collectedness | reviewed | meditative-development |
 | [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
 | [cha-dvarani](../../terms/minor/cha-dvarani.json) | cha-dvarani | six doors | reviewed | core-doctrine, core-practice |
 | [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in wise wanting | reviewed | core-practice, meditative-development, translation-sensitive |
@@ -373,7 +373,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [jagariya](../../terms/minor/jagariya.json) | jagariya | wakefulness | reviewed | core-practice |
+| [jagariya](../../terms/minor/jagariya.json) | jāgariya | wakefulness | reviewed | core-practice |
 | [jana](../../terms/minor/jana.json) | jana | people | reviewed | persons |
 | [janapada](../../terms/minor/janapada.json) | janapada | district | reviewed | core-doctrine |
 | [jati-nirodha](../../terms/minor/jati-nirodha.json) | jati-nirodha | quenching of birth | reviewed | dependent-origination, liberation |
@@ -393,7 +393,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
 | [kalakata](../../terms/minor/kalakata.json) | kālakata | dead | reviewed | core-doctrine |
-| [kalyana-mitta](../../terms/minor/kalyana-mitta.json) | kalyana-mitta | good friend | reviewed | core-practice |
+| [kalyana-mitta](../../terms/minor/kalyana-mitta.json) | kalyāṇa-mitta | good friend | reviewed | core-practice |
 | [kalyanamitta](../../terms/minor/kalyanamitta.json) | kalyāṇamitta | good friend | reviewed | core-practice, persons |
 | [kalyanamittata](../../terms/minor/kalyanamittata.json) | kalyāṇamittatā | good friendship | reviewed | core-practice, persons |
 | [kama-dhatu](../../terms/minor/kama-dhatu.json) | kāma-dhātu | sensuality element | reviewed | core-doctrine, translation-sensitive |
@@ -407,14 +407,14 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [kammanta](../../terms/minor/kammanta.json) | kammanta | action | reviewed | ethics, core-practice |
 | [kammassakata](../../terms/minor/kammassakata.json) | kammassakata | ownership of action | reviewed | ethics |
 | [kamogha](../../terms/minor/kamogha.json) | kāmogha | sensual flood | stable | core-doctrine, mental-qualities, bondage-imagery |
-| [karisa](../../terms/minor/karisa.json) | karisa | feces | reviewed | embodiment, meditative-development |
+| [karisa](../../terms/minor/karisa.json) | karīsa | feces | reviewed | embodiment, meditative-development |
 | [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | release of heart through kindness toward others | reviewed | liberation, meditative-development |
 | [katame-ca-bhikkhave-pancupadanakkhandha](../../terms/minor/katame-ca-bhikkhave-pancupadanakkhandha.json) | katame ca, bhikkhave, pañcupādānakkhandhā | and what, bhikkhus, are the five grasped-at heaps | stable | aggregates, formula, translation-sensitive |
 | [katamo-ca-bhikkhave-sakkayo](../../terms/minor/katamo-ca-bhikkhave-sakkayo.json) | katamo ca, bhikkhave, sakkāyo, pañcupādānakkhandhā | and what, bhikkhus, is personality, the five grasped-at heaps | stable | aggregates, formula, self-view, translation-sensitive |
 | [kathina](../../terms/minor/kathina.json) | kaṭhina | kaṭhina | reviewed | vinaya, core-practice, translation-sensitive |
 | [kaya-dvara](../../terms/minor/kaya-dvara.json) | kaya-dvara | body door | reviewed | sense-fields |
 | [kaya-gata](../../terms/minor/kaya-gata.json) | kaya-gata | gone to the body | reviewed | core-practice |
-| [kaya-kamma](../../terms/minor/kaya-kamma.json) | kaya-kamma | bodily action | reviewed | ethics |
+| [kaya-kamma](../../terms/minor/kaya-kamma.json) | kāya-kamma | bodily action | reviewed | ethics |
 | [kaya-kammannata](../../terms/minor/kaya-kammannata.json) | kaya-kammannata | workableness of the mental body | reviewed | mental-qualities |
 | [kaya-lahuta](../../terms/minor/kaya-lahuta.json) | kaya-lahuta | lightness of the mental body | reviewed | mental-qualities |
 | [kaya-muduta](../../terms/minor/kaya-muduta.json) | kaya-muduta | pliancy of the mental body | reviewed | mental-qualities |
@@ -482,7 +482,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [makkha](../../terms/minor/makkha.json) | makkha | contempt | reviewed | mental-qualities |
 | [mala-gandha-vilepana](../../terms/minor/mala-gandha-vilepana.json) | mālāgandhavilepana | garlands, scents, and ointments | reviewed | ethics |
 | [mallika](../../terms/minor/mallika.json) | Mallikā | Mallikā | reviewed | persons |
-| [mamsa](../../terms/minor/mamsa.json) | mamsa | flesh | reviewed | embodiment, meditative-development |
+| [mamsa](../../terms/minor/mamsa.json) | maṃsa | flesh | reviewed | embodiment, meditative-development |
 | [mana-anusaya](../../terms/minor/mana-anusaya.json) | mānānusaya | underlying tendency toward conceit | stable | core-doctrine, mental-qualities |
 | [manatta](../../terms/minor/manatta.json) | mānatta | penance period | reviewed | core-practice |
 | [manayatana](../../terms/minor/manayatana.json) | manāyatana | mind gate | reviewed | sense-fields |
@@ -541,7 +541,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [mudra](../../terms/minor/mudra.json) | mudrā | mudrā | reviewed | translation-sensitive |
 | [muducitta](../../terms/minor/muducitta.json) | muducitta | malleable mind | reviewed | core-practice |
 | [muncitukamyata-nana](../../terms/minor/muncitukamyata-nana.json) | muncitukamyata-nana | knowledge of the wish for release | reviewed | meditative-development, liberation |
-| [musavada-veramani](../../terms/minor/musavada-veramani.json) | musavada-veramani | abstaining from false speech | reviewed | ethics |
+| [musavada-veramani](../../terms/minor/musavada-veramani.json) | musāvādā-veramaṇī | abstaining from false speech | reviewed | ethics |
 | [musavada](../../terms/minor/musavada.json) | musāvāda | false speech | reviewed | ethics |
 | [mutta](../../terms/minor/mutta.json) | mutta | urine | reviewed | embodiment, meditative-development |
 
@@ -590,7 +590,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [niraya](../../terms/minor/niraya.json) | niraya | hell realm | reviewed | persons |
 | [nirodha-ariyasacca](../../terms/minor/nirodha-ariyasacca.json) | nirodha-ariyasacca | noble truth of quenching | reviewed | core-doctrine, four-noble-truths |
 | [nirodha-samapatti](../../terms/minor/nirodha-samapatti.json) | nirodhasamāpatti | attainment of quenching | reviewed | liberation, meditative-development |
-| [nirodha-sanna](../../terms/minor/nirodha-sanna.json) | nirodha-sanna | recognition of quenching | reviewed | meditative-development, liberation |
+| [nirodha-sanna](../../terms/minor/nirodha-sanna.json) | nirodha-saññā | recognition of quenching | reviewed | meditative-development, liberation |
 | [nirodhanissita](../../terms/minor/nirodhanissita.json) | nirodhanissita | based on quenching | reviewed | core-practice |
 | [nissarana-dhatu](../../terms/minor/nissarana-dhatu.json) | nissaraṇa-dhātu | element of escape | stable | core-doctrine, translation-sensitive, liberation |
 | [nissaya](../../terms/minor/nissaya.json) | nissaya | dependence | reviewed | vinaya, core-practice |
@@ -625,7 +625,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pamada](../../terms/minor/pamada.json) | pamāda | heedlessness | reviewed | mental-qualities |
 | [pamanakarana](../../terms/minor/pamanakarana.json) | pamāṇakaraṇa | maker of measurement | reviewed | mental-qualities, translation-sensitive |
 | [pamsukula](../../terms/minor/pamsukula.json) | paṃsukūla | rag-robe | reviewed | vinaya, core-practice |
-| [panatipata-veramani](../../terms/minor/panatipata-veramani.json) | panatipata-veramani | abstaining from killing | reviewed | ethics |
+| [panatipata-veramani](../../terms/minor/panatipata-veramani.json) | pāṇātipātā-veramaṇī | abstaining from killing | reviewed | ethics |
 | [panatipata](../../terms/minor/panatipata.json) | pāṇātipāta | taking life | reviewed | ethics |
 | [panca-bala](../../terms/minor/panca-bala.json) | panca-bala | five strengths | reviewed | core-doctrine, core-practice |
 | [panca-brahmana-dhamma](../../terms/minor/panca-brahmana-dhamma.json) | pañcahi dhammehi samannāgato brāhmaṇo | a brahmin endowed with five things | reviewed | formula, ethics |
@@ -637,14 +637,14 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [panna-dhana](../../terms/minor/panna-dhana.json) | panna-dhana | wealth of discernment | reviewed | ethics, core-practice |
 | [pannabala](../../terms/minor/pannabala.json) | paññābala | discernment strength | reviewed | core-practice, mental-qualities |
 | [pannindriya](../../terms/minor/pannindriya.json) | paññindriya | discernment faculty | reviewed | core-practice, mental-qualities |
-| [papa-kamma](../../terms/minor/papa-kamma.json) | papa-kamma | harmful action | reviewed | ethics |
-| [papaka-mitta](../../terms/minor/papaka-mitta.json) | papaka-mitta | bad friend | reviewed | core-practice |
+| [papa-kamma](../../terms/minor/papa-kamma.json) | pāpa-kamma | harmful action | reviewed | ethics |
+| [papaka-mitta](../../terms/minor/papaka-mitta.json) | pāpaka-mitta | bad friend | reviewed | core-practice |
 | [papamitta](../../terms/minor/papamitta.json) | pāpamitta | bad friend | reviewed | persons, ethics |
 | [papamittata](../../terms/minor/papamittata.json) | pāpamittatā | bad friendship | reviewed | ethics, persons |
 | [papanca-sanna-sankha](../../terms/minor/papanca-sanna-sankha.json) | papañcasaññāsaṅkhā | recognitions and notions of proliferation | reviewed | core-doctrine, core-practice, translation-sensitive, verbal-knowing-cluster |
-| [papphasa](../../terms/minor/papphasa.json) | papphasa | lungs | reviewed | embodiment, meditative-development |
+| [papphasa](../../terms/minor/papphasa.json) | papphāsa | lungs | reviewed | embodiment, meditative-development |
 | [paramita](../../terms/minor/paramita.json) | pāramitā | pāramitā | reviewed | core-practice, translation-sensitive |
-| [paribbajaka](../../terms/minor/paribbajaka.json) | paribbajaka | wanderer | reviewed | persons |
+| [paribbajaka](../../terms/minor/paribbajaka.json) | paribbājaka | wanderer | reviewed | persons |
 | [paribbajika](../../terms/minor/paribbajika.json) | paribbajika | female wanderer | reviewed | persons |
 | [parikamma-nimitta](../../terms/minor/parikamma-nimitta.json) | parikamma-nimitta | preparatory sign | reviewed | meditative-development |
 | [parikamma-samadhi](../../terms/minor/parikamma-samadhi.json) | parikamma-samadhi | preparatory samadhi | reviewed | meditative-development |
@@ -666,7 +666,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [passaddhi-sambojjhanga](../../terms/minor/passaddhi-sambojjhanga.json) | passaddhisambojjhaṅga | relaxation awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [patacara](../../terms/minor/patacara.json) | Paṭācārā | Paṭācārā | reviewed | persons |
 | [pathama-jhana](../../terms/minor/pathama-jhana.json) | paṭhama-jhāna | first mental theme | reviewed | meditative-development, jhana-factors |
-| [pathavi-dhatu](../../terms/minor/pathavi-dhatu.json) | pathavi-dhatu | earth element | reviewed | embodiment, core-doctrine |
+| [pathavi-dhatu](../../terms/minor/pathavi-dhatu.json) | pathavī-dhātu | earth element | reviewed | embodiment, core-doctrine |
 | [pathavi-kasina](../../terms/minor/pathavi-kasina.json) | pathavī-kasiṇa | earth kasina | reviewed | meditative-development |
 | [pathavi](../../terms/minor/pathavi.json) | pathavi | earth | reviewed | embodiment, core-doctrine |
 | [pathavim-pathavito-abhinnaya-pathavim-ma-manni](../../terms/minor/pathavim-pathavito-abhinnaya-pathavim-ma-manni.json) | paṭhaviṃ paṭhavito abhiññāya paṭhaviṃ mā maññi | once they have directly known earth as earth, they should not think of themselves as earth | reviewed | core-doctrine, core-practice, translation-sensitive, self-view, verbal-knowing-cluster |
@@ -677,7 +677,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [patinissagga](../../terms/minor/patinissagga.json) | paṭinissagga | relinquishment | reviewed | mental-qualities |
 | [patipassaddhi](../../terms/minor/patipassaddhi.json) | patipassaddhi | settled calming | reviewed | core-practice |
 | [patipatti](../../terms/minor/patipatti.json) | paṭipatti | practice | reviewed | core-practice |
-| [patisallana](../../terms/minor/patisallana.json) | patisallana | seclusion | reviewed | core-practice |
+| [patisallana](../../terms/minor/patisallana.json) | paṭisallāna | seclusion | reviewed | core-practice |
 | [patisankha-nana](../../terms/minor/patisankha-nana.json) | patisankha-nana | knowledge of reflective consideration | reviewed | meditative-development, liberation |
 | [patisankha-yoniso](../../terms/minor/patisankha-yoniso.json) | patisankha-yoniso | wise reflection | reviewed | core-practice |
 | [patisevana](../../terms/minor/patisevana.json) | paṭisevanā | using | reviewed | core-practice, formula, translation-sensitive |
@@ -690,7 +690,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pettivisaya](../../terms/minor/pettivisaya.json) | pettivisaya | hungry-ghost realm | reviewed | core-doctrine |
 | [phala-nana](../../terms/minor/phala-nana.json) | phala-nana | knowledge of fruition | reviewed | meditative-development, liberation |
 | [phalasamapatti](../../terms/minor/phalasamapatti.json) | phalasamāpatti | fruition attainment | reviewed | liberation, meditative-development |
-| [pharusa-vaca](../../terms/minor/pharusa-vaca.json) | pharusa-vaca | harsh speech | reviewed | ethics, core-practice |
+| [pharusa-vaca](../../terms/minor/pharusa-vaca.json) | pharusa-vācā | harsh speech | reviewed | ethics, core-practice |
 | [phassa-dhatu](../../terms/minor/phassa-dhatu.json) | phassa-dhātu | contact element | reviewed | core-doctrine |
 | [phassa-nirodha](../../terms/minor/phassa-nirodha.json) | phassa-nirodha | quenching of contact | reviewed | dependent-origination, liberation |
 | [phassa-paccaya](../../terms/minor/phassa-paccaya.json) | phassa-paccaya | contact as condition | reviewed | dependent-origination, causality |
@@ -701,7 +701,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pihaka](../../terms/minor/pihaka.json) | pihaka | spleen | reviewed | embodiment, meditative-development |
 | [pindapata](../../terms/minor/pindapata.json) | piṇḍapāta | alms round | reviewed | core-practice |
 | [pisaca](../../terms/minor/pisaca.json) | pisāca | pisāca | reviewed | persons |
-| [pisuna-vaca](../../terms/minor/pisuna-vaca.json) | pisuna-vaca | divisive speech | reviewed | ethics, core-practice |
+| [pisuna-vaca](../../terms/minor/pisuna-vaca.json) | pisuṇa-vācā | divisive speech | reviewed | ethics, core-practice |
 | [pita-kasina](../../terms/minor/pita-kasina.json) | pīta-kasiṇa | yellow kasina | reviewed | meditative-development |
 | [pita](../../terms/minor/pita.json) | pitā | father | reviewed | persons |
 | [piti-sambojjhanga](../../terms/minor/piti-sambojjhanga.json) | pītisambojjhaṅga | joy awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
@@ -740,7 +740,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [sabbaloke-anabhirata-sanna](../../terms/minor/sabbaloke-anabhirata-sanna.json) | sabbaloke-anabhirata-sanna | recognition of no delight in the whole world | reviewed | meditative-development, liberation |
+| [sabbaloke-anabhirata-sanna](../../terms/minor/sabbaloke-anabhirata-sanna.json) | sabbaloke-anabhirata-saññā | recognition of no delight in the whole world | reviewed | meditative-development, liberation |
 | [sabbe-dhamma-anatta](../../terms/minor/sabbe-dhamma-anatta.json) | sabbe dhammā anattā | all things are not-self | reviewed | three-marks, formula, translation-sensitive |
 | [sabha](../../terms/minor/sabha.json) | sabhā | hall | reviewed | core-doctrine |
 | [saccato-thetato](../../terms/minor/saccato-thetato.json) | saccato thetato | as something true and real | reviewed | five-heaps, tathagata, translation-sensitive |
@@ -785,7 +785,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sampasadana](../../terms/minor/sampasadana.json) | sampasadana | clarification | reviewed | core-practice |
 | [sampayutta-paccaya](../../terms/minor/sampayutta-paccaya.json) | sampayutta-paccaya | association condition | reviewed | causality |
 | [sampayutta](../../terms/minor/sampayutta.json) | sampayutta | associated | reviewed | causality |
-| [samphappalapa](../../terms/minor/samphappalapa.json) | samphappalapa | idle chatter | reviewed | ethics, core-practice |
+| [samphappalapa](../../terms/minor/samphappalapa.json) | samphappalāpa | idle chatter | reviewed | ethics, core-practice |
 | [samphassa](../../terms/minor/samphassa.json) | samphassa | contact-event | reviewed | core-doctrine, sense-fields, translation-sensitive |
 | [samphassaja](../../terms/minor/samphassaja.json) | samphassaja | contact-born | reviewed | core-practice, meditative-development |
 | [samskara](../../terms/minor/samskara.json) | saṃskāra | saṃskāra | reviewed | core-doctrine, translation-sensitive |
@@ -795,7 +795,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sangha](../../terms/minor/sangha.json) | saṅgha | saṅgha | reviewed | persons, translation-sensitive |
 | [sanghakamma](../../terms/minor/sanghakamma.json) | saṅghakamma | Saṅgha act | reviewed | core-practice |
 | [sanghanussati](../../terms/minor/sanghanussati.json) | saṅghānussati | recollection of the saṅgha | reviewed | core-practice, translation-sensitive |
-| [sankappa](../../terms/minor/sankappa.json) | sankappa | attitude | reviewed | ethics, core-practice |
+| [sankappa](../../terms/minor/sankappa.json) | saṅkappa | attitude | reviewed | ethics, core-practice |
 | [sankhara-nirodha](../../terms/minor/sankhara-nirodha.json) | sankhara-nirodha | quenching of putting things together | reviewed | dependent-origination, liberation |
 | [sankhara-paccaya](../../terms/minor/sankhara-paccaya.json) | sankhara-paccaya | putting things together as condition | reviewed | dependent-origination, causality |
 | [sankharakkhandha](../../terms/minor/sankharakkhandha.json) | saṅkhārakkhandha | heap of putting-together activities | stable | aggregates, translation-sensitive, context-sensitive |
@@ -819,7 +819,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [satima-sampajano](../../terms/minor/satima-sampajano.json) | satimā-sampajāno | remembering and clearly aware | reviewed | core-practice, meditative-development |
 | [satima](../../terms/minor/satima.json) | satimā | remembering | reviewed | core-practice, mental-qualities |
 | [satindriya](../../terms/minor/satindriya.json) | satindriya | remembering faculty | reviewed | core-practice, mental-qualities |
-| [satta-bojjhanga](../../terms/minor/satta-bojjhanga.json) | satta-bojjhanga | seven awakening factors | reviewed | core-doctrine, core-practice |
+| [satta-bojjhanga](../../terms/minor/satta-bojjhanga.json) | satta-bojjhaṅgā | seven awakening factors | reviewed | core-doctrine, core-practice |
 | [satta](../../terms/minor/satta.json) | satta | being | reviewed | persons |
 | [saupadisesa-nibbana-dhatu](../../terms/minor/saupadisesa-nibbana-dhatu.json) | sa-upādisesa-nibbāna-dhātu | nibbāna element with remainder | stable | core-doctrine, translation-sensitive, consummation-interface |
 | [savitakka-savicara](../../terms/minor/savitakka-savicara.json) | savitakkaṁ savicāraṁ | with thinking and pondering | reviewed | jhana-factors, meditative-development, translation-sensitive |
@@ -873,7 +873,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [tathata](../../terms/minor/tathata.json) | tathatā | suchness | reviewed | core-doctrine, translation-sensitive |
 | [tatiya-jhana](../../terms/minor/tatiya-jhana.json) | tatiya-jhāna | third mental theme | reviewed | meditative-development, jhana-factors |
 | [tatratatrabhinandini](../../terms/minor/tatratatrabhinandini.json) | tatratatrābhinandinī | delighting here and there | reviewed | four-noble-truths, formula, translation-sensitive |
-| [tejo-dhatu](../../terms/minor/tejo-dhatu.json) | tejo-dhatu | fire element | reviewed | embodiment, core-doctrine |
+| [tejo-dhatu](../../terms/minor/tejo-dhatu.json) | tejo-dhātu | fire element | reviewed | embodiment, core-doctrine |
 | [tejo-kasina](../../terms/minor/tejo-kasina.json) | tejo-kasiṇa | fire kasina | reviewed | meditative-development |
 | [tejo](../../terms/minor/tejo.json) | tejo | fire | reviewed | embodiment, core-doctrine |
 | [thambha](../../terms/minor/thambha.json) | thambha | stubbornness | reviewed | mental-qualities |
@@ -937,7 +937,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | --- | --- | --- | --- | --- |
 | [vaca](../../terms/minor/vaca.json) | vaca | speech | reviewed | ethics, core-practice |
 | [vacchagotta](../../terms/minor/vacchagotta.json) | Vacchagotta | Vacchagotta | reviewed | persons |
-| [vaci-kamma](../../terms/minor/vaci-kamma.json) | vaci-kamma | verbal action | reviewed | ethics |
+| [vaci-kamma](../../terms/minor/vaci-kamma.json) | vacī-kamma | verbal action | reviewed | ethics |
 | [vaci-sankhara](../../terms/minor/vaci-sankhara.json) | vacīsaṅkhāra | what puts speech together | reviewed | core-doctrine, translation-sensitive |
 | [vaciduccarita](../../terms/minor/vaciduccarita.json) | vacīduccarita | bad verbal conduct | reviewed | ethics |
 | [vacisucarita](../../terms/minor/vacisucarita.json) | vacīsucarita | good verbal conduct | reviewed | ethics |
@@ -945,10 +945,10 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vakka](../../terms/minor/vakka.json) | vakka | kidneys | reviewed | embodiment, meditative-development |
 | [vakkali](../../terms/minor/vakkali.json) | Vakkali | Vakkali | reviewed | persons |
 | [vandana](../../terms/minor/vandana.json) | vandanā | homage | reviewed | core-practice, translation-sensitive |
-| [vasa](../../terms/minor/vasa.json) | vasa | grease | reviewed | embodiment, meditative-development |
+| [vasa](../../terms/minor/vasa.json) | vasā | grease | reviewed | embodiment, meditative-development |
 | [vassa](../../terms/minor/vassa.json) | vassa | rains retreat | reviewed | vinaya, core-practice |
 | [vassavasa](../../terms/minor/vassavasa.json) | vassāvāsa | rains retreat | reviewed | core-practice |
-| [vayama](../../terms/minor/vayama.json) | vayama | effort | reviewed | ethics, core-practice |
+| [vayama](../../terms/minor/vayama.json) | vāyāma | effort | reviewed | ethics, core-practice |
 | [vayo-dhatu](../../terms/minor/vayo-dhatu.json) | vayo-dhatu | wind element | reviewed | embodiment, core-doctrine |
 | [vayo-kasina](../../terms/minor/vayo-kasina.json) | vāyo-kasiṇa | air kasina | reviewed | meditative-development |
 | [vayo](../../terms/minor/vayo.json) | vayo | wind | reviewed | embodiment, core-doctrine |
@@ -995,10 +995,10 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [vippayutta-paccaya](../../terms/minor/vippayutta-paccaya.json) | vippayutta-paccaya | dissociation condition | reviewed | causality |
 | [vippayutta](../../terms/minor/vippayutta.json) | vippayutta | dissociated | reviewed | causality |
 | [vipubbaka](../../terms/minor/vipubbaka.json) | vipubbaka | festering corpse | reviewed | meditative-development, embodiment |
-| [viraga-sanna](../../terms/minor/viraga-sanna.json) | viraga-sanna | recognition of fading | reviewed | meditative-development, liberation |
-| [viraganissita](../../terms/minor/viraganissita.json) | viraganissita | based on fading | reviewed | core-practice |
+| [viraga-sanna](../../terms/minor/viraga-sanna.json) | virāga-saññā | recognition of fading | reviewed | meditative-development, liberation |
+| [viraganissita](../../terms/minor/viraganissita.json) | virāganissita | based on fading | reviewed | core-practice |
 | [viriya-iddhipada](../../terms/minor/viriya-iddhipada.json) | viriyiddhipāda | basis of power grounded in energy | reviewed | core-practice, meditative-development |
-| [viriya-sambojjhanga](../../terms/minor/viriya-sambojjhanga.json) | viriyasambojjhaṅga | energy awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
+| [viriya-sambojjhanga](../../terms/minor/viriya-sambojjhanga.json) | vīriyasambojjhaṅga | energy awakening factor | reviewed | core-practice, meditative-development, mental-qualities |
 | [viriyabala](../../terms/minor/viriyabala.json) | viriyabala | energy strength | reviewed | core-practice, mental-qualities |
 | [viriyaindriya](../../terms/minor/viriyaindriya.json) | viriyindriya | energy faculty | reviewed | core-practice, mental-qualities |
 | [visakha](../../terms/minor/visakha.json) | Visākhā | Visākhā | reviewed | persons |
@@ -1031,5 +1031,5 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [yogakkhema](../../terms/minor/yogakkhema.json) | yogakkhema | security from the yoke | stable | liberation, bondage-imagery, translation-sensitive |
 | [yoniso-patisankha](../../terms/minor/yoniso-patisankha.json) | yoniso-patisankha | careful consideration | reviewed | core-practice |
 | [yoniso](../../terms/minor/yoniso.json) | yoniso | thoroughly | reviewed | core-practice |
-| [yonisomanasikara](../../terms/minor/yonisomanasikara.json) | yonisomanasikara | wise attention | reviewed | core-practice |
+| [yonisomanasikara](../../terms/minor/yonisomanasikara.json) | yonisomanasikāra | wise attention | reviewed | core-practice |
 

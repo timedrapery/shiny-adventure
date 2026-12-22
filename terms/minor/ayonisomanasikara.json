@@ -1,5 +1,5 @@
 {
-  "term": "ayonisomanasikara",
+  "term": "ayonisomanasikāra",
   "normalized_term": "ayonisomanasikara",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "unwise attention",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yoniso ca manasikāraṃ ayoniso ca manasikāraṃ",
+      "translation": "Wise attention and unwise attention.",
+      "notes": "MN 2 writes the compound as two words.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
   ]
 }

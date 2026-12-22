@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "breakthrough understanding"
+  ],
+  "example_phrases": [
+    {
+      "pali": "paññāya abhisamayo",
+      "translation": "the penetration by discernment",
+      "notes": "What came to the Buddha-to-be through wise attention in SN 12.65.",
+      "source": "SN 12.65"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.65"
   ]
 }

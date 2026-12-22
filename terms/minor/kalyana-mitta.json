@@ -1,5 +1,5 @@
 {
-  "term": "kalyana-mitta",
+  "term": "kalyāṇa-mitta",
   "normalized_term": "kalyana-mitta",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "good friend",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kalyāṇamittassetaṃ, ānanda, bhikkhuno pāṭikaṅkhaṃ",
+      "translation": "You can expect a bhikkhu who has good friends",
+      "notes": "Here the word describes the bhikkhu: one who has good friends.",
+      "source": "SN 45.2"
+    }
+  ],
+  "sutta_references": [
+    "SN 45.2"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "cattāri ca mahābhūtāni",
+      "translation": "The four great elements",
+      "notes": "Half of MN 9's definition of form.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
+  ]
 }

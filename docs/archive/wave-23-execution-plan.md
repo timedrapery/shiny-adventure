@@ -40,11 +40,11 @@ python scripts/audit_term_coverage.py
   121 of those cite nothing: `pathavi-dhatu` for `pathavīdhātu`, `khelo` for
   `kheḷo`, `yonisomanasikara` for `yonisomanasikāra`. The search passed over
   them without a warning. This audit compared the letters without diacritics.
-- **66 more records are already shown on a published page, with the page's
+- **67 more records are already shown on a published page, with the page's
   wording the same as the record's.** Each was located in the VRI text of the
   page named, and the record's English was found in the translation:
   - **Conduct and speech:** `adinnadana-veramani`, `musavada-veramani`, and
-    `panatipata-veramani` in MN 141; `pharusa-vaca`, `pisuna-vaca`, and
+    `panatipata-veramani` in MN 141; `abrahmacariya-veramani` in SN 45.8; `pharusa-vaca`, `pisuna-vaca`, and
     `samphappalapa` in MN 41; `ajiva`, `sankappa`, and `vayama` in MN 117;
     `kaya-kamma` and `vaci-kamma` in MN 61; `papa-kamma` in AN 3.100.
   - **The elements:** `pathavi-`, `apo-`, `tejo-`, and `akasa-dhatu` in MN
@@ -65,7 +65,7 @@ python scripts/audit_term_coverage.py
     `khattiya` in SN 3.1, `upatthaka` in Ud 4.1, `devaputta` in AN 4.45,
     `itthi` and `purisa` in MN 135, `satta` in MN 9, `kutagara` in AN 8.51,
     `vassavasa` in MN 77, `manussaloka` and `devaloka` in AN 6.63.
-- **28 more are shown on a page, but the page and the record do not agree.**
+- **27 more are shown on a page, but the page and the record do not agree.**
   This is the drift that an uncited record allows. The pages follow the house
   terms, and the records are old:
 
@@ -92,7 +92,6 @@ python scripts/audit_term_coverage.py
   | `bhikkhu-sangha` | bhikkhu sangha | Saṅgha of bhikkhus | MN 118 |
   | `rukkhamula` | foot of a tree | root of a tree | MN 118 |
   | `vikala-bhojana` | untimely eating | eating at the wrong time | AN 8.41 |
-  | `abrahmacariya-veramani` | abstaining from sexual activity | refraining from ... sexual activity | SN 45.8 |
   | `kaya-gata` | gone to the body | directed to the body | MN 119 |
 
 - **About 110 uncited records name terms that no sutta in the cached VRI books
@@ -114,11 +113,12 @@ python scripts/audit_term_coverage.py
 
 ## Queue
 
-1. **Citation repair, batch A: the 66 records that agree.** Add an example to
+1. **Citation repair, batch A: the 67 records that agree.** Add an example to
    each record, quoting the published surface's Pali and its English as
    published, and add the surface to `sutta_references`. In the same edit,
    give each headword its diacritics. No page changes. The strict source
-   verifier must pass for every new example.
+   verifier must pass for every new example. **Done 2026-12-22.** The uncited
+   count is 348.
 2. **AN 4.19, Agati Sutta.** 67 Pali words. Four ways of going wrong, through
    desire, aversion, fear, and confusion, and the four ways of not going
    wrong, with a verse about the waning and the waxing moon (`chandāgat-` and
@@ -128,7 +128,7 @@ python scripts/audit_term_coverage.py
    do not depend on money: confidence, good habits, conscience, caution,
    learning, generosity, and discernment (`dhan-` verified 29 times). It shows
    all seven `-dhana` records, pairs with AN 5.41, and joins set 1.
-4. **Drift repair, batch B: the 28 records that do not agree.** Change each
+4. **Drift repair, batch B: the 27 records that do not agree.** Change each
    record to the published wording, keep the old wording as an alternative or
    discouraged rendering, then cite the page as in item 1. No page changes.
 5. **AN 4.37, Aparihāniya Sutta.** 277 Pali words. Four practices that keep a

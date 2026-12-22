@@ -9,5 +9,16 @@
   "literal_meaning": "house-lord",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "nakulapitā gahapati",
+      "translation": "the householder Nakula's father",
+      "notes": "The sick and aging man who asks for advice in SN 22.1.",
+      "source": "SN 22.1"
+    }
+  ],
+  "sutta_references": [
+    "SN 22.1"
   ]
 }

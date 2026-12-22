@@ -1,5 +1,5 @@
 {
-  "term": "papa-kamma",
+  "term": "pāpa-kamma",
   "normalized_term": "papa-kamma",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "harmful action",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "appamattakampi pāpakammaṃ kataṃ tamenaṃ nirayaṃ upaneti",
+      "translation": "a small harmful action done by one person leads them to a hell realm",
+      "notes": "The contrast that the lump of salt explains.",
+      "source": "AN 3.100"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.100"
   ]
 }

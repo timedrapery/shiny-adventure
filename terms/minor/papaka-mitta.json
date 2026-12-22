@@ -1,5 +1,5 @@
 {
-  "term": "papaka-mitta",
+  "term": "pāpaka-mitta",
   "normalized_term": "papaka-mitta",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "bad friend",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pāpake mitte",
+      "translation": "bad friends",
+      "notes": "One of the things to avoid in MN 2's outflows to be abandoned by avoiding.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
   ]
 }

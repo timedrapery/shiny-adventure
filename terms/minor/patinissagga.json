@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "letting go"
+  ],
+  "example_phrases": [
+    {
+      "pali": "paṭinissaggānupassī assasissāmī",
+      "translation": "Breathing in, I will observe relinquishment.",
+      "notes": "From the last of the sixteen steps in MN 118.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

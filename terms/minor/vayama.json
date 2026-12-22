@@ -1,5 +1,5 @@
 {
-  "term": "vayama",
+  "term": "vāyāma",
   "normalized_term": "vayama",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sammāvāyāmo",
+      "translation": "right effort",
+      "notes": "Sixth of the path factors that MN 117 lists as the supports of right collectedness.",
+      "source": "MN 117"
+    }
+  ],
+  "sutta_references": [
+    "MN 117"
   ]
 }

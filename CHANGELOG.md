@@ -387,6 +387,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Sixty-seven term records that cited no sutta now cite the published text that
+  already shows them: the abstentions, the elements, the recognitions of AN
+  10.60, the parts of the body, and terms of practice, people, and places.
+  Their headwords now have full diacritics. The uncited count goes from 415 to
+  348. Wave 23 item 1 is complete.
 - `jarāmaraṇa` is `aging and dying` on every page, as the owner ruled. MN 1,
   MN 38, SN 3.25, and SN 12.15 said `aging and death`. MN 63 and the closing
   verse of SN 3.25 keep it, because their Pali is two separate words.

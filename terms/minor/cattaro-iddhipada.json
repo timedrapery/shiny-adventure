@@ -1,5 +1,5 @@
 {
-  "term": "cattaro-iddhipada",
+  "term": "cattāro-iddhipādā",
   "normalized_term": "cattaro-iddhipada",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "cattāro iddhipāde bhāventi",
+      "translation": "develop the four bases of power",
+      "notes": "MN 77 then names the four: enthusiasm, energy, heart, and investigation.",
+      "source": "MN 77"
+    }
+  ],
+  "sutta_references": [
+    "MN 77"
   ]
 }

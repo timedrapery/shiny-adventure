@@ -1,5 +1,5 @@
 {
-  "term": "patisallana",
+  "term": "paṭisallāna",
   "normalized_term": "patisallana",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "seclusion",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "paṭisallānā vuṭṭhito",
+      "translation": "came out of seclusion",
+      "notes": "Rāhula leaves his time alone to ask the Buddha about breathing.",
+      "source": "MN 62"
+    }
+  ],
+  "sutta_references": [
+    "MN 62"
   ]
 }

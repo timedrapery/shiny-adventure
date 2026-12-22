@@ -1,5 +1,5 @@
 {
-  "term": "aveccappasada",
+  "term": "aveccappasāda",
   "normalized_term": "aveccappasada",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "verified confidence",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "so buddhe aveccappasādena samannāgato hoti",
+      "translation": "they are equipped with verified confidence in the Buddha",
+      "notes": "MN 7 says the same of the Dhamma and the Saṅgha.",
+      "source": "MN 7"
+    }
+  ],
+  "sutta_references": [
+    "MN 7"
   ]
 }

@@ -9,5 +9,16 @@
   "literal_meaning": "fruit of non-returning",
   "tags": [
     "liberation"
+  ],
+  "example_phrases": [
+    {
+      "pali": "anāgāmiphalaṃ",
+      "translation": "the fruit of non-returning",
+      "notes": "Third of the four fruits that Ānanda asks about.",
+      "source": "AN 8.51"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.51"
   ]
 }

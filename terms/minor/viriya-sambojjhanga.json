@@ -1,5 +1,5 @@
 {
-  "term": "viriyasambojjhaṅga",
+  "term": "vīriyasambojjhaṅga",
   "normalized_term": "viriya-sambojjhanga",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development",
     "mental-qualities"
+  ],
+  "example_phrases": [
+    {
+      "pali": "vīriyasambojjhaṅgo tasmiṃ samaye bhikkhuno āraddho hoti",
+      "translation": "Then the energy awakening factor is aroused.",
+      "notes": "Third of the seven awakening factors in MN 118.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

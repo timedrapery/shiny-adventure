@@ -1,5 +1,5 @@
 {
-  "term": "asubha-sanna",
+  "term": "asubha-saññā",
   "normalized_term": "asubha-sanna",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -17,5 +17,16 @@
   "discouraged_translations": [
     "perception of the unattractive"
   ],
-  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains."
+  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains.",
+  "example_phrases": [
+    {
+      "pali": "asubhasaññā",
+      "translation": "Recognizing What Is Unattractive",
+      "notes": "The heading of the third recognition in AN 10.60. The list at the start has the noun form, the recognition of unattractiveness.",
+      "source": "AN 10.60"
+    }
+  ],
+  "sutta_references": [
+    "AN 10.60"
+  ]
 }

@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "heavenly world"
+  ],
+  "example_phrases": [
+    {
+      "pali": "āsavā devalokagamanīyā",
+      "translation": "outflows that lead to the deva world",
+      "notes": "One of the five differences among the outflows in AN 6.63.",
+      "source": "AN 6.63"
+    }
+  ],
+  "sutta_references": [
+    "AN 6.63"
   ]
 }
