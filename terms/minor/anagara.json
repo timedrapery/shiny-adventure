@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "homelessness",
-  "preferred_translation": "homeless life",
+  "preferred_translation": "homelessness",
   "definition": "The life gone forth from household life into homelessness.",
   "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
   "tags": [
@@ -12,9 +12,20 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "homelessness"
+    "homeless life"
   ],
   "discouraged_translations": [
     "vagrancy"
+  ],
+  "example_phrases": [
+    {
+      "pali": "agārasmā anagāriyaṃ pabbajja",
+      "translation": "homelessness in the teaching and discipline proclaimed by the Tathāgata",
+      "notes": "The Pali has the related form anagāriya, the homeless state.",
+      "source": "AN 8.51"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.51"
   ]
 }

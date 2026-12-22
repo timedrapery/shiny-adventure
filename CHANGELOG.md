@@ -400,6 +400,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Changed 27 term records to the wording that published pages already use, and
+  cited a page for each one. Examples are `ignorant wanting for forms`, `air
+  element`, `bodily relaxation`, and `person`. The old wordings stay as
+  alternatives, except `craving`, which is now discouraged. No page changed.
+  Wave 23 item 4 is complete.
 - Sixty-seven term records that cited no sutta now cite the published text that
   already shows them: the abstentions, the elements, the recognitions of AN
   10.60, the parts of the body, and terms of practice, people, and places.

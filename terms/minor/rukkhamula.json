@@ -4,11 +4,25 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "root of a tree",
-  "preferred_translation": "foot of a tree",
+  "preferred_translation": "root of a tree",
   "definition": "The foot or root-base of a tree as a dwelling or meditation place.",
   "notes": "Use practical monastic English that stays close to lived training and procedure. Avoid generic religious institutional wording where the early-Buddhist setting is more concrete.",
   "tags": [
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "foot of a tree"
+  ],
+  "example_phrases": [
+    {
+      "pali": "araññagato vā rukkhamūlagato vā",
+      "translation": "goes to the wilderness, or to the root of a tree",
+      "notes": "One of the places to sit down in MN 118.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
+  ]
 }

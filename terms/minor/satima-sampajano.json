@@ -3,13 +3,27 @@
   "term": "satimā-sampajāno",
   "entry_type": "minor",
   "part_of_speech": "expression",
-  "literal_meaning": "remembering and fully aware",
-  "preferred_translation": "remembering and clearly aware",
-  "definition": "Remembering and clearly aware in practical instructions.",
+  "literal_meaning": "remembering and clearly knowing",
+  "preferred_translation": "remembering and clearly knowing",
+  "definition": "Remembering and clearly knowing in practical instructions.",
   "notes": "Use practical meditative language. Avoid later-system jargon unless the term itself clearly requires technical treatment.",
   "tags": [
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "remembering and clearly aware"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sato ca sampajāno",
+      "translation": "remembering and clearly knowing",
+      "notes": "From the third mental theme in SN 45.8, which has sato for satimā.",
+      "source": "SN 45.8"
+    }
+  ],
+  "sutta_references": [
+    "SN 45.8"
+  ]
 }

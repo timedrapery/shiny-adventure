@@ -1,14 +1,28 @@
 {
-  "term": "uddhumataka",
+  "term": "uddhumātaka",
   "normalized_term": "uddhumataka",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "bloated corpse",
+  "preferred_translation": "bloated",
   "definition": "An unattractive body image used to cool lust and attachment.",
   "status": "reviewed",
-  "literal_meaning": "bloated corpse",
+  "literal_meaning": "bloated",
   "tags": [
     "meditative-development",
     "embodiment"
+  ],
+  "alternative_translations": [
+    "bloated corpse"
+  ],
+  "example_phrases": [
+    {
+      "pali": "uddhumātakaṃ vinīlakaṃ vipubbakajātaṃ",
+      "translation": "bloated, livid, and oozing",
+      "notes": "MN 10 says this of a corpse one, two, or three days dead.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

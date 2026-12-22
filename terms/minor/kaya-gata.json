@@ -1,13 +1,27 @@
 {
-  "term": "kaya-gata",
+  "term": "kāya-gata",
   "normalized_term": "kaya-gata",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "gone to the body",
+  "preferred_translation": "directed to the body",
   "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
   "status": "reviewed",
-  "literal_meaning": "gone to the body",
+  "literal_meaning": "directed to the body",
   "tags": [
     "core-practice"
+  ],
+  "alternative_translations": [
+    "gone to the body"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyagatāsati",
+      "translation": "sati directed to the body",
+      "notes": "MN 119 explains the compound with remembering, kāyagatā sati.",
+      "source": "MN 119"
+    }
+  ],
+  "sutta_references": [
+    "MN 119"
   ]
 }

@@ -1,13 +1,27 @@
 {
-  "term": "bhikkhu-sangha",
+  "term": "bhikkhu-saṅgha",
   "normalized_term": "bhikkhu-sangha",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "bhikkhu sangha",
+  "preferred_translation": "Saṅgha of bhikkhus",
   "definition": "A person-type, community, or being-class commonly named in Buddhist texts.",
   "status": "reviewed",
-  "literal_meaning": "bhikkhu sangha",
+  "literal_meaning": "Saṅgha of bhikkhus",
   "tags": [
     "persons"
+  ],
+  "alternative_translations": [
+    "bhikkhu sangha"
+  ],
+  "example_phrases": [
+    {
+      "pali": "tuṇhībhūtaṃ bhikkhusaṅghaṃ anuviloketvā",
+      "translation": "After looking over the utterly silent Saṅgha of bhikkhus",
+      "notes": "The opening scene of MN 118.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

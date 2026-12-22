@@ -1,14 +1,28 @@
 {
-  "term": "vayo-dhatu",
+  "term": "vāyo-dhātu",
   "normalized_term": "vayo-dhatu",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "wind element",
+  "preferred_translation": "air element",
   "definition": "An element term used in embodiment and analytical contemplation.",
   "status": "reviewed",
-  "literal_meaning": "wind element",
+  "literal_meaning": "air element",
   "tags": [
     "embodiment",
     "core-doctrine"
+  ],
+  "alternative_translations": [
+    "wind element"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamā ca, rāhula, vāyodhātu",
+      "translation": "And what, Rāhula, is the air element?",
+      "notes": "Fourth of the five elements in MN 62.",
+      "source": "MN 62"
+    }
+  ],
+  "sutta_references": [
+    "MN 62"
   ]
 }

@@ -4,12 +4,26 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "non-fleshly happiness",
-  "preferred_translation": "unworldly ease",
+  "preferred_translation": "unworldly pleasant feeling",
   "definition": "Ease or satisfaction not based on coarse worldly gratification.",
   "notes": "Use practical meditative language. Avoid later-system jargon unless the term itself clearly requires technical treatment.",
   "tags": [
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "unworldly ease"
+  ],
+  "example_phrases": [
+    {
+      "pali": "nirāmisaṃ sukhaṃ vedanaṃ vedayāmī",
+      "translation": "I feel unworldly pleasant feeling.",
+      "notes": "MN 10 uses the two words of the compound with vedanā, feeling.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
+  ]
 }

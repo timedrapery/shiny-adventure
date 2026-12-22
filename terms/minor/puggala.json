@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "person, individual",
-  "preferred_translation": "individual",
+  "preferred_translation": "person",
   "definition": "An individual person considered as a distinguishable case or type.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
@@ -12,6 +12,17 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "person"
+    "individual"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ekaccassa puggalassa appamattakampi pāpakammaṃ kataṃ",
+      "translation": "a small harmful action done by one person",
+      "notes": "AN 3.100 compares two people who do the same action.",
+      "source": "AN 3.100"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.100"
   ]
 }

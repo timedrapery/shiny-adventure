@@ -1,14 +1,28 @@
 {
-  "term": "singhanika",
+  "term": "siṅghāṇikā",
   "normalized_term": "singhanika",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "nasal mucus",
+  "preferred_translation": "mucus",
   "definition": "One of the body parts commonly used in contemplation of the body.",
   "status": "reviewed",
-  "literal_meaning": "nasal mucus",
+  "literal_meaning": "mucus",
   "tags": [
     "embodiment",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "nasal mucus"
+  ],
+  "example_phrases": [
+    {
+      "pali": "siṅghāṇikā",
+      "translation": "mucus",
+      "notes": "One of the parts of the body in MN 10's reflection on what is unclean.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

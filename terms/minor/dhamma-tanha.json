@@ -1,14 +1,28 @@
 {
-  "term": "dhamma-tanha",
+  "term": "dhamma-taṇhā",
   "normalized_term": "dhamma-tanha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "craving for mind-objects",
+  "preferred_translation": "ignorant wanting for things",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "craving for mind-objects",
+  "literal_meaning": "ignorant wanting for things",
   "tags": [
     "core-doctrine",
     "mental-qualities"
+  ],
+  "discouraged_translations": [
+    "craving for mind-objects"
+  ],
+  "example_phrases": [
+    {
+      "pali": "dhammataṇhā",
+      "translation": "ignorant wanting for things",
+      "notes": "Sixth of the six kinds of ignorant wanting in MN 9.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

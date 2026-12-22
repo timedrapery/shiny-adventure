@@ -1,14 +1,28 @@
 {
-  "term": "lasika",
+  "term": "lasikā",
   "normalized_term": "lasika",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "joint fluid",
+  "preferred_translation": "joint-fluid",
   "definition": "One of the body parts commonly used in contemplation of the body.",
   "status": "reviewed",
-  "literal_meaning": "joint fluid",
+  "literal_meaning": "joint-fluid",
   "tags": [
     "embodiment",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "joint fluid"
+  ],
+  "example_phrases": [
+    {
+      "pali": "lasikā",
+      "translation": "joint-fluid",
+      "notes": "One of the parts of the body in MN 10's reflection on what is unclean.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

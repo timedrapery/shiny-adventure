@@ -1,13 +1,27 @@
 {
-  "term": "ditthadhamma-sukha-vihara",
+  "term": "diṭṭhadhamma-sukha-vihāra",
   "normalized_term": "ditthadhamma-sukha-vihara",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "pleasant abiding here and now",
+  "preferred_translation": "living in satisfaction in this very life",
   "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
   "status": "reviewed",
-  "literal_meaning": "pleasant abiding here and now",
+  "literal_meaning": "living in satisfaction in this very life",
   "tags": [
     "core-doctrine"
+  ],
+  "alternative_translations": [
+    "pleasant abiding here and now"
+  ],
+  "example_phrases": [
+    {
+      "pali": "diṭṭhadhammasukhavihārāya saṃvattati",
+      "translation": "leads to living in satisfaction in this very life",
+      "notes": "First of the four results of developing collectedness in AN 4.41.",
+      "source": "AN 4.41"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.41"
   ]
 }

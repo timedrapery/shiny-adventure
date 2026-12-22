@@ -1,13 +1,27 @@
 {
-  "term": "kaya-passaddhi",
+  "term": "kāya-passaddhi",
   "normalized_term": "kaya-passaddhi",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "tranquility of the mental body",
-  "definition": "Tranquility of the associated mental factors.",
+  "preferred_translation": "bodily relaxation",
+  "definition": "Relaxation of the associated mental factors.",
   "status": "reviewed",
-  "literal_meaning": "tranquility of the mental body",
+  "literal_meaning": "bodily relaxation",
   "tags": [
     "mental-qualities"
+  ],
+  "alternative_translations": [
+    "tranquility of the mental body"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyappassaddhi cittappassaddhi",
+      "translation": "bodily relaxation and relaxation of the heart",
+      "notes": "What feeds the relaxation awakening factor in SN 46.51.",
+      "source": "SN 46.51"
+    }
+  ],
+  "sutta_references": [
+    "SN 46.51"
   ]
 }

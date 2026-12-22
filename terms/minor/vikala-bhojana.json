@@ -3,11 +3,25 @@
   "normalized_term": "vikala-bhojana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "untimely eating",
+  "preferred_translation": "eating at the wrong time",
   "definition": "Eating at the wrong time, especially after noon in precept contexts.",
   "status": "reviewed",
   "literal_meaning": "eating at the wrong time",
   "tags": [
     "ethics"
+  ],
+  "alternative_translations": [
+    "untimely eating"
+  ],
+  "example_phrases": [
+    {
+      "pali": "virato vikālabhojanā",
+      "translation": "refraining from eating at night and at the wrong time",
+      "notes": "From the sixth factor of the observance day in AN 8.41. The words at night come from another Pali term beside this one.",
+      "source": "AN 8.41"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.41"
   ]
 }
