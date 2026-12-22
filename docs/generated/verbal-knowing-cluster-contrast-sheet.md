@@ -38,7 +38,7 @@
 - `paṭhaviṃ paṭhavito abhiññāya paṭhaviṃ mā maññi` -> `once they have directly known earth as earth, they should not think of themselves as earth`
 - `paṭhaviṃ paṭhavito abhiññāya paṭhaviṃ na maññati` -> `once they have directly known earth as earth, they do not think of themselves as earth`
 - `nandī dukkhassa mūlan` -> `delight is the root of dissatisfaction`
-- `bhavā jāti bhūtassa jarāmaraṇaṁ` -> `with becoming there is birth, and for whatever has come to be there are aging and death`
+- `bhavā jāti bhūtassa jarāmaraṇaṁ` -> `with becoming there is birth, and for whatever has come to be there are aging and dying`
 
 ## Source-Facing Guardrails
 

@@ -174,7 +174,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bhante](../../terms/minor/bhante.json) | bhante | bhante | reviewed | persons, translation-sensitive |
 | [bharo-have-pancakkhandha](../../terms/minor/bharo-have-pancakkhandha.json) | bhāro have pañcakkhandhā | the five heaps are indeed a burden | stable | aggregates, formula |
 | [bhatta](../../terms/minor/bhatta.json) | bhatta | meal | reviewed | embodiment |
-| [bhava-jati-bhutassa-jaramaranam](../../terms/minor/bhava-jati-bhutassa-jaramaranam.json) | bhavā jāti bhūtassa jarāmaraṇaṁ | with becoming there is birth, and for whatever has come to be there are aging and death | reviewed | core-doctrine, dependent-origination, translation-sensitive |
+| [bhava-jati-bhutassa-jaramaranam](../../terms/minor/bhava-jati-bhutassa-jaramaranam.json) | bhavā jāti bhūtassa jarāmaraṇaṁ | with becoming there is birth, and for whatever has come to be there are aging and dying | reviewed | core-doctrine, dependent-origination, translation-sensitive |
 | [bhava-nirodha](../../terms/minor/bhava-nirodha.json) | bhava-nirodha | quenching of becoming | reviewed | dependent-origination, liberation |
 | [bhava-paccaya](../../terms/minor/bhava-paccaya.json) | bhava-paccaya | becoming as condition | reviewed | dependent-origination, causality |
 | [bhava-samudaya](../../terms/minor/bhava-samudaya.json) | bhavasamudaya | origin of becoming | reviewed | dependent-origination, translation-sensitive |

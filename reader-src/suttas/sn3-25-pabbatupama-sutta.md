@@ -67,40 +67,40 @@ with human birth so hard to come by, what should I do other than live in line
 with the Dhamma, live in balance, do what is wholesome, and do what is of
 benefit?"
 
-### Aging and Death
+### Aging and Dying
 
-"I tell you, great king, I announce to you: aging and death are closing in on
-you. When aging and death are closing in on you, great king, what should you
+"I tell you, great king, I announce to you: aging and dying are closing in on
+you. When aging and dying are closing in on you, great king, what should you
 do?"
 
-"When aging and death are closing in on me, Bhante, what should I do other than
+"When aging and dying are closing in on me, Bhante, what should I do other than
 live in line with the Dhamma, live in balance, do what is wholesome, and do what
 is of benefit?
 
 "Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
 power, consumed by greed for sensuality, secure in their country, who live
 having conquered a great sphere of the earth, have battles fought with
-elephants. But when aging and death are closing in, Bhante, those elephant
+elephants. But when aging and dying are closing in, Bhante, those elephant
 battles have no footing and no scope.
 
 "They have battles fought with horses, with chariots, and with foot soldiers.
-But when aging and death are closing in, Bhante, those battles with foot
+But when aging and dying are closing in, Bhante, those battles with foot
 soldiers have no footing and no scope.
 
 "In this royal court, Bhante, there are ministers and counselors who can divide
-enemies when they come, by counsel. But when aging and death are closing in,
+enemies when they come, by counsel. But when aging and dying are closing in,
 Bhante, those battles of counsel have no footing and no scope.
 
 "In this royal court, Bhante, there is plenty of gold and money, stored in
 vaults and in upper rooms, with which we can win over enemies when they come, by
-wealth. But when aging and death are closing in, Bhante, those battles of wealth
+wealth. But when aging and dying are closing in, Bhante, those battles of wealth
 have no footing and no scope.
 
-"When aging and death are closing in on me, Bhante, what should I do other than
+"When aging and dying are closing in on me, Bhante, what should I do other than
 live in line with the Dhamma, live in balance, do what is wholesome, and do what
 is of benefit?"
 
-"So it is, great king! So it is, great king! When aging and death are closing
+"So it is, great king! So it is, great king! When aging and dying are closing
 in, what should one do other than live in line with the Dhamma, live in balance,
 do what is wholesome, and do what is of benefit?"
 
@@ -140,8 +140,10 @@ do what is wholesome, and do what is of benefit?"
 The third chapter is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (9)</summary>
+<summary>Words used in this translation (10)</summary>
 <dl>
+<dt><dfn>aging and dying</dfn></dt>
+<dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>birth</dfn></dt>
@@ -168,7 +170,7 @@ The third chapter is finished.
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-25-pabbatupama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `74681b04`
+- **Text last revised:** 2026-12-22 · body version `57b8e079`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.25) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -184,6 +186,7 @@ The third chapter is finished.
 </nav>
 
 
+*[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.

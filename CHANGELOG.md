@@ -387,6 +387,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- `jarāmaraṇa` is `aging and dying` on every page, as the owner ruled. MN 1,
+  MN 38, SN 3.25, and SN 12.15 said `aging and death`. MN 63 and the closing
+  verse of SN 3.25 keep it, because their Pali is two separate words.
 - Wrote the Wave 23 execution plan from a fresh audit. It found 94 uncited
   records that published pages already show, which the Wave 22 search missed
   because the records are spelled without diacritics.

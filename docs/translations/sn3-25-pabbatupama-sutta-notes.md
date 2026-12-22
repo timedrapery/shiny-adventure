@@ -32,7 +32,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   Dhamma, balanced conduct`; here the king is asking what to do, so the
   English uses verbs. `kusala` is `wholesome` and `puñña` `benefit`, their
   records.
-- **`adhivattati … jarāmaraṇaṃ` is `aging and death are closing in`.** The
+- **`adhivattati … jarāmaraṇaṃ` is `aging and dying are closing in`.** The
   verb picks up the mountains rolling in; the English keeps one phrase for
   both.
 - `raññaṃ khattiyānaṃ muddhāvasittānaṃ issariyamadamattānaṃ
@@ -47,7 +47,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   danger … a terrible destruction of human life, with human birth so hard to
   come by`.
 - **`natthi gati natthi visayo` is `have no footing and no scope`.** The
-  battles are not merely weak; they cannot get at aging and death at all.
+  battles are not merely weak; they cannot get at aging and dying at all.
 - `mantino mahāmattā` is `ministers and counselors`; `mantehi bhedayituṃ` is
   `divide enemies … by counsel`. `bhūmigatañceva vehāsaṭṭhañca` is `stored
   in vaults and in upper rooms`; `dhanena upalāpetuṃ` is `win over … by
@@ -66,7 +66,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   worth doing when nothing can be held off, and lets the king answer for
   himself.
 - The king's list of armies, counselors, and treasure is the point: every
-  kind of power he has is useless against aging and death.
+  kind of power he has is useless against aging and dying.
 
 ## Readability Review
 
