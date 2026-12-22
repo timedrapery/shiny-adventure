@@ -110,7 +110,7 @@ choices, source calls, and edition notes that govern it.
 - The udāna after the force of vitality is let go is rendered closely. Its
   `tulam atulañca` is `the measured and the unmeasured`, and `kavacam iva
   attasambhavaṃ` is `the shell of self-existence like armor`.
-- `abhibhāyatana` is rendered `dimension of mastery`. The colour similes keep
+- `abhibhāyatana` is rendered `dimension of mastery`. The color similes keep
   the flax flower, the kaṇikāra flower, the scarlet mallow flower, the
   morning star, and Benares cloth.
 - The eight releases (`vimokkha`) follow the wording of DN 15 exactly.
@@ -142,7 +142,7 @@ choices, source calls, and edition notes that govern it.
 - In the closing udāna, `puñña` is `benefit`, `vera` is `enmity`, `kusala` is
   `wholesome`, and `pāpaka` is `harmful`, per their records. `sanibbuto` is
   `fully quenched`.
-- `mandāravapuppha` is `coral-tree flowers`. The honour list `sakkato garukato
+- `mandāravapuppha` is `coral-tree flowers`. The honor list `sakkato garukato
   mānito pūjito apacito` is `honored, respected, revered, venerated, and
   esteemed`.
 - `dhammānudhammappaṭipanna … sāmīcippaṭipanna … anudhammacārī` is

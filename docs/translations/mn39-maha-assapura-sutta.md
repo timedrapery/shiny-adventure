@@ -44,7 +44,7 @@ The Buddha said this:
 claim to be renunciants. Given this recognition and this claim, you should train
 like this: 'We will undertake and follow the qualities expected of a renunciant
 and a brahmin. In this way our recognition will be accurate and our claim
-true. The services of those whose robes, alms-food, lodgings, medicines, and
+true. The services of those whose robes, almsfood, lodgings, medicines, and
 supplies for the sick we enjoy will be very fruitful and beneficial for them.
 And our going forth will not be without fruit — it will be fruitful and
 worthwhile.'
@@ -441,7 +441,7 @@ knowledge-master, one cleansed, a noble one, a perfected one.
 
 And how is a bhikkhu a renunciant, bhikkhus? Their bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
-painful fruit, causing future birth, ageing, and death — have been calmed. That
+painful fruit, causing future birth, aging, and death — have been calmed. That
 is how a bhikkhu is a renunciant.
 
 And how is a bhikkhu a brahmin? Those same bad, unwholesome qualities have been
@@ -461,7 +461,7 @@ kept far away. That is how a bhikkhu is a noble one.
 
 And how is a bhikkhu a perfected one? Those same bad, unwholesome qualities —
 corrupting, leading to further becoming, accompanied by trouble, resulting in
-painful fruit, causing future birth, ageing, and death — are kept impeccably
+painful fruit, causing future birth, aging, and death — are kept impeccably
 far away. That is how a bhikkhu is a perfected one."
 
 That is what the Buddha said. Satisfied, those bhikkhus approved of the

@@ -74,7 +74,7 @@ one-line minor entry counts exactly as much as a mature major entry.
 | `inflected` | It matched after a coarse case-ending fold | Good, not certain |
 | `compound` | It is two governed headwords run together | Good, not certain |
 
-The fold is a measurement device, not a morphological analyser. It removes one
+The fold is a measurement device, not a morphological analyzer. It removes one
 whole listed ending — `-smiṃ`, `-ānaṃ`, `-assa` and the rest — then restores
 the stem vowel, so `cittaṃ`, `cittassa`, `rūpasmiṃ`, and `dhamme` reach
 `citta`, `rūpa`, and `dhamma`. A second round may take at most three more
@@ -236,7 +236,7 @@ it with the JSON as the `repo-health` artifact, so every run has a viewable
 copy.
 
 Every chart has a table twin beside it, so no value is reachable only through
-colour or hover; status chips pair a glyph with a label for the same reason.
+color or hover; status chips pair a glyph with a label for the same reason.
 The page renders in light and dark, following the viewer's system setting.
 
 ## Maintenance

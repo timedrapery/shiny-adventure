@@ -265,8 +265,8 @@ is still aspiring to the unsurpassed security from the yoke:
   directly known the sphere of neither-recognition-nor-non-recognition as the
   sphere of neither-recognition-nor-non-recognition, they should not think of
   themselves as the sphere of neither-recognition-nor-non-recognition, they
-  should not think of themselves in the sphere of neither-recognition-nor-non-
-  recognition, they should not think of themselves apart from the sphere of
+  should not think of themselves in the sphere of
+  neither-recognition-nor-non-recognition, they should not think of themselves apart from the sphere of
   neither-recognition-nor-non-recognition, they should not think of the sphere of
   neither-recognition-nor-non-recognition as 'mine', and they should not
   delight in the sphere of neither-recognition-nor-non-recognition. Why?
@@ -392,7 +392,7 @@ released through final knowledge:
   or apart from it, does not think of it as 'mine', and does not delight in it.
 - Why? The Tathāgata knows that delight is the root of
   dissatisfaction, that with becoming there is birth, and that for whatever is
-  born there are ageing and death. Therefore, with the wearing away, fading,
+  born there are aging and death. Therefore, with the wearing away, fading,
   quenching, giving up, and relinquishment of ignorant wanting in every way,
   the Tathāgata has awakened to unsurpassed full awakening, I say.
 

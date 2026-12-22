@@ -38,8 +38,9 @@ This document records the source and editorial decisions for
   `reviews/newcomer-review-ledger.json`.
 - Automated governance review: complete; the full repository suite passed on
   2026-08-24.
-- Human read-aloud usability review: complete for the published body
-  (2026-11-10); see `reviews/newcomer-review-ledger.json`.
+- Human read-aloud usability review: pending. The 2026-11-10 read was for an
+  earlier body; changing `ageing` to `aging` reopened it on 2026-12-22. See
+  `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

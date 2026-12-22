@@ -4,7 +4,7 @@
   "entry_type": "major",
   "part_of_speech": "compound",
   "literal_meaning": "old age and death",
-  "preferred_translation": "ageing and dying",
+  "preferred_translation": "aging and dying",
   "alternative_translations": [
     "aging-and-death",
     "old age and death"
@@ -13,12 +13,12 @@
     "mortality"
   ],
   "untranslated_preferred": false,
-  "definition": "Ageing and dying as the culminating suffering conditioned by birth in the dependent-arising sequence.",
-  "notes": "The project uses ageing and dying as the house default because it reads naturally in English while preserving the compound movement of the term. Old age and death remains the literal anchor, and aging-and-death remains available where the tighter doctrinal compound is preferred. In the dependent-arising family the term should be heard as the afflicted culmination that follows birth, together with the standard expansion into sorrow, lamentation, dissatisfaction, distress, and despair. Translators should keep the terminal formula stable and should not detach jarāmaraṇa from its standard downstream expansion when the full line is in view. The OSF glossary's plain-language treatment of aging/death supports this readable default while keeping the doctrinal compound explicit, and the Buddhadasa usage profile supports keeping the terminal link tied to the practical dependent-arising movement from birth into suffering.",
+  "definition": "Aging and dying as the culminating suffering conditioned by birth in the dependent-arising sequence.",
+  "notes": "The project uses aging and dying as the house default because it reads naturally in English while preserving the compound movement of the term. Old age and death remains the literal anchor, and aging-and-death remains available where the tighter doctrinal compound is preferred. In the dependent-arising family the term should be heard as the afflicted culmination that follows birth, together with the standard expansion into sorrow, lamentation, dissatisfaction, distress, and despair. Translators should keep the terminal formula stable and should not detach jarāmaraṇa from its standard downstream expansion when the full line is in view. The OSF glossary's plain-language treatment of aging/death supports this readable default while keeping the doctrinal compound explicit, and the Buddhadasa usage profile supports keeping the terminal link tied to the practical dependent-arising movement from birth into suffering.",
   "context_rules": [
     {
       "context": "In most dependent-arising contexts",
-      "rendering": "ageing and dying",
+      "rendering": "aging and dying",
       "notes": "Use this by default."
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "context": "When the passage emphasizes the culminating suffering that follows birth in the sequence",
-      "rendering": "ageing and dying",
+      "rendering": "aging and dying",
       "notes": "Keep the place of the link as the terminal compound explicit."
     }
   ],
@@ -51,14 +51,14 @@
   "example_phrases": [
     {
       "pali": "jātipaccayā jarāmaraṇaṃ",
-      "translation": "birth is the condition for ageing and dying",
+      "translation": "birth is the condition for aging and dying",
       "notes": "Closing link of the standard sequence.",
       "source": "SN 12.2"
     },
     {
       "pali": "sokaparidevadukkhadomanassupāyāsā sambhavanti",
       "translation": "sorrow, lamentation, dissatisfaction, distress, and despair come to be",
-      "notes": "Standard expansion following ageing and dying in the formula.",
+      "notes": "Standard expansion following aging and dying in the formula.",
       "source": "SN 12.2"
     }
   ],
@@ -78,7 +78,7 @@
       "source": "OSF glossary",
       "priority": "osf-house",
       "kind": "gloss",
-      "scope": "Supports the readable ageing and dying default while preserving compound-level doctrinal precision."
+      "scope": "Supports the readable aging and dying default while preserving compound-level doctrinal precision."
     },
     {
       "source": "Buddhadasa usage profile",
@@ -88,7 +88,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'ageing and dying' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'aging and dying' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc.",
     "compound_inheritance": "inherit",
     "drift_risk": "Prevents drift back toward 'mortality' or other unrecorded alternates."

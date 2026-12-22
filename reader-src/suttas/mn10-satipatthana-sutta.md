@@ -456,19 +456,19 @@ Buddha had said.
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>awakening factor</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practise correctly, often and repeatedly.</dd>
+<dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
 <dt><dfn>collectedness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;moha&quot;: I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
@@ -476,7 +476,7 @@ Buddha had said.
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>discernment of qualities</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
+<dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
@@ -492,9 +492,9 @@ Buddha had said.
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>form</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
-<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
@@ -502,7 +502,7 @@ Buddha had said.
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
@@ -510,19 +510,19 @@ Buddha had said.
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>putting-together activities</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) -- the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>relaxation</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;passaddhi&quot; -- the settling of body and mind that follows gladness and leads into collectedness.</dd>
+<dd>This project&#x27;s rendering of &quot;passaddhi&quot; — the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>remembering</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.</dd>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>wishful thinking</dfn></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>world</dfn></dt>
@@ -555,17 +555,17 @@ Buddha had said.
 *[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
-*[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practise correctly, often and repeatedly.
+*[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
-*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
-*[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
+*[discernment of qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
@@ -573,21 +573,21 @@ Buddha had said.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
-*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[passion]: This project's rendering of "rāga": I want to get it.
-*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
-*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[relaxation]: This project's rendering of "passaddhi" — the settling of body and mind that follows gladness and leads into collectedness.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

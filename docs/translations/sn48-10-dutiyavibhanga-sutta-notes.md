@@ -33,7 +33,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   `rejoicing`.
 - `indriya` keeps `faculty`. The alternate reading, `spiritual faculty`, adds
   a word the Pali does not have and imports a register the discourse avoids:
-  every definition here is behavioural.
+  every definition here is behavioral.
 - `saddhā` keeps `confidence` rather than `faith`. The discourse defines it as
   something placed in a specific object for a stated reason — the awakening of
   the Tathāgata, followed by the epithets that say what that awakening
@@ -168,8 +168,8 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Review result: each faculty is introduced by the same direct question and
-  then shown through action; the governed right-effort, remembering, mental-
-  theme, and truth formulas remain stable.
+  then shown through action; the governed right-effort, remembering,
+  mental-theme, and truth formulas remain stable.
 - Automated governance review: complete; the full repository verification
   suite passed on 2026-08-22.
 - Human read-aloud usability review: pending.

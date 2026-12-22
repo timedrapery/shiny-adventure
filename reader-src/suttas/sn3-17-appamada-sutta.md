@@ -76,7 +76,7 @@ both kinds of good, the good of this life and the good of the life to come."
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>heedfulness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
+<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 </dl>
 </details>
 
@@ -105,4 +105,4 @@ both kinds of good, the good of this life and the good of the life to come."
 *[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
+*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".

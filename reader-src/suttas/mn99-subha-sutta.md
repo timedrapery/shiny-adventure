@@ -474,18 +474,18 @@ out in a limited way does not remain there and does not persist there.
 This too is a path to company with divinity.
 
 Again, a bhikkhu pervades one direction with a heart filled with kindness
-towards others, then the second, then the third, then the fourth. In the same
+toward others, then the second, then the third, then the fourth. In the same
 way above, below, across, everywhere, for all as for themselves, they keep
-pervading the entire world with a heart filled with kindness towards others:
+pervading the entire world with a heart filled with kindness toward others:
 vast, expansive, measureless, without enmity and without ill will.
 
-When the release of heart through kindness towards others has been developed
+When the release of heart through kindness toward others has been developed
 in this way, any action measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of
-heart through kindness towards others has been developed in this way, any action
+heart through kindness toward others has been developed in this way, any action
 measured out in a limited way does not remain there and does not persist
 there.
 
@@ -591,9 +591,9 @@ Buddha!"
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
@@ -603,9 +603,9 @@ Buddha!"
 <dt><dfn>brahmin</dfn></dt>
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
 <dt><dfn>clarity</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
+<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; — seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>collectedness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
@@ -632,16 +632,16 @@ Buddha!"
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
-<dt><dfn>kindness towards others</dfn></dt>
+<dt><dfn>kindness toward others</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of dissatisfaction. It is not &quot;compassion&quot;, which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>refuge</dfn></dt>
@@ -649,7 +649,7 @@ Buddha!"
 <dt><dfn>release of heart</dfn></dt>
 <dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>renunciants</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
@@ -676,7 +676,7 @@ Buddha!"
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2c33d91d`
+- **Text last revised:** 2026-12-22 · body version `e41ca2e2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -695,14 +695,14 @@ Buddha!"
 *[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
 *[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
-*[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
-*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
@@ -716,15 +716,15 @@ Buddha!"
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
-*[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[kindness toward others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
+*[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
-*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).

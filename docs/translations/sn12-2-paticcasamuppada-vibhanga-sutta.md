@@ -54,24 +54,24 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise."
 
-### Ageing And Dying
+### Aging And Dying
 
-"And what is ageing and dying, bhikkhus?
+"And what is aging and dying, bhikkhus?
 
-Whatever ageing, wearing out, brokenness of teeth, greying of hair, wrinkling
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
 of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called ageing.
+various beings in the various classes of beings: this is called aging.
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
 time-ending, breakup of the heaps, and laying down of the corpse there is for
 the various beings in the various classes of beings: this is called death.
 
-Such is ageing, and such is death. This is called ageing and dying."
+Such is aging, and such is death. This is called aging and dying."
 
 ### Birth
 
@@ -230,7 +230,7 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
@@ -246,7 +246,7 @@ When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.
 When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
-When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches."

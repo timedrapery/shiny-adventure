@@ -121,6 +121,6 @@ the root before drafting, which is not something every wave has been able to
 say about its ranking. Corpus orphans go from 85 to 84.
 
 Beyond the lexicon, this is the shortest surface in the corpus and one of the
-few places where the canon argues for something rather than analysing it. It
+few places where the canon argues for something rather than analyzing it. It
 belongs beside Iti 44, which handles the two nibbāna elements, and it gives
 the reader path a page that can be read in a minute.

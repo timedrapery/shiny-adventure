@@ -33,11 +33,11 @@ source-audit calls, and edition notes that govern it.
   `first mental theme` and `second mental theme`, with `thinking and
   pondering`, `inner clarity`, and `singleness of mind`.
 - The brahmavihāra close uses current house terms:
-  `friendliness`, `kindness towards others`, `gladness`, and
+  `friendliness`, `kindness toward others`, `gladness`, and
   `dynamic balance`.
 - `mettā cetovimutti`, `karuṇā cetovimutti`, `muditā cetovimutti`, and
   `upekkhā cetovimutti` are rendered as `liberation of mind through
-  friendliness`, `liberation of mind through kindness towards others`,
+  friendliness`, `liberation of mind through kindness toward others`,
   `liberation of mind through gladness`, and `liberation of mind through
   dynamic balance` rather than as vague mood language.
 

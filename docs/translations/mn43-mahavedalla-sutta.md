@@ -362,7 +362,7 @@ entered the quenching of recognition and feeling."
 "How many things must leave this body, friend, before it lies discarded and
 cast aside like an unfeeling log?"
 
-"Friend, when three things leave this body -- vitality, warmth, and knowing
+"Friend, when three things leave this body — vitality, warmth, and knowing
 -- it lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
@@ -451,7 +451,7 @@ way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with friendliness: vast,
 expansive, measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with kindness towards others
+They pervade one direction with a heart filled with kindness toward others
 ...
 
 with a heart filled with gladness for others ...

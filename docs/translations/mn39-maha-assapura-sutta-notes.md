@@ -9,8 +9,8 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 39 as segmented in SuttaCentral's
   Bilara data.
-- Control surface: the repository's current term policy, especially `hiri-
-  ottappa`, `indriya`, `nivarana`, `sati`, `sampajanna`, `jhana`, `jhayati`,
+- Control surface: the repository's current term policy, especially
+  `hiri-ottappa`, `indriya`, `nivarana`, `sati`, `sampajanna`, `jhana`, `jhayati`,
   `piti`, `upekkha`, `asava`, `citta`, `vedana`, `panna`, and `samadhi`.
 - Working method: the discourse was governed as the next strategic surface
   per `docs/translation-roadmap.md`, extending the jhāna

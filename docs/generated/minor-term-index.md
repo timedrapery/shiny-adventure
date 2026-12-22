@@ -379,7 +379,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [jati-nirodha](../../terms/minor/jati-nirodha.json) | jati-nirodha | quenching of birth | reviewed | dependent-origination, liberation |
 | [jati-paccaya](../../terms/minor/jati-paccaya.json) | jati-paccaya | birth as condition | reviewed | dependent-origination, causality |
 | [jati-samudaya](../../terms/minor/jati-samudaya.json) | jātisamudaya | origin of birth | reviewed | dependent-origination, translation-sensitive |
-| [jatipaccaya-jaramaranam](../../terms/minor/jatipaccaya-jaramaranam.json) | jātipaccayā jarāmaraṇaṃ | birth is the condition for ageing and dying | reviewed | dependent-origination, causality, translation-sensitive |
+| [jatipaccaya-jaramaranam](../../terms/minor/jatipaccaya-jaramaranam.json) | jātipaccayā jarāmaraṇaṃ | birth is the condition for aging and dying | reviewed | dependent-origination, causality, translation-sensitive |
 | [jhana-paccaya](../../terms/minor/jhana-paccaya.json) | jhana-paccaya | jhana condition | reviewed | causality |
 | [jhaya](../../terms/minor/jhaya.json) | jhaya | meditator | reviewed | core-practice |
 | [jiva](../../terms/minor/jiva.json) | jīva | soul | reviewed | core-doctrine, translation-sensitive |
@@ -408,7 +408,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [kammassakata](../../terms/minor/kammassakata.json) | kammassakata | ownership of action | reviewed | ethics |
 | [kamogha](../../terms/minor/kamogha.json) | kāmogha | sensual flood | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [karisa](../../terms/minor/karisa.json) | karisa | feces | reviewed | embodiment, meditative-development |
-| [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | release of heart through kindness towards others | reviewed | liberation, meditative-development |
+| [karuna-cetovimutti](../../terms/minor/karuna-cetovimutti.json) | karuṇācetovimutti | release of heart through kindness toward others | reviewed | liberation, meditative-development |
 | [katame-ca-bhikkhave-pancupadanakkhandha](../../terms/minor/katame-ca-bhikkhave-pancupadanakkhandha.json) | katame ca, bhikkhave, pañcupādānakkhandhā | and what, bhikkhus, are the five grasped-at heaps | stable | aggregates, formula, translation-sensitive |
 | [katamo-ca-bhikkhave-sakkayo](../../terms/minor/katamo-ca-bhikkhave-sakkayo.json) | katamo ca, bhikkhave, sakkāyo, pañcupādānakkhandhā | and what, bhikkhus, is personality, the five grasped-at heaps | stable | aggregates, formula, self-view, translation-sensitive |
 | [kathina](../../terms/minor/kathina.json) | kaṭhina | kaṭhina | reviewed | vinaya, core-practice, translation-sensitive |

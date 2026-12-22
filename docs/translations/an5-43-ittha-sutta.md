@@ -38,32 +38,32 @@ would go without anything?
 
 It is not fitting, householder, for a noble disciple who wants long life to
 pray for long life, to delight in it, or to do these things for its sake. A
-noble disciple who wants long life should practise the way that leads to long
-life. When he practises the way that leads to long life, it leads to gaining
+noble disciple who wants long life should practice the way that leads to long
+life. When he practices the way that leads to long life, it leads to gaining
 long life. He gains long life, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants beauty to pray
 for beauty, to delight in it, or to do these things for its sake. A noble
-disciple who wants beauty should practise the way that leads to beauty. When
-he practises the way that leads to beauty, it leads to gaining beauty. He
+disciple who wants beauty should practice the way that leads to beauty. When
+he practices the way that leads to beauty, it leads to gaining beauty. He
 gains beauty, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants happiness to
 pray for happiness, to delight in it, or to do these things for its sake. A
-noble disciple who wants happiness should practise the way that leads to
-happiness. When he practises the way that leads to happiness, it leads to
+noble disciple who wants happiness should practice the way that leads to
+happiness. When he practices the way that leads to happiness, it leads to
 gaining happiness. He gains happiness, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants fame to pray
 for fame, to delight in it, or to do these things for its sake. A noble
-disciple who wants fame should practise the way that leads to fame. When he
-practises the way that leads to fame, it leads to gaining fame. He gains fame,
+disciple who wants fame should practice the way that leads to fame. When he
+practices the way that leads to fame, it leads to gaining fame. He gains fame,
 divine or human.
 
 It is not fitting, householder, for a noble disciple who wants heaven to pray
 for heaven, to delight in it, or to do these things for its sake. A noble
-disciple who wants heaven should practise the way that leads to heaven. When
-he practises the way that leads to heaven, it leads to gaining heaven. He
+disciple who wants heaven should practice the way that leads to heaven. When
+he practices the way that leads to heaven, it leads to gaining heaven. He
 gains heaven."
 
 ### Verses

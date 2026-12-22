@@ -43,7 +43,7 @@ Now at that time a bhikkhu called Sāti, the fisherman's son, had developed the
 following pernicious view: "As I understand the Buddha's teaching, it is this
 very knowing that roams and transmigrates, not another."
 
-Several bhikkhus heard this rumour. They went to the bhikkhu Sāti and said:
+Several bhikkhus heard this rumor. They went to the bhikkhu Sāti and said:
 "Is it really true, Reverend Sāti, that you hold this pernicious view: 'As I
 understand the Buddha's teaching, it is this very knowing that roams and
 transmigrates, not another'?"
@@ -307,15 +307,15 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and death, sorrow, lamentation, pain,
+Birth is the condition for aging and death, sorrow, lamentation, pain,
 distress, and despair to arise.
 
 This is how this entire mass of dissatisfaction originates.
 
-'Birth is the condition for ageing and death' — that is what was said.
-Bhikkhus, is birth indeed the condition for ageing and death, or not?"
+'Birth is the condition for aging and death' — that is what was said.
+Bhikkhus, is birth indeed the condition for aging and death, or not?"
 
-"Birth is the condition for ageing and death, Bhante. That is how it stands
+"Birth is the condition for aging and death, Bhante. That is how it stands
 here."
 
 "'Becoming is the condition for birth.' Is becoming indeed the condition for
@@ -390,7 +390,7 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and death, sorrow, lamentation, pain,
+Birth is the condition for aging and death, sorrow, lamentation, pain,
 distress, and despair to arise.
 
 This is how this entire mass of dissatisfaction originates.
@@ -405,15 +405,15 @@ gates, contact ceases. With the quenching of contact, feeling ceases.
 With the quenching of feeling, ignorant wanting ceases. With the
 quenching of ignorant wanting, grasping ceases. With the quenching of
 grasping, becoming ceases. With the quenching of becoming, birth
-ceases. With the quenching of birth, ageing and death, sorrow, lamentation,
+ceases. With the quenching of birth, aging and death, sorrow, lamentation,
 pain, distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
 
-'When birth ceases, ageing and death cease' — that is what was said.
-Bhikkhus, when birth ceases, do ageing and death cease, or not?"
+'When birth ceases, aging and death cease' — that is what was said.
+Bhikkhus, when birth ceases, do aging and death cease, or not?"
 
-"When birth ceases, ageing and death cease, Bhante. That is how it stands
+"When birth ceases, aging and death cease, Bhante. That is how it stands
 here."
 
 "'When becoming ceases, birth ceases.' When becoming ceases, does birth cease,
@@ -488,7 +488,7 @@ With the quenching of feeling, ignorant wanting ceases.
 With the quenching of ignorant wanting, grasping ceases.
 With the quenching of grasping, becoming ceases.
 With the quenching of becoming, birth ceases.
-With the quenching of birth, ageing and death, sorrow, lamentation, pain,
+With the quenching of birth, aging and death, sorrow, lamentation, pain,
 distress, and despair cease.
 
 This is how this entire mass of dissatisfaction ceases.
@@ -584,7 +584,7 @@ experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes i
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
 that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
-ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+aging and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
 
 When he hears a sound with his ears... when he smells a smell with his nose...
@@ -600,7 +600,7 @@ experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes i
 keeps clinging to it. From this, relishing arises. The relishing of feeling —
 that is grasping. Grasping is the condition for
 becoming. Becoming is the condition for birth. Birth is the condition for
-ageing and death, and for sorrow, lamentation, pain, distress, and despair.
+aging and death, and for sorrow, lamentation, pain, distress, and despair.
 This is how this entire mass of dissatisfaction originates.
 
 ### The Arising of the Tathāgata
@@ -750,7 +750,7 @@ experience — pleasant, unpleasant, or mixed — they do not approve of it, do 
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
 ceases. With the quenching of relishing, grasping ceases; with the quenching of
 grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
+the quenching of birth, aging and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
@@ -766,7 +766,7 @@ experience — pleasant, unpleasant, or mixed — they do not approve of it, do 
 welcome it, do not keep clinging to it. As a result, the relishing of feeling
 ceases. With the quenching of relishing, grasping ceases; with the quenching of
 grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, ageing and death, sorrow, lamentation, pain, distress,
+the quenching of birth, aging and death, sorrow, lamentation, pain, distress,
 and despair cease. This is how this entire mass of dissatisfaction ceases.
 
 Bhikkhus, hold this brief statement on release through the ending of ignorant

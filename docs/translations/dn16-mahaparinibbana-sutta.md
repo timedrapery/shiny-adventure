@@ -1681,8 +1681,8 @@ By completely going beyond the sphere of nothingness, they enter and remain in
 the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
-By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the quenching of recognition and
+By completely going beyond the sphere of
+neither-recognition-nor-non-recognition, they enter and remain in the quenching of recognition and
 feeling. This is the eighth release.
 
 These, Ānanda, are the eight releases.
@@ -2913,8 +2913,8 @@ of a wheel-turning monarch."
 wrap it in teased cotton, and then in new cloth again. In this way they wrap
 the body in five hundred double layers. Then they place it in an iron vat of
 oil and cover it with another iron vat. They build a funeral pyre of all kinds
-of fragrant wood and cremate the body. They build a stupa for the wheel-
-turning monarch at a crossroads. That, Ānanda, is how people treat the body of
+of fragrant wood and cremate the body. They build a stupa for the
+wheel-turning monarch at a crossroads. That, Ānanda, is how people treat the body of
 a wheel-turning monarch.
 
 Ānanda, the Tathāgata's body should be treated the way people treat the body
@@ -3030,8 +3030,8 @@ falls silent.
 
 These, bhikkhus, are the four amazing and incredible qualities in Ānanda.
 
-Bhikkhus, there are these four amazing and incredible qualities in a wheel-
-turning monarch. What are the four?
+Bhikkhus, there are these four amazing and incredible qualities in a
+wheel-turning monarch. What are the four?
 
 If an assembly of aristocrats goes to see the wheel-turning monarch, they are
 delighted by the sight of him. If the wheel-turning monarch speaks there, they
@@ -3092,8 +3092,8 @@ will honor the Tathāgata's body."
 "Do not say that, Ānanda. Do not say that it is a little town, a jungle town,
 a branch town.
 
-Ānanda, once upon a time there was a king named Mahāsudassana. He was a wheel-
-turning monarch, a just and righteous king. He had conquered the four corners
+Ānanda, once upon a time there was a king named Mahāsudassana. He was a
+wheel-turning monarch, a just and righteous king. He had conquered the four corners
 of the land, brought stability to the country, and possessed the seven
 treasures. Ānanda, this Kusinārā was King Mahāsudassana's royal capital, named
 Kusāvatī. It was twelve leagues long from east to west, and seven leagues wide
@@ -3401,9 +3401,9 @@ theme, he entered the fourth mental theme. Emerging from the fourth mental
 theme, he entered the sphere of boundless space. Emerging from the sphere of
 boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
-from the sphere of nothingness, he entered the sphere of neither-recognition-
-nor-non-recognition. Emerging from the sphere of neither-recognition-nor-non-
-recognition, he entered the quenching of recognition and feeling.
+from the sphere of nothingness, he entered the sphere of
+neither-recognition-nor-non-recognition. Emerging from the sphere of
+neither-recognition-nor-non-recognition, he entered the quenching of recognition and feeling.
 
 Then Venerable Ānanda said to Venerable Anuruddha: "Venerable Anuruddha, the
 Buddha has reached final nibbāna."
@@ -3598,8 +3598,8 @@ monarch?"
 they wrap it in teased cotton, and then in new cloth again. In this way they
 wrap the body in five hundred double layers. Then they place it in an iron vat
 of oil and cover it with another iron vat. They build a funeral pyre of all
-kinds of fragrant wood and cremate the body. They build a stupa for the wheel-
-turning monarch at a crossroads. That, Vāseṭṭhas, is how people treat the body
+kinds of fragrant wood and cremate the body. They build a stupa for the
+wheel-turning monarch at a crossroads. That, Vāseṭṭhas, is how people treat the body
 of a wheel-turning monarch.
 
 Vāseṭṭhas, the Tathāgata's body should be treated the way people treat the

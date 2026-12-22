@@ -97,7 +97,7 @@ heart, and exerts themselves:
 - so that arisen harmful, unwholesome qualities are abandoned
 - so that unarisen wholesome qualities arise
 - so that arisen wholesome qualities remain, do not fade, grow, expand,
-  develop, and come to fulfilment
+  develop, and come to fulfillment
 
 This is called right effort.
 

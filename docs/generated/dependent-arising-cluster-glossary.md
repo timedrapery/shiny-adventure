@@ -13,7 +13,7 @@
 | upādāna | grasping | taking personally, ignorantly holding, clinging, fuel, appropriation | attachment, desire |
 | bhava | becoming | being, existence, state of existence, form of becoming, development, well-being, prosperity | life |
 | jāti | birth | rebirth, conception, arising | mere biological birth |
-| jarāmaraṇa | ageing and dying | aging-and-death, old age and death | mortality |
+| jarāmaraṇa | aging and dying | aging-and-death, old age and death | mortality |
 | paccaya | condition | support, conditioning factor | cause |
 | nirodha | quenching | ending, cessation, discontinuity, stop, cease | annihilation, wearing away, mere cessation |
 | paṭiccasamuppāda | dependent arising | dependent origination, dependent co-arising | chain of causation |

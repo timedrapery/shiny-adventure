@@ -135,7 +135,7 @@ reordered.
 ## Practice Clarifications
 
 - The discourse's argument is that restraint is not only a restriction on the
-  person practising it. Every being who might have been killed, robbed,
+  person practicing it. Every being who might have been killed, robbed,
   betrayed, lied to, or endangered by someone drunk is given something
   concrete: they no longer have to fear this person. That is why the five
   abstentions are called gifts rather than rules.

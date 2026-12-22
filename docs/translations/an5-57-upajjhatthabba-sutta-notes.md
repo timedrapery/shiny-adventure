@@ -28,9 +28,9 @@ readability status that govern the
 - `itthiyā vā purisena vā gahaṭṭhena vā pabbajitena vā` is `whether by a
   woman or a man, by a householder or a renunciant`. `pabbajita` is
   `renunciant` (its record).
-- `jarādhamma`, `byādhidhamma`, and `maraṇadhamma` are `subject to ageing`,
-  `subject to illness`, and `subject to death`. `ageing` follows MN 26 and
-  the `jarāmaraṇa` record's `ageing and dying`. `anatīta` is `have not gone
+- `jarādhamma`, `byādhidhamma`, and `maraṇadhamma` are `subject to aging`,
+  `subject to illness`, and `subject to death`. `aging` follows MN 26 and
+  the `jarāmaraṇa` record's `aging and dying`. `anatīta` is `have not gone
   beyond`.
 - `sabbehi me piyehi manāpehi nānābhāvo vinābhāvo` is `I will be parted and
   separated from all that is dear and loved`, the wording DN 16 uses for the
@@ -70,13 +70,13 @@ readability status that govern the
 
 - The five reflections are for everyone. The text says so in every line:
   women and men, householders and renunciants.
-- Each reflection has a target. Ageing works on the pride of youth, illness
+- Each reflection has a target. Aging works on the pride of youth, illness
   on the pride of health, death on the pride of being alive, separation on
   desire and passion for loved ones, and ownership of action on bad conduct
   itself.
 - The second half turns the reflection outward. Seeing that every being
   shares these facts is what makes the path arise. In the verses the same
-  seeing removes the disgust an ordinary person feels at ageing, illness, and
+  seeing removes the disgust an ordinary person feels at aging, illness, and
   death.
 
 ## Wording Revision: 2026-12-20

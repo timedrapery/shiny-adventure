@@ -44,10 +44,10 @@ source-audit calls, and edition notes that govern it.
   wealthy family` (`uḷārabhogakula`).
 - `ñāto yasassī` is `well known and famous`; `appaññātā appesakkhā` is
   `unknown and of little account`.
-- The four requisites are `robes, alms food, lodgings, and medicines and
+- The four requisites are `robes, almsfood, lodgings, and medicines and
   supplies for the sick`.
 - The ascetic practices are given in plain English: `lives in the forest`
-  (`āraññika`), `wears rag robes` (`paṁsukūlika`), `eats only alms food`
+  (`āraññika`), `wears rag robes` (`paṁsukūlika`), `eats only almsfood`
   (`piṇḍapātika`), `lives at the root of a tree` (`rukkhamūlika`), `lives in a
   charnel ground` (`sosānika`), `lives in the open air` (`abbhokāsika`),
   `never lies down` (`nesajjika`), `sleeps wherever a bed is set out`

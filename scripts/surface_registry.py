@@ -1382,7 +1382,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "an5_57": ReaderMeta(
         "Upajjhatthabba Sutta", 2, 12,
-        "Five facts to reflect on often: ageing, illness, death, separation "
+        "Five facts to reflect on often: aging, illness, death, separation "
         "from loved ones, and owning your actions.",
         reader_title="Five Things to Reflect On Often",
     ),
@@ -1429,7 +1429,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "mn7": ReaderMeta(
         "Vattha Sutta", 2, 19,
-        "A mind is like cloth: dye it while it is dirty and the colour comes "
+        "A mind is like cloth: dye it while it is dirty and the color comes "
         "out wrong. Ethics introduced through a simile instead of a rule list.",
         reader_title="The Dirty Cloth",
     ),
@@ -1539,7 +1539,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Dutiyasāriputta Sutta", 2, 36,
         "What leads to the path, in four ordinary steps: find good "
         "company, hear the teaching, attend to it carefully, then "
-        "practise in line with it. The first step is social, not inward.",
+        "practice in line with it. The first step is social, not inward.",
         reader_title="Four Steps That Lead to the Path",
     ),
     "an11_9": ReaderMeta(

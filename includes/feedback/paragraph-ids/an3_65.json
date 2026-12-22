@@ -1,6 +1,6 @@
 {
   "surface_key": "an3_65",
-  "body_sha256": "e57fb16685647e6b83796140efaa367933eced394e36163d3aeb1cbc9f2e4cb5",
+  "body_sha256": "0a6b56a9d1e07e67c6e92045c622e2c393bc86c877f7aff307368a63abeb898a",
   "next_id": 64,
   "passages": [
     {
@@ -358,12 +358,13 @@
     },
     {
       "id": "p047",
-      "fingerprint": "63a79435b1da7683",
+      "fingerprint": "1684763cb04434d7",
       "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance",
-      "preview": "They pervade one direction with a heart filled with kindness towards ot…",
+      "preview": "They pervade one direction with a heart filled with kindness toward oth…",
       "previous_fingerprints": [
         "029478f1461beabf",
-        "e0a2e73dc7e48345"
+        "e0a2e73dc7e48345",
+        "63a79435b1da7683"
       ]
     },
     {

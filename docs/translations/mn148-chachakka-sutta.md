@@ -530,8 +530,8 @@ feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
 tongue-contact, feeling, and ignorant wanting; and for body,
 tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
-They become disenchanted with mind, with things, with mind-knowing, with mind-
-contact, with feeling, and with ignorant wanting.
+They become disenchanted with mind, with things, with mind-knowing, with
+mind-contact, with feeling, and with ignorant wanting.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.

@@ -39,7 +39,7 @@ developed the following pernicious view: "As I understand the Buddha's
 teaching, the obstructing qualities named by the Buddha do not obstruct anyone
 who engages in them."
 
-Several bhikkhus heard this rumour. They went to the bhikkhu Ariṭṭha and said:
+Several bhikkhus heard this rumor. They went to the bhikkhu Ariṭṭha and said:
 "Is it really true, Reverend Ariṭṭha, that you hold this pernicious view: 'As I
 understand the Buddha's teaching, the obstructing qualities named by the Buddha
 do not obstruct anyone who engages in them'?"

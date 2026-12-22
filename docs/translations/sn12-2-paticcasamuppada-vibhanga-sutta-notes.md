@@ -49,7 +49,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The `jātipaccayā jarāmaraṇaṁ ...` line keeps `birth` rather than narrowing
   to `rebirth`, in line with the current dependent-arising brief.
 - The `upādāna` definition uses the governed compound defaults now active in
-  the fourfold framework, harmonised on the headword: `grasping at sensuality`, `grasping at views`, `grasping at habits and observances`, and `grasping at self-doctrine`.
+  the fourfold framework, harmonized on the headword: `grasping at sensuality`, `grasping at views`, `grasping at habits and observances`, and `grasping at self-doctrine`.
 - The `taṇhākāyā` list keeps the headword audible as `ignorant wanting` rather
   than reverting to generic craving-language by habit.
 - `nāma` is rendered as `feeling, recognition, intention, contact, and

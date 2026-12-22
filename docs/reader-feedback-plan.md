@@ -155,7 +155,7 @@ number allocated per surface (`p001`, `p002`, ...) and are never reused.
 map:
 
 - an unchanged passage (same normalized text) keeps its id, wherever it moved;
-- an edited passage that sits between the same neighbours keeps its id, and
+- an edited passage that sits between the same neighbors keeps its id, and
   its fingerprint is updated; the old fingerprint is kept in the map's
   history so feedback recorded against it is still identifiable;
 - a split: the first part keeps the id, later parts get new ids with
@@ -211,7 +211,7 @@ All nine steps are done.
 5. Service: migrations, validation, submissions, admin queue, sessions,
    export, operations commands, tests.
 6. Evidence staging script and tests.
-7. Browser tests for the reader behaviour against the running service.
+7. Browser tests for the reader behavior against the running service.
 8. Documentation: system guide, operator procedures, facilitator guide,
    changelog, script index, roadmap cross-links.
 9. Full verification suite, strict site build, rendered checks.

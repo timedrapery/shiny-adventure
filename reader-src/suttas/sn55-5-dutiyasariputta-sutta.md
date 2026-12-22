@@ -78,21 +78,21 @@ The fifth discourse is finished.
 <dt><dfn>noble eightfold path</dfn></dt>
 <dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
 <dt><dfn>right action</dfn></dt>
-<dd>Acting without harming -- a factor of the eightfold path.</dd>
+<dd>Acting without harming — a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; -- the underlying motivation a person brings to their actions.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; — the underlying motivation a person brings to their actions.</dd>
 <dt><dfn>right collectedness</dfn></dt>
 <dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right effort</dfn></dt>
-<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.</dd>
+<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.</dd>
 <dt><dfn>right livelihood</dfn></dt>
-<dd>Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.</dd>
+<dd>Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.</dd>
 <dt><dfn>right remembering</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; -- keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; — keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
 <dt><dfn>right speech</dfn></dt>
-<dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
+<dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
-<dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>wise attention</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;yoniso manasikāra&quot;: paying attention in a way that leads somewhere worthwhile; paying attention to dissatisfaction.</dd>
 </dl>
@@ -122,11 +122,11 @@ The fifth discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
-*[right action]: Acting without harming -- a factor of the eightfold path.
-*[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[right action]: Acting without harming — a factor of the eightfold path.
+*[right attitude]: This project's rendering of the path factor usually translated "right intention" — the underlying motivation a person brings to their actions.
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
-*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
-*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
-*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
-*[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
-*[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.
+*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.
+*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
+*[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.

@@ -48,11 +48,11 @@ source-audit calls, and edition notes that govern it.
 - The recurring consequence clause `atthi, mālukyaputta, jāti, atthi
   jarāmaraṇaṁ, atthi soka-parideva-dukkha-domanassupāyāsā, yesāhaṁ
   diṭṭheva dhamme nirodhaṁ paññapemi` is rendered "there is still birth,
-  ageing and death, sorrow, lamentation, pain, distress, and despair — and it
+  aging and death, sorrow, lamentation, pain, distress, and despair — and it
   is the ending of these, here and now, that I declare." This reuses the
   exact five-term rendering of `soka-parideva-dukkha-domanassa-upāyāsa`
   ("sorrow, lamentation, pain, distress, and despair") already governed in
-  MN 141, MN 9, MN 38, and SN 12.15, and the "birth... ageing and death"
+  MN 141, MN 9, MN 38, and SN 12.15, and the "birth... aging and death"
   pairing already governed in MN 38 and SN 12.15.
 - The seven-term formula `na etaṁ atthasaṁhitaṁ, na etaṁ ādibrahmacariyakaṁ,
   na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na

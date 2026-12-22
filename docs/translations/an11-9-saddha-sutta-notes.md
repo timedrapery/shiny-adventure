@@ -96,8 +96,8 @@ have sufficient lexicon coverage:
   `yassa te nābhijānāma, yampi nissāya jhāyasī` — "we do not know that of
   you, the basis on which you think like this" — is rendered `We do not
   understand / on what your thinking stands`, which preserves the `nissāya`
-  (basis, dependence) without requiring the reader to hold the full eleven-
-  item list in mind.
+  (basis, dependence) without requiring the reader to hold the full
+  eleven-item list in mind.
 - The sutta's name in the Bilara root text is `Saddhasutta` (Saddha =
   faith/confidence used as a personal name). Some editions and translators
   use `Sandha`. This surface follows the Bilara root text: the bhikkhu is

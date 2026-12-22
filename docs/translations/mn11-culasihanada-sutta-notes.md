@@ -33,7 +33,7 @@ source-audit calls, and edition notes that govern it.
 - `niṭṭhā` is rendered `goal`. Ungoverned. The question the discourse turns on
   is whether there is one goal or many, and `culmination` or `consummation`
   would obscure a plain question.
-- `anuruddhappaṭiviruddha` is rendered `favours and opposes`, reusing the
+- `anuruddhappaṭiviruddha` is rendered `favors and opposes`, reusing the
   wording already used in MN 38 and MN 26 for the same pair.
 - `paritassati` is rendered `is agitated`. Ungoverned.
 - The closing formula reuses the governed `there is no more of this state of
@@ -58,7 +58,7 @@ source-audit calls, and edition notes that govern it.
   all four members to carry its appropriative force, so the two `clinging`
   defaults were out of compliance with a rule the family already recorded.
 
-  The family was harmonised in one pass. The list now reads:
+  The family was harmonized in one pass. The list now reads:
 
   > taking sensuality personally, taking views personally, taking habits and
   > observances personally, and taking self-doctrine personally

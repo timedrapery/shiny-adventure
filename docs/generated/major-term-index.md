@@ -129,7 +129,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
 | [janati](../../terms/major/janati.json) | jānāti | knows | stable | core-doctrine, core-practice, translation-sensitive, knowledge-cluster, verbal-knowing-cluster |
-| [jaramarana](../../terms/major/jaramarana.json) | jarāmaraṇa | ageing and dying | stable | core-doctrine, dependent-origination, four-noble-truths |
+| [jaramarana](../../terms/major/jaramarana.json) | jarāmaraṇa | aging and dying | stable | core-doctrine, dependent-origination, four-noble-truths |
 | [jati](../../terms/major/jati.json) | jāti | birth | stable | core-doctrine, dependent-origination, four-noble-truths |
 | [jhana](../../terms/major/jhana.json) | jhāna | mental theme | reviewed | core-practice, core-doctrine, meditative-development, jhana-factors |
 | [jhayati](../../terms/major/jhayati.json) | jhāyati | think like this | reviewed | core-practice, meditative-development, translation-sensitive |
@@ -148,7 +148,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [kamacchanda](../../terms/major/kamacchanda.json) | kāmacchanda | wishful thinking | stable | core-practice, meditative-development, mental-qualities, translation-sensitive |
 | [kamma](../../terms/major/kamma.json) | kamma | action | reviewed | core-doctrine, causality, ethics |
 | [kamupadana](../../terms/major/kamupadana.json) | kāmupādāna | grasping at sensuality | stable | core-doctrine, dependent-origination, mental-qualities, translation-sensitive |
-| [karuna](../../terms/major/karuna.json) | karuṇā | kindness towards others | stable | core-practice, mental-qualities, meditative-development |
+| [karuna](../../terms/major/karuna.json) | karuṇā | kindness toward others | stable | core-practice, mental-qualities, meditative-development |
 | [kaya-vinnana](../../terms/major/kaya-vinnana.json) | kāyaviññāṇa | body-knowing | reviewed | sense-fields, core-doctrine |
 | [kaya](../../terms/major/kaya.json) | kāya | body | reviewed | core-doctrine, core-practice, embodiment |
 | [kayagata-sati](../../terms/major/kayagata-sati.json) | kāyagatā sati | kāyagatā sati | reviewed | core-practice, meditative-development |

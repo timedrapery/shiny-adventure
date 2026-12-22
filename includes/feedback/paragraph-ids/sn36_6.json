@@ -1,6 +1,6 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "35fb72cda2b0a9233bdb1c7435ca70edc233c31d6094179432bb02e0afbabab7",
+  "body_sha256": "45927cee251090cf5692206526b96c0f0d282125bcf1ba65a75710c904218f62",
   "next_id": 39,
   "passages": [
     {
@@ -150,10 +150,12 @@
     },
     {
       "id": "p019",
-      "fingerprint": "6a54231aeb7b99e4",
+      "fingerprint": "cff7a42693231bf9",
       "section": "Two Arrows",
       "preview": "Bhikkhus, this is what it means to call someone an unlearned ordinary p…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "6a54231aeb7b99e4"
+      ]
     },
     {
       "id": "p020",
@@ -250,10 +252,12 @@
     },
     {
       "id": "p031",
-      "fingerprint": "86afcb5cabe6d4ce",
+      "fingerprint": "1b4678f12b090bec",
       "section": "One Arrow",
       "preview": "Bhikkhus, this is what it means to call someone a learned noble discipl…",
-      "previous_fingerprints": []
+      "previous_fingerprints": [
+        "86afcb5cabe6d4ce"
+      ]
     },
     {
       "id": "p032",

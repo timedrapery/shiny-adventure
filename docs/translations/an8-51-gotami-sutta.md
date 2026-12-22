@@ -127,11 +127,11 @@ once-returning, the fruit of non-returning, or the fruit of arahantship?"
 
 "They are able, Ānanda. Women who go forth from home into homelessness in
 the teaching and discipline proclaimed by the Tathāgata are able to realize
-the fruit of stream-entry, the fruit of once-returning, the fruit of non-
-returning, and the fruit of arahantship."
+the fruit of stream-entry, the fruit of once-returning, the fruit of
+non-returning, and the fruit of arahantship."
 
-"Bhante, if women who go forth are able to realize the fruit of stream-
-entry, the fruit of once-returning, the fruit of non-returning, and the
+"Bhante, if women who go forth are able to realize the fruit of
+stream-entry, the fruit of once-returning, the fruit of non-returning, and the
 fruit of arahantship, then consider how much Mahāpajāpatī Gotamī did for the
 Buddha. She is the Buddha's mother's sister. She raised him, brought him up,
 and gave him milk. When the Buddha's mother died, she nursed him at her own

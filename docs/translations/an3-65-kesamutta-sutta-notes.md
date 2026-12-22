@@ -36,7 +36,7 @@ source-audit calls, and edition notes that govern it.
   related but distinct: `rāga` (passion) names the affective pull toward
   pleasure; `lobha` (greed) names the acquisitive grasping that results.
   In AN 3.65 the three roots `lobha / dosa / moha` are used in their active,
-  behavioural sense — they are what overwhelms (`abhibhūto`) the person and
+  behavioral sense — they are what overwhelms (`abhibhūto`) the person and
   takes over the heart, leading to misconduct.
 - `dosa` is rendered `aversion` (house default). In the brahmavihāra
   description that follows the three-roots analysis, `byāpāda` (ill
@@ -54,7 +54,7 @@ source-audit calls, and edition notes that govern it.
   `discernment`, the adjectival noun `viññū` is rendered "those with
   discernment" — maintaining family coherence.
 - `mettā` is rendered `friendliness` (major lexicon entry). `Karuṇā` is
-  rendered `kindness towards others` (major). `Muditā` is rendered `gladness`
+  rendered `kindness toward others` (major). `Muditā` is rendered `gladness`
   (major). `Upekkhā` is rendered `dynamic balance` (major). These four
   brahmavihāra terms use their established house renderings.
 - The brahmavihāra formula — `ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ,
@@ -105,7 +105,7 @@ source-audit calls, and edition notes that govern it.
 - `kusala` → `wholesome` (major)
 - `akusala` → `unwholesome` (major)
 - `mettā` → `friendliness` (major)
-- `karuṇā` → `kindness towards others` (major)
+- `karuṇā` → `kindness toward others` (major)
 - `muditā` → `gladness` (major)
 - `upekkhā` → `dynamic balance` (major)
 - `citta` → `heart` (major)

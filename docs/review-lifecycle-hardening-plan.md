@@ -1,7 +1,7 @@
 # Review Lifecycle Hardening Plan
 
 Scope for the phase that ends with the three-text newcomer pilot running with
-real participants. Recorded before implementation so the intended behaviour is
+real participants. Recorded before implementation so the intended behavior is
 reviewable separately from the code.
 
 The goal this serves: readers, not green checks. Automated agreement between
@@ -11,14 +11,14 @@ real human evidence or keeps a gate honest about what it actually proves.
 
 ## 1. Allow a legitimate review after the translation changes
 
-**Current behaviour** (reproduced against `collect_failures` on `129136b`): a
+**Current behavior** (reproduced against `collect_failures` on `129136b`): a
 participant label must be unique across a surface's whole history, and that
 check runs before evidence for superseded bodies is filtered out. An earlier
 review by `R1` plus a review of the revised body by the same `R1` reports
 `duplicate participant R1`. The protocol tells contributors to keep the old
 record and repeat the affected review, so the documented workflow is blocked.
 
-**Intended behaviour.**
+**Intended behavior.**
 
 - Uniqueness is per body version: one record per participant per
   `body_sha256`. A second record for the same participant and the same body is
@@ -38,7 +38,7 @@ Read-aloud and newcomer evidence carry the `body_sha256` they were gathered
 against. Source fidelity still records only a date and an evidence file, so a
 sign-off stays `complete` across later edits to the translation.
 
-**Intended behaviour.** A completed source-fidelity review records the
+**Intended behavior.** A completed source-fidelity review records the
 `body_sha256` it reviewed, exactly as the other two gates do, and stops
 counting when the body changes.
 
@@ -69,7 +69,7 @@ disagreement, and the contributor documentation presented it as the normal step
 after repairs. The same keystroke that dropped resolved groups could silently
 accept a newly introduced one.
 
-**Intended behaviour.** Cleanup and acknowledgement become two operations:
+**Intended behavior.** Cleanup and acknowledgement become two operations:
 
 - `--prune-baseline` removes resolved entries only. It refuses to run while
   regressions are present and says which groups are blocking.

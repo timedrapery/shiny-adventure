@@ -296,7 +296,7 @@ qualities; they make an effort, arouse energy, take hold of the heart, and
 exert themselves. They generate wise wanting for the abandoning of arisen
 harmful, unwholesome qualities, for the arising of unarisen wholesome
 qualities, and for the continuation, non-confusion, increase, abundance,
-development, and fulfilment of arisen wholesome qualities; they make an
+development, and fulfillment of arisen wholesome qualities; they make an
 effort, arouse energy, take hold of the heart, and exert themselves. And many
 of my disciples live in it having reached the end and perfection of higher
 knowing.
@@ -370,8 +370,8 @@ By completely going beyond the sphere of nothingness, they enter and remain in
 the sphere of neither-recognition-nor-non-recognition. This is the seventh
 release.
 
-By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the quenching of recognition and
+By completely going beyond the sphere of
+neither-recognition-nor-non-recognition, they enter and remain in the quenching of recognition and
 feeling. This is the eighth release.
 
 And many of my disciples live in it having reached the end and perfection of

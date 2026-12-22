@@ -103,7 +103,7 @@ python scripts/generate_reader.py --write
 The alignment rules, in order of precedence:
 
 1. An unchanged passage keeps its id wherever it moved.
-2. An edited passage between the same neighbours keeps its id; its previous
+2. An edited passage between the same neighbors keeps its id; its previous
    fingerprint is kept in `previous_fingerprints`.
 3. One passage that became several: the first part keeps the id, the rest get
    new ids with `split_from`.
@@ -152,7 +152,7 @@ suttas so repeated confusion about one rendering can be raised as a lexicon
 question through the normal term-record process rather than patched locally.
 
 The service has no automated triage. If any is added later it must be advisory
-only, must never hide or summarise away the original response, and must never
+only, must never hide or summarize away the original response, and must never
 take a lifecycle step or an assessment by itself.
 
 ## Public feedback and formal evidence

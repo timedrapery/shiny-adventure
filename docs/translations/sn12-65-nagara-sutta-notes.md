@@ -24,7 +24,7 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- **The chain follows SN 12.2 exactly.** `jarāmaraṇa` is `ageing and dying`,
+- **The chain follows SN 12.2 exactly.** `jarāmaraṇa` is `aging and dying`,
   `upādāna` `grasping`, `taṇhā` `ignorant wanting`, `saḷāyatana`
   `the six fields of experience`, `nāmarūpa` `name-and-form`, `viññāṇa`
   `knowing`, and `saṅkhārā` `putting things together`.

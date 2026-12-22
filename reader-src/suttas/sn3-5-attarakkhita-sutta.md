@@ -78,7 +78,7 @@ protection is inside, not outside. So they protect themselves."
 <dt><dfn>conscience</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;hiri&quot;: self-respect. It does not mean guilt or toxic shame.</dd>
 <dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
+<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 </dl>
 </details>
 
@@ -108,4 +108,4 @@ protection is inside, not outside. So they protect themselves."
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[conscience]: This project's rendering of "hiri": self-respect. It does not mean guilt or toxic shame.
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.

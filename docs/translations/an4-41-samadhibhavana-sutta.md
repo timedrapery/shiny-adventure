@@ -128,6 +128,6 @@ Puṇṇaka's Question:
 > Having weighed the high and the low in the world,
 > stirred by nothing anywhere in the world,
 > peaceful, smokeless, untroubled, without longing,
-> that person has crossed over birth and ageing, I say."
+> that person has crossed over birth and aging, I say."
 
 The first discourse is finished.

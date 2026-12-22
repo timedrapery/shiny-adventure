@@ -19,7 +19,7 @@
 - `taṇhāpaccayā upādānaṃ` -> ignorant wanting is the condition for grasping
 - `upādānapaccayā bhavo` -> grasping is the condition for becoming
 - `bhavapaccayā jāti` -> becoming is the condition for birth
-- `jātipaccayā jarāmaraṇaṃ` -> birth is the condition for ageing and dying
+- `jātipaccayā jarāmaraṇaṃ` -> birth is the condition for aging and dying
 
 ## Reverse Quenching Guide
 

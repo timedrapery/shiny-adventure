@@ -31,7 +31,7 @@ calls, and edition notes that govern it.
 - `asava` remains `outflow`; the named compounds stay `sensual outflow`,
   `outflow of becoming`, and `outflow of ignorance`.
 - `metta`, `karuna`, `mudita`, and `upekkha` remain `friendliness`, `kindness
-  towards others`, `gladness`, and `dynamic balance`.
+  toward others`, `gladness`, and `dynamic balance`.
 - The Buddha, Dhamma, and Sangha recollection formulas follow the existing DN 2
   voice where possible, with only local adjustments needed by the MN 7 frame.
 

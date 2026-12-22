@@ -44,7 +44,7 @@ make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting for the continuation, non-confusion, increase,
-abundance, development, and fulfilment of arisen wholesome qualities; they
+abundance, development, and fulfillment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
@@ -63,7 +63,7 @@ directness of heart, this is called collectedness through energy.
 
 They generate wise wanting for the non-arising of unarisen ... they generate
 wise wanting for the continuation, non-confusion, increase, abundance,
-development, and fulfilment of arisen wholesome qualities; they make an effort,
+development, and fulfillment of arisen wholesome qualities; they make an effort,
 arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
@@ -82,7 +82,7 @@ heart.
 
 They generate wise wanting for the non-arising of unarisen harmful ... they
 generate wise wanting for the continuation, non-confusion, increase, abundance,
-development, and fulfilment of arisen wholesome qualities; they make an effort,
+development, and fulfillment of arisen wholesome qualities; they make an effort,
 arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
@@ -102,7 +102,7 @@ investigation.
 They generate wise wanting for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves ... they generate wise wanting for the continuation,
-non-confusion, increase, abundance, development, and fulfilment of arisen
+non-confusion, increase, abundance, development, and fulfillment of arisen
 wholesome qualities; they make an effort, arouse energy, take hold of the
 heart, and exert themselves.
 

@@ -105,15 +105,15 @@ that.' Putting the practice first, they do not praise themselves or put others
 down because of being well known. Bhikkhus, this too is a quality of a good
 person.
 
-Furthermore, bhikkhus, a bad person receives robes, alms food, lodgings, and
-medicines and supplies for the sick. They reflect: 'I receive robes, alms food,
+Furthermore, bhikkhus, a bad person receives robes, almsfood, lodgings, and
+medicines and supplies for the sick. They reflect: 'I receive robes, almsfood,
 lodgings, and medicines and supplies for the sick, but these other bhikkhus do
 not.' Because of what they receive, they praise themselves and put others down.
 Bhikkhus, this too is a quality of a bad person.
 
 But a good person reflects: 'It is not because of what someone receives that
 qualities of greed, aversion, or delusion come to an end. Even if someone does
-not receive robes, alms food, lodgings, and medicines and supplies for the
+not receive robes, almsfood, lodgings, and medicines and supplies for the
 sick, if they practice in line with the Dhamma, practice properly, and live in
 line with the Dhamma, they are honored and praised for that.' Putting the
 practice first, they do not praise themselves or put others down because of
@@ -187,17 +187,17 @@ that.' Putting the practice first, they do not praise themselves or put others
 down because of wearing rag robes. Bhikkhus, this too is a quality of a good
 person.
 
-Furthermore, bhikkhus, a bad person eats only alms food. They reflect: 'I eat
-only alms food, but these other bhikkhus do not.' Because of eating only alms
-food, they praise themselves and put others down. Bhikkhus, this too is a
+Furthermore, bhikkhus, a bad person eats only almsfood. They reflect: 'I eat
+only almsfood, but these other bhikkhus do not.' Because of eating only almsfood,
+they praise themselves and put others down. Bhikkhus, this too is a
 quality of a bad person.
 
-But a good person reflects: 'It is not because of eating only alms food that
+But a good person reflects: 'It is not because of eating only almsfood that
 qualities of greed, aversion, or delusion come to an end. Even if someone does
-not eat only alms food, if they practice in line with the Dhamma, practice
+not eat only almsfood, if they practice in line with the Dhamma, practice
 properly, and live in line with the Dhamma, they are honored and praised for
 that.' Putting the practice first, they do not praise themselves or put others
-down because of eating only alms food. Bhikkhus, this too is a quality of a
+down because of eating only almsfood. Bhikkhus, this too is a quality of a
 good person.
 
 Furthermore, bhikkhus, a bad person lives at the root of a tree. They reflect:

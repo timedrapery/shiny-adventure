@@ -73,7 +73,7 @@ nibbāna.
 
 "Bhikkhus, this is the noble truth of dissatisfaction:
 
-birth is dissatisfaction; ageing is dissatisfaction; illness is
+birth is dissatisfaction; aging is dissatisfaction; illness is
 dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain, distress,
 and despair are dissatisfaction; association with what is disliked is
 dissatisfaction; separation from what is liked is dissatisfaction; wanting

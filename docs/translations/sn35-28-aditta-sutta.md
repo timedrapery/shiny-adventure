@@ -38,7 +38,7 @@ is burning. And whatever feeling arises conditioned by eye-contact —
 whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The ear is burning. Sounds are burning. Ear-knowing is burning. Ear-contact
@@ -46,7 +46,7 @@ is burning. And whatever feeling arises conditioned by ear-contact —
 whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The nose is burning. Smells are burning. Nose-knowing is burning. Nose-contact
@@ -54,7 +54,7 @@ is burning. And whatever feeling arises conditioned by nose-contact —
 whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The tongue is burning. Tastes are burning. Tongue-knowing is burning.
@@ -62,7 +62,7 @@ Tongue-contact is burning. And whatever feeling arises conditioned by
 tongue-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The body is burning. Touches are burning. Body-knowing is burning.
@@ -70,7 +70,7 @@ Body-contact is burning. And whatever feeling arises conditioned by
 body-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 The thinking mind is burning. Ideas are burning. Mind-knowing is burning.
@@ -78,7 +78,7 @@ Mind-contact is burning. And whatever feeling arises conditioned by
 mind-contact — whether pleasant, unpleasant, or mixed — that too is burning.
 
 With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, ageing, death, sorrow, lamentation,
+the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
 pain, distress, and despair — so I say.
 
 ### Disenchantment and Release

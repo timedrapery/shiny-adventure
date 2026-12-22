@@ -69,8 +69,8 @@ readability status that govern the
 - `santo vidhūmo anīgho nirāso` is `peaceful, smokeless, untroubled, without
   longing`. `vidhūma` keeps its image: smoke is the sign of a fire, and here
   no fire of passion is burning.
-- `atāri so jātijaraṁ` is `that person has crossed over birth and ageing`.
-  `jāti` is `birth` (its record) and `jarā` follows MN 26's `ageing`.
+- `atāri so jātijaraṁ` is `that person has crossed over birth and aging`.
+  `jāti` is `birth` (its record) and `jarā` follows MN 26's `aging`.
 - The verse has no gender in English. `so` is rendered `that person`.
 
 ## Practice Clarifications

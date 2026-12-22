@@ -96,7 +96,7 @@ have sufficient lexicon coverage:
   contemporary English. Medical terms are avoided where common vocabulary
   is available.
 - The disease list in perception 4 is translated fully rather than
-  abbreviated. The Pali provides a comprehensive catalogue of bodily
+  abbreviated. The Pali provides a comprehensive catalog of bodily
   afflictions; the translation preserves this comprehensiveness as part of
   the teaching's force.
 - `pahānasaññā` is rendered `recognition through abandoning`. The genitive

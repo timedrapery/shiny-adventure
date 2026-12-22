@@ -71,7 +71,7 @@ make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting for the continuation, non-confusion, increase,
-abundance, development, and fulfilment of arisen wholesome qualities; they
+abundance, development, and fulfillment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 

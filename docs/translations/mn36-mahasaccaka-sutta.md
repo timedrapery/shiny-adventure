@@ -716,24 +716,24 @@ The Buddha said this:
 
 "Aggivessana, whoever has not abandoned the outflows that corrupt, that lead
 to renewed becoming, that bring trouble, that result in dissatisfaction, and
-that lead to birth, ageing, and death in the future, I call confused. It is
+that lead to birth, aging, and death in the future, I call confused. It is
 by not abandoning the outflows that someone is confused.
 
 "Whoever has abandoned the outflows that corrupt, that lead to renewed
 becoming, that bring trouble, that result in dissatisfaction, and that lead
-to birth, ageing, and death in the future, I call not confused. It is by
+to birth, aging, and death in the future, I call not confused. It is by
 abandoning the outflows that someone is not confused.
 
 "The Tathāgata has abandoned the outflows that corrupt, that lead to renewed
 becoming, that bring trouble, that result in dissatisfaction, and that lead
-to birth, ageing, and death in the future. He has cut them off at the root,
+to birth, aging, and death in the future. He has cut them off at the root,
 made them like a palm stump, and done away with them, so that they cannot
 arise in the future.
 
 "Just as a palm tree with its crown cut off cannot grow again, in the same
 way the Tathāgata has abandoned the outflows that corrupt, that lead to
 renewed becoming, that bring trouble, that result in dissatisfaction, and
-that lead to birth, ageing, and death in the future. He has cut them off at
+that lead to birth, aging, and death in the future. He has cut them off at
 the root, made them like a palm stump, and done away with them, so that they
 cannot arise in the future."
 

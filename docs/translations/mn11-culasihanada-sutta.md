@@ -57,7 +57,7 @@ this way.
 What four?
 
 Friends, we have confidence in the Teacher, we have confidence in the Dhamma,
-we fulfil the precepts, and our companions in the Dhamma are dear and
+we fulfill the precepts, and our companions in the Dhamma are dear and
 agreeable to us — both those who live at home and those who have gone forth.
 
 Friends, these are the four things declared by the Buddha, who knows and sees,
@@ -68,7 +68,7 @@ that we speak this way.'
 
 Bhikkhus, wanderers of other schools may say: 'Friends,
 we too have confidence in the Teacher — our own Teacher. We too have confidence
-in the Dhamma — our own Dhamma. We too fulfil the precepts — our own precepts.
+in the Dhamma — our own Dhamma. We too fulfill the precepts — our own precepts.
 Our companions in the Dhamma are dear and agreeable to us too, both those who
 live at home and those who have gone forth. So what is the distinction here,
 friends, what is the difference, what sets you and us apart?'
@@ -112,11 +112,11 @@ grasp at things, friends, not for someone who does.'
 Answering rightly, they would answer: 'That goal is for someone who
 understands, friends, not for someone who does not.'
 
-'And is that goal for someone who favours and opposes, or for someone who does
+'And is that goal for someone who favors and opposes, or for someone who does
 neither?'
 
 Answering rightly, they would answer: 'That goal is for someone who neither
-favours nor opposes, friends, not for someone who does.'
+favors nor opposes, friends, not for someone who does.'
 
 'And is that goal for someone who enjoys and delights in proliferation, or for
 someone who enjoys and delights in non-proliferation?'
@@ -140,16 +140,16 @@ Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they have passion, they have aversion, they have delusion, they
 have ignorant wanting, they grasp at things, they do not understand,
-they favour and oppose, they enjoy and delight in proliferation. They are not
-freed from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
+they favor and oppose, they enjoy and delight in proliferation. They are not
+freed from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are not freed from dissatisfaction, I say.
 
 Any renunciants or brahmins who do discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they are free of passion, free of aversion, free of delusion, free
 of ignorant wanting, they do not grasp at things, they understand, they neither
-favour nor oppose, they enjoy and delight in non-proliferation. They are freed
-from birth, ageing, and death, from sorrow, lamentation, dissatisfaction,
+favor nor oppose, they enjoy and delight in non-proliferation. They are freed
+from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
 distress, and despair. They are freed from dissatisfaction, I say.
 
 ### The Four Kinds of Grasping
@@ -197,7 +197,7 @@ has come to be.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said not to be rightly directed; confidence in the Dhamma is said not to be
-rightly directed; fulfilment of the precepts is said not to be rightly
+rightly directed; fulfillment of the precepts is said not to be rightly
 directed; and fondness for companions in the Dhamma is said not to be rightly
 directed.
 
@@ -214,7 +214,7 @@ views, of grasping at habits and observances, and of grasping at self-doctrine.
 
 Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
 said to be rightly directed; confidence in the Dhamma is said to be rightly
-directed; fulfilment of the precepts is said to be rightly directed; and
+directed; fulfillment of the precepts is said to be rightly directed; and
 fondness for companions in the Dhamma is said to be rightly directed.
 
 Why is that?

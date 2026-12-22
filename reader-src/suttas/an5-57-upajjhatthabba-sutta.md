@@ -14,7 +14,7 @@
 ## Before you read
 
 The Buddha names five facts that everyone should reflect on often. I am
-subject to ageing. I am subject to illness. I am subject to death. I will part
+subject to aging. I am subject to illness. I am subject to death. I will part
 from all that is dear to me. My actions are my own, and I will inherit
 what I do.
 
@@ -39,7 +39,7 @@ intoxication and disgust, to a holy life that does not turn back.
 "Bhikkhus, there are these five facts that should be reflected on often,
 whether by a woman or a man, by a householder or a renunciant. What five?
 
-'I am subject to ageing. I have not gone beyond ageing.' This should be
+'I am subject to aging. I have not gone beyond aging.' This should be
 reflected on often, whether by a woman or a man, by a householder or a
 renunciant.
 
@@ -60,17 +60,17 @@ related to my actions, and my actions are my refuge. Whatever action I do,
 good or bad, I will be its heir.' This should be reflected on often, whether
 by a woman or a man, by a householder or a renunciant.
 
-### Why Reflect on Ageing
+### Why Reflect on Aging
 
 And for what reason, bhikkhus, should this be reflected on often, whether by
-a woman or a man, by a householder or a renunciant: 'I am subject to ageing.
-I have not gone beyond ageing'? Bhikkhus, beings have an intoxication with
+a woman or a man, by a householder or a renunciant: 'I am subject to aging.
+I have not gone beyond aging'? Bhikkhus, beings have an intoxication with
 youth while they are young. Intoxicated by it, they engage in bad conduct by
 body, bad conduct by speech, and bad conduct by mind. When they reflect on
 this fact often, that intoxication with youth is either abandoned entirely
 or grows thin. It is for this reason, bhikkhus, that this should be
 reflected on often, whether by a woman or a man, by a householder or a
-renunciant: 'I am subject to ageing. I have not gone beyond ageing.'
+renunciant: 'I am subject to aging. I have not gone beyond aging.'
 
 ### Why Reflect on Illness
 
@@ -128,9 +128,9 @@ heir.'
 ### Not the Only One
 
 Bhikkhus, a noble disciple considers this: 'I am not alone in this. I am
-subject to ageing and have not gone beyond ageing, but wherever beings come
-and go, pass away and reappear, all beings are subject to ageing and have not
-gone beyond ageing.' When they reflect on this fact often, the path is born.
+subject to aging and have not gone beyond aging, but wherever beings come
+and go, pass away and reappear, all beings are subject to aging and have not
+gone beyond aging.' When they reflect on this fact often, the path is born.
 They pursue that path, develop it, and keep developing it. As they pursue
 that path, develop it, and keep developing it, the fetters are abandoned
 entirely and the underlying tendencies are ended.
@@ -174,7 +174,7 @@ the underlying tendencies are ended."
 
 ### In Verse
 
-"Subject to illness, subject to ageing,
+"Subject to illness, subject to aging,
 and subject to death as well:
 as things are, so are beings,
 yet ordinary people feel disgust.
@@ -203,7 +203,7 @@ The seventh discourse is finished.
 <summary>Words used in this translation (11)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>conduct</dfn></dt>
@@ -213,7 +213,7 @@ The seventh discourse is finished.
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>holy life</dfn></dt>
-<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -232,7 +232,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-57-upajjhatthabba-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8b16272a`
+- **Text last revised:** 2026-12-22 · body version `e2283d8a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.57) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -248,12 +248,12 @@ The seventh discourse is finished.
 </nav>
 
 
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
-*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[passion]: This project's rendering of "rāga": I want to get it.

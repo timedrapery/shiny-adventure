@@ -30,7 +30,7 @@ FLAGGED_PATTERNS: dict[str, re.Pattern[str]] = {
     "mental theme equanimous wording": re.compile(r"\bequanimous,\s+remembering\b|\bpurity\s+of\s+equanimity\b"),
     "mental theme third saying": re.compile(r"dynamic\s+balance\s+and\s+remembering\s+stays\s+(?:at\s+ease|satisfied)"),
     "mental theme fourth wording": re.compile(r"fourth\s+mental\s+theme,?\s+(?:—\s+|:\s+)?(?:without\s+discomfort|neither\s+satisfaction\s+nor\s+distress|neither\s+painful\s+nor\s+pleasant|which\s+is\s+neither)"),
-    "friendliness formula heart wording": re.compile(r"\bheart\s+(?:accompanied\s+by|imbued\s+with)\s+(?:friendliness|kindness\s+towards\s+others|gladness|dynamic\s+balance)\b"),
+    "friendliness formula heart wording": re.compile(r"\bheart\s+(?:accompanied\s+by|imbued\s+with)\s+(?:friendliness|kindness\s+towards?\s+others|gladness|dynamic\s+balance)\b"),
     "friendliness formula qualities": re.compile(r"expansive,\s+boundless,\s+without\s+enmity|grown\s+great,\s+measureless|immeasurable,\s+free\s+of\s+enmity"),
     "observing feelings in relation to feelings": re.compile(
         r"observing\s+feelings\s+in\s+relation\s+to\s+feelings"

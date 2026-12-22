@@ -52,7 +52,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   disgusted`.
 - `ākāso na katthaci patiṭṭhito` is `space is not established anywhere`.
 - The six further practices use their records: `mettā` `friendliness`,
-  `karuṇā` `kindness towards others`, `muditā` `gladness`, `upekkhā` `dynamic
+  `karuṇā` `kindness toward others`, `muditā` `gladness`, `upekkhā` `dynamic
   balance`, `asubha` `what is unattractive`, and `aniccasaññā` `the
   recognition of impermanence`. What each gives up: `byāpāda` `ill will`,
   `vihesā` `cruelty`, `arati` `discontent`, `paṭigha` `resistance`, `rāga`

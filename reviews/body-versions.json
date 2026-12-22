@@ -2,40 +2,40 @@
   "_comment": "One record per translation surface: the SHA-256 of its published translation body and the date that body was last revised. The two always change together. Do not edit by hand: run `python scripts/refresh_derived.py --write` after changing a translation. Human review evidence lives in newcomer-review-ledger.json and is bound to these hashes; this file is a version record, not evidence of review.",
   "surfaces": {
     "mn1": {
-      "body_sha256": "fe7998e0dfee6450c912b5a4d4f3b68c71316246e2d52d125685c13055b0ae7a",
-      "revised_on": "2026-12-20"
+      "body_sha256": "ca60f3d8485aa73c084d1a08dddf80847e7fee0c8df241d1cdfd537f64d75289",
+      "revised_on": "2026-12-22"
     },
     "mn2": {
-      "body_sha256": "a252c69b8d9cc39e7acdca32d9ff523153651dca88649f7cb9d37e3e4ea4351c",
-      "revised_on": "2026-12-20"
+      "body_sha256": "871267f9542d7e979863b72a0cb38918dd9b041f1ceb4d981c93899d0d5783ee",
+      "revised_on": "2026-12-22"
     },
     "mn8": {
-      "body_sha256": "e169e6293f12639bf8dde643bb3e56cfe482bff376988887b092318d35edd5b1",
-      "revised_on": "2026-12-20"
+      "body_sha256": "ca6ec68c744d22468f1c85f3d8912f2f7e2babf5066493b1f6a56a1aa709e108",
+      "revised_on": "2026-12-22"
     },
     "mn7": {
-      "body_sha256": "78e7be20debed3c41b004023d69abda1974a3eb1d13c84984a4eba6761027485",
-      "revised_on": "2026-12-20"
+      "body_sha256": "367b4cdad540585a66b9c0d10e0b79a50928cd39e093d489c8a0b41f31313ad8",
+      "revised_on": "2026-12-22"
     },
     "mn9": {
-      "body_sha256": "8276268a8a2cf5121599d43a667d484281ce8f73a6bc9491dba4745192351eb0",
-      "revised_on": "2026-12-20"
+      "body_sha256": "822d4d36155208f892e9246db88b1003cffa036a534d6173477ab9831960b31a",
+      "revised_on": "2026-12-22"
     },
     "mn10": {
       "body_sha256": "06883c3f69699f0f6e1074f5cb18f51503132aba714dcfa165eaf331a0f50009",
       "revised_on": "2026-12-20"
     },
     "mn11": {
-      "body_sha256": "40d25d577fb01fdae1cb89d76a48944e701cdbc79ad5f1e22abd09fe12cc7045",
-      "revised_on": "2026-12-20"
+      "body_sha256": "13123bfb09509b53ca4e2d2b38360ace735b7b2d813b1be191252bd98c3c1b1e",
+      "revised_on": "2026-12-22"
     },
     "mn18": {
       "body_sha256": "a9ff7ff8bc6dbabadf8f0e4ce7c80f5c98b62de03df74f45192e311ffe168081",
       "revised_on": "2026-12-20"
     },
     "mn19": {
-      "body_sha256": "f60e8f46dc8e564c63fd58de87c1ae8d91d0a529016b0200cccc4e15765588c0",
-      "revised_on": "2026-12-20"
+      "body_sha256": "450ec33001aaaa3e53851e3056266df7c6508a9f2f4509a592db08b01bd938f4",
+      "revised_on": "2026-12-22"
     },
     "mn20": {
       "body_sha256": "290ef3eb2b04fe36c047ec6cd43c5a01c0068f226aedd26d0aea9752b09d8bea",
@@ -50,8 +50,8 @@
       "revised_on": "2026-12-20"
     },
     "sn14_12": {
-      "body_sha256": "052269de723818136803df726ff8a0bb7c6794a4cad8ec233901baee647f8e12",
-      "revised_on": "2026-12-20"
+      "body_sha256": "b71a6f589cd17fb533fc109d67bae4a011afd99455d0fa0206b1d571f35b409d",
+      "revised_on": "2026-12-22"
     },
     "ud4_1": {
       "body_sha256": "6ce37fd69a6c19185a51429372d04a207067ba7fd5ab2f76c882c681309ecdff",
@@ -66,8 +66,8 @@
       "revised_on": "2026-12-20"
     },
     "mn22": {
-      "body_sha256": "248618915a46afa95e76963ddf18161585d986be15400fcd8fa3a48b3ad2c86a",
-      "revised_on": "2026-12-20"
+      "body_sha256": "05a3bbb3ecc4f6d3873c108c7c2dfbdc5ac8684cb0f756cf5939d1b984fc7202",
+      "revised_on": "2026-12-22"
     },
     "sn35_238": {
       "body_sha256": "1c3fe2189f1a9b64d1bce8c338e818b976abc0a511d21d83a78075496f507d55",
@@ -78,8 +78,8 @@
       "revised_on": "2026-12-20"
     },
     "mn26": {
-      "body_sha256": "727044017d30e205e0930f592c1ec66ca3c0e8b56cd54432b60b1de5aa278512",
-      "revised_on": "2026-12-20"
+      "body_sha256": "b7a8b217671f7c73f48eb3bfec7d0383b487a0edcbd877a34c1225b3e6305d56",
+      "revised_on": "2026-12-22"
     },
     "ud5_1": {
       "body_sha256": "f19a1bf3954f22f4271c04b7bb05f6063b4e18b67ae50ba180a21b5babf42080",
@@ -130,32 +130,32 @@
       "revised_on": "2026-12-21"
     },
     "an5_43": {
-      "body_sha256": "994b6b49eae9fedda944b6c30229bf89e02b58dc6b01b3a84be0970e9a6fbfbd",
-      "revised_on": "2026-12-21"
+      "body_sha256": "6ff0e41d89bef0b2be058368dfe871c7de50901e18039c5bfe7c654f1faefba0",
+      "revised_on": "2026-12-22"
     },
     "sn3_1": {
-      "body_sha256": "b9c7b5a8dc565f4e476112165fc78dd9d05b9d855a6cb1f6d61d0eccd5c910ec",
-      "revised_on": "2026-12-21"
+      "body_sha256": "3fd99799a88f6c9213ab6edfd7a8e4feaef6642ae88d9f8519530ee4200fac1f",
+      "revised_on": "2026-12-22"
     },
     "mn36": {
-      "body_sha256": "8d7494e225c62943488abbc29da9025d9e295de1fb1236dbbe62e46ed78f21c7",
-      "revised_on": "2026-12-20"
+      "body_sha256": "3a6ee9942b3c37bca10dc411c1257b39e231d588880102cd964deeafcd9fd125",
+      "revised_on": "2026-12-22"
     },
     "mn77": {
-      "body_sha256": "7f4fb72d372f37435001f7d16f867f3785c6ab6d3251f9674b9dd683f5b4d3fb",
-      "revised_on": "2026-12-20"
+      "body_sha256": "a24ec9f7cc197218cb494e9117a5d6d12680e08f5d7da087acba9f101523963c",
+      "revised_on": "2026-12-22"
     },
     "mn38": {
-      "body_sha256": "8745c5bc152d8f9546fcfa247bb99046fef639e8e2b831479305e88d11795499",
-      "revised_on": "2026-12-20"
+      "body_sha256": "5e998b6e586eb0563777c572d5279943468d282454bb6b099cc12c08f88dcbe5",
+      "revised_on": "2026-12-22"
     },
     "mn39": {
-      "body_sha256": "555c404e95c924996456caa72dba019fd3ab735544a59600e78fc85e4ddd2b70",
-      "revised_on": "2026-12-20"
+      "body_sha256": "44aaa4a4991a7abe46721dc6234891c0c73f8d108a346c7c1dd6636336007745",
+      "revised_on": "2026-12-22"
     },
     "mn43": {
-      "body_sha256": "8fabd23fa5a74e6725ef1f5e3121117b2ba97c1146da21b0d300afaa67c4c863",
-      "revised_on": "2026-12-20"
+      "body_sha256": "d779a0d50e2b9e7ac6de63832f03e34bc95398573a382acfcb7e8e4322bc280a",
+      "revised_on": "2026-12-22"
     },
     "mn44": {
       "body_sha256": "ee3698753ae58abaa8e613c238710b6c75fa233b882a25f6b45a6280caf4ed36",
@@ -166,12 +166,12 @@
       "revised_on": "2026-12-20"
     },
     "mn62": {
-      "body_sha256": "d0d5e8a2a048cc1f6b7a44cef1ba0899f205036c2e831882b990277f16dd4451",
-      "revised_on": "2026-12-20"
+      "body_sha256": "63c3347e4eff6c22c8a47002d12ff7d83d3c4adf43e59b21a4035598be0992e0",
+      "revised_on": "2026-12-22"
     },
     "mn63": {
-      "body_sha256": "c2c3b8655d9e87190a1b95845d718e8d1b7fc3ed1ce2d49eec0de47dd8eb96b3",
-      "revised_on": "2026-12-20"
+      "body_sha256": "fb23caba6a07455a58f5702b84cd823d6b0f6a234dd193d553947ec29ad49557",
+      "revised_on": "2026-12-22"
     },
     "mn72": {
       "body_sha256": "0f1be246a4370ba41c6fc7e099254bbbecb46965ca7b7ffc8c1884e98a0212d7",
@@ -186,24 +186,24 @@
       "revised_on": "2026-12-20"
     },
     "mn86": {
-      "body_sha256": "166c4cc1bbe238cd9d4012870c2bd2c0f7c614df8f21669ac7ee338569aa488b",
-      "revised_on": "2026-12-20"
+      "body_sha256": "bb43c6082cec9ce4934ea07e4ce5a621f827b468fef91f07cf664b50ae904971",
+      "revised_on": "2026-12-22"
     },
     "mn99": {
-      "body_sha256": "2c33d91d084f221d39bf95126aaaf6dcc47d566f2dd44edaff6d3924c8fcf7b9",
-      "revised_on": "2026-12-20"
+      "body_sha256": "e41ca2e2cb78d2f0a1384ae7fa1fa9bcbc0a6122e4e8b145171c6f9a8e9192f8",
+      "revised_on": "2026-12-22"
     },
     "mn113": {
-      "body_sha256": "7ab33bbbc7df48b2794f9ca644c4c2c9e6ef3b6800ba18d14e58fedaf70621dd",
-      "revised_on": "2026-12-20"
+      "body_sha256": "60876a0f7bc4bb1a10e777e35bc5c380b920d7825712d9ea693ac69de125ac17",
+      "revised_on": "2026-12-22"
     },
     "mn117": {
       "body_sha256": "cbee3392de3dc416a1e90d1dffb9d5a3e7d8e901f43b4062212bc6eb03cfb2c3",
       "revised_on": "2026-12-20"
     },
     "mn118": {
-      "body_sha256": "a864acd5bbf808f84e2884dbf049aa35fadc56809deec910c0e44697b49e0f76",
-      "revised_on": "2026-12-20"
+      "body_sha256": "3ac568659a504e2c55317943b8b5af497fce5fc9dde3066c2ba44b8e14d02a11",
+      "revised_on": "2026-12-22"
     },
     "mn119": {
       "body_sha256": "cd439375a285e5c1b2f4ae33991d47d0cfe427dd1c2ae967367dedf31055c85b",
@@ -214,8 +214,8 @@
       "revised_on": "2026-12-20"
     },
     "mn122": {
-      "body_sha256": "6be36dd99b0a92210458f2c30c96c4345016d83ce44c91bfb3365e5381ab8bee",
-      "revised_on": "2026-12-20"
+      "body_sha256": "e5fc765285f4200b2f7669d96b853945a454c7b4347fa55cd7086da7c16d9b09",
+      "revised_on": "2026-12-22"
     },
     "mn131": {
       "body_sha256": "8f30606667f32c3c933c973e80a501d6b9c9f5ca1ce9032f60cfba3ce5aa7174",
@@ -226,48 +226,48 @@
       "revised_on": "2026-12-20"
     },
     "mn141": {
-      "body_sha256": "212f901c359eee26f68a2384ae05d0df465016cb73d5a5ef7307b533063e8fb2",
-      "revised_on": "2026-12-20"
+      "body_sha256": "ffe78a4ed038ba3992359abb5a19ffca5a5695c7a7ca5c03def4669bd6757edb",
+      "revised_on": "2026-12-22"
     },
     "mn148": {
-      "body_sha256": "c742579d925932bf8fb0aa8563fdba5c216a8e1238f3d19d27462a740d33828b",
-      "revised_on": "2026-12-20"
+      "body_sha256": "585a7d4492c0236aa7e5a7274fc33e24c1a4c602cede905a30d21525a5c9384e",
+      "revised_on": "2026-12-22"
     },
     "sn12_11": {
-      "body_sha256": "348cd6994762c555fb7666349765fde82ca02e9aa217849ad42ac8bd63cf26cf",
-      "revised_on": "2026-12-20"
+      "body_sha256": "356d1f546fdee772c338e0e5a4d36b1b2c6fe001acd4773477ce5717e5ba524f",
+      "revised_on": "2026-12-22"
     },
     "sn12_61": {
-      "body_sha256": "0bbc1a384baf75fd86be99abe15d1a92a6ab25abfa599d0bf475fbb8f949f9d7",
-      "revised_on": "2026-12-20"
+      "body_sha256": "d9c7392c857560002d857e758346e8fa292d18785ea76b7b3695a5f9b4236457",
+      "revised_on": "2026-12-22"
     },
     "sn12_15": {
-      "body_sha256": "5d8f7627c327fec31d5b28bd3b3f27a3d5c52a782342368e3babad11fc99454e",
-      "revised_on": "2026-12-20"
+      "body_sha256": "350e18c981b3e4fae91c3dfc657a74a8acd211fd66318b8e1d3be0fad46fd941",
+      "revised_on": "2026-12-22"
     },
     "sn12_44": {
-      "body_sha256": "7b6bebf3e6f88082e1b139abdb2fd9e7d2ad0554f0a94996f9d61560bc674ce7",
-      "revised_on": "2026-12-20"
+      "body_sha256": "fce556e5fa2a16fc80872bc587b8e0922f1b14c475c5b0159bcc3889fa9c44b9",
+      "revised_on": "2026-12-22"
     },
     "sn12_23": {
       "body_sha256": "11439dd53cdb40923beb10f2509ecc3797960287ff9e68970b1e10aaeada094f",
       "revised_on": "2026-12-20"
     },
     "sn12_2": {
-      "body_sha256": "6ff3d8b5c804b101bd35d4d6118d3a42a8bde6d99a35287484ad1e459152b414",
-      "revised_on": "2026-12-20"
+      "body_sha256": "62af4a04be07b9d6ba40b15f88615c508c7949bce971b1c627a803666f2e4645",
+      "revised_on": "2026-12-22"
     },
     "sn12_20": {
-      "body_sha256": "9a1be80edae795e0d99b4281b26e787236d57a2ca21bf422d1b8c173a09c064e",
-      "revised_on": "2026-12-20"
+      "body_sha256": "cdcc902ff4c2c5cbee552d96e7f7c953c5c85bae78b69844dc7a9831819fdb4d",
+      "revised_on": "2026-12-22"
     },
     "sn12_65": {
-      "body_sha256": "e5fc5bb5d4a7079a32c43fee75f189c6ff3ad32104ee2009d0f1a7f95f8bdda9",
-      "revised_on": "2026-12-20"
+      "body_sha256": "6b27c2d7212a1de52aa9bee5b75963ac2b743b4823f6b29d796eb2ce34bc22d0",
+      "revised_on": "2026-12-22"
     },
     "sn51_13": {
-      "body_sha256": "8d9b3d0f5e1e6c3e4202f989847bfaad7d232ce9bfdd570b25b03a6231515e1c",
-      "revised_on": "2026-12-20"
+      "body_sha256": "cba693b196c9b9ee22916d9a147cd9b7732e6ac15837b01a601bf51ce5eb9e69",
+      "revised_on": "2026-12-22"
     },
     "sn1_1": {
       "body_sha256": "88ae416984752a677d3ec1b16af2da325087413fa095f5ec493690da2a2beaa7",
@@ -278,8 +278,8 @@
       "revised_on": "2026-12-20"
     },
     "sn56_11": {
-      "body_sha256": "1cc16ee8334375e5b0b0567901325a3cc7fac1502335e1073b364e2674e23f4c",
-      "revised_on": "2026-12-20"
+      "body_sha256": "3a6e4af7bf82c553514755d9a332f0b73db481ba5d1b48ae4084f1a092006ef7",
+      "revised_on": "2026-12-22"
     },
     "sn56_17": {
       "body_sha256": "05dc96e1838331fdafe13b8312c68ee43a89bf0562526f52696ba6959ba62df6",
@@ -318,16 +318,16 @@
       "revised_on": "2026-12-20"
     },
     "sn22_89": {
-      "body_sha256": "feabd4bb4b16df5f62ac8d37b461816f93f6b486ad1aa9478a0ea0f84f240df0",
-      "revised_on": "2026-12-20"
+      "body_sha256": "7a2691b29a53fb3327e613cf2125a1961648118ba1d81e02b9e2ea653c0fb518",
+      "revised_on": "2026-12-22"
     },
     "sn22_86": {
       "body_sha256": "490dae8ec312520b522e136003ba07533f8600ee0483d8c6f6a774a0243d1ee7",
       "revised_on": "2026-12-20"
     },
     "sn35_28": {
-      "body_sha256": "b78cfefa5c4c64132c3d4050ee3d8cc8a9ef2d7fb257934078904fdc6b784531",
-      "revised_on": "2026-12-20"
+      "body_sha256": "0bec8e91179356a09da17bc8f20fcd127701b9dbac9b243c8dba4c822a68a5bc",
+      "revised_on": "2026-12-22"
     },
     "sn35_23": {
       "body_sha256": "3b8e1d383cb40296bf899195fb0f464d8b88599284e636b4781d6124464adb68",
@@ -342,16 +342,16 @@
       "revised_on": "2026-12-20"
     },
     "sn45_2": {
-      "body_sha256": "700166999f3882deab57e55e5a053cd00cd7a18ec831b92dda87098644b6f1f0",
-      "revised_on": "2026-12-20"
+      "body_sha256": "1c34c84aa1bc6ca5a515a872b0cdad9a93af14b64ed932b0bfbdeb4f7c5f035d",
+      "revised_on": "2026-12-22"
     },
     "sn45_8": {
-      "body_sha256": "3f7a01107e3f881b1fdf56ac86ca2c6c24f6271b6b4ca44d41a783c9ab9d2042",
-      "revised_on": "2026-12-20"
+      "body_sha256": "067f937d801b89cc98a2328e12d2ff4f9d49a6fd833a19e1fb79a4ef768f11e1",
+      "revised_on": "2026-12-22"
     },
     "sn36_6": {
-      "body_sha256": "35fb72cda2b0a9233bdb1c7435ca70edc233c31d6094179432bb02e0afbabab7",
-      "revised_on": "2026-12-20"
+      "body_sha256": "45927cee251090cf5692206526b96c0f0d282125bcf1ba65a75710c904218f62",
+      "revised_on": "2026-12-22"
     },
     "sn22_1": {
       "body_sha256": "d6632a24db5755d8ba12cbc1777267750c9de36f8121933c0b19332e2715fa48",
@@ -374,28 +374,28 @@
       "revised_on": "2026-12-18"
     },
     "sn47_6": {
-      "body_sha256": "30d48f6c915de9ba3c26aa0f972d428d0287113f11b9b1a2c990775d7d8a608b",
-      "revised_on": "2026-12-20"
+      "body_sha256": "ab05d478f1b266ce94776cf041a7850916a611f366acafd60529f13b1e408dce",
+      "revised_on": "2026-12-22"
     },
     "sn48_10": {
-      "body_sha256": "4d355605cd5858d8d16eb5c68bcf6f62933ace3913dc719e3dc1db5ae1202a6a",
-      "revised_on": "2026-12-20"
+      "body_sha256": "33b1e63ec553d56161cf68b64a94fe0b7e6aec3e658b0591ed7377deff095503",
+      "revised_on": "2026-12-22"
     },
     "an2_9": {
       "body_sha256": "b5c2faee1db36d2fd41866fda2422e1258649b9d621a8ccfcc9746faea5d4790",
       "revised_on": "2026-08-24"
     },
     "an3_65": {
-      "body_sha256": "e57fb16685647e6b83796140efaa367933eced394e36163d3aeb1cbc9f2e4cb5",
-      "revised_on": "2026-12-20"
+      "body_sha256": "0a6b56a9d1e07e67c6e92045c622e2c393bc86c877f7aff307368a63abeb898a",
+      "revised_on": "2026-12-22"
     },
     "an8_53": {
       "body_sha256": "a995ef66b030b8924d0347dec0e1faa8633bb7ef67f01b0bdee4bf79e4bd0f68",
       "revised_on": "2026-12-20"
     },
     "an6_19": {
-      "body_sha256": "da7bc5868bc5e95a2f80d688c4f6dc0fe6fe6948bbd63dfa4063b44c50529a1e",
-      "revised_on": "2026-12-20"
+      "body_sha256": "6faee6eb0b33b39f0cf6e43a1e0bfac87d0bbde0992f3d9abc961d7703b70ccc",
+      "revised_on": "2026-12-22"
     },
     "an5_14": {
       "body_sha256": "2d5d3e443f9958385c2637792b4f8b8366431671a571611cdc0daaffb4cc6d4d",
@@ -418,8 +418,8 @@
       "revised_on": "2026-12-20"
     },
     "an4_41": {
-      "body_sha256": "2b30cc47946aa609e2a453ccca0c5528a27046ff8602ea727854b85d6e4fa3b0",
-      "revised_on": "2026-12-20"
+      "body_sha256": "0bd3156b8e384118a16d828345c3c9286e0272b3e7ca8e353db317dcae0497a0",
+      "revised_on": "2026-12-22"
     },
     "an4_170": {
       "body_sha256": "f25ebc73466d8d2f3c3496a0904f49f269a4af933df435dafe0ee17fd8a76e6a",
@@ -430,16 +430,16 @@
       "revised_on": "2026-12-16"
     },
     "an5_57": {
-      "body_sha256": "8b16272a5a36fb13f7c9656aeeb6c367e39f6389d1b47fbf53910e00f9cbeb9d",
-      "revised_on": "2026-12-20"
+      "body_sha256": "e2283d8a150c1cc6dd8f795daf3b594df10e53ebc6c126b458d797ed18f2ac75",
+      "revised_on": "2026-12-22"
     },
     "an6_63": {
-      "body_sha256": "3744a51310068273628ae00f81b880d3a4ea2b647aa631f0676c5a2af4e84b05",
-      "revised_on": "2026-12-20"
+      "body_sha256": "134cf8f702113dffa513dc92eaf7d0a9dc11c2c569f082478ef4cff20b35958b",
+      "revised_on": "2026-12-22"
     },
     "an8_6": {
-      "body_sha256": "3a757a0765f5aab18f1086ae6dcfdef72669b2e1ae63a44870f56858eb6ed0e0",
-      "revised_on": "2026-11-09"
+      "body_sha256": "0f532dc82ac30bda4c3a1d4300404280c988c6c08bf1272da8a91df46618d7da",
+      "revised_on": "2026-12-22"
     },
     "an8_39": {
       "body_sha256": "097655bb480bf9fc7b0f91149c2d956405bf7b8ad26b1789e97f0b4a149e4d6f",
@@ -462,8 +462,8 @@
       "revised_on": "2026-12-20"
     },
     "an5_161": {
-      "body_sha256": "e2bc302ce8ef0540cc6f86b19a1147bbc3f9f94cdcbdfab1aab9476ca9940286",
-      "revised_on": "2026-12-20"
+      "body_sha256": "8a5a6044321dcc4d6d8d18d8a70575e4e93097338891ae28b82142dedf53af24",
+      "revised_on": "2026-12-22"
     },
     "an7_16": {
       "body_sha256": "c71ae6656ce4c5614607b91d5992d4120cd082dc4da594cdd804727f2630e9dd",
@@ -490,8 +490,8 @@
       "revised_on": "2026-12-20"
     },
     "mn128": {
-      "body_sha256": "c75616006a402fe0c99a44a48903659618cba3f00d397c19e446ff2c11b642ca",
-      "revised_on": "2026-12-20"
+      "body_sha256": "73abe08f2c43448c3c938d4540a265b566216b13a975aecf106fe92565d0661f",
+      "revised_on": "2026-12-22"
     },
     "an6_55": {
       "body_sha256": "275635ab5af8df3904aa2c0e05e50ca8ee60e506693c9e87b20681a7988f9fe4",
@@ -522,12 +522,12 @@
       "revised_on": "2026-12-20"
     },
     "dn15": {
-      "body_sha256": "ba7c4777af64719e795938022c162e0919c2ac83120e7032f4a318211de1df24",
-      "revised_on": "2026-12-20"
+      "body_sha256": "97f2e6e5433be7ebdb390c15215abc08bf8b1b61d5c3c53fcfa9777a0af41c85",
+      "revised_on": "2026-12-22"
     },
     "dn16": {
-      "body_sha256": "689378b924233b686f3ce7f5c573c6e27bbb1b789aac3a7443d1ee0282525455",
-      "revised_on": "2026-12-20"
+      "body_sha256": "c116ee4bd42f5100d82fff31d66d89e91721d9f0272dfb2a8af6979713b2e58b",
+      "revised_on": "2026-12-22"
     },
     "dn21": {
       "body_sha256": "7ae7d4739678ce4b6ac3db7a83d8e3c43d389cc734e0e007f7c8cb9a8fe820c7",
@@ -578,8 +578,8 @@
       "revised_on": "2026-12-20"
     },
     "an8_51": {
-      "body_sha256": "f7d812f20049ab126c172cc3cb8e6284453c13feb2eeb249446daca9a19d5891",
-      "revised_on": "2026-12-20"
+      "body_sha256": "ce213441259fb5002ef18fbb55131fd8bfc9f9837f46c8e0ddce37ba5b085c06",
+      "revised_on": "2026-12-22"
     },
     "an8_54": {
       "body_sha256": "153d70e9c409f6cff057a9b5c028c7d4deebb079dfefcfb6b84a03ffa99dad60",

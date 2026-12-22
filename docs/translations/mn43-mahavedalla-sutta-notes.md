@@ -51,7 +51,7 @@ source-audit calls, and edition notes that govern it.
   English uses `it` rather than `one`. `viññāṇa`, `vedanā`, and `saññā` are
   defined here by what they do, and a personal subject would import an agent
   the passage does not have. The register standard's warning about the
-  generic `one` is honoured by naming the thing, not by promoting it to a
+  generic `one` is honored by naming the thing, not by promoting it to a
   person.
 - `manoviññāṇa` is `mind-knowing` and `mano` is `thinking mind`, per the
   headwords. The distinction carries weight at 21.6, where `mano` is what the
@@ -65,7 +65,7 @@ source-audit calls, and edition notes that govern it.
   feeling`, matching MN 44.
 - The threefold set at 25.2 and 25.3 is rendered `body conditioner`, `verbal
   conditioner`, and `mind conditioner`. The middle member previously rendered
-  as `verbal process`; the record was harmonised with its two siblings in the
+  as `verbal process`; the record was harmonized with its two siblings in the
   same pass as this surface, so MN 43 and MN 44 now read alike.
 - `cetovimutti` is `release of mind` and `paññāvimutti` is `release through
   discernment`, per the headwords. The four qualified releases are rendered

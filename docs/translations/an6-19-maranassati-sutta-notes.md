@@ -32,7 +32,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   instruction`. `manasi karoti` is `attend to`, as in MN 122.
 - `bahu vata me kataṁ assā` is `I would have done a great deal`.
 - The six spans are `a night and a day` (`rattindivaṁ`), `a day`
-  (`divasaṁ`), `as long as it takes to eat one meal of alms food`
+  (`divasaṁ`), `as long as it takes to eat one meal of almsfood`
   (`ekapiṇḍapātaṁ bhuñjāmi`), `as long as it takes to chew and swallow four or
   five mouthfuls`, `... one mouthful`, and `as long as it takes to breathe in
   after breathing out, or to breathe out after breathing in`.

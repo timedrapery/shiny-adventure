@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,384 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,381 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -54,11 +54,11 @@ state, and saṃsāra.
 
 ### The Conditional Chain
 
-"If, when asked, 'Is there ageing and dying because of this conditionality?'
+"If, when asked, 'Is there aging and dying because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'What is the condition for ageing and dying?' they should answer,
-'Birth is the condition for ageing and dying.'
+If they ask, 'What is the condition for aging and dying?' they should answer,
+'Birth is the condition for aging and dying.'
 
 If, when asked, 'Is there birth because of this conditionality?' they should
 answer, 'There is.'
@@ -93,8 +93,8 @@ If they ask, 'What is the condition for feeling?' they should answer,
 If, when asked, 'Is there contact because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for contact?' they should answer, 'Name-
-and-form is the condition for contact.'
+If they ask, 'What is the condition for contact?' they should answer,
+'Name-and-form is the condition for contact.'
 
 If, when asked, 'Is there name-and-form because of this conditionality?' they
 should answer, 'There is.'
@@ -105,8 +105,8 @@ If they ask, 'What is the condition for name-and-form?' they should answer,
 If, when asked, 'Is there knowing because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for knowing?' they should answer, 'Name-
-and-form is the condition for knowing.'
+If they ask, 'What is the condition for knowing?' they should answer,
+'Name-and-form is the condition for knowing.'
 
 So, Ānanda:
 
@@ -118,28 +118,28 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
-### Birth as Condition for Ageing and Dying
+### Birth as Condition for Aging and Dying
 
-"It was said, 'Birth is the condition for ageing and dying.'
+"It was said, 'Birth is the condition for aging and dying.'
 
-This is the way to understand how birth is the condition for ageing and dying.
+This is the way to understand how birth is the condition for aging and dying.
 
 If there were no birth at all, in any way, of anyone anywhere, in any class of
-beings - gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
+beings — gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
 as spirits, humans as humans, quadrupeds as quadrupeds, birds as birds, or
-reptiles as reptiles - if birth into this or that state were absent for those
+reptiles as reptiles — if birth into this or that state were absent for those
 beings, then with birth wholly absent, with the quenching of birth, would
-ageing and dying be found?"
+aging and dying be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for ageing and dying, namely birth.
+this is the condition for aging and dying, namely birth.
 
 ### Becoming as Condition for Birth
 
@@ -147,8 +147,8 @@ this is the condition for ageing and dying, namely birth.
 
 This is the way to understand how becoming is the condition for birth.
 
-If there were no becoming at all, in any way, of anyone anywhere - sensual
-becoming, form becoming, or formless becoming - then with becoming wholly
+If there were no becoming at all, in any way, of anyone anywhere — sensual
+becoming, form becoming, or formless becoming — then with becoming wholly
 absent, with the quenching of becoming, would birth be found?"
 
 "No, bhante."
@@ -163,9 +163,9 @@ this is the condition for birth, namely becoming.
 This is the way to understand how grasping is the condition for
 becoming.
 
-If there were no grasping at all, in any way, of anyone anywhere - grasping at
+If there were no grasping at all, in any way, of anyone anywhere — grasping at
 sensuality, grasping at views, grasping at habits and observances, or grasping
-at self-doctrine - then with grasping wholly absent, with the quenching of
+at self-doctrine — then with grasping wholly absent, with the quenching of
 grasping, would becoming be found?"
 
 "No, bhante."
@@ -199,7 +199,7 @@ ignorant wanting.
 
 If there were no feeling at all, in any way, of anyone anywhere -
 feeling born of eye-contact, ear-contact, nose-contact, tongue-contact,
-body-contact, or mind-contact - then with feeling wholly absent, with
+body-contact, or mind-contact — then with feeling wholly absent, with
 the quenching of feeling, would ignorant wanting be found?"
 
 "No, bhante."
@@ -320,7 +320,7 @@ this is the condition for gain, namely searching.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for sensuality, ignorant wanting for becoming, or ignorant
-wanting for non-becoming - then with ignorant wanting wholly absent, with the
+wanting for non-becoming — then with ignorant wanting wholly absent, with the
 quenching of ignorant wanting, would searching be found?"
 
 "No, bhante."
@@ -336,7 +336,7 @@ So, Ānanda, these two things meet at the two aspects of feeling.
 
 This is the way to understand how contact is the condition for feeling.
 
-If there were no contact at all, in any way, of anyone anywhere - eye-contact,
+If there were no contact at all, in any way, of anyone anywhere — eye-contact,
 ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact -
 then with contact wholly absent, with the quenching of contact, would feeling
 be found?"
@@ -407,7 +407,7 @@ this is the condition for name-and-form, namely knowing.
 This is the way to understand how name-and-form is the condition for knowing.
 
 If knowing did not gain a footing in name-and-form, would the arising of future
-birth, ageing and dying, and dissatisfaction be found?"
+birth, aging and dying, and dissatisfaction be found?"
 
 "No, bhante."
 
@@ -629,7 +629,7 @@ feels, for my self has the nature of feeling.'
 
 "Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
-self feels, for my self has the nature of feeling' - then, not
+self feels, for my self has the nature of feeling' — then, not
 regarding in this way, they do not grasp at anything in the world.
 
 Not grasping at anything, they are not agitated.
@@ -659,7 +659,7 @@ Whatever extent there is of designation and the path of designation, whatever
 extent there is of expression and the path of expression, whatever extent
 there is of concept and the path of concept, whatever extent there is of
 discernment and the field of discernment, whatever extent there is of the
-round and the turning of the round - from all that the bhikkhu is released
+round and the turning of the round — from all that the bhikkhu is released
 through higher knowing.
 
 To say of a bhikkhu released through higher knowing from all that, 'It is their
@@ -785,8 +785,8 @@ the sphere of neither-recognition-nor-non-recognition.
 
 This is the seventh release.
 
-By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the quenching of recognition and
+By completely going beyond the sphere of
+neither-recognition-nor-non-recognition, they enter and remain in the quenching of recognition and
 feeling.
 
 This is the eighth release.
@@ -813,26 +813,26 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <details class="reader-terms">
 <summary>Words used in this translation (44)</summary>
 <dl>
-<dt><dfn>ageing and dying</dfn></dt>
+<dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>conditionality</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;idappaccayatā&quot; -- the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.</dd>
+<dd>This project&#x27;s rendering of &quot;idappaccayatā&quot; — the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.</dd>
 <dt><dfn>conditioned</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhata&quot; -- anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
+<dd>This project&#x27;s rendering of &quot;saṅkhata&quot; — anything that came about because other things did, and that stops when they stop. Nearly everything is.</dd>
 <dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dependent arising</dfn></dt>
-<dd>The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
+<dd>The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
 <dt><dfn>dependently arisen</dfn></dt>
 <dd>Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -848,7 +848,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
@@ -858,15 +858,15 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
-<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>impermanent</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
 <dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>name-and-form</dfn></dt>
@@ -874,13 +874,13 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dt><dfn>outflow</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsava&quot;: an outburst, something reactive, like a child&#x27;s fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated &quot;taint&quot;.</dd>
 <dt><dfn>outflows</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>release of heart</dfn></dt>
 <dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
@@ -909,7 +909,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `ba7c4777`
+- **Text last revised:** 2026-12-22 · body version `97f2e6e5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -925,16 +925,16 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 </nav>
 
 
-*[ageing and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
+*[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
-*[conditionality]: This project's rendering of "idappaccayatā" -- the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.
-*[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
-*[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[dependent arising]: The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
+*[conditionality]: This project's rendering of "idappaccayatā" — the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.
+*[conditioned]: This project's rendering of "saṅkhata" — anything that came about because other things did, and that stops when they stop. Nearly everything is.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dependently arisen]: Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -942,23 +942,23 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
-*[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
-*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
-*[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.

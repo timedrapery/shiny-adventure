@@ -46,8 +46,8 @@ choices, source-audit calls, and edition notes that govern it.
   hinge between the Sāti episode and the full dependent-arising exposition:
   each nutriment traces back through the chain to ignorant wanting, and
   ignorant wanting traces back through feeling and contact to ignorance.
-- `upādāna` is rendered `grasping` (house default). The dependent-
-  arising chain reads: `ignorant wanting is the condition for grasping; grasping is the condition for becoming`. The ordinary
+- `upādāna` is rendered `grasping` (house default). The
+  dependent-arising chain reads: `ignorant wanting is the condition for grasping; grasping is the condition for becoming`. The ordinary
   person's response pattern: `The relishing of feeling — that is grasping`. This rendering captures the self-referential grip — taking the
   feeling as mine, as belonging to me.
 - `nīvaraṇa` is rendered `hindrance` (house default). The five are named

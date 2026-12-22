@@ -35,6 +35,15 @@ class DamageDetectionTests(unittest.TestCase):
         text = "```\nsay. - The same pattern\n```\n"
         self.assertEqual(structure.scan_text(text, "x.md"), [])
 
+    def test_a_word_split_at_its_hyphen_is_caught(self) -> None:
+        # MN 8 was shown as "Self- effacement should be done in this way."
+        text = "We will not harm here.' Self-\n  effacement should be done"
+        self.assertEqual(len(structure.scan_text(text, "x.md")), 1)
+
+    def test_a_whole_hyphenated_word_is_clean(self) -> None:
+        text = "We will not harm here.'\n  Self-effacement should be done"
+        self.assertEqual(structure.scan_text(text, "x.md"), [])
+
     def test_line_numbers_are_reported(self) -> None:
         text = "clean line\n\nsay. - The same pattern holds here\n"
         found = structure.scan_text(text, "x.md")

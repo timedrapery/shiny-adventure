@@ -104,7 +104,7 @@ source-audit calls, and edition notes that govern it.
 ## Practice Clarifications
 
 - DN 15 does not lengthen dependent arising into metaphysics. It narrows the
-  range within which birth, ageing and dying, designation, concept, and the
+  range within which birth, aging and dying, designation, concept, and the
   round can be found.
 - The reciprocal name-and-form / knowing structure is the main control point.
   Knowing conditions name-and-form, and name-and-form conditions knowing; the

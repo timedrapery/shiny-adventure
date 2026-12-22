@@ -14,7 +14,7 @@
   rendered `contact`; `vedanā` is rendered `feeling`; `taṇhā` is
   rendered `ignorant wanting`; `upādāna` is rendered `grasping`;
   `bhava` is rendered `becoming`; `jāti` is rendered `birth`;
-  `jarāmaraṇa` is rendered `ageing and dying`; `paññatti` and related
+  `jarāmaraṇa` is rendered `aging and dying`; `paññatti` and related
   designation language are rendered with `designate` / `designation`;
   `saññā` is rendered `recognition`; `viññāṇaṭṭhiti` is rendered `station of
   knowing`; `vimokkha` is rendered `release`; `āsava` is rendered `outflow`;
@@ -56,11 +56,11 @@ state, and saṃsāra.
 
 ### The Conditional Chain
 
-"If, when asked, 'Is there ageing and dying because of this conditionality?'
+"If, when asked, 'Is there aging and dying because of this conditionality?'
 they should answer, 'There is.'
 
-If they ask, 'What is the condition for ageing and dying?' they should answer,
-'Birth is the condition for ageing and dying.'
+If they ask, 'What is the condition for aging and dying?' they should answer,
+'Birth is the condition for aging and dying.'
 
 If, when asked, 'Is there birth because of this conditionality?' they should
 answer, 'There is.'
@@ -95,8 +95,8 @@ If they ask, 'What is the condition for feeling?' they should answer,
 If, when asked, 'Is there contact because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for contact?' they should answer, 'Name-
-and-form is the condition for contact.'
+If they ask, 'What is the condition for contact?' they should answer,
+'Name-and-form is the condition for contact.'
 
 If, when asked, 'Is there name-and-form because of this conditionality?' they
 should answer, 'There is.'
@@ -107,8 +107,8 @@ If they ask, 'What is the condition for name-and-form?' they should answer,
 If, when asked, 'Is there knowing because of this conditionality?' they should
 answer, 'There is.'
 
-If they ask, 'What is the condition for knowing?' they should answer, 'Name-
-and-form is the condition for knowing.'
+If they ask, 'What is the condition for knowing?' they should answer,
+'Name-and-form is the condition for knowing.'
 
 So, Ānanda:
 
@@ -120,28 +120,28 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
-### Birth as Condition for Ageing and Dying
+### Birth as Condition for Aging and Dying
 
-"It was said, 'Birth is the condition for ageing and dying.'
+"It was said, 'Birth is the condition for aging and dying.'
 
-This is the way to understand how birth is the condition for ageing and dying.
+This is the way to understand how birth is the condition for aging and dying.
 
 If there were no birth at all, in any way, of anyone anywhere, in any class of
-beings - gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
+beings — gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
 as spirits, humans as humans, quadrupeds as quadrupeds, birds as birds, or
-reptiles as reptiles - if birth into this or that state were absent for those
+reptiles as reptiles — if birth into this or that state were absent for those
 beings, then with birth wholly absent, with the quenching of birth, would
-ageing and dying be found?"
+aging and dying be found?"
 
 "No, bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for ageing and dying, namely birth.
+this is the condition for aging and dying, namely birth.
 
 ### Becoming as Condition for Birth
 
@@ -149,8 +149,8 @@ this is the condition for ageing and dying, namely birth.
 
 This is the way to understand how becoming is the condition for birth.
 
-If there were no becoming at all, in any way, of anyone anywhere - sensual
-becoming, form becoming, or formless becoming - then with becoming wholly
+If there were no becoming at all, in any way, of anyone anywhere — sensual
+becoming, form becoming, or formless becoming — then with becoming wholly
 absent, with the quenching of becoming, would birth be found?"
 
 "No, bhante."
@@ -165,9 +165,9 @@ this is the condition for birth, namely becoming.
 This is the way to understand how grasping is the condition for
 becoming.
 
-If there were no grasping at all, in any way, of anyone anywhere - grasping at
+If there were no grasping at all, in any way, of anyone anywhere — grasping at
 sensuality, grasping at views, grasping at habits and observances, or grasping
-at self-doctrine - then with grasping wholly absent, with the quenching of
+at self-doctrine — then with grasping wholly absent, with the quenching of
 grasping, would becoming be found?"
 
 "No, bhante."
@@ -201,7 +201,7 @@ ignorant wanting.
 
 If there were no feeling at all, in any way, of anyone anywhere -
 feeling born of eye-contact, ear-contact, nose-contact, tongue-contact,
-body-contact, or mind-contact - then with feeling wholly absent, with
+body-contact, or mind-contact — then with feeling wholly absent, with
 the quenching of feeling, would ignorant wanting be found?"
 
 "No, bhante."
@@ -322,7 +322,7 @@ this is the condition for gain, namely searching.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for sensuality, ignorant wanting for becoming, or ignorant
-wanting for non-becoming - then with ignorant wanting wholly absent, with the
+wanting for non-becoming — then with ignorant wanting wholly absent, with the
 quenching of ignorant wanting, would searching be found?"
 
 "No, bhante."
@@ -338,7 +338,7 @@ So, Ānanda, these two things meet at the two aspects of feeling.
 
 This is the way to understand how contact is the condition for feeling.
 
-If there were no contact at all, in any way, of anyone anywhere - eye-contact,
+If there were no contact at all, in any way, of anyone anywhere — eye-contact,
 ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact -
 then with contact wholly absent, with the quenching of contact, would feeling
 be found?"
@@ -409,7 +409,7 @@ this is the condition for name-and-form, namely knowing.
 This is the way to understand how name-and-form is the condition for knowing.
 
 If knowing did not gain a footing in name-and-form, would the arising of future
-birth, ageing and dying, and dissatisfaction be found?"
+birth, aging and dying, and dissatisfaction be found?"
 
 "No, bhante."
 
@@ -631,7 +631,7 @@ feels, for my self has the nature of feeling.'
 
 "Ānanda, when a bhikkhu does not regard feeling as self, does not
 regard a self that does not feel, and does not regard self in this way - 'My
-self feels, for my self has the nature of feeling' - then, not
+self feels, for my self has the nature of feeling' — then, not
 regarding in this way, they do not grasp at anything in the world.
 
 Not grasping at anything, they are not agitated.
@@ -661,7 +661,7 @@ Whatever extent there is of designation and the path of designation, whatever
 extent there is of expression and the path of expression, whatever extent
 there is of concept and the path of concept, whatever extent there is of
 discernment and the field of discernment, whatever extent there is of the
-round and the turning of the round - from all that the bhikkhu is released
+round and the turning of the round — from all that the bhikkhu is released
 through higher knowing.
 
 To say of a bhikkhu released through higher knowing from all that, 'It is their
@@ -787,8 +787,8 @@ the sphere of neither-recognition-nor-non-recognition.
 
 This is the seventh release.
 
-By completely going beyond the sphere of neither-recognition-nor-non-
-recognition, they enter and remain in the quenching of recognition and
+By completely going beyond the sphere of
+neither-recognition-nor-non-recognition, they enter and remain in the quenching of recognition and
 feeling.
 
 This is the eighth release.

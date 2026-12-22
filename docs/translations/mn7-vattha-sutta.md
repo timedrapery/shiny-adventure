@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `citta` is rendered `heart`;
   `upakkilesa` is rendered `corruption`; `kilesa` is rendered
   `defilement`; `aveccappasada` is rendered `verified confidence`; `metta` is
-  rendered `friendliness`; `karuna` is rendered `kindness towards others`;
+  rendered `friendliness`; `karuna` is rendered `kindness toward others`;
   `mudita` is rendered `gladness for others`; `upekkha` is rendered `dynamic balance`;
   and `asava` is rendered `outflow`.
 - This edition treats MN 7 as the repository's control surface for the cloth
@@ -211,10 +211,10 @@ everywhere, for all as for themselves, they keep pervading the entire world
 with a heart filled with friendliness: vast, expansive, measureless, without
 enmity and without ill will.
 
-"They pervade one direction with a heart filled with kindness towards others,
+"They pervade one direction with a heart filled with kindness toward others,
 then the second, then the third, then the fourth. In the same way above,
 below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with kindness towards others: vast,
+entire world with a heart filled with kindness toward others: vast,
 expansive, measureless, without enmity and without ill will.
 
 "They pervade one direction with a heart filled with gladness for others, then
