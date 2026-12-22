@@ -14,7 +14,7 @@
 ## Before you read
 
 The twelve links, stated in order, and then each one defined in turn, working
-backwards from ageing and dying all the way to ignorance.
+backwards from aging and dying all the way to ignorance.
 
 This is the reference version. Other texts here argue about dependent
 arising, apply it, or arrive at it through a story. This one simply says what

@@ -19,7 +19,7 @@ meditation teachers, getting everything they had to offer, and concluding it
 was not enough.
 
 The frame he sets up is a distinction between two kinds of searching. One goes
-after things that are themselves subject to ageing, sickness and death; the
+after things that are themselves subject to aging, sickness and death; the
 other goes after what is not. Put that plainly and it sounds obvious. The
 force of it is in noticing how much of an ordinary life is the first kind.
 
