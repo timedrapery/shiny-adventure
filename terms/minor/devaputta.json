@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "deva"
+  ],
+  "example_phrases": [
+    {
+      "pali": "rohitasso devaputto",
+      "translation": "the deva youth Rohitassa",
+      "notes": "The visitor who asks about the end of the world.",
+      "source": "AN 4.45"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.45"
   ]
 }

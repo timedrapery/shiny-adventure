@@ -1,5 +1,5 @@
 {
-  "term": "pathavi-dhatu",
+  "term": "pathavī-dhātu",
   "normalized_term": "pathavi-dhatu",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -10,5 +10,16 @@
   "tags": [
     "embodiment",
     "core-doctrine"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ayaṃ vuccati, rāhula, ajjhattikā pathavīdhātu",
+      "translation": "This, Rāhula, is called the internal earth element.",
+      "notes": "First of the five elements in MN 62.",
+      "source": "MN 62"
+    }
+  ],
+  "sutta_references": [
+    "MN 62"
   ]
 }

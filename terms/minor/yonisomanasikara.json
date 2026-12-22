@@ -1,5 +1,5 @@
 {
-  "term": "yonisomanasikara",
+  "term": "yonisomanasikāra",
   "normalized_term": "yonisomanasikara",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "wise attention",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yonisomanasikāro sotāpattiyaṅgaṃ",
+      "translation": "Wise attention is a factor of stream-entry.",
+      "notes": "Third of the four factors in SN 55.5.",
+      "source": "SN 55.5"
+    }
+  ],
+  "sutta_references": [
+    "SN 55.5"
   ]
 }

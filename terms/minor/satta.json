@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "living being"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhūtānaṃ vā sattānaṃ ṭhitiyā",
+      "translation": "for the maintenance of beings who have come to be",
+      "notes": "What the four nutriments do in MN 9.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

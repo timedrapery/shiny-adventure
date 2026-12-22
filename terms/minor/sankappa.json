@@ -1,5 +1,5 @@
 {
-  "term": "sankappa",
+  "term": "saṅkappa",
   "normalized_term": "sankappa",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "sammāsaṅkappo",
+      "translation": "right attitude",
+      "notes": "Second of the path factors that MN 117 lists as the supports of right collectedness.",
+      "source": "MN 117"
+    }
+  ],
+  "sutta_references": [
+    "MN 117"
   ]
 }

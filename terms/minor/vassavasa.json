@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "rains residence"
+  ],
+  "example_phrases": [
+    {
+      "pali": "vassāvāsaṃ osaṭā",
+      "translation": "have come to Rājagaha for the rains retreat",
+      "notes": "Said of the six well-known teachers in MN 77.",
+      "source": "MN 77"
+    }
+  ],
+  "sutta_references": [
+    "MN 77"
   ]
 }

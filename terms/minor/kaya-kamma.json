@@ -1,5 +1,5 @@
 {
-  "term": "kaya-kamma",
+  "term": "kāya-kamma",
   "normalized_term": "kaya-kamma",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "bodily action",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kāyakammaṃ",
+      "translation": "bodily action",
+      "notes": "First of the three kinds of action that Rāhula is to reflect on in MN 61.",
+      "source": "MN 61"
+    }
+  ],
+  "sutta_references": [
+    "MN 61"
   ]
 }

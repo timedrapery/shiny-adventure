@@ -1,5 +1,5 @@
 {
-  "term": "panatipata-veramani",
+  "term": "pāṇātipātā-veramaṇī",
   "normalized_term": "panatipata-veramani",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "abstaining from killing",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pāṇātipātā veramaṇī, adinnādānā veramaṇī",
+      "translation": "abstaining from killing living beings, abstaining from taking what is not given",
+      "notes": "First of the three parts of right action in MN 141.",
+      "source": "MN 141"
+    }
+  ],
+  "sutta_references": [
+    "MN 141"
   ]
 }

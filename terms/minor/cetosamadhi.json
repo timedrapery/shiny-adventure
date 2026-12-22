@@ -1,5 +1,5 @@
 {
-  "term": "cetosamadhi",
+  "term": "cetosamādhi",
   "normalized_term": "cetosamadhi",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -16,5 +16,16 @@
   ],
   "alternative_translations": [
     "unification of mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "animittaṃ cetosamādhiṃ paṭicca",
+      "translation": "depends on the signless collectedness",
+      "notes": "The last stage of the gradual practice of emptiness in MN 121.",
+      "source": "MN 121"
+    }
+  ],
+  "sutta_references": [
+    "MN 121"
   ]
 }

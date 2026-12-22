@@ -1,5 +1,5 @@
 {
-  "term": "paribbajaka",
+  "term": "paribbājaka",
   "normalized_term": "paribbajaka",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "wanderer",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "aññatitthiyā paribbājakā",
+      "translation": "wanderers of other schools",
+      "notes": "The people who may question the bhikkhus in MN 11.",
+      "source": "MN 11"
+    }
+  ],
+  "sutta_references": [
+    "MN 11"
   ]
 }

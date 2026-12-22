@@ -1,5 +1,5 @@
 {
-  "term": "adinnadana-veramani",
+  "term": "adinnādānā-veramaṇī",
   "normalized_term": "adinnadana-veramani",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "abstaining from taking what is not given",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "adinnādānā veramaṇī",
+      "translation": "abstaining from taking what is not given",
+      "notes": "Second of the three parts of right action in MN 141.",
+      "source": "MN 141"
+    }
+  ],
+  "sutta_references": [
+    "MN 141"
   ]
 }

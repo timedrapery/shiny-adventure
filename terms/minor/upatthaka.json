@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "supporter"
+  ],
+  "example_phrases": [
+    {
+      "pali": "āyasmā meghiyo bhagavato upaṭṭhāko hoti",
+      "translation": "Venerable Meghiya was the Buddha's attendant",
+      "notes": "The opening scene of Ud 4.1.",
+      "source": "Ud 4.1"
+    }
+  ],
+  "sutta_references": [
+    "Ud 4.1"
   ]
 }

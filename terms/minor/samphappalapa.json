@@ -1,5 +1,5 @@
 {
-  "term": "samphappalapa",
+  "term": "samphappalāpa",
   "normalized_term": "samphappalapa",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "samphappalāpī kho pana hoti",
+      "translation": "They engage in idle chatter.",
+      "notes": "The fourth unwholesome kind of speech in MN 41.",
+      "source": "MN 41"
+    }
+  ],
+  "sutta_references": [
+    "MN 41"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "term": "viraganissita",
+  "term": "virāganissita",
   "normalized_term": "viraganissita",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "based on fading",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ",
+      "translation": "based on seclusion, based on fading, based on quenching",
+      "notes": "Said of each awakening factor in MN 118.",
+      "source": "MN 118"
+    }
+  ],
+  "sutta_references": [
+    "MN 118"
   ]
 }

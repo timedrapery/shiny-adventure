@@ -1,5 +1,5 @@
 {
-  "term": "satta-bojjhanga",
+  "term": "satta-bojjhaṅgā",
   "normalized_term": "satta-bojjhanga",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "satta bojjhaṅge bhāvento",
+      "translation": "developing the seven awakening factors",
+      "notes": "SN 46.1 then names the seven.",
+      "source": "SN 46.1"
+    }
+  ],
+  "sutta_references": [
+    "SN 46.1"
   ]
 }

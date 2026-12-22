@@ -1,5 +1,5 @@
 {
-  "term": "acariya",
+  "term": "ācariya",
   "normalized_term": "acariya",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "teacher",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "evaṃ, ācariyā",
+      "translation": "Yes, teacher",
+      "notes": "The apprentice acrobat answers their teacher.",
+      "source": "SN 47.19"
+    }
+  ],
+  "sutta_references": [
+    "SN 47.19"
   ]
 }

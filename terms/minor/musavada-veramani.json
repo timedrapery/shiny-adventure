@@ -1,5 +1,5 @@
 {
-  "term": "musavada-veramani",
+  "term": "musāvādā-veramaṇī",
   "normalized_term": "musavada-veramani",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "abstaining from false speech",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "musāvādā veramaṇī",
+      "translation": "abstaining from false speech",
+      "notes": "First of the four parts of right speech in MN 141.",
+      "source": "MN 141"
+    }
+  ],
+  "sutta_references": [
+    "MN 141"
   ]
 }

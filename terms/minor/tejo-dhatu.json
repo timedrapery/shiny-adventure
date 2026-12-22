@@ -1,5 +1,5 @@
 {
-  "term": "tejo-dhatu",
+  "term": "tejo-dhātu",
   "normalized_term": "tejo-dhatu",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -10,5 +10,16 @@
   "tags": [
     "embodiment",
     "core-doctrine"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamā ca, rāhula, tejodhātu",
+      "translation": "And what, Rāhula, is the fire element?",
+      "notes": "Third of the five elements in MN 62.",
+      "source": "MN 62"
+    }
+  ],
+  "sutta_references": [
+    "MN 62"
   ]
 }

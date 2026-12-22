@@ -1,5 +1,5 @@
 {
-  "term": "abrahmacariya-veramani",
+  "term": "abrahmacariyā-veramaṇī",
   "normalized_term": "abrahmacariya-veramani",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "abstaining from sexual activity",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pāṇātipātā veramaṇī, adinnādānā veramaṇī, abrahmacariyā veramaṇī",
+      "translation": "Abstaining from taking life, taking what is not given, and sexual activity.",
+      "notes": "The three parts of right action in SN 45.8.",
+      "source": "SN 45.8"
+    }
+  ],
+  "sutta_references": [
+    "SN 45.8"
   ]
 }

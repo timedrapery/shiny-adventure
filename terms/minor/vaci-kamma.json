@@ -1,5 +1,5 @@
 {
-  "term": "vaci-kamma",
+  "term": "vacī-kamma",
   "normalized_term": "vaci-kamma",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "verbal action",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "vacīkammaṃ",
+      "translation": "verbal action",
+      "notes": "Second of the three kinds of action that Rāhula is to reflect on in MN 61.",
+      "source": "MN 61"
+    }
+  ],
+  "sutta_references": [
+    "MN 61"
   ]
 }

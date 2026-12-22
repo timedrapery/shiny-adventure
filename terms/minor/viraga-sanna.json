@@ -1,5 +1,5 @@
 {
-  "term": "viraga-sanna",
+  "term": "virāga-saññā",
   "normalized_term": "viraga-sanna",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -14,5 +14,16 @@
   "discouraged_translations": [
     "perception of fading"
   ],
-  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains."
+  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains.",
+  "example_phrases": [
+    {
+      "pali": "virāgasaññā",
+      "translation": "the recognition of fading",
+      "notes": "Sixth of the ten recognitions in AN 10.60.",
+      "source": "AN 10.60"
+    }
+  ],
+  "sutta_references": [
+    "AN 10.60"
+  ]
 }

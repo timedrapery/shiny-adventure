@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "channaṃ phassāyatanānaṃ",
+      "translation": "of the six contact fields",
+      "notes": "From the bond of ignorance in AN 4.10.",
+      "source": "AN 4.10"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.10"
+  ]
 }

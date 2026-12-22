@@ -1,5 +1,5 @@
 {
-  "term": "jagariya",
+  "term": "jāgariya",
   "normalized_term": "jagariya",
   "entry_type": "minor",
   "part_of_speech": "noun",
@@ -9,5 +9,16 @@
   "literal_meaning": "wakefulness",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "jāgariyaṃ anuyutto",
+      "translation": "devoted to wakefulness",
+      "notes": "A step of the gradual training in MN 107.",
+      "source": "MN 107"
+    }
+  ],
+  "sutta_references": [
+    "MN 107"
   ]
 }
