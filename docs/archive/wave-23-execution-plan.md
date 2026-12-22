@@ -134,9 +134,10 @@ python scripts/audit_term_coverage.py
    record to the published wording, keep the old wording as an alternative or
    discouraged rendering, then cite the page as in item 1. No page changes.
 5. **AN 4.37, Aparihāniya Sutta.** 277 Pali words. Four practices that keep a
-   bhikkhu from falling back: good habits, guarded senses, moderation in
+   bhikkhu from falling away: good habits, guarded senses, moderation in
    eating, and wakefulness (`mattaññ-` and `jāgariy-` verified four times
    each). It shows `bhojane-mattannuta`, pairs with MN 107, and joins set 3.
+   **Published 2026-12-22** as "Four Practices That Keep You From Falling Away".
 6. **SN 47.7, Makkaṭa Sutta.** 262 Pali words. A monkey touches a tar trap
    with one hand, then with the other hand, its feet, and its mouth
    (`makkaṭ-` verified eight times). It is the next text after SN 47.6, the

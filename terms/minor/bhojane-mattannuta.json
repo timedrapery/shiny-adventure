@@ -1,13 +1,27 @@
 {
-  "term": "bhojane-mattannuta",
+  "term": "bhojane-mattaññutā",
   "normalized_term": "bhojane-mattannuta",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "moderation in eating",
+  "preferred_translation": "measure in eating",
   "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
   "status": "reviewed",
-  "literal_meaning": "moderation in eating",
+  "literal_meaning": "knowing the measure in food",
   "tags": [
     "core-practice"
+  ],
+  "alternative_translations": [
+    "moderation in eating"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhojane mattaññū hoti",
+      "translation": "knows measure in eating",
+      "notes": "Third of the four practices in AN 4.37. The Pali here describes the person who has this quality.",
+      "source": "AN 4.37"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.37"
   ]
 }

@@ -197,6 +197,11 @@ Current AN 7.6 surfaces:
 - [an7-6-vitthatadhana-sutta.md](an7-6-vitthatadhana-sutta.md): main shareable translation text
 - [an7-6-vitthatadhana-sutta-notes.md](an7-6-vitthatadhana-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.37 surfaces:
+
+- [an4-37-aparihaniya-sutta.md](an4-37-aparihaniya-sutta.md): main shareable translation text
+- [an4-37-aparihaniya-sutta-notes.md](an4-37-aparihaniya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

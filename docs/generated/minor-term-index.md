@@ -190,7 +190,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bhikkhu-sangha](../../terms/minor/bhikkhu-sangha.json) | bhikkhu-sangha | bhikkhu sangha | reviewed | persons |
 | [bhikkhuni-sangha](../../terms/minor/bhikkhuni-sangha.json) | bhikkhuni-sangha | bhikkhuni sangha | reviewed | persons |
 | [bhikkhuni](../../terms/minor/bhikkhuni.json) | bhikkhunī | bhikkhunī | reviewed | persons, core-practice |
-| [bhojane-mattannuta](../../terms/minor/bhojane-mattannuta.json) | bhojane-mattannuta | moderation in eating | reviewed | core-practice |
+| [bhojane-mattannuta](../../terms/minor/bhojane-mattannuta.json) | bhojane-mattaññutā | measure in eating | reviewed | core-practice |
 | [bhojaniya](../../terms/minor/bhojaniya.json) | bhojanīya | edible food | reviewed | embodiment |
 | [bhuta](../../terms/minor/bhuta.json) | bhūta | being | reviewed | core-doctrine |
 | [bimbisara](../../terms/minor/bimbisara.json) | Bimbisāra | Bimbisāra | reviewed | persons |

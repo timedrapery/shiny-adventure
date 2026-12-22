@@ -129,7 +129,7 @@ The first discourse is finished.
 
 - [← What Feeds and Starves the Hindrances](sn46-51-ahara-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [Four Practices That Keep You From Falling Away →](an4-37-aparihaniya-sutta.md)
 
 </nav>
 
