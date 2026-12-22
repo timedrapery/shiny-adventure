@@ -168,7 +168,7 @@ The seventh discourse is finished.
 
 - [← Conduct Is Where Practice Grows](sn46-1-himavanta-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [The Monkey and the Tar Trap →](sn47-7-makkata-sutta.md)
 
 </nav>
 

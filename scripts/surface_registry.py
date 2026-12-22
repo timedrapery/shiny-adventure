@@ -279,6 +279,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/an4-37-aparihaniya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn47_7",
+        label="SN 47.7",
+        main_relpath="docs/translations/sn47-7-makkata-sutta.md",
+        notes_relpath="docs/translations/sn47-7-makkata-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1884,6 +1890,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "wakefulness. A bhikkhu with these four cannot fall away.",
         reader_title="Four Practices That Keep You From Falling Away",
     ),
+    "sn47_7": ReaderMeta(
+        "Makkaṭa Sutta", 3, 39,
+        "A greedy monkey gets one hand stuck in tar, and each try to "
+        "get free traps it more. Keep to your own range.",
+        reader_title="The Monkey and the Tar Trap",
+    ),
     # Stage 4 -- Not-Self and Dependent Arising
     "sn22_59": ReaderMeta(
         "Anattalakkhaṇa Sutta", 4, 1,
@@ -2243,7 +2255,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37", "sn47_7",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -2274,7 +2286,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
         "sn46_1",
-        "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "sn47_20", "mn62", "an11_12", "mn122", "an5_14", "an6_19", "mn121", "an8_41", "an5_161", "an3_100", "sn22_101", "mn8", "sn47_6", "an4_37",
+        "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "sn47_20", "mn62", "an11_12", "mn122", "an5_14", "an6_19", "mn121", "an8_41", "an5_161", "an3_100", "sn22_101", "mn8", "sn47_6", "an4_37", "sn47_7",
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",

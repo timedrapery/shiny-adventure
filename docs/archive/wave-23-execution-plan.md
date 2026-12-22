@@ -144,6 +144,7 @@ python scripts/audit_term_coverage.py
    with one hand, then with the other hand, its feet, and its mouth
    (`makkaṭ-` verified eight times). It is the next text after SN 47.6, the
    quail and the hawk, and joins set 3.
+   **Published 2026-12-22** as "The Monkey and the Tar Trap".
 7. **SN 46.2, Kāya Sutta.** 466 Pali words. The hindrances and the awakening
    factors each live on food, as the body does (`āhār-` verified 48 times,
    `yonisomanasikār-` 12, counting its negative). It pairs with SN 46.51 and
