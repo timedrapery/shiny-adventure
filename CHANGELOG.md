@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.37, the Aparihāniya Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "Four Practices That Keep You From Falling
+  Away", with an introduction, in set 3. The corpus is now 157 texts. Wave 23
+  item 5 is complete. It is the first text to show the record for measure in
+  eating.
 - AN 7.6, the Vitthatadhana Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "Seven Kinds of Wealth", with an
   introduction, in set 1. The corpus is now 156 texts. Wave 23 item 3 is
@@ -1007,7 +1012,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 156 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 157 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

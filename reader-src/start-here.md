@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 156 translations in this collection, for someone new to this material.
+A suggested order for reading the 157 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -145,6 +145,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**The Bandit Who Stopped**](suttas/mn86-angulimala-sutta.md) (MN 86, Aṅgulimāla Sutta) — about 14 min · 2,482 words. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.
 - [**What Feeds and Starves the Hindrances**](suttas/sn46-51-ahara-sutta.md) (SN 46.51, Āhāra Sutta) — about 9 min · 1,533 words. What feeds the hindrances that block practice, and what starves them. A closing, practical text for this stage.
 - [**Conduct Is Where Practice Grows**](suttas/sn46-1-himavanta-sutta.md) (SN 46.1, Himavanta Sutta) — about 2 min · 312 words. Nāgas grow big enough for the ocean by first growing on a mountain. Conduct is put in the mountain's place: it is what the seven awakening factors get large on.
+- [**Four Practices That Keep You From Falling Away**](suttas/an4-37-aparihaniya-sutta.md) (AN 4.37, Aparihāniya Sutta) — about 4 min · 550 words. Good habits, guarded senses, measure in eating, and wakefulness. A bhikkhu with these four cannot fall away.
 
 ## Set 4 — Not-Self and Dependent Arising
 

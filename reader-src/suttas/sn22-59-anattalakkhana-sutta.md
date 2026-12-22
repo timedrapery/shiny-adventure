@@ -308,7 +308,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Conduct Is Where Practice Grows](sn46-1-himavanta-sutta.md)
+- [← Four Practices That Keep You From Falling Away](an4-37-aparihaniya-sutta.md)
 - [All suttas](index.md)
 - [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 
