@@ -7,7 +7,7 @@ The corpus has 1,162 term records and 154 translation surfaces. Of 747 cited
 records, 725 are anchored by a translated surface and 22 are orphaned; 2 of
 those orphans are major terms.
 
-Use the [Wave 22 execution plan](../archive/wave-22-execution-plan.md) for the
+Use the [Wave 23 execution plan](../archive/wave-23-execution-plan.md) for the
 active queue, validation, and handoff gates, and the
 [roadmap history](../archive/translation-roadmap-history.md) for historical method notes.
 

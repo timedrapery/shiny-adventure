@@ -14,7 +14,9 @@ count from 33 to 22. **Wave 22 is complete.** The owner approved the
 [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21,
 and it is the latest completed one. Both its citation batches are done, and
 all eight of its texts are published. The uncited count fell from 477 to 415,
-and reading set 1 grew from 12 texts to 20.
+and reading set 1 grew from 12 texts to 20. The
+[Wave 23 execution plan](archive/wave-23-execution-plan.md) waits for the
+owner's approval.
 
 ## How we choose the next texts
 

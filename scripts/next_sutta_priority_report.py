@@ -585,7 +585,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 22 execution plan](../archive/wave-22-execution-plan.md) for the",
+        "Use the [Wave 23 execution plan](../archive/wave-23-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",
