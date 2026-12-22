@@ -391,7 +391,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   records that published pages already show, which the Wave 22 search missed
   because the records are spelled without diacritics.
 - Spelling is now American on every page, in the glossary, and in the term
-  records: `aging`, `practice`, `fulfillment`, `toward`, and others. Some pages
+  records, and a test now keeps it so: `aging`, `practice`, `toward`. Some pages
   had `ageing` and some had `aging`. No word was added, removed, or moved. The
   read-aloud gate for AN 8.6 reopened, because its text changed.
 - Words that were split at a hyphen across two lines are whole again. A browser

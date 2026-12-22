@@ -26,7 +26,7 @@
       "The Fourth Mental Theme",
     ],
     "dn15-mahanidana-sutta": [
-      "Birth as Condition for Ageing and Dying",
+      "Birth as Condition for Aging and Dying",
       "Becoming as Condition for Birth",
       "Taking Personally as Condition for Becoming",
       "Ignorant Wanting as Condition for Taking Personally",
