@@ -119,11 +119,12 @@ python scripts/audit_term_coverage.py
    give each headword its diacritics. No page changes. The strict source
    verifier must pass for every new example. **Done 2026-12-22.** The uncited
    count is 348.
-2. **AN 4.19, Agati Sutta.** 67 Pali words. Four ways of going wrong, through
-   desire, aversion, fear, and confusion, and the four ways of not going
+2. **AN 4.19, Tatiyaagati Sutta.** 67 Pali words. Four ways of going wrong, by
+   desire, aversion, delusion, and fear, and the four ways of not going
    wrong, with a verse about the waning and the waxing moon (`chandāgat-` and
    `bhayāgat-` verified twice each). It shows `chandagati`, `dosagati`,
    `bhayagati`, and `mohagati`, pairs with AN 3.65, and joins set 1.
+   **Published 2026-12-22** as "Four Ways Bias Leads Us Wrong".
 3. **AN 7.6, Vitthatadhana Sutta.** 202 Pali words. Seven kinds of wealth that
    do not depend on money: confidence, good habits, conscience, caution,
    learning, generosity, and discernment (`dhan-` verified 29 times). It shows

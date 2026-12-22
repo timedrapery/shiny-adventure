@@ -181,7 +181,7 @@ The first discourse is finished.
 
 - [← Not by Prayer](an5-43-ittha-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Four Ways Bias Leads Us Wrong →](an4-19-tatiyaagati-sutta.md)
 
 </nav>
 

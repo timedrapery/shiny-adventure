@@ -62,7 +62,7 @@ class QueueItem:
     published: bool = False
 
 
-# Waves 10 to 22, as committed in their docs/archive execution plans. Keep the two in step.
+# Waves 10 to 23, as committed in their docs/archive execution plans. Keep the two in step.
 # Earlier waves' completed items stay listed: the table is the corpus's queue
 # history, and dropping finished rows would hide what each wave actually cost.
 QUEUE: tuple[QueueItem, ...] = (
@@ -521,14 +521,39 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-21; four things not to look down on; reading set 1",
         published=True,
     ),
+    QueueItem(
+        "wave 23", "AN 4.19", "Tatiyaagati", 67, "—",
+        "published 2026-12-22; four ways bias leads us wrong; reading set 1",
+        published=True,
+    ),
+    QueueItem(
+        "wave 23", "AN 7.6", "Vitthatadhana", 202, "—",
+        "seven kinds of wealth; reading set 1",
+    ),
+    QueueItem(
+        "wave 23", "AN 4.37", "Aparihāniya", 277, "—",
+        "four practices that prevent falling back; reading set 3",
+    ),
+    QueueItem(
+        "wave 23", "SN 47.7", "Makkaṭa", 262, "—",
+        "the monkey and the tar trap; reading set 3",
+    ),
+    QueueItem(
+        "wave 23", "SN 46.2", "Kāya", 466, "—",
+        "what feeds the hindrances and the awakening factors; reading set 3",
+    ),
+    QueueItem(
+        "wave 23", "SN 22.100", "Dutiyagaddulabaddha", 276, "—",
+        "the dog on a leash and the painted picture; reading set 4",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Wave 22 turns from orphans to records that cite nothing. The 22 "
-    "orphans left sit in bare lists, very long texts, or the Vinaya. Two "
-    "citation batches cite records already shown on published pages, and "
-    "eight short texts join reading set 1.",
-    "Every claimed word was counted in the VRI root text on 2026-12-21 "
+    "Wave 23 follows up the records that cite nothing. The Wave 22 search "
+    "missed records spelled without diacritics, so two more citation "
+    "batches come first. Six short texts then show terms that no page "
+    "shows yet, or pair with a text already published.",
+    "Every claimed word was counted in the VRI root text on 2026-12-22 "
     "before the item was given a position.",
 )
 

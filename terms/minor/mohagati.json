@@ -1,13 +1,27 @@
 {
-  "term": "mohagati",
+  "term": "mohāgati",
   "normalized_term": "mohagati",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "bias through confusion",
+  "preferred_translation": "bias through delusion",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "bias through confusion",
+  "literal_meaning": "bias through delusion",
   "tags": [
     "ethics"
+  ],
+  "alternative_translations": [
+    "bias through confusion"
+  ],
+  "example_phrases": [
+    {
+      "pali": "mohāgatiṃ gacchati",
+      "translation": "Bias through delusion leads people wrong.",
+      "notes": "Third of the four ways of going wrong in AN 4.19. The Pali says the person goes this wrong way; the English makes the bias the subject.",
+      "source": "AN 4.19"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.19"
   ]
 }

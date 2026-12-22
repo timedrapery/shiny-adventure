@@ -1,5 +1,5 @@
 {
-  "term": "chandagati",
+  "term": "chandāgati",
   "normalized_term": "chandagati",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -9,5 +9,16 @@
   "literal_meaning": "bias through desire",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "chandāgatiṃ gacchati",
+      "translation": "Bias through desire leads people wrong.",
+      "notes": "First of the four ways of going wrong in AN 4.19. The Pali says the person goes this wrong way; the English makes the bias the subject.",
+      "source": "AN 4.19"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.19"
   ]
 }

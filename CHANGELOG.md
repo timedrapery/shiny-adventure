@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- AN 4.19, the Tatiyaagati Sutta, translated from the Chaṭṭha Saṅgāyana text
+  and published on the reader as "Four Ways Bias Leads Us Wrong", with an
+  introduction, in set 1. The corpus is now 155 texts. Wave 23 item 2 is
+  complete. It is the first text to show the four bias records.
 - SN 3.1, the Dahara Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Four Not to Look Down On", with an introduction,
   in set 1 after AN 5.43. The corpus is now 154 texts. Wave 22 item 8 is
@@ -999,7 +1003,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 154 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 155 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

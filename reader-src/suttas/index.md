@@ -1,6 +1,6 @@
 # All Suttas
 
-All 154 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 155 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -118,6 +118,7 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
 - [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 416 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
 - [**The Four Yokes**](an4-10-yoga-sutta.md) — AN 4.10 · Yoga Sutta · about 6 min · 980 words · Set 5. Four yokes tie a person to the round of birth and death: sensual pleasures, becoming, views, and ignorance.
+- [**Four Ways Bias Leads Us Wrong**](an4-19-tatiyaagati-sutta.md) — AN 4.19 · Tatiyaagati Sutta · about 1 min · 170 words · Set 1. Bias through desire, aversion, delusion, or fear leads people wrong.
 - [**Four Ways to Develop Unification of Mind**](an4-41-samadhibhavana-sutta.md) — AN 4.41 · Samādhibhāvanā Sutta · about 4 min · 694 words · Set 3. Four reasons to develop a unified mind: ease in this life, a bright and open mind, steady knowing of experience, and freedom.
 - [**The End of the World**](an4-45-rohitassa-sutta.md) — AN 4.45 · Rohitassa Sutta · about 4 min · 553 words · Set 5. A deva once walked for a hundred years to reach the end of the world.
 - [**To Meet Again**](an4-55-samajivi-sutta.md) — AN 4.55 · Samajīvī Sutta · about 2 min · 337 words · Set 1. A faithful couple hope to meet again in the next life.
