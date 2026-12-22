@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamañca, bhikkhave, sutadhanaṃ",
+      "translation": "And what, bhikkhus, is the wealth of learning?",
+      "notes": "Fifth of the seven kinds of wealth in AN 7.6.",
+      "source": "AN 7.6"
+    }
+  ],
+  "sutta_references": [
+    "AN 7.6"
   ]
 }

@@ -3,12 +3,26 @@
   "normalized_term": "ottappa-dhana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "wealth of caution",
+  "preferred_translation": "wealth of moral caution",
   "definition": "A named doctrinal pattern used in analysis of bondage, bias, or practice-support.",
   "status": "reviewed",
-  "literal_meaning": "wealth of caution",
+  "literal_meaning": "wealth of moral caution",
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "alternative_translations": [
+    "wealth of caution"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamañca, bhikkhave, ottappadhanaṃ",
+      "translation": "And what, bhikkhus, is the wealth of moral caution?",
+      "notes": "Fourth of the seven kinds of wealth in AN 7.6.",
+      "source": "AN 7.6"
+    }
+  ],
+  "sutta_references": [
+    "AN 7.6"
   ]
 }

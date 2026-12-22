@@ -129,6 +129,7 @@ python scripts/audit_term_coverage.py
    do not depend on money: confidence, good habits, conscience, caution,
    learning, generosity, and discernment (`dhan-` verified 29 times). It shows
    all seven `-dhana` records, pairs with AN 5.41, and joins set 1.
+   **Published 2026-12-22** as "Seven Kinds of Wealth".
 4. **Drift repair, batch B: the 27 records that do not agree.** Change each
    record to the published wording, keep the old wording as an alternative or
    discouraged rendering, then cite the page as in item 1. No page changes.

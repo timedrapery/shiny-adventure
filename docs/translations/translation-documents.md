@@ -192,6 +192,11 @@ Current AN 4.19 surfaces:
 - [an4-19-tatiyaagati-sutta.md](an4-19-tatiyaagati-sutta.md): main shareable translation text
 - [an4-19-tatiyaagati-sutta-notes.md](an4-19-tatiyaagati-sutta-notes.md): companion translator notes and rationale
 
+Current AN 7.6 surfaces:
+
+- [an7-6-vitthatadhana-sutta.md](an7-6-vitthatadhana-sutta.md): main shareable translation text
+- [an7-6-vitthatadhana-sutta-notes.md](an7-6-vitthatadhana-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

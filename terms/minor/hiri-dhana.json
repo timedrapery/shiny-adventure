@@ -1,5 +1,5 @@
 {
-  "term": "hiri-dhana",
+  "term": "hirī-dhana",
   "normalized_term": "hiri-dhana",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamañca, bhikkhave, hirīdhanaṃ",
+      "translation": "And what, bhikkhus, is the wealth of conscience?",
+      "notes": "Third of the seven kinds of wealth in AN 7.6.",
+      "source": "AN 7.6"
+    }
+  ],
+  "sutta_references": [
+    "AN 7.6"
   ]
 }
