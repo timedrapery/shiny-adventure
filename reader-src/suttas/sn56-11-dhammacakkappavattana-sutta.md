@@ -356,7 +356,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Four Ways Bias Leads Us Wrong](an4-19-tatiyaagati-sutta.md)
+- [← Seven Kinds of Wealth](an7-6-vitthatadhana-sutta.md)
 - [All suttas](index.md)
 - [What Ignorance Means →](sn56-17-avijja-sutta.md)
 

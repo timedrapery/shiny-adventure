@@ -1,5 +1,5 @@
 {
-  "term": "sila-dhana",
+  "term": "sīla-dhana",
   "normalized_term": "sila-dhana",
   "entry_type": "minor",
   "part_of_speech": "compound",
@@ -13,5 +13,16 @@
   ],
   "alternative_translations": [
     "wealth of virtue"
+  ],
+  "example_phrases": [
+    {
+      "pali": "katamañca, bhikkhave, sīladhanaṃ",
+      "translation": "And what, bhikkhus, is the wealth of good habits?",
+      "notes": "Second of the seven kinds of wealth in AN 7.6.",
+      "source": "AN 7.6"
+    }
+  ],
+  "sutta_references": [
+    "AN 7.6"
   ]
 }

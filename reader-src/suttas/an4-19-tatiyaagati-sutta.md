@@ -82,7 +82,7 @@ The ninth discourse is finished.
 
 - [← Four Not to Look Down On](sn3-1-dahara-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Seven Kinds of Wealth →](an7-6-vitthatadhana-sutta.md)
 
 </nav>
 

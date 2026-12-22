@@ -210,7 +210,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [caga-dhana](../../terms/minor/caga-dhana.json) | caga-dhana | wealth of generosity | reviewed | ethics, core-practice |
+| [caga-dhana](../../terms/minor/caga-dhana.json) | cāga-dhana | wealth of generosity | reviewed | ethics, core-practice |
 | [caga](../../terms/minor/caga.json) | cāga | generosity | reviewed | core-practice |
 | [caganussati](../../terms/minor/caganussati.json) | cāgānussati | recollection of generosity | reviewed | core-practice |
 | [cakkhayatana](../../terms/minor/cakkhayatana.json) | cakkhāyatana | eye gate | reviewed | sense-fields |
@@ -348,7 +348,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [hatavikkhittaka](../../terms/minor/hatavikkhittaka.json) | hatavikkhittaka | mutilated and scattered corpse | reviewed | meditative-development, embodiment |
 | [hetu-paccaya](../../terms/minor/hetu-paccaya.json) | hetu-paccaya | root condition | reviewed | causality |
 | [hinayana](../../terms/minor/hinayana.json) | hīnayāna | hīnayāna | reviewed | translation-sensitive |
-| [hiri-dhana](../../terms/minor/hiri-dhana.json) | hiri-dhana | wealth of conscience | reviewed | ethics, core-practice |
+| [hiri-dhana](../../terms/minor/hiri-dhana.json) | hirī-dhana | wealth of conscience | reviewed | ethics, core-practice |
 | [hiri-ottappa](../../terms/minor/hiri-ottappa.json) | hiri-ottappa | conscience and moral caution | reviewed | mental-qualities |
 
 ## I
@@ -604,7 +604,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [okasa](../../terms/minor/okasa.json) | okāsa | space | reviewed | core-doctrine |
 | [opapatika](../../terms/minor/opapatika.json) | opapātika | spontaneously reborn | reviewed | core-doctrine, cosmology |
 | [orambhagiya-samyojana](../../terms/minor/orambhagiya-samyojana.json) | orambhāgiya-saṃyojana | lower fetter | stable | core-doctrine, liberation |
-| [ottappa-dhana](../../terms/minor/ottappa-dhana.json) | ottappa-dhana | wealth of caution | reviewed | ethics, core-practice |
+| [ottappa-dhana](../../terms/minor/ottappa-dhana.json) | ottappa-dhana | wealth of moral caution | reviewed | ethics, core-practice |
 | [ovada](../../terms/minor/ovada.json) | ovāda | exhortation | reviewed | core-practice |
 
 ## P
@@ -634,7 +634,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [pancakkhandha](../../terms/minor/pancakkhandha.json) | pañcakkhandhā | five heaps | stable | aggregates, core-doctrine |
 | [pancupadanakkhandha](../../terms/minor/pancupadanakkhandha.json) | pañcupādānakkhandhā | five grasped-at heaps | stable | aggregates, core-doctrine, translation-sensitive |
 | [pandita](../../terms/minor/pandita.json) | paṇḍita | wise person | reviewed | persons, mental-qualities |
-| [panna-dhana](../../terms/minor/panna-dhana.json) | panna-dhana | wealth of discernment | reviewed | ethics, core-practice |
+| [panna-dhana](../../terms/minor/panna-dhana.json) | paññā-dhana | wealth of discernment | reviewed | ethics, core-practice |
 | [pannabala](../../terms/minor/pannabala.json) | paññābala | discernment strength | reviewed | core-practice, mental-qualities |
 | [pannindriya](../../terms/minor/pannindriya.json) | paññindriya | discernment faculty | reviewed | core-practice, mental-qualities |
 | [papa-kamma](../../terms/minor/papa-kamma.json) | pāpa-kamma | harmful action | reviewed | ethics |
@@ -746,7 +746,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [saccato-thetato](../../terms/minor/saccato-thetato.json) | saccato thetato | as something true and real | reviewed | five-heaps, tathagata, translation-sensitive |
 | [sadda-tanha](../../terms/minor/sadda-tanha.json) | sadda-tanha | craving for sounds | reviewed | core-doctrine, mental-qualities |
 | [saddayatana](../../terms/minor/saddayatana.json) | saddāyatana | sound sense field | reviewed | sense-fields |
-| [saddha-dhana](../../terms/minor/saddha-dhana.json) | saddha-dhana | wealth of confidence | reviewed | ethics, core-practice |
+| [saddha-dhana](../../terms/minor/saddha-dhana.json) | saddhā-dhana | wealth of confidence | reviewed | ethics, core-practice |
 | [saddhabala](../../terms/minor/saddhabala.json) | saddhābala | confidence strength | reviewed | core-practice, mental-qualities |
 | [saddhindriya](../../terms/minor/saddhindriya.json) | saddhindriya | confidence faculty | reviewed | core-practice, mental-qualities |
 | [sagga](../../terms/minor/sagga.json) | sagga | heaven | reviewed | core-doctrine |
@@ -829,7 +829,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [senasanapaccaya](../../terms/minor/senasanapaccaya.json) | senāsanapaccaya | lodging support | reviewed | core-practice |
 | [sikkha](../../terms/minor/sikkha.json) | sikkhā | training | reviewed | core-practice |
 | [sikkhapada](../../terms/minor/sikkhapada.json) | sikkhāpada | training rule | reviewed | ethics, core-practice |
-| [sila-dhana](../../terms/minor/sila-dhana.json) | sila-dhana | wealth of good habits | reviewed | ethics, core-practice |
+| [sila-dhana](../../terms/minor/sila-dhana.json) | sīla-dhana | wealth of good habits | reviewed | ethics, core-practice |
 | [silabbata-paramasa-kayagantha](../../terms/minor/silabbata-paramasa-kayagantha.json) | sīlabbata-parāmāsa kāyagantha | bodily knot of grasping at habits and observances | stable | core-doctrine, mental-qualities, bondage-imagery |
 | [silanussati](../../terms/minor/silanussati.json) | sīlānussati | remembering your own good habits | reviewed | core-practice |
 | [singhanika](../../terms/minor/singhanika.json) | singhanika | nasal mucus | reviewed | embodiment, meditative-development |

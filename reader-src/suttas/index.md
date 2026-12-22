@@ -1,6 +1,6 @@
 # All Suttas
 
-All 155 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 156 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -136,6 +136,7 @@ All 155 translations, grouped by collection. If you would rather be guided, use 
 - [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 748 words · Set 3. Six monks say how they recollect death, each with less time than the last.
 - [**Tuning the Strings**](an6-55-sona-sutta.md) — AN 6.55 · Soṇa Sutta · about 11 min · 1,857 words · Set 3. Soṇa has worked so hard he is ready to quit.
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 11 min · 1,945 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
+- [**Seven Kinds of Wealth**](an7-6-vitthatadhana-sutta.md) — AN 7.6 · Vitthatadhana Sutta · about 3 min · 534 words · Set 1. Whoever has these seven kinds of wealth is not poor, and their life is not in vain.
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 630 words · Set 5. Seven people worth giving to.
 - [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 5 min · 824 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.
 - [**Like a Great Rain Cloud**](an8-38-sappurisa-sutta.md) — AN 8.38 · Sappurisa Sutta · about 2 min · 271 words · Set 1. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.

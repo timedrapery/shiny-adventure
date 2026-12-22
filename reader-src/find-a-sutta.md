@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 155 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 156 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -192,6 +192,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 1 min · 170 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Bias through desire, aversion, delusion, or fear leads people wrong. A good name fades or fills like the moon.</p>
+</article>
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="seven kinds of wealth an 7.6 vitthatadhana sutta whoever has these seven kinds of wealth is not poor, and their life is not in vain. none of the seven is money. getting started · ethics and conduct">
+<h2><a href="../suttas/an7-6-vitthatadhana-sutta/">Seven Kinds of Wealth</a></h2>
+<p class="sutta-card__reference">AN 7.6 · <span lang="pi">Vitthatadhana Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 534 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
+<p>Whoever has these seven kinds of wealth is not poor, and their life is not in vain. None of the seven is money.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>
