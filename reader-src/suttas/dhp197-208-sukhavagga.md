@@ -129,11 +129,11 @@ The fifteenth chapter, on happiness, is finished.
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>put together</dfn></dt>
@@ -141,7 +141,7 @@ The fifteenth chapter, on happiness, is finished.
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
+<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 </dl>
 </details>
 
@@ -173,8 +173,8 @@ The fifteenth chapter, on happiness, is finished.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.

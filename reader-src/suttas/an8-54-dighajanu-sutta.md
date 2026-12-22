@@ -197,7 +197,7 @@ The fourth discourse is finished.
 <dt><dfn>heedlessness</dfn></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -241,7 +241,7 @@ The fourth discourse is finished.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

@@ -3,8 +3,8 @@
   "normalized_term": "karuna",
   "entry_type": "major",
   "part_of_speech": "noun",
-  "literal_meaning": "kindness towards others",
-  "preferred_translation": "kindness towards others",
+  "literal_meaning": "kindness toward others",
+  "preferred_translation": "kindness toward others",
   "alternative_translations": [
     "care for others"
   ],
@@ -12,12 +12,12 @@
     "pity"
   ],
   "untranslated_preferred": false,
-  "definition": "Kindness towards others, especially when another's pain or difficulty calls for responsive humane care without joining them in suffering.",
-  "notes": "The project prefers kindness towards others because it rejects English that too easily suggests suffering alongside another, which this repository does not treat as noble Dhamma. Kindness towards others keeps the quality humane, active, and workable without importing co-suffering or sentimental heaviness. Pity is still discouraged because it can imply distance, superiority, or condescension that are foreign to the quality being cultivated. The term should be heard as responsive kindness trained as a brahmavihāra, not as passive sadness or emotional collapse. The OSF glossary still supports keeping the quality humane, practical, and responsive to another's difficulty, and the repository now carries that pressure through kindness-towards-others language instead of older co-suffering wording.",
+  "definition": "Kindness toward others, especially when another's pain or difficulty calls for responsive humane care without joining them in suffering.",
+  "notes": "The project prefers kindness toward others because it rejects English that too easily suggests suffering alongside another, which this repository does not treat as noble Dhamma. Kindness toward others keeps the quality humane, active, and workable without importing co-suffering or sentimental heaviness. Pity is still discouraged because it can imply distance, superiority, or condescension that are foreign to the quality being cultivated. The term should be heard as responsive kindness trained as a brahmavihāra, not as passive sadness or emotional collapse. The OSF glossary still supports keeping the quality humane, practical, and responsive to another's difficulty, and the repository now carries that pressure through kindness-toward-others language instead of older co-suffering wording.",
   "context_rules": [
     {
       "context": "In most practical and doctrinal contexts",
-      "rendering": "kindness towards others",
+      "rendering": "kindness toward others",
       "notes": "Use this by default."
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "context": "When the passage emphasizes the cultivated brahmavihāra quality rather than a passing emotional response",
-      "rendering": "kindness towards others",
+      "rendering": "kindness toward others",
       "notes": "Keep the quality active, noble, and practice-oriented."
     }
   ],
@@ -43,7 +43,7 @@
   "example_phrases": [
     {
       "pali": "karuṇā cetovimutti",
-      "translation": "the release of heart through kindness towards others",
+      "translation": "the release of heart through kindness toward others",
       "notes": "Shows an important brahmavihāra expression.",
       "source": "DN 13"
     },
@@ -75,7 +75,7 @@
     }
   ],
   "translation_policy": {
-    "default_scope": "Use 'kindness towards others' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
+    "default_scope": "Use 'kindness toward others' as the default rendering in the entry's governed translation contexts unless a recorded context rule overrides it.",
     "when_not_to_apply": "Yield to recorded context_rules, source-facing technical use, or other explicitly documented local reasons rather than rotating among alternates ad hoc. Do not revert to co-suffering language by habit.",
     "compound_inheritance": "case-by-case",
     "drift_risk": "Prevents drift back toward co-suffering language, pity, or other unrecorded alternates."

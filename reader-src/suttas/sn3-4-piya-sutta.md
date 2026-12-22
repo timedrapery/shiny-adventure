@@ -95,7 +95,7 @@ hold themselves dear."
 <dt><dfn>conduct</dfn></dt>
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
+<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -126,5 +126,5 @@ hold themselves dear."
 *[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

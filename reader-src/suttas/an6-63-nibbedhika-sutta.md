@@ -282,7 +282,7 @@ understood; the result of dissatisfaction should be understood; the quenching
 of dissatisfaction should be understood; and how to quench dissatisfaction
 again should be understood.' That is what was said. Why was it said?
 
-Birth is dissatisfaction; ageing is dissatisfaction; illness is
+Birth is dissatisfaction; aging is dissatisfaction; illness is
 dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain,
 distress, and despair are dissatisfaction; wanting something and not getting
 it is dissatisfaction; in brief, the five grasped-at heaps are dissatisfaction.
@@ -340,29 +340,29 @@ The ninth discourse is finished.
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
-<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
 <dt><dfn>holy life</dfn></dt>
-<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
+<dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>mixed feeling</dfn></dt>
 <dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>noble eightfold path</dfn></dt>
@@ -370,29 +370,29 @@ The ninth discourse is finished.
 <dt><dfn>outflow</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsava&quot;: an outburst, something reactive, like a child&#x27;s fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated &quot;taint&quot;.</dd>
 <dt><dfn>outflows</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;āsavā&quot; -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>right action</dfn></dt>
-<dd>Acting without harming -- a factor of the eightfold path.</dd>
+<dd>Acting without harming — a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; -- the underlying motivation a person brings to their actions.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; — the underlying motivation a person brings to their actions.</dd>
 <dt><dfn>right collectedness</dfn></dt>
 <dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right effort</dfn></dt>
-<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.</dd>
+<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.</dd>
 <dt><dfn>right livelihood</dfn></dt>
-<dd>Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.</dd>
+<dd>Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.</dd>
 <dt><dfn>right remembering</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; -- keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; — keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
 <dt><dfn>right speech</dfn></dt>
-<dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
+<dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
-<dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -403,7 +403,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3744a513`
+- **Text last revised:** 2026-12-22 · body version `134cf8f7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -421,30 +421,30 @@ The ninth discourse is finished.
 
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
-*[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
-*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
-*[ignorance]: This project's rendering of "avijjā": not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
-*[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[right action]: Acting without harming -- a factor of the eightfold path.
-*[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[right action]: Acting without harming — a factor of the eightfold path.
+*[right attitude]: This project's rendering of the path factor usually translated "right intention" — the underlying motivation a person brings to their actions.
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
-*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
-*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
-*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
-*[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
-*[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.
+*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.
+*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
+*[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

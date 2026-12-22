@@ -145,7 +145,7 @@ state is visible rather than inferred from silence.
 | --- | --- |
 | Surfaces in the cohort | 12 |
 | Source fidelity signed off | 0 |
-| Human read-aloud complete | 3 |
+| Human read-aloud complete | 2 |
 | Newcomer reviews recorded | 0 |
 | Newcomer reviews counting for the current body | 0 |
 | Surfaces validated | 0 |

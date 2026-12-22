@@ -13,7 +13,7 @@
 - `upādāna`: default `grasping`; alternates `taking personally, ignorantly holding, clinging, fuel, appropriation`; discouraged `attachment, desire`
 - `bhava`: default `becoming`; alternates `being, existence, state of existence, form of becoming, development, well-being, prosperity`; discouraged `life`
 - `jāti`: default `birth`; alternates `rebirth, conception, arising`; discouraged `mere biological birth`
-- `jarāmaraṇa`: default `ageing and dying`; alternates `aging-and-death, old age and death`; discouraged `mortality`
+- `jarāmaraṇa`: default `aging and dying`; alternates `aging-and-death, old age and death`; discouraged `mortality`
 - `paccaya`: default `condition`; alternates `support, conditioning factor`; discouraged `cause`
 - `nirodha`: default `quenching`; alternates `ending, cessation, discontinuity, stop, cease`; discouraged `annihilation, wearing away, mere cessation`
 - `paṭiccasamuppāda`: default `dependent arising`; alternates `dependent origination, dependent co-arising`; discouraged `chain of causation`
@@ -31,7 +31,7 @@
 - `taṇhāpaccayā upādānaṃ`: `ignorant wanting is the condition for grasping`
 - `upādānapaccayā bhavo`: `grasping is the condition for becoming`
 - `bhavapaccayā jāti`: `becoming is the condition for birth`
-- `jātipaccayā jarāmaraṇaṃ`: `birth is the condition for ageing and dying`
+- `jātipaccayā jarāmaraṇaṃ`: `birth is the condition for aging and dying`
 - `imasmiṃ sati idaṃ hoti`: `when this is, this comes to be`
 - `imassuppādā idaṃ uppajjati`: `from the arising of this, this arises`
 - `imasmiṃ asati idaṃ na hoti`: `when this is not, this does not come to be`

@@ -74,7 +74,7 @@ further:
 > no one should look down on it as young
 > or treat it with contempt.
 >
-> In many shapes and colours
+> In many shapes and colors
 > the fiery serpent moves.
 > Someday it may strike and bite the fool,
 > a man or a woman.

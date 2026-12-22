@@ -31,7 +31,7 @@ This document records the source and editorial decisions for
   arisen`, matching the governed example already recorded on `saṅkhata`.
 - **`dhammā` here is `things`, not `dhamma`.** This is a context-specific
   rendering of a governed term, of the same kind as SN 12.44's sense-object
-  `ideas`. The plural here means the items just enumerated—ageing and dying,
+  `ideas`. The plural here means the items just enumerated—aging and dying,
   birth, becoming, and the rest—not the teaching and not mental objects.
 - **The twelve links use the governed sequence unchanged**, so this surface
   reads identically to SN 12.2, SN 12.44, and DN 15 at every link.

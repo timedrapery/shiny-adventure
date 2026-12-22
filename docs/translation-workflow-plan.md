@@ -167,7 +167,7 @@ python -m pip install -r requirements-dev.txt
   generic `one` as subject, four nominalization chains — concentrated in
   MN 137 (5) and AN 10.60 (3). The rollout plan still says 8; that figure
   counted notes files, which the audit no longer scans.
-- The four `upadana` compounds are harmonised on the headword default, and the
+- The four `upadana` compounds are harmonized on the headword default, and the
   `silabbata` stem renders as `habits and observances` throughout.
 - The threefold `sankhara` triad reads as what puts the body, speech, and heart
   together (December 2026 house term decisions).
@@ -361,7 +361,7 @@ come.
 
 ## Resolved Finding: The Split `upadana` Family
 
-Resolved 2026-08-20. The four `upadana` compounds are now harmonised on the
+Resolved 2026-08-20. The four `upadana` compounds are now harmonized on the
 headword default, so the fourfold enumeration reads:
 
 > grasping at sensuality, grasping at views, taking habits and
@@ -380,7 +380,7 @@ neither of which matches the family pattern.
 
 The same pass then moved the `silabbata` stem from `rules and observances` to
 `habits and observances` everywhere it occurs. Changing only the `upadana`
-compound would have left one Pali stem rendered two ways across neighbouring
+compound would have left one Pali stem rendered two ways across neighboring
 records, which is the same failure this finding exists to close, one level
 down. So `silabbata-paramasa` is now `grasping at habits and observances`, the
 `kayagantha` knot entry follows it, and MN 2 and MN 64 were brought along
@@ -480,7 +480,7 @@ not merely differently worded.
 ## Resolved Finding: Unverified Example Citations
 
 Found 2026-08-19 while translating SN 55.5, and resolved the same day. Recorded
-because the failure mode is worth recognising again.
+because the failure mode is worth recognizing again.
 
 Several `example_phrases` cited a `source` sutta that did not contain the Pali
 they quoted. `lint_terms.py` checks that a reviewed or stable major entry *has*

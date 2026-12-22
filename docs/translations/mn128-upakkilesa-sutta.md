@@ -171,7 +171,7 @@ kindly eyes."
 "But how are you living that way, Anuruddha?"
 
 "Here, Bhante, I think: 'It is my gain, it is my good fortune, that I live
-with companions in the holy life like these.' Towards these venerables I keep
+with companions in the holy life like these.' Toward these venerables I keep
 up friendly acts of body, openly and in private. I keep up friendly acts of
 speech, openly and in private. I keep up friendly acts of mind, openly and in
 private. Then I think: 'Why don't I set aside my own heart and go along with
@@ -181,7 +181,7 @@ but I think we are one in heart."
 
 Venerable Nandiya too, and Venerable Kimila too, said to the Buddha: "I too,
 Bhante, think: 'It is my gain, it is my good fortune, that I live with
-companions in the holy life like these.' Towards these venerables I keep up
+companions in the holy life like these.' Toward these venerables I keep up
 friendly acts of body, openly and in private. I keep up friendly acts of
 speech, openly and in private. I keep up friendly acts of mind, openly and in
 private. Then I think: 'Why don't I set aside my own heart and go along with

@@ -70,13 +70,13 @@ The third discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>fewness of wishes</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;appicchatā&quot; -- wanting little for oneself.</dd>
+<dd>This project&#x27;s rendering of &quot;appicchatā&quot; — wanting little for oneself.</dd>
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
+<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 </dl>
 </details>
 
@@ -104,7 +104,7 @@ The third discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[fewness of wishes]: This project's rendering of "appicchatā" -- wanting little for oneself.
+*[fewness of wishes]: This project's rendering of "appicchatā" — wanting little for oneself.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[passion]: This project's rendering of "rāga": I want to get it.
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.

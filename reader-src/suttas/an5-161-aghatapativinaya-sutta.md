@@ -16,7 +16,7 @@
 Everyone meets someone they cannot stand. This short teaching gives five ways
 to deal with that feeling when it comes up.
 
-The first three are qualities of heart: friendliness, kindness towards others,
+The first three are qualities of heart: friendliness, kindness toward others,
 and a balanced mind. The fourth is to stop thinking about the person. The
 fifth is to remember that the person owns their actions and will inherit
 their results.
@@ -34,7 +34,7 @@ bhikkhu should remove completely any animosity that has arisen. What five?
 "When animosity arises toward a person, develop friendliness toward that
 person. That is how to remove animosity toward that person.
 
-"When animosity arises toward a person, develop kindness towards others for
+"When animosity arises toward a person, develop kindness toward others for
 that person. That is how to remove animosity toward that person.
 
 "When animosity arises toward a person, develop dynamic balance toward that
@@ -58,19 +58,19 @@ The first discourse is finished.
 <summary>Words used in this translation (7)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>friendliness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mettā&quot; (often translated &quot;loving-kindness&quot;). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.</dd>
-<dt><dfn>kindness towards others</dfn></dt>
+<dt><dfn>kindness toward others</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;karuṇā&quot;, often translated &quot;compassion&quot;. It is an active wish for others to be free of dissatisfaction. It is not &quot;compassion&quot;, which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>remembering</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.</dd>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 </dl>
 </details>
 
@@ -79,7 +79,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-161-aghatapativinaya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e2bc302c`
+- **Text last revised:** 2026-12-22 · body version `8a5a6044`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.161) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -95,10 +95,10 @@ The first discourse is finished.
 </nav>
 
 
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness"). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.
-*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
+*[kindness toward others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
-*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.

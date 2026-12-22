@@ -105,8 +105,8 @@ discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
 "It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of nothingness, might enter and remain in the sphere of neither-
-recognition-nor-non-recognition.
+sphere of nothingness, might enter and remain in the sphere of
+neither-recognition-nor-non-recognition.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
@@ -118,56 +118,56 @@ they are called peaceful abidings.
 
 - 'Others will be harmful. We will not be harmful here.' Self-effacement should
   be done in this way.
-- 'Others will take life. We will refrain from taking life here.' Self-
-  effacement should be done in this way.
+- 'Others will take life. We will refrain from taking life here.'
+  Self-effacement should be done in this way.
 - 'Others will take what is not given. We will refrain from taking what is not
   given here.' Self-effacement should be done in this way.
 - 'Others will be unchaste. We will be chaste here.' Self-effacement should be
   done in this way.
-- 'Others will speak falsely. We will refrain from false speech here.' Self-
-  effacement should be done in this way.
+- 'Others will speak falsely. We will refrain from false speech here.'
+  Self-effacement should be done in this way.
 - 'Others will speak divisively. We will refrain from divisive speech here.'
   Self-effacement should be done in this way.
-- 'Others will speak harshly. We will refrain from harsh speech here.' Self-
-  effacement should be done in this way.
-- 'Others will chatter idly. We will refrain from idle chatter here.' Self-
-  effacement should be done in this way.
+- 'Others will speak harshly. We will refrain from harsh speech here.'
+  Self-effacement should be done in this way.
+- 'Others will chatter idly. We will refrain from idle chatter here.'
+  Self-effacement should be done in this way.
 - 'Others will be covetous. We will not be covetous here.' Self-effacement
   should be done in this way.
 - 'Others will have hearts full of ill will. We will have hearts free of ill
   will here.' Self-effacement should be done in this way.
 - 'Others will have wrong view. We will have right view here.' Self-effacement
   should be done in this way.
-- 'Others will have wrong attitude. We will have right attitude here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong speech. We will have right speech here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong action. We will have right action here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong livelihood. We will have right livelihood here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong effort. We will have right effort here.' Self-
-  effacement should be done in this way.
+- 'Others will have wrong attitude. We will have right attitude here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong speech. We will have right speech here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong action. We will have right action here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong livelihood. We will have right livelihood here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong effort. We will have right effort here.'
+  Self-effacement should be done in this way.
 - 'Others will have wrong remembering. We will have right remembering here.'
   Self-effacement should be done in this way.
 - 'Others will have wrong collectedness. We will have right collectedness here.'
   Self-effacement should be done in this way.
-- 'Others will have wrong knowledge. We will have right knowledge here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong release. We will have right release here.' Self-
-  effacement should be done in this way.
+- 'Others will have wrong knowledge. We will have right knowledge here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong release. We will have right release here.'
+  Self-effacement should be done in this way.
 - 'Others will be overcome by sloth and torpor. We will be free of sloth and
   torpor here.' Self-effacement should be done in this way.
 - 'Others will be restless. We will not be restless here.' Self-effacement
   should be done in this way.
-- 'Others will be full of doubt. We will have gone beyond doubt here.' Self-
-  effacement should be done in this way.
+- 'Others will be full of doubt. We will have gone beyond doubt here.'
+  Self-effacement should be done in this way.
 - 'Others will be angry. We will not be angry here.' Self-effacement should be
   done in this way.
 - 'Others will be resentful. We will not be resentful here.' Self-effacement
   should be done in this way.
-- 'Others will be contemptuous. We will not be contemptuous here.' Self-
-  effacement should be done in this way.
+- 'Others will be contemptuous. We will not be contemptuous here.'
+  Self-effacement should be done in this way.
 - 'Others will be rivalrous. We will not be rivalrous here.' Self-effacement
   should be done in this way.
 - 'Others will be envious. We will not be envious here.' Self-effacement should
@@ -182,18 +182,18 @@ they are called peaceful abidings.
   should be done in this way.
 - 'Others will be full of inflated conceit. We will be free of inflated conceit
   here.' Self-effacement should be done in this way.
-- 'Others will be hard to speak to. We will be easy to speak to here.' Self-
-  effacement should be done in this way.
-- 'Others will have bad friends. We will have good friends here.' Self-
-  effacement should be done in this way.
+- 'Others will be hard to speak to. We will be easy to speak to here.'
+  Self-effacement should be done in this way.
+- 'Others will have bad friends. We will have good friends here.'
+  Self-effacement should be done in this way.
 - 'Others will be heedless. We will be heedful here.' Self-effacement should be
   done in this way.
-- 'Others will be without confidence. We will have confidence here.' Self-
-  effacement should be done in this way.
-- 'Others will be without conscience. We will have conscience here.' Self-
-  effacement should be done in this way.
-- 'Others will be without moral caution. We will have moral caution here.' Self-
-  effacement should be done in this way.
+- 'Others will be without confidence. We will have confidence here.'
+  Self-effacement should be done in this way.
+- 'Others will be without conscience. We will have conscience here.'
+  Self-effacement should be done in this way.
+- 'Others will be without moral caution. We will have moral caution here.'
+  Self-effacement should be done in this way.
 - 'Others will be of little learning. We will be learned here.' Self-effacement
   should be done in this way.
 - 'Others will be lazy. We will have aroused energy here.' Self-effacement
@@ -512,7 +512,7 @@ turning the heart, the exposition on the way around, the exposition on going
 upward, and the exposition on final nibbāna.
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness towards them, has been done for you by me.
+kindness toward them, has been done for you by me.
 
 "Here are these roots of trees, Cunda; here are these empty huts. Think like
 this, Cunda; do not be heedless; do not later become regretful. This is our

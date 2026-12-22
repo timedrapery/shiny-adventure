@@ -263,12 +263,12 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>Gain and loss, praise and blame, pleasure and pain happen to everyone. The difference is whether they take over the heart.</p>
 </article>
-<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="five things to reflect on often an 5.57 upajjhatthabba sutta five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions. ethics and conduct">
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="five things to reflect on often an 5.57 upajjhatthabba sutta five facts to reflect on often: aging, illness, death, separation from loved ones, and owning your actions. ethics and conduct">
 <h2><a href="../suttas/an5-57-upajjhatthabba-sutta/">Five Things to Reflect On Often</a></h2>
 <p class="sutta-card__reference">AN 5.57 · <span lang="pi">Upajjhatthabba Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Teaching · Medium · about 9 min · 1,491 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
-<p>Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.</p>
+<p>Five facts to reflect on often: aging, illness, death, separation from loved ones, and owning your actions.</p>
 </article>
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="what keeps the world human an 2.9 cariya sutta two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences. getting started · ethics and conduct">
 <h2><a href="../suttas/an2-9-cariya-sutta/">What Keeps the World Human</a></h2>
@@ -312,12 +312,12 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.</p>
 </article>
-<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the dirty cloth mn 7 vattha sutta a mind is like cloth: dye it while it is dirty and the colour comes out wrong. ethics introduced through a simile instead of a rule list. ethics and conduct">
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the dirty cloth mn 7 vattha sutta a mind is like cloth: dye it while it is dirty and the color comes out wrong. ethics introduced through a simile instead of a rule list. ethics and conduct">
 <h2><a href="../suttas/mn7-vattha-sutta/">The Dirty Cloth</a></h2>
 <p class="sutta-card__reference">MN 7 · <span lang="pi">Vattha Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Teaching · Medium · about 11 min · 1,903 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
-<p>A mind is like cloth: dye it while it is dirty and the colour comes out wrong. Ethics introduced through a simile instead of a rule list.</p>
+<p>A mind is like cloth: dye it while it is dirty and the color comes out wrong. Ethics introduced through a simile instead of a rule list.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="may all beings be happy snp 1.8 metta sutta ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother&#x27;s care for her only child. ethics and conduct · meditation">
 <h2><a href="../suttas/snp1-8-metta-sutta/">May All Beings Be Happy</a></h2>
@@ -431,12 +431,12 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Four kinds of horses, four kinds of people, and what it takes to move someone to practice. A jolt of urgency after three fairly calm texts.</p>
 </article>
-<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="four steps that lead to the path sn 55.5 dutiyasāriputta sutta what leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it. the first step is social, not inward. four truths and path">
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="four steps that lead to the path sn 55.5 dutiyasāriputta sutta what leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it. the first step is social, not inward. four truths and path">
 <h2><a href="../suttas/sn55-5-dutiyasariputta-sutta/">Four Steps That Lead to the Path</a></h2>
 <p class="sutta-card__reference">SN 55.5 · <span lang="pi">Dutiyasāriputta Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 252 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
-<p>What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it. The first step is social, not inward.</p>
+<p>What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it. The first step is social, not inward.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="medium" data-search="think like a thoroughbred an 11.9 saddha sutta a wild colt tied to its trough can think of nothing but &quot;fodder, fodder!&quot; the contrast with a trained horse becomes a contrast between two ways of sitting down to meditate. four truths and path">
 <h2><a href="../suttas/an11-9-saddha-sutta/">Think Like a Thoroughbred</a></h2>
@@ -532,7 +532,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="analysis" data-length="short" data-search="put out the grass torch sn 14.12 sanidāna sutta harmful thinking grows from a source, step by step. put it out at once, like a burning grass torch dropped in dry grass. meditation · mind and senses">
 <h2><a href="../suttas/sn14-12-sanidana-sutta/">Put Out the Grass Torch</a></h2>
 <p class="sutta-card__reference">SN 14.12 · <span lang="pi">Sanidāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Analysis · Short · about 5 min · 806 words</p>
+<p class="sutta-card__meta">Practical · Analysis · Short · about 5 min · 805 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Harmful thinking grows from a source, step by step. Put it out at once, like a burning grass torch dropped in dry grass.</p>
 </article>
@@ -553,7 +553,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="why his disciples honor him mn 77 mahāsakuludāyi sutta why the buddha&#x27;s disciples honor him. not for his austerity, but for what he has taught them to do: a full map of the practices. meditation">
 <h2><a href="../suttas/mn77-mahasakuludayi-sutta/">Why His Disciples Honor Him</a></h2>
 <p class="sutta-card__reference">MN 77 · <span lang="pi">Mahāsakuludāyi Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,095 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,094 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Why the Buddha&#x27;s disciples honor him. Not for his austerity, but for what he has taught them to do: a full map of the practices.</p>
 </article>
@@ -581,7 +581,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="forty-four ways against the current mn 8 sallekha sutta deep meditation is a pleasant place to rest, not self-effacement. self-effacement is forty-four plain qualities kept up while others go the other way. ethics and conduct">
 <h2><a href="../suttas/mn8-sallekha-sutta/">Forty-Four Ways Against the Current</a></h2>
 <p class="sutta-card__reference">MN 8 · <span lang="pi">Sallekha Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 26 min · 4,573 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 26 min · 4,554 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Deep meditation is a pleasant place to rest, not self-effacement. Self-effacement is forty-four plain qualities kept up while others go the other way.</p>
 </article>
@@ -693,7 +693,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="recollecting death, one breath at a time an 6.19 maraṇassati sutta six monks say how they recollect death, each with less time than the last. the buddha sorts the heedless from the heedful. meditation">
 <h2><a href="../suttas/an6-19-maranassati-sutta/">Recollecting Death, One Breath at a Time</a></h2>
 <p class="sutta-card__reference">AN 6.19 · <span lang="pi">Maraṇassati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 750 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 748 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Six monks say how they recollect death, each with less time than the last. The Buddha sorts the heedless from the heedful.</p>
 </article>
@@ -735,14 +735,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="long" data-search="the good person and the bad person mn 113 sappurisa sutta twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them. ethics and conduct">
 <h2><a href="../suttas/mn113-sappurisa-sutta/">The Good Person and the Bad Person</a></h2>
 <p class="sutta-card__reference">MN 113 · <span lang="pi">Sappurisa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,698 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,689 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="medium" data-search="the bandit who stopped mn 86 aṅgulimāla sutta a murderous bandit meets the buddha, stops, and becomes a monk and then an arahant. a story about how far a person can change, and what they still carry. ethics and conduct">
 <h2><a href="../suttas/mn86-angulimala-sutta/">The Bandit Who Stopped</a></h2>
 <p class="sutta-card__reference">MN 86 · <span lang="pi">Aṅgulimāla Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Medium · about 14 min · 2,483 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Medium · about 14 min · 2,482 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.</p>
 </article>
@@ -847,7 +847,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="not-self at the six sense doors mn 148 chachakka sutta a systematic, almost mechanical working-through of not-self across every sense door. dense, but by this point the pattern should be familiar. not-self · mind and senses">
 <h2><a href="../suttas/mn148-chachakka-sutta/">Not-Self at the Six Sense Doors</a></h2>
 <p class="sutta-card__reference">MN 148 · <span lang="pi">Chachakka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,063 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 18 min · 3,062 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>A systematic, almost mechanical working-through of not-self across every sense door. Dense, but by this point the pattern should be familiar.</p>
 </article>
@@ -938,7 +938,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="dependent arising in depth dn 15 mahānidāna sutta the deepest and longest exposition of dependent arising in the set. the capstone of this stage, not an entry point to it. dependent arising">
 <h2><a href="../suttas/dn15-mahanidana-sutta/">Dependent Arising in Depth</a></h2>
 <p class="sutta-card__reference">DN 15 · <span lang="pi">Mahānidāna Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,384 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,381 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The deepest and longest exposition of dependent arising in the set. The capstone of this stage, not an entry point to it.</p>
 </article>
@@ -1092,7 +1092,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="advanced" data-form="teaching" data-length="long" data-search="the root of all things mn 1 mūlapariyāya sutta &quot;the root of all things.&quot; traditionally regarded as one of the most difficult texts in the collection. deliberately last: it rewards everything that came before it and rewards very little read cold. not-self">
 <h2><a href="../suttas/mn1-mulapariyaya-sutta/">The Root of All Things</a></h2>
 <p class="sutta-card__reference">MN 1 · <span lang="pi">Mūlapariyāya Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Long · about 22 min · 3,939 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Long · about 22 min · 3,938 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>&quot;The root of all things.&quot; Traditionally regarded as one of the most difficult texts in the collection. Deliberately last: it rewards everything that came before it and rewards very little read cold.</p>
 </article>
@@ -1113,14 +1113,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,225 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,218 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="how the order of nuns began an 8.51 gotamī sutta mahāpajāpatī gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. a much-discussed text, best read with its notes. ethics and conduct">
 <h2><a href="../suttas/an8-51-gotami-sutta/">How the Order of Nuns Began</a></h2>
 <p class="sutta-card__reference">AN 8.51 · <span lang="pi">Gotamī Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,071 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,069 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.</p>
 </article>

@@ -37,7 +37,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   to stand, not a meditation object.
 - **The hawk.** `sakuṇagghi` is `hawk`; the word is feminine, so the hawk
   is `she`. `lāpa` is `quail`. `naṅgalakaṭṭhakaraṇaṃ leḍḍuṭṭhānaṃ` is `a
-  freshly ploughed field, covered with clods of earth`.
+  freshly plowed field, covered with clods of earth`.
 - **`sake bale apatthaddhā sake bale asaṃvadamānā` is `sure of her own
   strength and saying nothing about it`.** This is the hardest phrase in the
   sutta. The negatives are read as the VRI text prints them: the hawk does

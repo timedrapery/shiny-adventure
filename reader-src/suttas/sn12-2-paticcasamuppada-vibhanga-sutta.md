@@ -59,24 +59,24 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise."
 
-### Ageing And Dying
+### Aging And Dying
 
-"And what is ageing and dying, bhikkhus?
+"And what is aging and dying, bhikkhus?
 
-Whatever ageing, wearing out, brokenness of teeth, greying of hair, wrinkling
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
 of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called ageing.
+various beings in the various classes of beings: this is called aging.
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
 time-ending, breakup of the heaps, and laying down of the corpse there is for
 the various beings in the various classes of beings: this is called death.
 
-Such is ageing, and such is death. This is called ageing and dying."
+Such is aging, and such is death. This is called aging and dying."
 
 ### Birth
 
@@ -235,7 +235,7 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
@@ -251,7 +251,7 @@ When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.
 When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
-When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
@@ -262,22 +262,22 @@ Buddha had said.
 <details class="reader-terms">
 <summary>Words used in this translation (25)</summary>
 <dl>
-<dt><dfn>ageing and dying</dfn></dt>
+<dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dependent arising</dfn></dt>
-<dd>The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
+<dd>The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>faculties</dfn></dt>
@@ -285,7 +285,7 @@ Buddha had said.
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>habits</dfn></dt>
@@ -293,11 +293,11 @@ Buddha had said.
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.</dd>
 <dt><dfn>ignorance</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
+<dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>name-and-form</dfn></dt>
@@ -309,7 +309,7 @@ Buddha had said.
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>six sense gates</dfn></dt>
 <dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 </dl>
@@ -320,7 +320,7 @@ Buddha had said.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6ff3d8b5`
+- **Text last revised:** 2026-12-22 · body version `62af4a04`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -336,28 +336,28 @@ Buddha had said.
 </nav>
 
 
-*[ageing and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
+*[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
-*[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[dependent arising]: The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.
-*[ignorance]: This project's rendering of "avijjā": not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
+*[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".

@@ -50,7 +50,7 @@ source-audit calls, and edition notes that govern it.
   default. The term names not grasping at anything as the basis for continued
   becoming.
 - The burning formula adds `jātiyā jarāmaraṇena sokaparidevadukkhadomanassupāyāsehi`
-  — rendered `burning with birth, ageing, death, sorrow, lamentation, pain,
+  — rendered `burning with birth, aging, death, sorrow, lamentation, pain,
   distress, and despair`. These eight terms round out the full weight of
   suffering implied by the fires of passion, aversion, and delusion.
 

@@ -92,8 +92,8 @@ by body, by speech, and by mind.
 Because of the non-harming element, recognition of non-harming arises. Because
 of recognition of non-harming, an attitude of non-harming arises. Because of
 an attitude of non-harming, desire for non-harming arises. Because of desire
-for non-harming, fever for non-harming arises. Because of fever for non-
-harming, a search for non-harming arises. Bhikkhus, a learned noble disciple,
+for non-harming, fever for non-harming arises. Because of fever for
+non-harming, a search for non-harming arises. Bhikkhus, a learned noble disciple,
 searching for non-harming, practices rightly in three ways: by body, by
 speech, and by mind.
 

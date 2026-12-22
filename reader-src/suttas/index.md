@@ -5,16 +5,16 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 ## Dīgha Nikāya (DN) — the long discourses
 
 - [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,947 words · Set 3. A king asks what a renunciant actually gets out of the life.
-- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,384 words · Set 4. The deepest and longest exposition of dependent arising in the set.
-- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,225 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
+- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,381 words · Set 4. The deepest and longest exposition of dependent arising in the set.
+- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,218 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,021 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
 
-- [**The Root of All Things**](mn1-mulapariyaya-sutta.md) — MN 1 · Mūlapariyāya Sutta · about 22 min · 3,939 words · Set 5. "The root of all things."
+- [**The Root of All Things**](mn1-mulapariyaya-sutta.md) — MN 1 · Mūlapariyāya Sutta · about 22 min · 3,938 words · Set 5. "The root of all things."
 - [**Seven Ways to Handle What Erodes the Mind**](mn2-sabbasava-sutta.md) — MN 2 · Sabbāsava Sutta · about 13 min · 2,184 words · Set 3. Seven concrete methods for handling what erodes the mind: restraint, use, endurance, avoidance, removal, development.
-- [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the colour comes out wrong.
-- [**Forty-Four Ways Against the Current**](mn8-sallekha-sutta.md) — MN 8 · Sallekha Sutta · about 26 min · 4,573 words · Set 3. Deep meditation is a pleasant place to rest, not self-effacement.
+- [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the color comes out wrong.
+- [**Forty-Four Ways Against the Current**](mn8-sallekha-sutta.md) — MN 8 · Sallekha Sutta · about 26 min · 4,554 words · Set 3. Deep meditation is a pleasant place to rest, not self-effacement.
 - [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 14 min · 2,448 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
 - [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,840 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?
@@ -38,11 +38,11 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,803 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
 - [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,400 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
 - [**The Fire That Went Out**](mn72-aggivaccha-sutta.md) — MN 72 · Aggivaccha Sutta · about 16 min · 2,826 words · Set 1. A wanderer asks where a released person goes after death.
-- [**Why His Disciples Honor Him**](mn77-mahasakuludayi-sutta.md) — MN 77 · Mahāsakuludāyi Sutta · about 34 min · 6,095 words · Set 3. Why the Buddha's disciples honor him.
-- [**The Bandit Who Stopped**](mn86-angulimala-sutta.md) — MN 86 · Aṅgulimāla Sutta · about 14 min · 2,483 words · Set 3. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant.
+- [**Why His Disciples Honor Him**](mn77-mahasakuludayi-sutta.md) — MN 77 · Mahāsakuludāyi Sutta · about 34 min · 6,094 words · Set 3. Why the Buddha's disciples honor him.
+- [**The Bandit Who Stopped**](mn86-angulimala-sutta.md) — MN 86 · Aṅgulimāla Sutta · about 14 min · 2,482 words · Set 3. A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant.
 - [**Household Life or Renunciant Life?**](mn99-subha-sutta.md) — MN 99 · Subha Sutta · about 22 min · 3,870 words · Set 5. A dialogue defending renunciant life against a brahmin's claim that household life is better.
 - [**One Step at a Time**](mn107-ganakamoggallana-sutta.md) — MN 107 · Gaṇakamoggallāna Sutta · about 13 min · 2,171 words · Set 3. The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.
-- [**The Good Person and the Bad Person**](mn113-sappurisa-sutta.md) — MN 113 · Sappurisa Sutta · about 21 min · 3,698 words · Set 3. Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.
+- [**The Good Person and the Bad Person**](mn113-sappurisa-sutta.md) — MN 113 · Sappurisa Sutta · about 21 min · 3,689 words · Set 3. Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.
 - [**The Eightfold Path in Detail**](mn117-mahacattarisaka-sutta.md) — MN 117 · Mahācattārīsaka Sutta · about 12 min · 2,104 words · Set 5. A technical analysis of the eightfold path, factor by factor.
 - [**Remembering the Dhamma While Breathing In and Out**](mn118-anapanasati-sutta.md) — MN 118 · Ānāpānasati Sutta · about 12 min · 2,035 words · Set 3. Step-by-step instructions for remembering the Dhamma while breathing in and out.
 - [**Remembering Directed to the Body**](mn119-kayagatasati-sutta.md) — MN 119 · Kāyagatāsati Sutta · about 12 min · 2,087 words · Set 3. A long practice sequence directing remembering to breathing, movement, the body's contents and fate, deep unification of mind, resilience, and ten claimed results.
@@ -53,7 +53,7 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**Heirs to Our Actions**](mn135-culakammavibhanga-sutta.md) — MN 135 · Cūḷakammavibhaṅga Sutta · about 13 min · 2,312 words · Set 2. A young brahmin asks why some people are healthy and others sick, some rich and others poor.
 - [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,425 words · Set 5. A technical analysis of the six sense gates.
 - [**The Four Truths in Detail**](mn141-saccavibhanga-sutta.md) — MN 141 · Saccavibhaṅga Sutta · about 9 min · 1,490 words · Set 5. The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.
-- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,063 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
+- [**Not-Self at the Six Sense Doors**](mn148-chachakka-sutta.md) — MN 148 · Chachakka Sutta · about 18 min · 3,062 words · Set 4. A systematic, almost mechanical working-through of not-self across every sense door.
 
 ## Saṁyutta Nikāya (SN) — the connected discourses
 
@@ -72,7 +72,7 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
 - [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 694 words · Set 4. An argument that runs the opposite way from what you expect.
 - [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,021 words · Set 4. How the Buddha found dependent arising, told in his own words.
-- [**Put Out the Grass Torch**](sn14-12-sanidana-sutta.md) — SN 14.12 · Sanidāna Sutta · about 5 min · 806 words · Set 3. Harmful thinking grows from a source, step by step.
+- [**Put Out the Grass Torch**](sn14-12-sanidana-sutta.md) — SN 14.12 · Sanidāna Sutta · about 5 min · 805 words · Set 3. Harmful thinking grows from a source, step by step.
 - [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Sick in Body, Not in Heart**](sn22-1-nakulapita-sutta.md) — SN 22.1 · Nakulapitā Sutta · about 9 min · 1,508 words · Set 2. An old, sick man is told to train so that, though his body is sick, his heart is not.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
@@ -99,7 +99,7 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**The Five Faculties**](sn48-10-dutiyavibhanga-sutta.md) — SN 48.10 · Dutiyavibhaṅga Sutta · about 4 min · 641 words · Set 5. Five definitions, one per faculty, each written as something a person does rather than something they have.
 - [**One Stream or Two**](sn48-43-saketa-sutta.md) — SN 48.43 · Sāketa Sutta · about 3 min · 520 words · Set 5. The five faculties and the five strengths are the same five qualities, like a river seen as one stream or two.
 - [**The Four Bases of Power**](sn51-13-chandasamadhi-sutta.md) — SN 51.13 · Chandasamādhi Sutta · about 3 min · 537 words · Set 5. One short formula, stated four times, defining the four bases of power.
-- [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 252 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practise in line with it.
+- [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 252 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it.
 - [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 7 min · 1,204 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.
 - [**What Ignorance Means**](sn56-17-avijja-sutta.md) — SN 56.17 · Avijjā Sutta · about 1 min · 99 words · Set 2. A bhikkhu asks what ignorance means.
 - [**The Handful of Leaves**](sn56-31-simsapa-sutta.md) — SN 56.31 · Siṁsapā Sutta · about 2 min · 302 words · Set 2. A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.
@@ -129,10 +129,10 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 3 min · 400 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
 - [**Five Good Uses of Wealth**](an5-41-adiya-sutta.md) — AN 5.41 · Ādiya Sutta · about 4 min · 593 words · Set 1. Wealth is for using well.
 - [**Not by Prayer**](an5-43-ittha-sutta.md) — AN 5.43 · Iṭṭha Sutta · about 4 min · 571 words · Set 1. Long life, beauty, happiness, fame, and heaven do not come from prayer.
-- [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: ageing, illness, death, separation from loved ones, and owning your actions.
+- [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: aging, illness, death, separation from loved ones, and owning your actions.
 - [**Five Ways to Let Go of Animosity**](an5-161-aghatapativinaya-sutta.md) — AN 5.161 · Āghātapaṭivinaya Sutta · about 2 min · 205 words · Set 2. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Five Ways Out**](an5-200-nissaraniya-sutta.md) — AN 5.200 · Nissāraṇīya Sutta · about 4 min · 615 words · Set 3. Five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation.
-- [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 750 words · Set 3. Six monks say how they recollect death, each with less time than the last.
+- [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 748 words · Set 3. Six monks say how they recollect death, each with less time than the last.
 - [**Tuning the Strings**](an6-55-sona-sutta.md) — AN 6.55 · Soṇa Sutta · about 11 min · 1,857 words · Set 3. Soṇa has worked so hard he is ready to quit.
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 11 min · 1,945 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 630 words · Set 5. Seven people worth giving to.
@@ -140,7 +140,7 @@ All 154 translations, grouped by collection. If you would rather be guided, use 
 - [**Like a Great Rain Cloud**](an8-38-sappurisa-sutta.md) — AN 8.38 · Sappurisa Sutta · about 2 min · 271 words · Set 1. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
 - [**Eight Streams of Benefit**](an8-39-abhisanda-sutta.md) — AN 8.39 · Abhisanda Sutta · about 5 min · 732 words · Set 2. The five precepts seen from the other side.
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
-- [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,071 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
+- [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,069 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**Where Does It Lead?**](an8-53-sankhitta-sutta.md) — AN 8.53 · Saṅkhitta Sutta · about 2 min · 284 words · Set 1. Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.
 - [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,155 words · Set 2. A householder asks how to live well now and later.
 - [**No Need to Wish**](an10-2-cetanakaraniya-sutta.md) — AN 10.2 · Cetanākaraṇīya Sutta · about 3 min · 515 words · Set 1. Good habits need no wishing to bring a clear conscience.

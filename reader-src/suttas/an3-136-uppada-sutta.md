@@ -57,7 +57,7 @@ The fourth discourse is finished.
 <summary>Words used in this translation (7)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>impermanent</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>not-self</dfn></dt>

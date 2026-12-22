@@ -166,7 +166,7 @@ meal a day, lived the holy life, and was ethical and of good character.
 What would you do to him?"
 
 "Bhante, we would bow to him, rise for him, and invite him to sit. We would
-invite him to accept robes, alms-food, lodging, and medicine and supplies
+invite him to accept robes, almsfood, lodging, and medicine and supplies
 for the sick. We would arrange lawful protection and guard for him. But
 Bhante, how could someone so unethical and of such bad character ever have
 that kind of ethics and restraint?"
@@ -191,11 +191,11 @@ Aṅgulimāla?"
 "Great king, my father is a Gagga, and my mother a Mantāṇī."
 
 "Sir, may the venerable Gagga Mantāṇiputta be at ease. I will see that you
-are supplied with robes, alms-food, lodging, and medicine and supplies for
+are supplied with robes, almsfood, lodging, and medicine and supplies for
 the sick."
 
-At that time Venerable Aṅgulimāla was a forest dweller who lived on alms-
-food, wore rag robes, and kept only three robes. So he said to King Pasenadi
+At that time Venerable Aṅgulimāla was a forest dweller who lived on
+almsfood, wore rag robes, and kept only three robes. So he said to King Pasenadi
 of Kosala: "Enough, great king. I have all the robes I need."
 
 Then King Pasenadi of Kosala went to the Buddha, bowed, and sat to one side.

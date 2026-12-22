@@ -194,7 +194,7 @@ right view.
 
 And what is dissatisfaction?
 
-Birth is dissatisfaction. Ageing is dissatisfaction. Death is dissatisfaction.
+Birth is dissatisfaction. Aging is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction.
 Association with what is disliked is dissatisfaction. Separation from what is
 liked is dissatisfaction. Wanting something and not getting it is
@@ -256,24 +256,24 @@ ignorance, gives rise to clear knowledge, and makes an end of dissatisfaction
 in this very life. To that extent, too, the noble disciple is someone with
 right view.
 
-### Ageing and Dying
+### Aging and Dying
 
-What is ageing and dying?
+What is aging and dying?
 
-Whatever ageing, wearing out, brokenness of teeth, greying of hair, wrinkling
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
 of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called ageing.
+various beings in the various classes of beings: this is called aging.
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
 time-ending, breakup of the heaps, laying down of the corpse, and cutting off
 of the life faculty there is for the various beings in the various classes of
 beings: this is called death.
 
-Such is ageing, and such is death. This is called ageing and dying.
+Such is aging, and such is death. This is called aging and dying.
 
-With the origin of birth, the origin of ageing and dying comes to be. With the
-quenching of birth, the quenching of ageing and dying comes to be. This same
-noble eightfold path is how to quench ageing and dying again.
+With the origin of birth, the origin of aging and dying comes to be. With the
+quenching of birth, the quenching of aging and dying comes to be. This same
+noble eightfold path is how to quench aging and dying again.
 
 ### Birth
 

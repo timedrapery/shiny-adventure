@@ -317,7 +317,7 @@ and country come flocking to him. When they come flocking to him, he becomes
 infatuated, falls into greed, and turns back to luxury. This is called a
 teacher ruined by the teacher's ruin. Bad, unwholesome things strike him down:
 defiling, leading to renewed becoming, troubling, ripening in dissatisfaction,
-and leading to future birth, ageing, and death. This is how a teacher comes to
+and leading to future birth, aging, and death. This is how a teacher comes to
 ruin.
 
 And how does a pupil come to ruin, Ānanda? A disciple of that same teacher,
@@ -329,7 +329,7 @@ flocking to him. When they come flocking to him, he becomes infatuated, falls
 into greed, and turns back to luxury. This is called a pupil ruined by the
 pupil's ruin. Bad, unwholesome things strike him down: defiling, leading to
 renewed becoming, troubling, ripening in dissatisfaction, and leading to future
-birth, ageing, and death. This is how a pupil comes to ruin.
+birth, aging, and death. This is how a pupil comes to ruin.
 
 And how does someone who lives the holy life come to ruin, Ānanda? Ānanda,
 a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
@@ -351,7 +351,7 @@ flocking to him, he becomes infatuated, falls into greed, and turns back to
 luxury. This is called someone who lives the holy life ruined by the ruin
 of the holy life. Bad, unwholesome things strike him down: defiling,
 leading to renewed becoming, troubling, ripening in dissatisfaction, and
-leading to future birth, ageing, and death. This is how someone who lives the
+leading to future birth, aging, and death. This is how someone who lives the
 holy life comes to ruin.
 
 And here, Ānanda, the ruin of someone who lives the holy life has a more

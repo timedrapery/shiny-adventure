@@ -24,7 +24,7 @@ before the use begins:
 ## Why
 
 SuttaCentral's texts are dedicated to the public domain through CC0, so this
-is not a legal restriction. It is a request, and the project honours it.
+is not a legal restriction. It is a request, and the project honors it.
 
 The publication records in SuttaCentral's data repository
 (`bilara-data/_publication.json`) carry a use request on 45 of their 143

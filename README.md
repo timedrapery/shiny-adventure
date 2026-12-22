@@ -202,8 +202,8 @@ navigation rather than adding subfolders.
 The live lexicon has no draft queue. The work now is human review, not more
 translations:
 
-- All twelve First 12 texts have a complete read-aloud review. Two have a
-  source-fidelity sign-off.
+- Two of the First 12 texts have a read-aloud review of the current text. None
+  has a current source-fidelity sign-off.
 - The next step is the three-text newcomer pilot on the
   [newcomer review workboard](reviews/README.md).
 - [docs/open-items.md](docs/open-items.md) lists the standing editorial

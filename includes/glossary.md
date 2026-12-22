@@ -5,7 +5,7 @@
 
   Source of truth: the governed terms/major/ and terms/minor/ JSON records.
   These glosses are deliberately rewritten in plain, contemporary English for
-  a general reader -- they are NOT copies of the editorial `notes` field,
+  a general reader — they are NOT copies of the editorial `notes` field,
   which is written for translators and contributors, not readers. If a term's
   governed rendering or definition changes in terms/, this file should be
   refreshed to match, but the wording here stays reader-facing rather than
@@ -13,7 +13,7 @@
 
   Add entries here only for terms actually used in a page under
   reader-src/suttas/, and only where the exact string won't also occur in
-  ordinary, non-technical prose on the same page -- the abbr extension
+  ordinary, non-technical prose on the same page — the abbr extension
   tooltips every literal occurrence, so a too-common word (e.g. bare "arrow"
   used generically) risks a false-positive tooltip. Keep each gloss to one or
   two short sentences.
@@ -22,7 +22,7 @@
   different suttas use the identical surface word for two different Pali
   concepts (e.g. "arrow" means something different in MN 63 than in SN 36.6),
   the gloss below must be written generically enough to be true on both
-  pages -- do not write a page-specific definition for a word that recurs
+  pages — do not write a page-specific definition for a word that recurs
   elsewhere with a different sense. Check for this before adding a new entry.
 -->
 
@@ -30,13 +30,13 @@
 
 *[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 
-*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 
-*[undeclared]: A question the Buddha deliberately left unanswered -- not because he didn't know, but because answering it wouldn't help anyone actually practice.
+*[undeclared]: A question the Buddha deliberately left unanswered — not because he didn't know, but because answering it wouldn't help anyone actually practice.
 
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.
 
-*[soul]: This translation's rendering of "jīva" -- the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
+*[soul]: This translation's rendering of "jīva" — the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
 
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 
@@ -55,7 +55,7 @@
 
 *[calming]: A settling and quieting of the mind on the way toward full release.
 
-*[higher knowing]: Direct, personally realized understanding -- knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 
@@ -71,7 +71,7 @@
 
 *[non-aversion]: The absence of hostility and of the reflex to push away what you do not want. One of the three roots of wholesome action.
 
-*[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
+*[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
 
 *[complete quenching]: The complete going out of greed, aversion, and delusion. In AN 3.69 and SN 1.1 it describes something a person reaches while alive, not death.
 
@@ -79,11 +79,11 @@
 
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 
-*[those with discernment]: People whose judgment is sound enough to trust as a check on your own -- not an appeal to authority, but a practical reference point.
+*[those with discernment]: People whose judgment is sound enough to trust as a check on your own — not an appeal to authority, but a practical reference point.
 
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness"). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.
 
-*[kindness towards others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
+*[kindness toward others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 
 *[gladness for others]: This project's rendering of "muditā", often translated "sympathetic joy". It means loving the game even when you are not winning: still cheering for others when the win is not yours.
 
@@ -97,15 +97,15 @@
 
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 
-*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
+*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
 
-*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
 
-*[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[right attitude]: This project's rendering of the path factor usually translated "right intention" — the underlying motivation a person brings to their actions.
 
-*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" -- body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 
@@ -113,19 +113,19 @@
 
 *[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 
-*[underlying tendency]: This project's rendering of "anusaya": what lies underneath, waiting to come up. Like instincts, these are very old, well-practised habits that started long before this body.
+*[underlying tendency]: This project's rendering of "anusaya": what lies underneath, waiting to come up. Like instincts, these are very old, well-practiced habits that started long before this body.
 
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 
-*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") -- the mind's constructing and assembling activity, one of the five heaps.
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.
 
@@ -143,12 +143,12 @@
   ("citta" -> heart, "upadana" -> grasping). That is good
   lexicography but it creates a readability problem the older jargon did not
   have: a newcomer cannot guess these, and a reader who knows other
-  translations does not recognise them either. Before this block, 287
+  translations does not recognize them either. Before this block, 287
   multi-word governed renderings appeared in the reader with no tooltip at
   all, across 3,372 uses.
 
   Entries below are the tier appearing on five or more pages. They gloss the
-  BASE phrase, not every compound built on it -- python-markdown's abbr
+  BASE phrase, not every compound built on it — python-markdown's abbr
   matches longest-first, so "first mental theme" would win over "mental
   theme" if both were defined, and defining only the base keeps the file
   maintainable while still tooltipping the compound's core.
@@ -161,11 +161,11 @@
 
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 
-*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 
-*[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 
 *[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
 
@@ -175,15 +175,15 @@
 
 *[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 
-*[ageing and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
+*[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 
-*[dependent arising]: The teaching that experience -- and the dissatisfaction in it -- comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
+*[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 
 *[dependently arisen]: Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.
 
-*[conditionality]: This project's rendering of "idappaccayatā" -- the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.
+*[conditionality]: This project's rendering of "idappaccayatā" — the bare principle that when this is present, that follows. Dependent arising is this principle applied to how dissatisfaction comes about.
 
 *[stability of the pattern]: That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.
 
@@ -221,23 +221,23 @@
 
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 
-*[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 
 *[wrong view]: Seeing things in a way that misses how they actually work; the opposite of right view.
 
-*[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
+*[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
 
-*[right action]: Acting without harming -- a factor of the eightfold path.
+*[right action]: Acting without harming — a factor of the eightfold path.
 
-*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
+*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.
 
-*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
+*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.
 
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 
-*[ordinary person]: This project's rendering of "puthujjana" -- someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
+*[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 
 *[going forth]: Leaving household life to live as a monastic.
 
@@ -249,7 +249,7 @@
 
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
 
-*[outflows]: This project's rendering of "āsavā" -- deep-running habits that keep seeping out and driving behaviour, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
 
@@ -267,7 +267,7 @@
 
 *[world's entanglement]: The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.
 
-*[world's end]: In AN 4.5, the end of the experienced world as a field of bondage -- not a geographic edge of the earth.
+*[world's end]: In AN 4.5, the end of the experienced world as a field of bondage — not a geographic edge of the earth.
 
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 
@@ -293,7 +293,7 @@
 
 *[knowing and seeing]: Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.
 
-*[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practise correctly, often and repeatedly.
+*[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
 
 <!--
   Second pass, same date: the words a general reader is most likely to stall
@@ -301,7 +301,7 @@
   multi-word coinages.
 
   Two classes. (1) Pali the project deliberately leaves untranslated
-  (STYLE_GUIDE.md) -- "bhikkhus" alone appears on 35 of 44 pages and was
+  (STYLE_GUIDE.md) — "bhikkhus" alone appears on 35 of 44 pages and was
   never glossed anywhere. (2) Ordinary English words doing technical work,
   which are more dangerous than obvious jargon precisely because the reader
   does not notice they have missed something.
@@ -316,9 +316,9 @@
   of both. Per the rule above, skipped rather than fudged.
 -->
 
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 
 *[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 
@@ -336,23 +336,23 @@
 
 *[deity]: A divine being in the ancient Indian cosmology. In SN 1.1 the deity is a nighttime visitor who asks the Buddha a question, not a creator god.
 
-*[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense -- it is about intention, not cosmic bookkeeping.
+*[kamma]: Intentional action, and the way it shapes what follows. Better known by its Sanskrit form "karma," and narrower than the popular sense — it is about intention, not cosmic bookkeeping.
 
-*[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 
-*[ignorance]: This project's rendering of "avijjā": not practising correctly right now. Its opposite is practising the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
+*[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.
 
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 
-*[stream of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
+*[stream of benefit]: This project's rendering of "puññābhisanda" — benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
 
-*[streams of benefit]: This project's rendering of "puññābhisanda" -- benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
+*[streams of benefit]: This project's rendering of "puññābhisanda" — benefit flowing in, the way water flows into a low place. "Benefit" is the house rendering of "puñña", more often translated "merit".
 
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 
-*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practise full time. They belonged to any of the traditions of the period, not only this one.
+*[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
 
 *[nāgas]: Great creatures of Indian story. The Pāli word covers both huge serpents and elephants. The texts often do not say which they mean, so this translation keeps the word rather than picking an animal.
 
@@ -362,23 +362,23 @@
 
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 
-*[relinquishment]: This project's rendering of "vossagga" -- letting go, in the sense of releasing a hold rather than pushing something away.
+*[relinquishment]: This project's rendering of "vossagga" — letting go, in the sense of releasing a hold rather than pushing something away.
 
-*[discernment of qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
+*[discernment of qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 
-*[relaxation]: This project's rendering of "passaddhi" -- the settling of body and mind that follows gladness and leads into collectedness.
+*[relaxation]: This project's rendering of "passaddhi" — the settling of body and mind that follows gladness and leads into collectedness.
 
-*[discernment-of-qualities]: This project's rendering of "dhammavicaya" -- sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
+*[discernment-of-qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 
-*[conditioned]: This project's rendering of "saṅkhata" -- anything that came about because other things did, and that stops when they stop. Nearly everything is.
+*[conditioned]: This project's rendering of "saṅkhata" — anything that came about because other things did, and that stops when they stop. Nearly everything is.
 
-*[unconditioned]: This project's rendering of "asaṅkhata" -- what did not come about that way. The word says only what it is not; the texts deliberately do not describe it further.
+*[unconditioned]: This project's rendering of "asaṅkhata" — what did not come about that way. The word says only what it is not; the texts deliberately do not describe it further.
 
-*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
+*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 
@@ -392,17 +392,17 @@
 
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 
-*[the imperturbable]: This project's rendering of "āneñja" -- a state of mind that does not waver. MN 122 names it as something a bhikkhu attends to, without saying which attainment it means.
+*[the imperturbable]: This project's rendering of "āneñja" — a state of mind that does not waver. MN 122 names it as something a bhikkhu attends to, without saying which attainment it means.
 
-*[fewness of wishes]: This project's rendering of "appicchatā" -- wanting little for oneself.
+*[fewness of wishes]: This project's rendering of "appicchatā" — wanting little for oneself.
 
-*[non-entanglement]: This project's rendering of "asaṁsagga" -- not getting mixed up with people and their affairs.
+*[non-entanglement]: This project's rendering of "asaṁsagga" — not getting mixed up with people and their affairs.
 
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 
-*[five strengths]: This project's rendering of "pañca balāni" -- confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
+*[five strengths]: This project's rendering of "pañca balāni" — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 
-*[remembering death]: This project's rendering of "maraṇassati" -- keeping in mind that death can come at any time, so as not to put off the work of practice.
+*[remembering death]: This project's rendering of "maraṇassati" — keeping in mind that death can come at any time, so as not to put off the work of practice.
 
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
 
@@ -410,7 +410,7 @@
 
 *[cooled]: This project's rendering of "nibbuta": cooled, as everything is cool when the thirst ends.
 
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 
 *[establishment of remembering]: This project's rendering of "satipaṭṭhāna": the foundations for establishing remembering the Dhamma. Often translated "foundation of mindfulness".
 

@@ -137,9 +137,9 @@ The fourth chapter, on flowers, is finished.
 <dt><dfn>flood</dfn></dt>
 <dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
 <dt><dfn>heedfulness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
+<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>trainee</dfn></dt>
 <dd>Someone who has entered the noble path and is still completing the training; not a beginner.</dd>
 <dt><dfn>wholesome</dfn></dt>
@@ -172,6 +172,6 @@ The fourth chapter, on flowers, is finished.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
-*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
+*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 *[trainee]: Someone who has entered the noble path and is still completing the training; not a beginner.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.

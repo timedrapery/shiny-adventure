@@ -7,7 +7,7 @@
 
 *MN 8, the Sallekha Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,573 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,554 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -112,8 +112,8 @@ discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
 "It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of nothingness, might enter and remain in the sphere of neither-
-recognition-nor-non-recognition.
+sphere of nothingness, might enter and remain in the sphere of
+neither-recognition-nor-non-recognition.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
@@ -125,56 +125,56 @@ they are called peaceful abidings.
 
 - 'Others will be harmful. We will not be harmful here.' Self-effacement should
   be done in this way.
-- 'Others will take life. We will refrain from taking life here.' Self-
-  effacement should be done in this way.
+- 'Others will take life. We will refrain from taking life here.'
+  Self-effacement should be done in this way.
 - 'Others will take what is not given. We will refrain from taking what is not
   given here.' Self-effacement should be done in this way.
 - 'Others will be unchaste. We will be chaste here.' Self-effacement should be
   done in this way.
-- 'Others will speak falsely. We will refrain from false speech here.' Self-
-  effacement should be done in this way.
+- 'Others will speak falsely. We will refrain from false speech here.'
+  Self-effacement should be done in this way.
 - 'Others will speak divisively. We will refrain from divisive speech here.'
   Self-effacement should be done in this way.
-- 'Others will speak harshly. We will refrain from harsh speech here.' Self-
-  effacement should be done in this way.
-- 'Others will chatter idly. We will refrain from idle chatter here.' Self-
-  effacement should be done in this way.
+- 'Others will speak harshly. We will refrain from harsh speech here.'
+  Self-effacement should be done in this way.
+- 'Others will chatter idly. We will refrain from idle chatter here.'
+  Self-effacement should be done in this way.
 - 'Others will be covetous. We will not be covetous here.' Self-effacement
   should be done in this way.
 - 'Others will have hearts full of ill will. We will have hearts free of ill
   will here.' Self-effacement should be done in this way.
 - 'Others will have wrong view. We will have right view here.' Self-effacement
   should be done in this way.
-- 'Others will have wrong attitude. We will have right attitude here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong speech. We will have right speech here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong action. We will have right action here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong livelihood. We will have right livelihood here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong effort. We will have right effort here.' Self-
-  effacement should be done in this way.
+- 'Others will have wrong attitude. We will have right attitude here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong speech. We will have right speech here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong action. We will have right action here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong livelihood. We will have right livelihood here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong effort. We will have right effort here.'
+  Self-effacement should be done in this way.
 - 'Others will have wrong remembering. We will have right remembering here.'
   Self-effacement should be done in this way.
 - 'Others will have wrong collectedness. We will have right collectedness here.'
   Self-effacement should be done in this way.
-- 'Others will have wrong knowledge. We will have right knowledge here.' Self-
-  effacement should be done in this way.
-- 'Others will have wrong release. We will have right release here.' Self-
-  effacement should be done in this way.
+- 'Others will have wrong knowledge. We will have right knowledge here.'
+  Self-effacement should be done in this way.
+- 'Others will have wrong release. We will have right release here.'
+  Self-effacement should be done in this way.
 - 'Others will be overcome by sloth and torpor. We will be free of sloth and
   torpor here.' Self-effacement should be done in this way.
 - 'Others will be restless. We will not be restless here.' Self-effacement
   should be done in this way.
-- 'Others will be full of doubt. We will have gone beyond doubt here.' Self-
-  effacement should be done in this way.
+- 'Others will be full of doubt. We will have gone beyond doubt here.'
+  Self-effacement should be done in this way.
 - 'Others will be angry. We will not be angry here.' Self-effacement should be
   done in this way.
 - 'Others will be resentful. We will not be resentful here.' Self-effacement
   should be done in this way.
-- 'Others will be contemptuous. We will not be contemptuous here.' Self-
-  effacement should be done in this way.
+- 'Others will be contemptuous. We will not be contemptuous here.'
+  Self-effacement should be done in this way.
 - 'Others will be rivalrous. We will not be rivalrous here.' Self-effacement
   should be done in this way.
 - 'Others will be envious. We will not be envious here.' Self-effacement should
@@ -189,18 +189,18 @@ they are called peaceful abidings.
   should be done in this way.
 - 'Others will be full of inflated conceit. We will be free of inflated conceit
   here.' Self-effacement should be done in this way.
-- 'Others will be hard to speak to. We will be easy to speak to here.' Self-
-  effacement should be done in this way.
-- 'Others will have bad friends. We will have good friends here.' Self-
-  effacement should be done in this way.
+- 'Others will be hard to speak to. We will be easy to speak to here.'
+  Self-effacement should be done in this way.
+- 'Others will have bad friends. We will have good friends here.'
+  Self-effacement should be done in this way.
 - 'Others will be heedless. We will be heedful here.' Self-effacement should be
   done in this way.
-- 'Others will be without confidence. We will have confidence here.' Self-
-  effacement should be done in this way.
-- 'Others will be without conscience. We will have conscience here.' Self-
-  effacement should be done in this way.
-- 'Others will be without moral caution. We will have moral caution here.' Self-
-  effacement should be done in this way.
+- 'Others will be without confidence. We will have confidence here.'
+  Self-effacement should be done in this way.
+- 'Others will be without conscience. We will have conscience here.'
+  Self-effacement should be done in this way.
+- 'Others will be without moral caution. We will have moral caution here.'
+  Self-effacement should be done in this way.
 - 'Others will be of little learning. We will be learned here.' Self-effacement
   should be done in this way.
 - 'Others will be lazy. We will have aroused energy here.' Self-effacement
@@ -519,7 +519,7 @@ turning the heart, the exposition on the way around, the exposition on going
 upward, and the exposition on final nibbāna.
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness towards them, has been done for you by me.
+kindness toward them, has been done for you by me.
 
 "Here are these roots of trees, Cunda; here are these empty huts. Think like
 this, Cunda; do not be heedless; do not later become regretful. This is our
@@ -541,17 +541,17 @@ The eighth discourse is finished.
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>clarity</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; -- seeing without the confusion and distortion that drive harmful action.</dd>
+<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; — seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>collectedness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>confidence</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saddhā&quot; (often translated &quot;faith&quot;): confidence that you can change, and in your ability to do so.</dd>
 <dt><dfn>conscience</dfn></dt>
@@ -567,7 +567,7 @@ The eighth discourse is finished.
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;rūpa&quot; -- the physical, material aspect of experience, one of the five heaps.</dd>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -575,47 +575,47 @@ The eighth discourse is finished.
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>heedfulness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
+<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;jhāna&quot; -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>moral caution</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ottappa&quot;: not wanting to mess up your self-respect. The partner of conscience, not ordinary fear.</dd>
 <dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) -- the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>remembering</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.</dd>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>right action</dfn></dt>
-<dd>Acting without harming -- a factor of the eightfold path.</dd>
+<dd>Acting without harming — a factor of the eightfold path.</dd>
 <dt><dfn>right attitude</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; -- the underlying motivation a person brings to their actions.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; — the underlying motivation a person brings to their actions.</dd>
 <dt><dfn>right collectedness</dfn></dt>
 <dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>right effort</dfn></dt>
-<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.</dd>
+<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.</dd>
 <dt><dfn>right livelihood</dfn></dt>
-<dd>Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.</dd>
+<dd>Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.</dd>
 <dt><dfn>right remembering</dfn></dt>
-<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; -- keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; — keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
 <dt><dfn>right speech</dfn></dt>
-<dd>Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.</dd>
+<dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
-<dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
+<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
@@ -644,7 +644,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn8-sallekha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e169e629`
+- **Text last revised:** 2026-12-22 · body version `ca6ec68c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%208) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -661,12 +661,12 @@ The eighth discourse is finished.
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
-*[clarity]: This project's rendering of "amoha," literally "non-delusion" -- seeing without the confusion and distortion that drive harmful action.
+*[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
-*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[confidence]: This project's rendering of "saddhā" (often translated "faith"): confidence that you can change, and in your ability to do so.
 *[conscience]: This project's rendering of "hiri": self-respect. It does not mean guilt or toxic shame.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
@@ -674,31 +674,31 @@ The eighth discourse is finished.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
+*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
-*[mental theme]: This project's rendering of "jhāna" -- a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
+*[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[moral caution]: This project's rendering of "ottappa": not wanting to mess up your self-respect. The partner of conscience, not ordinary fear.
-*[noble]: This project's rendering of "ariya": worthy; someone who practises correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") -- the mind's act of identifying and labeling what it encounters.
-*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practise correctly right here, right now.
+*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
-*[right action]: Acting without harming -- a factor of the eightfold path.
-*[right attitude]: This project's rendering of the path factor usually translated "right intention" -- the underlying motivation a person brings to their actions.
+*[right action]: Acting without harming — a factor of the eightfold path.
+*[right attitude]: This project's rendering of the path factor usually translated "right intention" — the underlying motivation a person brings to their actions.
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
-*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps -- a factor of the eightfold path.
-*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone -- a factor of the eightfold path.
-*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" -- keeping what actually matters in view, moment to moment, rather than losing track of it.
-*[right speech]: Speech that is truthful, kind, timely, and worth saying -- a factor of the eightfold path.
-*[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.
+*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.
+*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
+*[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" -- being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
+*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.

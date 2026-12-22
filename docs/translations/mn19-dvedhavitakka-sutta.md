@@ -264,7 +264,7 @@ decoy.
 ### The Instruction
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness towards them, has been done for you by me.
+kindness toward them, has been done for you by me.
 
 Here are these roots of trees, bhikkhus; here are these empty huts. Think like
 this, bhikkhus; do not be heedless; do not later become regretful. This is

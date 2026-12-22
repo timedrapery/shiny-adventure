@@ -106,7 +106,7 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
+        "status": "pending",
         "body_sha256": "3a757a0765f5aab18f1086ae6dcfdef72669b2e1ae63a44870f56858eb6ed0e0",
         "reviewers": [
           {
@@ -116,7 +116,8 @@
             "observations": [],
             "note": "Full text read aloud, all 90 sentences; nothing caught in delivery."
           }
-        ]
+        ],
+        "reopened_note": "Reopened 2026-12-22: the body changed when British spellings were made American (ageing is now aging). No word was added, removed, or moved. The reviewer below read the earlier spelling; a fresh read-aloud of the current text is needed."
       },
       "newcomer_reviews": []
     },

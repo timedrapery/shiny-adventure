@@ -12,7 +12,7 @@
 - House choices that most affect this sutta: `kamma` is `action`; `mada` is
   `intoxication`; `chandarāga` is `desire and passion`; `duccarita` is `bad
   conduct`; `saṁyojana` is `fetter` and `anusaya` `underlying tendency`;
-  `jarā` follows MN 26's `ageing`.
+  `jarā` follows MN 26's `aging`.
 - This is the first stable study edition of the repository's AN 5.57
   translation surface.
 
@@ -23,7 +23,7 @@
 "Bhikkhus, there are these five facts that should be reflected on often,
 whether by a woman or a man, by a householder or a renunciant. What five?
 
-'I am subject to ageing. I have not gone beyond ageing.' This should be
+'I am subject to aging. I have not gone beyond aging.' This should be
 reflected on often, whether by a woman or a man, by a householder or a
 renunciant.
 
@@ -44,17 +44,17 @@ related to my actions, and my actions are my refuge. Whatever action I do,
 good or bad, I will be its heir.' This should be reflected on often, whether
 by a woman or a man, by a householder or a renunciant.
 
-### Why Reflect on Ageing
+### Why Reflect on Aging
 
 And for what reason, bhikkhus, should this be reflected on often, whether by
-a woman or a man, by a householder or a renunciant: 'I am subject to ageing.
-I have not gone beyond ageing'? Bhikkhus, beings have an intoxication with
+a woman or a man, by a householder or a renunciant: 'I am subject to aging.
+I have not gone beyond aging'? Bhikkhus, beings have an intoxication with
 youth while they are young. Intoxicated by it, they engage in bad conduct by
 body, bad conduct by speech, and bad conduct by mind. When they reflect on
 this fact often, that intoxication with youth is either abandoned entirely
 or grows thin. It is for this reason, bhikkhus, that this should be
 reflected on often, whether by a woman or a man, by a householder or a
-renunciant: 'I am subject to ageing. I have not gone beyond ageing.'
+renunciant: 'I am subject to aging. I have not gone beyond aging.'
 
 ### Why Reflect on Illness
 
@@ -112,9 +112,9 @@ heir.'
 ### Not the Only One
 
 Bhikkhus, a noble disciple considers this: 'I am not alone in this. I am
-subject to ageing and have not gone beyond ageing, but wherever beings come
-and go, pass away and reappear, all beings are subject to ageing and have not
-gone beyond ageing.' When they reflect on this fact often, the path is born.
+subject to aging and have not gone beyond aging, but wherever beings come
+and go, pass away and reappear, all beings are subject to aging and have not
+gone beyond aging.' When they reflect on this fact often, the path is born.
 They pursue that path, develop it, and keep developing it. As they pursue
 that path, develop it, and keep developing it, the fetters are abandoned
 entirely and the underlying tendencies are ended.
@@ -158,7 +158,7 @@ the underlying tendencies are ended."
 
 ### In Verse
 
-"Subject to illness, subject to ageing,
+"Subject to illness, subject to aging,
 and subject to death as well:
 as things are, so are beings,
 yet ordinary people feel disgust.

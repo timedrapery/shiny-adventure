@@ -13,7 +13,7 @@
 - House choices that most affect this sutta: `lobha` is rendered `greed`;
   `dosa` is rendered `aversion`; `moha` is rendered `delusion`; `kusala` is
   rendered `wholesome`; `akusala` is rendered `unwholesome`; `mettā` is
-  rendered `friendliness`; `karuṇā` is rendered `kindness towards others`;
+  rendered `friendliness`; `karuṇā` is rendered `kindness toward others`;
   `muditā` is rendered `gladness for others`; `upekkhā` is rendered `dynamic balance`;
   `citta` is rendered `heart`; `sampajañña` is rendered `clear knowing`;
   `sati` is rendered `remembering`.
@@ -199,10 +199,10 @@ same way above, below, across, everywhere, for all as for themselves, they
 keep pervading the entire world with a heart filled with friendliness: vast,
 expansive, measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with kindness towards others,
+They pervade one direction with a heart filled with kindness toward others,
 then the second, then the third, then the fourth. In the same way above,
 below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with kindness towards others: vast,
+entire world with a heart filled with kindness toward others: vast,
 expansive, measureless, without enmity and without ill will.
 
 They pervade one direction with a heart filled with gladness for others, then

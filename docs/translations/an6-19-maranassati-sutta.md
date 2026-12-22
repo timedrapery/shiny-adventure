@@ -53,7 +53,7 @@ Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 "And how do you develop it, bhikkhu?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to eat one meal
-of alms food, I would attend to the Buddha's instruction. I would have done a
+of almsfood, I would attend to the Buddha's instruction. I would have done a
 great deal.' That is how I develop remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
@@ -94,7 +94,7 @@ might live for a day, I would attend to the Buddha's instruction. I would have
 done a great deal.'
 
 There is the bhikkhu who develops remembering death like this: 'If only I
-might live for as long as it takes to eat one meal of alms food, I would attend
+might live for as long as it takes to eat one meal of almsfood, I would attend
 to the Buddha's instruction. I would have done a great deal.'
 
 There is the bhikkhu who develops remembering death like this: 'If only I

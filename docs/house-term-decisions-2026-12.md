@@ -47,7 +47,7 @@ replace what a sentence says.
 
 **ariya**
 
-- Meaning: worthy; someone who practises correctly. It does not mean born into
+- Meaning: worthy; someone who practices correctly. It does not mean born into
   a high class or caste. The Buddha rejected that idea. Noble here means
   ennobling: it lifts a person up out of the nonsense.
 - Page wording: noble; anariya is "not noble".
@@ -71,7 +71,7 @@ replace what a sentence says.
 
 **avijjā**
 
-- Meaning: not practising correctly right now. Its opposite is practising the
+- Meaning: not practicing correctly right now. Its opposite is practicing the
   four noble truths now. First, wake up, look at what is here, and see where
   it is heading. Second, make a worthwhile change to this thought here now.
   Third, experience the ending of dissatisfaction and congratulate yourself.
@@ -114,7 +114,7 @@ replace what a sentence says.
 
 **sati**
 
-- Meaning: remembering the Dhamma; keeping it in mind; remembering to practise
+- Meaning: remembering the Dhamma; keeping it in mind; remembering to practice
   correctly right here, right now.
 - Page wording: remembering.
 - Change: kept. Slip: "recollection of death" in AN 6.19.
@@ -142,7 +142,7 @@ replace what a sentence says.
 
 **appamāda**
 
-- Meaning: not being careless; remembering to practise right now. Look and
+- Meaning: not being careless; remembering to practice right now. Look and
   see, make the worthwhile change, congratulate yourself, and do it again. No
   other quality gives rise to wholesome states more than heedfulness.
 - Page wording: heedfulness; heedful; heedless.
@@ -410,7 +410,7 @@ replace what a sentence says.
 
 - Meaning: wanting others to be free of dissatisfaction. It is not
   "compassion", which carries the idea of suffering alongside others.
-- Page wording: kindness towards others.
+- Page wording: kindness toward others.
 - Change: kept.
 
 **anukampā**
@@ -449,7 +449,7 @@ replace what a sentence says.
 **anusaya**
 
 - Meaning: what lies underneath, waiting to come up; like instincts, very old,
-  well-practised habits that started long before this body.
+  well-practiced habits that started long before this body.
 - Page wording: underlying tendency.
 - Change: kept.
 
@@ -463,7 +463,7 @@ replace what a sentence says.
 **bojjhaṅga**
 
 - Meaning: what comes up when energy becomes momentum. The awakening factors
-  become fully developed through repetition: remembering to practise
+  become fully developed through repetition: remembering to practice
   correctly, often and repeatedly.
 - Page wording: awakening factor.
 - Change: kept.

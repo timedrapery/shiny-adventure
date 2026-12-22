@@ -156,7 +156,7 @@ Bhikkhus, this is called a view-position, a view-thicket, a view-wilderness, a
 view-distortion, a view-wriggling, and a fetter of views.
 
 Bound by the fetter of views, bhikkhus, the unlearned ordinary person is not
-freed from birth, ageing, death, sorrow, lamentation, pain, distress, and
+freed from birth, aging, death, sorrow, lamentation, pain, distress, and
 despair.
 
 I say he is not freed from dissatisfaction.

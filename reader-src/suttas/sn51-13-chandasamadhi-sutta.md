@@ -45,7 +45,7 @@ make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting for the continuation, non-confusion, increase,
-abundance, development, and fulfilment of arisen wholesome qualities; they
+abundance, development, and fulfillment of arisen wholesome qualities; they
 make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
@@ -64,7 +64,7 @@ directness of heart, this is called collectedness through energy.
 
 They generate wise wanting for the non-arising of unarisen ... they generate
 wise wanting for the continuation, non-confusion, increase, abundance,
-development, and fulfilment of arisen wholesome qualities; they make an effort,
+development, and fulfillment of arisen wholesome qualities; they make an effort,
 arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
@@ -83,7 +83,7 @@ heart.
 
 They generate wise wanting for the non-arising of unarisen harmful ... they
 generate wise wanting for the continuation, non-confusion, increase, abundance,
-development, and fulfilment of arisen wholesome qualities; they make an effort,
+development, and fulfillment of arisen wholesome qualities; they make an effort,
 arouse energy, take hold of the heart, and exert themselves.
 
 These are called the exertions that put it together.
@@ -103,7 +103,7 @@ investigation.
 They generate wise wanting for the non-arising of unarisen harmful, unwholesome
 qualities; they make an effort, arouse energy, take hold of the heart,
 and exert themselves ... they generate wise wanting for the continuation,
-non-confusion, increase, abundance, development, and fulfilment of arisen
+non-confusion, increase, abundance, development, and fulfillment of arisen
 wholesome qualities; they make an effort, arouse energy, take hold of the
 heart, and exert themselves.
 
@@ -119,11 +119,11 @@ investigation along with the exertions that put it together."
 <summary>Words used in this translation (8)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
+<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>collectedness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;samādhi&quot; -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>directness of heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;cittekaggatā&quot;: the heart going directly, not taking the long way home.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -142,7 +142,7 @@ investigation along with the exertions that put it together."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn51-13-chandasamadhi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8d9b3d0f`
+- **Text last revised:** 2026-12-22 · body version `cba693b1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2051.13) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -158,8 +158,8 @@ investigation along with the exertions that put it together."
 </nav>
 
 
-*[bhikkhu]: A Buddhist monk -- someone who has left household life to practise full time. Left untranslated because "monk" carries centuries of unrelated European associations.
-*[collectedness]: This project's rendering of "samādhi" -- the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[directness of heart]: This project's rendering of "cittekaggatā": the heart going directly, not taking the long way home.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

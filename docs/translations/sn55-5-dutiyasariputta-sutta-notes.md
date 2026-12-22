@@ -29,7 +29,7 @@ choices, source-audit calls, and edition notes that govern it.
 - `saddhammassavana` is rendered `hearing the true Dhamma`. Neither half is
   governed.
 - `dhammānudhammappaṭipatti` is rendered `practicing in line with the Dhamma`.
-  Ungoverned, and deliberately plain: the phrase means practising the teaching
+  Ungoverned, and deliberately plain: the phrase means practicing the teaching
   in a way that accords with it, and the longer literal renderings do not say
   that any more precisely in English.
 - `samannāgato` is rendered `anyone who has`, not `endowed with`. The point is
@@ -80,7 +80,7 @@ choices, source-audit calls, and edition notes that govern it.
   as someone who has the eightfold path, with no reference to attainment
   levels or to what has been abandoned.
 - The four factors are ordered as a sequence that can actually be followed:
-  find good company, hear the teaching, attend to it wisely, then practise in
+  find good company, hear the teaching, attend to it wisely, then practice in
   line with it. Nothing in the list is inward-only, and the first item is
   social.
 

@@ -60,7 +60,7 @@ source-audit calls, and edition notes that govern it.
 
 - Wealth is good when it is used well. The text names five uses: the
   household, friends, protection, the customary offerings, and gifts to
-  those who practise.
+  those who practice.
 - The last section is the point. If the wealth runs out, there is no regret,
   because it went where it should. If it grows, there is no regret either.
 - It pairs with AN 4.62, where the same householder hears of the happiness

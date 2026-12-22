@@ -109,7 +109,7 @@ No factor is added, removed, or reordered.
   to a genitive for three of them (`the awakening factor of discernment of
   qualities`, `the awakening factor of unification`) and drops the hyphens. Both
   are defensible English and neither contradicts a term record, so nothing
-  catches it. This surface follows SN 46.51, its neighbour in the same
+  catches it. This surface follows SN 46.51, its neighbor in the same
   saṁyutta. A single pass across MN 118 would settle the corpus on one
   pattern.
 - **Two compound records contradicted their own headwords, and are fixed

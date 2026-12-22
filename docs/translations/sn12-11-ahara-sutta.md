@@ -114,7 +114,7 @@ Feeling is the condition for ignorant wanting.
 Ignorant wanting is the condition for grasping.
 Grasping is the condition for becoming.
 Becoming is the condition for birth.
-Birth is the condition for ageing and dying, and for sorrow, lamentation,
+Birth is the condition for aging and dying, and for sorrow, lamentation,
 dissatisfaction, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
@@ -130,7 +130,7 @@ When feeling quenches, ignorant wanting quenches.
 When ignorant wanting quenches, grasping quenches.
 When grasping quenches, becoming quenches.
 When becoming quenches, birth quenches.
-When birth quenches, ageing and dying, sorrow, lamentation, dissatisfaction,
+When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
 distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches."

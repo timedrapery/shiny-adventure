@@ -9,7 +9,7 @@
 - Source basis: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana edition
   (VRI).
 - House choices that most affect this sutta: the dependent-arising links
-  follow SN 12.2: `jarāmaraṇa` is `ageing and dying`, `upādāna` is `grasping`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six sense
+  follow SN 12.2: `jarāmaraṇa` is `aging and dying`, `upādāna` is `grasping`, `taṇhā` is `ignorant wanting`, `saḷāyatana` is `the six sense
   gates`, `nāmarūpa` is `name-and-form`, `viññāṇa` is `knowing`, and
   `saṅkhārā` is `putting things together`. `yoniso manasikāra` is `wise
   attention`; `paññā` is `discernment`; `nirodha` is `quenching`; and
@@ -33,13 +33,13 @@ the bhikkhus:
 "Bhikkhus, before my awakening, while I was still unawakened but intent on
 awakening, this thought came to me: 'This world has fallen into trouble. It
 is born, ages, dies, passes away, and is reborn. And yet it does not
-understand the escape from this dissatisfaction, from ageing and dying. When
-will an escape from this dissatisfaction, from ageing and dying, be found?'
+understand the escape from this dissatisfaction, from aging and dying. When
+will an escape from this dissatisfaction, from aging and dying, be found?'
 
-Then, bhikkhus, I thought: 'When what exists do ageing and dying come to be?
-What is the condition for ageing and dying?' Then, through wise attention,
-there came the penetration by discernment: 'When birth exists, ageing and
-dying come to be. Birth is the condition for ageing and dying.'
+Then, bhikkhus, I thought: 'When what exists do aging and dying come to be?
+What is the condition for aging and dying?' Then, through wise attention,
+there came the penetration by discernment: 'When birth exists, aging and
+dying come to be. Birth is the condition for aging and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
 becoming … grasping … ignorant wanting … feeling … contact … the six
@@ -67,11 +67,11 @@ arose in me, and light arose in me.
 
 ### Searching for the Quenching
 
-Then, bhikkhus, I thought: 'When what does not exist do ageing and dying not
-come to be? With the quenching of what is there the quenching of ageing and
+Then, bhikkhus, I thought: 'When what does not exist do aging and dying not
+come to be? With the quenching of what is there the quenching of aging and
 dying?' Then, through wise attention, there came the penetration by
-discernment: 'When birth does not exist, ageing and dying do not come to be.
-With the quenching of birth comes the quenching of ageing and dying.'
+discernment: 'When birth does not exist, aging and dying do not come to be.
+With the quenching of birth comes the quenching of aging and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
 be? … becoming … grasping … ignorant wanting … feeling … contact …
@@ -101,14 +101,14 @@ arose in me, and light arose in me.
 ### The Ancient Path to the Ancient City
 
 Bhikkhus, suppose a man wandering through a forest wilderness saw an ancient
-path, an ancient road, travelled by people in the past. He would follow it.
+path, an ancient road, traveled by people in the past. He would follow it.
 Following it, he would see an ancient city, an ancient royal capital, where
 people lived in the past, with parks, groves, lotus ponds, and walls: a
 delightful place.
 
 Then the man would report to the king or to a royal minister: 'Please know,
 sir, that while wandering through a forest wilderness I saw an ancient path,
-an ancient road, travelled by people in the past. I followed it. Following
+an ancient road, traveled by people in the past. I followed it. Following
 it, I saw an ancient city, an ancient royal capital, where people lived in
 the past, with parks, groves, lotus ponds, and walls: a delightful place.
 Sir, rebuild that city.'
@@ -118,17 +118,17 @@ later, that city would be successful and prosperous, well populated, crowded
 with people, grown and expanded.
 
 In the same way, bhikkhus, I saw an ancient path, an ancient road,
-travelled by the fully awakened ones of the past.
+traveled by the fully awakened ones of the past.
 
-And what is that ancient path, that ancient road, travelled by the fully
+And what is that ancient path, that ancient road, traveled by the fully
 awakened ones of the past? It is just this noble eightfold path, that is:
 right view … right collectedness. This is the ancient path, the
-ancient road, travelled by the fully awakened ones of the past.
+ancient road, traveled by the fully awakened ones of the past.
 
-I followed it. Following it, I directly knew ageing and dying, I directly knew
-the origin of ageing and dying, I directly knew the quenching of ageing and
+I followed it. Following it, I directly knew aging and dying, I directly knew
+the origin of aging and dying, I directly knew the quenching of aging and
 dying, and I directly knew the method of practice that leads to the quenching of
-ageing and dying.
+aging and dying.
 
 I followed it. Following it, I directly knew birth … becoming … grasping …
 ignorant wanting … feeling … contact … the six sense gates … name-and-form …

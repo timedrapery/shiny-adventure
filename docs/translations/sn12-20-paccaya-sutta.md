@@ -10,7 +10,7 @@
   that arise dependently, which are the changing items the pattern runs
   through.
 - The twelve links keep the repository's governed renderings: `ignorance`,
-  `putting things together`, `knowing`, `name-and-form`, `six sense gates`, `contact`, `feeling`, `ignorant wanting`, `grasping`, `becoming`, `birth`, and `ageing and dying`.
+  `putting things together`, `knowing`, `name-and-form`, `six sense gates`, `contact`, `feeling`, `ignorant wanting`, `grasping`, `becoming`, `birth`, and `aging and dying`.
 - `idappaccayatā` is `conditionality`, following MN 26 and DN 15.
 - The source states the full frame for the first link and again for the last,
   and abbreviates the ten between them. This edition keeps both full
@@ -32,13 +32,13 @@ The Buddha said this:
 
 "And what is dependent arising?
 
-Birth, bhikkhus, is the condition for ageing and dying.
+Birth, bhikkhus, is the condition for aging and dying.
 
 Whether Tathāgatas arise or not, that element still stands: the stability of
 the pattern, the regularity of the pattern, conditionality. A Tathāgata
 awakens to this and breaks through to it. Once he has, he tells it, teaches
 it, makes it known, sets it out, reveals it, breaks it down, and makes it
-plain. And he says: 'Look—birth is the condition for ageing and dying.'
+plain. And he says: 'Look—birth is the condition for aging and dying.'
 
 The same holds at every other step:
 
@@ -68,7 +68,7 @@ arising.
 
 And what are the things that arise dependently?
 
-Ageing and dying, bhikkhus, are impermanent, conditioned, dependently arisen,
+Aging and dying, bhikkhus, are impermanent, conditioned, dependently arisen,
 bound to wear away, bound to pass away, bound to fade, bound to quench.
 
 So is every other item in the sequence:

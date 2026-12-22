@@ -44,32 +44,32 @@ would go without anything?
 
 It is not fitting, householder, for a noble disciple who wants long life to
 pray for long life, to delight in it, or to do these things for its sake. A
-noble disciple who wants long life should practise the way that leads to long
-life. When he practises the way that leads to long life, it leads to gaining
+noble disciple who wants long life should practice the way that leads to long
+life. When he practices the way that leads to long life, it leads to gaining
 long life. He gains long life, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants beauty to pray
 for beauty, to delight in it, or to do these things for its sake. A noble
-disciple who wants beauty should practise the way that leads to beauty. When
-he practises the way that leads to beauty, it leads to gaining beauty. He
+disciple who wants beauty should practice the way that leads to beauty. When
+he practices the way that leads to beauty, it leads to gaining beauty. He
 gains beauty, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants happiness to
 pray for happiness, to delight in it, or to do these things for its sake. A
-noble disciple who wants happiness should practise the way that leads to
-happiness. When he practises the way that leads to happiness, it leads to
+noble disciple who wants happiness should practice the way that leads to
+happiness. When he practices the way that leads to happiness, it leads to
 gaining happiness. He gains happiness, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants fame to pray
 for fame, to delight in it, or to do these things for its sake. A noble
-disciple who wants fame should practise the way that leads to fame. When he
-practises the way that leads to fame, it leads to gaining fame. He gains fame,
+disciple who wants fame should practice the way that leads to fame. When he
+practices the way that leads to fame, it leads to gaining fame. He gains fame,
 divine or human.
 
 It is not fitting, householder, for a noble disciple who wants heaven to pray
 for heaven, to delight in it, or to do these things for its sake. A noble
-disciple who wants heaven should practise the way that leads to heaven. When
-he practises the way that leads to heaven, it leads to gaining heaven. He
+disciple who wants heaven should practice the way that leads to heaven. When
+he practices the way that leads to heaven, it leads to gaining heaven. He
 gains heaven."
 
 ### Verses
@@ -98,7 +98,7 @@ The third discourse is finished.
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
 <dt><dfn>heedfulness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
+<dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>world</dfn></dt>
@@ -111,7 +111,7 @@ The third discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-43-ittha-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `994b6b49`
+- **Text last revised:** 2026-12-22 · body version `6ff0e41d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.43) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -129,6 +129,6 @@ The third discourse is finished.
 
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practise right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
+*[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

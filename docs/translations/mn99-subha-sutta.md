@@ -11,7 +11,7 @@
 - House choices that most affect this sutta: `gahaṭṭha` is rendered
   `householder`; `pabbajita` is rendered `renunciant`; `nīvaraṇa` is rendered
   `hindrance`; `jhāna` is rendered `mental theme`; `mettā` is rendered
-  `friendliness`; `karuṇā` is rendered `kindness towards others`; `muditā` is
+  `friendliness`; `karuṇā` is rendered `kindness toward others`; `muditā` is
   rendered `gladness for others`; and `upekkhā` is rendered `dynamic balance`.
 - This is the first study edition of the repository's MN 99 translation
   surface.
@@ -463,18 +463,18 @@ out in a limited way does not remain there and does not persist there.
 This too is a path to company with divinity.
 
 Again, a bhikkhu pervades one direction with a heart filled with kindness
-towards others, then the second, then the third, then the fourth. In the same
+toward others, then the second, then the third, then the fourth. In the same
 way above, below, across, everywhere, for all as for themselves, they keep
-pervading the entire world with a heart filled with kindness towards others:
+pervading the entire world with a heart filled with kindness toward others:
 vast, expansive, measureless, without enmity and without ill will.
 
-When the release of heart through kindness towards others has been developed
+When the release of heart through kindness toward others has been developed
 in this way, any action measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
 four directions without difficulty. In the same way, when the release of
-heart through kindness towards others has been developed in this way, any action
+heart through kindness toward others has been developed in this way, any action
 measured out in a limited way does not remain there and does not persist
 there.
 

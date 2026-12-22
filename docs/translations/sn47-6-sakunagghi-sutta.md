@@ -30,12 +30,12 @@ fathers, this hawk would have been no match for me in a fight.'
 
 "'But, quail, what is your own range, the territory of your fathers?'
 
-"'A freshly ploughed field, covered with clods of earth.'
+"'A freshly plowed field, covered with clods of earth.'
 
 "Then, bhikkhus, the hawk, sure of her own strength and saying nothing about
 it, let the quail go: 'Go, quail. Even there you will not get away from me.'
 
-"Then, bhikkhus, the quail went to a freshly ploughed field covered with clods
+"Then, bhikkhus, the quail went to a freshly plowed field covered with clods
 of earth. It climbed up onto a big clod and stood there, calling to the hawk:
 'Come and get me now, hawk! Come and get me now, hawk!'
 

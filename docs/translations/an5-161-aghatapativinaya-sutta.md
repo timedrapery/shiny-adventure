@@ -9,7 +9,7 @@
 - Source basis: the Pali text of AN 5.161 in the Chaṭṭha Saṅgāyana edition
   (VRI).
 - House choices that most affect this sutta: `āghāta` is `animosity`;
-  `mettā`, `karuṇā`, and `upekkhā` are `friendliness`, `kindness towards
+  `mettā`, `karuṇā`, and `upekkhā` are `friendliness`, `kindness toward
   others`, and `dynamic balance`; `asati` and `amanasikāra` are `not
   remembering` and `not attending`; the ownership formula follows AN 5.57.
 - This is the first stable study edition of the repository's AN 5.161
@@ -25,7 +25,7 @@ bhikkhu should remove completely any animosity that has arisen. What five?
 "When animosity arises toward a person, develop friendliness toward that
 person. That is how to remove animosity toward that person.
 
-"When animosity arises toward a person, develop kindness towards others for
+"When animosity arises toward a person, develop kindness toward others for
 that person. That is how to remove animosity toward that person.
 
 "When animosity arises toward a person, develop dynamic balance toward that

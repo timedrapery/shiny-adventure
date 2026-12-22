@@ -18,7 +18,7 @@ readability status that govern the
 - Every repetition is printed in full in the source and is translated in
   full. `Paṭhamaṁ` is `The first discourse is finished.`, as in AN 8.39.
 - Control surfaces: AN 5.57 for the ownership formula; MN 21 and DN 21 for
-  the friendliness family; MN 62 for `kindness towards others` and `dynamic
+  the friendliness family; MN 62 for `kindness toward others` and `dynamic
   balance`.
 
 ## Governing Decisions
@@ -28,7 +28,7 @@ readability status that govern the
   `animosity` keeps the four words apart. `āghātapaṭivinaya` is `way of
   removing animosity`, and `paṭivinetabba` is `should be removed`.
 - `mettā`, `karuṇā`, and `upekkhā` use their records and the December 2026
-  house term decisions: `friendliness`, `kindness towards others`, and
+  house term decisions: `friendliness`, `kindness toward others`, and
   `dynamic balance`. `bhāvetabbā` is `develop`, from `bhāvanā`.
 - **`asatiamanasikāro … āpajjitabbo` is `take up not remembering and not
   attending`.** `sati` is `remembering`, and `manasikāra` is `attention`. The

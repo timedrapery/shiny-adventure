@@ -15,6 +15,10 @@ at list structure. This check exists so that cannot happen twice.
 It is intentionally narrow. It looks for a bullet marker appearing mid-line
 after sentence-ending punctuation, which is the signature of the damage, rather
 than trying to validate Markdown generally.
+
+It also catches a line that ends in the first half of a hyphenated word. A
+browser turns the line break into a space, so `Self-` at the end of one line and
+`effacement` on the next is shown as `Self- effacement`.
 """
 
 from __future__ import annotations
@@ -40,6 +44,9 @@ DEFAULT_ROOTS = ("docs/translations", "reader-src")
 # this check should carry.
 STRANDED_MARKER = re.compile(r"[.!?'\"”’)] +[-*] +[A-Z“\"']")
 
+# A line that ends in a letter and a hyphen splits a word on the page.
+SPLIT_WORD = re.compile(r"[^\W\d_]-$")
+
 
 def iter_markdown(roots: tuple[str, ...], repo_root: Path = REPO_ROOT) -> list[Path]:
     files: list[Path] = []
@@ -61,7 +68,7 @@ def scan_text(text: str, relative: str) -> list[str]:
             continue
         if in_fence:
             continue
-        if STRANDED_MARKER.search(line):
+        if STRANDED_MARKER.search(line) or SPLIT_WORD.search(line):
             problems.append(f"{relative}:{number}: {line.strip()[:88]}")
     return problems
 
@@ -95,6 +102,8 @@ def main() -> int:
     print("")
     print("A bullet marker mid-line usually means a list was flattened by a")
     print("paragraph rewriter. Restore the line breaks before the list items.")
+    print("A line that ends in a hyphen splits a word. Move the whole word to")
+    print("one line.")
     return 1
 
 

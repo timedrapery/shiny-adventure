@@ -304,7 +304,7 @@ knowing.'
 As they remain observing arising and passing away in these five grasped-at heaps,
 whatever remains, following along among the five grasped-at heaps, as a conceit
 'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
-uprooted - that too goes to uprooting.
+uprooted — that too goes to uprooting.
 
 ### The Cloth Scent Simile
 
@@ -321,7 +321,7 @@ The washer would give it back to its owners. The owners would put it in a
 fragrant chest.
 
 Whatever smell of salt, lye, or cow dung had remained, following along with it,
-not yet uprooted - that too would go to uprooting.
+not yet uprooted — that too would go to uprooting.
 
 "In the same way, friends, although a noble disciple has abandoned the five
 lower fetters, still there remains, following along among the five grasped-at
@@ -348,7 +348,7 @@ knowing.'
 As they remain observing arising and passing away in these five grasped-at heaps,
 whatever remains, following along among the five grasped-at heaps, as a conceit
 'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
-uprooted - that too goes to uprooting."
+uprooted — that too goes to uprooting."
 
 ### The Result
 

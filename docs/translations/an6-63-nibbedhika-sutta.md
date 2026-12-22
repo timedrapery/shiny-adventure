@@ -278,7 +278,7 @@ understood; the result of dissatisfaction should be understood; the quenching
 of dissatisfaction should be understood; and how to quench dissatisfaction
 again should be understood.' That is what was said. Why was it said?
 
-Birth is dissatisfaction; ageing is dissatisfaction; illness is
+Birth is dissatisfaction; aging is dissatisfaction; illness is
 dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain,
 distress, and despair are dissatisfaction; wanting something and not getting
 it is dissatisfaction; in brief, the five grasped-at heaps are dissatisfaction.

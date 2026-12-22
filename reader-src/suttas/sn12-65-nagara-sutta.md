@@ -17,7 +17,7 @@ This is the story of how the Buddha found dependent arising, told in his own
 words.
 
 Before his awakening, he saw a world caught in trouble. Beings come to birth, grow old, and
-die, and no one knows a way out. So he asked: what is ageing and dying
+die, and no one knows a way out. So he asked: what is aging and dying
 based on? He traced the answer back, link by link, until he reached knowing
 and name-and-form. Each one leans on the other. The search went no further.
 
@@ -43,13 +43,13 @@ the bhikkhus:
 "Bhikkhus, before my awakening, while I was still unawakened but intent on
 awakening, this thought came to me: 'This world has fallen into trouble. It
 is born, ages, dies, passes away, and is reborn. And yet it does not
-understand the escape from this dissatisfaction, from ageing and dying. When
-will an escape from this dissatisfaction, from ageing and dying, be found?'
+understand the escape from this dissatisfaction, from aging and dying. When
+will an escape from this dissatisfaction, from aging and dying, be found?'
 
-Then, bhikkhus, I thought: 'When what exists do ageing and dying come to be?
-What is the condition for ageing and dying?' Then, through wise attention,
-there came the penetration by discernment: 'When birth exists, ageing and
-dying come to be. Birth is the condition for ageing and dying.'
+Then, bhikkhus, I thought: 'When what exists do aging and dying come to be?
+What is the condition for aging and dying?' Then, through wise attention,
+there came the penetration by discernment: 'When birth exists, aging and
+dying come to be. Birth is the condition for aging and dying.'
 
 Then, bhikkhus, I thought: 'When what exists does birth come to be? …
 becoming … grasping … ignorant wanting … feeling … contact … the six
@@ -77,11 +77,11 @@ arose in me, and light arose in me.
 
 ### Searching for the Quenching
 
-Then, bhikkhus, I thought: 'When what does not exist do ageing and dying not
-come to be? With the quenching of what is there the quenching of ageing and
+Then, bhikkhus, I thought: 'When what does not exist do aging and dying not
+come to be? With the quenching of what is there the quenching of aging and
 dying?' Then, through wise attention, there came the penetration by
-discernment: 'When birth does not exist, ageing and dying do not come to be.
-With the quenching of birth comes the quenching of ageing and dying.'
+discernment: 'When birth does not exist, aging and dying do not come to be.
+With the quenching of birth comes the quenching of aging and dying.'
 
 Then, bhikkhus, I thought: 'When what does not exist does birth not come to
 be? … becoming … grasping … ignorant wanting … feeling … contact …
@@ -111,14 +111,14 @@ arose in me, and light arose in me.
 ### The Ancient Path to the Ancient City
 
 Bhikkhus, suppose a man wandering through a forest wilderness saw an ancient
-path, an ancient road, travelled by people in the past. He would follow it.
+path, an ancient road, traveled by people in the past. He would follow it.
 Following it, he would see an ancient city, an ancient royal capital, where
 people lived in the past, with parks, groves, lotus ponds, and walls: a
 delightful place.
 
 Then the man would report to the king or to a royal minister: 'Please know,
 sir, that while wandering through a forest wilderness I saw an ancient path,
-an ancient road, travelled by people in the past. I followed it. Following
+an ancient road, traveled by people in the past. I followed it. Following
 it, I saw an ancient city, an ancient royal capital, where people lived in
 the past, with parks, groves, lotus ponds, and walls: a delightful place.
 Sir, rebuild that city.'
@@ -128,17 +128,17 @@ later, that city would be successful and prosperous, well populated, crowded
 with people, grown and expanded.
 
 In the same way, bhikkhus, I saw an ancient path, an ancient road,
-travelled by the fully awakened ones of the past.
+traveled by the fully awakened ones of the past.
 
-And what is that ancient path, that ancient road, travelled by the fully
+And what is that ancient path, that ancient road, traveled by the fully
 awakened ones of the past? It is just this noble eightfold path, that is:
 right view … right collectedness. This is the ancient path, the
-ancient road, travelled by the fully awakened ones of the past.
+ancient road, traveled by the fully awakened ones of the past.
 
-I followed it. Following it, I directly knew ageing and dying, I directly knew
-the origin of ageing and dying, I directly knew the quenching of ageing and
+I followed it. Following it, I directly knew aging and dying, I directly knew
+the origin of aging and dying, I directly knew the quenching of aging and
 dying, and I directly knew the method of practice that leads to the quenching of
-ageing and dying.
+aging and dying.
 
 I followed it. Following it, I directly knew birth … becoming … grasping …
 ignorant wanting … feeling … contact … the six sense gates … name-and-form …
@@ -159,18 +159,18 @@ The fifth discourse is finished.
 <details class="reader-terms">
 <summary>Words used in this translation (24)</summary>
 <dl>
-<dt><dfn>ageing and dying</dfn></dt>
+<dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
-<dd>Buddhist monks -- those who have left household life to practise full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>escape</dfn></dt>
@@ -180,11 +180,11 @@ The fifth discourse is finished.
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>holy life</dfn></dt>
-<dd>The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) -- bare awareness of an object through one of the senses or the mind.</dd>
+<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>name-and-form</dfn></dt>
@@ -200,7 +200,7 @@ The fifth discourse is finished.
 <dt><dfn>right collectedness</dfn></dt>
 <dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
 <dt><dfn>right view</dfn></dt>
-<dd>Seeing how experience and practice actually work -- the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>six sense gates</dfn></dt>
 <dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>wise attention</dfn></dt>
@@ -215,7 +215,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-65-nagara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e5fc5bb5`
+- **Text last revised:** 2026-12-22 · body version `6b27c2d7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -231,20 +231,20 @@ The fifth discourse is finished.
 </nav>
 
 
-*[ageing and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
+*[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
-*[bhikkhus]: Buddhist monks -- those who have left household life to practise full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
-*[contact]: This project's rendering of "phassa" -- the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[form]: This project's rendering of "rūpa" -- the physical, material aspect of experience, one of the five heaps.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
-*[holy life]: The whole life of practice -- not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") -- bare awareness of an object through one of the senses or the mind.
+*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
@@ -252,7 +252,7 @@ The fifth discourse is finished.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
-*[right view]: Seeing how experience and practice actually work -- the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[wise attention]: This project's rendering of "yoniso manasikāra": paying attention in a way that leads somewhere worthwhile; paying attention to dissatisfaction.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

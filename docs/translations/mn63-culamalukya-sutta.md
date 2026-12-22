@@ -143,20 +143,20 @@ would die.
 Mālukyaputta, the holy life does not depend on the view that the world
 is eternal. Nor does the holy life depend on the view that the world is
 not eternal. Whether the view is held that the world is eternal, or that the
-world is not eternal, there is still birth, ageing and death, sorrow,
+world is not eternal, there is still birth, aging and death, sorrow,
 lamentation, pain, distress, and despair — and it is the ending of these,
 here and now, that I declare.
 
 The holy life does not depend on the view that the world is finite, nor
 on the view that the world is infinite. Whether the view is held that the
-world is finite, or that the world is infinite, there is still birth, ageing
+world is finite, or that the world is infinite, there is still birth, aging
 and death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
 The holy life does not depend on the view that the soul and the body are
 the same, nor on the view that the soul is one thing and the body another.
 Whether the view is held that the soul and the body are the same, or that the
-soul is one thing and the body another, there is still birth, ageing and
+soul is one thing and the body another, there is still birth, aging and
 death, sorrow, lamentation, pain, distress, and despair — and it is the
 ending of these, here and now, that I declare.
 
@@ -165,7 +165,7 @@ after death, nor on the view that the Tathāgata does not exist after death,
 nor on the view that the Tathāgata both exists and does not exist after
 death, nor on the view that the Tathāgata neither exists nor does not exist
 after death. Whether any of these four views is held, there is still birth,
-ageing and death, sorrow, lamentation, pain, distress, and despair — and it is
+aging and death, sorrow, lamentation, pain, distress, and despair — and it is
 the ending of these, here and now, that I declare.
 
 ### Undeclared And Declared

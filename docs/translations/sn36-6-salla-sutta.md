@@ -85,7 +85,7 @@ unpleasant feeling, they feel it while bound. If they feel a mixed feeling,
 they feel it while bound.
 
 Bhikkhus, this is what it means to call someone an unlearned ordinary person.
-They are bound to birth, ageing, and death. They are bound to sorrow,
+They are bound to birth, aging, and death. They are bound to sorrow,
 lamentation, pain, distress, and despair. I say they are bound to
 dissatisfaction."
 
@@ -128,7 +128,7 @@ unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
 they feel it while unbound.
 
 Bhikkhus, this is what it means to call someone a learned noble disciple.
-They are unbound from birth, ageing, and death. They are unbound from sorrow,
+They are unbound from birth, aging, and death. They are unbound from sorrow,
 lamentation, pain, distress, and despair. I say they are unbound from
 dissatisfaction.
 

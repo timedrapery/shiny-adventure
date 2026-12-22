@@ -92,7 +92,7 @@ And which four?
 
 And what is the noble truth of dissatisfaction, friends?
 
-Birth is dissatisfaction. Ageing is dissatisfaction. Death is dissatisfaction.
+Birth is dissatisfaction. Aging is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction. Wanting
 something and not getting it is also dissatisfaction. In brief, the
 five grasped-at heaps are dissatisfaction.
@@ -103,11 +103,11 @@ Whatever birth, being born, descent, appearance, manifestation of the heaps,
 and obtaining of the fields there is for the various beings in the various
 classes of beings: this is called birth.
 
-And what is ageing, friends?
+And what is aging, friends?
 
-Whatever ageing, wearing out, brokenness of teeth, greying of hair, wrinkling
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
 of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called ageing.
+various beings in the various classes of beings: this is called aging.
 
 And what is death, friends?
 
@@ -150,7 +150,7 @@ For beings subject to birth, this wish arises: 'Oh, if only we were not subject
 to birth, and birth would not come to us.' But that is not gained by wishing.
 This too is 'wanting something and not getting it is also dissatisfaction.'
 
-For beings subject to ageing, to illness, to death, and to sorrow, lamentation,
+For beings subject to aging, to illness, to death, and to sorrow, lamentation,
 pain, distress, and despair, the same wish arises: 'Oh, if only this would not
 come to us.' But that is not gained by wishing. This too is 'wanting something
 and not getting it is also dissatisfaction.'

@@ -387,6 +387,14 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Spelling is now American on every page, in the glossary, and in the term
+  records: `aging`, `practice`, `fulfillment`, `toward`, and others. Some pages
+  had `ageing` and some had `aging`. No word was added, removed, or moved. The
+  read-aloud gate for AN 8.6 reopened, because its text changed.
+- Words that were split at a hyphen across two lines are whole again. A browser
+  showed these with a space, such as `Self- effacement` in MN 8. The Markdown
+  structure check now stops this. `almsfood` is one word on every page, and
+  dashes in DN 15, SN 22.89, MN 43, and the glossary are now em dashes.
 - Rewrote the "Before you read" guides for all twelve First-12 texts under
   rule 6 of the support-text standard: the plain idea comes first, then the
   house term ("the five parts of a person's experience ... the text calls
