@@ -58,7 +58,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (157 texts)
+## Done so far (158 texts)
 
 ### Before the roadmap
 
@@ -257,6 +257,7 @@ Then apply these lessons from earlier waves:
 - `AN 4.19` Tatiyaagati Sutta (Four Ways Bias Leads Us Wrong)
 - `AN 7.6` Vitthatadhana Sutta (Seven Kinds of Wealth)
 - `AN 4.37` Aparihāniya Sutta (Four Practices That Keep You From Falling Away)
+- `SN 47.7` Makkaṭa Sutta (The Monkey and the Tar Trap)
 
 ### Requested directly
 
