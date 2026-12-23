@@ -49,6 +49,7 @@ in the source and, for a published page, the record's English on the page.
    **Published 2026-12-23** as "Keeping the Precepts and Encouraging Others".
 3. **Dhp 146-156, Jarāvagga.** 125 Pali words. "House-builder, you
    have been seen." Shows `gahakāraka`. Set 2.
+   **Published 2026-12-23** as "House-Builder, You Have Been Seen".
 4. **Drift repair: the records that disagree, and the two `pīti` records.** The record changes to match the page.
 5. **SN 5.3, Kisāgotamī Sutta.** 140 Pali words. Māra tries to frighten Kisāgotamī as she sits
    alone in the forest. The first text here from the nuns' collection. Set 2.

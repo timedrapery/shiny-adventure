@@ -435,7 +435,7 @@ Buddha had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Win Over Anger with Non-Anger](dhp221-234-kodhavagga.md)
+- [← House-Builder, You Have Been Seen](dhp146-156-jaravagga.md)
 - [All suttas](index.md)
 - [Five Ways to Still a Thought →](mn20-vitakkasanthana-sutta.md)
 

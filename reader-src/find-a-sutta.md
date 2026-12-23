@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 161 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 162 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -521,6 +521,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 355 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Fourteen verses on anger: hold it back as it flares up, win it over with non-anger, and guard body, speech, and mind.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="house-builder, you have been seen dhp 146-156 jarāvagga eleven verses on old age: the body wears out, good teaching does not, and the builder of the house is found at last. four truths and path">
+<h2><a href="../suttas/dhp146-156-jaravagga/">House-Builder, You Have Been Seen</a></h2>
+<p class="sutta-card__reference">Dhp 146-156 · <span lang="pi">Jarāvagga</span></p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 296 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Eleven verses on old age: the body wears out, good teaching does not, and the builder of the house is found at last.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>

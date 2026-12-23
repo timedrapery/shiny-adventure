@@ -162,7 +162,7 @@ The seventeenth chapter, on anger, is finished.
 
 - [← We Live Very Happily](dhp197-208-sukhavagga.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [House-Builder, You Have Been Seen →](dhp146-156-jaravagga.md)
 
 </nav>
 
