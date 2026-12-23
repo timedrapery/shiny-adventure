@@ -247,6 +247,11 @@ Current SN 36.31 surfaces:
 - [sn36-31-niramisa-sutta.md](sn36-31-niramisa-sutta.md): main shareable translation text
 - [sn36-31-niramisa-sutta-notes.md](sn36-31-niramisa-sutta-notes.md): companion translator notes and rationale
 
+Current SN 12.51 surfaces:
+
+- [sn12-51-parivimamsana-sutta.md](sn12-51-parivimamsana-sutta.md): main shareable translation text
+- [sn12-51-parivimamsana-sutta-notes.md](sn12-51-parivimamsana-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

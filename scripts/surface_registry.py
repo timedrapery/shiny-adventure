@@ -333,6 +333,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn36-31-niramisa-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn12_51",
+        label="SN 12.51",
+        main_relpath="docs/translations/sn12-51-parivimamsana-sutta.md",
+        notes_relpath="docs/translations/sn12-51-parivimamsana-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2334,6 +2340,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "three kinds: worldly, unworldly, and more unworldly still.",
         reader_title="Worldly and Unworldly Joy",
     ),
+    "sn12_51": ReaderMeta(
+        "Parivīmaṃsana Sutta", 5, 27,
+        "How to trace dissatisfaction back to ignorance, link by link, "
+        "and what is left when nothing more is put together.",
+        reader_title="A Full Inquiry into Dissatisfaction",
+    ),
 }
 
 
@@ -2366,7 +2378,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Dependent arising": (
         "sn12_15", "sn12_44", "sn12_61", "sn12_23", "sn12_11",
-        "sn12_2", "sn12_20", "sn12_65", "mn38", "dn15", "mn9", "iti49",
+        "sn12_2", "sn12_20", "sn12_65", "mn38", "dn15", "mn9", "iti49", "sn12_51",
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
@@ -2378,7 +2390,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
@@ -2387,7 +2399,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54", "sn36_31",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54", "sn36_31", "sn12_51",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

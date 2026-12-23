@@ -3,9 +3,9 @@
   "term": "puññābhisaṅkhāra",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "merit constructing",
-  "preferred_translation": "benefit-producing constructing",
-  "definition": "Constructing activity rooted in benefit within the abhisankhara family.",
+  "literal_meaning": "beneficial putting together",
+  "preferred_translation": "beneficial putting together",
+  "definition": "Putting together that is beneficial, within the abhisankhara family.",
   "notes": "Keep this compound aligned with the repository's stable punna default 'benefit' and with the broader abhisankhara family. Do not revert to transactional merit-language unless a narrower context explicitly requires it.",
   "related_terms": [
     "abhisankhara"
@@ -15,5 +15,19 @@
     "dependent-origination",
     "causality"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "benefit-producing constructing"
+  ],
+  "example_phrases": [
+    {
+      "pali": "neva puññābhisaṅkhāraṃ abhisaṅkharoti",
+      "translation": "they do no beneficial putting together, no harmful putting together, and no imperturbable putting together",
+      "notes": "SN 12.51 names three kinds of putting together: beneficial, harmful, and imperturbable.",
+      "source": "SN 12.51"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.51"
+  ]
 }

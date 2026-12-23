@@ -1,6 +1,6 @@
 # All Suttas
 
-All 166 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 167 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -71,6 +71,7 @@ All 166 translations, grouped by collection. If you would rather be guided, use 
 - [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 576 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,270 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
 - [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
+- [**A Full Inquiry into Dissatisfaction**](sn12-51-parivimamsana-sutta.md) — SN 12.51 · Parivīmaṃsana Sutta · about 8 min · 1,338 words · Set 5. How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.
 - [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 694 words · Set 4. An argument that runs the opposite way from what you expect.
 - [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,021 words · Set 4. How the Buddha found dependent arising, told in his own words.
 - [**Put Out the Grass Torch**](sn14-12-sanidana-sutta.md) — SN 14.12 · Sanidāna Sutta · about 5 min · 805 words · Set 3. Harmful thinking grows from a source, step by step.

@@ -3,9 +3,9 @@
   "term": "apuññābhisaṅkhāra",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "non-benefit constructing",
-  "preferred_translation": "harm-producing constructing",
-  "definition": "Constructing activity rooted in what is harmful within the abhisankhara family.",
+  "literal_meaning": "harmful putting together",
+  "preferred_translation": "harmful putting together",
+  "definition": "Putting together that is harmful, within the abhisankhara family.",
   "notes": "Keep this compound aligned with the repository's stable papa default 'harmful' and with the broader abhisankhara family. Do not backslide into evil-language or later scholastic jargon.",
   "related_terms": [
     "abhisankhara"
@@ -15,5 +15,19 @@
     "dependent-origination",
     "causality"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "harm-producing constructing"
+  ],
+  "example_phrases": [
+    {
+      "pali": "na apuññābhisaṅkhāraṃ abhisaṅkharoti",
+      "translation": "they do no beneficial putting together, no harmful putting together, and no imperturbable putting together",
+      "notes": "SN 12.51 names three kinds of putting together: beneficial, harmful, and imperturbable.",
+      "source": "SN 12.51"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.51"
+  ]
 }

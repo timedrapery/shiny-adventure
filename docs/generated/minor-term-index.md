@@ -71,7 +71,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [anathapindika](../../terms/minor/anathapindika.json) | Anāthapiṇḍika | Anāthapiṇḍika | reviewed | persons |
 | [anatta-sanna](../../terms/minor/anatta-sanna.json) | anatta-saññā | recognition of not-self | reviewed | meditative-development, liberation, three-marks |
 | [anattanupassana](../../terms/minor/anattanupassana.json) | anattānupassanā | contemplation of not-self | reviewed | core-practice, meditative-development, three-marks |
-| [anenjabhisankhara](../../terms/minor/anenjabhisankhara.json) | aneñjābhisaṅkhāra | imperturbable constructing | reviewed | core-doctrine, dependent-origination |
+| [anenjabhisankhara](../../terms/minor/anenjabhisankhara.json) | āneñjābhisaṅkhāra | imperturbable putting together | reviewed | core-doctrine, dependent-origination |
 | [anicca-sabbe-sankhara](../../terms/minor/anicca-sabbe-sankhara.json) | aniccā sabbasaṅkhārā | all that has been put together is impermanent | reviewed | three-marks, formula, translation-sensitive |
 | [anicca-sanna](../../terms/minor/anicca-sanna.json) | anicca-saññā | recognition of impermanence | reviewed | meditative-development, liberation, three-marks |
 | [aniccanupassana](../../terms/minor/aniccanupassana.json) | aniccānupassanā | contemplation of impermanence | reviewed | core-practice, meditative-development, three-marks |
@@ -107,7 +107,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [appanihita-samadhi](../../terms/minor/appanihita-samadhi.json) | appaṇihita-samādhi | wishless collectedness | reviewed | liberation, meditative-development, emptiness-interface |
 | [appanihita-vimokkha](../../terms/minor/appanihita-vimokkha.json) | appaṇihita-vimokkha | wishless release | reviewed | liberation, meditative-development, emptiness-interface |
 | [appicchata](../../terms/minor/appicchata.json) | appicchatā | fewness of wishes | reviewed | core-practice |
-| [apunnabhisankhara](../../terms/minor/apunnabhisankhara.json) | apuññābhisaṅkhāra | harm-producing constructing | reviewed | core-doctrine, dependent-origination, causality |
+| [apunnabhisankhara](../../terms/minor/apunnabhisankhara.json) | apuññābhisaṅkhāra | harmful putting together | reviewed | core-doctrine, dependent-origination, causality |
 | [araddha-viriya](../../terms/minor/araddha-viriya.json) | āraddhavīriya | aroused energy | reviewed | core-practice, meditative-development, mental-qualities |
 | [arahatta-magga](../../terms/minor/arahatta-magga.json) | arahatta-magga | path to arahantship | reviewed | core-practice |
 | [arahatta-phala](../../terms/minor/arahatta-phala.json) | arahattaphala | fruit of arahantship | reviewed | liberation |
@@ -714,7 +714,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [puluvaka](../../terms/minor/puluvaka.json) | puḷuvaka | worm-infested corpse | reviewed | meditative-development, embodiment |
 | [punna-kamma](../../terms/minor/punna-kamma.json) | puñña-kamma | benefit-producing action | reviewed | ethics |
 | [punnabhisando-kusalabhisando](../../terms/minor/punnabhisando-kusalabhisando.json) | puññābhisando kusalābhisando | stream of benefit, stream of what is wholesome | reviewed | ethics, formula, translation-sensitive |
-| [punnabhisankhara](../../terms/minor/punnabhisankhara.json) | puññābhisaṅkhāra | benefit-producing constructing | reviewed | core-doctrine, dependent-origination, causality |
+| [punnabhisankhara](../../terms/minor/punnabhisankhara.json) | puññābhisaṅkhāra | beneficial putting together | reviewed | core-doctrine, dependent-origination, causality |
 | [purejata-paccaya](../../terms/minor/purejata-paccaya.json) | purejāta-paccaya | pre-arising condition | reviewed | causality |
 | [purejata](../../terms/minor/purejata.json) | purejāta | pre-arising | reviewed | causality |
 | [purisa](../../terms/minor/purisa.json) | purisa | man | reviewed | persons |
