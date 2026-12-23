@@ -11,12 +11,14 @@ citation repair is done, and all eight of its texts are published. Each wave
 since Wave 9 has its own execution plan in [the archive](archive/), and the
 [Wave 21 execution plan](archive/wave-21-execution-plan.md) cut the orphan
 count from 33 to 22. **Wave 22 is complete.** The owner approved the
-[Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21,
-and it is the latest completed one. Both its citation batches are done, and
+[Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
+Both its citation batches are done, and
 all eight of its texts are published. The uncited count fell from 477 to 415,
 and reading set 1 grew from 12 texts to 20. The
-[Wave 23 execution plan](archive/wave-23-execution-plan.md) is active: the
-owner approved it on 2026-12-22. Its first citation batch is done.
+[Wave 23 execution plan](archive/wave-23-execution-plan.md) is the latest
+completed one. The owner approved it on 2026-12-22, and all nine of its items
+are done. The uncited count fell from 415 to 308, and six new texts joined the
+reader.
 
 ## How we choose the next texts
 

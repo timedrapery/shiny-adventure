@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
@@ -571,6 +572,46 @@ def print_group(title: str, issues: list[str]) -> None:
     print()
 
 
+# ASCII words that share letters with a headword spelled with diacritics but are
+# correct as they stand, because they are a different word or a compound stem.
+PLAIN_HEADWORD_WORDS = {
+    "anatta": "the stem that `anattā` has inside a compound",
+    "atthi": "`atthi`, presence, is not `aṭṭhi`, bone",
+    "gotrabhu": "the stem that `gotrabhū` has inside a compound",
+}
+
+
+def fold_diacritics(text: str) -> str:
+    decomposed = unicodedata.normalize("NFD", text)
+    return "".join(char for char in decomposed if not unicodedata.combining(char))
+
+
+def check_headword_diacritics(terms: dict[str, dict[str, object]]) -> list[str]:
+    """Report a headword word that lacks the diacritics another record gives it."""
+
+    def words(data: dict[str, object]) -> list[str]:
+        term = data.get("term")
+        return re.split(r"[ -]+", term.lower()) if isinstance(term, str) else []
+
+    spellings: dict[str, set[str]] = defaultdict(set)
+    for data in terms.values():
+        parts = words(data)
+        if len(parts) == 1:
+            spellings[fold_diacritics(parts[0])].add(parts[0])
+
+    issues: list[str] = []
+    for stem, data in sorted(terms.items()):
+        for word in words(data):
+            known = spellings.get(word)
+            if not known or word in known or word in PLAIN_HEADWORD_WORDS:
+                continue
+            issues.append(
+                f"{stem}.json: headword word `{word}` lacks its diacritics; "
+                f"another record spells it `{sorted(known)[0]}`"
+            )
+    return issues
+
+
 def issue_file(issue: str) -> str | None:
     return issue.split(":", 1)[0] if ".json:" in issue else None
 
@@ -937,6 +978,7 @@ def collect_lint_results(
     major_rule_note_issues = check_major_rule_note_quality(terms)
     placeholder_issues = check_suspicious_placeholders(terms)
     mojibake_issues = check_mojibake_patterns(terms)
+    headword_issues = check_headword_diacritics(terms)
     stabilized_term_issues = (
         check_stabilized_term_policy(terms) if enforce_stabilized_terms else []
     )
@@ -954,6 +996,8 @@ def collect_lint_results(
         errors["Encoding"].extend(placeholder_issues)
     if mojibake_issues:
         errors["Encoding"].extend(mojibake_issues)
+    if headword_issues:
+        errors["Encoding"].extend(headword_issues)
     if stabilized_term_issues:
         errors["Stabilized Terms"].extend(stabilized_term_issues)
     if translation_policy_issues:

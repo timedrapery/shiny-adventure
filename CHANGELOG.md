@@ -411,6 +411,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Gave full diacritics to the headwords of 134 more term records, such as
+  `taṇhā-nirodha` for `tanha-nirodha`. Filenames and `normalized_term` values
+  stay the same, except that `annamanya` was a misspelling and is now
+  `annamanna`. The term linter now reports a headword that lacks the
+  diacritics that another record gives the same word. Wave 23 item 9 is
+  complete.
 - Changed 27 term records to the wording that published pages already use, and
   cited a page for each one. Examples are `ignorant wanting for forms`, `air
   element`, `bodily relaxation`, and `person`. The old wordings stay as

@@ -17,4 +17,4 @@
 | Path support | lokuttara | beyond-the-world | supramundane, beyond-worlding | supernatural |
 | Completion side | sammā-ñāṇa | right knowledge | right knowing | right insight, right gnosis |
 | Completion side | sammāvimutti | right release | right liberation | salvation, spiritual freedom |
-| Collective | ariya-atthangika-magga | noble eightfold path | noble eightfold way | noble eight-part path |
+| Collective | ariya-aṭṭhaṅgika-magga | noble eightfold path | noble eightfold way | noble eight-part path |

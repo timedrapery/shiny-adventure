@@ -31,6 +31,20 @@ class LintEncodingTests(unittest.TestCase):
             ],
         )
 
+    def test_headword_without_its_diacritics_is_reported(self) -> None:
+        terms = {
+            "tanha": {"term": "taṇhā"},
+            "tanha-nirodha": {"term": "tanha-nirodha"},
+            "rupa-tanha": {"term": "rūpa-taṇhā"},
+            "atthi": {"term": "aṭṭhi"},
+            "atthi-paccaya": {"term": "atthi-paccaya"},
+        }
+
+        issues = lint_terms.check_headword_diacritics(terms)
+
+        self.assertEqual(len(issues), 1)
+        self.assertIn("tanha-nirodha.json: headword word `tanha`", issues[0])
+
     def test_mojibake_sequences_are_reported(self) -> None:
         terms = {
             "samadhi": {

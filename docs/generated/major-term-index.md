@@ -57,7 +57,7 @@ Generated navigation index for the flat `terms/major/` directory.
 
 | Stem | Pali | Preferred | Status | Tags |
 | --- | --- | --- | --- | --- |
-| [bahiddha](../../terms/major/bahiddha.json) | bahiddha | external | reviewed | core-practice, sense-fields, context-sensitive |
+| [bahiddha](../../terms/major/bahiddha.json) | bahiddhā | external | reviewed | core-practice, sense-fields, context-sensitive |
 | [bala](../../terms/major/bala.json) | bala | strength | reviewed | core-practice, mental-qualities |
 | [bhagava](../../terms/major/bhagava.json) | bhagavā | the Buddha | reviewed | core-doctrine, persons, translation-sensitive |
 | [bhava-tanha](../../terms/major/bhava-tanha.json) | bhavataṇhā | ignorant wanting for becoming | reviewed | core-doctrine, four-noble-truths |
@@ -337,7 +337,7 @@ Generated navigation index for the flat `terms/major/` directory.
 | [vinnana](../../terms/major/vinnana.json) | viññāṇa | knowing | stable | dependent-origination, aggregates, sense-fields, core-doctrine, context-sensitive, translation-sensitive |
 | [vipassana-nana](../../terms/major/vipassana-nana.json) | vipassanāñāṇa | insight knowledge | reviewed | core-practice, meditative-development, translation-sensitive |
 | [viraga](../../terms/major/viraga.json) | virāga | fading | stable | core-doctrine, core-practice, translation-sensitive, liberation |
-| [viriya](../../terms/major/viriya.json) | viriya | energy | reviewed | core-practice, mental-qualities, meditative-development |
+| [viriya](../../terms/major/viriya.json) | vīriya | energy | reviewed | core-practice, mental-qualities, meditative-development |
 | [vitakka](../../terms/major/vitakka.json) | vitakka | thinking | stable | core-practice, meditative-development, jhana-factors, context-sensitive |
 | [vossagga](../../terms/major/vossagga.json) | vossagga | relinquishment | stable | mental-qualities, core-practice, translation-sensitive, liberation |
 
