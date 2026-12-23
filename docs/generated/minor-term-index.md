@@ -58,7 +58,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [amatapada](../../terms/minor/amatapada.json) | amatapada | path to the deathless | stable | formula, core-practice, translation-sensitive, consummation-interface |
 | [ambapali](../../terms/minor/ambapali.json) | Ambapālī | Ambapālī | reviewed | persons |
 | [amisa-piti](../../terms/minor/amisa-piti.json) | āmisa-pīti | worldly joy | reviewed | core-practice, meditative-development |
-| [amisa-sukha](../../terms/minor/amisa-sukha.json) | āmisa-sukha | worldly ease | reviewed | core-practice, meditative-development |
+| [amisa-sukha](../../terms/minor/amisa-sukha.json) | āmisa-sukha | worldly satisfaction | reviewed | core-practice, meditative-development |
 | [amoha-mula](../../terms/minor/amoha-mula.json) | amohamūla | rooted in clarity | reviewed | ethics, mental-qualities, causality |
 | [an3-65-ten-criteria](../../terms/minor/an3-65-ten-criteria.json) | mā anussavena, mā paramparāya, mā itikirāya, mā piṭakasampadānena, mā takkahetu, mā nayahetu, mā ākāraparivitakkena, mā diṭṭhinijjhānakkhantiyā, mā bhabbarūpatāya, mā samaṇo no garū | Do not go by oral transmission; do not go by lineage; do not go by hearsay; do not go by scriptural authority; do not go by logical argumentation; do not go by inference; do not go by thinking through the apparent reasons; do not go by agreeing with a view after reflecting on it; do not go by the apparent competence of a speaker; and do not think 'This recluse is our teacher.' | reviewed | epistemology, formula, translation-sensitive |
 | [anagami-magga](../../terms/minor/anagami-magga.json) | anāgāmi-magga | path of non-returning | reviewed | core-practice |

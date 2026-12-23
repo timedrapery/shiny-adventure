@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "ayaṃ vuccati, bhikkhave, nirāmisā pīti",
+      "translation": "This, bhikkhus, is called unworldly joy.",
+      "notes": "The joy of the first two mental themes.",
+      "source": "SN 36.31"
+    }
+  ],
+  "sutta_references": [
+    "SN 36.31"
+  ]
 }

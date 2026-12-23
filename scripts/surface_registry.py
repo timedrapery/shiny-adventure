@@ -327,6 +327,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn22-54-bija-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn36_31",
+        label="SN 36.31",
+        main_relpath="docs/translations/sn36-31-niramisa-sutta.md",
+        notes_relpath="docs/translations/sn36-31-niramisa-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2322,6 +2328,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "text, best read with its notes.",
         reader_title="How the Order of Nuns Began",
     ),
+    "sn36_31": ReaderMeta(
+        "Nirāmisa Sutta", 5, 26,
+        "Joy, satisfaction, dynamic balance, and release each come in "
+        "three kinds: worldly, unworldly, and more unworldly still.",
+        reader_title="Worldly and Unworldly Joy",
+    ),
 }
 
 
@@ -2358,7 +2370,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
-        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21", "mn128", "dhp33_43", "ud4_1", "an4_10", "sn35_23", "sn35_24", "sn22_1", "an1_49_52", "an5_200", "sn14_12", "sn35_238",
+        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21", "mn128", "dhp33_43", "ud4_1", "an4_10", "sn35_23", "sn35_24", "sn22_1", "an1_49_52", "an5_200", "sn14_12", "sn35_238", "sn36_31",
     ),
 }
 
@@ -2375,7 +2387,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54", "sn36_31",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

@@ -1,6 +1,6 @@
 # All Suttas
 
-All 165 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 166 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -92,6 +92,7 @@ All 165 translations, grouped by collection. If you would rather be guided, use 
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**Vipers, Killers, and a Raft**](sn35-238-asivisopama-sutta.md) — SN 35.238 · Āsīvisopama Sutta · about 6 min · 911 words · Set 4. A man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself.
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
+- [**Worldly and Unworldly Joy**](sn36-31-niramisa-sutta.md) — SN 36.31 · Nirāmisa Sutta · about 5 min · 843 words · Set 5. Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.
 - [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 523 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.

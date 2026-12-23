@@ -69,6 +69,7 @@ in the source and, for a published page, the record's English on the page.
 8. **SN 36.31, Nirāmisa Sutta.** 463 Pali words. Worldly, unworldly, and more unworldly joy,
    satisfaction, balance, and release. Shows `āmisa-pīti`, `āmisa-sukha`, and
    `nirāmisa-pīti`. Set 5.
+   **Published 2026-12-23** as "Worldly and Unworldly Joy".
 9. **SN 12.51, Parivīmaṃsana Sutta.** 688 Pali words. A full inquiry back through dependent
    arising, with the three kinds of constructing: beneficial, harmful, and
    imperturbable. Set 5. Corrects the headword `aneñjābhisaṅkhāra` to

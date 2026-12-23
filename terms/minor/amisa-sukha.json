@@ -3,13 +3,27 @@
   "term": "āmisa-sukha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "fleshly or baited happiness",
-  "preferred_translation": "worldly ease",
-  "definition": "Ease or satisfaction tied to worldly bait or gratification.",
+  "literal_meaning": "worldly satisfaction",
+  "preferred_translation": "worldly satisfaction",
+  "definition": "Satisfaction tied to worldly bait or gratification.",
   "notes": "Use practical meditative language. Avoid later-system jargon unless the term itself clearly requires technical treatment.",
   "tags": [
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "worldly ease"
+  ],
+  "example_phrases": [
+    {
+      "pali": "idaṃ vuccati, bhikkhave, sāmisaṃ sukhaṃ",
+      "translation": "this, bhikkhus, is called worldly satisfaction",
+      "notes": "The satisfaction and gladness that depend on the five kinds of sensual stimulation.",
+      "source": "SN 36.31"
+    }
+  ],
+  "sutta_references": [
+    "SN 36.31"
+  ]
 }
