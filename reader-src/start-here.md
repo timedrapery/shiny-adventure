@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 173 translations in this collection, for someone new to this material.
+A suggested order for reading the 174 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -192,6 +192,7 @@ The harder doctrinal core. Everything here assumes the practical vocabulary from
 - [**Right View from Many Angles**](suttas/mn9-sammaditthi-sutta.md) (MN 9, Sammādiṭṭhi Sutta) — about 14 min · 2,448 words. Right view examined through more than a dozen different doctrinal lenses in one text. Reads best as a review once the pieces it is reviewing are already familiar.
 - [**The Dog on a Leash and the Painted Picture**](suttas/sn22-100-dutiyagaddulabaddha-sutta.md) (SN 22.100, Dutiyagaddulabaddha Sutta) — about 4 min · 616 words. A dog on a leash never gets away from its post, and we stay just as close to the five heaps. The heart paints it all.
 - [**Five Kinds of Seed**](suttas/sn22-54-bija-sutta.md) (SN 22.54, Bīja Sutta) — about 3 min · 478 words. A seed grows when it has earth and water. Knowing grows when it has something to stand on and relishing to feed it.
+- [**Be Your Own Island**](suttas/sn22-43-attadipa-sutta.md) (SN 22.43, Attadīpa Sutta) — about 5 min · 766 words. The Buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are.
 
 ## Set 5 — Advanced and Reference Texts
 

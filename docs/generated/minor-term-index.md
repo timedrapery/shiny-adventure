@@ -865,7 +865,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | --- | --- | --- | --- | --- |
 | [taco](../../terms/minor/taco.json) | taco | skin | reviewed | embodiment, meditative-development |
 | [tadanga-vimutti](../../terms/minor/tadanga-vimutti.json) | tadaṅga-vimutti | release by opposition | reviewed | core-doctrine, liberation, translation-sensitive |
-| [tadanga](../../terms/minor/tadanga.json) | tadaṅga | cutting off by replacement | reviewed | core-practice |
+| [tadanga](../../terms/minor/tadanga.json) | tadaṅga | in that respect | reviewed | core-practice |
 | [tanha-nirodha](../../terms/minor/tanha-nirodha.json) | taṇhā-nirodha | quenching of ignorant wanting | reviewed | dependent-origination, liberation |
 | [tanha-paccaya](../../terms/minor/tanha-paccaya.json) | taṇhā-paccaya | ignorant wanting as condition | reviewed | dependent-origination, causality |
 | [tanha-samudaya](../../terms/minor/tanha-samudaya.json) | taṇhāsamudaya | origin of ignorant wanting | reviewed | dependent-origination, four-noble-truths, translation-sensitive |
