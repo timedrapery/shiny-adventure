@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "gahakāraka diṭṭhosi, puna gehaṃ na kāhasi",
+      "translation": "House-builder, you have been seen! You will not build a house again.",
+      "notes": "The best-known use of the word, in Dhp 154.",
+      "source": "Dhp 154"
+    }
+  ],
+  "sutta_references": [
+    "Dhp 154"
+  ]
 }

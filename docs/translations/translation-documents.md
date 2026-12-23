@@ -222,6 +222,11 @@ Current AN 4.99 surfaces:
 - [an4-99-sikkhapada-sutta.md](an4-99-sikkhapada-sutta.md): main shareable translation text
 - [an4-99-sikkhapada-sutta-notes.md](an4-99-sikkhapada-sutta-notes.md): companion translator notes and rationale
 
+Current Dhp 146-156 surfaces:
+
+- [dhp146-156-jaravagga.md](dhp146-156-jaravagga.md): main shareable translation text
+- [dhp146-156-jaravagga-notes.md](dhp146-156-jaravagga-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
