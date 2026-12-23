@@ -56,6 +56,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
 6. **SN 54.11, Icchānaṅgala Sutta.** 204 Pali words. The Buddha spends a
    three-month retreat with remembering of breathing. Shows `brahmavihāra`.
    Set 3.
+   **Published 2026-12-23** as "The Buddha's Three-Month Retreat".
 7. **Snp 1.11, Vijaya Sutta.** 159 Pali words. Verses that look at the body
    without its decoration. Shows `matthaluṅga`. Set 3.
 8. **SN 22.43, Attadīpa Sutta.** 269 Pali words. Be your own island. Shows

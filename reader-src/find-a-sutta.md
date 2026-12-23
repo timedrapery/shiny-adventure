@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 171 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 172 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -850,6 +850,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 462 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A bhikkhu can learn, teach, recite, or think about the Dhamma all day and still not live by it.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="the buddha&#x27;s three-month retreat sn 54.11 icchānaṅgala sutta the buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing. meditation">
+<h2><a href="../suttas/sn54-11-icchanangala-sutta/">The Buddha&#x27;s Three-Month Retreat</a></h2>
+<p class="sutta-card__reference">SN 54.11 · <span lang="pi">Icchānaṅgala Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 431 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="what is fit to call self? sn 22.59 anattalakkhaṇa sutta the second sermon. not-self laid out as a clean, followable argument rather than an assertion. not-self">
 <h2><a href="../suttas/sn22-59-anattalakkhana-sutta/">What Is Fit to Call Self?</a></h2>

@@ -113,7 +113,7 @@ you."
 
 - [← Five Things to Keep When You Are Sick](an5-121-gilana-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [The Buddha's Three-Month Retreat →](sn54-11-icchanangala-sutta.md)
 
 </nav>
 
