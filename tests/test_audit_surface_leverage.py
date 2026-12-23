@@ -27,6 +27,23 @@ class OrphanClassificationTests(unittest.TestCase):
         self.assertEqual(summary["orphans"], 1)
         self.assertEqual(summary["uncited"], 1)
 
+    def test_uncited_records_from_later_literature_are_counted_apart(self) -> None:
+        later = {"authority_basis": [{"source": "Paṭṭhāna", "scope": "x"}]}
+        other = {"authority_basis": [{"source": "OSF glossary", "scope": "x"}]}
+        self.assertTrue(audit.names_later_source(later))
+        self.assertFalse(audit.names_later_source(other))
+        self.assertFalse(audit.names_later_source({}))
+
+        entries = [
+            {"name": "a", "kind": "minor", "refs": [], "later": True},
+            {"name": "b", "kind": "minor", "refs": [], "later": False},
+            {"name": "c", "kind": "minor", "refs": ["MN 9"], "later": True},
+        ]
+        summary = audit.summarize(entries, {"MN 9"})
+
+        self.assertEqual(summary["uncited"], 2)
+        self.assertEqual(summary["uncited_later"], 1)
+
     def test_translated_anchors_are_not_offered_as_candidates(self) -> None:
         entries = [{"name": "anchored", "kind": "major", "refs": ["MN 9"]}]
 

@@ -105,8 +105,11 @@ checks establish structure and consistency, not accuracy or comprehension.
    and ruled that `jarāmaraṇa` is `aging and dying` on every page. All nine
    items are done, and six new texts are published. The uncited count fell
    from 415 to 308.
-4. The [Wave 24 execution plan](archive/wave-24-execution-plan.md) is active.
-   The owner approved it on 2026-12-23. Its citation repair is done.
+4. Wave 24 is complete: the owner approved the
+   [Wave 24 execution plan](archive/wave-24-execution-plan.md) on 2026-12-23.
+   All ten items are done, and seven new texts are published. The uncited
+   count fell from 308 to 210, and 83 of those come from later literature.
+   The next step is a Wave 25 audit.
 
 ### Tooling
 

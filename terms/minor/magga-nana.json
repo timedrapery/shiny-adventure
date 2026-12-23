@@ -10,5 +10,13 @@
   "tags": [
     "meditative-development",
     "liberation"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Visuddhimagga. One of the stages of insight knowledge in the later commentaries and the Visuddhimagga. The suttas do not use this term as the name of a stage."
 }

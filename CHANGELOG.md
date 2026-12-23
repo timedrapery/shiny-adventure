@@ -443,6 +443,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Added a source note to 83 term records whose words come from later
+  literature, such as the Paṭṭhāna, the Visuddhimagga, and Mahāyāna texts.
+  They have no sutta to cite. `scripts/audit_surface_leverage.py` now counts
+  them apart from the other uncited records. Wave 24 item 10 is complete.
 - Changed 25 term records to the wording that the published pages use, and
   cited 28. For example, `visaya` is `territory` (owner decision), `ārammaṇa`
   is `foothold`, `titthiya` is `teacher of another school`, and `ārāma` is

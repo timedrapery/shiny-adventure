@@ -9,11 +9,18 @@
     "release by means of opposition"
   ],
   "definition": "A release secured through an opposing factor rather than named as the final wearing away of the underlying tendency.",
-  "notes": "Keep this compound inside the vimutti family and treat it as a narrower technical release label. Do not inflate it into final release, generic freedom-language, or a metaphysical endpoint.",
+  "notes": "Keep this compound inside the vimutti family and treat it as a narrower technical release label. Do not inflate it into final release, generic freedom-language, or a metaphysical endpoint. Source: Visuddhimagga. A term from the later analysis of how corruptions are abandoned and how release comes, as in the Visuddhimagga. The suttas do not use this term.",
   "tags": [
     "core-doctrine",
     "liberation",
     "translation-sensitive"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ]
 }

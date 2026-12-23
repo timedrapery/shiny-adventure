@@ -22,5 +22,12 @@
     "translation-sensitive"
   ],
   "status": "reviewed",
-  "notes": "This record exists for the Sanskrit spelling only; the governed Pali headword is `suññatā`, which carries the policy and the sources. The record previously cited MN 121, which contains `suññatā` and no form of `śūnyatā`, so it counted as an orphan against a source that cannot demonstrate it. The citation was removed in the 2026-09-13 Wave 11 audit rather than repaired: a Sanskrit form has no Pali running-text anchor."
+  "notes": "This record exists for the Sanskrit spelling only; the governed Pali headword is `suññatā`, which carries the policy and the sources. The record previously cited MN 121, which contains `suññatā` and no form of `śūnyatā`, so it counted as an orphan against a source that cannot demonstrate it. The citation was removed in the 2026-09-13 Wave 11 audit rather than repaired: a Sanskrit form has no Pali running-text anchor. Source: Mahāyāna and Vajrayāna texts. A term from Mahāyāna or Vajrayāna Buddhism. The Pali suttas do not use this term in this sense.",
+  "authority_basis": [
+    {
+      "source": "Mahāyāna and Vajrayāna texts",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ]
 }

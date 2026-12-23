@@ -9,5 +9,13 @@
   "literal_meaning": "suppression",
   "tags": [
     "core-practice"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Visuddhimagga. A term from the later analysis of how corruptions are abandoned and how release comes, as in the Visuddhimagga. The suttas do not use this term."
 }
