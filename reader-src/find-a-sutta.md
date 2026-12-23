@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 168 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 169 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -542,6 +542,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 289 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Māra tries to frighten a bhikkhuni who sits alone. She knows who he is, and she is not afraid.</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="somā answers māra sn 5.2 somā sutta māra says that a woman cannot reach this goal. the bhikkhuni somā asks what being a woman has to do with it. not-self">
+<h2><a href="../suttas/sn5-2-soma-sutta/">Somā Answers Māra</a></h2>
+<p class="sutta-card__reference">SN 5.2 · <span lang="pi">Somā Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 277 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>Māra says that a woman cannot reach this goal. The bhikkhuni Somā asks what being a woman has to do with it.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>

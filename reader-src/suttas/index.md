@@ -1,6 +1,6 @@
 # All Suttas
 
-All 168 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 169 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -65,6 +65,7 @@ All 168 translations, grouped by collection. If you would rather be guided, use 
 - [**The One Quality That Holds the Rest**](sn3-17-appamada-sutta.md) — SN 3.17 · Appamāda Sutta · about 2 min · 244 words · Set 1. A king asks for one quality that brings good now and later.
 - [**The King Loses His Grandmother**](sn3-22-ayyika-sutta.md) — SN 3.22 · Ayyikā Sutta · about 3 min · 380 words · Set 1. King Pasenadi grieves for his grandmother, and the Buddha speaks about death and what we take with us.
 - [**Mountains Closing In**](sn3-25-pabbatupama-sutta.md) — SN 3.25 · Pabbatūpama Sutta · about 5 min · 832 words · Set 2. Four mountains as high as the clouds roll in from every side.
+- [**Somā Answers Māra**](sn5-2-soma-sutta.md) — SN 5.2 · Somā Sutta · about 2 min · 277 words · Set 2. Māra says that a woman cannot reach this goal.
 - [**Kisāgotamī and Māra in the Woods**](sn5-3-kisagotami-sutta.md) — SN 5.3 · Kisāgotamī Sutta · about 2 min · 289 words · Set 2. Māra tries to frighten a bhikkhuni who sits alone.
 - [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 843 words · Set 4. The standard formula of dependent arising, defined term by term.
 - [**What Keeps a Life Going**](sn12-11-ahara-sutta.md) — SN 12.11 · Āhāra Sutta · about 4 min · 620 words · Set 4. Four things that keep a life going, traced back to wanting and then all the way back along the chain.

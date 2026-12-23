@@ -367,7 +367,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [indriya-samvara](../../terms/minor/indriya-samvara.json) | indriyasaṁvara | guarding the faculties | reviewed | core-practice, meditative-development |
 | [itivuttaka](../../terms/minor/itivuttaka.json) | itivuttaka | 'thus it was said' texts | reviewed | canon-structure, translation-sensitive |
 | [itthi](../../terms/minor/itthi.json) | itthī | woman | reviewed | persons |
-| [itthibhava](../../terms/minor/itthibhava.json) | itthibhāva | female state | reviewed | core-doctrine |
+| [itthibhava](../../terms/minor/itthibhava.json) | itthibhāva | womanhood | reviewed | core-doctrine |
 
 ## J
 

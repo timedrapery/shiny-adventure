@@ -66,7 +66,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (168 texts)
+## Done so far (169 texts)
 
 ### Before the roadmap
 
@@ -276,6 +276,7 @@ Then apply these lessons from earlier waves:
 - `SN 36.31` Nirāmisa Sutta (Worldly and Unworldly Joy)
 - `SN 12.51` Parivīmaṃsana Sutta (A Full Inquiry into Dissatisfaction)
 - `SN 3.22` Ayyikā Sutta (The King Loses His Grandmother)
+- `SN 5.2` Somā Sutta (Somā Answers Māra)
 
 ### Requested directly
 
