@@ -4,11 +4,26 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "womanhood, female state",
-  "preferred_translation": "female state",
-  "definition": "The female state or condition.",
+  "preferred_translation": "womanhood",
+  "definition": "Womanhood; the state of being a woman.",
   "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "female state",
+    "being a woman"
+  ],
+  "example_phrases": [
+    {
+      "pali": "itthibhāvo kiṃ kayirā",
+      "translation": "What does womanhood matter",
+      "notes": "Somā answers Māra, who says that a woman cannot reach the goal.",
+      "source": "SN 5.2"
+    }
+  ],
+  "sutta_references": [
+    "SN 5.2"
+  ]
 }

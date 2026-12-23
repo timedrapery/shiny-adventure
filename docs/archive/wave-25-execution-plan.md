@@ -45,6 +45,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
 3. **SN 5.2, Somā Sutta.** 143 Pali words. Māra says that a woman cannot reach
    this goal. Somā asks what being a woman has to do with it. Shows
    `itthibhāva`. Set 2.
+   **Published 2026-12-23** as "Somā Answers Māra".
 4. **Ud 8.8, Visākhā Sutta.** 339 Pali words. Visākhā comes with wet hair and
    wet clothes, because her grandchild has died. Shows Visākhā. Set 2.
 5. **AN 5.73, Paṭhamadhammavihārī Sutta.** 229 Pali words. Learning, teaching,

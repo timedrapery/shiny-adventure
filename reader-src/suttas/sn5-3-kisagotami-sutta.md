@@ -100,7 +100,7 @@ unhappy and downcast, and he disappeared right there.
 
 - [← House-Builder, You Have Been Seen](dhp146-156-jaravagga.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [Somā Answers Māra →](sn5-2-soma-sutta.md)
 
 </nav>
 
