@@ -650,7 +650,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 - [← Dependent Arising in Depth](dn15-mahanidana-sutta.md)
 - [All suttas](index.md)
-- [Questions and Answers on the Teaching →](mn44-culavedalla-sutta.md)
+- [The Dog on a Leash and the Painted Picture →](sn22-100-dutiyagaddulabaddha-sutta.md)
 
 </nav>
 

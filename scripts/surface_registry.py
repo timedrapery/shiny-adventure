@@ -291,6 +291,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn46-2-kaya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn22_100",
+        label="SN 22.100",
+        main_relpath="docs/translations/sn22-100-dutiyagaddulabaddha-sutta.md",
+        notes_relpath="docs/translations/sn22-100-dutiyagaddulabaddha-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2084,6 +2090,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "reviewing are already familiar.",
         reader_title="Right View from Many Angles",
     ),
+    "sn22_100": ReaderMeta(
+        "Dutiyagaddulabaddha Sutta", 4, 28,
+        "A dog on a leash never gets away from its post, and we stay "
+        "just as close to the five heaps. The heart paints it all.",
+        reader_title="The Dog on a Leash and the Painted Picture",
+    ),
     # Stage 5 -- Advanced and Reference Texts
     "mn43": ReaderMeta(
         "Mahāvedalla Sutta", 5, 2,
@@ -2278,7 +2290,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Not-self": (
         "sn22_59", "sn22_95", "mn62", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
         "sn22_89", "an3_136",
-        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33",
+        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33", "sn22_100",
     ),
     "Dependent arising": (
         "sn12_15", "sn12_44", "sn12_61", "sn12_23", "sn12_11",
@@ -2294,7 +2306,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

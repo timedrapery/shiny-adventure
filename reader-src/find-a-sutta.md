@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 159 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 160 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -983,6 +983,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Analysis · Medium · about 14 min · 2,448 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Dependent arising</p>
 <p>Right view examined through more than a dozen different doctrinal lenses in one text. Reads best as a review once the pieces it is reviewing are already familiar.</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="dialogue" data-length="short" data-search="the dog on a leash and the painted picture sn 22.100 dutiyagaddulabaddha sutta a dog on a leash never gets away from its post, and we stay just as close to the five heaps. the heart paints it all. not-self">
+<h2><a href="../suttas/sn22-100-dutiyagaddulabaddha-sutta/">The Dog on a Leash and the Painted Picture</a></h2>
+<p class="sutta-card__reference">SN 22.100 · <span lang="pi">Dutiyagaddulabaddha Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 4 min · 616 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>A dog on a leash never gets away from its post, and we stay just as close to the five heaps. The heart paints it all.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="questions and answers on the teaching mn 44 cūḷavedalla sutta a systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently. mind and senses">
 <h2><a href="../suttas/mn44-culavedalla-sutta/">Questions and Answers on the Teaching</a></h2>
