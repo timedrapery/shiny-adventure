@@ -61,7 +61,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (160 texts)
+## Done so far (161 texts)
 
 ### Before the roadmap
 
@@ -263,6 +263,7 @@ Then apply these lessons from earlier waves:
 - `SN 47.7` Makkaṭa Sutta (The Monkey and the Tar Trap)
 - `SN 46.2` Kāya Sutta (What the Mind Lives On)
 - `SN 22.100` Dutiyagaddulabaddha Sutta (The Dog on a Leash and the Painted Picture)
+- `AN 4.99` Sikkhāpada Sutta (Keeping the Precepts and Encouraging Others)
 
 ### Requested directly
 

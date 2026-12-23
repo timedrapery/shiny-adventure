@@ -297,6 +297,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn22-100-dutiyagaddulabaddha-sutta-notes.md",
     ),
     TranslationSurface(
+        key="an4_99",
+        label="AN 4.99",
+        main_relpath="docs/translations/an4-99-sikkhapada-sutta.md",
+        notes_relpath="docs/translations/an4-99-sikkhapada-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1354,6 +1360,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "life is not in vain. None of the seven is money.",
         reader_title="Seven Kinds of Wealth",
     ),
+    "an4_99": ReaderMeta(
+        "Sikkhāpada Sutta", 1, 23,
+        "Four people: one keeps the five precepts alone, one only tells "
+        "others to, one does neither, and one does both.",
+        reader_title="Keeping the Precepts and Encouraging Others",
+    ),
     # Stage 2 -- The Basic Diagnosis and the Path
     "sn56_11": ReaderMeta(
         "Dhammacakkappavattana Sutta", 2, 1,
@@ -2271,11 +2283,11 @@ READER_METADATA: dict[str, ReaderMeta] = {
 # more than one useful reader question.
 TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Getting started": (
-        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53", "mn72", "an3_39", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6",
+        "an3_65", "sn45_2", "mn63", "mn26", "an2_9", "an8_53", "mn72", "an3_39", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "an4_99",
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111", "mn27", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111", "mn27", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "an4_99",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
@@ -2315,7 +2327,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

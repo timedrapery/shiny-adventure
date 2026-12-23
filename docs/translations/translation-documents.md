@@ -217,6 +217,11 @@ Current SN 22.100 surfaces:
 - [sn22-100-dutiyagaddulabaddha-sutta.md](sn22-100-dutiyagaddulabaddha-sutta.md): main shareable translation text
 - [sn22-100-dutiyagaddulabaddha-sutta-notes.md](sn22-100-dutiyagaddulabaddha-sutta-notes.md): companion translator notes and rationale
 
+Current AN 4.99 surfaces:
+
+- [an4-99-sikkhapada-sutta.md](an4-99-sikkhapada-sutta.md): main shareable translation text
+- [an4-99-sikkhapada-sutta-notes.md](an4-99-sikkhapada-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

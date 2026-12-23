@@ -160,7 +160,7 @@ The sixth discourse is finished.
 
 - [← Four Ways Bias Leads Us Wrong](an4-19-tatiyaagati-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [Keeping the Precepts and Encouraging Others →](an4-99-sikkhapada-sutta.md)
 
 </nav>
 

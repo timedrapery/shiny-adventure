@@ -855,7 +855,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [sunnata-samadhi](../../terms/minor/sunnata-samadhi.json) | suññatā-samādhi | emptiness collectedness | reviewed | liberation, meditative-development, emptiness-interface |
 | [sunnata-vimokkha](../../terms/minor/sunnata-vimokkha.json) | suññatā-vimokkha | emptiness release | reviewed | liberation, meditative-development, emptiness-interface |
 | [sunyata](../../terms/minor/sunyata.json) | śūnyatā | śūnyatā | reviewed | core-doctrine, translation-sensitive |
-| [surameraya-majjapamadatthana-veramani](../../terms/minor/surameraya-majjapamadatthana-veramani.json) | surāmeraya-majjapamādaṭṭhānā-veramaṇī | abstaining from intoxicants | reviewed | ethics |
+| [surameraya-majjapamadatthana-veramani](../../terms/minor/surameraya-majjapamadatthana-veramani.json) | surāmeraya-majjapamādaṭṭhānā-veramaṇī | abstaining from intoxicants that lead to heedlessness | reviewed | ethics |
 | [surameraya-majjapamadatthana](../../terms/minor/surameraya-majjapamadatthana.json) | surāmeraya-majjapamādaṭṭhāna | intoxicants that lead to heedlessness | reviewed | ethics |
 | [suta-dhana](../../terms/minor/suta-dhana.json) | suta-dhana | wealth of learning | reviewed | ethics, core-practice |
 
