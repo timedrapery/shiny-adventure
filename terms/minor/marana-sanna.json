@@ -14,5 +14,16 @@
   "discouraged_translations": [
     "perception of death"
   ],
-  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains."
+  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains.",
+  "example_phrases": [
+    {
+      "pali": "maraṇasaññā kho panassa ajjhattaṃ sūpaṭṭhitā hoti",
+      "translation": "the recognition of death is well established in him",
+      "notes": "Last of the five things in AN 5.121.",
+      "source": "AN 5.121"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.121"
+  ]
 }

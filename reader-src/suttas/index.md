@@ -1,6 +1,6 @@
 # All Suttas
 
-All 163 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 164 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -137,6 +137,7 @@ All 163 translations, grouped by collection. If you would rather be guided, use 
 - [**Five Good Uses of Wealth**](an5-41-adiya-sutta.md) — AN 5.41 · Ādiya Sutta · about 4 min · 593 words · Set 1. Wealth is for using well.
 - [**Not by Prayer**](an5-43-ittha-sutta.md) — AN 5.43 · Iṭṭha Sutta · about 4 min · 571 words · Set 1. Long life, beauty, happiness, fame, and heaven do not come from prayer.
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: aging, illness, death, separation from loved ones, and owning your actions.
+- [**Five Things to Keep When You Are Sick**](an5-121-gilana-sutta.md) — AN 5.121 · Gilāna Sutta · about 2 min · 259 words · Set 3. The Buddha visits the sick room and names five practices that can lead even a weak person to release.
 - [**Five Ways to Let Go of Animosity**](an5-161-aghatapativinaya-sutta.md) — AN 5.161 · Āghātapaṭivinaya Sutta · about 2 min · 205 words · Set 2. Five ways to remove animosity toward a person: friendliness, kindness, balance, letting the person go from mind, and seeing that they own their actions.
 - [**Five Ways Out**](an5-200-nissaraniya-sutta.md) — AN 5.200 · Nissāraṇīya Sutta · about 4 min · 615 words · Set 3. Five ways out: the heart turns from what binds it and goes readily to the opposite, from sensual pleasure to renunciation.
 - [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 748 words · Set 3. Six monks say how they recollect death, each with less time than the last.

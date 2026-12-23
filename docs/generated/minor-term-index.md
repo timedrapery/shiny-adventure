@@ -132,7 +132,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [assu](../../terms/minor/assu.json) | assu | tears | reviewed | embodiment, meditative-development |
 | [asubha-sanna](../../terms/minor/asubha-sanna.json) | asubha-saññā | recognizing what is unattractive | reviewed | meditative-development, liberation |
 | [asubha](../../terms/minor/asubha.json) | asubha | unattractive | reviewed | meditative-development |
-| [asubhanupassana](../../terms/minor/asubhanupassana.json) | asubhānupassanā | contemplation of the unattractive | reviewed | core-practice, meditative-development |
+| [asubhanupassana](../../terms/minor/asubhanupassana.json) | asubhānupassanā | observing the unattractive | reviewed | core-practice, meditative-development |
 | [asura](../../terms/minor/asura.json) | asura | asura | reviewed | persons |
 | [asurakaya](../../terms/minor/asurakaya.json) | asurakāya | asura host | reviewed | core-doctrine |
 | [asuraloka](../../terms/minor/asuraloka.json) | asuraloka | asura world | reviewed | core-doctrine |
