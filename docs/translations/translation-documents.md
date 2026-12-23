@@ -227,6 +227,11 @@ Current Dhp 146-156 surfaces:
 - [dhp146-156-jaravagga.md](dhp146-156-jaravagga.md): main shareable translation text
 - [dhp146-156-jaravagga-notes.md](dhp146-156-jaravagga-notes.md): companion translator notes and rationale
 
+Current SN 5.3 surfaces:
+
+- [sn5-3-kisagotami-sutta.md](sn5-3-kisagotami-sutta.md): main shareable translation text
+- [sn5-3-kisagotami-sutta-notes.md](sn5-3-kisagotami-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

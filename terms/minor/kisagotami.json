@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "kisāgotamī bhikkhunī pubbaṇhasamayaṃ nivāsetvā",
+      "translation": "In the morning the bhikkhuni Kisāgotamī dressed",
+      "notes": "The opening scene of SN 5.3.",
+      "source": "SN 5.3"
+    }
+  ],
+  "sutta_references": [
+    "SN 5.3"
+  ]
 }

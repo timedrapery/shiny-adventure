@@ -142,7 +142,7 @@ The eleventh chapter, on old age, is finished.
 
 - [← Win Over Anger with Non-Anger](dhp221-234-kodhavagga.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [Kisāgotamī and Māra in the Woods →](sn5-3-kisagotami-sutta.md)
 
 </nav>
 
