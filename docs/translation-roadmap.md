@@ -23,6 +23,9 @@ the latest completed one. The owner approved it on 2026-12-23, and all ten of
 its items are done. The uncited count fell from 308 to 210, and seven new
 texts joined the reader.
 
+The [Wave 25 execution plan](archive/wave-25-execution-plan.md) is
+active. The owner approved it on 2026-12-23. Its headword repair is done.
+
 ## How we choose the next texts
 
 We choose texts that do the most for the lexicon. A good next text:

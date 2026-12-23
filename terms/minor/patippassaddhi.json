@@ -1,0 +1,27 @@
+{
+  "term": "paṭippassaddhi",
+  "normalized_term": "patippassaddhi",
+  "entry_type": "minor",
+  "part_of_speech": "noun",
+  "preferred_translation": "stilling",
+  "definition": "The stilling or settling of an activity or a corruption.",
+  "status": "reviewed",
+  "literal_meaning": "stilling",
+  "tags": [
+    "core-practice"
+  ],
+  "alternative_translations": [
+    "settled calming"
+  ],
+  "example_phrases": [
+    {
+      "pali": "na suppahīno hoti, na suppaṭippassaddho",
+      "translation": "has not been well abandoned and well stilled",
+      "notes": "The Pali has the adjective `paṭippassaddha`.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
+  ]
+}

@@ -556,12 +556,48 @@ QUEUE: tuple[QueueItem, ...] = (
         "published 2026-12-23; a full inquiry back through dependent arising; reading set 5",
         published=True,
     ),
+    QueueItem(
+        "wave 25", "SN 3.22", "Ayyikā", 175, "—",
+        "King Pasenadi grieves for his grandmother; reading set 1",
+    ),
+    QueueItem(
+        "wave 25", "SN 5.2", "Somā", 143, "—",
+        "what being a woman has to do with the goal; reading set 2",
+    ),
+    QueueItem(
+        "wave 25", "Ud 8.8", "Visākhā", 339, "—",
+        "a hundred dear ones; reading set 2",
+    ),
+    QueueItem(
+        "wave 25", "AN 5.73", "Paṭhamadhammavihārī", 229, "—",
+        "learning is not yet living by the Dhamma; reading set 3",
+    ),
+    QueueItem(
+        "wave 25", "SN 54.11", "Icchānaṅgala", 204, "—",
+        "a three-month retreat with the breath; reading set 3",
+    ),
+    QueueItem(
+        "wave 25", "Snp 1.11", "Vijaya", 159, "—",
+        "verses on the body as it is; reading set 3",
+    ),
+    QueueItem(
+        "wave 25", "SN 22.43", "Attadīpa", 269, "—",
+        "be your own island; reading set 4",
+    ),
+    QueueItem(
+        "wave 25", "SN 44.1", "Khemā", 1171, "—",
+        "a bhikkhuni teaches the king; reading set 5",
+    ),
+    QueueItem(
+        "wave 25", "MN 123", "Acchariyaabbhuta", 1203, "—",
+        "the wonders around the birth; reading set 5",
+    ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Wave 24 follows up the 308 records that cite nothing. Most of the "
-    "records that a page shows are people and plain nouns, so citation "
-    "repair comes first. Seven texts then show terms that no page shows yet.",
+    "Wave 25 repairs headwords that the suttas do not use in that form, and "
+    "then adds nine texts. Few records are left that one short text can show, "
+    "so the texts are chosen first for readers.",
     "Every claimed word was counted in the VRI root text on 2026-12-23 "
     "before the item was given a position.",
 )
@@ -619,7 +655,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 24 execution plan](../archive/wave-24-execution-plan.md) for the",
+        "Use the [Wave 25 execution plan](../archive/wave-25-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

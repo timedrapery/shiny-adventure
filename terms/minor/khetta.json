@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "khettavatthupaṭiggahaṇā paṭivirato hoti",
+      "translation": "fields and land",
+      "notes": "The literal sense. In `puññakkhetta` the word is used as an image.",
+      "source": "MN 27"
+    }
+  ],
+  "sutta_references": [
+    "MN 27"
+  ]
 }

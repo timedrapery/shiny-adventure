@@ -443,6 +443,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Cited 26 term records from pages that show them. Four headwords now
+  follow the form in the texts: `anusāsanī`, `aṭṭha-lokadhammā`,
+  `kālaṅkata`, and `paṭippassaddhi`. Others take the wording of the pages,
+  such as `home life` for `agāra` and `stilling` for `paṭippassaddhi`. The
+  uncited count goes from 210 to 184. Wave 25 item 1 is complete.
 - Added a source note to 83 term records whose words come from later
   literature, such as the Paṭṭhāna, the Visuddhimagga, and Mahāyāna texts.
   They have no sutta to cite. `scripts/audit_surface_leverage.py` now counts

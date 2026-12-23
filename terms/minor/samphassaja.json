@@ -4,12 +4,26 @@
   "entry_type": "minor",
   "part_of_speech": "adjective",
   "literal_meaning": "born of contact",
-  "preferred_translation": "contact-born",
+  "preferred_translation": "born of contact",
   "definition": "Born of contact.",
   "notes": "Use practical meditative language. Avoid later-system jargon unless the term itself clearly requires technical treatment.",
   "tags": [
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "contact-born"
+  ],
+  "example_phrases": [
+    {
+      "pali": "cakkhusamphassajā vedanā",
+      "translation": "feeling born of eye-contact",
+      "notes": "First of the six classes of feeling.",
+      "source": "SN 12.2"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.2"
+  ]
 }

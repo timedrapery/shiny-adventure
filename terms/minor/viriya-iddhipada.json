@@ -3,12 +3,26 @@
   "normalized_term": "viriya-iddhipada",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "basis of power grounded in energy",
+  "preferred_translation": "basis of power that has collectedness through energy",
   "definition": "One of the four bases of power, defined by its leading support in practice.",
   "status": "reviewed",
-  "literal_meaning": "basis of power grounded in energy",
+  "literal_meaning": "basis of power that has collectedness through energy",
   "tags": [
     "core-practice",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "basis of power grounded in energy"
+  ],
+  "example_phrases": [
+    {
+      "pali": "vīriyasamādhipadhānasaṅkhārasamannāgataṃ iddhipādaṃ",
+      "translation": "the basis of power that has collectedness through energy",
+      "notes": "The texts do not use the short name. They describe this basis in one long compound.",
+      "source": "MN 77"
+    }
+  ],
+  "sutta_references": [
+    "MN 77"
   ]
 }

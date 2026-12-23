@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "boy"
+  ],
+  "example_phrases": [
+    {
+      "pali": "dārakatikicchā",
+      "translation": "children's remedies",
+      "notes": "The Pali word is the first part of a compound.",
+      "source": "DN 2"
+    }
+  ],
+  "sutta_references": [
+    "DN 2"
   ]
 }

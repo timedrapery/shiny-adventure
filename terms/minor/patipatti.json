@@ -9,5 +9,16 @@
   "literal_meaning": "practice, undertaking",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "dhammānudhammappaṭipatti sotāpattiyaṅga",
+      "translation": "Practicing in line with the Dhamma is a factor of stream-entry",
+      "notes": "The Pali word is the last part of a compound.",
+      "source": "SN 55.5"
+    }
+  ],
+  "sutta_references": [
+    "SN 55.5"
   ]
 }

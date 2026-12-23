@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "preferred_translation": "workable mind",
-  "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
+  "definition": "A mind that is ready for work after collectedness.",
   "status": "reviewed",
   "literal_meaning": "workable mind",
   "tags": [
@@ -21,5 +21,16 @@
       "kind": "gloss",
       "scope": "Supports mind fit for work as an alternate."
     }
+  ],
+  "example_phrases": [
+    {
+      "pali": "mudubhūte kammaniye ṭhite",
+      "translation": "pliable, workable, steady",
+      "notes": "Said of the heart after the fourth mental theme. The texts use the adjective `kammaniya`.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
   ]
 }

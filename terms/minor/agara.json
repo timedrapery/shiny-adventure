@@ -4,8 +4,8 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "house, home",
-  "preferred_translation": "household",
-  "definition": "A house or household setting, often contrasted with homelessness.",
+  "preferred_translation": "home life",
+  "definition": "A house, and the life of a person who lives at home.",
   "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
   "tags": [
     "core-doctrine"
@@ -13,6 +13,18 @@
   "status": "reviewed",
   "alternative_translations": [
     "house",
-    "home"
+    "home",
+    "household"
+  ],
+  "example_phrases": [
+    {
+      "pali": "agārasmā anagāriyaṃ pabbajanti",
+      "translation": "go forth from the home life into homelessness",
+      "notes": "The word means a house. In this phrase it stands for life at home.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

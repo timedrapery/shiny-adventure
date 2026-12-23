@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "maiden"
+  ],
+  "example_phrases": [
+    {
+      "pali": "itthikumārikapaṭiggahaṇā paṭivirato hoti",
+      "translation": "women and girls",
+      "notes": "The Pali has the form `kumārikā` in a compound.",
+      "source": "MN 27"
+    }
+  ],
+  "sutta_references": [
+    "MN 27"
   ]
 }
