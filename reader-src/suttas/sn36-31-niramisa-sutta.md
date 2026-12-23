@@ -220,6 +220,7 @@ The eleventh discourse is finished.
 
 - [← How the Order of Nuns Began](an8-51-gotami-sutta.md)
 - [All suttas](index.md)
+- [A Full Inquiry into Dissatisfaction →](sn12-51-parivimamsana-sutta.md)
 
 </nav>
 

@@ -74,6 +74,7 @@ in the source and, for a published page, the record's English on the page.
    arising, with the three kinds of constructing: beneficial, harmful, and
    imperturbable. Set 5. Corrects the headword `aneñjābhisaṅkhāra` to
    `āneñjābhisaṅkhāra`.
+   **Published 2026-12-23** as "A Full Inquiry into Dissatisfaction".
 10. **Source notes for the later-literature records.** Each of about 75 gets
     one line that says where the term comes from. They stay uncited, but the
     audit counts them apart, so they no longer look like missing work.

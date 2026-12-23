@@ -61,7 +61,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (166 texts)
+## Done so far (167 texts)
 
 ### Before the roadmap
 
@@ -269,6 +269,7 @@ Then apply these lessons from earlier waves:
 - `AN 5.121` Gilāna Sutta (Five Things to Keep When You Are Sick)
 - `SN 22.54` Bīja Sutta (Five Kinds of Seed)
 - `SN 36.31` Nirāmisa Sutta (Worldly and Unworldly Joy)
+- `SN 12.51` Parivīmaṃsana Sutta (A Full Inquiry into Dissatisfaction)
 
 ### Requested directly
 

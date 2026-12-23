@@ -1,11 +1,11 @@
 {
   "normalized_term": "anenjabhisankhara",
-  "term": "aneñjābhisaṅkhāra",
+  "term": "āneñjābhisaṅkhāra",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "imperturbable constructing",
-  "preferred_translation": "imperturbable constructing",
-  "definition": "Constructing activity tied to imperturbable states within the abhisankhara family.",
+  "literal_meaning": "imperturbable putting together",
+  "preferred_translation": "imperturbable putting together",
+  "definition": "Putting together that is imperturbable, within the abhisankhara family.",
   "notes": "Use this compound when the abhisankhara family points toward imperturbable states rather than benefit or harm. Keep the constructive force audible and avoid smoothing it into generic serenity-language.",
   "related_terms": [
     "abhisankhara"
@@ -14,5 +14,19 @@
     "core-doctrine",
     "dependent-origination"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "imperturbable constructing"
+  ],
+  "example_phrases": [
+    {
+      "pali": "na āneñjābhisaṅkhāraṃ abhisaṅkharoti",
+      "translation": "they do no beneficial putting together, no harmful putting together, and no imperturbable putting together",
+      "notes": "SN 12.51 names three kinds of putting together: beneficial, harmful, and imperturbable.",
+      "source": "SN 12.51"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.51"
+  ]
 }

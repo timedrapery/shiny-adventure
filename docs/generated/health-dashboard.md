@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4973 |
-| Governed surfaces | 1351 |
-| Ungoverned surfaces | 3622 |
+| Distinct surfaces | 4988 |
+| Governed surfaces | 1357 |
+| Ungoverned surfaces | 3631 |
 | Coverage by surface | 27.2% |
 | Coverage by occurrence | 50.5% |
 
@@ -35,11 +35,11 @@ single row as a lead rather than a fact.
 | Route | Surfaces |
 | --- | --- |
 | `compound` | 144 |
-| `exact` | 522 |
-| `inflected` | 685 |
-| `none` | 3622 |
+| `exact` | 523 |
+| `inflected` | 690 |
+| `none` | 3631 |
 
-### Ungoverned surfaces by frequency (3622 total)
+### Ungoverned surfaces by frequency (3631 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |

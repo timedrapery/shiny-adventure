@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 166 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 167 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -1207,6 +1207,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Analysis · Short · about 5 min · 843 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.</p>
+</article>
+<article class="sutta-card" data-topic="dependent arising" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="a full inquiry into dissatisfaction sn 12.51 parivīmaṃsana sutta how to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together. dependent arising">
+<h2><a href="../suttas/sn12-51-parivimamsana-sutta/">A Full Inquiry into Dissatisfaction</a></h2>
+<p class="sutta-card__reference">SN 12.51 · <span lang="pi">Parivīmaṃsana Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 8 min · 1,338 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
+<p>How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.</p>
 </article>
 </div>
 
