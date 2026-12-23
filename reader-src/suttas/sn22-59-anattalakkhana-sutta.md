@@ -308,7 +308,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Five Things to Keep When You Are Sick](an5-121-gilana-sutta.md)
+- [← More Than Learning the Dhamma](an5-73-pathamadhammavihari-sutta.md)
 - [All suttas](index.md)
 - [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 

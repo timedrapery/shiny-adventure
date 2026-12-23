@@ -9,5 +9,16 @@
   "literal_meaning": "learning, study",
   "tags": [
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhikkhu pariyattibahulo, no dhammavihārī",
+      "translation": "a bhikkhu who is given to learning, not one who lives by the Dhamma",
+      "notes": "Learning alone is not yet living by the Dhamma.",
+      "source": "AN 5.73"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.73"
   ]
 }

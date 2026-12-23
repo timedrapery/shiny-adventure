@@ -232,7 +232,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [ceto-vimutti](../../terms/minor/ceto-vimutti.json) | ceto-vimutti | release of heart | reviewed | liberation |
 | [ceto-viveka](../../terms/minor/ceto-viveka.json) | ceto-viveka | mental seclusion | reviewed | meditative-development |
 | [cetosamadhi](../../terms/minor/cetosamadhi.json) | cetosamādhi | collectedness | reviewed | meditative-development |
-| [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calming of mind | reviewed | core-practice, meditative-development |
+| [cetosamatha](../../terms/minor/cetosamatha.json) | cetosamatha | calm of heart | reviewed | core-practice, meditative-development |
 | [cha-dvarani](../../terms/minor/cha-dvarani.json) | cha-dvārāni | six doors | reviewed | core-doctrine, core-practice |
 | [chanda-iddhipada](../../terms/minor/chanda-iddhipada.json) | chandiddhipāda | basis of power grounded in wise wanting | reviewed | core-practice, meditative-development, translation-sensitive |
 | [chandagati](../../terms/minor/chandagati.json) | chandāgati | bias through desire | reviewed | ethics |

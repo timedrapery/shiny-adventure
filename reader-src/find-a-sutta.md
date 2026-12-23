@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 170 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 171 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -843,6 +843,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 259 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha visits the sick room and names five practices that can lead even a weak person to release.</p>
+</article>
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="more than learning the dhamma an 5.73 paṭhamadhammavihārī sutta a bhikkhu can learn, teach, recite, or think about the dhamma all day and still not live by it. meditation">
+<h2><a href="../suttas/an5-73-pathamadhammavihari-sutta/">More Than Learning the Dhamma</a></h2>
+<p class="sutta-card__reference">AN 5.73 · <span lang="pi">Paṭhamadhammavihārī Sutta</span></p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 462 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
+<p>A bhikkhu can learn, teach, recite, or think about the Dhamma all day and still not live by it.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="what is fit to call self? sn 22.59 anattalakkhaṇa sutta the second sermon. not-self laid out as a clean, followable argument rather than an assertion. not-self">
 <h2><a href="../suttas/sn22-59-anattalakkhana-sutta/">What Is Fit to Call Self?</a></h2>

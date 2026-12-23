@@ -267,6 +267,11 @@ Current Ud 8.8 surfaces:
 - [ud8-8-visakha-sutta.md](ud8-8-visakha-sutta.md): main shareable translation text
 - [ud8-8-visakha-sutta-notes.md](ud8-8-visakha-sutta-notes.md): companion translator notes and rationale
 
+Current AN 5.73 surfaces:
+
+- [an5-73-pathamadhammavihari-sutta.md](an5-73-pathamadhammavihari-sutta.md): main shareable translation text
+- [an5-73-pathamadhammavihari-sutta-notes.md](an5-73-pathamadhammavihari-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

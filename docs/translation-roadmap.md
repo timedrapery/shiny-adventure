@@ -66,7 +66,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (170 texts)
+## Done so far (171 texts)
 
 ### Before the roadmap
 
@@ -278,6 +278,7 @@ Then apply these lessons from earlier waves:
 - `SN 3.22` Ayyikā Sutta (The King Loses His Grandmother)
 - `SN 5.2` Somā Sutta (Somā Answers Māra)
 - `Ud 8.8` Visākhā Sutta (Visākhā and the Hundred Dear Ones)
+- `AN 5.73` Paṭhamadhammavihārī Sutta (More Than Learning the Dhamma)
 
 ### Requested directly
 
