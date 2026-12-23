@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 165 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 166 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -1200,6 +1200,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,069 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.</p>
+</article>
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="worldly and unworldly joy sn 36.31 nirāmisa sutta joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still. mind and senses">
+<h2><a href="../suttas/sn36-31-niramisa-sutta/">Worldly and Unworldly Joy</a></h2>
+<p class="sutta-card__reference">SN 36.31 · <span lang="pi">Nirāmisa Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 5 min · 843 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
+<p>Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.</p>
 </article>
 </div>
 

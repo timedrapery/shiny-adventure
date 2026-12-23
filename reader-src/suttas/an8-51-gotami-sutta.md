@@ -322,6 +322,7 @@ The first discourse is finished.
 
 - [← The Buddha's Last Days](dn16-mahaparinibbana-sutta.md)
 - [All suttas](index.md)
+- [Worldly and Unworldly Joy →](sn36-31-niramisa-sutta.md)
 
 </nav>
 

@@ -11,5 +11,16 @@
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "ayaṃ vuccati, bhikkhave, sāmisā pīti",
+      "translation": "this, bhikkhus, is called worldly joy",
+      "notes": "The Pali has the two words `sāmisā pīti`. It is the joy that depends on the five kinds of sensual stimulation.",
+      "source": "SN 36.31"
+    }
+  ],
+  "sutta_references": [
+    "SN 36.31"
+  ]
 }

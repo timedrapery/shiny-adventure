@@ -242,6 +242,11 @@ Current SN 22.54 surfaces:
 - [sn22-54-bija-sutta.md](sn22-54-bija-sutta.md): main shareable translation text
 - [sn22-54-bija-sutta-notes.md](sn22-54-bija-sutta-notes.md): companion translator notes and rationale
 
+Current SN 36.31 surfaces:
+
+- [sn36-31-niramisa-sutta.md](sn36-31-niramisa-sutta.md): main shareable translation text
+- [sn36-31-niramisa-sutta-notes.md](sn36-31-niramisa-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 165 translations in this collection, for someone new to this material.
+A suggested order for reading the 166 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -216,6 +216,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**Why There Is a Way Out**](suttas/ud8-3-tatiyanibbanapatisamyutta-sutta.md) (Ud 8.3, Tatiyanibbānapaṭisaṁyutta Sutta) — about 1 min · 139 words. One minute, and one argument: there would be no way out of what is born, made and conditioned unless there were something that is not. It says that there is, and nothing more about it.
 - [**The Buddha's Last Days**](suttas/dn16-mahaparinibbana-sutta.md) (DN 16, Mahāparinibbāna Sutta) — about 174 min · 31,218 words. The longest text in the set: the Buddha's last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.
 - [**How the Order of Nuns Began**](suttas/an8-51-gotami-sutta.md) (AN 8.51, Gotamī Sutta) — about 12 min · 2,069 words. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.
+- [**Worldly and Unworldly Joy**](suttas/sn36-31-niramisa-sutta.md) (SN 36.31, Nirāmisa Sutta) — about 5 min · 843 words. Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.
 
 ## If you only read five
 
