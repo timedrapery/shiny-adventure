@@ -56,18 +56,26 @@ Status: proposed on 2026-12-23. It waits for the owner's approval.
 9. **SN 44.1, Khemā Sutta.** 1,171 Pali words, the one long text. The bhikkhuni
    Khemā answers King Pasenadi about a Tathāgata after death. Shows Khemā.
    Set 5.
-10. **Source notes for the Vinaya and Abhidhamma records.** About 25 records
+10. **MN 123, Acchariyaabbhuta Sutta.** 1,203 Pali words, a second long text.
+    Ānanda tells the wonders around the birth of the one intent on awakening.
+    The Buddha adds one more: he knows feelings, recognitions, and thoughts as
+    they arise, stay, and end. Shows `bodhisatta`. Set 5.
+11. **Source notes for the Vinaya and Abhidhamma records.** About 25 records
     get the same kind of note as in Wave 24.
 
-Expected result: 175 texts. The uncited count falls from 210 to about 176, and
-about 108 of those carry a source note. The 22 orphans stay. The exact numbers
-come from the quote checks in items 1 and 10.
+Expected result: 176 texts. The uncited count falls from 210 to about 176, and
+about 108 of those carry a source note. The orphan count falls from 22 to 21.
+The exact numbers come from the quote checks in items 1 and 11.
 
-## Decisions For The Owner
+## Decision From The Owner
 
-- **`bodhisatta`.** The record `bodhisattva` cites only MN 123. If the owner
-  settles the English, MN 123 (1,203 Pali words) can join this wave as an
-  eleventh item, and the orphan count falls to 21.
+**`bodhisatta` is "the one intent on awakening".** The Pali word goes in the
+notes. The owner decided this on 2026-12-23. It agrees with SN 12.65, which
+says "still unawakened but intent on awakening". Item 10 changes the record
+`bodhisattva` to match, and MN 123 is no longer on hold.
+
+## Decision For The Owner
+
 - **`tadaṅga`.** The record says "cutting off by replacement", which is the
   sense in the later manuals. In SN 22.43 it describes someone who is quenched
   in that one respect. The proposal is to put the sutta sense first and keep
