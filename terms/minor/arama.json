@@ -4,11 +4,25 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "park, monastery grounds",
-  "preferred_translation": "grove monastery",
+  "preferred_translation": "monastery",
   "definition": "A park or monastic grove used as a dwelling place.",
   "notes": "Use practical monastic English that stays close to lived training and procedure. Avoid generic religious institutional wording where the early-Buddhist setting is more concrete.",
   "tags": [
     "core-practice"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "grove monastery"
+  ],
+  "example_phrases": [
+    {
+      "pali": "jetavane anāthapiṇḍikassa ārāme",
+      "translation": "in Jeta's Grove, Anāthapiṇḍika's monastery",
+      "notes": "A park given to the Saṅgha. In DN 16, Ambapālī's `ārāma` is still her own park.",
+      "source": "MN 24"
+    }
+  ],
+  "sutta_references": [
+    "MN 24"
+  ]
 }

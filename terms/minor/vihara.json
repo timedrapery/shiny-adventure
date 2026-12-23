@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "dwelling, monastery",
-  "preferred_translation": "monastery",
+  "preferred_translation": "dwelling",
   "definition": "A monastery or dwelling place for monastics.",
   "notes": "Use practical monastic English that stays close to lived training and procedure. Avoid generic religious institutional wording where the early-Buddhist setting is more concrete.",
   "tags": [
@@ -12,6 +12,17 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "dwelling"
+    "monastery"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gelaññā vihārā nikkhamma",
+      "translation": "he came out of his dwelling",
+      "notes": "The Buddha recovers from his illness. The word names one bhikkhu's hut as well as a whole monastery.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

@@ -346,7 +346,7 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>refuge</dfn> <span class="glossary-pali" lang="pi">(saraṇa)</span></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
-<dt><dfn>regularity of the pattern</dfn></dt>
+<dt><dfn>regularity of the pattern</dfn> <span class="glossary-pali" lang="pi">(dhammaniyāma)</span></dt>
 <dd>That the same conditions reliably lead to the same results. Paired with the phrase above; the two say one thing from two sides.</dd>
 <dt><dfn>relaxation</dfn> <span class="glossary-pali" lang="pi">(passaddhi)</span></dt>
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; — the settling of body and mind that follows gladness and leads into collectedness.</dd>

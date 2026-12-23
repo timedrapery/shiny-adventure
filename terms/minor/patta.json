@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "bowl",
-  "preferred_translation": "alms bowl",
+  "preferred_translation": "bowl",
   "definition": "The bowl used by a monastic, especially for almsfood.",
   "notes": "Use practical monastic English that stays close to lived training and procedure. Avoid generic religious institutional wording where the early-Buddhist setting is more concrete.",
   "tags": [
@@ -12,6 +12,17 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "bowl"
+    "alms bowl"
+  ],
+  "example_phrases": [
+    {
+      "pali": "nivāsetvā pattacīvaramādāya",
+      "translation": "dressed, took his bowl and robe",
+      "notes": "The Pali joins bowl and robe in one compound.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

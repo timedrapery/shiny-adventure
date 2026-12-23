@@ -4,8 +4,8 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "sphere, domain, range",
-  "preferred_translation": "domain",
-  "definition": "A sphere, object-range, or domain.",
+  "preferred_translation": "territory",
+  "definition": "The territory or field that belongs to someone or something.",
   "notes": "Keep the rendering aligned with existing house terms and avoid importing later scholastic system language where the early-text function is simpler.",
   "tags": [
     "core-doctrine"
@@ -13,6 +13,18 @@
   "status": "reviewed",
   "alternative_translations": [
     "sphere",
-    "range"
+    "range",
+    "domain"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gocare careyyāma sake pettike visaye",
+      "translation": "kept to our own range, the territory of our fathers",
+      "notes": "SN 47.6 sets `gocara`, range, beside `visaya`, territory. In SN 3.25, `natthi visayo` is no scope.",
+      "source": "SN 47.6"
+    }
+  ],
+  "sutta_references": [
+    "SN 47.6"
   ]
 }

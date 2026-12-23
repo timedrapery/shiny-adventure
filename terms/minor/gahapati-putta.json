@@ -4,11 +4,25 @@
   "entry_type": "minor",
   "part_of_speech": "compound",
   "literal_meaning": "householder’s son",
-  "preferred_translation": "householder’s son",
+  "preferred_translation": "householder’s child",
   "definition": "A son of a householder.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "householder’s son"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gahapati vā gahapatiputto vā",
+      "translation": "A householder hears that Dhamma, or a householder's child",
+      "notes": "Anyone who hears the Dhamma and gains confidence.",
+      "source": "MN 38"
+    }
+  ],
+  "sutta_references": [
+    "MN 38"
+  ]
 }

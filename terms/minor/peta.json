@@ -9,5 +9,16 @@
   "literal_meaning": "hungry ghost",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "iti pettivisayo",
+      "translation": "this is the hungry-ghost realm",
+      "notes": "The Pali has `pettivisayo`, the realm of the petas. DN 15 lists petas among other beings, and says spirits.",
+      "source": "AN 4.111"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.111"
   ]
 }

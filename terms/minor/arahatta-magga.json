@@ -3,11 +3,25 @@
   "normalized_term": "arahatta-magga",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "path of arahantship",
+  "preferred_translation": "path to arahantship",
   "definition": "A practice, action, or ethical category used in training and doctrinal analysis.",
   "status": "reviewed",
-  "literal_meaning": "path of arahantship",
+  "literal_meaning": "path to arahantship",
   "tags": [
     "core-practice"
+  ],
+  "alternative_translations": [
+    "path of arahantship"
+  ],
+  "example_phrases": [
+    {
+      "pali": "arahattamaggaṃ vā samāpannā",
+      "translation": "who have entered the path to arahantship",
+      "notes": "Bāhiya wonders whether he is one of these people.",
+      "source": "Ud 1.10"
+    }
+  ],
+  "sutta_references": [
+    "Ud 1.10"
   ]
 }

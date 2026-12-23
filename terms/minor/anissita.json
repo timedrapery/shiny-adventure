@@ -3,11 +3,25 @@
   "normalized_term": "anissita",
   "entry_type": "minor",
   "part_of_speech": "adjective",
-  "preferred_translation": "not depending",
+  "preferred_translation": "without depending",
   "definition": "Not leaning on or clinging to anything as a support for self-making.",
   "status": "reviewed",
   "literal_meaning": "not depending, not leaning on",
   "tags": [
     "liberation"
+  ],
+  "alternative_translations": [
+    "not depending"
+  ],
+  "example_phrases": [
+    {
+      "pali": "anissito ca viharati, na ca kiñci loke upādiyati",
+      "translation": "They stay without depending on anything and do not grasp at anything in the world.",
+      "notes": "From the refrain that closes each practice in MN 10.",
+      "source": "MN 10"
+    }
+  ],
+  "sutta_references": [
+    "MN 10"
   ]
 }

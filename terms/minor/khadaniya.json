@@ -4,14 +4,26 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "food to chew",
-  "preferred_translation": "solid food",
-  "definition": "Food that is chewed, as distinct from drink.",
+  "preferred_translation": "hard food",
+  "definition": "Hard food, eaten by chewing, as distinct from soft food.",
   "notes": "Keep bodily and requisites language concrete and ordinary.",
   "tags": [
     "embodiment"
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "chewable food"
+    "chewable food",
+    "solid food"
+  ],
+  "example_phrases": [
+    {
+      "pali": "paṇītaṃ khādanīyaṃ bhojanīyaṃ",
+      "translation": "fine food prepared, both hard and soft",
+      "notes": "The Pali pairs `khādanīya`, hard food, with `bhojanīya`, soft food.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

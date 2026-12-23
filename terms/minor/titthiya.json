@@ -3,11 +3,25 @@
   "normalized_term": "titthiya",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "sectarian",
-  "definition": "A follower of another sect or teaching system outside the Buddha's path.",
+  "preferred_translation": "teacher of another school",
+  "definition": "A teacher or follower of another school, outside the Buddha's path.",
   "status": "reviewed",
-  "literal_meaning": "sectarian",
+  "literal_meaning": "teacher of another school",
   "tags": [
     "persons"
+  ],
+  "alternative_translations": [
+    "sectarian"
+  ],
+  "example_phrases": [
+    {
+      "pali": "titthiyā titthiyasāvakā",
+      "translation": "the teachers of other schools and their disciples",
+      "notes": "Some of the visitors who come to see a Tathāgata.",
+      "source": "MN 122"
+    }
+  ],
+  "sutta_references": [
+    "MN 122"
   ]
 }

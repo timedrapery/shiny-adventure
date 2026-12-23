@@ -3,10 +3,10 @@
   "term": "abhisaṅkhāra",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "literal_meaning": "active constructing",
-  "preferred_translation": "active constructing",
-  "definition": "Intensive or charged constructing activity in the wider sankhara family.",
-  "notes": "Use this record for the intensified or specially charged constructing side of the sankhara family. Keep the constructive process audible and do not collapse the term into generic mental-formation jargon.",
+  "literal_meaning": "putting together",
+  "preferred_translation": "putting together",
+  "definition": "Active putting together, within the sankhara family.",
+  "notes": "Use this record for the intensified or specially charged putting-together side of the sankhara family. Keep the activity audible and do not collapse the term into generic mental-formation jargon.",
   "related_terms": [
     "apunnabhisankhara",
     "punnabhisankhara",
@@ -16,5 +16,19 @@
     "core-doctrine",
     "dependent-origination"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "active constructing"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pubbe ca abhisaṅkhāro",
+      "translation": "the earlier putting together",
+      "notes": "The third condition for staying in the signless release of heart.",
+      "source": "MN 43"
+    }
+  ],
+  "sutta_references": [
+    "MN 43"
+  ]
 }

@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "adjective",
   "literal_meaning": "united, harmonious",
-  "preferred_translation": "harmonious",
+  "preferred_translation": "in harmony",
   "definition": "Harmonious, united, or acting in concord.",
   "notes": "Use practical monastic English that stays close to lived training and procedure. Avoid generic religious institutional wording where the early-Buddhist setting is more concrete.",
   "tags": [
@@ -13,6 +13,18 @@
   "status": "reviewed",
   "alternative_translations": [
     "united",
-    "in concord"
+    "in concord",
+    "harmonious"
+  ],
+  "example_phrases": [
+    {
+      "pali": "samaggā sannipatanti, samaggā vuṭṭhahanti",
+      "translation": "meet in harmony, leave in harmony",
+      "notes": "Said of the Vajjis, then of the Saṅgha.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

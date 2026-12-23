@@ -34,7 +34,7 @@ source-audit calls, and edition notes that govern it.
 - `sabbanimittānaṁ amanasikārā` is `by not attending to any signs`. `nimitta`
   keeps its governed `sign`; the record discourages `meditation object`.
 - `āneñja` is `the imperturbable`, following `aneñjābhisaṅkhāra`
-  (`imperturbable constructing`). The text does not say which attainment it
+  (`imperturbable putting together`). The text does not say which attainment it
   means, and the translation does not supply one.
 - `vihāra` has two senses in this text. Kāḷakhemaka's and Ghaṭāya's `vihāra`
   is a building, rendered `dwelling` (the record's alternate; `monastery`
