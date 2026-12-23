@@ -3,12 +3,26 @@
   "normalized_term": "asubhanupassana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "contemplation of the unattractive",
+  "preferred_translation": "observing the unattractive",
   "definition": "Contemplation of the unattractive aspects of the body or objects in order to cool lust and attachment.",
   "status": "reviewed",
-  "literal_meaning": "contemplation of the unattractive",
+  "literal_meaning": "observing the unattractive",
   "tags": [
     "core-practice",
     "meditative-development"
+  ],
+  "alternative_translations": [
+    "contemplation of the unattractive"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhikkhu asubhānupassī kāye viharati",
+      "translation": "a bhikkhu lives observing the unattractive in the body",
+      "notes": "First of the five things in AN 5.121. The Pali has an adjective for the person who observes.",
+      "source": "AN 5.121"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.121"
   ]
 }

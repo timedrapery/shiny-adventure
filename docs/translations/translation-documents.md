@@ -232,6 +232,11 @@ Current SN 5.3 surfaces:
 - [sn5-3-kisagotami-sutta.md](sn5-3-kisagotami-sutta.md): main shareable translation text
 - [sn5-3-kisagotami-sutta-notes.md](sn5-3-kisagotami-sutta-notes.md): companion translator notes and rationale
 
+Current AN 5.121 surfaces:
+
+- [an5-121-gilana-sutta.md](an5-121-gilana-sutta.md): main shareable translation text
+- [an5-121-gilana-sutta-notes.md](an5-121-gilana-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

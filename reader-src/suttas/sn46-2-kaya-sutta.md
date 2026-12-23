@@ -204,7 +204,7 @@ The second discourse is finished.
 
 - [← The Monkey and the Tar Trap](sn47-7-makkata-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [Five Things to Keep When You Are Sick →](an5-121-gilana-sutta.md)
 
 </nav>
 

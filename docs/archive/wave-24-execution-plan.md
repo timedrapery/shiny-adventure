@@ -61,6 +61,7 @@ in the source and, for a published page, the record's English on the page.
    five things that a sick bhikkhu should not lose. Shows recognition of
    death, recognition of the repulsiveness of food, and contemplation of the
    unattractive. Set 3.
+   **Published 2026-12-23** as "Five Things to Keep When You Are Sick".
 7. **SN 22.54, Bīja Sutta.** 213 Pali words. Five kinds of seed need earth and water, and
    knowing needs a place to stand. Shows the form, feeling, recognition, and
    knowing elements. Set 4.

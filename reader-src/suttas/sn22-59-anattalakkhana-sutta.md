@@ -308,7 +308,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← What the Mind Lives On](sn46-2-kaya-sutta.md)
+- [← Five Things to Keep When You Are Sick](an5-121-gilana-sutta.md)
 - [All suttas](index.md)
 - [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 

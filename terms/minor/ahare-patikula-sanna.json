@@ -14,5 +14,16 @@
   "discouraged_translations": [
     "perception of the repulsiveness of food"
   ],
-  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains."
+  "notes": "The English follows the sanna record's default: recognition, not perception. Perception is discouraged here because readers take a perception to be a thing in its own right, something held and lasting, whereas sanna is the act of knowing the thing again -- re-cognizing it -- which is what this practice trains.",
+  "example_phrases": [
+    {
+      "pali": "āhāre paṭikūlasaññī",
+      "translation": "he recognizes what is repulsive in food",
+      "notes": "The Pali has an adjective for the person who has this recognition.",
+      "source": "AN 5.121"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.121"
+  ]
 }
