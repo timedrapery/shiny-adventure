@@ -308,7 +308,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Monkey and the Tar Trap](sn47-7-makkata-sutta.md)
+- [← What the Mind Lives On](sn46-2-kaya-sutta.md)
 - [All suttas](index.md)
 - [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 

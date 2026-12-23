@@ -58,7 +58,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (158 texts)
+## Done so far (159 texts)
 
 ### Before the roadmap
 
@@ -258,6 +258,7 @@ Then apply these lessons from earlier waves:
 - `AN 7.6` Vitthatadhana Sutta (Seven Kinds of Wealth)
 - `AN 4.37` Aparihāniya Sutta (Four Practices That Keep You From Falling Away)
 - `SN 47.7` Makkaṭa Sutta (The Monkey and the Tar Trap)
+- `SN 46.2` Kāya Sutta (What the Mind Lives On)
 
 ### Requested directly
 

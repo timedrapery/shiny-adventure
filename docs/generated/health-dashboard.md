@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 4781 |
+| Distinct surfaces | 4782 |
 | Governed surfaces | 1280 |
-| Ungoverned surfaces | 3501 |
+| Ungoverned surfaces | 3502 |
 | Coverage by surface | 26.8% |
 | Coverage by occurrence | 50.5% |
 
@@ -37,9 +37,9 @@ single row as a lead rather than a fact.
 | `compound` | 138 |
 | `exact` | 502 |
 | `inflected` | 640 |
-| `none` | 3501 |
+| `none` | 3502 |
 
-### Ungoverned surfaces by frequency (3501 total)
+### Ungoverned surfaces by frequency (3502 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -57,10 +57,10 @@ single row as a lead rather than a fact.
 | `mama` | 16 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, mn8-sallekha-sutta-notes.md, sn12-61-assutava-sutta-notes.md |
 | `yathabhutam` | 16 | an1-49-52-pabhassara-suttas-notes.md, an10-2-cetanakaraniya-sutta-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md |
 | `pahaya` | 14 | an8-39-abhisanda-sutta-notes.md, terms/ |
+| `titthati` | 14 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-238-asivisopama-sutta-notes.md |
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
-| `titthati` | 13 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-238-asivisopama-sutta-notes.md |
 | `gacchati` | 12 | an4-19-tatiyaagati-sutta-notes.md, mn27-culahatthipadopama-sutta-notes.md, mn27-culahatthipadopama-sutta.md, mn72-aggivaccha-sutta-notes.md, sn12-65-nagara-sutta-notes.md |
 | `katamanca` | 12 | terms/ |
 | `kinci` | 12 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, terms/, ud4-1-meghiya-sutta-notes.md |

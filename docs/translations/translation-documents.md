@@ -207,6 +207,11 @@ Current SN 47.7 surfaces:
 - [sn47-7-makkata-sutta.md](sn47-7-makkata-sutta.md): main shareable translation text
 - [sn47-7-makkata-sutta-notes.md](sn47-7-makkata-sutta-notes.md): companion translator notes and rationale
 
+Current SN 46.2 surfaces:
+
+- [sn46-2-kaya-sutta.md](sn46-2-kaya-sutta.md): main shareable translation text
+- [sn46-2-kaya-sutta-notes.md](sn46-2-kaya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

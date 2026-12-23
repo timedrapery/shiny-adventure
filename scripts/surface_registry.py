@@ -285,6 +285,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn47-7-makkata-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn46_2",
+        label="SN 46.2",
+        main_relpath="docs/translations/sn46-2-kaya-sutta.md",
+        notes_relpath="docs/translations/sn46-2-kaya-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1896,6 +1902,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "get free traps it more. Keep to your own range.",
         reader_title="The Monkey and the Tar Trap",
     ),
+    "sn46_2": ReaderMeta(
+        "Kāya Sutta", 3, 40,
+        "The body lasts because of food. In the same way, the five "
+        "hindrances and the seven awakening factors each have their own "
+        "food.",
+        reader_title="What the Mind Lives On",
+    ),
     # Stage 4 -- Not-Self and Dependent Arising
     "sn22_59": ReaderMeta(
         "Anattalakkhaṇa Sutta", 4, 1,
@@ -2255,7 +2268,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37", "sn47_7",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37", "sn47_7", "sn46_2",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -2290,7 +2303,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

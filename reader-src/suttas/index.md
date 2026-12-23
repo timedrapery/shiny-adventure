@@ -1,6 +1,6 @@
 # All Suttas
 
-All 158 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 159 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -92,6 +92,7 @@ All 158 translations, grouped by collection. If you would rather be guided, use 
 - [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 523 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
+- [**What the Mind Lives On**](sn46-2-kaya-sutta.md) — SN 46.2 · Kāya Sutta · about 6 min · 923 words · Set 3. The body lasts because of food.
 - [**What Feeds and Starves the Hindrances**](sn46-51-ahara-sutta.md) — SN 46.51 · Āhāra Sutta · about 9 min · 1,533 words · Set 3. What feeds the hindrances that block practice, and what starves them.
 - [**The Quail and the Hawk**](sn47-6-sakunagghi-sutta.md) — SN 47.6 · Sakuṇagghi Sutta · about 4 min · 573 words · Set 3. A quail is safe on its own ground and caught off it.
 - [**The Monkey and the Tar Trap**](sn47-7-makkata-sutta.md) — SN 47.7 · Makkaṭa Sutta · about 4 min · 589 words · Set 3. A greedy monkey gets one hand stuck in tar, and each try to get free traps it more.
