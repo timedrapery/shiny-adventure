@@ -6,4 +6,4 @@
 - `lokiya` marks wholesome but still conditioned training-side factors.
 - `lokuttara` marks the beyond-the-world side of the same path family.
 - `sammā-ñāṇa` and `sammāvimutti` preserve the tenfold completion close of MN 117.
-- `ariya-atthangika-magga` remains the collective label for the eightfold whole and should point readers back to the governed factor records.
+- `ariya-aṭṭhaṅgika-magga` remains the collective label for the eightfold whole and should point readers back to the governed factor records.

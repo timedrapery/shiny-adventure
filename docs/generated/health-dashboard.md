@@ -34,9 +34,9 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 138 |
+| `compound` | 137 |
 | `exact` | 502 |
-| `inflected` | 640 |
+| `inflected` | 641 |
 | `none` | 3512 |
 
 ### Ungoverned surfaces by frequency (3512 total)

@@ -222,8 +222,9 @@ are published (see the
 2026-12-21, both its citation batches are done, and all eight of its texts
 are published. The uncited count fell from 477 to 415, and reading set 1
 grew from 12 texts to 20. The
-[Wave 23 execution plan](docs/archive/wave-23-execution-plan.md) is active: the
-owner approved it on 2026-12-22. Its first citation batch is done.
+[Wave 23 execution plan](docs/archive/wave-23-execution-plan.md) is complete:
+the owner approved it on 2026-12-22, and all nine of its items are done. The
+uncited count fell from 415 to 308, and six new texts joined the reader.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

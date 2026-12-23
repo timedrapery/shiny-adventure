@@ -8,7 +8,8 @@ It follows the [Wave 22 execution plan](wave-22-execution-plan.md), which is
 complete. This plan is written from a fresh audit run on 2026-12-22, not by
 extending Wave 22's ranking.
 
-Status: approved by the owner on 2026-12-22.
+Status: approved by the owner on 2026-12-22. Complete on 2026-12-23: all nine
+queue items are done.
 
 ## Baseline
 
@@ -159,11 +160,18 @@ python scripts/audit_term_coverage.py
    without them, about 95 after the items above. `normalized_term` and filenames
    do not change. Add a lint check for any headword whose spelling differs
    from the VRI text only in its diacritics.
+   **Done 2026-12-23.** 134 records changed. The check compares each headword
+   with the spelling of the same word in the other records, so it needs no
+   copy of the VRI text.
 
 Expected result: the uncited count falls from 415 to 309. Items 1 and 4 cite
 94 records, and items 2, 3, and 5 show 12 more. No record without diacritics
 remains, and the next audit cannot miss one for this reason. The 22 orphans
 stay.
+
+Result: the uncited count fell from 415 to 308, one more than the target.
+Reading set 1 grew from 20 texts to 22, set 3 from 37 to 40, and set 4 from 27
+to 28.
 
 ## Decision From The Owner
 
