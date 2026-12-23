@@ -52,6 +52,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
 5. **AN 5.73, Paṭhamadhammavihārī Sutta.** 229 Pali words. Learning, teaching,
    reciting, and thinking are not yet living by the Dhamma. Shows `pariyatti`
    and `cetosamatha`. Set 3.
+   **Published 2026-12-23** as "More Than Learning the Dhamma".
 6. **SN 54.11, Icchānaṅgala Sutta.** 204 Pali words. The Buddha spends a
    three-month retreat with remembering of breathing. Shows `brahmavihāra`.
    Set 3.

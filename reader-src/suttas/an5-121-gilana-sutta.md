@@ -106,7 +106,7 @@ The first discourse is finished.
 
 - [← What the Mind Lives On](sn46-2-kaya-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [More Than Learning the Dhamma →](an5-73-pathamadhammavihari-sutta.md)
 
 </nav>
 

@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 170 translations in this collection, for someone new to this material.
+A suggested order for reading the 171 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -155,6 +155,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**The Monkey and the Tar Trap**](suttas/sn47-7-makkata-sutta.md) (SN 47.7, Makkaṭa Sutta) — about 4 min · 589 words. A greedy monkey gets one hand stuck in tar, and each try to get free traps it more. Keep to your own range.
 - [**What the Mind Lives On**](suttas/sn46-2-kaya-sutta.md) (SN 46.2, Kāya Sutta) — about 6 min · 923 words. The body lasts because of food. In the same way, the five hindrances and the seven awakening factors each have their own food.
 - [**Five Things to Keep When You Are Sick**](suttas/an5-121-gilana-sutta.md) (AN 5.121, Gilāna Sutta) — about 2 min · 259 words. The Buddha visits the sick room and names five practices that can lead even a weak person to release.
+- [**More Than Learning the Dhamma**](suttas/an5-73-pathamadhammavihari-sutta.md) (AN 5.73, Paṭhamadhammavihārī Sutta) — about 3 min · 462 words. A bhikkhu can learn, teach, recite, or think about the Dhamma all day and still not live by it.
 
 ## Set 4 — Not-Self and Dependent Arising
 

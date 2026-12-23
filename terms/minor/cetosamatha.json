@@ -3,13 +3,27 @@
   "term": "cetosamatha",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "literal_meaning": "calming of mind",
-  "preferred_translation": "calming of mind",
-  "definition": "Calming or quieting of mind.",
+  "literal_meaning": "calm of heart",
+  "preferred_translation": "calm of heart",
+  "definition": "Calm or quiet of heart.",
   "notes": "Use practical meditative language. Avoid later-system jargon unless the term itself clearly requires technical treatment.",
   "tags": [
     "core-practice",
     "meditative-development"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "calming of mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "anuyuñjati ajjhattaṃ cetosamathaṃ",
+      "translation": "he devotes himself to calm of heart within",
+      "notes": "What the fifth bhikkhu does and the other four do not.",
+      "source": "AN 5.73"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.73"
+  ]
 }
