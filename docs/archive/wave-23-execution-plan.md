@@ -149,6 +149,7 @@ python scripts/audit_term_coverage.py
    factors each live on food, as the body does (`āhār-` verified 48 times,
    `yonisomanasikār-` 12, counting its negative). It pairs with SN 46.51 and
    joins set 3.
+   **Published 2026-12-23** as "What the Mind Lives On".
 8. **SN 22.100, Dutiyagaddulabaddha Sutta.** 276 Pali words. A dog on a leash
    runs around a post, and the mind paints pictures as a painter does
    (`gaddul-` verified once, `citt-` 25 times). It pairs with SN 22.95 and

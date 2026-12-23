@@ -142,7 +142,7 @@ The seventh discourse is finished.
 
 - [← Four Practices That Keep You From Falling Away](an4-37-aparihaniya-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [What the Mind Lives On →](sn46-2-kaya-sutta.md)
 
 </nav>
 
