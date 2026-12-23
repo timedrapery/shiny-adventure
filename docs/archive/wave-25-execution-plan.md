@@ -66,6 +66,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
 9. **SN 44.1, Khemā Sutta.** 1,171 Pali words, the one long text. The bhikkhuni
    Khemā answers King Pasenadi about a Tathāgata after death. Shows Khemā.
    Set 5.
+   **Published 2026-12-23** as "Khemā Teaches the King".
 10. **MN 123, Acchariyaabbhuta Sutta.** 1,203 Pali words, a second long text.
     Ānanda tells the wonders around the birth of the one intent on awakening.
     The Buddha adds one more: he knows feelings, recognitions, and thoughts as

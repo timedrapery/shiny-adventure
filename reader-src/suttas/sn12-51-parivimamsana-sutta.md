@@ -306,6 +306,7 @@ The first discourse is finished.
 
 - [← Worldly and Unworldly Joy](sn36-31-niramisa-sutta.md)
 - [All suttas](index.md)
+- [Khemā Teaches the King →](sn44-1-khema-sutta.md)
 
 </nav>
 

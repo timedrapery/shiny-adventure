@@ -287,6 +287,11 @@ Current SN 22.43 surfaces:
 - [sn22-43-attadipa-sutta.md](sn22-43-attadipa-sutta.md): main shareable translation text
 - [sn22-43-attadipa-sutta-notes.md](sn22-43-attadipa-sutta-notes.md): companion translator notes and rationale
 
+Current SN 44.1 surfaces:
+
+- [sn44-1-khema-sutta.md](sn44-1-khema-sutta.md): main shareable translation text
+- [sn44-1-khema-sutta-notes.md](sn44-1-khema-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text
