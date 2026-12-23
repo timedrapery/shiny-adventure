@@ -381,6 +381,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn22-43-attadipa-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn44_1",
+        label="SN 44.1",
+        main_relpath="docs/translations/sn44-1-khema-sutta.md",
+        notes_relpath="docs/translations/sn44-1-khema-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2431,6 +2437,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "and what is left when nothing more is put together.",
         reader_title="A Full Inquiry into Dissatisfaction",
     ),
+    "sn44_1": ReaderMeta(
+        "Khemā Sutta", 5, 28,
+        "King Pasenadi asks the bhikkhuni Khemā what happens to a "
+        "Tathāgata after death, and later hears the same answer from "
+        "the Buddha.",
+        reader_title="Khemā Teaches the King",
+    ),
 }
 
 
@@ -2459,7 +2472,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Not-self": (
         "sn22_59", "sn22_95", "mn62", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
         "sn22_89", "an3_136",
-        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33", "sn22_100", "sn22_54", "sn5_2", "sn22_43",
+        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33", "sn22_100", "sn22_54", "sn5_2", "sn22_43", "sn44_1",
     ),
     "Dependent arising": (
         "sn12_15", "sn12_44", "sn12_61", "sn12_23", "sn12_11",
@@ -2475,7 +2488,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2", "ud8_8",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2", "ud8_8", "sn44_1",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "khemā nāma bhikkhunī, tassa bhagavato sāvikā",
+      "translation": "a bhikkhuni named Khemā, sire, a disciple of the Buddha",
+      "notes": "Khemā teaches King Pasenadi about a Tathāgata after death.",
+      "source": "SN 44.1"
+    }
+  ],
+  "sutta_references": [
+    "SN 44.1"
+  ]
 }

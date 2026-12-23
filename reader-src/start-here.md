@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 174 translations in this collection, for someone new to this material.
+A suggested order for reading the 175 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -225,6 +225,7 @@ Technical material that rewards already knowing the vocabulary cold. These are t
 - [**How the Order of Nuns Began**](suttas/an8-51-gotami-sutta.md) (AN 8.51, Gotamī Sutta) — about 12 min · 2,069 words. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.
 - [**Worldly and Unworldly Joy**](suttas/sn36-31-niramisa-sutta.md) (SN 36.31, Nirāmisa Sutta) — about 5 min · 843 words. Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.
 - [**A Full Inquiry into Dissatisfaction**](suttas/sn12-51-parivimamsana-sutta.md) (SN 12.51, Parivīmaṃsana Sutta) — about 8 min · 1,338 words. How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.
+- [**Khemā Teaches the King**](suttas/sn44-1-khema-sutta.md) (SN 44.1, Khemā Sutta) — about 13 min · 2,206 words. King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.
 
 ## If you only read five
 

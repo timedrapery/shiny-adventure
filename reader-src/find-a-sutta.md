@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 174 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 175 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -1263,6 +1263,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Advanced · Dialogue · Medium · about 8 min · 1,338 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="khemā teaches the king sn 44.1 khemā sutta king pasenadi asks the bhikkhuni khemā what happens to a tathāgata after death, and later hears the same answer from the buddha. not-self">
+<h2><a href="../suttas/sn44-1-khema-sutta/">Khemā Teaches the King</a></h2>
+<p class="sutta-card__reference">SN 44.1 · <span lang="pi">Khemā Sutta</span></p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 13 min · 2,206 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.</p>
 </article>
 </div>
 

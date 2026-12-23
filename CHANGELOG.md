@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- SN 44.1, the Khemā Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Khemā Teaches the King", with an introduction,
+  in set 5. The corpus is now 175 texts. Wave 25 item 9 is complete.
 - SN 22.43, the Attadīpa Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Be Your Own Island", with an introduction, in
   set 4. The corpus is now 174 texts. Wave 25 item 8 is complete. The record
@@ -1112,7 +1115,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 174 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 175 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
