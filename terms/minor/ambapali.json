@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "assosi kho ambapālī gaṇikā",
+      "translation": "Ambapālī the courtesan heard",
+      "notes": "She offers the Buddha a meal, then gives her park to the Saṅgha.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
+  ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "sudhammāyaṃ sabhāyaṃ",
+      "translation": "in the Hall of Sudhammā",
+      "notes": "The assembly hall of the devas of the Thirty-Three.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
+  ]
 }

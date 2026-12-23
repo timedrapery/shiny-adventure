@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho anāthapiṇḍiko gahapati",
+      "translation": "Then the householder Anāthapiṇḍika",
+      "notes": "The Buddha teaches this householder about the uses of wealth.",
+      "source": "AN 5.41"
+    }
+  ],
+  "sutta_references": [
+    "AN 5.41"
+  ]
 }

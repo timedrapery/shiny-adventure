@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "quarrel"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kalaha-viggaha-vivāda",
+      "translation": "quarrels, disputes, arguments",
+      "notes": "What ends when a person does not delight in what they recognize.",
+      "source": "MN 18"
+    }
+  ],
+  "sutta_references": [
+    "MN 18"
   ]
 }

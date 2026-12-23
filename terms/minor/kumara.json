@@ -14,5 +14,16 @@
   "alternative_translations": [
     "young man",
     "prince"
+  ],
+  "example_phrases": [
+    {
+      "pali": "daharo kumāro mando uttānaseyyako",
+      "translation": "a little boy, a tender infant who could only lie on his back",
+      "notes": "The child in Prince Abhaya's lap.",
+      "source": "MN 58"
+    }
+  ],
+  "sutta_references": [
+    "MN 58"
   ]
 }

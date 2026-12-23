@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "mātāti vā mātucchāti vā mātulānīti vā",
+      "translation": "mother, mother's sister, uncle's wife",
+      "notes": "What people would no longer respect without conscience and caution.",
+      "source": "AN 2.9"
+    }
+  ],
+  "sutta_references": [
+    "AN 2.9"
+  ]
 }

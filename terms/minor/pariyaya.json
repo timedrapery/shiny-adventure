@@ -17,5 +17,16 @@
   "alternative_translations": [
     "method",
     "way of speaking"
+  ],
+  "example_phrases": [
+    {
+      "pali": "atthi kho, āvuso, pariyāyo",
+      "translation": "There is a mode of exposition, friend",
+      "notes": "The four releases of heart can be explained as different or as one.",
+      "source": "MN 43"
+    }
+  ],
+  "sutta_references": [
+    "MN 43"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "ethics",
     "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yaṃ tathāgato vācaṃ jānāti abhūtaṃ",
+      "translation": "when the Tathāgata knows that speech is untrue",
+      "notes": "MN 58 sets out which kinds of speech the Tathāgata uses.",
+      "source": "MN 58"
+    }
+  ],
+  "sutta_references": [
+    "MN 58"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "āyasmā mahācundo",
+      "translation": "Venerable Mahācunda",
+      "notes": "Two people have this name. This is the bhikkhu who asks about views. Cunda the smith is in DN 16.",
+      "source": "MN 8"
+    }
+  ],
+  "sutta_references": [
+    "MN 8"
+  ]
 }

@@ -14,5 +14,16 @@
   "alternative_translations": [
     "guest",
     "newly arrived"
+  ],
+  "example_phrases": [
+    {
+      "pali": "āgantukehi upakkilesehi",
+      "translation": "visiting corruptions",
+      "notes": "The corruptions come from outside and can leave.",
+      "source": "AN 1.49-52"
+    }
+  ],
+  "sutta_references": [
+    "AN 1.49-52"
   ]
 }

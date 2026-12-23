@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "market town"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gāme vā nigame vā",
+      "translation": "village or town",
+      "notes": "Where the news of someone's suffering comes from.",
+      "source": "AN 4.113"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.113"
   ]
 }

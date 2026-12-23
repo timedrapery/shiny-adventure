@@ -9,5 +9,16 @@
   "literal_meaning": "human being",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "manussānaṃyeva sataṃ manussabhūtānaṃ",
+      "translation": "human beings, while they are human",
+      "notes": "The student asks why people differ so much.",
+      "source": "MN 135"
+    }
+  ],
+  "sutta_references": [
+    "MN 135"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "natthi mātā, natthi pitā",
+      "translation": "There is no mother or father in any meaningful sense",
+      "notes": "From the view of Ajita Kesakambala, which the Buddha rejects.",
+      "source": "DN 2"
+    }
+  ],
+  "sutta_references": [
+    "DN 2"
+  ]
 }

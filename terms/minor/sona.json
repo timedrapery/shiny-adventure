@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "āyasmā soṇo",
+      "translation": "Venerable Soṇa",
+      "notes": "The bhikkhu who tries too hard and hears the simile of the lute.",
+      "source": "AN 6.55"
+    }
+  ],
+  "sutta_references": [
+    "AN 6.55"
+  ]
 }

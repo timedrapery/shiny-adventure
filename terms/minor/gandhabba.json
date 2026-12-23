@@ -9,5 +9,16 @@
   "literal_meaning": "gandhabba",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "gandhabbo ca na paccupaṭṭhito hoti",
+      "translation": "the gandhabba is not present",
+      "notes": "In MN 38 the gandhabba is the being ready to be conceived. In DN 21 the gandhabbas are heavenly musicians.",
+      "source": "MN 38"
+    }
+  ],
+  "sutta_references": [
+    "MN 38"
   ]
 }

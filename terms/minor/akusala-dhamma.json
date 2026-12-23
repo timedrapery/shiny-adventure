@@ -9,5 +9,16 @@
   "literal_meaning": "unwholesome qualities",
   "tags": [
     "ethics"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pāpakā akusalā dhammā",
+      "translation": "bad, unwholesome qualities",
+      "notes": "What guarding the senses keeps out.",
+      "source": "MN 39"
+    }
+  ],
+  "sutta_references": [
+    "MN 39"
   ]
 }

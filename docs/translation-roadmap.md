@@ -18,7 +18,8 @@ and reading set 1 grew from 12 texts to 20. The
 [Wave 23 execution plan](archive/wave-23-execution-plan.md) is the latest
 completed one. The owner approved it on 2026-12-22, and all nine of its items
 are done. The uncited count fell from 415 to 308, and six new texts joined the
-reader.
+reader. The [Wave 24 execution plan](archive/wave-24-execution-plan.md) is
+active: the owner approved it on 2026-12-23. Its citation repair is done.
 
 ## How we choose the next texts
 

@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "mahatiyā paribbājakaparisāya saddhiṃ",
+      "translation": "with a large assembly of wanderers",
+      "notes": "The noisy group around Sakuludāyī.",
+      "source": "MN 77"
+    }
+  ],
+  "sutta_references": [
+    "MN 77"
+  ]
 }

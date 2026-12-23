@@ -14,5 +14,16 @@
   "alternative_translations": [
     "country",
     "region"
+  ],
+  "example_phrases": [
+    {
+      "pali": "janapadāpi ajanapadā katā",
+      "translation": "whole districts empty of people",
+      "notes": "What Aṅgulimāla did to the villages, towns, and districts.",
+      "source": "MN 86"
+    }
+  ],
+  "sutta_references": [
+    "MN 86"
   ]
 }

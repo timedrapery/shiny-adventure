@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "sikhaṇḍī nāma mātalissa saṅgāhakassa putto",
+      "translation": "Sikhaṇḍī, the son of Mātali the charioteer",
+      "notes": "The person that Pañcasikha's lady loves.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
+  ]
 }

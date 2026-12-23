@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho mahāpajāpatī gotamī",
+      "translation": "Then Mahāpajāpatī Gotamī",
+      "notes": "She asks for the going forth for women.",
+      "source": "AN 8.51"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.51"
+  ]
 }

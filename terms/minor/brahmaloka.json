@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "yāva brahmalokāpi kāyena vasaṃ vatteti",
+      "translation": "exercising bodily mastery as far as the Brahmā worlds",
+      "notes": "The farthest reach of the first kind of higher knowing.",
+      "source": "MN 119"
+    }
+  ],
+  "sutta_references": [
+    "MN 119"
+  ]
 }

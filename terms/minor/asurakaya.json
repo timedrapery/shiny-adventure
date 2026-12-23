@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "hāyanti asurakāyā",
+      "translation": "the hosts of asuras dwindle",
+      "notes": "The hosts of devas grow as the hosts of asuras dwindle.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
+  ]
 }

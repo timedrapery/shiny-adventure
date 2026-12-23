@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "ayaṃ kho āyasmā mahākaccāno",
+      "translation": "This venerable Mahākaccāna is praised by the Buddha",
+      "notes": "The bhikkhu who explains the Buddha's short statement in MN 18.",
+      "source": "MN 18"
+    }
+  ],
+  "sutta_references": [
+    "MN 18"
+  ]
 }

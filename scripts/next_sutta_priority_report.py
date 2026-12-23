@@ -522,43 +522,40 @@ QUEUE: tuple[QueueItem, ...] = (
         published=True,
     ),
     QueueItem(
-        "wave 23", "AN 4.19", "Tatiyaagati", 67, "—",
-        "published 2026-12-22; four ways bias leads us wrong; reading set 1",
-        published=True,
+        "wave 24", "AN 4.99", "Sikkhāpada", 241, "—",
+        "keeping the five precepts and encouraging others; reading set 1",
     ),
     QueueItem(
-        "wave 23", "AN 7.6", "Vitthatadhana", 202, "—",
-        "published 2026-12-22; seven kinds of wealth; reading set 1",
-        published=True,
+        "wave 24", "Dhp 146-156", "Jarāvagga", 125, "—",
+        "the old age chapter and the house-builder; reading set 2",
     ),
     QueueItem(
-        "wave 23", "AN 4.37", "Aparihāniya", 277, "—",
-        "published 2026-12-22; four practices that prevent falling away; reading set 3",
-        published=True,
+        "wave 24", "SN 5.3", "Kisāgotamī", 140, "—",
+        "the first text from the nuns' collection; reading set 2",
     ),
     QueueItem(
-        "wave 23", "SN 47.7", "Makkaṭa", 262, "—",
-        "published 2026-12-22; the monkey and the tar trap; reading set 3",
-        published=True,
+        "wave 24", "AN 5.121", "Gilāna", 102, "—",
+        "five things to keep in the sick room; reading set 3",
     ),
     QueueItem(
-        "wave 23", "SN 46.2", "Kāya", 466, "—",
-        "published 2026-12-23; what feeds the hindrances and the awakening factors; reading set 3",
-        published=True,
+        "wave 24", "SN 22.54", "Bīja", 213, "—",
+        "five kinds of seed and what knowing stands on; reading set 4",
     ),
     QueueItem(
-        "wave 23", "SN 22.100", "Dutiyagaddulabaddha", 276, "—",
-        "published 2026-12-23; the dog on a leash and the painted picture; reading set 4",
-        published=True,
+        "wave 24", "SN 36.31", "Nirāmisa", 463, "—",
+        "worldly and unworldly joy; reading set 5",
+    ),
+    QueueItem(
+        "wave 24", "SN 12.51", "Parivīmaṃsana", 688, "—",
+        "a full inquiry back through dependent arising; reading set 5",
     ),
 )
 
 METHOD_NOTES: tuple[str, ...] = (
-    "Wave 23 follows up the records that cite nothing. The Wave 22 search "
-    "missed records spelled without diacritics, so two more citation "
-    "batches come first. Six short texts then show terms that no page "
-    "shows yet, or pair with a text already published.",
-    "Every claimed word was counted in the VRI root text on 2026-12-22 "
+    "Wave 24 follows up the 308 records that cite nothing. Most of the "
+    "records that a page shows are people and plain nouns, so citation "
+    "repair comes first. Seven texts then show terms that no page shows yet.",
+    "Every claimed word was counted in the VRI root text on 2026-12-23 "
     "before the item was given a position.",
 )
 
@@ -615,7 +612,7 @@ def render_table(report: dict[str, int]) -> str:
     )
     lines += [
         "",
-        "Use the [Wave 23 execution plan](../archive/wave-23-execution-plan.md) for the",
+        "Use the [Wave 24 execution plan](../archive/wave-24-execution-plan.md) for the",
         "active queue, validation, and handoff gates, and the",
         "[roadmap history](../archive/translation-roadmap-history.md) for historical method notes.",
         "",

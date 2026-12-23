@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "rājā pasenadi kosalo",
+      "translation": "King Pasenadi of Kosala",
+      "notes": "The king in the opening scene of Ud 5.1.",
+      "source": "Ud 5.1"
+    }
+  ],
+  "sutta_references": [
+    "Ud 5.1"
+  ]
 }

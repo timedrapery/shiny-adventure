@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "mahāsenena maccunā",
+      "translation": "There is no bargaining with death",
+      "notes": "Death as an opponent with a great army.",
+      "source": "MN 131"
+    }
+  ],
+  "sutta_references": [
+    "MN 131"
+  ]
 }

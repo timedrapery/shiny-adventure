@@ -411,6 +411,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Cited 54 more term records that published pages already show, 19 of them
+  people, such as Ānanda, Sāriputta, and Rāhula. The uncited count fell from
+  308 to 254. Wave 24 item 1 is complete.
 - Gave full diacritics to the headwords of 134 more term records, such as
   `taṇhā-nirodha` for `tanha-nirodha`. Filenames and `normalized_term` values
   stay the same, except that `annamanya` was a misspelling and is now
