@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 172 translations in this collection, for someone new to this material.
+A suggested order for reading the 173 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -157,6 +157,7 @@ Practical method. This is where the material stops being about ideas and starts 
 - [**Five Things to Keep When You Are Sick**](suttas/an5-121-gilana-sutta.md) (AN 5.121, Gilāna Sutta) — about 2 min · 259 words. The Buddha visits the sick room and names five practices that can lead even a weak person to release.
 - [**More Than Learning the Dhamma**](suttas/an5-73-pathamadhammavihari-sutta.md) (AN 5.73, Paṭhamadhammavihārī Sutta) — about 3 min · 462 words. A bhikkhu can learn, teach, recite, or think about the Dhamma all day and still not live by it.
 - [**The Buddha's Three-Month Retreat**](suttas/sn54-11-icchanangala-sutta.md) (SN 54.11, Icchānaṅgala Sutta) — about 3 min · 431 words. The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.
+- [**Looking at the Body as It Is**](suttas/snp1-11-vijaya-sutta.md) (Snp 1.11, Vijaya Sutta) — about 2 min · 323 words. Plain verses about what the body is made of, and what a wise person does with that knowledge.
 
 ## Set 4 — Not-Self and Dependent Arising
 

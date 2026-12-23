@@ -78,7 +78,7 @@ None open.
 
 ## Human review
 
-All 172 surfaces are `provisional`. Against the published bodies the ledger
+All 173 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 2 of 12
 read-aloud reviews (AN 2.9 and SN 56.17; the other ten reopened in December 2026
 when their wording or spelling changed), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN

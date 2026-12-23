@@ -369,6 +369,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn54-11-icchanangala-sutta-notes.md",
     ),
     TranslationSurface(
+        key="snp1_11",
+        label="Snp 1.11",
+        main_relpath="docs/translations/snp1-11-vijaya-sutta.md",
+        notes_relpath="docs/translations/snp1-11-vijaya-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2042,6 +2048,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "what he practiced: remembering while breathing.",
         reader_title="The Buddha's Three-Month Retreat",
     ),
+    "snp1_11": ReaderMeta(
+        "Vijaya Sutta", 3, 44,
+        "Plain verses about what the body is made of, and what a wise "
+        "person does with that knowledge.",
+        reader_title="Looking at the Body as It Is",
+    ),
     # Stage 4 -- Not-Self and Dependent Arising
     "sn22_59": ReaderMeta(
         "Anattalakkhaṇa Sutta", 4, 1,
@@ -2425,7 +2437,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
         "sn46_51", "sn46_1", "sn51_13", "sn48_10", "mn119", "an4_41", "an4_170", "an11_12",
-        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37", "sn47_7", "sn46_2", "sn5_3", "an5_121", "an5_73", "sn54_11",
+        "mn36", "mn122", "an5_14", "an6_19", "mn121", "snp1_8", "iti27", "mn21", "an4_67", "sn48_43", "mn107", "mn128", "ud4_1", "an6_55", "sn22_101", "sn47_6", "mn27", "mn77", "an1_49_52", "an5_200", "sn14_12", "an4_37", "sn47_7", "sn46_2", "sn5_3", "an5_121", "an5_73", "sn54_11", "snp1_11",
     ),
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
@@ -2464,7 +2476,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3", "sn3_22", "sn5_2", "ud8_8",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3", "sn3_22", "sn5_2", "ud8_8", "snp1_11",
     ),
 }
 
