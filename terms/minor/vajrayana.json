@@ -19,5 +19,13 @@
   "tags": [
     "translation-sensitive"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "authority_basis": [
+    {
+      "source": "Mahāyāna and Vajrayāna texts",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Mahāyāna and Vajrayāna texts. A term from Mahāyāna or Vajrayāna Buddhism. The Pali suttas do not use this term in this sense."
 }

@@ -9,5 +9,13 @@
   "literal_meaning": "absence condition",
   "tags": [
     "causality"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Paṭṭhāna",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Paṭṭhāna. One of the conditions, or a word used for one, in the Paṭṭhāna of the Abhidhamma. The suttas do not use this term."
 }

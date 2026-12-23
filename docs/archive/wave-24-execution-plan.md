@@ -4,7 +4,8 @@ This is the working plan for the next translation wave. It follows the
 [Wave 23 execution plan](wave-23-execution-plan.md), which is complete, and is
 written from a fresh audit run on 2026-12-23.
 
-Status: approved by the owner on 2026-12-23.
+Status: approved by the owner on 2026-12-23. Complete on 2026-12-23: all ten
+queue items are done.
 
 ## Baseline
 
@@ -78,9 +79,13 @@ in the source and, for a published page, the record's English on the page.
 10. **Source notes for the later-literature records.** Each of about 75 gets
     one line that says where the term comes from. They stay uncited, but the
     audit counts them apart, so they no longer look like missing work.
+    **Done 2026-12-23.** 83 records have the note, in `authority_basis`.
 
 Expected result: 167 texts. The uncited count falls from 308 to about 210, and
 about 75 of those carry a source note. The 22 orphans stay.
+
+Result: 167 texts. The uncited count fell from 308 to 210. Of those, 83 come
+from later literature and have no sutta to cite.
 
 ## Decision From The Owner
 

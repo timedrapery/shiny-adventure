@@ -10,5 +10,13 @@
   "tags": [
     "embodiment",
     "core-doctrine"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Visuddhimagga. A term for the stages of collectedness and their signs in the later commentaries and the Visuddhimagga. The suttas do not use this term."
 }

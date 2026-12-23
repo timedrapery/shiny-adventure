@@ -17,5 +17,12 @@
     "meditative-development"
   ],
   "status": "reviewed",
-  "notes": "Citation removed in the 2026-11-09 Wave 12 audit: the record cited MN 77, whose ten kasiṇa bases end with the space and consciousness kasiṇas and contain no light kasiṇa. AN 10.25 gives the same ten. The light kasiṇa belongs to later lists, so the record is uncited."
+  "notes": "Citation removed in the 2026-11-09 Wave 12 audit: the record cited MN 77, whose ten kasiṇa bases end with the space and consciousness kasiṇas and contain no light kasiṇa. AN 10.25 gives the same ten. The light kasiṇa belongs to later lists, so the record is uncited. Source: Visuddhimagga. A term for the stages of collectedness and their signs in the later commentaries and the Visuddhimagga. The suttas do not use this term.",
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ]
 }

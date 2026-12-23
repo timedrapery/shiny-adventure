@@ -9,7 +9,7 @@
     "doorway to release"
   ],
   "definition": "A gateway or entrance to release, especially in the coordinated emptiness / signless / wishless family.",
-  "notes": "This record governs the family coordination point. In this repository, the three gateways to release are suññatā, animitta, and appaṇihita. The gateway image should not erase their distinctions: emptiness remains emptiness, signless remains signless, and wishless remains wishless.",
+  "notes": "This record governs the family coordination point. In this repository, the three gateways to release are suññatā, animitta, and appaṇihita. The gateway image should not erase their distinctions: emptiness remains emptiness, signless remains signless, and wishless remains wishless. Source: Paṭisambhidāmagga. A term from the analysis of the three gateways of release in the Paṭisambhidāmagga. The earlier suttas do not use this term.",
   "related_terms": [
     "sunnata",
     "animitta",
@@ -19,5 +19,12 @@
     "liberation",
     "emptiness-interface"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "authority_basis": [
+    {
+      "source": "Paṭisambhidāmagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ]
 }

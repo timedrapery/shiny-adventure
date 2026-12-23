@@ -153,6 +153,31 @@ def pali_word_count(sutta: str) -> int | None:
     return len(located.text.split())
 
 
+# Sources that are later than the suttas. An uncited record that names one of
+# these in `authority_basis` has no sutta to cite, so it is not missing work.
+LATER_SOURCES = frozenset(
+    {
+        "Abhidhamma and commentaries",
+        "Dhammasaṅgaṇī",
+        "Mahāyāna and Vajrayāna texts",
+        "Niddesa",
+        "Paṭisambhidāmagga",
+        "Paṭṭhāna",
+        "Visuddhimagga",
+    }
+)
+
+
+def names_later_source(data: dict[str, object]) -> bool:
+    basis = data.get("authority_basis")
+    if not isinstance(basis, list):
+        return False
+    return any(
+        isinstance(item, dict) and item.get("source") in LATER_SOURCES
+        for item in basis
+    )
+
+
 def load_entries(terms_dir: Path = TERMS_DIR) -> list[dict[str, object]]:
     entries = []
     for path in iter_term_files(terms_dir):
@@ -164,6 +189,7 @@ def load_entries(terms_dir: Path = TERMS_DIR) -> list[dict[str, object]]:
                 "name": data.get("normalized_term") or data.get("term"),
                 "kind": data.get("entry_type", "minor"),
                 "refs": refs,
+                "later": names_later_source(data),
             }
         )
     return entries
@@ -209,6 +235,9 @@ def summarize(entries: list[dict[str, object]], translated: set[str]) -> dict[st
         "orphans": len(orphans),
         "orphan_majors": len([e for e in orphans if e["kind"] == "major"]),
         "uncited": len(entries) - len(cited),
+        "uncited_later": len(
+            [e for e in entries if not e["refs"] and e.get("later")]
+        ),
     }
 
 
@@ -238,7 +267,10 @@ def print_report(
     print(f"- Term records: {summary['terms']}")
     print(f"- Cited: {summary['cited']} (anchored {summary['anchored']}, orphan {summary['orphans']})")
     print(f"- Orphan majors: {summary['orphan_majors']}")
-    print(f"- Uncited: {summary['uncited']}")
+    print(
+        f"- Uncited: {summary['uncited']} "
+        f"(from later literature {summary['uncited_later']})"
+    )
     print()
 
     rows = [r for r in leverage.values() if r.orphan_total]

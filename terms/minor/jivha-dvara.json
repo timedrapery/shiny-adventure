@@ -9,5 +9,13 @@
   "literal_meaning": "tongue door",
   "tags": [
     "sense-fields"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Abhidhamma and commentaries",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
+  ],
+  "notes": "Source: Abhidhamma and commentaries. A door term from the Abhidhamma and the commentaries. The suttas speak of guarding the sense doors, but do not use this term."
 }

@@ -8,12 +8,19 @@
     "signless liberation"
   ],
   "definition": "Release governed by the signless side of the emptiness / signless / wishless family.",
-  "notes": "Keep this compound coordinated with the release-side family while preserving the headword's signless force.",
+  "notes": "Keep this compound coordinated with the release-side family while preserving the headword's signless force. Source: Paṭisambhidāmagga. A term from the analysis of the three gateways of release in the Paṭisambhidāmagga. The earlier suttas do not use this term.",
   "status": "reviewed",
   "literal_meaning": "signless release",
   "tags": [
     "liberation",
     "meditative-development",
     "emptiness-interface"
+  ],
+  "authority_basis": [
+    {
+      "source": "Paṭisambhidāmagga",
+      "kind": "context-rule",
+      "scope": "Names the later literature that the term comes from."
+    }
   ]
 }
