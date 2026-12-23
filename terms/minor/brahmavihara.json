@@ -10,5 +10,17 @@
   "tags": [
     "core-practice",
     "meditative-development"
+  ],
+  "notes": "The word most often names the four qualities in the definition. In SN 54.11 the Buddha also uses it for the collectedness of remembering while breathing.",
+  "example_phrases": [
+    {
+      "pali": "‘ariyavihāro’ itipi, ‘brahmavihāro’ itipi, ‘tathāgatavihāro’ itipi",
+      "translation": "'a noble abiding', 'a divine abiding', and 'the Tathāgata's abiding'",
+      "notes": "Here the word names the collectedness of remembering while breathing, and not the four qualities.",
+      "source": "SN 54.11"
+    }
+  ],
+  "sutta_references": [
+    "SN 54.11"
   ]
 }

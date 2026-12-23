@@ -20,10 +20,10 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 5035 |
-| Governed surfaces | 1371 |
-| Ungoverned surfaces | 3664 |
-| Coverage by surface | 27.2% |
+| Distinct surfaces | 5042 |
+| Governed surfaces | 1376 |
+| Ungoverned surfaces | 3666 |
+| Coverage by surface | 27.3% |
 | Coverage by occurrence | 50.4% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
@@ -34,12 +34,12 @@ single row as a lead rather than a fact.
 
 | Route | Surfaces |
 | --- | --- |
-| `compound` | 147 |
-| `exact` | 528 |
-| `inflected` | 696 |
-| `none` | 3664 |
+| `compound` | 149 |
+| `exact` | 529 |
+| `inflected` | 698 |
+| `none` | 3666 |
 
-### Ungoverned surfaces by frequency (3664 total)
+### Ungoverned surfaces by frequency (3666 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ single row as a lead rather than a fact.
 | `karoti` | 12 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-62-ananya-sutta-notes.md, an5-41-adiya-sutta-notes.md, mn121-culasunnata-sutta-notes.md |
 | `katamanca` | 12 | terms/ |
 | `catuttham` | 11 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
-| `pativirato` | 11 | an8-39-abhisanda-sutta-notes.md, terms/ |
+| `itipi` | 11 | mn27-culahatthipadopama-sutta-notes.md, sn12-61-assutava-sutta-notes.md, sn48-10-dutiyavibhanga-sutta-notes.md, terms/ |
 
 ## Drift
 
