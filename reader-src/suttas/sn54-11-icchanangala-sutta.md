@@ -142,7 +142,7 @@ abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 
 - [← More Than Learning the Dhamma](an5-73-pathamadhammavihari-sutta.md)
 - [All suttas](index.md)
-- [What Is Fit to Call Self? →](sn22-59-anattalakkhana-sutta.md)
+- [Looking at the Body as It Is →](snp1-11-vijaya-sutta.md)
 
 </nav>
 

@@ -59,6 +59,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
    **Published 2026-12-23** as "The Buddha's Three-Month Retreat".
 7. **Snp 1.11, Vijaya Sutta.** 159 Pali words. Verses that look at the body
    without its decoration. Shows `matthaluṅga`. Set 3.
+   **Published 2026-12-23** as "Looking at the Body as It Is".
 8. **SN 22.43, Attadīpa Sutta.** 269 Pali words. Be your own island. Shows
    `tadaṅga`. Set 4.
 9. **SN 44.1, Khemā Sutta.** 1,171 Pali words, the one long text. The bhikkhuni

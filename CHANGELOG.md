@@ -8,6 +8,10 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- Snp 1.11, the Vijaya Sutta, translated from the Chaṭṭha Saṅgāyana text and
+  published on the reader as "Looking at the Body as It Is", with an
+  introduction, in set 3. The corpus is now 173 texts. Wave 25 item 7 is
+  complete.
 - SN 54.11, the Icchānaṅgala Sutta, translated from the Chaṭṭha Saṅgāyana text
   and published on the reader as "The Buddha's Three-Month Retreat", with an
   introduction, in set 3. The corpus is now 172 texts. Wave 25 item 6 is
@@ -1104,7 +1108,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 172 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 173 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.

@@ -66,7 +66,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (172 texts)
+## Done so far (173 texts)
 
 ### Before the roadmap
 
@@ -280,6 +280,7 @@ Then apply these lessons from earlier waves:
 - `Ud 8.8` Visākhā Sutta (Visākhā and the Hundred Dear Ones)
 - `AN 5.73` Paṭhamadhammavihārī Sutta (More Than Learning the Dhamma)
 - `SN 54.11` Icchānaṅgala Sutta (The Buddha's Three-Month Retreat)
+- `Snp 1.11` Vijaya Sutta (Looking at the Body as It Is)
 
 ### Requested directly
 

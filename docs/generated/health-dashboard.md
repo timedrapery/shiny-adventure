@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 5042 |
-| Governed surfaces | 1376 |
-| Ungoverned surfaces | 3666 |
+| Distinct surfaces | 5054 |
+| Governed surfaces | 1378 |
+| Ungoverned surfaces | 3676 |
 | Coverage by surface | 27.3% |
 | Coverage by occurrence | 50.4% |
 
@@ -35,11 +35,11 @@ single row as a lead rather than a fact.
 | Route | Surfaces |
 | --- | --- |
 | `compound` | 149 |
-| `exact` | 529 |
-| `inflected` | 698 |
-| `none` | 3666 |
+| `exact` | 530 |
+| `inflected` | 699 |
+| `none` | 3676 |
 
-### Ungoverned surfaces by frequency (3666 total)
+### Ungoverned surfaces by frequency (3676 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -54,8 +54,8 @@ single row as a lead rather than a fact.
 | `panca` | 18 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `mama` | 17 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, mn8-sallekha-sutta-notes.md, sn12-61-assutava-sutta-notes.md |
 | `sabbe` | 17 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, sn3-25-pabbatupama-sutta-notes.md |
+| `yathabhutam` | 17 | an1-49-52-pabhassara-suttas-notes.md, an10-2-cetanakaraniya-sutta-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md |
 | `final` | 16 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
-| `yathabhutam` | 16 | an1-49-52-pabhassara-suttas-notes.md, an10-2-cetanakaraniya-sutta-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md |
 | `kinci` | 14 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn5-2-soma-sutta-notes.md, terms/ |
 | `pahaya` | 14 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `titthati` | 14 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-238-asivisopama-sutta-notes.md |

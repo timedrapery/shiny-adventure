@@ -10,5 +10,16 @@
   "tags": [
     "embodiment",
     "meditative-development"
+  ],
+  "example_phrases": [
+    {
+      "pali": "athassa susiraṃ sīsaṃ, matthaluṅgassa pūritaṃ",
+      "translation": "And its hollow head is filled with brain.",
+      "notes": "From the verses on the parts of the body.",
+      "source": "Snp 1.11"
+    }
+  ],
+  "sutta_references": [
+    "Snp 1.11"
   ]
 }

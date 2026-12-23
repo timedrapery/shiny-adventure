@@ -277,6 +277,11 @@ Current SN 54.11 surfaces:
 - [sn54-11-icchanangala-sutta.md](sn54-11-icchanangala-sutta.md): main shareable translation text
 - [sn54-11-icchanangala-sutta-notes.md](sn54-11-icchanangala-sutta-notes.md): companion translator notes and rationale
 
+Current Snp 1.11 surfaces:
+
+- [snp1-11-vijaya-sutta.md](snp1-11-vijaya-sutta.md): main shareable translation text
+- [snp1-11-vijaya-sutta-notes.md](snp1-11-vijaya-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

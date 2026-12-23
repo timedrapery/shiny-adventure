@@ -308,7 +308,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← The Buddha's Three-Month Retreat](sn54-11-icchanangala-sutta.md)
+- [← Looking at the Body as It Is](snp1-11-vijaya-sutta.md)
 - [All suttas](index.md)
 - [Like a Lump of Foam →](sn22-95-phenapindupama-sutta.md)
 
