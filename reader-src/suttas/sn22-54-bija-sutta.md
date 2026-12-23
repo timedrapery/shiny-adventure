@@ -141,7 +141,7 @@ The second discourse is finished.
 
 - [← The Dog on a Leash and the Painted Picture](sn22-100-dutiyagaddulabaddha-sutta.md)
 - [All suttas](index.md)
-- [Questions and Answers on the Teaching →](mn44-culavedalla-sutta.md)
+- [Be Your Own Island →](sn22-43-attadipa-sutta.md)
 
 </nav>
 

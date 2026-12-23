@@ -375,6 +375,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/snp1-11-vijaya-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn22_43",
+        label="SN 22.43",
+        main_relpath="docs/translations/sn22-43-attadipa-sutta.md",
+        notes_relpath="docs/translations/sn22-43-attadipa-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2241,6 +2247,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "it has something to stand on and relishing to feed it.",
         reader_title="Five Kinds of Seed",
     ),
+    "sn22_43": ReaderMeta(
+        "Attadīpa Sutta", 4, 30,
+        "The Buddha asks where sorrow comes from, and shows how it ends "
+        "when the five heaps are seen as they are.",
+        reader_title="Be Your Own Island",
+    ),
     # Stage 5 -- Advanced and Reference Texts
     "mn43": ReaderMeta(
         "Mahāvedalla Sutta", 5, 2,
@@ -2447,7 +2459,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Not-self": (
         "sn22_59", "sn22_95", "mn62", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
         "sn22_89", "an3_136",
-        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33", "sn22_100", "sn22_54", "sn5_2",
+        "mn131", "mn148", "ud1_10", "sn35_95", "mn1", "iti44", "iti49", "an3_33", "sn22_100", "sn22_54", "sn5_2", "sn22_43",
     ),
     "Dependent arising": (
         "sn12_15", "sn12_44", "sn12_61", "sn12_23", "sn12_11",
@@ -2472,7 +2484,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Analysis": (
         "mn9", "mn117", "mn137", "mn141", "mn148", "sn12_2",
-        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54", "sn36_31", "sn12_51",
+        "sn12_20", "sn12_65", "sn22_48", "sn22_26", "sn45_8", "sn12_44", "an6_63", "dn15", "an7_16", "sn48_43", "an4_10", "sn35_23", "sn35_24", "an1_49_52", "an10_2", "an5_200", "sn14_12", "sn35_238", "sn46_2", "an4_99", "sn22_54", "sn36_31", "sn12_51", "sn22_43",
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",

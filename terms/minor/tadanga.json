@@ -3,11 +3,26 @@
   "normalized_term": "tadanga",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "cutting off by replacement",
-  "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
+  "preferred_translation": "in that respect",
+  "definition": "In that respect; as far as that one factor goes. Later manuals use the word for the abandoning of a quality by its opposite.",
   "status": "reviewed",
-  "literal_meaning": "cutting off by replacement",
+  "literal_meaning": "that part, that factor",
   "tags": [
     "core-practice"
+  ],
+  "alternative_translations": [
+    "cutting off by replacement"
+  ],
+  "notes": "The suttas use the word in compounds such as tadaṅganibbuta, quenched in that respect. The sense cutting off by replacement comes from later manuals such as the Visuddhimagga.",
+  "example_phrases": [
+    {
+      "pali": "sukhavihārī bhikkhu ‘tadaṅganibbuto’ti vuccati",
+      "translation": "A bhikkhu who lives in satisfaction is called 'quenched in that respect'",
+      "notes": "Said of a person who sees one of the five heaps as it really is.",
+      "source": "SN 22.43"
+    }
+  ],
+  "sutta_references": [
+    "SN 22.43"
   ]
 }

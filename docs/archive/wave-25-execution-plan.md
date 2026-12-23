@@ -62,6 +62,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
    **Published 2026-12-23** as "Looking at the Body as It Is".
 8. **SN 22.43, Attadīpa Sutta.** 269 Pali words. Be your own island. Shows
    `tadaṅga`. Set 4.
+   **Published 2026-12-23** as "Be Your Own Island".
 9. **SN 44.1, Khemā Sutta.** 1,171 Pali words, the one long text. The bhikkhuni
    Khemā answers King Pasenadi about a Tathāgata after death. Shows Khemā.
    Set 5.

@@ -1,6 +1,6 @@
 # All Suttas
 
-All 173 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 174 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -81,6 +81,7 @@ All 173 translations, grouped by collection. If you would rather be guided, use 
 - [**Sick in Body, Not in Heart**](sn22-1-nakulapita-sutta.md) — SN 22.1 · Nakulapitā Sutta · about 9 min · 1,508 words · Set 2. An old, sick man is told to train so that, though his body is sick, his heart is not.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
+- [**Be Your Own Island**](sn22-43-attadipa-sutta.md) — SN 22.43 · Attadīpa Sutta · about 5 min · 766 words · Set 4. The Buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are.
 - [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 2 min · 356 words · Set 4. What the five heaps actually are, stated directly.
 - [**Five Kinds of Seed**](sn22-54-bija-sutta.md) — SN 22.54 · Bīja Sutta · about 3 min · 478 words · Set 4. A seed grows when it has earth and water.
 - [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,005 words · Set 4. The second sermon.

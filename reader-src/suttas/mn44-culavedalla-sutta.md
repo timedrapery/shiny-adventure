@@ -616,7 +616,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Five Kinds of Seed](sn22-54-bija-sutta.md)
+- [← Be Your Own Island](sn22-43-attadipa-sutta.md)
 - [All suttas](index.md)
 - [The Longer Questions and Answers →](mn43-mahavedalla-sutta.md)
 
