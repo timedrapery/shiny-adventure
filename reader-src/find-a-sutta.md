@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 164 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 165 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -1018,6 +1018,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Intermediate · Dialogue · Short · about 4 min · 616 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A dog on a leash never gets away from its post, and we stay just as close to the five heaps. The heart paints it all.</p>
+</article>
+<article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="five kinds of seed sn 22.54 bīja sutta a seed grows when it has earth and water. knowing grows when it has something to stand on and relishing to feed it. not-self">
+<h2><a href="../suttas/sn22-54-bija-sutta/">Five Kinds of Seed</a></h2>
+<p class="sutta-card__reference">SN 22.54 · <span lang="pi">Bīja Sutta</span></p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 478 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
+<p>A seed grows when it has earth and water. Knowing grows when it has something to stand on and relishing to feed it.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="questions and answers on the teaching mn 44 cūḷavedalla sutta a systematic question-and-answer exchange between two disciples, covering a wide sweep of doctrine efficiently. mind and senses">
 <h2><a href="../suttas/mn44-culavedalla-sutta/">Questions and Answers on the Teaching</a></h2>

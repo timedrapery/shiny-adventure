@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "rūpadhātuyā ceva, bhikkhave, bhikkhuno rāgo pahīno hoti",
+      "translation": "a bhikkhu has abandoned passion for the form element",
+      "notes": "SN 22.54 names each of the five heaps as an element. Here the form element is the heap of form. It is not the form realm.",
+      "source": "SN 22.54"
+    }
+  ],
+  "sutta_references": [
+    "SN 22.54"
+  ]
 }

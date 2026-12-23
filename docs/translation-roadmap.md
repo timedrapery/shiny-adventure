@@ -61,7 +61,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (164 texts)
+## Done so far (165 texts)
 
 ### Before the roadmap
 
@@ -267,6 +267,7 @@ Then apply these lessons from earlier waves:
 - `Dhp 146-156` Jarāvagga (House-Builder, You Have Been Seen)
 - `SN 5.3` Kisāgotamī Sutta (Kisāgotamī and Māra in the Woods)
 - `AN 5.121` Gilāna Sutta (Five Things to Keep When You Are Sick)
+- `SN 22.54` Bīja Sutta (Five Kinds of Seed)
 
 ### Requested directly
 
