@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 167 translations in this collection, for someone new to this material.
+A suggested order for reading the 168 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -54,6 +54,7 @@ Texts that set the tone before anything technical. Why trust this material at al
 - [**Four Ways Bias Leads Us Wrong**](suttas/an4-19-tatiyaagati-sutta.md) (AN 4.19, Tatiyaagati Sutta) — about 1 min · 170 words. Bias through desire, aversion, delusion, or fear leads people wrong. A good name fades or fills like the moon.
 - [**Seven Kinds of Wealth**](suttas/an7-6-vitthatadhana-sutta.md) (AN 7.6, Vitthatadhana Sutta) — about 3 min · 534 words. Whoever has these seven kinds of wealth is not poor, and their life is not in vain. None of the seven is money.
 - [**Keeping the Precepts and Encouraging Others**](suttas/an4-99-sikkhapada-sutta.md) (AN 4.99, Sikkhāpada Sutta) — about 4 min · 583 words. Four people: one keeps the five precepts alone, one only tells others to, one does neither, and one does both.
+- [**The King Loses His Grandmother**](suttas/sn3-22-ayyika-sutta.md) (SN 3.22, Ayyikā Sutta) — about 3 min · 380 words. King Pasenadi grieves for his grandmother, and the Buddha speaks about death and what we take with us.
 
 ## Set 2 — The Basic Diagnosis and the Path
 

@@ -356,7 +356,7 @@ That is how Venerable Kondañña came to be known as Aññā-Kondañña.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Keeping the Precepts and Encouraging Others](an4-99-sikkhapada-sutta.md)
+- [← The King Loses His Grandmother](sn3-22-ayyika-sutta.md)
 - [All suttas](index.md)
 - [What Ignorance Means →](sn56-17-avijja-sutta.md)
 

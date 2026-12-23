@@ -6,8 +6,22 @@
   "preferred_translation": "benefit-producing action",
   "definition": "Action spoken of as producing benefit in ethical and training contexts.",
   "status": "reviewed",
-  "literal_meaning": "merit action",
+  "literal_meaning": "benefit action",
   "tags": [
     "ethics"
+  ],
+  "alternative_translations": [
+    "action that brings benefit"
+  ],
+  "example_phrases": [
+    {
+      "pali": "puññakammā ca suggatiṃ",
+      "translation": "to a good destination, those whose actions bring benefit",
+      "notes": "In this verse the compound describes the people who do such actions.",
+      "source": "SN 3.22"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.22"
   ]
 }

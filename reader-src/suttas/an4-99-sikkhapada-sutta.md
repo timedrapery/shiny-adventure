@@ -141,7 +141,7 @@ The ninth discourse is finished.
 
 - [← Seven Kinds of Wealth](an7-6-vitthatadhana-sutta.md)
 - [All suttas](index.md)
-- [The First Teaching →](sn56-11-dhammacakkappavattana-sutta.md)
+- [The King Loses His Grandmother →](sn3-22-ayyika-sutta.md)
 
 </nav>
 
