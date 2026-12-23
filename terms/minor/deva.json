@@ -9,5 +9,16 @@
   "literal_meaning": "deva",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "devānaṃ tāvatiṃsānaṃ",
+      "translation": "the devas of the Thirty-Three",
+      "notes": "Sakka is their ruler.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
   ]
 }

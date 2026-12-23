@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "tena kho pana samayena āyasmā mahākassapo",
+      "translation": "At that time Venerable Mahākassapa",
+      "notes": "He arrives after the Buddha's death and pays respect at the pyre.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
+  ]
 }

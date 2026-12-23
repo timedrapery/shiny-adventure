@@ -14,5 +14,16 @@
   "alternative_translations": [
     "what has come to be",
     "existent thing"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bhūte bhūtato sañjānāti",
+      "translation": "They recognize beings as beings",
+      "notes": "One of the things that MN 1 goes through. In other passages the word means what has come to be.",
+      "source": "MN 1"
+    }
+  ],
+  "sutta_references": [
+    "MN 1"
   ]
 }

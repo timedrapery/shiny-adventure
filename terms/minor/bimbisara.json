@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "rājā vā māgadho seniyo bimbisāro",
+      "translation": "King Seniya Bimbisāra of Magadha",
+      "notes": "The Buddha names this king when he asks Pasenadi what is wrong.",
+      "source": "MN 86"
+    }
+  ],
+  "sutta_references": [
+    "MN 86"
+  ]
 }

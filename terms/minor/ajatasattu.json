@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "rājā māgadho ajātasattu vedehiputto",
+      "translation": "King Ajātasattu of Magadha, son of the Videhan princess",
+      "notes": "The king who asks what the renunciant life is good for.",
+      "source": "DN 2"
+    }
+  ],
+  "sutta_references": [
+    "DN 2"
+  ]
 }

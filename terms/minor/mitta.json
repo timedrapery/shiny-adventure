@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "pāpake mitte bhajantaṃ",
+      "translation": "bad friends",
+      "notes": "One of the things that a bhikkhu avoids in MN 2.",
+      "source": "MN 2"
+    }
+  ],
+  "sutta_references": [
+    "MN 2"
+  ]
 }

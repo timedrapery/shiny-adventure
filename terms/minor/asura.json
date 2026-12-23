@@ -9,5 +9,16 @@
   "literal_meaning": "asura",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "devā manussā asurā nāgā gandhabbā",
+      "translation": "devas, humans, asuras, nāgas, gandhabbas",
+      "notes": "From the Buddha's greeting to Sakka.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
   ]
 }

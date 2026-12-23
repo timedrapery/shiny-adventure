@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "mallānaṃ dūtaṃ pāhesi",
+      "translation": "He sent a messenger to the Mallas",
+      "notes": "King Ajātasattu asks for a share of the relics.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
+  ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "ñātakānañca saṅgaho",
+      "translation": "looking after one's relatives",
+      "notes": "One of the blessings in Snp 2.4.",
+      "source": "Snp 2.4"
+    }
+  ],
+  "sutta_references": [
+    "Snp 2.4"
+  ]
 }

@@ -14,5 +14,16 @@
   "alternative_translations": [
     "person",
     "folk"
+  ],
+  "example_phrases": [
+    {
+      "pali": "bālā dummedhino janā",
+      "translation": "Fools, people of poor understanding",
+      "notes": "From Aṅgulimāla's verses.",
+      "source": "MN 86"
+    }
+  ],
+  "sutta_references": [
+    "MN 86"
   ]
 }

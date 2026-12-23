@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "tena kho pana samayena āyasmā rāhulo",
+      "translation": "Now at that time Venerable Rāhula",
+      "notes": "The Buddha teaches Rāhula to look at each action before, during, and after it.",
+      "source": "MN 61"
+    }
+  ],
+  "sutta_references": [
+    "MN 61"
+  ]
 }

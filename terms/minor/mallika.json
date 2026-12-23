@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "mallikāya deviyā saddhiṃ",
+      "translation": "with Queen Mallikā",
+      "notes": "King Pasenadi asks her whether anyone is dearer to her than herself.",
+      "source": "Ud 5.1"
+    }
+  ],
+  "sutta_references": [
+    "Ud 5.1"
+  ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "sambādho gharāvāso rajāpatho",
+      "translation": "Household life is cramped and dusty",
+      "notes": "The thought that leads a person to go forth.",
+      "source": "MN 38"
+    }
+  ],
+  "sutta_references": [
+    "MN 38"
+  ]
 }

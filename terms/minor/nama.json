@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine",
     "dependent-origination"
+  ],
+  "example_phrases": [
+    {
+      "pali": "viññāṇapaccayā nāmarūpaṃ",
+      "translation": "Knowing is the condition for name-and-form",
+      "notes": "Here `name` is one half of name-and-form.",
+      "source": "SN 12.2"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.2"
   ]
 }

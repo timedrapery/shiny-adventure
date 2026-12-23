@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho āyasmā sāriputto",
+      "translation": "Then Venerable Sāriputta",
+      "notes": "The Buddha asks him what stream-entry is.",
+      "source": "SN 55.5"
+    }
+  ],
+  "sutta_references": [
+    "SN 55.5"
+  ]
 }

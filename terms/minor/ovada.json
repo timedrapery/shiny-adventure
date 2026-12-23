@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "instruction"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kakacūpamaṃ ovādaṃ",
+      "translation": "this exhortation, the simile of the saw",
+      "notes": "The Buddha asks the bhikkhus to keep it in mind.",
+      "source": "MN 21"
+    }
+  ],
+  "sutta_references": [
+    "MN 21"
   ]
 }

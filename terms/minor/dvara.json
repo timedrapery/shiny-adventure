@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "bahidvārakoṭṭhake aṭṭhāsi",
+      "translation": "stood outside the door",
+      "notes": "A plain door. The six sense doors use the same word as an image.",
+      "source": "MN 26"
+    }
+  ],
+  "sutta_references": [
+    "MN 26"
+  ]
 }

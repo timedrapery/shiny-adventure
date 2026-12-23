@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho vacchagotto paribbājako",
+      "translation": "Then the wanderer Vacchagotta",
+      "notes": "The wanderer who asks the ten questions in MN 72.",
+      "source": "MN 72"
+    }
+  ],
+  "sutta_references": [
+    "MN 72"
+  ]
 }

@@ -9,5 +9,16 @@
   "literal_meaning": "yakkha",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "evarūpe mahesakkhe yakkhe abhivadanti",
+      "translation": "That is how Tathāgatas greet such powerful yakkhas",
+      "notes": "Here the word is a respectful one for Sakka.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
   ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "gandhabbarañño dhītā",
+      "translation": "the daughter of Timbaru, king of the gandhabbas",
+      "notes": "Pañcasikha tells the Buddha about the lady he sang to.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
+  ]
 }

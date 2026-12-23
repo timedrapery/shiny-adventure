@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "sevatha, bhikkhave, sāriputtamoggallāne",
+      "translation": "stay close to Sāriputta and Moggallāna",
+      "notes": "The Pali joins the two names in one compound.",
+      "source": "MN 141"
+    }
+  ],
+  "sutta_references": [
+    "MN 141"
+  ]
 }

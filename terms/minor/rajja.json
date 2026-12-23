@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "royal domain"
+  ],
+  "example_phrases": [
+    {
+      "pali": "rajjaṃ laddhāna khattiyo",
+      "translation": "may yet gain the kingdom",
+      "notes": "Why a young ruling noble should not be looked down on.",
+      "source": "SN 3.1"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.1"
   ]
 }

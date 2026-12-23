@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "issue in dispute"
+  ],
+  "example_phrases": [
+    {
+      "pali": "kupito anattamano adhikaraṇampi karoti",
+      "translation": "became angry and displeased, and even brought a case against him",
+      "notes": "A formal complaint before the Saṅgha.",
+      "source": "MN 21"
+    }
+  ],
+  "sutta_references": [
+    "MN 21"
   ]
 }

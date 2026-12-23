@@ -9,5 +9,16 @@
   "literal_meaning": "repetition",
   "tags": [
     "causality"
+  ],
+  "example_phrases": [
+    {
+      "pali": "āsevanāya, bhāvanāya, bahulīkammena",
+      "translation": "By repetition, by development, and by doing it again and again",
+      "notes": "How looking after yourself also looks after others.",
+      "source": "SN 47.19"
+    }
+  ],
+  "sutta_references": [
+    "SN 47.19"
   ]
 }

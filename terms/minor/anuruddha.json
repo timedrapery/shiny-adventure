@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "āyasmā ca anuruddho āyasmā ca nandiyo āyasmā ca kimilo",
+      "translation": "Venerable Anuruddha, Venerable Nandiya, and Venerable Kimila",
+      "notes": "The three bhikkhus who live together in harmony in MN 128.",
+      "source": "MN 128"
+    }
+  ],
+  "sutta_references": [
+    "MN 128"
+  ]
 }

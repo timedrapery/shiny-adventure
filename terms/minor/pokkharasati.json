@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "brāhmaṇo, bho gotama, pokkharasāti opamañño",
+      "translation": "the brahmin Pokkharasāti Opamañña",
+      "notes": "The brahmin student Subha quotes him.",
+      "source": "MN 99"
+    }
+  ],
+  "sutta_references": [
+    "MN 99"
+  ]
 }

@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho āyasmā ānando",
+      "translation": "Venerable Ānanda came out of retreat",
+      "notes": "Ānanda asks the Buddha about living in emptiness.",
+      "source": "MN 121"
+    }
+  ],
+  "sutta_references": [
+    "MN 121"
+  ]
 }

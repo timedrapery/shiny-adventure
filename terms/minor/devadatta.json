@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "āpāyiko devadatto, nerayiko devadatto",
+      "translation": "Devadatta is bound for a state of loss, Devadatta is bound for hell",
+      "notes": "Prince Abhaya is told to quote this statement to the Buddha.",
+      "source": "MN 58"
+    }
+  ],
+  "sutta_references": [
+    "MN 58"
+  ]
 }

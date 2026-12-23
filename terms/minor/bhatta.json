@@ -10,5 +10,16 @@
   "tags": [
     "embodiment"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "bhagavā svātanāya attacatuttho bhatta",
+      "translation": "please would the Buddha accept a meal from me tomorrow, with three others",
+      "notes": "The usual words of an invitation.",
+      "source": "MN 58"
+    }
+  ],
+  "sutta_references": [
+    "MN 58"
+  ]
 }
