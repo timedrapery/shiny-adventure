@@ -10,5 +10,16 @@
   "tags": [
     "embodiment",
     "core-doctrine"
+  ],
+  "example_phrases": [
+    {
+      "pali": "viññāṇadhātuyā ce, bhikkhave, bhikkhuno rāgo pahīno hoti",
+      "translation": "for the feeling element, for the recognition element, for the element of putting-together activities, and for the knowing element",
+      "notes": "SN 22.54 names each of the five heaps as an element. Here the knowing element is the heap of knowing.",
+      "source": "SN 22.54"
+    }
+  ],
+  "sutta_references": [
+    "SN 22.54"
   ]
 }

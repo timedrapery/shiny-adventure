@@ -1,6 +1,6 @@
 # All Suttas
 
-All 164 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 165 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -79,6 +79,7 @@ All 164 translations, grouped by collection. If you would rather be guided, use 
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
 - [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
 - [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 2 min · 356 words · Set 4. What the five heaps actually are, stated directly.
+- [**Five Kinds of Seed**](sn22-54-bija-sutta.md) — SN 22.54 · Bīja Sutta · about 3 min · 478 words · Set 4. A seed grows when it has earth and water.
 - [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,005 words · Set 4. The second sermon.
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
 - [**The Lingering Sense of 'I Am'**](sn22-89-khemaka-sutta.md) — SN 22.89 · Khemaka Sutta · about 12 min · 2,042 words · Set 4. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."

@@ -179,7 +179,7 @@ The eighth discourse is finished.
 
 - [← Right View from Many Angles](mn9-sammaditthi-sutta.md)
 - [All suttas](index.md)
-- [Questions and Answers on the Teaching →](mn44-culavedalla-sutta.md)
+- [Five Kinds of Seed →](sn22-54-bija-sutta.md)
 
 </nav>
 
