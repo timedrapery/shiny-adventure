@@ -212,6 +212,11 @@ Current SN 46.2 surfaces:
 - [sn46-2-kaya-sutta.md](sn46-2-kaya-sutta.md): main shareable translation text
 - [sn46-2-kaya-sutta-notes.md](sn46-2-kaya-sutta-notes.md): companion translator notes and rationale
 
+Current SN 22.100 surfaces:
+
+- [sn22-100-dutiyagaddulabaddha-sutta.md](sn22-100-dutiyagaddulabaddha-sutta.md): main shareable translation text
+- [sn22-100-dutiyagaddulabaddha-sutta-notes.md](sn22-100-dutiyagaddulabaddha-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

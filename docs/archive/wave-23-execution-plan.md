@@ -154,6 +154,7 @@ python scripts/audit_term_coverage.py
    runs around a post, and the mind paints pictures as a painter does
    (`gaddul-` verified once, `citt-` 25 times). It pairs with SN 22.95 and
    joins set 4.
+   **Published 2026-12-23** as "The Dog on a Leash and the Painted Picture".
 9. **Headword spelling.** Give full diacritics to the remaining records
    without them, about 95 after the items above. `normalized_term` and filenames
    do not change. Add a lint check for any headword whose spelling differs
