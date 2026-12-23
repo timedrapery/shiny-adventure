@@ -339,6 +339,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn12-51-parivimamsana-sutta-notes.md",
     ),
     TranslationSurface(
+        key="sn3_22",
+        label="SN 3.22",
+        main_relpath="docs/translations/sn3-22-ayyika-sutta.md",
+        notes_relpath="docs/translations/sn3-22-ayyika-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1402,6 +1408,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "others to, one does neither, and one does both.",
         reader_title="Keeping the Precepts and Encouraging Others",
     ),
+    "sn3_22": ReaderMeta(
+        "Ayyikā Sutta", 1, 24,
+        "King Pasenadi grieves for his grandmother, and the Buddha "
+        "speaks about death and what we take with us.",
+        reader_title="The King Loses His Grandmother",
+    ),
     # Stage 2 -- The Basic Diagnosis and the Path
     "sn56_11": ReaderMeta(
         "Dhammacakkappavattana Sutta", 2, 1,
@@ -2359,7 +2371,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Ethics and conduct": (
         "mn61", "mn7", "mn39", "dn2", "dn21", "mn99", "an4_113", "mn11",
-        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111", "mn27", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "an4_99",
+        "an2_9", "an3_69", "an4_5", "an8_39", "mn41", "mn135", "an5_57", "sn47_19", "sn46_1", "snp1_8", "iti27", "mn21", "an5_161", "an8_41", "an8_54", "an8_51", "mn113", "mn86", "dhp221_234", "snp2_4", "an4_67", "mn107", "iti22", "an3_100", "mn58", "dhp44_59", "mn8", "ud5_1", "an4_111", "mn27", "sn3_17", "an10_2", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "an4_99", "sn3_22",
     ),
     "Meditation": (
         "mn19", "mn20", "mn2", "mn62", "mn118", "mn10", "sn47_19", "sn47_20", "dn2", "an10_60", "mn39",
@@ -2390,7 +2402,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
@@ -2403,7 +2415,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3", "sn3_22",
     ),
 }
 

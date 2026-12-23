@@ -252,6 +252,11 @@ Current SN 12.51 surfaces:
 - [sn12-51-parivimamsana-sutta.md](sn12-51-parivimamsana-sutta.md): main shareable translation text
 - [sn12-51-parivimamsana-sutta-notes.md](sn12-51-parivimamsana-sutta-notes.md): companion translator notes and rationale
 
+Current SN 3.22 surfaces:
+
+- [sn3-22-ayyika-sutta.md](sn3-22-ayyika-sutta.md): main shareable translation text
+- [sn3-22-ayyika-sutta-notes.md](sn3-22-ayyika-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

@@ -1,6 +1,6 @@
 # All Suttas
 
-All 167 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 168 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -63,6 +63,7 @@ All 167 translations, grouped by collection. If you would rather be guided, use 
 - [**Who Holds Themselves Dear**](sn3-4-piya-sutta.md) — SN 3.4 · Piya Sutta · about 3 min · 435 words · Set 1. King Pasenadi asks who truly holds themselves dear.
 - [**Protection from Within**](sn3-5-attarakkhita-sutta.md) — SN 3.5 · Attarakkhita Sutta · about 2 min · 351 words · Set 1. No army can protect a person who acts badly.
 - [**The One Quality That Holds the Rest**](sn3-17-appamada-sutta.md) — SN 3.17 · Appamāda Sutta · about 2 min · 244 words · Set 1. A king asks for one quality that brings good now and later.
+- [**The King Loses His Grandmother**](sn3-22-ayyika-sutta.md) — SN 3.22 · Ayyikā Sutta · about 3 min · 380 words · Set 1. King Pasenadi grieves for his grandmother, and the Buddha speaks about death and what we take with us.
 - [**Mountains Closing In**](sn3-25-pabbatupama-sutta.md) — SN 3.25 · Pabbatūpama Sutta · about 5 min · 832 words · Set 2. Four mountains as high as the clouds roll in from every side.
 - [**Kisāgotamī and Māra in the Woods**](sn5-3-kisagotami-sutta.md) — SN 5.3 · Kisāgotamī Sutta · about 2 min · 289 words · Set 2. Māra tries to frighten a bhikkhuni who sits alone.
 - [**Dependent Arising, Term by Term**](sn12-2-paticcasamuppada-vibhanga-sutta.md) — SN 12.2 · Paṭiccasamuppāda-vibhaṅga Sutta · about 5 min · 843 words · Set 4. The standard formula of dependent arising, defined term by term.

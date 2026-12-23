@@ -41,6 +41,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
 2. **SN 3.22, Ayyikā Sutta.** 175 Pali words. King Pasenadi's grandmother has
    died. The Buddha says that all beings die, and that their actions go with
    them. Shows `puñña-kamma`. Set 1.
+   **Published 2026-12-23** as "The King Loses His Grandmother".
 3. **SN 5.2, Somā Sutta.** 143 Pali words. Māra says that a woman cannot reach
    this goal. Somā asks what being a woman has to do with it. Shows
    `itthibhāva`. Set 2.
