@@ -43,7 +43,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <button type="reset">Clear filters</button>
 </form>
 
-<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 169 suttas.</p>
+<p id="sutta-filter-count" class="filter-count" role="status" aria-live="polite">Showing all 170 suttas.</p>
 
 <div class="sutta-grid">
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
@@ -549,6 +549,13 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 277 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Māra says that a woman cannot reach this goal. The bhikkhuni Somā asks what being a woman has to do with it.</p>
+</article>
+<article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="visākhā and the hundred dear ones ud 8.8 visākhā sutta visākhā comes to the buddha in wet clothes after her grandchild dies, and he asks how many people she wants to love. four truths and path">
+<h2><a href="../suttas/ud8-8-visakha-sutta/">Visākhā and the Hundred Dear Ones</a></h2>
+<p class="sutta-card__reference">Ud 8.8 · <span lang="pi">Visākhā Sutta</span></p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 4 min · 545 words</p>
+<p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
+<p>Visākhā comes to the Buddha in wet clothes after her grandchild dies, and he asks how many people she wants to love.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>

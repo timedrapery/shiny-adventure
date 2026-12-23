@@ -101,7 +101,7 @@ and downcast, and he disappeared right there.
 
 - [← Kisāgotamī and Māra in the Woods](sn5-3-kisagotami-sutta.md)
 - [All suttas](index.md)
-- [Two Kinds of Thinking →](mn19-dvedhavitakka-sutta.md)
+- [Visākhā and the Hundred Dear Ones →](ud8-8-visakha-sutta.md)
 
 </nav>
 
