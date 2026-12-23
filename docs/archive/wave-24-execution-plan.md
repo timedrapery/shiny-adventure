@@ -46,6 +46,7 @@ in the source and, for a published page, the record's English on the page.
    does not encourage others, one encourages others but does not keep them,
    one does neither, one does both. Shows the precept on intoxicants. Set 1,
    the smallest set.
+   **Published 2026-12-23** as "Keeping the Precepts and Encouraging Others".
 3. **Dhp 146-156, Jarāvagga.** 125 Pali words. "House-builder, you
    have been seen." Shows `gahakāraka`. Set 2.
 4. **Drift repair: the records that disagree, and the two `pīti` records.** The record changes to match the page.

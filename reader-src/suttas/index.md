@@ -1,6 +1,6 @@
 # All Suttas
 
-All 160 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
+All 161 translations, grouped by collection. If you would rather be guided, use [Start Here](../start-here.md).
 
 ## Dīgha Nikāya (DN) — the long discourses
 
@@ -128,6 +128,7 @@ All 160 translations, grouped by collection. If you would rather be guided, use 
 - [**To Meet Again**](an4-55-samajivi-sutta.md) — AN 4.55 · Samajīvī Sutta · about 2 min · 337 words · Set 1. A faithful couple hope to meet again in the next life.
 - [**Four Kinds of Happiness**](an4-62-ananya-sutta.md) — AN 4.62 · Ānaṇya Sutta · about 3 min · 450 words · Set 1. Four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four.
 - [**Friendliness for the Snakes**](an4-67-ahiraja-sutta.md) — AN 4.67 · Ahirāja Sutta · about 3 min · 364 words · Set 2. After a monk dies of a snakebite, the Buddha teaches friendliness toward snakes and all creatures, with a protection chant.
+- [**Keeping the Precepts and Encouraging Others**](an4-99-sikkhapada-sutta.md) — AN 4.99 · Sikkhāpada Sutta · about 4 min · 583 words · Set 1. Four people: one keeps the five precepts alone, one only tells others to, one does neither, and one does both.
 - [**The Horse Trainer**](an4-111-kesi-sutta.md) — AN 4.111 · Kesi Sutta · about 5 min · 732 words · Set 2. A horse trainer asks how the Buddha trains people: gently, harshly, or both.
 - [**Four Horses**](an4-113-patoda-sutta.md) — AN 4.113 · Patoda Sutta · about 5 min · 798 words · Set 2. Four kinds of horses, four kinds of people, and what it takes to move someone to practice.
 - [**Tranquility and Insight, Yoked Together**](an4-170-yuganaddha-sutta.md) — AN 4.170 · Yuganaddha Sutta · about 2 min · 317 words · Set 3. Four ways to the end of the path: tranquility first, insight first, both yoked together, or a restless mind that finally settles.

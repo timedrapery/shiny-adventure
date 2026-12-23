@@ -3,11 +3,25 @@
   "normalized_term": "surameraya-majjapamadatthana-veramani",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "abstaining from intoxicants",
+  "preferred_translation": "abstaining from intoxicants that lead to heedlessness",
   "definition": "A precept formula naming abstention from a specific form of misconduct.",
   "status": "reviewed",
-  "literal_meaning": "abstaining from intoxicants",
+  "literal_meaning": "abstaining from liquor, wine, and intoxicants that are a basis for heedlessness",
   "tags": [
     "ethics"
+  ],
+  "alternative_translations": [
+    "abstaining from intoxicants"
+  ],
+  "example_phrases": [
+    {
+      "pali": "surāmerayamajjapamādaṭṭhānā veramaṇiyā samādapeti",
+      "translation": "abstaining from intoxicants that lead to heedlessness",
+      "notes": "The last of the five precepts, which a person can encourage others in.",
+      "source": "AN 4.99"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.99"
   ]
 }
