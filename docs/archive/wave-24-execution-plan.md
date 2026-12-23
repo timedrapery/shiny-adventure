@@ -56,6 +56,7 @@ in the source and, for a published page, the record's English on the page.
    changed, because no page settles it.
 5. **SN 5.3, Kisāgotamī Sutta.** 140 Pali words. Māra tries to frighten Kisāgotamī as she sits
    alone in the forest. The first text here from the nuns' collection. Set 2.
+   **Published 2026-12-23** as "Kisāgotamī and Māra in the Woods".
 6. **AN 5.121, Gilāna Sutta.** 102 Pali words. The Buddha visits the sick room and names
    five things that a sick bhikkhu should not lose. Shows recognition of
    death, recognition of the repulsiveness of food, and contemplation of the
