@@ -10,5 +10,16 @@
   "tags": [
     "persons"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "atha kho visākhā migāramātā allavatthā allakesā",
+      "translation": "Then Visākhā, Migāra's mother, with wet clothes and wet hair",
+      "notes": "Visākhā comes to the Buddha after the death of her grandchild.",
+      "source": "Ud 8.8"
+    }
+  ],
+  "sutta_references": [
+    "Ud 8.8"
+  ]
 }

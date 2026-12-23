@@ -435,7 +435,7 @@ Buddha had said.
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Somā Answers Māra](sn5-2-soma-sutta.md)
+- [← Visākhā and the Hundred Dear Ones](ud8-8-visakha-sutta.md)
 - [All suttas](index.md)
 - [Five Ways to Still a Thought →](mn20-vitakkasanthana-sutta.md)
 

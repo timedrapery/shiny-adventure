@@ -262,6 +262,11 @@ Current SN 5.2 surfaces:
 - [sn5-2-soma-sutta.md](sn5-2-soma-sutta.md): main shareable translation text
 - [sn5-2-soma-sutta-notes.md](sn5-2-soma-sutta-notes.md): companion translator notes and rationale
 
+Current Ud 8.8 surfaces:
+
+- [ud8-8-visakha-sutta.md](ud8-8-visakha-sutta.md): main shareable translation text
+- [ud8-8-visakha-sutta-notes.md](ud8-8-visakha-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

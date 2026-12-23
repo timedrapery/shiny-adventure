@@ -1,6 +1,6 @@
 # Start Here
 
-A suggested order for reading the 169 translations in this collection, for someone new to this material.
+A suggested order for reading the 170 translations in this collection, for someone new to this material.
 
 This is deliberately **not** the project's internal translation roadmap. That roadmap ranks texts by editorial leverage — which translation next does the most to strengthen the lexicon. This page ranks the same texts by a different question: if you have never read early Buddhist material, what order actually makes sense? The two orderings often disagree, and that is fine.
 
@@ -108,6 +108,7 @@ The core claim and the practical response to it, kept concrete.
 - [**House-Builder, You Have Been Seen**](suttas/dhp146-156-jaravagga.md) (Dhp 146-156, Jarāvagga) — about 2 min · 296 words. Eleven verses on old age: the body wears out, good teaching does not, and the builder of the house is found at last.
 - [**Kisāgotamī and Māra in the Woods**](suttas/sn5-3-kisagotami-sutta.md) (SN 5.3, Kisāgotamī Sutta) — about 2 min · 289 words. Māra tries to frighten a bhikkhuni who sits alone. She knows who he is, and she is not afraid.
 - [**Somā Answers Māra**](suttas/sn5-2-soma-sutta.md) (SN 5.2, Somā Sutta) — about 2 min · 277 words. Māra says that a woman cannot reach this goal. The bhikkhuni Somā asks what being a woman has to do with it.
+- [**Visākhā and the Hundred Dear Ones**](suttas/ud8-8-visakha-sutta.md) (Ud 8.8, Visākhā Sutta) — about 4 min · 545 words. Visākhā comes to the Buddha in wet clothes after her grandchild dies, and he asks how many people she wants to love.
 
 ## Set 3 — Learning to Look at Your Own Mind
 

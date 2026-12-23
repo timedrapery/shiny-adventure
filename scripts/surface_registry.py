@@ -351,6 +351,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn5-2-soma-sutta-notes.md",
     ),
     TranslationSurface(
+        key="ud8_8",
+        label="Ud 8.8",
+        main_relpath="docs/translations/ud8-8-visakha-sutta.md",
+        notes_relpath="docs/translations/ud8-8-visakha-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -1732,6 +1738,13 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Somā asks what being a woman has to do with it.",
         reader_title="Somā Answers Māra",
     ),
+    "ud8_8": ReaderMeta(
+        "Visākhā Sutta", 2, 49,
+        "Visākhā comes to the Buddha in wet clothes after her "
+        "grandchild dies, and he asks how many people she wants to "
+        "love.",
+        reader_title="Visākhā and the Hundred Dear Ones",
+    ),
     # Stage 3 -- Learning to Look at Your Own Mind
     "mn19": ReaderMeta(
         "Dvedhāvitakka Sutta", 3, 1,
@@ -2393,7 +2406,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     "Four truths and path": (
         "sn56_11", "sn56_17", "sn56_31", "sn15_3", "sn36_6", "sn55_5", "an11_9", "mn9", "mn141",
         "mn117", "an6_63", "sn45_2", "sn45_8", "an8_6", "an4_5", "sn1_1",
-        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_1", "an7_16", "sn48_43", "snp2_1", "an4_45", "sn3_25", "mn24", "sn35_238", "dhp146_156",
+        "an3_88", "ud8_3", "dn16", "dhp1_20", "dhp21_32", "an3_136", "dhp273_289", "dhp179_196", "dhp197_208", "snp1_1", "an7_16", "sn48_43", "snp2_1", "an4_45", "sn3_25", "mn24", "sn35_238", "dhp146_156", "ud8_8",
     ),
     "Not-self": (
         "sn22_59", "sn22_95", "mn62", "mn22", "sn22_48", "sn22_22", "sn22_26", "sn22_86",
@@ -2414,7 +2427,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2", "ud8_8",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",
@@ -2427,7 +2440,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Teaching with verse": (
         "mn131", "iti44", "iti49", "an11_9", "an8_6", "an4_5", "sn22_22",
-        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3", "sn3_22", "sn5_2",
+        "dhp1_20", "dhp21_32", "dhp273_289", "dhp179_196", "dhp197_208", "dhp221_234", "snp1_8", "iti27", "snp1_1", "snp2_4", "sn35_95", "sn22_95", "an3_33", "an4_67", "snp2_1", "dhp33_43", "iti22", "dhp44_59", "sn3_25", "ud5_1", "an3_39", "sn3_17", "an4_62", "sn3_4", "an4_55", "sn3_2", "an8_38", "sn3_5", "an3_79", "an5_41", "an5_43", "sn3_1", "an4_19", "an7_6", "dhp146_156", "sn5_3", "sn3_22", "sn5_2", "ud8_8",
     ),
 }
 
