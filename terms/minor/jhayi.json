@@ -1,0 +1,24 @@
+{
+  "term": "jhāyī",
+  "normalized_term": "jhayi",
+  "entry_type": "minor",
+  "part_of_speech": "noun",
+  "preferred_translation": "someone who practices mental themes",
+  "definition": "A person who practices mental themes.",
+  "status": "reviewed",
+  "literal_meaning": "one who does jhāna",
+  "tags": [
+    "core-practice"
+  ],
+  "example_phrases": [
+    {
+      "pali": "jhāyī jhānaratā",
+      "translation": "they practice mental themes, delight in mental themes",
+      "notes": "Sakka says this of Tathāgatas. The English follows `jhāna`, mental theme.",
+      "source": "DN 21"
+    }
+  ],
+  "sutta_references": [
+    "DN 21"
+  ]
+}

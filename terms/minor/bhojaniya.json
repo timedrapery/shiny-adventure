@@ -4,14 +4,26 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "food to eat",
-  "preferred_translation": "edible food",
-  "definition": "Edible food suitable for a meal.",
+  "preferred_translation": "soft food",
+  "definition": "Soft food for a meal, as distinct from hard food.",
   "notes": "Keep bodily and requisites language concrete and ordinary.",
   "tags": [
     "embodiment"
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "food"
+    "food",
+    "edible food"
+  ],
+  "example_phrases": [
+    {
+      "pali": "paṇītaṃ khādanīyaṃ bhojanīyaṃ",
+      "translation": "fine food prepared, both hard and soft",
+      "notes": "The Pali pairs `khādanīya`, hard food, with `bhojanīya`, soft food.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

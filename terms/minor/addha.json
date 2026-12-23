@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "adjective",
   "literal_meaning": "wealthy, prosperous",
-  "preferred_translation": "wealthy",
+  "preferred_translation": "rich",
   "definition": "Wealthy or prosperous in social and narrative contexts.",
   "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
   "tags": [
@@ -12,6 +12,18 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "prosperous"
+    "prosperous",
+    "wealthy"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ekacco aḍḍho hoti mahaddhano mahābhogo",
+      "translation": "someone is rich, with great property and great wealth",
+      "notes": "The person who does not go to prison for the same theft.",
+      "source": "AN 3.100"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.100"
   ]
 }

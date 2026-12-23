@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "merchant commoner",
-  "preferred_translation": "merchant-householder",
+  "preferred_translation": "merchant",
   "definition": "A member of the productive or mercantile social class.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
@@ -12,9 +12,20 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "merchant"
+    "merchant-householder"
   ],
   "discouraged_translations": [
     "caste"
+  ],
+  "example_phrases": [
+    {
+      "pali": "khattiye brāhmaṇe vesse, sudde",
+      "translation": "ruling nobles, brahmins, merchants, workers",
+      "notes": "Aging and death spare none of the social classes.",
+      "source": "SN 3.25"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.25"
   ]
 }

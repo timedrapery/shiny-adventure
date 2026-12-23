@@ -6,7 +6,8 @@
   "literal_meaning": "resolution, determination",
   "preferred_translation": "resolution",
   "alternative_translations": [
-    "determination"
+    "determination",
+    "fixation"
   ],
   "discouraged_translations": [
     "stubbornness"
@@ -17,5 +18,16 @@
     "core-practice"
   ],
   "status": "reviewed",
-  "notes": "Citation removed in the 2026-11-09 Wave 12 audit: the record cited AN 10.176 (Cunda), which contains no form of `adhiṭṭhāna`. DN 33 does list `cattāri adhiṭṭhānāni`, but those are the four foundations (discernment, truth, generosity, calming), a different sense from `resolution`, so it is not substituted. The record is uncited until a verified source for the resolution sense is found."
+  "notes": "Citation removed in the 2026-11-09 Wave 12 audit: the record cited AN 10.176 (Cunda), which contains no form of `adhiṭṭhāna`. DN 33 does list `cattāri adhiṭṭhānāni`, but those are the four foundations (discernment, truth, generosity, calming), a different sense from `resolution`, so it is not substituted. The record is uncited until a verified source for the resolution sense is found.",
+  "example_phrases": [
+    {
+      "pali": "cetaso adhiṭṭhānaṃ abhinivesānusayaṃ",
+      "translation": "fixation of the heart, insistence, and underlying tendency",
+      "notes": "Here the heart settles on a view of self, so the word is fixation. Resolution stays the default where a person settles on something good.",
+      "source": "SN 12.15"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.15"
+  ]
 }

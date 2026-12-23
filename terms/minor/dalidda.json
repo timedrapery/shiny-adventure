@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "poor person",
-  "preferred_translation": "poor person",
+  "preferred_translation": "poor",
   "definition": "A poor or destitute person.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
@@ -12,6 +12,18 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "destitute person"
+    "destitute person",
+    "poor person"
+  ],
+  "example_phrases": [
+    {
+      "pali": "ekacco daliddo hoti appassako appabhogo",
+      "translation": "someone is poor, with little property and little wealth",
+      "notes": "The person who goes to prison for stealing half a coin.",
+      "source": "AN 3.100"
+    }
+  ],
+  "sutta_references": [
+    "AN 3.100"
   ]
 }

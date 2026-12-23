@@ -3,11 +3,25 @@
   "normalized_term": "annamanna",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "mutuality",
-  "definition": "A causal or analytical category used in conditional analysis.",
+  "preferred_translation": "each other",
+  "definition": "Each other, one another; in later conditional analysis, mutuality.",
   "status": "reviewed",
-  "literal_meaning": "mutuality",
+  "literal_meaning": "each other",
   "tags": [
     "causality"
+  ],
+  "alternative_translations": [
+    "mutuality"
+  ],
+  "example_phrases": [
+    {
+      "pali": "diṭṭhe ceva dhamme aññamaññaṃ passituṃ",
+      "translation": "to see each other in this life",
+      "notes": "A couple wish to stay together. Mutuality is the sense in the later analysis of conditions.",
+      "source": "AN 4.55"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.55"
   ]
 }

@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "laboring commoner",
-  "preferred_translation": "laborer",
+  "preferred_translation": "worker",
   "definition": "A member of the laboring social class.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
@@ -12,9 +12,21 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "commoner"
+    "commoner",
+    "laborer"
   ],
   "discouraged_translations": [
     "caste"
+  ],
+  "example_phrases": [
+    {
+      "pali": "khattiye brāhmaṇe vesse, sudde",
+      "translation": "ruling nobles, brahmins, merchants, workers",
+      "notes": "Aging and death spare none of the social classes.",
+      "source": "SN 3.25"
+    }
+  ],
+  "sutta_references": [
+    "SN 3.25"
   ]
 }

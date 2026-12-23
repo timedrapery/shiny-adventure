@@ -4,11 +4,25 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "lawfulness of dhamma",
-  "preferred_translation": "lawful patterning",
+  "preferred_translation": "regularity of the pattern",
   "definition": "The lawful ordering or patterned regularity by which dhamma proceeds.",
   "notes": "Keep this in the same support layer as dhammata, dhammatthiti, and dhammaniyamata. The point is lawful order or patterned regularity, not fate, essence, or a cosmic decree detached from conditionality.",
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "alternative_translations": [
+    "lawful patterning"
+  ],
+  "example_phrases": [
+    {
+      "pali": "dhammaṭṭhitatā dhammaniyāmatā",
+      "translation": "the stability of the pattern, the regularity of the pattern",
+      "notes": "The Pali has the abstract noun `dhammaniyāmatā`. AN 3.136 has the same words.",
+      "source": "SN 12.20"
+    }
+  ],
+  "sutta_references": [
+    "SN 12.20"
+  ]
 }

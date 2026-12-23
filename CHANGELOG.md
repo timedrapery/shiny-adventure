@@ -420,6 +420,13 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Changed 25 term records to the wording that the published pages use, and
+  cited 28. For example, `visaya` is `territory` (owner decision), `ārammaṇa`
+  is `foothold`, `titthiya` is `teacher of another school`, and `ārāma` is
+  `monastery`. Most old wordings stay as alternatives. The headword `jhaya`
+  was not a form in the texts and is now `jhāyī`. The records for worldly and
+  unworldly `pīti` say `joy`, as the `pīti` record does. The uncited count goes
+  from 252 to 224. Wave 24 item 4 is complete.
 - Cited 54 more term records that published pages already show, 19 of them
   people, such as Ānanda, Sāriputta, and Rāhula. The uncited count fell from
   308 to 254. Wave 24 item 1 is complete.

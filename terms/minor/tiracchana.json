@@ -3,11 +3,22 @@
   "normalized_term": "tiracchana",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "animal realm being",
-  "definition": "A person-type, community, or being-class commonly named in Buddhist texts.",
+  "preferred_translation": "animal",
+  "definition": "An animal, one of the kinds of beings a person can be reborn among.",
   "status": "reviewed",
-  "literal_meaning": "animal realm being",
+  "literal_meaning": "animal",
   "tags": [
     "persons"
+  ],
+  "example_phrases": [
+    {
+      "pali": "iti tiracchānayoni",
+      "translation": "this is the animal realm",
+      "notes": "The Pali has `tiracchānayoni`, the animal realm.",
+      "source": "AN 4.111"
+    }
+  ],
+  "sutta_references": [
+    "AN 4.111"
   ]
 }

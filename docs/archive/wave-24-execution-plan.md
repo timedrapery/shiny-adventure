@@ -51,6 +51,9 @@ in the source and, for a published page, the record's English on the page.
    have been seen." Shows `gahakāraka`. Set 2.
    **Published 2026-12-23** as "House-Builder, You Have Been Seen".
 4. **Drift repair: the records that disagree, and the two `pīti` records.** The record changes to match the page.
+   **Done 2026-12-23.** 28 records are cited, 25 of them with new wording. The
+   uncited count is 224. `jhaya` is now `jhāyī`. The word `amacca` was not
+   changed, because no page settles it.
 5. **SN 5.3, Kisāgotamī Sutta.** 140 Pali words. Māra tries to frighten Kisāgotamī as she sits
    alone in the forest. The first text here from the nuns' collection. Set 2.
 6. **AN 5.121, Gilāna Sutta.** 102 Pali words. The Buddha visits the sick room and names

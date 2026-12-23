@@ -3,11 +3,25 @@
   "normalized_term": "arammana",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "object",
-  "definition": "A causal or analytical category used in conditional analysis.",
+  "preferred_translation": "foothold",
+  "definition": "What something rests on or takes hold of; in later conditional analysis, an object.",
   "status": "reviewed",
-  "literal_meaning": "object",
+  "literal_meaning": "foothold",
   "tags": [
     "causality"
+  ],
+  "alternative_translations": [
+    "object"
+  ],
+  "example_phrases": [
+    {
+      "pali": "lacchati māro ārammaṇaṃ",
+      "translation": "Māra finds a foothold",
+      "notes": "What a thing rests on or takes hold of. Object is the sense in the later analysis of conditions.",
+      "source": "SN 47.7"
+    }
+  ],
+  "sutta_references": [
+    "SN 47.7"
   ]
 }
