@@ -9,5 +9,16 @@
   "literal_meaning": "life faculty",
   "tags": [
     "mental-qualities"
+  ],
+  "example_phrases": [
+    {
+      "pali": "jīvitindriyassupacchedo",
+      "translation": "cutting off of the life faculty",
+      "notes": "Part of the definition of death.",
+      "source": "MN 9"
+    }
+  ],
+  "sutta_references": [
+    "MN 9"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "normalized_term": "kalakata",
-  "term": "kālakata",
+  "normalized_term": "kalankata",
+  "term": "kālaṅkata",
   "entry_type": "minor",
   "part_of_speech": "participle",
   "literal_meaning": "someone who has died",
@@ -10,5 +10,16 @@
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "kālaṅkato samaṇo gotamo",
+      "translation": "The renunciant Gotama is dead",
+      "notes": "What some deities say about the Buddha before his awakening.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
+  ]
 }

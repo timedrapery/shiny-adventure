@@ -3,11 +3,25 @@
   "normalized_term": "anottappa",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "lack of caution",
+  "preferred_translation": "lack of moral caution",
   "definition": "Lack of prudent concern about consequences that would normally restrain the unwholesome.",
   "status": "reviewed",
-  "literal_meaning": "lack of caution",
+  "literal_meaning": "lack of moral caution",
   "tags": [
     "mental-qualities"
+  ],
+  "alternative_translations": [
+    "lack of caution"
+  ],
+  "example_phrases": [
+    {
+      "pali": "pare anottāpī bhavissanti",
+      "translation": "Others will be without moral caution",
+      "notes": "The Pali has an adjective for the people who lack this quality.",
+      "source": "MN 8"
+    }
+  ],
+  "sutta_references": [
+    "MN 8"
   ]
 }

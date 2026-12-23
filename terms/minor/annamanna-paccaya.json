@@ -3,11 +3,25 @@
   "normalized_term": "annamanna-paccaya",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "mutuality condition",
-  "definition": "A specific conditional relation used in detailed causal analysis.",
+  "preferred_translation": "mutual conditionality",
+  "definition": "Two things that each serve as the condition for the other.",
   "status": "reviewed",
-  "literal_meaning": "mutuality condition",
+  "literal_meaning": "mutual conditionality",
   "tags": [
     "causality"
+  ],
+  "alternative_translations": [
+    "mutuality condition"
+  ],
+  "example_phrases": [
+    {
+      "pali": "aññamaññapaccayatā pavattati",
+      "translation": "proceeding by mutual conditionality",
+      "notes": "Said of name-and-form together with knowing. The later sense is one of the conditions in the Paṭṭhāna.",
+      "source": "DN 15"
+    }
+  ],
+  "sutta_references": [
+    "DN 15"
   ]
 }

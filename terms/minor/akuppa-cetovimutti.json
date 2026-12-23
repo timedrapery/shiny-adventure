@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "unshakable release of mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "akuppā tāsaṃ cetovimutti aggamakkhāyati",
+      "translation": "the unshakable release of heart is declared the foremost",
+      "notes": "The Pali writes the two words apart.",
+      "source": "MN 43"
+    }
+  ],
+  "sutta_references": [
+    "MN 43"
   ]
 }

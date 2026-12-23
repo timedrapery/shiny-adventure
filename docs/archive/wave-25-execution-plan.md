@@ -1,10 +1,10 @@
 # Wave 25 Execution Plan
 
-This is the proposed plan for the next translation wave. It follows the
+This is the plan for the next translation wave. It follows the
 [Wave 24 execution plan](wave-24-execution-plan.md), which is complete, and is
 written from a fresh audit run on 2026-12-23.
 
-Status: proposed on 2026-12-23. It waits for the owner's approval.
+Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active.
 
 ## Baseline
 
@@ -35,6 +35,9 @@ Status: proposed on 2026-12-23. It waits for the owner's approval.
    the Pali before it changes. Examples: `anusāsanī`, `aṭṭha lokadhammā`,
    `santuṭṭhi`, `anottappa` (MN 8), `kammanta` as work (MN 39), and
    `antevāsin` as apprentice (SN 47.19).
+   **Done 2026-12-23.** 26 records are cited, and four headwords follow
+   the texts. The uncited count is 184. `Antevāsin` is `student`, from MN 36,
+   and `santuṭṭhi` already had its own record, so `santosa` stays as it is.
 2. **SN 3.22, Ayyikā Sutta.** 175 Pali words. King Pasenadi's grandmother has
    died. The Buddha says that all beings die, and that their actions go with
    them. Shows `puñña-kamma`. Set 1.
@@ -74,9 +77,9 @@ notes. The owner decided this on 2026-12-23. It agrees with SN 12.65, which
 says "still unawakened but intent on awakening". Item 10 changes the record
 `bodhisattva` to match, and MN 123 is no longer on hold.
 
-## Decision For The Owner
+## Second Decision From The Owner
 
-- **`tadaṅga`.** The record says "cutting off by replacement", which is the
+- **`tadaṅga`.** Approved with the plan on 2026-12-23. The record says "cutting off by replacement", which is the
   sense in the later manuals. In SN 22.43 it describes someone who is quenched
   in that one respect. The proposal is to put the sutta sense first and keep
   the later sense as an alternative.

@@ -12,7 +12,19 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
+    "chance",
     "place",
     "occasion"
+  ],
+  "example_phrases": [
+    {
+      "pali": "karoti te bhagavā okāsa",
+      "translation": "The Buddha is giving you the chance",
+      "notes": "Said to Subhadda. Here the word is an opening to speak.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

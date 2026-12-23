@@ -4,7 +4,7 @@
   "entry_type": "minor",
   "part_of_speech": "noun",
   "literal_meaning": "small village",
-  "preferred_translation": "village",
+  "preferred_translation": "little village",
   "definition": "A small village or hamlet.",
   "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
   "tags": [
@@ -12,6 +12,18 @@
   ],
   "status": "reviewed",
   "alternative_translations": [
-    "hamlet"
+    "hamlet",
+    "village"
+  ],
+  "example_phrases": [
+    {
+      "pali": "yena veḷuvagāmako tenupasaṅkamissāmā",
+      "translation": "Let's go to the little village of Beluva",
+      "notes": "The Buddha spends his last rains there.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

@@ -5,7 +5,7 @@
   "part_of_speech": "noun",
   "literal_meaning": "great wealthy householder",
   "preferred_translation": "wealthy notable",
-  "definition": "A wealthy and socially prominent person.",
+  "definition": "A person of great wealth and standing.",
   "notes": "Use clear contemporary English in narrative and social contexts. Keep role and status plain rather than importing later devotional or academic jargon.",
   "tags": [
     "persons"
@@ -13,5 +13,16 @@
   "status": "reviewed",
   "alternative_translations": [
     "great wealthy householder"
+  ],
+  "example_phrases": [
+    {
+      "pali": "khattiyamahāsālā, brāhmaṇamahāsālā gahapatimahāsālā",
+      "translation": "wealthy aristocrats, wealthy brahmins, and wealthy householders",
+      "notes": "Ānanda names the wealthy people of the great cities.",
+      "source": "DN 16"
+    }
+  ],
+  "sutta_references": [
+    "DN 16"
   ]
 }

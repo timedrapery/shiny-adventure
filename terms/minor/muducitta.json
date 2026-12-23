@@ -3,11 +3,25 @@
   "normalized_term": "muducitta",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "malleable mind",
-  "definition": "A supporting doctrinal, meditative, or analytical term used across Buddhist teaching.",
+  "preferred_translation": "pliable mind",
+  "definition": "A mind that is soft and easy to direct.",
   "status": "reviewed",
-  "literal_meaning": "malleable mind",
+  "literal_meaning": "pliable mind",
   "tags": [
     "core-practice"
+  ],
+  "alternative_translations": [
+    "malleable mind"
+  ],
+  "example_phrases": [
+    {
+      "pali": "mudubhūte kammaniye ṭhite",
+      "translation": "pliable, workable, steady",
+      "notes": "Said of the heart after the fourth mental theme. The texts use the adjective `mudubhūta`.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
   ]
 }

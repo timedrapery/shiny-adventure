@@ -1,0 +1,24 @@
+{
+  "term": "aṭṭha-lokadhammā",
+  "normalized_term": "attha-lokadhamma",
+  "entry_type": "minor",
+  "part_of_speech": "noun",
+  "preferred_translation": "eight worldly conditions",
+  "definition": "Gain and loss, fame and disrepute, blame and praise, pleasure and pain: eight conditions that everyone in the world meets.",
+  "status": "reviewed",
+  "literal_meaning": "eight worldly conditions",
+  "tags": [
+    "core-doctrine"
+  ],
+  "example_phrases": [
+    {
+      "pali": "aṭṭha lokadhammā lokaṃ anuparivattanti",
+      "translation": "eight worldly conditions turn around the world",
+      "notes": "The Pali writes two words.",
+      "source": "AN 8.6"
+    }
+  ],
+  "sutta_references": [
+    "AN 8.6"
+  ]
+}

@@ -3,11 +3,26 @@
   "normalized_term": "antevasin",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "preferred_translation": "resident pupil",
-  "definition": "A person-type, community, or being-class commonly named in Buddhist texts.",
+  "preferred_translation": "student",
+  "definition": "A student or apprentice who lives with a teacher.",
   "status": "reviewed",
-  "literal_meaning": "resident pupil",
+  "literal_meaning": "student",
   "tags": [
     "persons"
+  ],
+  "alternative_translations": [
+    "apprentice",
+    "resident pupil"
+  ],
+  "example_phrases": [
+    {
+      "pali": "antevāsiṃ maṃ samānaṃ attanā samasamaṃ ṭhapesi",
+      "translation": "placed me, his student, on an equal footing with himself",
+      "notes": "Said of Āḷāra Kālāma and the Buddha. In SN 47.19 the same word is an acrobat's apprentice.",
+      "source": "MN 36"
+    }
+  ],
+  "sutta_references": [
+    "MN 36"
   ]
 }
