@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 56.11 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-24: the Pali text of SN 56.11 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 621 Pali words.
 - Control surface: the repository's current term policy, especially
   `ariyasacca`, `dukkha`, `dukkha-ariyasacca`, `samudaya`,
   `samudaya-ariyasacca`, `nirodha`, `nirodha-ariyasacca`, `magga`,
@@ -17,7 +20,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   `pancupadanakkhandha`, `parinna`, `pahana`, `bhavana`, `nana`, `panna`,
   `vijja`, `vimutti`, and the generated four-noble-truths sheets.
 - Working method: the two-extremes opening, the four truth definitions, the
-  three-turning task sequence, and the closing Kondañña / wheel-setting
+  three-turning task sequence, and the closing Koṇḍañña / wheel-setting
   material are governed together so SN 56.11 functions as one translation
   control passage rather than as a set of familiar slogans.
 
@@ -39,7 +42,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   as the working task verbs.
 - The cognition cluster in the turning sequence stays explicit as `vision`,
   `knowledge`, `discernment`, `clear knowledge`, and `light`.
-- Kondañña's insight is rendered `Whatever is subject to origin is all subject
+- Koṇḍañña's insight is rendered `Whatever is subject to origin is all subject
   to quenching` so the closing line stays aligned with the repo's current
   `samudaya` and `nirodha` defaults.
 
@@ -73,7 +76,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   turns them into tasks and completed tasks.
 - The truth-task sequence matters because it prevents the four truths from
   remaining static doctrinal labels.
-- Kondañña's Dhamma-eye line is handled as a concise origin-and-quenching
+- Koṇḍañña's Dhamma-eye line is handled as a concise origin-and-quenching
   insight, not as an abstract metaphysical slogan.
 - The final wheel-setting scene matters because it identifies the discourse as
   the release of a teaching surface that cannot simply be rolled back into
@@ -98,7 +101,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 - If more wheel-setting or wheel-rolling passages are translated, the repo may
   want one narrow phrase record for the `dhammacakka` image rather than leaving
   it in notes and document-level control only.
-- If future translation work pressures the Kondañña line further, the repo may
+- If future translation work pressures the Koṇḍañña line further, the repo may
   want one compact formula record for the `samudaya-dhamma / nirodha-dhamma`
   insight line.
 
@@ -123,7 +126,48 @@ translation choices, source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
 - `paṭipadā` now reads `method of practice` everywhere, in place of `path of practice`, `way of practice`, `way leading to`, and `practice leading to`. It is what you do again and again, as often as you remember, once you see the first three noble truths. Where `nirodha` read `cessation` in the four-truths lines, it now reads `quenching`. Earlier notes above keep the older wording as history.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read
+  `wholesome` and `unwholesome` in place of `skillful` and `unskillful`;
+  `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in
+  place of `confusion`; `ottappa` reads `moral caution` in place of `concern`;
+  `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda`
+  read `heedful` and `heedless` in place of `diligent` and `negligent`; and
+  `anariya` reads `not noble` in place of `ignoble`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had added some words and shortened one passage.
+- The added opening is gone. The VRI text has no `Evaṃ me sutaṃ`, no greeting
+  between the Buddha and the bhikkhus, and no `Bhagavā etadavoca`. It goes from
+  `pañcavaggiye bhikkhū āmantesi` straight to the two extremes.
+- The first truth no longer names sorrow, lamentation, pain, distress, and
+  despair. The VRI text of this discourse does not have that line. MN 141,
+  which explains the same truth at more length, does, and its translation keeps
+  it.
+- Each truth is stated in full sentences, in the wording of MN 141.
+- `upasama` is `calming`, the governed rendering. It had been `peace`.
+- `sadevamanussāya` is `its devas and humans`. It had been
+  `its rulers and its people`. `Rulers` follows the commentaries, which explain
+  the devas in this word as kings (`sammutideva`). The discourse itself says
+  devas, and DN 16, MN 18, MN 38, MN 41, and MN 123 already translate it that
+  way.
+- `Bhikkhus` is back in each of the twelve steps of the turning, as in the
+  Pali.
+- The cry of the devas is given in full for each of the eight groups, so that
+  it can be heard rising from one heaven to the next. The Pali abbreviates the
+  groups in the middle. The earlier version had given the cry twice and only
+  named those groups.
+- `tena khaṇena tena muhuttena` is `in that moment, in that instant`, and
+  `udānaṃ udānesi` is `spoke this inspired saying`.
+- The first bhikkhu to understand is Koṇḍañña, as the Pali spells the name. It
+  had been spelled `Kondañña`.
+- The closing line `The first discourse is finished.` gives the number the VRI
+  text gives.
+- One wording was left alone on purpose. `how to quench dissatisfaction again`
+  in the fourth truth is an editorial ruling of 2026-11-10, recorded in the
+  [`paṭipadā` record](../../terms/major/patipada.json).
 
 ## Readability Review
 
@@ -132,11 +176,15 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the two extremes, the middle path, and the truth-task rounds
   remain distinct spoken moves; governed path and truth formulas are
   preserved without decorative synonym changes.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The 2026-11-11 read was for an
   earlier body; replacing the leftover `samaṇa` with `renunciant` on
-  2026-12-16 reopened it. See `reviews/newcomer-review-ledger.json`.
+  2026-12-16 reopened it. The 2026-12-24 repair changed the text again, so it
+  needs a fresh full read. See `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
 This surface remains provisional until the human reviews are recorded.

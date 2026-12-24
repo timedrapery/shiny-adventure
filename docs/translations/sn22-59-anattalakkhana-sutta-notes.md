@@ -9,12 +9,15 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 22.59 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-24: the Pali text of SN 22.59 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 468 Pali words.
 - Control surface: the repository's current term policy, especially
   `khandha`, `rūpa`, `vedanā`, `saññā`, `saṅkhārā`, `viññāṇa`, `anicca`,
   `dukkha`, `anattā`, `nibbidā`, `virāga`, `vimutti`, `āsava`, and the
   standard selfing and de-appropriation formulas.
 - Working method: the five heaps, the not-self argument, the
-  impermanent-to-dissatisfactory-to-not-self question sequence, the standard
+  impermanent-to-dissatisfying-to-not-self question sequence, the standard
   de-appropriation refrain, and the release declaration are governed together
   so the discourse reads as one practical analytical sequence rather than as a
   slogan-source for isolated quotations.
@@ -43,9 +46,10 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `ābādhāya saṁvattati` is rendered `leads to affliction`. The point is that
   what is being taken as self is liable to trouble and cannot be governed at
   will.
-- The question line keeps `dukkha` as `dissatisfaction`, but the following
-  predicate line uses the adjective-grade `dissatisfactory` because the
-  sentence shape requires it. This does not alter the house default.
+- `dukkhaṃ vā taṃ sukhaṃ vā` asks what the impermanent thing is like, so the
+  English uses the adjectives: `is it dissatisfying or satisfying?` The answer,
+  `Dissatisfying, Bhante.`, and the line after it use the same adjective. This
+  does not alter the house default, `dissatisfaction`, for the noun.
 - `vipariṇāmadhamma` is rendered `subject to change` rather than given a more
   elevated abstract gloss.
 - `sammappaññāya` is rendered `with right discernment` so the refrain stays
@@ -58,7 +62,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 - This edition does not treat SN 22.59 as a metaphysical proof-text about
   whether some hidden self exists behind the heaps.
 - The discourse is handled as a practical analysis: what leads to affliction,
-  cannot be governed at will, is impermanent, is dissatisfactory, and is
+  cannot be governed at will, is impermanent, is dissatisfying, and is
   therefore not fit to be appropriated as self.
 - The three-part de-appropriation formula matters because it unpacks not-self
   in practical terms: not mine, not-I-am, not my self.
@@ -99,7 +103,35 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction`
+  (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or
+  `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of
+  `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and
+  `parinibbāyī` reads `fully cooled` in place of `extinguished`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had added an opening line and shortened one passage.
+- `So I heard.` is gone. The VRI text opens with `Ekaṃ samayaṃ bhagavā`,
+  without `Evaṃ me sutaṃ`.
+- The question about each heap reads `is it dissatisfying or satisfying?` It
+  had been `is it dissatisfaction or happiness?`, and `happiness` is not the
+  house word for `sukha`.
+- Disenchantment is named with each heap, as `nibbindati` is in the Pali:
+  `grows disenchanted with form, grows disenchanted with feeling, grows
+  disenchanted with recognition, grows disenchanted with putting-together
+  activities, and grows disenchanted with knowing`.
+- `cittāni vimucciṃsu` is
+  `the hearts of the group of five bhikkhus were released`, since `citta` is
+  `heart`. It had been `minds`.
+- The Buddha's form of address is back where the Pali has it, and `Bhante` has
+  a capital in the bhikkhus' replies.
+- Two section headings use plainer words:
+  `Impermanent, Dissatisfying, Not-Self` and `Not Mine, Not This, Not My Self`.
+- The closing line `The seventh discourse is finished.` gives the number the
+  VRI text gives.
 
 ## Readability Review
 
@@ -108,10 +140,14 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the five-heaps argument is carried by direct questions and
   short replies; the de-appropriation refrain and controlled heap vocabulary
   remain unchanged.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The 2026-11-11 read was for an
-  earlier body; the 2026-12-16 `feeling` ruling reopened it. See
+  earlier body; the 2026-12-16 `feeling` ruling reopened it. The 2026-12-24
+  repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 

@@ -7,13 +7,13 @@
 - Companion translator notes:
   [SN 36.6 Translation Notes](sn36-6-salla-sutta-notes.md)
 - Source basis: the Pali text of SN 36.6 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `vedanā` is rendered `feeling`;
   the three feeling registers are rendered `pleasant feeling`,
   `unpleasant feeling`, and `mixed feeling`; `puthujjana` is rendered
-  `ordinary
-  person`; `ariyasāvaka` is rendered `noble disciple`; `paṭigha` is rendered
-  `resistance`; `anusaya` is rendered `underlying tendency`; `rāga` is
+  `ordinary person`; `ariyasāvaka` is rendered `noble disciple`; `paṭigha` is
+  rendered `resistance`; `anusaya` is rendered `underlying tendency`; `rāga` is
   rendered `passion`; and `nissaraṇa` is rendered `escape`.
 - This surface follows
   [../PLAIN_ENGLISH_STANDARD.md](../PLAIN_ENGLISH_STANDARD.md). The 2026-08-22
@@ -24,24 +24,26 @@
   in the MN 64 notes.
 - This edition treats SN 36.6 as the repository's control surface for the
   one-arrow / two-arrows contrast and for distinguishing bodily unpleasant
-  feeling
-  from added mental reaction.
+  feeling from added mental reaction.
 
 ## Translation
 
 ### The Difference
 
-"Bhikkhus, an unlearned ordinary person feels pleasant, unpleasant, and mixed
-feelings.
+"Bhikkhus, an unlearned ordinary person feels pleasant feelings, feels
+unpleasant feelings, and feels mixed feelings.
 
-A learned noble disciple feels pleasant, unpleasant, and mixed feelings too.
+"A learned noble disciple, bhikkhus, feels pleasant feelings, feels unpleasant
+feelings, and feels mixed feelings too.
 
-So what's the difference, bhikkhus? What sets them apart?"
+"So what is the distinction here, bhikkhus? What is the difference? What sets a
+learned noble disciple apart from an unlearned ordinary person?"
 
-"Bhante, our teachings come from the Buddha. The Buddha is our guide, and we
-rely on him. Please explain what this means. We will listen and remember it."
+"Bhante, our teachings are rooted in the Buddha, guided by the Buddha, and take
+the Buddha as their refuge. It would be good if the Buddha explained the meaning
+of this. The bhikkhus will remember it after hearing it from the Buddha."
 
-"Then listen carefully and pay close attention. I will speak."
+"Then listen, bhikkhus, and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -50,90 +52,88 @@ The Buddha said this:
 ### Two Arrows
 
 "Bhikkhus, when an unlearned ordinary person is touched by unpleasant feeling,
-they grieve, they wear themselves out, they wail, they beat their chest and
-cry, and they lose their bearings.
+they grieve, they wear themselves out, they wail, they beat their chest and cry,
+and they lose their bearings.
 
-They feel it twice: once in the body and once in the mind.
+"They feel it twice: once in the body and once in the mind.
 
-Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again
-with a second arrow. They would feel both arrows.
+"Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again with
+a second arrow. They would feel both arrows.
 
-It is the same for an unlearned ordinary person. When unpleasant feeling
-touches them, they grieve, they wear themselves out, they wail, they beat
-their chest and cry, and they lose their bearings.
+"It is the same for an unlearned ordinary person, bhikkhus. When unpleasant
+feeling touches them, they grieve, they wear themselves out, they wail, they
+beat their chest and cry, and they lose their bearings.
 
-They feel it twice: once in the body and once in the mind.
+"They feel it twice: once in the body and once in the mind.
 
-When that same unpleasant feeling touches them, they resist it. The underlying
-tendency toward resistance in unpleasant feeling remains.
+"When that same unpleasant feeling touches them, they resist it. As they resist
+it, the underlying tendency toward resistance in unpleasant feeling remains.
 
-When unpleasant feeling touches them, they turn to sensual pleasure.
+"When unpleasant feeling touches them, they delight in sensual pleasure. Why is
+that? Because sensual pleasure is the only escape from unpleasant feeling an
+unlearned ordinary person knows, bhikkhus. As they delight in sensual pleasure,
+the underlying tendency toward passion in pleasant feeling remains.
 
-Why?
-
-Because sensual pleasure is the only escape from unpleasant feeling they know.
-When they delight in sensual pleasure, the underlying tendency toward passion
-in pleasant feeling remains.
-
-They do not understand those feelings as they have come to be: how they arise
+"They do not understand those feelings as they have come to be: how they arise
 and vanish, what is gratifying about them, what danger they hold, and what
-escape there is from them. Because they do not understand all this, the
-underlying tendency toward ignorance in mixed feeling remains.
+escape there is from them. Because they do not understand those feelings as they
+have come to be, how they arise and vanish, what is gratifying about them, what
+danger they hold, and what escape there is from them, the underlying tendency
+toward ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while bound. If they feel an
-unpleasant feeling, they feel it while bound. If they feel a mixed feeling,
-they feel it while bound.
+"If they feel a pleasant feeling, they feel it while bound. If they feel an
+unpleasant feeling, they feel it while bound. If they feel a mixed feeling, they
+feel it while bound.
 
-Bhikkhus, this is what it means to call someone an unlearned ordinary person.
+"Bhikkhus, this is what it means to call someone an unlearned ordinary person.
 They are bound to birth, aging, and death. They are bound to sorrow,
-lamentation, pain, distress, and despair. I say they are bound to
-dissatisfaction."
+lamentation, pain, distress, and despair. They are bound to dissatisfaction, I
+say.
 
 ### One Arrow
 
-"But, bhikkhus, when a learned noble disciple is touched by unpleasant
-feeling, they do not grieve, they do not wear themselves out, they do not
-wail, they do not beat their chest and cry, and they do not lose their
-bearings.
+"But, bhikkhus, when a learned noble disciple is touched by unpleasant feeling,
+they do not grieve, do not wear themselves out, do not wail, do not beat their
+chest and cry, and do not lose their bearings.
 
-They feel it once: in the body, not in the mind.
+"They feel it once: in the body, not in the mind.
 
-Suppose, bhikkhus, someone is shot with an arrow but not with a second arrow.
+"Suppose, bhikkhus, someone is shot with an arrow but not with a second arrow.
 They would feel only one arrow.
 
-It is the same for a learned noble disciple. When unpleasant feeling touches
-them, they do not grieve, do not wear themselves out, do not wail, do not beat
-their chest and cry, and do not lose their bearings.
+"It is the same for a learned noble disciple, bhikkhus. When unpleasant feeling
+touches them, they do not grieve, do not wear themselves out, do not wail, do
+not beat their chest and cry, and do not lose their bearings.
 
-They feel it once: in the body, not in the mind.
+"They feel it once: in the body, not in the mind.
 
-When that same unpleasant feeling touches them, they do not resist it. No
-underlying tendency toward resistance in unpleasant feeling remains.
+"When that same unpleasant feeling touches them, they do not resist it. As they
+do not resist it, no underlying tendency toward resistance in unpleasant feeling
+remains.
 
-When unpleasant feeling touches them, they do not turn to sensual pleasure.
+"When unpleasant feeling touches them, they do not delight in sensual pleasure.
+Why is that? Because a learned noble disciple knows an escape from unpleasant
+feeling other than sensual pleasure, bhikkhus. As they do not delight in sensual
+pleasure, no underlying tendency toward passion in pleasant feeling remains.
 
-Why?
-
-Because they know an escape from unpleasant feeling other than sensual
-pleasure. Since they do not delight in sensual pleasure, no underlying
-tendency toward passion in pleasant feeling remains.
-
-They understand those feelings as they have come to be: how they arise and
+"They understand those feelings as they have come to be: how they arise and
 vanish, what is gratifying about them, what danger they hold, and what escape
-there is from them. Because they understand all this, no underlying tendency
-toward ignorance in mixed feeling remains.
+there is from them. Because they understand those feelings as they have come to
+be, how they arise and vanish, what is gratifying about them, what danger they
+hold, and what escape there is from them, no underlying tendency toward
+ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while unbound. If they feel an
+"If they feel a pleasant feeling, they feel it while unbound. If they feel an
 unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
 they feel it while unbound.
 
-Bhikkhus, this is what it means to call someone a learned noble disciple.
-They are unbound from birth, aging, and death. They are unbound from sorrow,
-lamentation, pain, distress, and despair. I say they are unbound from
-dissatisfaction.
+"Bhikkhus, this is what it means to call someone a learned noble disciple. They
+are unbound from birth, aging, and death. They are unbound from sorrow,
+lamentation, pain, distress, and despair. They are unbound from dissatisfaction,
+I say.
 
-That, bhikkhus, is the difference. That is what sets a learned noble disciple
-apart from an unlearned ordinary person."
+"This, bhikkhus, is the distinction. This is the difference. This is what sets a
+learned noble disciple apart from an unlearned ordinary person.
 
 ### Verses
 
@@ -141,20 +141,21 @@ apart from an unlearned ordinary person."
 does not add another feeling
 to what is pleasant or painful.
 
-This is the great difference
+"This is the great difference
 between the steady, wholesome person
 and the ordinary person.
 
-The learned person has understood the teaching
+"The learned person has understood the teaching
 and sees this world and the next.
 Desirable things do not churn their heart,
 and undesirable things bring up no resistance.
 
-Favoring and opposing
+"Favoring and opposing
 have been blown away.
 They are finished. They are gone.
 
-That person knows the dustless, sorrowless state. They have gone beyond
-becoming and discern rightly."
+"That person knows the dustless, sorrowless state.
+They have gone beyond becoming
+and discern rightly."
 
 The sixth discourse is finished.

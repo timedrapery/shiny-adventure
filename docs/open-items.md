@@ -80,10 +80,11 @@ None open.
 
 All 176 surfaces are `provisional`. Against the published bodies the ledger
 (`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 2 of 12
-read-aloud reviews (AN 2.9 and SN 56.17; the other ten reopened in December 2026
-when their wording or spelling changed), and 0 of 12 source-fidelity sign-offs (SN 36.6 and SN
-22.59 reopened 2026-12-16 for a recheck of the changed lines). The automated
-checks establish structure and consistency, not accuracy or comprehension.
+read-aloud reviews (AN 2.9 and SN 56.17), and 0 of 12 source-fidelity sign-offs.
+The other ten texts of the First 12 were compared with the VRI text and repaired
+on 2026-12-24, so each needs a fresh full read and a review of the whole text
+against the Pali. The automated checks establish structure and consistency, not
+accuracy or comprehension.
 
 - Run the three-text newcomer pilot in [`reviews/README.md`](../reviews/README.md).
 
@@ -114,9 +115,38 @@ checks establish structure and consistency, not accuracy or comprehension.
    All eleven items are done, and nine new texts are published. The uncited
    count fell from 210 to 175, and 108 of those carry a source note.
    The next step is a Wave 26 audit.
+6. Ten of the First 12 were compared with the VRI text and repaired on
+   2026-12-24. The other texts that were drafted on the older edition still need
+   the same comparison. Start with the ones whose English is shortest for their
+   Pali. MN 10 is the clearest case: its VRI text has a long section on the four
+   truths that the English does not have.
+7. Give each stock phrase one wording. The repaired texts follow the recorded
+   rulings. These pages still differ from the records, or from each other:
+   - `anukampā` is `care` in its record. MN 8 and MN 128 say `out of kindness`,
+     and AN 5.73 says `out of compassion`.
+   - `sugata` stays `Sugata` in its record. MN 18 and MN 64 say `Fortunate One`,
+     and MN 26 says `Well-Departed One`.
+   - `sukha` as `happiness` is discouraged in its record. Sixteen texts still use
+     `happiness`, among them DN 16, MN 22, and AN 4.62. SN 22.86 and SN 22.100
+     still ask `is it dissatisfaction or happiness?`
+   - `ekodi` is `single` in its record. MN 20, MN 36, and AN 4.170 say `direct`.
+   - `pītimanassa kāyo passambhati`: the body `relaxes` in AN 10.2 and AN 11.12,
+     `grows calm` in MN 7, and `becomes calm` in DN 2.
+   - `sadevamanussa` is `rulers and people` in DN 2, MN 27, and SN 22.26. The
+     other texts say `gods and humans` or `devas and humans`.
+   - `So I heard.` opens AN 10.60, SN 12.2, and SN 12.65, but the VRI text has no
+     `Evaṃ me sutaṃ` there. MN 22, MN 26, MN 38, and SN 22.86 leave it out where
+     the VRI text has it.
+   - AN 8.6 and SN 36.6 share stanzas, and word them differently.
+   - The line about Sāvatthī and Jeta's Grove has seven wordings. Most texts say
+     `near Sāvatthī, in Jeta's Grove, Anāthapiṇḍika's monastery`.
 
 ### Tooling
 
 1. `scripts/text_utils.safe_text` escapes every Pali diacritic in reports
    (`abhijjhā`) even on a UTF-8 terminal. Escape only what the output
    stream cannot encode.
+2. The reader sets verse as lines only under a heading that starts with `Verse`
+   or `Verses` (`VERSE_HEADING_RE` in `scripts/generate_reader.py`). The verses
+   of AN 4.5 (`The Four in Verse`), AN 5.57 (`In Verse`), and SN 1.1
+   (`The Deity's Verse`) print as running prose.

@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 19 Translation Notes](mn19-dvedhavitakka-sutta-notes.md)
 - Source basis: the Pali text of MN 19 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `vitakka` is rendered `thinking`; `nekkhamma` is rendered `renunciation`;
   `abyāpāda` is rendered `non-ill-will`; `avihiṁsā` is rendered
@@ -35,240 +36,299 @@ The Buddha said this:
 ### Dividing Thinking in Two
 
 "Bhikkhus, before my awakening, while I was still unawakened but intent on
-awakening, this thought arose in me:
+awakening, this thought arose in me: 'What if I were to keep dividing thinking
+into two classes?'
 
-'What if I were to keep dividing thinking into two classes?'
-
-So I put thinking of sensuality, thinking of ill will, and thinking of harming
+"So I put thinking of sensuality, thinking of ill will, and thinking of harming
 in the first class. I put thinking of renunciation, thinking of non-ill-will,
 and thinking of non-harming in the second.
 
 ### The Unwholesome Class
 
 "Then, while I was heedful, ardent, and resolved, thinking of sensuality arose
-in me. I understood:
+in me. I understood: 'This thinking of sensuality has arisen in me. It leads to
+harming myself, to harming others, and to harming both. It blocks discernment,
+is on the side of distress, and does not lead to nibbāna.'
 
-'This thinking of sensuality has arisen in me. It leads to harming myself, to
-harming others, and to harming both. It blocks discernment, is on the side of
-distress, and does not lead to quenching.'
-
-When I reflected, 'It leads to harming myself,' it subsided. When I
-reflected, 'It leads to harming others,' it subsided. When I reflected, 'It
-leads to harming both,' it subsided. When I reflected, 'It blocks discernment,
-is on the side of distress, and does not lead to quenching,' it subsided. So
+"When I reflected, 'It leads to harming myself,' it subsided. When I reflected,
+'It leads to harming others,' it subsided. When I reflected, 'It leads to
+harming both,' it subsided. When I reflected, 'It blocks discernment, is on the
+side of distress, and does not lead to nibbāna,' it subsided. So, bhikkhus,
 whenever thinking of sensuality arose in me, I abandoned it, drove it out, and
 brought it to an end.
 
-The same was true for thinking of ill will and thinking of harming.
+"Then, while I was heedful, ardent, and resolved, thinking of ill will arose in
+me. I understood: 'This thinking of ill will has arisen in me. It leads to
+harming myself, to harming others, and to harming both. It blocks discernment,
+is on the side of distress, and does not lead to nibbāna.'
+
+"When I reflected, 'It leads to harming myself,' it subsided. When I reflected,
+'It leads to harming others,' it subsided. When I reflected, 'It leads to
+harming both,' it subsided. When I reflected, 'It blocks discernment, is on the
+side of distress, and does not lead to nibbāna,' it subsided. So, bhikkhus,
+whenever thinking of ill will arose in me, I abandoned it, drove it out, and
+brought it to an end.
+
+"Then, while I was heedful, ardent, and resolved, thinking of harming arose in
+me. I understood: 'This thinking of harming has arisen in me. It leads to
+harming myself, to harming others, and to harming both. It blocks discernment,
+is on the side of distress, and does not lead to nibbāna.'
+
+"When I reflected, 'It leads to harming myself,' it subsided. When I reflected,
+'It leads to harming others,' it subsided. When I reflected, 'It leads to
+harming both,' it subsided. When I reflected, 'It blocks discernment, is on the
+side of distress, and does not lead to nibbāna,' it subsided. So, bhikkhus,
+whenever thinking of harming arose in me, I abandoned it, drove it out, and
+brought it to an end.
 
 ### The Inclination of the Heart
 
 "Whatever a bhikkhu frequently thinks and ponders, toward that the heart
 inclines.
 
-If a bhikkhu frequently thinks and ponders thinking of sensuality, thinking of
-renunciation is let go, thinking of sensuality is made much of, and the
-heart inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of sensuality, they have
+let go of thinking of renunciation and made much of thinking of sensuality, and
+their heart inclines toward thinking of sensuality.
 
-If a bhikkhu frequently thinks and ponders thinking of ill will, thinking of
-non-ill-will is let go, thinking of ill will is made much of, and the heart
-inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of ill will, they have let
+go of thinking of non-ill-will and made much of thinking of ill will, and their
+heart inclines toward thinking of ill will.
 
-If a bhikkhu frequently thinks and ponders thinking of harming, thinking of
-non-harming is let go, thinking of harming is made much of, and the heart
-inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of harming, they have let
+go of thinking of non-harming and made much of thinking of harming, and their
+heart inclines toward thinking of harming.
 
 ### The First Cowherd Simile
 
 "Suppose, bhikkhus, in the last month of the rainy season, in autumn, when the
 crops are thick, a cowherd were guarding the cattle. They would rap them here
-and there with a stick, turn them back, hem them in, and keep them out.
+and there with a stick, turn them back, hem them in, and hold them off. Why is
+that? Because the cowherd sees what could come of it: being beaten, tied up,
+fined, or blamed.
 
-Why is that?
-
-Because they would see what could happen: a beating, a binding, a fine, or
-blame.
-
-In the same way, I saw in unwholesome things the drawback, the low side, and
-the corruption; and in wholesome things, in renunciation, the benefit and the
-side of cleansing.
+"In the same way, bhikkhus, I saw in unwholesome things the drawback, the low
+side, and the corruption; and in wholesome things I saw the benefit of
+renunciation, the side of cleansing.
 
 ### The Wholesome Class
 
-"Then, while I was heedful, ardent, and resolved, thinking of renunciation
-arose in me. I understood:
+"Then, while I was heedful, ardent, and resolved, thinking of renunciation arose
+in me. I understood: 'This thinking of renunciation has arisen in me. It does
+not lead to harming myself, to harming others, or to harming both. It nourishes
+discernment, is on the side of non-distress, and leads to nibbāna.'
 
-'This thinking of renunciation has arisen in me. It does not lead to harming
-myself, to harming others, or to harming both. It nourishes discernment, is on
-the side of non-distress, and leads to quenching.'
+"Even if I kept thinking and pondering this all night, bhikkhus, I saw no danger
+in that. Even if I kept thinking and pondering this all day, I saw no danger in
+that. Even if I kept thinking and pondering this all night and day, I saw no
+danger in that.
 
-If I kept thinking and pondering this all night, I saw no danger in that. If I
-kept thinking and pondering this all day, I saw no danger in that. If I kept
-thinking and pondering this all night and day, I saw no danger in that.
+"Still, if I were to keep thinking and pondering too long, my body would become
+tired. When the body is tired, the heart becomes strained. When the heart is
+strained, it is far from collectedness. So, bhikkhus, I stilled the heart
+inwardly, settled it down, made it single, and brought it into collectedness.
+Why is that? So that my heart would not become strained.
 
-Still, if I were to keep thinking and pondering too long, my body would become
-tired. When the body is tired, the heart becomes strained. When the
-heart is strained, it is far from collectedness. So I stilled the
-heart inwardly, settled it down, made it direct, and brought it into
-collectedness.
+"Then, while I was heedful, ardent, and resolved, thinking of non-ill-will arose
+in me. I understood: 'This thinking of non-ill-will has arisen in me. It does
+not lead to harming myself, to harming others, or to harming both. It nourishes
+discernment, is on the side of non-distress, and leads to nibbāna.'
 
-Why is that?
+"Even if I kept thinking and pondering this all night, bhikkhus, I saw no danger
+in that. Even if I kept thinking and pondering this all day, I saw no danger in
+that. Even if I kept thinking and pondering this all night and day, I saw no
+danger in that.
 
-So that the heart would not become strained.
+"Still, if I were to keep thinking and pondering too long, my body would become
+tired. When the body is tired, the heart becomes strained. When the heart is
+strained, it is far from collectedness. So, bhikkhus, I stilled the heart
+inwardly, settled it down, made it single, and brought it into collectedness.
+Why is that? So that my heart would not become strained.
 
-The same was true for thinking of non-ill-will and thinking of non-harming.
+"Then, while I was heedful, ardent, and resolved, thinking of non-harming arose
+in me. I understood: 'This thinking of non-harming has arisen in me. It does not
+lead to harming myself, to harming others, or to harming both. It nourishes
+discernment, is on the side of non-distress, and leads to nibbāna.'
+
+"Even if I kept thinking and pondering this all night, bhikkhus, I saw no danger
+in that. Even if I kept thinking and pondering this all day, I saw no danger in
+that. Even if I kept thinking and pondering this all night and day, I saw no
+danger in that.
+
+"Still, if I were to keep thinking and pondering too long, my body would become
+tired. When the body is tired, the heart becomes strained. When the heart is
+strained, it is far from collectedness. So, bhikkhus, I stilled the heart
+inwardly, settled it down, made it single, and brought it into collectedness.
+Why is that? So that my heart would not become strained.
 
 ### The Inclination of the Heart, Again
 
 "Whatever a bhikkhu frequently thinks and ponders, toward that the heart
 inclines.
 
-If a bhikkhu frequently thinks and ponders thinking of renunciation, thinking
-of sensuality is let go, thinking of renunciation is made much of, and the
-heart inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of renunciation, they have
+let go of thinking of sensuality and made much of thinking of renunciation, and
+their heart inclines toward thinking of renunciation.
 
-If a bhikkhu frequently thinks and ponders thinking of non-ill-will, thinking
-of ill will is let go, thinking of non-ill-will is made much of, and the
-heart inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of non-ill-will, they have
+let go of thinking of ill will and made much of thinking of non-ill-will, and
+their heart inclines toward thinking of non-ill-will.
 
-If a bhikkhu frequently thinks and ponders thinking of non-harming, thinking of
-harming is let go, thinking of non-harming is made much of, and the heart
-inclines that way.
+"If a bhikkhu frequently thinks and ponders thinking of non-harming, they have
+let go of thinking of harming and made much of thinking of non-harming, and
+their heart inclines toward thinking of non-harming.
 
 ### The Second Cowherd Simile
 
 "Suppose, bhikkhus, in the last month of the hot season, when all the crops had
-been gathered into the villages, a cowherd were guarding the cattle. Whether at
-the root of a tree or out in the open, they would only need to remember: 'Those
-are the cattle.'
+been gathered in near the villages, a cowherd were guarding the cattle. Whether
+at the root of a tree or out in the open, they would only need to remember:
+'Those are the cattle.'
 
-In the same way, I only needed to remember: 'These things are here.'
+"In the same way, bhikkhus, I only needed to remember: 'These things are here.'
 
 ### Jhāna and the Three Knowledges
 
-"My energy was aroused and unflagging, remembering was established and did not
-slip, the body was tranquil and undisturbed, and the heart was
-well collected and direct.
+"My energy was aroused and unflagging, bhikkhus, remembering was established and
+did not slip, the body was tranquil and undisturbed, and the heart was well
+collected and direct.
 
-Quite secluded from sensuality, secluded from unwholesome things, I entered
-and remained in the first mental theme, with thinking and pondering, and with
-joy and satisfaction born of seclusion.
+"Quite secluded from sensuality, secluded from unwholesome things, I entered and
+remained in the first mental theme, with thinking and pondering, and with joy
+and satisfaction born of seclusion.
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, I entered and remained in the second mental theme,
-without thinking and pondering, with joy and satisfaction born of
-collectedness.
+"With the subsiding of thinking and pondering, with inner clarity and singleness
+of heart, I entered and remained in the second mental theme, without thinking
+and pondering, with joy and satisfaction born of collectedness.
 
-With the fading of joy, I remained in dynamic balance, remembering and
-clearly knowing, and I experienced satisfaction in the body. I entered and
-remained in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+"With the fading of joy, I remained in dynamic balance, remembering and clearly
+knowing, and I experienced satisfaction in the body. I entered and remained in
+the third mental theme, of which the noble ones say: 'Someone with dynamic
+balance and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
+"With the abandoning of satisfaction and dissatisfaction, and with the earlier
 ending of gladness and distress, I entered and remained in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-With the heart well collected, purified, bright, stainless, free
-from corruption, pliable, workable, steady, and unshakable, I inclined it
-toward recollecting past lives. I recollected many kinds of past lives, with
-their aspects and particulars.
+"With the heart well collected, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I inclined it toward
+recollecting past lives. I recollected many kinds of past lives: one birth, two
+births, three births, four, five, ten, twenty, thirty, forty, fifty, a hundred,
+a thousand, a hundred thousand; many eons of world-contraction, many eons of
+world-expansion, many eons of world-contraction and expansion. 'There I was
+named this, of such a clan, with such an appearance; that was my food, that was
+how I experienced pleasure and pain, that was the span of my life. Passing away
+from there, I was reborn elsewhere. There too I was named this, of such a clan,
+with such an appearance; that was my food, that was how I experienced pleasure
+and pain, that was the span of my life. Passing away from there, I was reborn
+here.' That is how I recollected many kinds of past lives, with their aspects
+and particulars.
 
-This was the first knowledge I attained in the first watch of the night.
-Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone heedful, ardent, and resolved.
+"This was the first clear knowledge I attained in the first watch of the night.
+Ignorance was dispelled, clear knowledge arose; darkness was dispelled, light
+arose, as happens for someone heedful, ardent, and resolved.
 
-With the heart well collected, purified, bright, stainless, free
-from corruption, pliable, workable, steady, and unshakable, I inclined it
-toward the knowledge of the passing away and reappearance of beings. With the
-purified divine eye, surpassing the human, I saw beings passing away and
+"With the heart well collected, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I inclined it toward the
+knowledge of the passing away and reappearance of beings. With the purified
+divine eye, surpassing the human, I saw beings passing away and reappearing, low
+and high, beautiful and ugly, in good destinations and bad destinations. I
+understood beings as moving on according to their actions: 'These beings did bad
+things by body, speech, and mind. They criticized the noble ones, held wrong
+view, and acted from wrong view. When the body broke up, after death, they were
+reborn in a plane of loss, a bad destination, the underworld, hell. But these
+beings did good things by body, speech, and mind. They did not criticize the
+noble ones, held right view, and acted from right view. When the body broke up,
+after death, they were reborn in a good destination, a heavenly world.' So, with
+the purified divine eye, surpassing the human, I saw beings passing away and
 reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations. I understood beings as moving on according to their actions.
+destinations, and I understood them as moving on according to their actions.
 
-This was the second knowledge I attained in the middle watch of the night.
-Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone heedful, ardent, and resolved.
+"This was the second clear knowledge I attained in the middle watch of the
+night. Ignorance was dispelled, clear knowledge arose; darkness was dispelled,
+light arose, as happens for someone heedful, ardent, and resolved.
 
-With the heart well collected, purified, bright, stainless, free
-from corruption, pliable, workable, steady, and unshakable, I inclined it
-toward the knowledge of the wearing away of the outflows.
+"With the heart well collected, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I inclined it toward the
+knowledge of the wearing away of the outflows.
 
-I directly understood as it really is: 'This is dissatisfaction.' I directly
-understood as it really is: 'This is the arising of dissatisfaction.' I
-directly understood as it really is: 'This is the quenching of
-dissatisfaction.' I directly understood as it really is: 'This is the method of
-practice leading to the quenching of dissatisfaction.'
-
-I directly understood as it really is: 'These are the outflows.' I directly
-understood as it really is: 'This is the arising of the outflows.' I directly
-understood as it really is: 'This is the quenching of the outflows.' I
+"I directly understood as it really is: 'This is dissatisfaction.' I directly
+understood as it really is: 'This is the origin of dissatisfaction.' I directly
+understood as it really is: 'This is the quenching of dissatisfaction.' I
 directly understood as it really is: 'This is the method of practice leading to
-the quenching of the outflows.'
+the quenching of dissatisfaction.'
 
-Knowing and seeing in this way, the heart was released from the outflow of
+"I directly understood as it really is: 'These are the outflows.' I directly
+understood as it really is: 'This is the origin of the outflows.' I directly
+understood as it really is: 'This is the quenching of the outflows.' I directly
+understood as it really is: 'This is the method of practice leading to the
+quenching of the outflows.'
+
+"Knowing and seeing in this way, the heart was released from the outflow of
 sensuality, from the outflow of becoming, and from the outflow of ignorance.
 When it was released, there came the knowledge: 'It is released.' I directly
-understood: 'Birth is worn away, the holy life has been lived, what had
-to be done has been done, there is no more of this state of being.'
+understood: 'Birth is worn away, the holy life has been lived, what had to be
+done has been done, there is no more of this state of being.'
 
-This was the third knowledge I attained in the last watch of the night.
-Ignorance was dispelled, knowledge arose; darkness was dispelled, light arose,
-as happens for someone heedful, ardent, and resolved.
+"This was the third clear knowledge I attained in the last watch of the night.
+Ignorance was dispelled, clear knowledge arose; darkness was dispelled, light
+arose, as happens for someone heedful, ardent, and resolved.
 
 ### The Deer Simile
 
 "Suppose, bhikkhus, in a forest wilderness there were a great low-lying marsh,
 and a large herd of deer lived depending on it.
 
-Then a person might appear who wanted their harm, their hurt, and their lack of
-safety. They would close off the safe and secure path leading to delight, open
-up the bad path, set out the male decoy, and station the female decoy. In that
-way, in time, that great herd of deer would come to ruin and disaster.
+"Then a person might appear who wanted their harm, their hurt, and their lack of
+safety. They would close off the safe and secure path that leads to joy, open up
+the bad path, set out the male decoy, and station the female decoy. In that way,
+bhikkhus, in time, that great herd of deer would come to ruin and disaster.
 
-Then another person might appear who wanted their welfare, their good, and
-their safety. They would open the safe and secure path leading to delight,
-close off the bad path, remove the male decoy, and destroy the female decoy. In
-that way, in time, that great herd of deer would grow, increase, and reach
-fullness.
+"Then another person might appear who wanted that great herd's welfare, their
+good, and their safety. They would open the safe and secure path that leads to
+joy, close off the bad path, remove the male decoy, and destroy the female
+decoy. In that way, bhikkhus, in time, that great herd of deer would grow,
+increase, and reach fullness.
 
-I have made this simile, bhikkhus, to make the meaning clear. And this is its
+"I have made this simile, bhikkhus, to make the meaning clear. And this is its
 meaning:
 
-'The great low-lying marsh' is a term for sensuality.
+"'The great low-lying marsh' is a term for sensuality.
 
-'The large herd of deer' is a term for beings.
+"'The large herd of deer' is a term for beings.
 
-'The person who wants their harm, hurt, and lack of safety' is a term for Māra
-the Evil One.
+"'The person who wants their harm, hurt, and lack of safety' is a term for Māra
+the Wicked One.
 
-'The bad path' is a term for the wrong eightfold path, that is: wrong view,
+"'The bad path' is a term for the wrong eightfold path, that is: wrong view,
 wrong attitude, wrong speech, wrong action, wrong livelihood, wrong effort,
 wrong remembering, and wrong collectedness.
 
-'The male decoy' is a term for relishing and passion.
+"'The male decoy' is a term for relishing and passion.
 
-'The female decoy' is a term for ignorance.
+"'The female decoy' is a term for ignorance.
 
-'The person who wants their welfare, good, and safety' is a term for the
+"'The person who wants their welfare, good, and safety' is a term for the
 Tathāgata, the arahant, the fully awakened Buddha.
 
-'The safe and secure path leading to delight' is a term for the noble
-eightfold path, that is: right view, right attitude, right speech, right
-action, right livelihood, right effort, right remembering, and right
-collectedness.
+"'The safe and secure path that leads to joy' is a term for the noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-So, bhikkhus, I have opened the safe and secure path leading to delight. I have
+"So, bhikkhus, I have opened the safe and secure path that leads to joy. I have
 closed off the bad path. I have removed the male decoy and destroyed the female
 decoy.
 
 ### The Instruction
 
-"Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness toward them, has been done for you by me.
+"Whatever should be done for disciples by a teacher who seeks their welfare and
+cares for them, out of care, has been done for you by me.
 
-Here are these roots of trees, bhikkhus; here are these empty huts. Think like
-this, bhikkhus; do not be heedless; do not later become regretful. This is
-our instruction to you."
+"Here are these roots of trees, bhikkhus; here are these empty huts. Think like
+this, bhikkhus; do not be heedless; do not later become regretful. This is our
+instruction to you."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
+
+The ninth discourse is finished.

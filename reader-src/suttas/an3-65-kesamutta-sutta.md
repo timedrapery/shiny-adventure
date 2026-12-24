@@ -7,7 +7,7 @@
 
 *AN 3.65, the Kesamutta Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,796 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,195 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -33,7 +33,7 @@ When teachers disagree, how can you tell which ways of acting lead to harm and w
 
 ### Main point
 
-Tradition, reports, scripture, reasoning, a speaker's skill, and loyalty to a teacher are not enough on their own. Look instead at what a way of acting does when you practice it. Give up what leads to harm, which the text calls unwholesome, and develop what leads to welfare and happiness, which it calls wholesome.
+Tradition, reports, scripture, reasoning, a speaker's skill, and loyalty to a teacher are not enough on their own. Look instead at what a way of acting does when you practice it. Give up what leads to harm, which the text calls unwholesome, and develop what leads to welfare and satisfaction, which it calls wholesome.
 
 ### Reading tip
 
@@ -63,86 +63,95 @@ The text does not say that reasoning, tradition, or your own judgment are worthl
 
 ### The Setting
 
-So I have heard. At one time the Buddha was wandering in the land of the
-Kosalans together with a large Saṅgha of bhikkhus when he arrived at a town of
-the Kālāmas called Kesamutta.
+So I heard. At one time the Buddha was wandering in the land of the Kosalans
+together with a large Saṅgha of bhikkhus, and he arrived at a town of the
+Kālāmas named Kesamutta.
 
-The Kālāmas of Kesamutta heard: "The renunciant Gotama — a Sakyan, gone forth
-from a Sakyan family — has arrived at Kesamutta. This good report has spread
-about that Blessed One: 'He is indeed the Buddha, the arahant, perfectly
-and fully awakened...' It is good to see such arahants."
+The Kālāmas of Kesamutta heard: "Sirs, it seems the renunciant Gotama, a Sakyan
+son who went forth from a Sakyan clan, has arrived at Kesamutta. He has this
+good reputation: 'That Blessed One is the arahant, the fully awakened Buddha,
+accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
+guide for those fit for training, teacher of gods and humans, awakened,
+blessed.' He has realized with his own higher knowing this world, with its
+devas, Māras, and Brahmās, this population with its renunciants and brahmins,
+its gods and humans, and he makes it known. He teaches a Dhamma that is good in
+the beginning, good in the middle, and good in the end, meaningful and well
+phrased. He proclaims a holy life that is entirely complete and pure. It is good
+to see such arahants."
 
-The Kālāmas of Kesamutta went to the Buddha. Some bowed and sat to one
-side; some exchanged friendly greetings and polite conversation and sat to one
-side; some raised cupped palms toward the Buddha and sat to one side; some
-announced their name and clan and sat to one side; some sat to one side in
-silence. Seated to one side, the Kālāmas of Kesamutta said to the Buddha:
+Then the Kālāmas of Kesamutta went to the Buddha. Some bowed to the Buddha and
+sat down to one side. Some exchanged greetings with him and, when the friendly
+and polite conversation was over, sat down to one side. Some raised their joined
+palms toward the Buddha and sat down to one side. Some announced their name and
+clan and sat down to one side. Some kept silent and sat down to one side. Seated
+to one side, the Kālāmas of Kesamutta said to the Buddha:
 
 ### The Kālāmas' Uncertainty
 
 "Bhante, there are some renunciants and brahmins who come to Kesamutta. They
 explain and illuminate only their own doctrine, while they attack, belittle,
-disparage, and mock the doctrines of others. Then other renunciants and brahmins
-come to Kesamutta, and they too explain and illuminate only their own doctrine,
-while they attack, belittle, disparage, and mock the doctrines of others.
-Bhante, we are left with doubt and uncertainty: which of these venerable
+disparage, and mock the doctrines of others. Then, Bhante, other renunciants and
+brahmins come to Kesamutta, and they too explain and illuminate only their own
+doctrine, while they attack, belittle, disparage, and mock the doctrines of
+others. Bhante, we are left with doubt and uncertainty: which of these venerable
 renunciants and brahmins speaks the truth, and which speaks falsely?"
 
-"It is right, Kālāmas, for you to doubt — right for you to be uncertain. You
+"It is right for you to doubt, Kālāmas. It is right for you to be uncertain. You
 have become uncertain about something genuinely uncertain.
 
 ### The Ten Criteria
 
-Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
+"Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
 not go by the apparent competence of a speaker; and do not think 'This
 renunciant is our teacher.'
 
-But when you know for yourselves: 'These things are unwholesome, blameworthy,
-criticized by those with discernment; when taken up and undertaken they lead to
-harm and dissatisfaction' — then give them up.
+"But when you know for yourselves: 'These things are unwholesome, these things
+are blameworthy, these things are criticized by those with discernment, and
+these things, when taken up and undertaken, lead to harm and dissatisfaction,'
+then, Kālāmas, give them up.
 
 ### The Three Roots of Harm
 
-What do you think, Kālāmas — does greed arise within a person for their welfare
+"What do you think, Kālāmas? Does greed arise within a person for their welfare
 or for their harm?"
 
 "For their harm, Bhante."
 
-"When greed seizes a person and takes over their heart, they kill living
-creatures, take what is not given, go to another's partner, speak falsely, and
-encourage others to do likewise. That brings them long-lasting harm and
-dissatisfaction."
+"When greed seizes a person and takes over their heart, Kālāmas, they kill
+living creatures, take what is not given, go to another's partner, speak
+falsely, and encourage others to do likewise. That brings them long-lasting harm
+and dissatisfaction."
 
 "Yes, Bhante."
 
-"What do you think, Kālāmas — does aversion arise within a person for their
+"What do you think, Kālāmas? Does aversion arise within a person for their
 welfare or for their harm?"
 
 "For their harm, Bhante."
 
-"When aversion seizes a person and takes over their heart, they kill
+"When aversion seizes a person and takes over their heart, Kālāmas, they kill
 living creatures, take what is not given, go to another's partner, speak
-falsely, and encourage others to do likewise. That brings them long-lasting
-harm and dissatisfaction."
+falsely, and encourage others to do likewise. That brings them long-lasting harm
+and dissatisfaction."
 
 "Yes, Bhante."
 
-"What do you think, Kālāmas — does delusion arise within a person for their
+"What do you think, Kālāmas? Does delusion arise within a person for their
 welfare or for their harm?"
 
 "For their harm, Bhante."
 
-"When delusion seizes a person and takes over their heart, they kill
+"When delusion seizes a person and takes over their heart, Kālāmas, they kill
 living creatures, take what is not given, go to another's partner, speak
-falsely, and encourage others to do likewise. That brings them long-lasting
-harm and dissatisfaction."
+falsely, and encourage others to do likewise. That brings them long-lasting harm
+and dissatisfaction."
 
 "Yes, Bhante."
 
-"What do you think, Kālāmas — are these things wholesome or unwholesome?"
+"What do you think, Kālāmas? Are these things wholesome or unwholesome?"
 
 "Unwholesome, Bhante."
 
@@ -157,52 +166,71 @@ harm and dissatisfaction."
 "When taken up and undertaken, do they lead to harm and dissatisfaction, or not?
 How do you see this?"
 
-"When taken up and undertaken, they lead to harm and dissatisfaction. That is
-how we see it."
+"When taken up and undertaken, Bhante, they lead to harm and dissatisfaction.
+That is how we see it."
 
 "So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmission; do
 not go by lineage; do not go by hearsay; do not go by scriptural authority; do
 not go by logical argumentation; do not go by inference; do not go by thinking
 through the apparent reasons; do not go by agreeing with a view after reflecting
 on it; do not go by the apparent competence of a speaker; and do not think "This
-renunciant is our teacher." But when you know for yourselves — "These things are
-unwholesome, blameworthy, criticized by those with discernment; when taken up
-and undertaken they lead to harm and dissatisfaction" — then give them up.' That
-is what I said, and this is why I said it.
+renunciant is our teacher." But when you know for yourselves: "These things are
+unwholesome, these things are blameworthy, these things are criticized by those
+with discernment, and these things, when taken up and undertaken, lead to harm
+and dissatisfaction," then, Kālāmas, give them up.' That is what I said, and
+this is why I said it.
 
 ### The Three Roots of Welfare
 
-Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
+"Come, Kālāmas. Do not go by oral transmission; do not go by lineage; do not go
 by hearsay; do not go by scriptural authority; do not go by logical
 argumentation; do not go by inference; do not go by thinking through the
 apparent reasons; do not go by agreeing with a view after reflecting on it; do
 not go by the apparent competence of a speaker; and do not think 'This
 renunciant is our teacher.'
 
-But when you know for yourselves: 'These things are wholesome, blameless,
-praised by those with discernment; when taken up and undertaken they lead to
-welfare and happiness' — then take them up and live accordingly.
+"But when you know for yourselves: 'These things are wholesome, these things are
+blameless, these things are praised by those with discernment, and these things,
+when taken up and undertaken, lead to welfare and satisfaction,' then, Kālāmas,
+take them up and live accordingly.
 
-What do you think, Kālāmas — does non-greed arise within a person for their
+"What do you think, Kālāmas? Does non-greed arise within a person for their
 welfare or for their harm?"
 
 "For their welfare, Bhante."
 
-"When a person is free of greed, it does not overwhelm or take over their
-heart. They do not kill living creatures, take what is not given, go to
+"When a person is free of greed, Kālāmas, it does not seize them or take over
+their heart. They do not kill living creatures, take what is not given, go to
 another's partner, speak falsely, or encourage others to do likewise. That
-brings them long-lasting welfare and happiness."
+brings them long-lasting welfare and satisfaction."
 
 "Yes, Bhante."
 
-"What do you think, Kālāmas — does non-aversion arise within a person for
-their welfare or for their harm? ... Does non-delusion arise within a person
-for their welfare or for their harm? ... Is that for their long-lasting welfare
-and happiness?"
+"What do you think, Kālāmas? Does non-aversion arise within a person for their
+welfare or for their harm?"
+
+"For their welfare, Bhante."
+
+"When a person is free of aversion, Kālāmas, it does not seize them or take over
+their heart. They do not kill living creatures, take what is not given, go to
+another's partner, speak falsely, or encourage others to do likewise. That
+brings them long-lasting welfare and satisfaction."
 
 "Yes, Bhante."
 
-"What do you think, Kālāmas — are these things wholesome or unwholesome?"
+"What do you think, Kālāmas? Does non-delusion arise within a person for their
+welfare or for their harm?"
+
+"For their welfare, Bhante."
+
+"When a person is free of delusion, Kālāmas, it does not seize them or take over
+their heart. They do not kill living creatures, take what is not given, go to
+another's partner, speak falsely, or encourage others to do likewise. That
+brings them long-lasting welfare and satisfaction."
+
+"Yes, Bhante."
+
+"What do you think, Kālāmas? Are these things wholesome or unwholesome?"
 
 "Wholesome, Bhante."
 
@@ -214,101 +242,111 @@ and happiness?"
 
 "Praised by those with discernment, Bhante."
 
-"When taken up and undertaken, do they lead to welfare and happiness, or not?"
+"When taken up and undertaken, do they lead to welfare and satisfaction, or not?
+How do you see this?"
 
-"When taken up and undertaken, they lead to welfare and happiness. That is how
-we see it."
+"When taken up and undertaken, Bhante, they lead to welfare and satisfaction.
+That is how we see it."
 
-"So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmission...
-and do not think "This renunciant is our teacher." But when you know for
-yourselves — "These things are wholesome, blameless, praised by those with
-discernment; when taken up and undertaken they lead to welfare and happiness"
-— then take them up and live accordingly.' That is what I said, and this is
-why I said it.
+"So, Kālāmas, when I said: 'Come, Kālāmas. Do not go by oral transmission; do
+not go by lineage; do not go by hearsay; do not go by scriptural authority; do
+not go by logical argumentation; do not go by inference; do not go by thinking
+through the apparent reasons; do not go by agreeing with a view after reflecting
+on it; do not go by the apparent competence of a speaker; and do not think "This
+renunciant is our teacher." But when you know for yourselves: "These things are
+wholesome, these things are blameless, these things are praised by those with
+discernment, and these things, when taken up and undertaken, lead to welfare and
+satisfaction," then, Kālāmas, take them up and live accordingly.' That is what I
+said, and this is why I said it.
 
 ### Friendliness, Kindness, Gladness for Others, and Dynamic Balance
 
-Kālāmas, that noble disciple — free of coveting, free of ill will, unconfused,
-clearly knowing and remembering — pervades one direction with a heart filled
-with friendliness, then the second, then the third, then the fourth. In the
-same way above, below, across, everywhere, for all as for themselves, they
-keep pervading the entire world with a heart filled with friendliness: vast,
-expansive, measureless, without enmity and without ill will.
+"Kālāmas, that noble disciple, free of coveting and free of ill will in this
+way, unconfused, clearly knowing and remembering, pervades one direction with a
+heart filled with friendliness, then the second, then the third, then the
+fourth. In the same way above, below, across, everywhere, for all as for
+themselves, they keep pervading the entire world with a heart filled with
+friendliness: vast, expansive, measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with kindness toward others,
-then the second, then the third, then the fourth. In the same way above,
-below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with kindness toward others: vast,
-expansive, measureless, without enmity and without ill will.
+"They pervade one direction with a heart filled with kindness toward others,
+then the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with kindness toward others: vast, expansive,
+measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with gladness for others, then
+"They pervade one direction with a heart filled with gladness for others, then
 the second, then the third, then the fourth. In the same way above, below,
 across, everywhere, for all as for themselves, they keep pervading the entire
 world with a heart filled with gladness for others: vast, expansive,
 measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with dynamic balance, then the
+"They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,
-everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with dynamic balance: vast, expansive, measureless,
-without enmity and without ill will.
+everywhere, for all as for themselves, they keep pervading the entire world with
+a heart filled with dynamic balance: vast, expansive, measureless, without
+enmity and without ill will.
 
 ### The Four Consolations
 
-Kālāmas, that noble disciple with a heart free of enmity, free of ill will,
-uncorrupted and pure, wins four consolations in this very life.
+"Kālāmas, that noble disciple, with a heart free of enmity, free of ill will,
+uncorrupted and pure in this way, has won four consolations in this very life.
 
-'If there is another world, and if good and bad actions do bear fruit and
-result — then when this body breaks up, after death, I will be reborn in a good
-destination, a heavenly world.' This is the first consolation won.
+"'If there is another world, and if good and bad actions do bear fruit and
+result, then when this body breaks up, after death, I will be reborn in a good
+destination, a heavenly world.' This is the first consolation they have won.
 
-'If there is no other world, and if good and bad actions do not bear fruit and
-result — then in this very life I keep myself free of enmity, free of ill will,
-untroubled and happy.' This is the second consolation won.
+"'If there is no other world, and if good and bad actions do not bear fruit and
+result, then in this very life I keep myself free of enmity, free of ill will,
+untroubled and happy.' This is the second consolation they have won.
 
-'If bad things do come to those who do bad — I have no harmful intention toward
+"'If bad things do come to those who do bad, I have no harmful intention toward
 anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
-the third consolation won.
+the third consolation they have won.
 
-'If bad things do not come to those who do bad — then I see myself pure on both
-sides.' This is the fourth consolation won.
+"'If bad things do not come to those who do bad, then I see myself pure on both
+sides.' This is the fourth consolation they have won.
 
-Kālāmas, that noble disciple with a heart free of enmity, free of ill will,
-uncorrupted and pure — they win these four consolations in this very life."
+"Kālāmas, that noble disciple, with a heart free of enmity, free of ill will,
+uncorrupted and pure in this way, has won these four consolations in this very
+life."
 
-"That is exactly so, Blessed One. That is exactly so, Well-Departed One.
-Bhante, that noble disciple with a heart free of enmity, free of ill will,
-uncorrupted and pure, wins four consolations in this very life.
+"That is so, Blessed One! That is so, Sugata! Bhante, that noble disciple, with
+a heart free of enmity, free of ill will, uncorrupted and pure in this way, has
+won four consolations in this very life.
 
-'If there is another world, and if good and bad actions do bear fruit and
-result — then when this body breaks up, after death, I will be reborn in a good
-destination, a heavenly world.' This is the first consolation won.
+"'If there is another world, and if good and bad actions do bear fruit and
+result, then when this body breaks up, after death, I will be reborn in a good
+destination, a heavenly world.' This is the first consolation they have won.
 
-'If there is no other world, and if good and bad actions do not bear fruit and
-result — then in this very life I keep myself free of enmity, free of ill will,
-untroubled and happy.' This is the second consolation won.
+"'If there is no other world, and if good and bad actions do not bear fruit and
+result, then in this very life I keep myself free of enmity, free of ill will,
+untroubled and happy.' This is the second consolation they have won.
 
-'If bad things do come to those who do bad — I have no harmful intention toward
+"'If bad things do come to those who do bad, I have no harmful intention toward
 anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
-the third consolation won.
+the third consolation they have won.
 
-'If bad things do not come to those who do bad — then I see myself pure on both
-sides.' This is the fourth consolation won.
+"'If bad things do not come to those who do bad, then I see myself pure on both
+sides.' This is the fourth consolation they have won.
 
-Bhante, that noble disciple with a heart free of enmity, free of ill will,
-uncorrupted and pure — they win these four consolations in this very life.
+"Bhante, that noble disciple, with a heart free of enmity, free of ill will,
+uncorrupted and pure in this way, has won these four consolations in this very
+life.
 
 ### Going for Refuge
 
-Excellent, Bhante! Excellent! ... Bhante, we go to the Buddha for refuge, and
-to the Dhamma and the Bhikkhu Saṅgha. May the Buddha receive us as lay
-followers who have gone for refuge from this day forward for as long as life
-lasts."
+"Excellent, Bhante! Excellent, Bhante! Just as if someone were to set upright
+what had been overturned, reveal what was hidden, point out the way to someone
+who was lost, or hold up an oil lamp in the dark so that those with eyes could
+see forms, so too the Buddha has made the Dhamma clear in many ways. We go for
+refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. May the
+Buddha remember us as lay followers who have gone for refuge from this day for
+life."
 
 The fifth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (31)</summary>
+<summary>Words used in this translation (34)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -316,8 +354,6 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
-<dt><dfn>bhikkhu</dfn></dt>
-<dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>Blessed One</dfn></dt>
@@ -326,6 +362,8 @@ The fifth discourse is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
+<dt><dfn>conduct</dfn></dt>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>consolation</dfn></dt>
 <dd>A practical reassurance that holds up however a disputed question turns out, such as what happens after death. It does not settle the question.</dd>
 <dt><dfn>delusion</dfn></dt>
@@ -346,6 +384,10 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;lobha&quot;: I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
+<dt><dfn>higher knowing</dfn></dt>
+<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
+<dt><dfn>holy life</dfn></dt>
+<dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ill will</dfn></dt>
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>kindness toward others</dfn></dt>
@@ -362,6 +404,8 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>those with discernment</dfn></dt>
@@ -406,14 +450,14 @@ The fifth discourse is finished.
 </form>
 </section>
 
-<script type="application/json" id="reader-feedback-manifest">{"body_sha256": "0a6b56a9d1e07e67c6e92045c622e2c393bc86c877f7aff307368a63abeb898a", "categories": ["word", "sentence", "background", "awkward", "other"], "comprehension": {"editorial_status": "draft", "familiarity": {"ask": true, "options": [{"label": "New to these teachings", "value": "new"}, {"label": "Some familiarity", "value": "some"}, {"label": "Very familiar", "value": "very"}, {"label": "Prefer not to say", "value": "undisclosed"}], "prompt": "How familiar are you with these teachings?"}, "intro": "Three short questions, answered in your own words. There are no right or wrong answers. Your answers help the editors see what the translation actually communicates.", "questions": [{"id": "paraphrase", "prompt": "In your own words, what was this passage saying?", "role": "paraphrase"}, {"id": "deciding", "prompt": "The Kālāmas do not know which teachers to believe. What does the Buddha tell them to go by instead?", "role": "specific"}, {"id": "reread", "prompt": "Which wording, if any, made you stop and reread?", "role": "reread"}], "sha256": "fae04aef1c5c340317ac9d7461e06ae5885d83dcf1b8bcaac8741835ebac740d", "version": 1}, "contact_optin": false, "endpoint": null, "format": 1, "glossary": {"Bhante": {"term_id": "bhante", "version": "10bd23f9e0be"}, "Blessed One": {"term_id": null, "version": "28dba6c86704"}, "Dhamma": {"term_id": "dhamma", "version": "92e6078aacab"}, "Saṅgha": {"term_id": "sangha", "version": "44727eda96d4"}, "arahant": {"term_id": "arahant", "version": "08cd84a90b2a"}, "aversion": {"term_id": "dosa", "version": "a6ef7c0bf7cc"}, "bhikkhu": {"term_id": "bhikkhu", "version": "d184ce8ee186"}, "bhikkhus": {"term_id": null, "version": "2bf03fc3f3ae"}, "body": {"term_id": "kaya", "version": "ea0e7d727aab"}, "clearly knowing": {"term_id": "sampajano", "version": "214c63595b7b"}, "consolation": {"term_id": "assasa", "version": "2580b1a85972"}, "delusion": {"term_id": "moha", "version": "1ef40e71194b"}, "dissatisfaction": {"term_id": "dukkha", "version": "9bcd01e4c2f1"}, "doubt": {"term_id": "vicikiccha", "version": "3b0051ff44dc"}, "dynamic balance": {"term_id": "upekkha", "version": "3832db733408"}, "friendliness": {"term_id": "metta", "version": "35a39c8271f8"}, "gladness for others": {"term_id": "mudita", "version": "ccc1cfd3b598"}, "greed": {"term_id": "lobha", "version": "e77be570665a"}, "heart": {"term_id": "citta", "version": "8f3cd69c8c92"}, "ill will": {"term_id": "byapada", "version": "a97ec1aaf2a7"}, "kindness toward others": {"term_id": "karuna", "version": "0ab4d0182297"}, "noble disciple": {"term_id": "ariyasavaka", "version": "9e55d4bcfdbb"}, "non-aversion": {"term_id": "adosa", "version": "d00b4755dd00"}, "non-greed": {"term_id": "alobha", "version": "caf605d6a058"}, "refuge": {"term_id": "sarana", "version": "b9438f95c0c9"}, "remembering": {"term_id": "sati", "version": "940b5020d30a"}, "renunciants": {"term_id": null, "version": "7fa8b56a5f7e"}, "those with discernment": {"term_id": "vinnu", "version": "164850a7eabd"}, "unwholesome": {"term_id": "akusala", "version": "fd5642b9e0d4"}, "wholesome": {"term_id": "kusala", "version": "905acf6da393"}, "world": {"term_id": "loka", "version": "b77cb05d41ff"}}, "introduction": {"kind": "guide", "version": "c318817ab3ba"}, "page_path": "suttas/an3-65-kesamutta-sutta/", "passages": [{"fingerprint": "f91f19cd0403df6a", "id": "p001", "mapping": "mapped", "prefix": "So I have heard. At one time the Buddha ", "section": "The Setting", "terms": [{"basis": "glossary", "id": "sangha"}]}, {"fingerprint": "a8f6801ca402a335", "id": "p002", "mapping": "mapped", "prefix": "The Kālāmas of Kesamutta heard: \"The ren", "section": "The Setting", "terms": [{"basis": "glossary", "id": "arahant"}]}, {"fingerprint": "db2e3f1f9b44d5f9", "id": "p003", "mapping": "unmapped", "prefix": "The Kālāmas of Kesamutta went to the Bud", "section": "The Setting", "terms": []}, {"fingerprint": "00dcf0ac1d657ec3", "id": "p004", "mapping": "mapped", "prefix": "\"Bhante, there are some renunciants and ", "section": "The Kālāmas' Uncertainty", "terms": [{"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "vicikiccha"}]}, {"fingerprint": "9b9c5564da81ac40", "id": "p005", "mapping": "mapped", "prefix": "\"It is right, Kālāmas, for you to doubt ", "section": "The Kālāmas' Uncertainty", "terms": [{"basis": "glossary", "id": "vicikiccha"}]}, {"fingerprint": "541a2b9d9497e68b", "id": "p006", "mapping": "unmapped", "prefix": "Come, Kālāmas. Do not go by oral transmi", "section": "The Ten Criteria", "terms": []}, {"fingerprint": "3352bce4c76f7683", "id": "p007", "mapping": "mapped", "prefix": "But when you know for yourselves: 'These", "section": "The Ten Criteria", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "akusala"}]}, {"fingerprint": "67fbdf9cf16f30c3", "id": "p008", "mapping": "mapped", "prefix": "What do you think, Kālāmas — does greed ", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "lobha"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p009", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "31cecf4d4effbd5e", "id": "p010", "mapping": "mapped", "prefix": "\"When greed seizes a person and takes ov", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "lobha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p011", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "0971cbea010d0ad8", "id": "p012", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas — does avers", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dosa"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p013", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "4976c28821550766", "id": "p014", "mapping": "mapped", "prefix": "\"When aversion seizes a person and takes", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "dosa"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p015", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "82d1a03bf41db527", "id": "p016", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas — does delus", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "moha"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p017", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "4bd5388e3d316ff2", "id": "p018", "mapping": "mapped", "prefix": "\"When delusion seizes a person and takes", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "moha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p019", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "828c8341f6605cce", "id": "p020", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas — are these ", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "f187b44bd4fb1a22", "id": "p021", "mapping": "mapped", "prefix": "\"Unwholesome, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e016dc7de993ce6e", "id": "p022", "mapping": "unmapped", "prefix": "\"Blameworthy or blameless?\"", "section": "The Three Roots of Harm", "terms": []}, {"fingerprint": "4b8df719154347b8", "id": "p023", "mapping": "mapped", "prefix": "\"Blameworthy, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "44b9a27738e42d31", "id": "p024", "mapping": "mapped", "prefix": "\"Criticized or praised by those with dis", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}]}, {"fingerprint": "d668dad35c906c9f", "id": "p025", "mapping": "mapped", "prefix": "\"Criticized by those with discernment, B", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e1542b15af943eb0", "id": "p026", "mapping": "mapped", "prefix": "\"When taken up and undertaken, do they l", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}]}, {"fingerprint": "d6b827b1f6a4abbb", "id": "p027", "mapping": "mapped", "prefix": "\"When taken up and undertaken, they lead", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}]}, {"fingerprint": "ad8c9c865cb3a40b", "id": "p028", "mapping": "mapped", "prefix": "\"So, Kālāmas, when I said: 'Come, Kālāma", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "akusala"}]}, {"fingerprint": "541a2b9d9497e68b", "id": "p029", "mapping": "unmapped", "prefix": "Come, Kālāmas. Do not go by oral transmi", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "2e482eba92953d10", "id": "p030", "mapping": "mapped", "prefix": "But when you know for yourselves: 'These", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "8731177dfdf1627e", "id": "p031", "mapping": "mapped", "prefix": "What do you think, Kālāmas — does non-gr", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "alobha"}]}, {"fingerprint": "a90b6ae170f0c999", "id": "p032", "mapping": "mapped", "prefix": "\"For their welfare, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "eebbed6981f033d7", "id": "p033", "mapping": "mapped", "prefix": "\"When a person is free of greed, it does", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "lobha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p034", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "80d29e2050e9a12a", "id": "p035", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas — does non-a", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "adosa"}, {"basis": "glossary", "id": "moha"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p036", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "828c8341f6605cce", "id": "p037", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas — are these ", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "1c880ec60661c7ea", "id": "p038", "mapping": "mapped", "prefix": "\"Wholesome, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "kusala"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e016dc7de993ce6e", "id": "p039", "mapping": "unmapped", "prefix": "\"Blameworthy or blameless?\"", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "3bd7cef6cee58353", "id": "p040", "mapping": "mapped", "prefix": "\"Blameless, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "44b9a27738e42d31", "id": "p041", "mapping": "mapped", "prefix": "\"Criticized or praised by those with dis", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}]}, {"fingerprint": "5e7213a32a3975ba", "id": "p042", "mapping": "mapped", "prefix": "\"Praised by those with discernment, Bhan", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "cc9ad763895c4dae", "id": "p043", "mapping": "unmapped", "prefix": "\"When taken up and undertaken, do they l", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "5f50425a09246e20", "id": "p044", "mapping": "unmapped", "prefix": "\"When taken up and undertaken, they lead", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "6f1bb6e550a7a56f", "id": "p045", "mapping": "mapped", "prefix": "\"So, Kālāmas, when I said: 'Come, Kālāma", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "097ec0dd30fb4a20", "id": "p046", "mapping": "mapped", "prefix": "Kālāmas, that noble disciple — free of c", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "sampajano"}, {"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "metta"}, {"basis": "glossary", "id": "sati"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "1684763cb04434d7", "id": "p047", "mapping": "mapped", "prefix": "They pervade one direction with a heart ", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "karuna"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "ef01a51ab334e388", "id": "p048", "mapping": "mapped", "prefix": "They pervade one direction with a heart ", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "mudita"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "2c3a418bf09f31dc", "id": "p049", "mapping": "mapped", "prefix": "They pervade one direction with a heart ", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "upekkha"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "2664e1c6964c68bf", "id": "p050", "mapping": "mapped", "prefix": "Kālāmas, that noble disciple with a hear", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "eedef5d49e3c89a1", "id": "p051", "mapping": "mapped", "prefix": "'If there is another world, and if good ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "d5565555ff5d9df9", "id": "p052", "mapping": "mapped", "prefix": "'If there is no other world, and if good", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "d8a38bb1e1afa46b", "id": "p053", "mapping": "mapped", "prefix": "'If bad things do come to those who do b", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "5ff6aea330114bdc", "id": "p054", "mapping": "mapped", "prefix": "'If bad things do not come to those who ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "3ae86e5e57873d41", "id": "p055", "mapping": "mapped", "prefix": "Kālāmas, that noble disciple with a hear", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "96656a8335d548a0", "id": "p056", "mapping": "mapped", "prefix": "\"That is exactly so, Blessed One. That i", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "eedef5d49e3c89a1", "id": "p057", "mapping": "mapped", "prefix": "'If there is another world, and if good ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "d5565555ff5d9df9", "id": "p058", "mapping": "mapped", "prefix": "'If there is no other world, and if good", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "d8a38bb1e1afa46b", "id": "p059", "mapping": "mapped", "prefix": "'If bad things do come to those who do b", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "5ff6aea330114bdc", "id": "p060", "mapping": "mapped", "prefix": "'If bad things do not come to those who ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "8477566e5c90628c", "id": "p061", "mapping": "mapped", "prefix": "Bhante, that noble disciple with a heart", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "1e675fcf58cef027", "id": "p062", "mapping": "mapped", "prefix": "Excellent, Bhante! Excellent! ... Bhante", "section": "Going for Refuge", "terms": [{"basis": "glossary", "id": "bhikkhu"}, {"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "sarana"}, {"basis": "glossary", "id": "dhamma"}, {"basis": "glossary", "id": "sangha"}]}, {"fingerprint": "e656992c22eab55b", "id": "p063", "mapping": "unmapped", "prefix": "The fifth discourse is finished.", "section": "Going for Refuge", "terms": []}], "reader_note": "No name or email address is asked for. Feedback is collected through a Google Form run by the editors and read privately. It is used to find wording that is hard to follow and to decide what to revise. It never changes a translation by itself.", "reader_title": "How to Test a Teaching", "surface_key": "an3_65", "surface_label": "AN 3.65", "transport": {"form_action": "https://docs.google.com/forms/d/e/1FAIpQLSf7i3UIU3R7GcY9ihUz0C40cv_M0KwieYH2hZ6GGwKaXKaFJQ/formResponse", "kind": "google-form", "payload_field": "entry.1359254143"}}</script>
+<script type="application/json" id="reader-feedback-manifest">{"body_sha256": "52fb502f9c3c66abaf8e79b90751cc955da9eb6f7e4ba182f92289de220d0d66", "categories": ["word", "sentence", "background", "awkward", "other"], "comprehension": {"editorial_status": "draft", "familiarity": {"ask": true, "options": [{"label": "New to these teachings", "value": "new"}, {"label": "Some familiarity", "value": "some"}, {"label": "Very familiar", "value": "very"}, {"label": "Prefer not to say", "value": "undisclosed"}], "prompt": "How familiar are you with these teachings?"}, "intro": "Three short questions, answered in your own words. There are no right or wrong answers. Your answers help the editors see what the translation actually communicates.", "questions": [{"id": "paraphrase", "prompt": "In your own words, what was this passage saying?", "role": "paraphrase"}, {"id": "deciding", "prompt": "The Kālāmas do not know which teachers to believe. What does the Buddha tell them to go by instead?", "role": "specific"}, {"id": "reread", "prompt": "Which wording, if any, made you stop and reread?", "role": "reread"}], "sha256": "fae04aef1c5c340317ac9d7461e06ae5885d83dcf1b8bcaac8741835ebac740d", "version": 1}, "contact_optin": false, "endpoint": null, "format": 1, "glossary": {"Bhante": {"term_id": "bhante", "version": "10bd23f9e0be"}, "Blessed One": {"term_id": null, "version": "28dba6c86704"}, "Dhamma": {"term_id": "dhamma", "version": "92e6078aacab"}, "Saṅgha": {"term_id": "sangha", "version": "44727eda96d4"}, "arahant": {"term_id": "arahant", "version": "08cd84a90b2a"}, "aversion": {"term_id": "dosa", "version": "a6ef7c0bf7cc"}, "bhikkhus": {"term_id": null, "version": "2bf03fc3f3ae"}, "body": {"term_id": "kaya", "version": "ea0e7d727aab"}, "clearly knowing": {"term_id": "sampajano", "version": "214c63595b7b"}, "conduct": {"term_id": null, "version": "2ab4e2358ffc"}, "consolation": {"term_id": "assasa", "version": "2580b1a85972"}, "delusion": {"term_id": "moha", "version": "1ef40e71194b"}, "dissatisfaction": {"term_id": "dukkha", "version": "9bcd01e4c2f1"}, "doubt": {"term_id": "vicikiccha", "version": "3b0051ff44dc"}, "dynamic balance": {"term_id": "upekkha", "version": "3832db733408"}, "friendliness": {"term_id": "metta", "version": "35a39c8271f8"}, "gladness for others": {"term_id": "mudita", "version": "ccc1cfd3b598"}, "greed": {"term_id": "lobha", "version": "e77be570665a"}, "heart": {"term_id": "citta", "version": "8f3cd69c8c92"}, "higher knowing": {"term_id": "abhinna", "version": "4fdb32abe8f9"}, "holy life": {"term_id": "brahmacariya", "version": "8fcc8ce90e56"}, "ill will": {"term_id": "byapada", "version": "a97ec1aaf2a7"}, "kindness toward others": {"term_id": "karuna", "version": "0ab4d0182297"}, "noble disciple": {"term_id": "ariyasavaka", "version": "9e55d4bcfdbb"}, "non-aversion": {"term_id": "adosa", "version": "d00b4755dd00"}, "non-greed": {"term_id": "alobha", "version": "caf605d6a058"}, "refuge": {"term_id": "sarana", "version": "b9438f95c0c9"}, "remembering": {"term_id": "sati", "version": "940b5020d30a"}, "renunciants": {"term_id": null, "version": "7fa8b56a5f7e"}, "satisfaction": {"term_id": "sukha", "version": "11a682e61d46"}, "those with discernment": {"term_id": "vinnu", "version": "164850a7eabd"}, "unwholesome": {"term_id": "akusala", "version": "fd5642b9e0d4"}, "wholesome": {"term_id": "kusala", "version": "905acf6da393"}, "world": {"term_id": "loka", "version": "b77cb05d41ff"}}, "introduction": {"kind": "guide", "version": "16aebec52e01"}, "page_path": "suttas/an3-65-kesamutta-sutta/", "passages": [{"fingerprint": "beef69c1d1fae1f7", "id": "p001", "mapping": "mapped", "prefix": "So I heard. At one time the Buddha was w", "section": "The Setting", "terms": [{"basis": "glossary", "id": "sangha"}]}, {"fingerprint": "af278cb72465351f", "id": "p002", "mapping": "mapped", "prefix": "The Kālāmas of Kesamutta heard: \"Sirs, i", "section": "The Setting", "terms": [{"basis": "glossary", "id": "abhinna"}, {"basis": "glossary", "id": "brahmacariya"}, {"basis": "glossary", "id": "arahant"}, {"basis": "glossary", "id": "dhamma"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "73113152ddeef361", "id": "p003", "mapping": "unmapped", "prefix": "Then the Kālāmas of Kesamutta went to th", "section": "The Setting", "terms": []}, {"fingerprint": "989d70a7eb0f3d88", "id": "p004", "mapping": "mapped", "prefix": "\"Bhante, there are some renunciants and ", "section": "The Kālāmas' Uncertainty", "terms": [{"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "vicikiccha"}]}, {"fingerprint": "3a441ba7260ac879", "id": "p005", "mapping": "mapped", "prefix": "\"It is right for you to doubt, Kālāmas. ", "section": "The Kālāmas' Uncertainty", "terms": [{"basis": "glossary", "id": "vicikiccha"}]}, {"fingerprint": "15c6cb1d74c01eae", "id": "p006", "mapping": "unmapped", "prefix": "\"Come, Kālāmas. Do not go by oral transm", "section": "The Ten Criteria", "terms": []}, {"fingerprint": "1e0e79eadfc20a0e", "id": "p007", "mapping": "mapped", "prefix": "\"But when you know for yourselves: 'Thes", "section": "The Ten Criteria", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "akusala"}]}, {"fingerprint": "ceb637b362cb8917", "id": "p008", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does greed ", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "lobha"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p009", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "fc3df12b1edc3e1a", "id": "p010", "mapping": "mapped", "prefix": "\"When greed seizes a person and takes ov", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "lobha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p011", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "eced48bc17e31379", "id": "p012", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does aversi", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dosa"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p013", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "9eabacdc3477d0d7", "id": "p014", "mapping": "mapped", "prefix": "\"When aversion seizes a person and takes", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "dosa"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p015", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "49ab4e0f8150b413", "id": "p016", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does delusi", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "moha"}]}, {"fingerprint": "576c15da295cf7fb", "id": "p017", "mapping": "mapped", "prefix": "\"For their harm, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "7216e16b6b7ff601", "id": "p018", "mapping": "mapped", "prefix": "\"When delusion seizes a person and takes", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "moha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p019", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "1e8b60db80397b3e", "id": "p020", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Are these t", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "f187b44bd4fb1a22", "id": "p021", "mapping": "mapped", "prefix": "\"Unwholesome, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e016dc7de993ce6e", "id": "p022", "mapping": "unmapped", "prefix": "\"Blameworthy or blameless?\"", "section": "The Three Roots of Harm", "terms": []}, {"fingerprint": "4b8df719154347b8", "id": "p023", "mapping": "mapped", "prefix": "\"Blameworthy, Bhante.\"", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "44b9a27738e42d31", "id": "p024", "mapping": "mapped", "prefix": "\"Criticized or praised by those with dis", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}]}, {"fingerprint": "d668dad35c906c9f", "id": "p025", "mapping": "mapped", "prefix": "\"Criticized by those with discernment, B", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e1542b15af943eb0", "id": "p026", "mapping": "mapped", "prefix": "\"When taken up and undertaken, do they l", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}]}, {"fingerprint": "3842ba8a3cf08dcf", "id": "p027", "mapping": "mapped", "prefix": "\"When taken up and undertaken, Bhante, t", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "c46d620261d1bfb6", "id": "p028", "mapping": "mapped", "prefix": "\"So, Kālāmas, when I said: 'Come, Kālāma", "section": "The Three Roots of Harm", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "akusala"}]}, {"fingerprint": "15c6cb1d74c01eae", "id": "p029", "mapping": "unmapped", "prefix": "\"Come, Kālāmas. Do not go by oral transm", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "506fccc5a71b0edb", "id": "p030", "mapping": "mapped", "prefix": "\"But when you know for yourselves: 'Thes", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "6a6ca4719639a0b2", "id": "p031", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does non-gr", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "alobha"}]}, {"fingerprint": "a90b6ae170f0c999", "id": "p032", "mapping": "mapped", "prefix": "\"For their welfare, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "7bdeb0d821746574", "id": "p033", "mapping": "mapped", "prefix": "\"When a person is free of greed, Kālāmas", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "lobha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p034", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "bc27ff839280f041", "id": "p035", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does non-av", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "adosa"}]}, {"fingerprint": "a90b6ae170f0c999", "id": "p064", "mapping": "mapped", "prefix": "\"For their welfare, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "d252193b007581a3", "id": "p065", "mapping": "mapped", "prefix": "\"When a person is free of aversion, Kālā", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "dosa"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p036", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "a501d49c75d0ec75", "id": "p066", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Does non-de", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "moha"}]}, {"fingerprint": "a90b6ae170f0c999", "id": "p067", "mapping": "mapped", "prefix": "\"For their welfare, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "a3c6ead37347fe86", "id": "p068", "mapping": "mapped", "prefix": "\"When a person is free of delusion, Kālā", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "moha"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "c9106f74d5e86dda", "id": "p069", "mapping": "mapped", "prefix": "\"Yes, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "1e8b60db80397b3e", "id": "p037", "mapping": "mapped", "prefix": "\"What do you think, Kālāmas? Are these t", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "akusala"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "1c880ec60661c7ea", "id": "p038", "mapping": "mapped", "prefix": "\"Wholesome, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "kusala"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "e016dc7de993ce6e", "id": "p039", "mapping": "unmapped", "prefix": "\"Blameworthy or blameless?\"", "section": "The Three Roots of Welfare", "terms": []}, {"fingerprint": "3bd7cef6cee58353", "id": "p040", "mapping": "mapped", "prefix": "\"Blameless, Bhante.\"", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "44b9a27738e42d31", "id": "p041", "mapping": "mapped", "prefix": "\"Criticized or praised by those with dis", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}]}, {"fingerprint": "5e7213a32a3975ba", "id": "p042", "mapping": "mapped", "prefix": "\"Praised by those with discernment, Bhan", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "ea1a47d0f451bcc1", "id": "p043", "mapping": "mapped", "prefix": "\"When taken up and undertaken, do they l", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "sukha"}]}, {"fingerprint": "261550d7e94825cf", "id": "p044", "mapping": "mapped", "prefix": "\"When taken up and undertaken, Bhante, t", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "7626eadd2483938a", "id": "p045", "mapping": "mapped", "prefix": "\"So, Kālāmas, when I said: 'Come, Kālāma", "section": "The Three Roots of Welfare", "terms": [{"basis": "glossary", "id": "vinnu"}, {"basis": "glossary", "id": "sukha"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "282f71cac3f976fa", "id": "p046", "mapping": "mapped", "prefix": "\"Kālāmas, that noble disciple, free of c", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "sampajano"}, {"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "metta"}, {"basis": "glossary", "id": "sati"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "a7f016a2734d47d1", "id": "p047", "mapping": "mapped", "prefix": "\"They pervade one direction with a heart", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "karuna"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "4c1d9487af5b316e", "id": "p048", "mapping": "mapped", "prefix": "\"They pervade one direction with a heart", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "mudita"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "5bfee2173f5ffb3e", "id": "p049", "mapping": "mapped", "prefix": "\"They pervade one direction with a heart", "section": "Friendliness, Kindness, Gladness for Others, and Dynamic Balance", "terms": [{"basis": "glossary", "id": "upekkha"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "aee649de592a94b4", "id": "p050", "mapping": "mapped", "prefix": "\"Kālāmas, that noble disciple, with a he", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "6ceab7fdbd7017fd", "id": "p051", "mapping": "mapped", "prefix": "\"'If there is another world, and if good", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "64e88ccc70a42a15", "id": "p052", "mapping": "mapped", "prefix": "\"'If there is no other world, and if goo", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "ff7c0e6218b553be", "id": "p053", "mapping": "mapped", "prefix": "\"'If bad things do come to those who do ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "b20ca85d33afc122", "id": "p054", "mapping": "mapped", "prefix": "\"'If bad things do not come to those who", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "004c402de4c20ba7", "id": "p055", "mapping": "mapped", "prefix": "\"Kālāmas, that noble disciple, with a he", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "0a194b64a9e70536", "id": "p056", "mapping": "mapped", "prefix": "\"That is so, Blessed One! That is so, Su", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "6ceab7fdbd7017fd", "id": "p057", "mapping": "mapped", "prefix": "\"'If there is another world, and if good", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "64e88ccc70a42a15", "id": "p058", "mapping": "mapped", "prefix": "\"'If there is no other world, and if goo", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "loka"}]}, {"fingerprint": "ff7c0e6218b553be", "id": "p059", "mapping": "mapped", "prefix": "\"'If bad things do come to those who do ", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "dukkha"}, {"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "b20ca85d33afc122", "id": "p060", "mapping": "mapped", "prefix": "\"'If bad things do not come to those who", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "assasa"}]}, {"fingerprint": "9ee0227799eaebf3", "id": "p061", "mapping": "mapped", "prefix": "\"Bhante, that noble disciple, with a hea", "section": "The Four Consolations", "terms": [{"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "byapada"}, {"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "9543038d47a23901", "id": "p062", "mapping": "mapped", "prefix": "\"Excellent, Bhante! Excellent, Bhante! J", "section": "Going for Refuge", "terms": [{"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "dhamma"}, {"basis": "glossary", "id": "sarana"}, {"basis": "glossary", "id": "sangha"}]}, {"fingerprint": "e656992c22eab55b", "id": "p063", "mapping": "unmapped", "prefix": "The fifth discourse is finished.", "section": "Going for Refuge", "terms": []}], "reader_note": "No name or email address is asked for. Feedback is collected through a Google Form run by the editors and read privately. It is used to find wording that is hard to follow and to decide what to revise. It never changes a translation by itself.", "reader_title": "How to Test a Teaching", "surface_key": "an3_65", "surface_label": "AN 3.65", "transport": {"form_action": "https://docs.google.com/forms/d/e/1FAIpQLSf7i3UIU3R7GcY9ihUz0C40cv_M0KwieYH2hZ6GGwKaXKaFJQ/formResponse", "kind": "google-form", "payload_field": "entry.1359254143"}}</script>
 
 <details class="reader-source-status" markdown="1">
 <summary>Source and corrections</summary>
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-65-kesamutta-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `0a6b56a9`
+- **Text last revised:** 2026-12-24 · body version `52fb502f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -435,6 +479,7 @@ The fifth discourse is finished.
 *[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[consolation]: A practical reassurance that holds up however a disputed question turns out, such as what happens after death. It does not settle the question.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
@@ -445,6 +490,8 @@ The fifth discourse is finished.
 *[gladness for others]: This project's rendering of "muditā", often translated "sympathetic joy". It means loving the game even when you are not winning: still cheering for others when the win is not yours.
 *[greed]: This project's rendering of "lobha": I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
+*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
+*[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[kindness toward others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
@@ -453,6 +500,7 @@ The fifth discourse is finished.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[those with discernment]: People whose judgment is sound enough to trust as a check on your own — not an appeal to authority, but a practical reference point.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

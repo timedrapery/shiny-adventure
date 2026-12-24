@@ -7,7 +7,7 @@
 
 *SN 45.2, the Upaḍḍha Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 329 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 361 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -75,55 +75,55 @@ the holy life."
 
 ### The Whole Holy Life
 
-"Don't say that, Ānanda. Don't say that.
+"Don't say that, Ānanda! Don't say that, Ānanda! Good friendship, good
+companionship, and good fellowship are the whole of the holy life.
 
-Good friendship, good companionship, and good fellowship are the whole of the
-holy life.
+"Ānanda, you can expect a bhikkhu who has good friends, good companions, and
+good fellows to develop the noble eightfold path and to keep developing it.
 
-You can expect a bhikkhu who has good friends, companions, and fellows to
-develop the noble eightfold path and to keep developing it.
+"And how, Ānanda, does a bhikkhu who has good friends, good companions, and good
+fellows develop the noble eightfold path and keep developing it?
 
-And how do they do that?
+"Here, Ānanda, a bhikkhu develops right view supported by seclusion, fading, and
+quenching, maturing in relinquishment.
 
-They develop right view supported by seclusion, fading, and quenching, maturing
-in relinquishment.
-
-They develop right attitude supported by seclusion, fading, and quenching,
+"They develop right attitude supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right speech supported by seclusion, fading, and quenching,
+"They develop right speech supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right action supported by seclusion, fading, and quenching,
+"They develop right action supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right livelihood supported by seclusion, fading, and quenching,
+"They develop right livelihood supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right effort supported by seclusion, fading, and quenching,
+"They develop right effort supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right remembering supported by seclusion, fading, and quenching,
+"They develop right remembering supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-They develop right collectedness supported by seclusion, fading, and quenching,
+"They develop right collectedness supported by seclusion, fading, and quenching,
 maturing in relinquishment.
 
-That is how a bhikkhu with good friends, companions, and fellows develops the
-noble eightfold path and keeps developing it.
+"That is how a bhikkhu who has good friends, good companions, and good fellows
+develops the noble eightfold path, Ānanda, and keeps developing it.
 
 ### The Buddha as a Good Friend
 
-Here is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the holy life.
+"Here is another way, Ānanda, to understand why good friendship, good
+companionship, and good fellowship are the whole of the holy life.
 
-By relying on me as a good friend, beings subject to birth are freed from
-birth. Beings subject to aging are freed from aging. Beings subject to death
-are freed from death. Beings subject to sorrow, lamentation, pain, sadness, and
-distress are freed from sorrow, lamentation, pain, sadness, and distress.
+"By relying on me as a good friend, Ānanda, beings subject to birth are freed
+from birth. Beings subject to aging are freed from aging. Beings subject to
+death are freed from death. Beings subject to sorrow, lamentation, pain,
+distress, and despair are freed from sorrow, lamentation, pain, distress, and
+despair.
 
-This is another way to understand why good friendship, good companionship, and
-good fellowship are the whole of the holy life."
+"This is another way, Ānanda, to understand why good friendship, good
+companionship, and good fellowship are the whole of the holy life."
 
 The second discourse is finished.
 
@@ -172,7 +172,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn45-2-upaddha-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `1c34c84a`
+- **Text last revised:** 2026-12-24 · body version `595378fc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2045.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -7,7 +7,7 @@
 
 *SN 36.6, the Salla Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 783 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 898 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -65,17 +65,20 @@ Training does not stop bodily pain. The contrast is between the pain itself and 
 
 ### The Difference
 
-"Bhikkhus, an unlearned ordinary person feels pleasant, unpleasant, and mixed
-feelings.
+"Bhikkhus, an unlearned ordinary person feels pleasant feelings, feels
+unpleasant feelings, and feels mixed feelings.
 
-A learned noble disciple feels pleasant, unpleasant, and mixed feelings too.
+"A learned noble disciple, bhikkhus, feels pleasant feelings, feels unpleasant
+feelings, and feels mixed feelings too.
 
-So what's the difference, bhikkhus? What sets them apart?"
+"So what is the distinction here, bhikkhus? What is the difference? What sets a
+learned noble disciple apart from an unlearned ordinary person?"
 
-"Bhante, our teachings come from the Buddha. The Buddha is our guide, and we
-rely on him. Please explain what this means. We will listen and remember it."
+"Bhante, our teachings are rooted in the Buddha, guided by the Buddha, and take
+the Buddha as their refuge. It would be good if the Buddha explained the meaning
+of this. The bhikkhus will remember it after hearing it from the Buddha."
 
-"Then listen carefully and pay close attention. I will speak."
+"Then listen, bhikkhus, and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -84,90 +87,88 @@ The Buddha said this:
 ### Two Arrows
 
 "Bhikkhus, when an unlearned ordinary person is touched by unpleasant feeling,
-they grieve, they wear themselves out, they wail, they beat their chest and
-cry, and they lose their bearings.
+they grieve, they wear themselves out, they wail, they beat their chest and cry,
+and they lose their bearings.
 
-They feel it twice: once in the body and once in the mind.
+"They feel it twice: once in the body and once in the mind.
 
-Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again
-with a second arrow. They would feel both arrows.
+"Suppose, bhikkhus, someone is shot with an arrow. Then they are shot again with
+a second arrow. They would feel both arrows.
 
-It is the same for an unlearned ordinary person. When unpleasant feeling
-touches them, they grieve, they wear themselves out, they wail, they beat
-their chest and cry, and they lose their bearings.
+"It is the same for an unlearned ordinary person, bhikkhus. When unpleasant
+feeling touches them, they grieve, they wear themselves out, they wail, they
+beat their chest and cry, and they lose their bearings.
 
-They feel it twice: once in the body and once in the mind.
+"They feel it twice: once in the body and once in the mind.
 
-When that same unpleasant feeling touches them, they resist it. The underlying
-tendency toward resistance in unpleasant feeling remains.
+"When that same unpleasant feeling touches them, they resist it. As they resist
+it, the underlying tendency toward resistance in unpleasant feeling remains.
 
-When unpleasant feeling touches them, they turn to sensual pleasure.
+"When unpleasant feeling touches them, they delight in sensual pleasure. Why is
+that? Because sensual pleasure is the only escape from unpleasant feeling an
+unlearned ordinary person knows, bhikkhus. As they delight in sensual pleasure,
+the underlying tendency toward passion in pleasant feeling remains.
 
-Why?
-
-Because sensual pleasure is the only escape from unpleasant feeling they know.
-When they delight in sensual pleasure, the underlying tendency toward passion
-in pleasant feeling remains.
-
-They do not understand those feelings as they have come to be: how they arise
+"They do not understand those feelings as they have come to be: how they arise
 and vanish, what is gratifying about them, what danger they hold, and what
-escape there is from them. Because they do not understand all this, the
-underlying tendency toward ignorance in mixed feeling remains.
+escape there is from them. Because they do not understand those feelings as they
+have come to be, how they arise and vanish, what is gratifying about them, what
+danger they hold, and what escape there is from them, the underlying tendency
+toward ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while bound. If they feel an
-unpleasant feeling, they feel it while bound. If they feel a mixed feeling,
-they feel it while bound.
+"If they feel a pleasant feeling, they feel it while bound. If they feel an
+unpleasant feeling, they feel it while bound. If they feel a mixed feeling, they
+feel it while bound.
 
-Bhikkhus, this is what it means to call someone an unlearned ordinary person.
+"Bhikkhus, this is what it means to call someone an unlearned ordinary person.
 They are bound to birth, aging, and death. They are bound to sorrow,
-lamentation, pain, distress, and despair. I say they are bound to
-dissatisfaction."
+lamentation, pain, distress, and despair. They are bound to dissatisfaction, I
+say.
 
 ### One Arrow
 
-"But, bhikkhus, when a learned noble disciple is touched by unpleasant
-feeling, they do not grieve, they do not wear themselves out, they do not
-wail, they do not beat their chest and cry, and they do not lose their
-bearings.
+"But, bhikkhus, when a learned noble disciple is touched by unpleasant feeling,
+they do not grieve, do not wear themselves out, do not wail, do not beat their
+chest and cry, and do not lose their bearings.
 
-They feel it once: in the body, not in the mind.
+"They feel it once: in the body, not in the mind.
 
-Suppose, bhikkhus, someone is shot with an arrow but not with a second arrow.
+"Suppose, bhikkhus, someone is shot with an arrow but not with a second arrow.
 They would feel only one arrow.
 
-It is the same for a learned noble disciple. When unpleasant feeling touches
-them, they do not grieve, do not wear themselves out, do not wail, do not beat
-their chest and cry, and do not lose their bearings.
+"It is the same for a learned noble disciple, bhikkhus. When unpleasant feeling
+touches them, they do not grieve, do not wear themselves out, do not wail, do
+not beat their chest and cry, and do not lose their bearings.
 
-They feel it once: in the body, not in the mind.
+"They feel it once: in the body, not in the mind.
 
-When that same unpleasant feeling touches them, they do not resist it. No
-underlying tendency toward resistance in unpleasant feeling remains.
+"When that same unpleasant feeling touches them, they do not resist it. As they
+do not resist it, no underlying tendency toward resistance in unpleasant feeling
+remains.
 
-When unpleasant feeling touches them, they do not turn to sensual pleasure.
+"When unpleasant feeling touches them, they do not delight in sensual pleasure.
+Why is that? Because a learned noble disciple knows an escape from unpleasant
+feeling other than sensual pleasure, bhikkhus. As they do not delight in sensual
+pleasure, no underlying tendency toward passion in pleasant feeling remains.
 
-Why?
-
-Because they know an escape from unpleasant feeling other than sensual
-pleasure. Since they do not delight in sensual pleasure, no underlying
-tendency toward passion in pleasant feeling remains.
-
-They understand those feelings as they have come to be: how they arise and
+"They understand those feelings as they have come to be: how they arise and
 vanish, what is gratifying about them, what danger they hold, and what escape
-there is from them. Because they understand all this, no underlying tendency
-toward ignorance in mixed feeling remains.
+there is from them. Because they understand those feelings as they have come to
+be, how they arise and vanish, what is gratifying about them, what danger they
+hold, and what escape there is from them, no underlying tendency toward
+ignorance in mixed feeling remains.
 
-If they feel a pleasant feeling, they feel it while unbound. If they feel an
+"If they feel a pleasant feeling, they feel it while unbound. If they feel an
 unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
 they feel it while unbound.
 
-Bhikkhus, this is what it means to call someone a learned noble disciple.
-They are unbound from birth, aging, and death. They are unbound from sorrow,
-lamentation, pain, distress, and despair. I say they are unbound from
-dissatisfaction.
+"Bhikkhus, this is what it means to call someone a learned noble disciple. They
+are unbound from birth, aging, and death. They are unbound from sorrow,
+lamentation, pain, distress, and despair. They are unbound from dissatisfaction,
+I say.
 
-That, bhikkhus, is the difference. That is what sets a learned noble disciple
-apart from an unlearned ordinary person."
+"This, bhikkhus, is the distinction. This is the difference. This is what sets a
+learned noble disciple apart from an unlearned ordinary person.
 
 ### Verses
 
@@ -176,30 +177,31 @@ apart from an unlearned ordinary person."
 <span class="verse-line verse-line--last">to what is pleasant or painful.</span>
 {: .verse }
 
-<span class="verse-line">This is the great difference</span>
+<span class="verse-line">"This is the great difference</span>
 <span class="verse-line">between the steady, wholesome person</span>
 <span class="verse-line verse-line--last">and the ordinary person.</span>
 {: .verse }
 
-<span class="verse-line">The learned person has understood the teaching</span>
+<span class="verse-line">"The learned person has understood the teaching</span>
 <span class="verse-line">and sees this world and the next.</span>
 <span class="verse-line">Desirable things do not churn their heart,</span>
 <span class="verse-line verse-line--last">and undesirable things bring up no resistance.</span>
 {: .verse }
 
-<span class="verse-line">Favoring and opposing</span>
+<span class="verse-line">"Favoring and opposing</span>
 <span class="verse-line">have been blown away.</span>
 <span class="verse-line verse-line--last">They are finished. They are gone.</span>
 {: .verse }
 
-<span class="verse-line">That person knows the dustless, sorrowless state. They have gone beyond</span>
-<span class="verse-line verse-line--last">becoming and discern rightly."</span>
+<span class="verse-line">"That person knows the dustless, sorrowless state.</span>
+<span class="verse-line">They have gone beyond becoming</span>
+<span class="verse-line verse-line--last">and discern rightly."</span>
 {: .verse }
 
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (19)</summary>
+<summary>Words used in this translation (20)</summary>
 <dl>
 <dt><dfn>arrow</dfn></dt>
 <dd>A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person&#x27;s pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.</dd>
@@ -231,6 +233,8 @@ The sixth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
+<dt><dfn>refuge</dfn></dt>
+<dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>underlying tendency</dfn></dt>
@@ -273,14 +277,14 @@ The sixth discourse is finished.
 </form>
 </section>
 
-<script type="application/json" id="reader-feedback-manifest">{"body_sha256": "45927cee251090cf5692206526b96c0f0d282125bcf1ba65a75710c904218f62", "categories": ["word", "sentence", "background", "awkward", "other"], "comprehension": {"editorial_status": "draft", "familiarity": {"ask": true, "options": [{"label": "New to these teachings", "value": "new"}, {"label": "Some familiarity", "value": "some"}, {"label": "Very familiar", "value": "very"}, {"label": "Prefer not to say", "value": "undisclosed"}], "prompt": "How familiar are you with these teachings?"}, "intro": "Three short questions, answered in your own words. There are no right or wrong answers. Your answers help the editors see what the translation actually communicates.", "questions": [{"id": "paraphrase", "prompt": "In your own words, what was this passage saying?", "role": "paraphrase"}, {"id": "arrows", "prompt": "The text says one person is hit by two arrows and the other by only one. What do the two arrows stand for?", "role": "specific"}, {"id": "reread", "prompt": "Which wording, if any, made you stop and reread?", "role": "reread"}], "sha256": "8bb3b0faac1977f0283964f1eacfeebb0a1018f30659afd11eedae056c506325", "version": 1}, "contact_optin": false, "endpoint": null, "format": 1, "glossary": {"Bhante": {"term_id": "bhante", "version": "10bd23f9e0be"}, "arrow": {"term_id": "salla", "version": "741555481928"}, "becoming": {"term_id": "bhava", "version": "8f3a58b69df5"}, "bhikkhus": {"term_id": null, "version": "2bf03fc3f3ae"}, "birth": {"term_id": "jati", "version": "31181c5b59a8"}, "body": {"term_id": "kaya", "version": "ea0e7d727aab"}, "dissatisfaction": {"term_id": "dukkha", "version": "9bcd01e4c2f1"}, "escape": {"term_id": "nissarana", "version": "ab6ae3cf1891"}, "feeling": {"term_id": "vedana", "version": "8ea939a3e3db"}, "heart": {"term_id": "citta", "version": "8f3cd69c8c92"}, "ignorance": {"term_id": "avijja", "version": "95c7ae584bba"}, "mixed feeling": {"term_id": "adukkhamasukha-vedana", "version": "40adffa65127"}, "noble disciple": {"term_id": "ariyasavaka", "version": "9e55d4bcfdbb"}, "ordinary person": {"term_id": "puthujjana", "version": "1b7fd41e70bb"}, "passion": {"term_id": "raga", "version": "11169cd1f70d"}, "resistance": {"term_id": "patigha", "version": "07b644af0dfc"}, "underlying tendency": {"term_id": "anusaya", "version": "c013c5ad801e"}, "wholesome": {"term_id": "kusala", "version": "905acf6da393"}, "world": {"term_id": "loka", "version": "b77cb05d41ff"}}, "introduction": {"kind": "guide", "version": "20f1fa5200f4"}, "page_path": "suttas/sn36-6-salla-sutta/", "passages": [{"fingerprint": "0223c49fa8bc556f", "id": "p001", "mapping": "mapped", "prefix": "\"Bhikkhus, an unlearned ordinary person ", "section": "The Difference", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "vedana"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}]}, {"fingerprint": "e83c7d67fb92a3c0", "id": "p002", "mapping": "mapped", "prefix": "A learned noble disciple feels pleasant,", "section": "The Difference", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "vedana"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}]}, {"fingerprint": "f4d28a113d49bd39", "id": "p003", "mapping": "mapped", "prefix": "So what's the difference, bhikkhus? What", "section": "The Difference", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "ariyasavaka"}]}, {"fingerprint": "bc4d1534adb86c36", "id": "p004", "mapping": "mapped", "prefix": "\"Bhante, our teachings come from the Bud", "section": "The Difference", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "4f68bf917d151e40", "id": "p005", "mapping": "unmapped", "prefix": "\"Then listen carefully and pay close att", "section": "The Difference", "terms": []}, {"fingerprint": "e64ae539e497a206", "id": "p006", "mapping": "mapped", "prefix": "\"Yes, Bhante,\" the bhikkhus replied.", "section": "The Difference", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "691f6a21afd69226", "id": "p007", "mapping": "unmapped", "prefix": "The Buddha said this:", "section": "The Difference", "terms": []}, {"fingerprint": "cb9680c3a3ab9040", "id": "p008", "mapping": "mapped", "prefix": "\"Bhikkhus, when an unlearned ordinary pe", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "182db92a99b7b685", "id": "p009", "mapping": "mapped", "prefix": "They feel it twice: once in the body and", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-two-feelings-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "3318f37e06467cb8", "id": "p010", "mapping": "mapped", "prefix": "Suppose, bhikkhus, someone is shot with ", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "salla"}]}, {"fingerprint": "79910701c07fcde6", "id": "p011", "mapping": "mapped", "prefix": "It is the same for an unlearned ordinary", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "182db92a99b7b685", "id": "p012", "mapping": "mapped", "prefix": "They feel it twice: once in the body and", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-two-feelings-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "187041697add21ab", "id": "p013", "mapping": "mapped", "prefix": "When that same unpleasant feeling touche", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "patigha"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "1c0e03aa9c7b83dd", "id": "p014", "mapping": "mapped", "prefix": "When unpleasant feeling touches them, th", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "kama"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "5d8a995a6fa7cf7c", "id": "p015", "mapping": "unmapped", "prefix": "Why?", "section": "Two Arrows", "terms": []}, {"fingerprint": "7e5cc1b94a5215d3", "id": "p016", "mapping": "mapped", "prefix": "Because sensual pleasure is the only esc", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "kama"}, {"basis": "explicit", "id": "nissarana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "raga"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "8bb0429c1189bd59", "id": "p017", "mapping": "mapped", "prefix": "They do not understand those feelings as", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-feelings-undiscerned-response"}, {"basis": "explicit", "id": "avijja"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "nissarana"}]}, {"fingerprint": "432ae707c0cc2d98", "id": "p018", "mapping": "mapped", "prefix": "If they feel a pleasant feeling, they fe", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "cff7a42693231bf9", "id": "p019", "mapping": "mapped", "prefix": "Bhikkhus, this is what it means to call ", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha"}, {"basis": "glossary", "id": "jati"}]}, {"fingerprint": "b73ec11dbb6ddd18", "id": "p020", "mapping": "mapped", "prefix": "\"But, bhikkhus, when a learned noble dis", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "a4dfe37ca0e56fba", "id": "p021", "mapping": "mapped", "prefix": "They feel it once: in the body, not in t", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-one-feeling-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "7ac42f3afd75a557", "id": "p022", "mapping": "mapped", "prefix": "Suppose, bhikkhus, someone is shot with ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "salla"}]}, {"fingerprint": "76d37de5993df5f6", "id": "p023", "mapping": "mapped", "prefix": "It is the same for a learned noble disci", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "a4dfe37ca0e56fba", "id": "p024", "mapping": "mapped", "prefix": "They feel it once: in the body, not in t", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-one-feeling-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "58c7c353072fd135", "id": "p025", "mapping": "mapped", "prefix": "When that same unpleasant feeling touche", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "patigha"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "f5f5f4c33eb2a7a3", "id": "p026", "mapping": "mapped", "prefix": "When unpleasant feeling touches them, th", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "kama"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "5d8a995a6fa7cf7c", "id": "p027", "mapping": "unmapped", "prefix": "Why?", "section": "One Arrow", "terms": []}, {"fingerprint": "3baefab28af8f5a6", "id": "p028", "mapping": "mapped", "prefix": "Because they know an escape from unpleas", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "kama"}, {"basis": "explicit", "id": "nissarana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "raga"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "0f11a5adfefd996a", "id": "p029", "mapping": "mapped", "prefix": "They understand those feelings as they h", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-feelings-discerned-response"}, {"basis": "explicit", "id": "avijja"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "nissarana"}]}, {"fingerprint": "a5955bf4cf5123dd", "id": "p030", "mapping": "mapped", "prefix": "If they feel a pleasant feeling, they fe", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "1b4678f12b090bec", "id": "p031", "mapping": "mapped", "prefix": "Bhikkhus, this is what it means to call ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha"}, {"basis": "glossary", "id": "jati"}]}, {"fingerprint": "783ebdf4e3ccc91b", "id": "p032", "mapping": "mapped", "prefix": "That, bhikkhus, is the difference. That ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "ariyasavaka"}]}, {"fingerprint": "2f2e08945e96c84d", "id": "p033", "mapping": "mapped", "prefix": "\"Someone wise and learned does not add a", "section": "Verses", "terms": [{"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "651d1bdba764905d", "id": "p034", "mapping": "mapped", "prefix": "This is the great difference between the", "section": "Verses", "terms": [{"basis": "glossary", "id": "puthujjana"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "ac735080973a8c13", "id": "p035", "mapping": "mapped", "prefix": "The learned person has understood the te", "section": "Verses", "terms": [{"basis": "glossary", "id": "patigha"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "1f450bae2ca423f8", "id": "p036", "mapping": "unmapped", "prefix": "Favoring and opposing have been blown aw", "section": "Verses", "terms": []}, {"fingerprint": "afed9033bd41bfbb", "id": "p037", "mapping": "mapped", "prefix": "That person knows the dustless, sorrowle", "section": "Verses", "terms": [{"basis": "glossary", "id": "bhava"}]}, {"fingerprint": "9ac7d9e4aeedaad2", "id": "p038", "mapping": "unmapped", "prefix": "The sixth discourse is finished.", "section": "Verses", "terms": []}], "reader_note": "No name or email address is asked for. Feedback is collected through a Google Form run by the editors and read privately. It is used to find wording that is hard to follow and to decide what to revise. It never changes a translation by itself.", "reader_title": "One Arrow, Not Two", "surface_key": "sn36_6", "surface_label": "SN 36.6", "transport": {"form_action": "https://docs.google.com/forms/d/e/1FAIpQLSf7i3UIU3R7GcY9ihUz0C40cv_M0KwieYH2hZ6GGwKaXKaFJQ/formResponse", "kind": "google-form", "payload_field": "entry.1359254143"}}</script>
+<script type="application/json" id="reader-feedback-manifest">{"body_sha256": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420", "categories": ["word", "sentence", "background", "awkward", "other"], "comprehension": {"editorial_status": "draft", "familiarity": {"ask": true, "options": [{"label": "New to these teachings", "value": "new"}, {"label": "Some familiarity", "value": "some"}, {"label": "Very familiar", "value": "very"}, {"label": "Prefer not to say", "value": "undisclosed"}], "prompt": "How familiar are you with these teachings?"}, "intro": "Three short questions, answered in your own words. There are no right or wrong answers. Your answers help the editors see what the translation actually communicates.", "questions": [{"id": "paraphrase", "prompt": "In your own words, what was this passage saying?", "role": "paraphrase"}, {"id": "arrows", "prompt": "The text says one person is hit by two arrows and the other by only one. What do the two arrows stand for?", "role": "specific"}, {"id": "reread", "prompt": "Which wording, if any, made you stop and reread?", "role": "reread"}], "sha256": "8bb3b0faac1977f0283964f1eacfeebb0a1018f30659afd11eedae056c506325", "version": 1}, "contact_optin": false, "endpoint": null, "format": 1, "glossary": {"Bhante": {"term_id": "bhante", "version": "10bd23f9e0be"}, "arrow": {"term_id": "salla", "version": "741555481928"}, "becoming": {"term_id": "bhava", "version": "8f3a58b69df5"}, "bhikkhus": {"term_id": null, "version": "2bf03fc3f3ae"}, "birth": {"term_id": "jati", "version": "31181c5b59a8"}, "body": {"term_id": "kaya", "version": "ea0e7d727aab"}, "dissatisfaction": {"term_id": "dukkha", "version": "9bcd01e4c2f1"}, "escape": {"term_id": "nissarana", "version": "ab6ae3cf1891"}, "feeling": {"term_id": "vedana", "version": "8ea939a3e3db"}, "heart": {"term_id": "citta", "version": "8f3cd69c8c92"}, "ignorance": {"term_id": "avijja", "version": "95c7ae584bba"}, "mixed feeling": {"term_id": "adukkhamasukha-vedana", "version": "40adffa65127"}, "noble disciple": {"term_id": "ariyasavaka", "version": "9e55d4bcfdbb"}, "ordinary person": {"term_id": "puthujjana", "version": "1b7fd41e70bb"}, "passion": {"term_id": "raga", "version": "11169cd1f70d"}, "refuge": {"term_id": "sarana", "version": "b9438f95c0c9"}, "resistance": {"term_id": "patigha", "version": "07b644af0dfc"}, "underlying tendency": {"term_id": "anusaya", "version": "c013c5ad801e"}, "wholesome": {"term_id": "kusala", "version": "905acf6da393"}, "world": {"term_id": "loka", "version": "b77cb05d41ff"}}, "introduction": {"kind": "guide", "version": "20f1fa5200f4"}, "page_path": "suttas/sn36-6-salla-sutta/", "passages": [{"fingerprint": "1a1a122f9dd49558", "id": "p001", "mapping": "mapped", "prefix": "\"Bhikkhus, an unlearned ordinary person ", "section": "The Difference", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "vedana"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}]}, {"fingerprint": "58381e4379100df0", "id": "p002", "mapping": "mapped", "prefix": "\"A learned noble disciple, bhikkhus, fee", "section": "The Difference", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "vedana"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}]}, {"fingerprint": "136d7c4a4c231de9", "id": "p003", "mapping": "mapped", "prefix": "\"So what is the distinction here, bhikkh", "section": "The Difference", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "ariyasavaka"}]}, {"fingerprint": "d015d5add78ab521", "id": "p004", "mapping": "mapped", "prefix": "\"Bhante, our teachings are rooted in the", "section": "The Difference", "terms": [{"basis": "glossary", "id": "bhante"}, {"basis": "glossary", "id": "sarana"}]}, {"fingerprint": "7c448a503694a137", "id": "p005", "mapping": "unmapped", "prefix": "\"Then listen, bhikkhus, and pay close at", "section": "The Difference", "terms": []}, {"fingerprint": "e64ae539e497a206", "id": "p006", "mapping": "mapped", "prefix": "\"Yes, Bhante,\" the bhikkhus replied.", "section": "The Difference", "terms": [{"basis": "glossary", "id": "bhante"}]}, {"fingerprint": "691f6a21afd69226", "id": "p007", "mapping": "unmapped", "prefix": "The Buddha said this:", "section": "The Difference", "terms": []}, {"fingerprint": "cb9680c3a3ab9040", "id": "p008", "mapping": "mapped", "prefix": "\"Bhikkhus, when an unlearned ordinary pe", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "7f8e7f1be32b1eda", "id": "p009", "mapping": "mapped", "prefix": "\"They feel it twice: once in the body an", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-two-feelings-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "2b39945897b9a514", "id": "p010", "mapping": "mapped", "prefix": "\"Suppose, bhikkhus, someone is shot with", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "salla"}]}, {"fingerprint": "7aa2777a62dd36b7", "id": "p011", "mapping": "mapped", "prefix": "\"It is the same for an unlearned ordinar", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "7f8e7f1be32b1eda", "id": "p012", "mapping": "mapped", "prefix": "\"They feel it twice: once in the body an", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-two-feelings-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "f99fe0ff8f887620", "id": "p013", "mapping": "mapped", "prefix": "\"When that same unpleasant feeling touch", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "patigha"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "27de99ed2aa7508b", "id": "p014", "mapping": "mapped", "prefix": "\"When unpleasant feeling touches them, t", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "kama"}, {"basis": "explicit", "id": "nissarana"}, {"basis": "explicit", "id": "raga"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "glossary", "id": "puthujjana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "88a88d14062d6489", "id": "p017", "mapping": "mapped", "prefix": "\"They do not understand those feelings a", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sn36-6-feelings-undiscerned-response"}, {"basis": "explicit", "id": "avijja"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "nissarana"}]}, {"fingerprint": "bab7410329072a94", "id": "p018", "mapping": "mapped", "prefix": "\"If they feel a pleasant feeling, they f", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "982f5c4295f072cf", "id": "p019", "mapping": "mapped", "prefix": "\"Bhikkhus, this is what it means to call", "section": "Two Arrows", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "dukkha"}, {"basis": "glossary", "id": "jati"}]}, {"fingerprint": "4145870bdaac630a", "id": "p020", "mapping": "mapped", "prefix": "\"But, bhikkhus, when a learned noble dis", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "2c0b660a8ecf3597", "id": "p021", "mapping": "mapped", "prefix": "\"They feel it once: in the body, not in ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-one-feeling-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "94a4dba7046ae155", "id": "p022", "mapping": "mapped", "prefix": "\"Suppose, bhikkhus, someone is shot with", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "salla"}]}, {"fingerprint": "78d4571e92a0a4fb", "id": "p023", "mapping": "mapped", "prefix": "\"It is the same for a learned noble disc", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "2c0b660a8ecf3597", "id": "p024", "mapping": "mapped", "prefix": "\"They feel it once: in the body, not in ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-one-feeling-painful-feeling"}, {"basis": "glossary", "id": "kaya"}]}, {"fingerprint": "ff7a33adc209b6b2", "id": "p025", "mapping": "mapped", "prefix": "\"When that same unpleasant feeling touch", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "patigha"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "37070d824d46d5da", "id": "p026", "mapping": "mapped", "prefix": "\"When unpleasant feeling touches them, t", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "kama"}, {"basis": "explicit", "id": "nissarana"}, {"basis": "explicit", "id": "raga"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "sukha-vedana"}, {"basis": "glossary", "id": "ariyasavaka"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "f634a895bfcd5e3a", "id": "p029", "mapping": "mapped", "prefix": "\"They understand those feelings as they ", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sn36-6-feelings-discerned-response"}, {"basis": "explicit", "id": "avijja"}, {"basis": "explicit", "id": "anusaya"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "nissarana"}]}, {"fingerprint": "56784cd4f8deef57", "id": "p030", "mapping": "mapped", "prefix": "\"If they feel a pleasant feeling, they f", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "sukha-vedana"}, {"basis": "explicit", "id": "dukkha-vedana"}, {"basis": "explicit", "id": "adukkhamasukha-vedana"}, {"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "bfd03f78095bd526", "id": "p031", "mapping": "mapped", "prefix": "\"Bhikkhus, this is what it means to call", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "ariyasavaka"}, {"basis": "explicit", "id": "dukkha"}, {"basis": "glossary", "id": "jati"}]}, {"fingerprint": "7863b77677f06832", "id": "p032", "mapping": "mapped", "prefix": "\"This, bhikkhus, is the distinction. Thi", "section": "One Arrow", "terms": [{"basis": "explicit", "id": "puthujjana"}, {"basis": "explicit", "id": "ariyasavaka"}]}, {"fingerprint": "2f2e08945e96c84d", "id": "p033", "mapping": "mapped", "prefix": "\"Someone wise and learned does not add a", "section": "Verses", "terms": [{"basis": "glossary", "id": "vedana"}]}, {"fingerprint": "5fe71f350c22c661", "id": "p034", "mapping": "mapped", "prefix": "\"This is the great difference between th", "section": "Verses", "terms": [{"basis": "glossary", "id": "puthujjana"}, {"basis": "glossary", "id": "kusala"}]}, {"fingerprint": "854d2a8f6f55b340", "id": "p035", "mapping": "mapped", "prefix": "\"The learned person has understood the t", "section": "Verses", "terms": [{"basis": "glossary", "id": "patigha"}, {"basis": "glossary", "id": "loka"}, {"basis": "glossary", "id": "citta"}]}, {"fingerprint": "ae96d11b91eecbef", "id": "p036", "mapping": "unmapped", "prefix": "\"Favoring and opposing have been blown a", "section": "Verses", "terms": []}, {"fingerprint": "0b12a93e5b85b030", "id": "p037", "mapping": "mapped", "prefix": "\"That person knows the dustless, sorrowl", "section": "Verses", "terms": [{"basis": "glossary", "id": "bhava"}]}, {"fingerprint": "9ac7d9e4aeedaad2", "id": "p038", "mapping": "unmapped", "prefix": "The sixth discourse is finished.", "section": "Verses", "terms": []}], "reader_note": "No name or email address is asked for. Feedback is collected through a Google Form run by the editors and read privately. It is used to find wording that is hard to follow and to decide what to revise. It never changes a translation by itself.", "reader_title": "One Arrow, Not Two", "surface_key": "sn36_6", "surface_label": "SN 36.6", "transport": {"form_action": "https://docs.google.com/forms/d/e/1FAIpQLSf7i3UIU3R7GcY9ihUz0C40cv_M0KwieYH2hZ6GGwKaXKaFJQ/formResponse", "kind": "google-form", "payload_field": "entry.1359254143"}}</script>
 
 <details class="reader-source-status" markdown="1">
 <summary>Source and corrections</summary>
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn36-6-salla-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `45927cee`
+- **Text last revised:** 2026-12-24 · body version `d61261ef`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2036.6) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -311,6 +315,7 @@ The sixth discourse is finished.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[passion]: This project's rendering of "rāga": I want to get it.
+*[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[underlying tendency]: This project's rendering of "anusaya": what lies underneath, waiting to come up. Like instincts, these are very old, well-practiced habits that started long before this body.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.

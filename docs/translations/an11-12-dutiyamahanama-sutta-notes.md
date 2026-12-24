@@ -12,23 +12,27 @@ This document records the source and editorial decisions for
   <https://suttacentral.net/an11.11/pli/ms>, together with the recollection
   formulas already translated in MN 7.
 - The discourse has about 367 Pali words after front matter is excluded.
+- Source check, 2026-12-24: the Pali text of AN 11.12 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Ekādasakanipātapāḷi), read through
+  `scripts/vri_source.py`. 367 Pali words.
 
 ## Governing Decisions
 
 - **Remembering remains an action.** The six compounds are rendered
   `remembering the Buddha`, `remembering the Dhamma`, `remembering the
   Saṅgha`, `remembering your own conduct`, `remembering your own generosity`,
-  and `remembering the devas`. The section title `Six Things to Remember`
-  makes the practical task immediately visible without using `mindfulness`.
+  and `remembering the devas`. The section headings use the same wording, so
+  the practical task is visible without using `mindfulness`.
 - **`citta` is `heart`.** Here the term names the affective or feeling mind:
   it may be taken over by passion, aversion, or confusion; pointed straight;
   and brought into unification of mind. `Heart` keeps this distinct from `mano`, the
-  thinking mind, which does not occur in this discourse.
+  thinking mind, which occurs here only in `pītimanassa`, `when the mind is
+  joyful`.
 - **`samādhi` is `unification of mind`.** The closing sequence describes the affective
   and cognitive life coming together rather than fighting. The translation
   therefore says that the heart `becomes unified`, not concentrated.
 - **The positive sequence keeps four governed states distinct.** `Pāmojja` is
-  an `actively happy state` (with `active gladness` used once as a lighter
+  an `actively happy state` (with `active gladness` as a lighter
   back-reference), `pīti` is `rejoicing`, `passaddhi` is `relaxation`, and
   `sukha` is `satisfaction`. This lets a newcomer follow the movement from
   deliberate gladdening through bodily relaxation into unification of mind.
@@ -44,18 +48,16 @@ This document records the source and editorial decisions for
 
 ## Peyyāla Handling
 
-AN 11.12 prints the Buddha recollection and its result, then abbreviates the
-Dhamma, Saṅgha, conduct, and generosity recollections with `…pe…`. It prints
-the deva recollection and the same result again. The reader edition expands
-the four middle recollections from the parallel AN 11.11 formulas and the
-repository's established recollection language.
+AN 11.12 prints the Buddha recollection with its result and the places to
+practice it, then abbreviates the Dhamma, Saṅgha, conduct, and generosity
+recollections with `…pe…`. It prints the deva recollection in the same detail
+as the first. This edition expands the four middle recollections from the
+parallel AN 11.11, where each of them has the same result and the same places
+to practice.
 
-The Pali's shared result—freedom from takeover, straightening of the heart,
-inspiration, active gladness, rejoicing, relaxation, satisfaction, and
-unification of mind—would occur after each recollection in the expanded text. Repeating
-that paragraph six times would obscure the practical pattern for a new
-reader, so the edition lists all six recollections first and states their
-shared result once. No new stage or result has been added.
+Until 2026-12-24 this edition listed the six recollections first and then gave
+their shared result and places to practice once. The standing rule is never to
+shorten repetition, so each recollection is now complete.
 
 The Buddha and Saṅgha formulas themselves contain internal abbreviations in
 the supplied root. They are restored from their standard full forms. The deva
@@ -91,8 +93,43 @@ source's abbreviation.
 - `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
 - `pīti` as a noun is `joy` (`joy and satisfaction born of seclusion`, `the joy awakening factor`, `the fading of joy`) in place of `rejoicing`; the verb stays `rejoice`. `sukha` in practice passages is `satisfaction`, replacing `ease` and `happiness` where they had crept in.
 - `sīla` now reads `habits` where it fits best, often `good habits` where the text praises it, with `conduct` kept where it reads better. How you conduct yourself is often your habit. `adhisīla` is `higher habits` and `adhicitta` is `higher heart`. Other words rendered `conduct` (`caraṇa`, `samācāra`, `duccarita`) are unchanged. Earlier notes above keep the older wording as history.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of `power`; `maraṇassati` reads `remembering death` in place of `recollection of death`; `sukha` reads `satisfaction` in place of `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha` reads `not grasped at` in place of `not clung to`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read
+  `wholesome` and `unwholesome` in place of `skillful` and `unskillful`;
+  `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in
+  place of `confusion`; `ottappa` reads `moral caution` in place of `concern`;
+  `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda`
+  read `heedful` and `heedless` in place of `diligent` and `negligent`; and
+  `anariya` reads `not noble` in place of `ignoble`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of
+  `power`; `maraṇassati` reads `remembering death` in place of
+  `recollection of death`; `sukha` reads `satisfaction` in place of
+  `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha`
+  reads `not grasped at` in place of `not clung to`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had summarized most of the discourse after the five qualities, and
+  had added a few words.
+- Each of the six recollections has its own section, with its result and the
+  places to practice it. See Peyyāla Handling above.
+- `People were saying:` is gone. In the Pali the bhikkhus making the robe are
+  the ones who think it. Mahānāma hears about it, and then repeats it to the
+  Buddha, in full.
+- The habits are `unbroken, untorn, unspotted, and unblemished; freeing,
+  praised by the wise, not grasped at, and leading to collectedness`. The
+  earlier list had three of the first four words.
+- The generosity recollection begins
+  `It is my gain, it is my good fortune, that`, for
+  `lābhā vata me, suladdhaṃ vata me` in AN 11.11. That had been left out.
+- The deva recollection names each quality twice, as the Pali does: those devas
+  had it, and `Such confidence is found in me too.`
+- `tathāgata` stays `Tathāgata` where Mahānāma is told whom to come to and whom
+  to remember.
+- `pītimanassa` is `when the mind is joyful`, the wording the other texts use.
+  It had been `with a joyful heart`.
 
 ## Readability Review
 
@@ -101,10 +138,14 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source-fidelity review: pending. A sign-off dated 2026-08-25 could not be tied
   to the published body and no longer counts; see
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-25.
+  2026-12-24.
 - Human read-aloud usability review: pending. The 2026-11-10 read was for an
-  earlier body; the December 2026 `collectedness` decision reopened it. See
+  earlier body; the December 2026 `collectedness` decision reopened it. The
+  2026-12-24 repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Read-aloud finding, 2026-11-10: sentence 16, "ununified people do not",
   was hard to say aloud. It now reads "people who are not unified do not",

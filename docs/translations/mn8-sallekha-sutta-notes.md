@@ -70,9 +70,11 @@ source-audit calls, and edition notes that govern it.
   aparinibbuto` is `untamed, untrained, and not completely quenched`,
   following the `parinibbāna` record's present-life rule, since the
   person is alive and teaching others.
-- **The closing instruction** follows MN 19 word for word, including the
-  governing decision that `jhāyatha` is `think like this`. `pamāda` is
-  `heedless`, as in the `appamada` record.
+- **The closing instruction** follows MN 19, including the governing decision
+  that `jhāyatha` is `think like this`. `pamāda` is `heedless`, as in the
+  `appamada` record. MN 19 has read `out of care` for `anukampaṃ upādāya` since
+  2026-12-24. MN 8 still reads `out of kindness`; see
+  [open items](../open-items.md).
 
 ## Practice Clarifications
 

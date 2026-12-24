@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 3.65 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-24: the Pali text of AN 3.65 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
+  `scripts/vri_source.py`. 1,043 Pali words.
 - Control surface: the repository's current term policy, especially `lobha`,
   `dosa`, `moha`, `kusala`, `akusala`, `mettā`, `karuṇā`, `muditā`,
   `upekkhā`, `citta`, `sampajañña`, `sati`, `abhijjhā`, and `byāpāda`.
@@ -122,25 +125,24 @@ source-audit calls, and edition notes that govern it.
   `terms/minor/assasa.json`.
 - Resolved: `viññū` (those with discernment) now has a minor entry,
   `terms/minor/vinnu.json`.
-- The Bilara abbreviates the aversion and delusion rounds in the positive
-  triad (an3.65:31.2-31.3) with `…pe…`. These are expanded in full in the
-  translation, following the policy of preserving repetition for study
-  readability.
+- The Pali abbreviates the non-aversion and non-delusion rounds in the positive
+  triad. These are expanded in full in the translation, following the policy of
+  preserving repetition. Until 2026-12-24 this note said so, but the published
+  text had run the two rounds together with ellipses.
 - The Kālāmas' confirmation of the four consolations (an3.65:48-52) is
   abbreviated in the Bilara — the middle two consolations are collapsed to
   empty strings. These are expanded in full in the translation.
 
 ## Editorial Presentation
 
-- The main translation is divided into seven sections: `The Setting`,
+- The main translation is divided into eight sections: `The Setting`,
   `The Kālāmas' Uncertainty`, `The Ten Criteria`, `The Three Roots of Harm`,
-  `The Three Roots of Welfare`, `Friendliness, Kindness, Gladness, and Dynamic
-  Balance`, `The Four Consolations`, and `Going for Refuge`.
-- The ten-criterion list appears three times in the sutta: in the initial
-  instruction (an3.65:4.1), in the restatement after the negative triad
-  (an3.65:25.3), and in the restatement after the positive triad
-  (an3.65:41.3). All three are given in full, consistent with the policy of
-  preserving repetition.
+  `The Three Roots of Welfare`, `Friendliness, Kindness, Gladness for Others,
+  and Dynamic Balance`, `The Four Consolations`, and `Going for Refuge`.
+- The ten-criterion list appears four times in the sutta: in the instruction
+  about unwholesome things, in its recap, in the instruction about wholesome
+  things, and in its recap. All four are given in full, consistent with the
+  policy of preserving repetition.
 - The four consolations are given twice — once by the Buddha and once
   in confirmation by the Kālāmas. Both statements are preserved in full.
 
@@ -168,7 +170,35 @@ source-audit calls, and edition notes that govern it.
 
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction`
+  (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or
+  `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of
+  `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and
+  `parinibbāyī` reads `fully cooled` in place of `extinguished`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had used ellipses in five places and shortened others. It now says
+  everything the Pali says.
+- What the Kālāmas had heard about the Buddha is given in full. It had stopped
+  at `the arahant, perfectly and fully awakened...`
+- The four tests are stated one by one, as in the Pali: `these things are
+  blameworthy, these things are criticized by those with discernment`, and so
+  on.
+- The rounds on non-aversion and non-delusion, and the second recap of the ten
+  criteria, are given in full.
+- `hitāya sukhāya` is `welfare and satisfaction`. It had been
+  `welfare and happiness`.
+- The Buddha's question `kathaṃ vā ettha hoti` is back: `How do you see this?`
+- The Kālāmas' praise and refuge at the end are given in full, with the four
+  images of something set upright, revealed, pointed out, and lit up.
+- `Sugata` stays untranslated, as its record says. It had been
+  `Well-Departed One`.
+- `upāsake no, bhante, bhagavā dhāretu` is
+  `May the Buddha remember us as lay followers`, the wording the other texts
+  use. It had been `receive us`.
 
 ## Readability Review
 
@@ -177,10 +207,14 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the Kālāmas' uncertainty, the Buddha's validating answer,
   and the welfare / harm questions already form a natural conversation; the
   ten criteria and four consolations retain their intentional repetition.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The 2026-11-11 read was for an
-  earlier body; the 2026-12-16 `renunciant` ruling reopened it. See
+  earlier body; the 2026-12-16 `renunciant` ruling reopened it. The 2026-12-24
+  repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 
