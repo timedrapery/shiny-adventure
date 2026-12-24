@@ -22,6 +22,8 @@ Alignment rules applied by `--write` after the translation changes:
 - an edited passage between the same neighbours keeps its id; the previous
   fingerprint is kept in its history so feedback recorded against the earlier
   wording stays identifiable;
+- when an edited run also gains or loses passages, the ones that still open
+  alike are paired first, so an id does not slide onto a different passage;
 - a split keeps the id on the first part and allocates new ids for the rest,
   recording `split_from`; a merge keeps the first id and retires the others
   with `merged_into`;
@@ -59,6 +61,7 @@ BODY_MARKER = "## Translation"
 ID_RE = re.compile(r"^p\d{3,}$")
 FINGERPRINT_LENGTH = 16
 PREVIEW_LENGTH = 72
+RESEMBLANCE_FLOOR = 0.6
 
 
 @dataclass(frozen=True)
@@ -182,6 +185,68 @@ def _entry(passage: Passage, ident: str, history: list[str] | None = None) -> di
     }
 
 
+def _kept_entry(passage: Passage, old_entry: dict, history: list[str] | None = None) -> dict:
+    """The old id on its passage, still saying which passage it was split from."""
+    entry = _entry(
+        passage,
+        str(old_entry["id"]),
+        old_entry.get("previous_fingerprints") if history is None else history,
+    )
+    if "split_from" in old_entry:
+        entry["split_from"] = old_entry["split_from"]
+    return entry
+
+
+def _edited_entry(passage: Passage, old_entry: dict) -> dict:
+    """The old id on a new wording, with the old fingerprint in its history."""
+    history = list(old_entry.get("previous_fingerprints", []))
+    if old_entry["fingerprint"] not in history:
+        history.append(str(old_entry["fingerprint"]))
+    return _kept_entry(passage, old_entry, history)
+
+
+def _gaps(anchors: list[tuple[int, int]], old_count: int, new_count: int) -> list[tuple[int, int, int, int]]:
+    """The unmatched runs between anchors, as old and new index ranges."""
+    bounds = [(-1, -1)] + anchors + [(old_count, new_count)]
+    return [
+        (prev_i + 1, next_i, prev_j + 1, next_j)
+        for (prev_i, prev_j), (next_i, next_j) in zip(bounds, bounds[1:])
+        if next_i > prev_i + 1 or next_j > prev_j + 1
+    ]
+
+
+def _resembling_pairs(old_previews: list[str], new_previews: list[str]) -> list[tuple[int, int]]:
+    """Pair passages of an uneven run by their opening words, in order.
+
+    The map keeps only a preview of the earlier wording, so previews are what
+    can be compared. Of all pairings that keep the order, this takes the one
+    that agrees most, and leaves a pair below the floor unpaired.
+    """
+    def score(one: str, two: str) -> float:
+        one, two = one.strip("\"'… "), two.strip("\"'… ")
+        return difflib.SequenceMatcher(a=one, b=two, autojunk=False).ratio()
+
+    scores = [[score(one, two) for two in new_previews] for one in old_previews]
+    rows, columns = len(old_previews), len(new_previews)
+    best = [[0.0] * (columns + 1) for _ in range(rows + 1)]
+    for i in reversed(range(rows)):
+        for j in reversed(range(columns)):
+            best[i][j] = max(best[i + 1][j], best[i][j + 1])
+            if scores[i][j] >= RESEMBLANCE_FLOOR:
+                best[i][j] = max(best[i][j], scores[i][j] + best[i + 1][j + 1])
+    pairs: list[tuple[int, int]] = []
+    i = j = 0
+    while i < rows and j < columns:
+        if scores[i][j] >= RESEMBLANCE_FLOOR and best[i][j] == scores[i][j] + best[i + 1][j + 1]:
+            pairs.append((i, j))
+            i, j = i + 1, j + 1
+        elif best[i][j] == best[i + 1][j]:
+            i += 1
+        else:
+            j += 1
+    return pairs
+
+
 def align(previous: dict, passages: list[Passage], body_sha256: str) -> dict:
     """Produce the next map for `passages`, keeping ids stable where possible."""
     state = {
@@ -225,31 +290,37 @@ def align(previous: dict, passages: list[Passage], body_sha256: str) -> dict:
 
     result: list[dict | None] = [None] * len(passages)
     for i, j in anchors:
-        entry = old[i]
-        result[j] = _entry(passages[j], str(entry["id"]), entry.get("previous_fingerprints"))
+        result[j] = _kept_entry(passages[j], old[i])
+
+    # A run that was edited and also gained or lost passages cannot be paired by
+    # position: every later id would move to another passage. Anchor the ones
+    # that still open alike. A lone passage matched at the start of its run is
+    # an ordinary split or merge, which the rules below record.
+    edited: list[tuple[int, int]] = []
+    for a, b, c, d in _gaps(anchors, len(old), len(passages)):
+        if a == b or c == d or b - a == d - c:
+            continue
+        pairs = _resembling_pairs(
+            [str(entry.get("preview", "")) for entry in old[a:b]],
+            [passage.preview for passage in passages[c:d]],
+        )
+        if pairs == [(0, 0)] and 1 in (b - a, d - c):
+            continue
+        edited.extend((a + i, c + j) for i, j in pairs)
+    for i, j in edited:
+        result[j] = _edited_entry(passages[j], old[i])
+    anchors = sorted(anchors + edited)
 
     # Now walk the gaps between anchors and decide edit / split / merge /
     # add / remove for each unmatched run.
-    bounds = [(-1, -1)] + anchors + [(len(old), len(passages))]
-    gaps = [
-        (prev_i + 1, next_i, prev_j + 1, next_j)
-        for (prev_i, prev_j), (next_i, next_j) in zip(bounds, bounds[1:])
-        if next_i > prev_i + 1 or next_j > prev_j + 1
-    ]
-
-    for a, b, c, d in gaps:
+    for a, b, c, d in _gaps(anchors, len(old), len(passages)):
         old_run = old[a:b]
         new_run = list(range(c, d))
         if old_run and new_run:
             paired = min(len(old_run), len(new_run))
             for offset in range(paired):
-                entry = old_run[offset]
-                history = list(entry.get("previous_fingerprints", []))
-                if entry["fingerprint"] not in history:
-                    history.append(str(entry["fingerprint"]))
-                result[new_run[offset]] = _entry(
-                    passages[new_run[offset]], str(entry["id"]), history
-                )
+                j = new_run[offset]
+                result[j] = _edited_entry(passages[j], old_run[offset])
             if len(new_run) > paired:
                 # More new blocks than old: the surplus is a split when one
                 # passage became several, otherwise plain additions.

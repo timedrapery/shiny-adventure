@@ -59,6 +59,9 @@ class AlignmentTests(unittest.TestCase):
         split = self.realign(self.base, BODY.replace("One two three.", "One two.\n\nThree."), "h1")
         self.assertEqual(ids(split), ["p001", "p006", "p002", "p003", "p004", "p005"])
         self.assertEqual(split["passages"][1]["split_from"], "p001")
+        # A later run must not forget where the passage came from.
+        body = BODY.replace("One two three.", "One two.\n\nThree.")
+        self.assertEqual(self.realign(split, body, "h1"), split)
 
     def test_merge_keeps_first_id_and_retires_the_rest(self) -> None:
         merged = self.realign(self.base, BODY.replace("One two three.\n\nRepeat me.", "One two three, repeat me."), "h1")
@@ -68,6 +71,32 @@ class AlignmentTests(unittest.TestCase):
             [{"id": "p002", "fingerprint": self.base["passages"][1]["fingerprint"],
               "retired_in": "h1", "reason": "merged", "merged_into": "p001"}],
         )
+
+    def test_an_edited_run_that_loses_a_passage_keeps_ids_on_their_passages(self) -> None:
+        # Every passage gains a quotation mark and two become one, so nothing
+        # matches exactly. The ids after the merge must not move up by one.
+        body = "\n\n".join((
+            "They feel it twice, in the body and in the mind.",
+            "When pain comes, they turn to pleasure.",
+            "Why?",
+            "They do not see how feelings begin and end.",
+            "This is what an ordinary person is called.",
+        ))
+        base = paragraph_ids.align(
+            paragraph_ids.empty_map("x"), paragraph_ids.passages_from_body(body), "h0"
+        )
+        revised = "\n\n".join(f'"{block}' for block in body.split("\n\n"))
+        revised = revised.replace('pleasure.\n\n"Why?', "pleasure. Why is that?")
+        edited = self.realign(base, revised, "h1")
+        self.assertEqual(ids(edited), ["p001", "p002", "p004", "p005"])
+        self.assertEqual([entry["id"] for entry in edited["retired"]], ["p003"])
+        self.assertTrue(all(len(entry["previous_fingerprints"]) == 1 for entry in edited["passages"]))
+
+    def test_an_edited_run_that_gains_passages_keeps_ids_on_their_passages(self) -> None:
+        revised = BODY.replace("One two three.", "New opening words.\n\nOne, two, three.")
+        edited = self.realign(self.base, revised, "h1")
+        self.assertEqual(ids(edited), ["p006", "p001", "p002", "p003", "p004", "p005"])
+        self.assertNotIn("split_from", edited["passages"][0])
 
     def test_added_and_removed_passages(self) -> None:
         changed = self.realign(self.base, "### A\n\nNew opening.\n\nOne two three.\n\nRepeat me.\n\nFour five six.\n\nRepeat me.", "h1")
