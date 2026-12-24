@@ -9,5 +9,13 @@
   "literal_meaning": "with roots",
   "tags": [
     "core-practice"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Dhammasaṅgaṇī",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ],
+  "notes": "Source: Dhammasaṅgaṇī. A term from the analysis in the Dhammasaṅgaṇī of the Abhidhamma. The suttas do not use the word in this sense."
 }

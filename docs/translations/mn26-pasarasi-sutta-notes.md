@@ -161,7 +161,7 @@ All governing terms for MN 26 are covered by existing lexicon records:
   minor entry, `terms/minor/visattika.json`.
 - The Bilara collapses many of the repeated passages in the sutta with `…pe…`
   markers. These include: the middle four qualities (sickness, death, sorrow,
-  corruption) in mn26:13.3 (the bodhisatta's reflection), and the abbreviated
+  corruption) in mn26:13.3 (the reflection of the one intent on awakening), and the abbreviated
   cessation formula in mn26:30 (the five bhikkhus). The translation expands
   these in full, consistent with the repository's policy of preserving
   repetition for study readability.
@@ -170,7 +170,7 @@ All governing terms for MN 26 are covered by existing lexicon records:
   attainments. These are expanded in full in the translation, following the
   first attainment's formula as given in mn26:34.5.
 - The Uddaka episode (mn26:16) is structurally parallel to the Āḷāra episode
-  (mn26:15) with one key difference: Āḷāra Kālāma was the Bodhisatta's actual
+  (mn26:15) with one key difference: Āḷāra Kālāma was the Buddha's actual
   teacher (`ācariyo me`) who placed him as his pupil on equal footing
   (`attanā samasamaṁ ṭhapesi`), while Uddaka, son of Rāma, was a fellow
   practitioner (`sabrahmacārī`) whose teacher was Rāma — placing him
@@ -182,7 +182,7 @@ All governing terms for MN 26 are covered by existing lexicon records:
 ## Editorial Presentation
 
 - The main translation is divided into thirteen sections: `The Setting`, `The
-  Two Searches`, `The Bodhisatta's Own Search`, `Going Forth`, `Āḷāra
+  Two Searches`, `The Search of the One Intent on Awakening`, `Going Forth`, `Āḷāra
   Kālāma`, `Uddaka Rāmaputta`, `Arrival at Uruvelā and Awakening`,
   `Hesitation`, `Brahmā Sahampati's Request`, `The Lotus Simile`, `Who to
   Teach First`, `Upaka the Ājīvaka`, `The Five Ascetics`, `The Five Achieve

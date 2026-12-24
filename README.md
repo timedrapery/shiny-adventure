@@ -228,8 +228,9 @@ uncited count fell from 415 to 308, and six new texts joined the reader. The
 [Wave 24 execution plan](docs/archive/wave-24-execution-plan.md) is complete:
 the owner approved it on 2026-12-23, and all ten of its items are done. The
 uncited count fell from 308 to 210, and seven new texts joined the reader. The
-[Wave 25 execution plan](docs/archive/wave-25-execution-plan.md) is active: the
-owner approved it on 2026-12-23. Its headword repair is done.
+[Wave 25 execution plan](docs/archive/wave-25-execution-plan.md) is complete:
+the owner approved it on 2026-12-23, and all eleven of its items are done. The
+uncited count fell from 210 to 175, and nine new texts joined the reader.
 
 Translation and review run side by side. A translation goes live once its
 automated and editorial checks pass. Read-aloud and newcomer reviews are

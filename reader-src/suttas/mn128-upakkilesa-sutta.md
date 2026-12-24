@@ -7,7 +7,7 @@
 
 *MN 128, the Upakkilesa Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 21 min · 3,761 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 21 min · 3,762 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -232,8 +232,8 @@ do not penetrate that sign."
 
 ### Eleven Corruptions
 
-"Anuruddha, before my awakening, when I was still not fully awakened, still a
-bodhisatta, I too recognized light and saw forms. But soon that light and the
+"Anuruddha, before my awakening, when I was still not fully awakened, still
+intent on awakening, I too recognized light and saw forms. But soon that light and the
 seeing of forms disappeared. I thought: 'What is the cause, what is the reason,
 why the light and the seeing of forms disappear for me?' Then I thought: 'Doubt
 arose in me, and because of doubt my collectedness fell away. When collectedness
@@ -488,7 +488,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn128-upakkilesa-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `73abe08f`
+- **Text last revised:** 2026-12-24 · body version `0c5731c6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20128) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

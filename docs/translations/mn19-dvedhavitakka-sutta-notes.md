@@ -72,7 +72,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   abandoned because they lead to distress; others are to be cultivated because
   they nourish discernment and lead toward quenching.
 - This means the discourse is not governed here as a doctrine of staring at
-  mental content without judgment. The bodhisatta actively discerns, abandons,
+  mental content without judgment. The one intent on awakening actively discerns, abandons,
   and cultivates.
 - The second half of the discourse is equally important. Once wholesome
   thinking is established, the training is not endless discursiveness. The

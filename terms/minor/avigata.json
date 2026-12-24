@@ -9,5 +9,13 @@
   "literal_meaning": "non-disappearance",
   "tags": [
     "causality"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Paṭṭhāna",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ],
+  "notes": "Source: Paṭṭhāna. One of the conditions, or a word used for one, in the Paṭṭhāna of the Abhidhamma. The suttas do not use the word in this sense."
 }

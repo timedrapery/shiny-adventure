@@ -6,7 +6,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 
 - [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,947 words · Set 3. A king asks what a renunciant actually gets out of the life.
 - [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,381 words · Set 4. The deepest and longest exposition of dependent arising in the set.
-- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,218 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
+- [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,214 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,021 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
 ## Majjhima Nikāya (MN) — the middle-length discourses
@@ -24,7 +24,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Simile of the Saw**](mn21-kakacupama-sutta.md) — MN 21 · Kakacūpama Sutta · about 20 min · 3,478 words · Set 2. How to keep friendliness when people criticize you, or even hurt you.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,182 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**Seven Relay Chariots**](mn24-rathavinita-sutta.md) — MN 24 · Rathavinīta Sutta · about 15 min · 2,696 words · Set 4. Seven stages of purification are like seven relay chariots.
-- [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,431 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
+- [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,435 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
 - [**The Elephant's Footprint**](mn27-culahatthipadopama-sutta.md) — MN 27 · Cūḷahatthipadopama Sutta · about 18 min · 3,166 words · Set 3. One big footprint does not prove the elephant.
 - [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,319 words · Set 3. A debater says some people train the body and others the mind.
 - [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 30 min · 5,378 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
@@ -49,7 +49,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Emptiness, Step by Step**](mn121-culasunnata-sutta.md) — MN 121 · Cūḷasuññata Sutta · about 12 min · 2,053 words · Set 3. Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.
 - [**Dwelling in Emptiness**](mn122-mahasunnata-sutta.md) — MN 122 · Mahāsuññata Sutta · about 19 min · 3,243 words · Set 3. The Buddha's own way of dwelling in emptiness.
 - [**The Wonders of the Buddha's Birth**](mn123-acchariyaabbhuta-sutta.md) — MN 123 · Acchariyaabbhuta Sutta · about 12 min · 2,045 words · Set 5. Ānanda tells the wonders around the Buddha's birth.
-- [**When the Light Fades**](mn128-upakkilesa-sutta.md) — MN 128 · Upakkilesa Sutta · about 21 min · 3,761 words · Set 3. After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.
+- [**When the Light Fades**](mn128-upakkilesa-sutta.md) — MN 128 · Upakkilesa Sutta · about 21 min · 3,762 words · Set 3. After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.
 - [**Don't Chase the Past or Long for the Future**](mn131-bhaddekaratta-sutta.md) — MN 131 · Bhaddekaratta Sutta · about 6 min · 1,045 words · Set 4. Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment.
 - [**Heirs to Our Actions**](mn135-culakammavibhanga-sutta.md) — MN 135 · Cūḷakammavibhaṅga Sutta · about 13 min · 2,312 words · Set 2. A young brahmin asks why some people are healthy and others sick, some rich and others poor.
 - [**The Six Sense Gates**](mn137-salayatanavibhanga-sutta.md) — MN 137 · Saḷāyatanavibhaṅga Sutta · about 14 min · 2,425 words · Set 5. A technical analysis of the six sense gates.

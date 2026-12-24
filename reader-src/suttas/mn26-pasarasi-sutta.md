@@ -7,7 +7,7 @@
 
 *MN 26, the Pāsarāsi Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,431 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,435 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -155,7 +155,7 @@ are themselves subject to corruption. Seeing the danger in what is subject to
 corruption, they seek nibbāna — the supreme security from the yoke, free from
 corruption. This is the noble search.
 
-### The Bodhisatta's Own Search
+### The Search of the One Intent on Awakening
 
 Bhikkhus, before my awakening — when I was still unawakened but intent on
 awakening — I too, being myself subject to birth, sought only what was subject
@@ -811,7 +811,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `b7a8b217`
+- **Text last revised:** 2026-12-24 · body version `00707322`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

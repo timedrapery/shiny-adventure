@@ -10,5 +10,13 @@
   "tags": [
     "meditative-development",
     "embodiment"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ],
+  "notes": "Source: Visuddhimagga. One of the ten unattractive objects in the Visuddhimagga. The suttas do not use this term."
 }

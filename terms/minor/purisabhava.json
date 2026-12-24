@@ -6,9 +6,16 @@
   "literal_meaning": "manhood, male state",
   "preferred_translation": "male state",
   "definition": "The male state or condition.",
-  "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction.",
+  "notes": "Use concrete social or geographic English. Keep the narrative sense plain and avoid inflating ordinary world-language into abstraction. Source: Dhammasaṅgaṇī. A term from the analysis in the Dhammasaṅgaṇī of the Abhidhamma. The suttas do not use the word in this sense.",
   "tags": [
     "core-doctrine"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "authority_basis": [
+    {
+      "source": "Dhammasaṅgaṇī",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ]
 }

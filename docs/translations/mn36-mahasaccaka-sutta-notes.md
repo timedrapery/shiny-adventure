@@ -76,7 +76,7 @@ This document records the source and editorial decisions for
   repeating what I had been told, I spoke the language of knowledge and the
   language of the elders`. See the MN 26 finding below.
 - **`nibbijja` is `became disenchanted`,** following `nibbidā`. The verb
-  appears twice: when the Bodhisatta leaves each teacher, and when the five
+  appears twice: when the one intent on awakening leaves each teacher, and when the five
   bhikkhus leave him. Keeping one English verb lets the reader hear that the
   same word is used both times.
 - **`padhāna` is `exertion`,** following its record, including

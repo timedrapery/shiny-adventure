@@ -153,9 +153,9 @@ def pali_word_count(sutta: str) -> int | None:
     return len(located.text.split())
 
 
-# Sources that are later than the suttas. An uncited record that names one of
+# Sources outside the suttas: later works, and the Vinaya. An uncited record that names one of
 # these in `authority_basis` has no sutta to cite, so it is not missing work.
-LATER_SOURCES = frozenset(
+OUTSIDE_SOURCES = frozenset(
     {
         "Abhidhamma and commentaries",
         "Dhammasaṅgaṇī",
@@ -163,17 +163,18 @@ LATER_SOURCES = frozenset(
         "Niddesa",
         "Paṭisambhidāmagga",
         "Paṭṭhāna",
+        "Vinaya Piṭaka",
         "Visuddhimagga",
     }
 )
 
 
-def names_later_source(data: dict[str, object]) -> bool:
+def names_outside_source(data: dict[str, object]) -> bool:
     basis = data.get("authority_basis")
     if not isinstance(basis, list):
         return False
     return any(
-        isinstance(item, dict) and item.get("source") in LATER_SOURCES
+        isinstance(item, dict) and item.get("source") in OUTSIDE_SOURCES
         for item in basis
     )
 
@@ -189,7 +190,7 @@ def load_entries(terms_dir: Path = TERMS_DIR) -> list[dict[str, object]]:
                 "name": data.get("normalized_term") or data.get("term"),
                 "kind": data.get("entry_type", "minor"),
                 "refs": refs,
-                "later": names_later_source(data),
+                "outside": names_outside_source(data),
             }
         )
     return entries
@@ -235,8 +236,8 @@ def summarize(entries: list[dict[str, object]], translated: set[str]) -> dict[st
         "orphans": len(orphans),
         "orphan_majors": len([e for e in orphans if e["kind"] == "major"]),
         "uncited": len(entries) - len(cited),
-        "uncited_later": len(
-            [e for e in entries if not e["refs"] and e.get("later")]
+        "uncited_outside": len(
+            [e for e in entries if not e["refs"] and e.get("outside")]
         ),
     }
 
@@ -269,7 +270,7 @@ def print_report(
     print(f"- Orphan majors: {summary['orphan_majors']}")
     print(
         f"- Uncited: {summary['uncited']} "
-        f"(from later literature {summary['uncited_later']})"
+        f"(from outside the suttas {summary['uncited_outside']})"
     )
     print()
 

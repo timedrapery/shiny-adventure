@@ -109,8 +109,11 @@ checks establish structure and consistency, not accuracy or comprehension.
    [Wave 24 execution plan](archive/wave-24-execution-plan.md) on 2026-12-23.
    All ten items are done, and seven new texts are published. The uncited
    count fell from 308 to 210, and 83 of those come from later literature.
-5. The [Wave 25 execution plan](archive/wave-25-execution-plan.md) is active.
-   The owner approved it on 2026-12-23. Its headword repair is done.
+5. Wave 25 is complete: the owner approved the
+   [Wave 25 execution plan](archive/wave-25-execution-plan.md) on 2026-12-23.
+   All eleven items are done, and nine new texts are published. The uncited
+   count fell from 210 to 175, and 108 of those carry a source note.
+   The next step is a Wave 26 audit.
 
 ### Tooling
 
