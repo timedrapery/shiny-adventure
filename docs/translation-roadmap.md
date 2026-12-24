@@ -66,7 +66,7 @@ Then apply these lessons from earlier waves:
 5. Refresh any map or generated sheet that the text now supports better.
 6. Rebuild the indexes and run all the checks.
 
-## Done so far (175 texts)
+## Done so far (176 texts)
 
 ### Before the roadmap
 
@@ -283,6 +283,7 @@ Then apply these lessons from earlier waves:
 - `Snp 1.11` Vijaya Sutta (Looking at the Body as It Is)
 - `SN 22.43` Attadīpa Sutta (Be Your Own Island)
 - `SN 44.1` Khemā Sutta (Khemā Teaches the King)
+- `MN 123` Acchariyaabbhuta Sutta (The Wonders of the Buddha's Birth)
 
 ### Requested directly
 

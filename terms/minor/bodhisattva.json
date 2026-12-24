@@ -3,17 +3,19 @@
   "normalized_term": "bodhisattva",
   "entry_type": "minor",
   "part_of_speech": "noun",
-  "literal_meaning": "awakening being",
-  "preferred_translation": "bodhisattva",
+  "literal_meaning": "one intent on awakening; awakening being",
+  "preferred_translation": "the one intent on awakening",
   "alternative_translations": [
+    "intent on awakening",
+    "bodhisatta",
     "awakening being"
   ],
   "discouraged_translations": [
     "saint"
   ],
-  "untranslated_preferred": true,
-  "gloss_on_first_occurrence": "bodhisattva (awakening being)",
-  "definition": "A being oriented toward awakening; in later Buddhist traditions often one committed to awakening for the welfare of all beings.",
+  "untranslated_preferred": false,
+  "gloss_on_first_occurrence": "the one intent on awakening (bodhisatta)",
+  "definition": "In the suttas, the Buddha before his awakening. In later Buddhist traditions, one who is committed to awakening for the welfare of all beings.",
   "sutta_references": [
     "MN 123"
   ],
@@ -21,5 +23,13 @@
     "persons",
     "translation-sensitive"
   ],
-  "status": "reviewed"
+  "status": "reviewed",
+  "example_phrases": [
+    {
+      "pali": "sato sampajāno, ānanda, bodhisatto tusitaṃ kāyaṃ upapajjī",
+      "translation": "Remembering and clearly knowing, Ānanda, the one intent on awakening appeared among the Tusita devas",
+      "notes": "The Pali form is bodhisatta. The first of the wonders that Ānanda tells.",
+      "source": "MN 123"
+    }
+  ]
 }
