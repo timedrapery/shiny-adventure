@@ -1476,12 +1476,12 @@ limited recognition of earth and a limitless recognition of water. They make
 this earth shake, quake, tremble, and shudder. This is the second cause, the
 second reason, for a great earthquake to happen.
 
-Next, Ānanda, when the being who will become the Buddha passes away from the
+Next, Ānanda, when the one intent on awakening passes away from the
 host of Tusita devas and, with remembering and clear knowing, is conceived in
 his mother's womb, this earth shakes, quakes, trembles, and shudders. This is
 the third cause, the third reason, for a great earthquake to happen.
 
-Next, Ānanda, when the being who will become the Buddha, with remembering and
+Next, Ānanda, when the one intent on awakening, with remembering and
 clear knowing, comes out of his mother's womb, this earth shakes, quakes,
 trembles, and shudders. This is the fourth cause, the fourth reason, for a
 great earthquake to happen.

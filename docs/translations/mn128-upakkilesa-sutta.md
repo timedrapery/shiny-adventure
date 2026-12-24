@@ -228,8 +228,8 @@ do not penetrate that sign."
 
 ### Eleven Corruptions
 
-"Anuruddha, before my awakening, when I was still not fully awakened, still a
-bodhisatta, I too recognized light and saw forms. But soon that light and the
+"Anuruddha, before my awakening, when I was still not fully awakened, still
+intent on awakening, I too recognized light and saw forms. But soon that light and the
 seeing of forms disappeared. I thought: 'What is the cause, what is the reason,
 why the light and the seeing of forms disappear for me?' Then I thought: 'Doubt
 arose in me, and because of doubt my collectedness fell away. When collectedness

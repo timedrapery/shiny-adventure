@@ -84,7 +84,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="the two searches mn 26 pāsarāsi sutta the buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. a narrative, not a doctrine — a human anchor before the vocabulary gets technical. getting started">
 <h2><a href="../suttas/mn26-pasarasi-sutta/">The Two Searches</a></h2>
 <p class="sutta-card__reference">MN 26 · <span lang="pi">Pāsarāsi Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,431 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,435 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>The Buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.</p>
 </article>
@@ -784,7 +784,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="when the light fades mn 128 upakkilesa sutta after the quarrel at kosambī, the buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade. meditation · mind and senses">
 <h2><a href="../suttas/mn128-upakkilesa-sutta/">When the Light Fades</a></h2>
 <p class="sutta-card__reference">MN 128 · <span lang="pi">Upakkilesa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 21 min · 3,761 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 21 min · 3,762 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.</p>
 </article>
@@ -1239,7 +1239,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,218 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,214 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>

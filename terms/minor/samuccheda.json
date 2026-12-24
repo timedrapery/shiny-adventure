@@ -9,5 +9,13 @@
   "literal_meaning": "cutting off at the root",
   "tags": [
     "core-practice"
-  ]
+  ],
+  "authority_basis": [
+    {
+      "source": "Visuddhimagga",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ],
+  "notes": "Source: Visuddhimagga. A term from the later analysis of how corruptions are abandoned, as in the Visuddhimagga. The suttas do not use the word in this sense."
 }

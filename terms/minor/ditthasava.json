@@ -6,7 +6,7 @@
   "literal_meaning": "outflow of views",
   "preferred_translation": "outflow of views",
   "definition": "A named outflow-compound in the āsava family.",
-  "notes": "This compound should inherit the āsava headword policy. Keep the outflow-family logic explicit so the term does not collapse into plain views or view-clinging. Citation and example removed in the 2026-11-09 Wave 12 audit: DN 33 lists three outflows (`kāmāsavo`, `bhavāsavo`, `avijjāsavo`) and contains no form of `diṭṭhāsava`. The four-outflow list belongs to later sources, so the record is uncited.",
+  "notes": "This compound should inherit the āsava headword policy. Keep the outflow-family logic explicit so the term does not collapse into plain views or view-clinging. Citation and example removed in the 2026-11-09 Wave 12 audit: DN 33 lists three outflows (`kāmāsavo`, `bhavāsavo`, `avijjāsavo`) and contains no form of `diṭṭhāsava`. The four-outflow list belongs to later sources, so the record is uncited. Source: Dhammasaṅgaṇī. A term from the analysis in the Dhammasaṅgaṇī of the Abhidhamma. The suttas do not use the word in this sense.",
   "related_terms": [
     "asava"
   ],
@@ -14,5 +14,12 @@
     "core-doctrine",
     "mental-qualities"
   ],
-  "status": "stable"
+  "status": "stable",
+  "authority_basis": [
+    {
+      "source": "Dhammasaṅgaṇī",
+      "kind": "context-rule",
+      "scope": "Names the literature outside the suttas that the term comes from."
+    }
+  ]
 }

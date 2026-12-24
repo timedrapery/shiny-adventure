@@ -4,7 +4,8 @@ This is the plan for the next translation wave. It follows the
 [Wave 24 execution plan](wave-24-execution-plan.md), which is complete, and is
 written from a fresh audit run on 2026-12-23.
 
-Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active.
+Status: approved by the owner on 2026-12-23, with the `tadaṅga` change.
+Complete on 2026-12-23: all eleven queue items are done.
 
 ## Baseline
 
@@ -74,10 +75,14 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
     **Published 2026-12-23** as "The Wonders of the Buddha's Birth".
 11. **Source notes for the Vinaya and Abhidhamma records.** About 25 records
     get the same kind of note as in Wave 24.
+    **Done 2026-12-23.** 25 records have the note, in `authority_basis`.
 
 Expected result: 176 texts. The uncited count falls from 210 to about 176, and
 about 108 of those carry a source note. The orphan count falls from 22 to 21.
 The exact numbers come from the quote checks in items 1 and 11.
+
+Result: 176 texts. The uncited count fell from 210 to 175, and 108 of those carry
+a source note. The orphan count fell from 22 to 21.
 
 ## Decision From The Owner
 

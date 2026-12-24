@@ -478,6 +478,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- Changed `bodhisatta` to `the one intent on awakening` in DN 16, MN 26, and
+  MN 128, to match MN 123 and SN 12.65 (owner decision).
+- Added a source note to 25 more term records whose words come from the
+  Abhidhamma, the commentaries, or the Vinaya. The leverage audit now counts
+  all uncited records from outside the suttas together. Wave 25 item 11 is
+  complete.
 - Cited 26 term records from pages that show them. Four headwords now
   follow the form in the texts: `anusāsanī`, `aṭṭha-lokadhammā`,
   `kālaṅkata`, and `paṭippassaddhi`. Others take the wording of the pages,

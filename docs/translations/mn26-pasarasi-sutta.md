@@ -162,7 +162,7 @@ are themselves subject to corruption. Seeing the danger in what is subject to
 corruption, they seek nibbāna — the supreme security from the yoke, free from
 corruption. This is the noble search.
 
-### The Bodhisatta's Own Search
+### The Search of the One Intent on Awakening
 
 Bhikkhus, before my awakening — when I was still unawakened but intent on
 awakening — I too, being myself subject to birth, sought only what was subject
