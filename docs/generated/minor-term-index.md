@@ -194,7 +194,7 @@ Generated navigation index for the flat `terms/minor/` directory.
 | [bhojaniya](../../terms/minor/bhojaniya.json) | bhojanīya | soft food | reviewed | embodiment |
 | [bhuta](../../terms/minor/bhuta.json) | bhūta | being | reviewed | core-doctrine |
 | [bimbisara](../../terms/minor/bimbisara.json) | Bimbisāra | Bimbisāra | reviewed | persons |
-| [bodhisattva](../../terms/minor/bodhisattva.json) | bodhisattva | bodhisattva | reviewed | persons, translation-sensitive |
+| [bodhisattva](../../terms/minor/bodhisattva.json) | bodhisattva | the one intent on awakening | reviewed | persons, translation-sensitive |
 | [bojjhanga-bhavana](../../terms/minor/bojjhanga-bhavana.json) | bojjhaṅgabhāvanā | development of the awakening factors | reviewed | core-practice, meditative-development |
 | [brahma-yoni](../../terms/minor/brahma-yoni.json) | brahma-yoni | brahmā birth | reviewed | core-doctrine |
 | [brahma](../../terms/minor/brahma.json) | brahma | brahma | reviewed | persons |

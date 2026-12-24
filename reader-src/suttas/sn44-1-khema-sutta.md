@@ -317,6 +317,7 @@ side toward him, and left.
 
 - [← A Full Inquiry into Dissatisfaction](sn12-51-parivimamsana-sutta.md)
 - [All suttas](index.md)
+- [The Wonders of the Buddha's Birth →](mn123-acchariyaabbhuta-sutta.md)
 
 </nav>
 

@@ -292,6 +292,11 @@ Current SN 44.1 surfaces:
 - [sn44-1-khema-sutta.md](sn44-1-khema-sutta.md): main shareable translation text
 - [sn44-1-khema-sutta-notes.md](sn44-1-khema-sutta-notes.md): companion translator notes and rationale
 
+Current MN 123 surfaces:
+
+- [mn123-acchariyaabbhuta-sutta.md](mn123-acchariyaabbhuta-sutta.md): main shareable translation text
+- [mn123-acchariyaabbhuta-sutta-notes.md](mn123-acchariyaabbhuta-sutta-notes.md): companion translator notes and rationale
+
 Current MN 36 surfaces:
 
 - [mn36-mahasaccaka-sutta.md](mn36-mahasaccaka-sutta.md): main shareable translation text

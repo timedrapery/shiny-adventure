@@ -598,7 +598,8 @@ QUEUE: tuple[QueueItem, ...] = (
     ),
     QueueItem(
         "wave 25", "MN 123", "Acchariyaabbhuta", 1203, "—",
-        "the wonders around the birth; reading set 5",
+        "published 2026-12-23; the wonders around the birth; reading set 5",
+        published=True,
     ),
 )
 

@@ -71,6 +71,7 @@ Status: approved by the owner on 2026-12-23, with the `tadaṅga` change. Active
     Ānanda tells the wonders around the birth of the one intent on awakening.
     The Buddha adds one more: he knows feelings, recognitions, and thoughts as
     they arise, stay, and end. Shows `bodhisatta`. Set 5.
+    **Published 2026-12-23** as "The Wonders of the Buddha's Birth".
 11. **Source notes for the Vinaya and Abhidhamma records.** About 25 records
     get the same kind of note as in Wave 24.
 

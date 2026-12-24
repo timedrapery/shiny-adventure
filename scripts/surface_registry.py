@@ -387,6 +387,12 @@ TRANSLATION_SURFACES: tuple[TranslationSurface, ...] = (
         notes_relpath="docs/translations/sn44-1-khema-sutta-notes.md",
     ),
     TranslationSurface(
+        key="mn123",
+        label="MN 123",
+        main_relpath="docs/translations/mn123-acchariyaabbhuta-sutta.md",
+        notes_relpath="docs/translations/mn123-acchariyaabbhuta-sutta-notes.md",
+    ),
+    TranslationSurface(
         key="mn36",
         label="MN 36",
         main_relpath="docs/translations/mn36-mahasaccaka-sutta.md",
@@ -2444,6 +2450,12 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "the Buddha.",
         reader_title="Khemā Teaches the King",
     ),
+    "mn123": ReaderMeta(
+        "Acchariyaabbhuta Sutta", 5, 29,
+        "Ānanda tells the wonders around the Buddha's birth. The Buddha "
+        "adds one more, and it is about knowing feelings and thoughts.",
+        reader_title="The Wonders of the Buddha's Birth",
+    ),
 }
 
 
@@ -2480,7 +2492,7 @@ TOPIC_GROUPS: dict[str, tuple[str, ...]] = {
     ),
     "Mind and senses": (
         "mn137", "sn35_28", "mn18", "mn43", "mn44", "mn64", "mn148",
-        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21", "mn128", "dhp33_43", "ud4_1", "an4_10", "sn35_23", "sn35_24", "sn22_1", "an1_49_52", "an5_200", "sn14_12", "sn35_238", "sn36_31",
+        "mn38", "sn12_44", "an8_6", "an3_69", "sn1_1", "an11_12", "ud1_10", "sn35_95", "dn21", "mn128", "dhp33_43", "ud4_1", "an4_10", "sn35_23", "sn35_24", "sn22_1", "an1_49_52", "an5_200", "sn14_12", "sn35_238", "sn36_31", "mn123",
     ),
 }
 
@@ -2488,7 +2500,7 @@ FORM_GROUPS: dict[str, tuple[str, ...]] = {
     "Dialogue": (
         "an3_65", "mn63", "mn26", "mn61", "dn2", "dn21", "mn44", "mn43",
         "mn64", "mn99", "mn18", "mn38", "sn22_86", "sn22_89",
-        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2", "ud8_8", "sn44_1",
+        "sn12_15", "sn45_2", "sn1_1", "sn56_17", "mn36", "dn16", "mn41", "mn135", "mn107", "mn128", "an8_53", "ud4_1", "an6_55", "mn58", "mn72", "an4_45", "mn24", "an4_111", "sn22_1", "mn27", "mn77", "sn22_100", "sn5_3", "sn12_51", "sn3_22", "sn5_2", "ud8_8", "sn44_1", "mn123",
     ),
     "Practice instructions": (
         "mn2", "mn10", "mn118", "mn19", "mn39", "an10_60", "sn46_51",

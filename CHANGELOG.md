@@ -8,6 +8,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 
+- MN 123, the Acchariyaabbhuta Sutta, translated from the Chaṭṭha Saṅgāyana
+  text and published on the reader as "The Wonders of the Buddha's Birth",
+  with an introduction, in set 5. The corpus is now 176 texts. Wave 25 item 10
+  is complete. The record for `bodhisattva` now gives the wording that the
+  owner chose, and is no longer an orphan.
 - SN 44.1, the Khemā Sutta, translated from the Chaṭṭha Saṅgāyana text and
   published on the reader as "Khemā Teaches the King", with an introduction,
   in set 5. The corpus is now 175 texts. Wave 25 item 9 is complete.
@@ -1115,7 +1120,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
   readability rather than person-specific voice calibration. The completed
   translation improvements and body hashes remain intact while human reviews
   remain pending.
-- Reworked all 175 reader pages around a clear `Before you read` / `Translation`
+- Reworked all 176 reader pages around a clear `Before you read` / `Translation`
   hierarchy, computed reading times, visible term definitions, semantic reading
   navigation, and plain-English titles; replaced the wide glossary and sutta
   index tables with flowing layouts.
