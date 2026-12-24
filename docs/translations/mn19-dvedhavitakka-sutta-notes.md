@@ -161,8 +161,8 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `ekodiṃ karomi` is `made it single`, so that it matches `singleness of heart`
   in the second mental theme. `ekagga` stays `direct`.
 - `vijjā` in the three knowledges is `clear knowledge`.
-- `pītigamanīyo` is said of the path: `path that leads to joy`, with the house word for
-  `pīti`. It had been `path leading to delight`.
+- `pītigamanīyo` is said of the path: `path that leads to joy`, with the house
+  word for `pīti`. It had been `path leading to delight`.
 - `Māra pāpimā` is `Māra the Wicked One`, and `anukampaṃ upādāya` is
   `out of care`, the house wordings. They had been `Māra the Evil One` and
   `out of kindness`.
