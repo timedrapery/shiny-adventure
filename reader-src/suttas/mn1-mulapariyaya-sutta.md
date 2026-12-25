@@ -114,25 +114,18 @@ people and is untrained and undisciplined in their Dhamma:
   they think of themselves apart from Abhibhū, they think of Abhibhū as 'mine', and
   they delight in Abhibhū. Why? Because they have not fully understood it, I
   say.
-- They recognize the sphere of boundless space as the sphere of boundless
-  space. Once they have recognized the sphere of boundless space as the sphere
-  of boundless space, they think of themselves as the sphere of boundless space,
+- They recognize the sphere of boundless space as the sphere of boundless space. Once they have recognized the sphere of boundless space as the sphere of boundless space, they think of themselves as the sphere of boundless space,
   they think of themselves in the sphere of boundless space, they think of themselves
-  apart from the sphere of boundless space, they think of the sphere of boundless
-  space as 'mine', and they delight in the sphere of boundless space. Why?
+  apart from the sphere of boundless space, they think of the sphere of boundless space as 'mine', and they delight in the sphere of boundless space. Why?
   Because they have not fully understood it, I say.
-- They recognize the sphere of boundless knowing as the sphere of boundless
-  knowing. Once they have recognized the sphere of boundless knowing as the
-  sphere of boundless knowing, they think of themselves as the sphere of
-  boundless knowing, they think of themselves in the sphere of boundless knowing,
+- They recognize the sphere of boundless knowing as the sphere of boundless knowing. Once they have recognized the sphere of boundless knowing as the
+  sphere of boundless knowing, they think of themselves as the sphere of boundless knowing, they think of themselves in the sphere of boundless knowing,
   they think of themselves apart from the sphere of boundless knowing, they think of
-  the sphere of boundless knowing as 'mine', and they delight in the sphere of
-  boundless knowing. Why? Because they have not fully understood it, I say.
+  the sphere of boundless knowing as 'mine', and they delight in the sphere of boundless knowing. Why? Because they have not fully understood it, I say.
 - They recognize the sphere of nothingness as the sphere of nothingness. Once
   they have recognized the sphere of nothingness as the sphere of nothingness,
   they think of themselves as the sphere of nothingness, they think of themselves in
-  the sphere of nothingness, they think of themselves apart from the sphere of
-  nothingness, they think of the sphere of nothingness as 'mine', and they delight
+  the sphere of nothingness, they think of themselves apart from the sphere of nothingness, they think of the sphere of nothingness as 'mine', and they delight
   in the sphere of nothingness. Why? Because they have not fully understood it,
   I say.
 - They recognize the sphere of neither-recognition-nor-non-recognition as the
@@ -253,25 +246,16 @@ is still aspiring to the unsurpassed security from the yoke:
   think of themselves in Abhibhū, they should not think of themselves apart from
   Abhibhū, they should not think of Abhibhū as 'mine', and they should not delight
   in Abhibhū. Why? Because it should be fully understood, I say.
-- They directly know the sphere of boundless space as the sphere of boundless
-  space. Once they have directly known the sphere of boundless space as the
-  sphere of boundless space, they should not think of themselves as the sphere
-  of boundless space, they should not think of themselves in the sphere of
-  boundless space, they should not think of themselves apart from the sphere of
-  boundless space, they should not think of the sphere of boundless space as
+- They directly know the sphere of boundless space as the sphere of boundless space. Once they have directly known the sphere of boundless space as the
+  sphere of boundless space, they should not think of themselves as the sphere of boundless space, they should not think of themselves in the sphere of boundless space, they should not think of themselves apart from the sphere of boundless space, they should not think of the sphere of boundless space as
   'mine', and they should not delight in the sphere of boundless space. Why?
   Because it should be fully understood, I say.
-- They directly know the sphere of boundless knowing as the sphere of boundless
-  knowing. Once they have directly known the sphere of boundless knowing as the
-  sphere of boundless knowing, they should not think of themselves as the sphere
-  of boundless knowing, they should not think of themselves in the sphere of
-  boundless knowing, they should not think of themselves apart from the sphere of
-  boundless knowing, they should not think of the sphere of boundless knowing as
+- They directly know the sphere of boundless knowing as the sphere of boundless knowing. Once they have directly known the sphere of boundless knowing as the
+  sphere of boundless knowing, they should not think of themselves as the sphere of boundless knowing, they should not think of themselves in the sphere of boundless knowing, they should not think of themselves apart from the sphere of boundless knowing, they should not think of the sphere of boundless knowing as
   'mine', and they should not delight in the sphere of boundless knowing. Why?
   Because it should be fully understood, I say.
 - They directly know the sphere of nothingness as the sphere of nothingness.
-  Once they have directly known the sphere of nothingness as the sphere of
-  nothingness, they should not think of themselves as the sphere of nothingness,
+  Once they have directly known the sphere of nothingness as the sphere of nothingness, they should not think of themselves as the sphere of nothingness,
   they should not think of themselves in the sphere of nothingness, they should not
   think of themselves apart from the sphere of nothingness, they should not think of
   the sphere of nothingness as 'mine', and they should not delight in the
@@ -345,8 +329,7 @@ through final knowledge:
   and do not delight in earth. Why? Because it has been fully understood, I
   say.
 - The same pattern holds for water, fire, air, beings, gods, Pajāpati,
-  Brahmā, Abhassara, Subhakiṇha, Vehapphala, Abhibhū, the sphere of boundless
-  space, the sphere of boundless knowing, the sphere of nothingness, the
+  Brahmā, Abhassara, Subhakiṇha, Vehapphala, Abhibhū, the sphere of boundless space, the sphere of boundless knowing, the sphere of nothingness, the
   sphere of neither-recognition-nor-non-recognition, the seen, the heard, the
   sensed, the cognized, oneness, diversity, all, and nibbāna: the arahant
   directly knows each as it is named, does not think of themselves as it, in it,

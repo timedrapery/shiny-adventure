@@ -118,15 +118,16 @@ this state of being.'
 ### How They Feel
 
 If they feel a pleasant feeling, they discern: 'It is impermanent.' They
-discern: 'It is not held on to.' They discern: 'It is not delighted in.' If
-they feel an unpleasant feeling, they discern: 'It is impermanent.' They
-discern: 'It is not held on to.' They discern: 'It is not delighted in.' If
-they feel a mixed feeling, they discern: 'It is impermanent.' They discern:
-'It is not held on to.' They discern: 'It is not delighted in.'
+discern: 'It is not held on to.' They discern: 'It is not delighted in.' If they
+feel an unpleasant feeling, they discern: 'It is impermanent.' They discern: 'It
+is not held on to.' They discern: 'It is not delighted in.' If they feel a
+feeling that is neither unpleasant nor pleasant, they discern: 'It is
+impermanent.' They discern: 'It is not held on to.' They discern: 'It is not
+delighted in.'
 
 If they feel a pleasant feeling, they feel it while unbound. If they feel an
-unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
-they feel it while unbound.
+unpleasant feeling, they feel it while unbound. If they feel a feeling that is
+neither unpleasant nor pleasant, they feel it while unbound.
 
 When they feel a feeling that ends with the body, they discern: 'I feel a
 feeling that ends with the body.' When they feel a feeling that ends with

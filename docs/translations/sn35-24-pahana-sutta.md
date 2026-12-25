@@ -28,32 +28,32 @@
 "Bhikkhus, the eye is to be abandoned. Visible forms are to be abandoned.
 Eye-knowing is to be abandoned. Eye-contact is to be abandoned. And whatever
 feeling arises conditioned by eye-contact, whether pleasant, unpleasant, or
-mixed, that too is to be abandoned.
+neither, that too is to be abandoned.
 
 "The ear is to be abandoned. Sounds are to be abandoned. Ear-knowing is to be
 abandoned. Ear-contact is to be abandoned. And whatever feeling arises
-conditioned by ear-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by ear-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The nose is to be abandoned. Smells are to be abandoned. Nose-knowing is to be
 abandoned. Nose-contact is to be abandoned. And whatever feeling arises
-conditioned by nose-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by nose-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The tongue is to be abandoned. Tastes are to be abandoned. Tongue-knowing is to
 be abandoned. Tongue-contact is to be abandoned. And whatever feeling arises
-conditioned by tongue-contact, whether pleasant, unpleasant, or mixed, that too
-is to be abandoned.
+conditioned by tongue-contact, whether pleasant, unpleasant, or neither, that
+too is to be abandoned.
 
 "The body is to be abandoned. Tangibles are to be abandoned. Body-knowing is to
 be abandoned. Body-contact is to be abandoned. And whatever feeling arises
-conditioned by body-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by body-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The thinking mind is to be abandoned. Things are to be abandoned. Mind-knowing
 is to be abandoned. Mind-contact is to be abandoned. And whatever feeling arises
-conditioned by mind-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by mind-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "This, bhikkhus, is the Dhamma for abandoning the all."
 

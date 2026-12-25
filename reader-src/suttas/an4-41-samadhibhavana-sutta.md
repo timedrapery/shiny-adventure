@@ -52,8 +52,7 @@ life?
 
 Here, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded from
 unwholesome things, enters and remains in the first mental theme, with
-thinking and pondering, and with joy and satisfaction born of
-seclusion.
+thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of heart, they enter and remain in the second mental theme,
@@ -67,8 +66,7 @@ with dynamic balance and remembering lives in satisfaction.'
 
 With the abandoning of satisfaction and dissatisfaction, and with the
 earlier ending of gladness and distress, they enter and remain in the
-fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
-balance and remembering.
+fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
@@ -117,8 +115,7 @@ feeling.
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
 
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
+Such are putting-together activities. Such is the arising of putting-together activities. Such is the vanishing of putting-together activities.
 
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
@@ -172,7 +169,7 @@ The first discourse is finished.
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -248,7 +245,7 @@ The first discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.

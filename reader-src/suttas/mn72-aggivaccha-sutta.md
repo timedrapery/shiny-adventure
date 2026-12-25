@@ -351,7 +351,7 @@ The second discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>form</dfn></dt>
@@ -418,7 +418,7 @@ The second discourse is finished.
 *[disenchantment]: This project's rendering of "nibbidā": no longer having passion for maintaining things.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."

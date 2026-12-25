@@ -57,6 +57,13 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 12.65, where the Buddha searches back through the same
   links before his awakening.
 
+## Wording Revision: 2026-12-25
+
+- `adukkhamasukhā vedanā` is `feeling that is neither unpleasant nor pleasant`,
+  in place of `mixed feeling`. The Pali says that, and in everyday English mixed
+  feelings are pleasant and unpleasant at once. The reasons are in the
+  [`adukkhamasukhavedanā` record](../../terms/minor/adukkhamasukha-vedana.json).
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

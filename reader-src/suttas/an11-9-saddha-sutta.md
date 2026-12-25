@@ -145,8 +145,7 @@ as theme, or air as theme; not hold the base of infinite space as theme, the
 base of infinite knowing as theme, the base of nothingness as theme, or
 the base of neither-recognition-nor-non-recognition as theme; not hold this
 world as theme or the other world as theme; not hold as theme whatever is
-seen, heard, sensed, cognized, reached, sought, or explored by the thinking
-mind —
+seen, heard, sensed, cognized, reached, sought, or explored by the thinking mind —
 
 and yet think like this?
 

@@ -30,16 +30,14 @@ A single page, and the cleanest doorway into dependent arising on this site.
 At Sāvatthī.
 
 Then Venerable Kaccānagotta went to the Buddha, bowed, sat to one side,
-and said: "Bhante, they speak of 'right view, right view.' How far does right
-view extend?"
+and said: "Bhante, they speak of 'right view, right view.' How far does right view extend?"
 
 ### Right View
 
 "Kaccāna, this world mostly relies on two opposing views: that things exist and
 that they do not. But for someone who truly sees the arising of the world with
 right discernment, the view of non-existence regarding the world does not occur.
-And for someone who truly sees the quenching of the world with right
-discernment, the view of existence regarding the world does not occur.
+And for someone who truly sees the quenching of the world with right discernment, the view of existence regarding the world does not occur.
 
 This world is for the most part bound by approach, grasping, and insistence. But
 someone who — with regard to all that approach, grasping, fixation of the heart,
@@ -70,11 +68,9 @@ Birth is the condition for aging and dying, sorrow, lamentation, pain,
 distress, and despair to arise.
 This is how this entire mass of dissatisfaction originates.
 
-With the remainderless fading and quenching of ignorance, putting things
-together ceases. With the quenching of putting things together, knowing ceases.
+With the remainderless fading and quenching of ignorance, putting things together ceases. With the quenching of putting things together, knowing ceases.
 With the quenching of knowing, name-and-form ceases. With the quenching of
-name-and-form, the six sense gates cease. With the quenching of the six sense
-gates, contact ceases. With the quenching of contact, feeling ceases.
+name-and-form, the six sense gates cease. With the quenching of the six sense gates, contact ceases. With the quenching of contact, feeling ceases.
 With the quenching of feeling, ignorant wanting ceases. With the
 quenching of ignorant wanting, grasping ceases. With the quenching of
 grasping, becoming ceases. With the quenching of becoming, birth
@@ -106,7 +102,7 @@ The fifth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
@@ -168,7 +164,7 @@ The fifth discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

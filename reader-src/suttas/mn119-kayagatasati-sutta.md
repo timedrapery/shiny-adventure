@@ -302,8 +302,7 @@ can be expected.
    away and reappearing, low and high, beautiful and ugly, in good and bad
    destinations, and understand how beings move on according to their actions.
 10. With the outflows worn away, they realize and enter the release of heart
-    and release through discernment in this very life by their own higher
-    knowing.
+    and release through discernment in this very life by their own higher knowing.
 
 These are the ten benefits that can be expected when kāyagatā sati has been
 practiced, developed, cultivated, made a vehicle and a basis, maintained,

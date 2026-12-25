@@ -73,8 +73,7 @@ Bhikkhus, this is called the remembering strength.
 And what is the collectedness strength, bhikkhus?
 
 A noble disciple, quite secluded from sensuality, secluded from unwholesome
-things, enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+things, enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of heart, they enter and remain in the second mental theme, without
@@ -86,8 +85,7 @@ remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
 With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 Bhikkhus, this is called the collectedness strength.

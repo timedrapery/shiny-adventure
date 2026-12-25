@@ -50,7 +50,8 @@ And which four?
 The explaining, teaching, laying out, establishing, opening up, analyzing, and
 making clear of the noble truth of dissatisfaction, the noble truth of the
 origin of dissatisfaction, the noble truth of the quenching of dissatisfaction,
-and the noble truth of how to quench dissatisfaction again.
+and the noble truth of the method of practice leading to the quenching of
+dissatisfaction.
 
 Bhikkhus, stay close to Sāriputta and Moggallāna. Keep company with them.
 Those wise bhikkhus support their companions in the holy life.
@@ -192,9 +193,10 @@ it up, relinquishing it, freedom, non-attachment.
 
 This is called the noble truth of the quenching of dissatisfaction.
 
-### The Noble Truth of How to Quench It Again
+### The Noble Truth of the Method of Practice
 
-Friends, what is the noble truth of how to quench dissatisfaction again?
+Friends, what is the noble truth of the method of practice leading to the
+quenching of dissatisfaction?
 
 It is just this noble eightfold path:
 
@@ -212,8 +214,8 @@ It is just this noble eightfold path:
 And what is right view, friends?
 
 Knowledge of dissatisfaction, knowledge of the origin of dissatisfaction,
-knowledge of the quenching of dissatisfaction, and knowledge of how to quench
-dissatisfaction again. This is called right view.
+knowledge of the quenching of dissatisfaction, and knowledge of the method of
+practice leading to the quenching of dissatisfaction. This is called right view.
 
 #### Right Attitude
 
@@ -303,7 +305,8 @@ remembering.
 
 This is called right collectedness.
 
-This is called the noble truth of how to quench dissatisfaction again."
+This is called the noble truth of the method of practice leading to the
+quenching of dissatisfaction."
 
 That is what Venerable Sāriputta said. The bhikkhus were glad and welcomed
 what Venerable Sāriputta had said.

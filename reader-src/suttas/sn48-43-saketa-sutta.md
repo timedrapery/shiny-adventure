@@ -31,16 +31,14 @@ Developed together, they lead to full release.
 So I heard. At one time the Buddha was staying near Sāketa, in the Deer Park
 at Añjana Grove. There the Buddha addressed the bhikkhus:
 
-"Bhikkhus, is there a way of explaining by which the five faculties are the five
-strengths, and the five strengths are the five faculties?"
+"Bhikkhus, is there a way of explaining by which the five faculties are the five strengths, and the five strengths are the five faculties?"
 
 "Bhante, our teachings are rooted in the Buddha, guided by the Buddha, and take
 the Buddha as their refuge. It would be good if the Buddha explained the
 meaning of this. The bhikkhus will remember it after hearing it from the
 Buddha."
 
-"Bhikkhus, there is a way of explaining by which the five faculties are the five
-strengths, and the five strengths are the five faculties.
+"Bhikkhus, there is a way of explaining by which the five faculties are the five strengths, and the five strengths are the five faculties.
 
 "And what, bhikkhus, is a way of explaining by which the five faculties are the
 five strengths, and the five strengths are the five faculties? The faculty of

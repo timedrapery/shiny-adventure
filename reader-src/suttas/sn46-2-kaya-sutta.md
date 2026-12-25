@@ -92,9 +92,7 @@ when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
 There are qualities that are wholesome and unwholesome, blameworthy and
-blameless, low and refined, dark and bright counterparts. Repeated wise
-attention there feeds the arising of the discernment-of-qualities awakening
-factor when it has not yet arisen, or, if it has arisen, its development and
+blameless, low and refined, dark and bright counterparts. Repeated wise attention there feeds the arising of the discernment-of-qualities awakening factor when it has not yet arisen, or, if it has arisen, its development and
 fulfillment.
 
 And what feeds the arising of the energy awakening factor when it has not yet
@@ -108,15 +106,13 @@ its development and fulfillment.
 And what feeds the arising of the joy awakening factor when it has not yet
 arisen, or, if it has arisen, its development and fulfillment?
 
-There are qualities that support the joy awakening factor. Repeated wise
-attention there feeds the arising of the joy awakening factor when it has not
+There are qualities that support the joy awakening factor. Repeated wise attention there feeds the arising of the joy awakening factor when it has not
 yet arisen, or, if it has arisen, its development and fulfillment.
 
 And what feeds the arising of the relaxation awakening factor when it has not
 yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are bodily relaxation and relaxation of the heart. Repeated wise
-attention there feeds the arising of the relaxation awakening factor when it
+There are bodily relaxation and relaxation of the heart. Repeated wise attention there feeds the arising of the relaxation awakening factor when it
 has not yet arisen, or, if it has arisen, its development and fulfillment.
 
 And what feeds the arising of the collectedness awakening factor when it has

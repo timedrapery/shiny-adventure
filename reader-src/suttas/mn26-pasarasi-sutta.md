@@ -141,8 +141,7 @@ being themselves subject to corruption — seeks only what is subject to
 corruption. This is the search that is not noble.
 
 And what is the noble search? Someone who is themselves subject to birth sees
-the danger in what is subject to birth and seeks nibbāna — the supreme security
-from the yoke, free from birth. They are themselves subject to aging. Seeing
+the danger in what is subject to birth and seeks nibbāna — the supreme security from the yoke, free from birth. They are themselves subject to aging. Seeing
 the danger in what is subject to aging, they seek nibbāna — the supreme
 security from the yoke, free from aging. They are themselves subject to
 sickness. Seeing the danger in what is subject to sickness, they seek nibbāna —
@@ -166,8 +165,7 @@ Then it occurred to me: 'Why do I, being myself subject to birth, seek only
 what is subject to birth? Being myself subject to aging, sickness, death,
 sorrow, and corruption, why do I seek only what is subject to those things?
 What if I were to see the danger in what is subject to birth, aging, sickness,
-death, sorrow, and corruption, and seek nibbāna — the supreme security from
-the yoke, free from birth, aging, sickness, death, sorrow, and corruption?'
+death, sorrow, and corruption, and seek nibbāna — the supreme security from the yoke, free from birth, aging, sickness, death, sorrow, and corruption?'
 
 ### Going Forth
 
@@ -183,15 +181,13 @@ of peace, I went to Āḷāra Kālāma and said: "Reverend Kālāma, I wish to l
 the holy life in this teaching and training."
 
 Āḷāra Kālāma replied: "Stay, venerable. This teaching is such that a sensible
-person can soon realize their own teacher's tradition with their own higher
-knowing, enter it and live in it, and make it known."
+person can soon realize their own teacher's tradition with their own higher knowing, enter it and live in it, and make it known."
 
 I quickly mastered that teaching. Then it occurred to me: 'Āḷāra Kālāma does
 not proclaim "I have realized this teaching with my own higher knowing, and I
 live in it" by mere confidence alone — surely he lives knowing and seeing this
 teaching.' So I approached Āḷāra Kālāma and asked: "Reverend Kālāma, up to what
-point do you proclaim that you have realized this teaching with your own higher
-knowing and entered into it?"
+point do you proclaim that you have realized this teaching with your own higher knowing and entered into it?"
 
 When I said this, he declared the sphere of nothingness.
 
@@ -231,8 +227,7 @@ Not finding this teaching satisfying, I turned away from it and left.
 ### Uddaka Rāmaputta
 
 Still in search of the good, seeking the supreme resting-place of peace, I
-went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the holy
-life in this teaching and training."
+went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the holy life in this teaching and training."
 
 Uddaka, son of Rāma, replied: "Stay, venerable. This teaching is such that a
 sensible person can soon realize their own teacher's tradition with their own
@@ -251,8 +246,7 @@ neither-recognition-nor-non-recognition.
 Then it occurred to me: 'It was not only Rāma who had confidence — I too have
 confidence. It was not only Rāma who had energy, remembering, collectedness,
 and discernment — I too have these. What if I were to make the effort to
-realize the teaching that Rāma proclaims he had realized with his own higher
-knowing?'
+realize the teaching that Rāma proclaims he had realized with his own higher knowing?'
 
 Soon enough, I too realized that teaching with my own higher knowing and
 entered into it. I went to Uddaka, son of Rāma, and said: "Reverend, did Rāma
@@ -266,9 +260,7 @@ this point and enter it and live in it."
 
 "We are fortunate, reverend — how very fortunate — to see such a venerable as
 yourself as a fellow practitioner! The teaching that Rāma realized with his own
-higher knowing and entered into — that you have realized with your own higher
-knowing and live in. The teaching that you have realized with your own higher
-knowing and live in — that Rāma realized and made known. What Rāma knew, you
+higher knowing and entered into — that you have realized with your own higher knowing and live in. The teaching that you have realized with your own higher knowing and live in — that Rāma realized and made known. What Rāma knew, you
 know; what you know, Rāma knew. As Rāma was, so are you; as you are, so was
 Rāma. Come now, reverend — you should lead this community."
 
@@ -300,8 +292,7 @@ sought nibbāna — the supreme security from the yoke, free from birth — and 
 found it. I was myself subject to aging. Seeing the danger in what is subject
 to aging, I sought nibbāna — the supreme security from the yoke, free from
 aging — and I found it. I was myself subject to sickness. Seeing the danger in
-what is subject to sickness, I sought nibbāna — the supreme security from the
-yoke, free from sickness — and I found it. I was myself subject to death.
+what is subject to sickness, I sought nibbāna — the supreme security from the yoke, free from sickness — and I found it. I was myself subject to death.
 Seeing the danger in what is subject to death, I sought nibbāna — the supreme
 security from the yoke, free from death — and I found it. I was myself subject
 to sorrow. Seeing the danger in what is subject to sorrow, I sought nibbāna —
@@ -545,8 +536,7 @@ The group of five bhikkhus was instructed and guided by me in this way. They
 were themselves subject to birth. Seeing the danger in what is subject to
 birth, they sought nibbāna — the supreme security from the yoke, free from
 birth — and they found it. They were themselves subject to aging. Seeing the
-danger in what is subject to aging, they sought nibbāna — the supreme security
-from the yoke, free from aging — and they found it. They were themselves
+danger in what is subject to aging, they sought nibbāna — the supreme security from the yoke, free from aging — and they found it. They were themselves
 subject to sickness, death, sorrow, and corruption. Seeing the danger in these,
 they sought nibbāna — the supreme security from the yoke, free from sickness,
 death, sorrow, and corruption — and they found it.
@@ -639,8 +629,7 @@ This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
 Furthermore, bhikkhus, going completely beyond the sphere of boundless space,
-aware that 'knowing is boundless,' a bhikkhu enters and remains in the sphere
-of boundless knowing.
+aware that 'knowing is boundless,' a bhikkhu enters and remains in the sphere of boundless knowing.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
@@ -740,7 +729,7 @@ The sixth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -858,7 +847,7 @@ The sixth discourse is finished.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.

@@ -298,8 +298,7 @@ vanishing of feeling.
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
 
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
+Such are putting-together activities. Such is the arising of putting-together activities. Such is the vanishing of putting-together activities.
 
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
@@ -326,9 +325,7 @@ fragrant chest.
 Whatever smell of salt, lye, or cow dung had remained, following along with it,
 not yet uprooted — that too would go to uprooting.
 
-"In the same way, friends, although a noble disciple has abandoned the five
-lower fetters, still there remains, following along among the five grasped-at
-heaps, a conceit 'I am,' a desire 'I am,' and an underlying tendency 'I am'
+"In the same way, friends, although a noble disciple has abandoned the five lower fetters, still there remains, following along among the five grasped-at heaps, a conceit 'I am,' a desire 'I am,' and an underlying tendency 'I am'
 that has not been uprooted.
 
 At a later time, they remain observing arising and passing away in the five
@@ -342,8 +339,7 @@ vanishing of feeling.
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
 
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
+Such are putting-together activities. Such is the arising of putting-together activities. Such is the vanishing of putting-together activities.
 
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
@@ -384,7 +380,7 @@ through not grasping at anything.
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>form</dfn></dt>
@@ -434,7 +430,7 @@ through not grasping at anything.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.

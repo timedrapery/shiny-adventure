@@ -490,8 +490,7 @@ decline,' that kind of gladness is not to be pursued. When you know of some
 gladness, 'When I pursue this gladness, unwholesome qualities decline and
 wholesome qualities grow,' that kind of gladness is to be pursued. And of
 that gladness, there is gladness with thinking and pondering, and there is
-gladness without thinking and pondering. The gladness without thinking and
-pondering is the more refined. That is why I said that gladness is of two
+gladness without thinking and pondering. The gladness without thinking and pondering is the more refined. That is why I said that gladness is of two
 kinds: the kind to pursue and the kind not to pursue.
 
 "I said that distress is of two kinds: the kind to pursue and the kind not to
@@ -501,20 +500,16 @@ decline,' that kind of distress is not to be pursued. When you know of some
 distress, 'When I pursue this distress, unwholesome qualities decline and
 wholesome qualities grow,' that kind of distress is to be pursued. And of
 that distress, there is distress with thinking and pondering, and there is
-distress without thinking and pondering. The distress without thinking and
-pondering is the more refined. That is why I said that distress is of two
+distress without thinking and pondering. The distress without thinking and pondering is the more refined. That is why I said that distress is of two
 kinds: the kind to pursue and the kind not to pursue.
 
 "I said that dynamic balance is of two kinds: the kind to pursue and the kind
-not to pursue. Why did I say this? Here, when you know of some dynamic
-balance, 'When I pursue this dynamic balance, unwholesome qualities grow and
+not to pursue. Why did I say this? Here, when you know of some dynamic balance, 'When I pursue this dynamic balance, unwholesome qualities grow and
 wholesome qualities decline,' that kind of dynamic balance is not to be
-pursued. When you know of some dynamic balance, 'When I pursue this dynamic
-balance, unwholesome qualities decline and wholesome qualities grow,' that
+pursued. When you know of some dynamic balance, 'When I pursue this dynamic balance, unwholesome qualities decline and wholesome qualities grow,' that
 kind of dynamic balance is to be pursued. And of that dynamic balance, there
 is dynamic balance with thinking and pondering, and there is dynamic balance
-without thinking and pondering. The dynamic balance without thinking and
-pondering is the more refined. That is why I said that dynamic balance is of
+without thinking and pondering. The dynamic balance without thinking and pondering is the more refined. That is why I said that dynamic balance is of
 two kinds: the kind to pursue and the kind not to pursue.
 
 "Lord of devas, that is how a bhikkhu practices so that he is on the practice
@@ -647,8 +642,7 @@ at the ultimate security from the yoke, living the ultimate holy life,
 at the ultimate conclusion?"
 
 "Lord of devas, the bhikkhus who are released through the wearing away of
-ignorant wanting are at the ultimate end, at the ultimate security from the
-yoke, living the ultimate holy life, at the ultimate conclusion. That is
+ignorant wanting are at the ultimate end, at the ultimate security from the yoke, living the ultimate holy life, at the ultimate conclusion. That is
 why not all renunciants and brahmins are at the ultimate end, at the ultimate
 security from the yoke, living the ultimate holy life, at the ultimate
 conclusion."

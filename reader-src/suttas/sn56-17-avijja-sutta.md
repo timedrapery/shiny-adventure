@@ -7,7 +7,7 @@
 
 *SN 56.17, the Avijjā Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 1 min · 99 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 1 min · 97 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -67,7 +67,7 @@ A bhikkhu sitting to one side said to the Buddha:
 said to be caught in it?"
 
 "Bhikkhu, it means not seeing dissatisfaction, where it comes from, when it
-ends, or how to end it again.
+ends, or how to end it.
 
 This is what ignorance means. This is when someone can be said to be caught in
 it.
@@ -77,7 +77,7 @@ So apply yourself to seeing:
 - 'This is dissatisfaction.'
 - 'This is where dissatisfaction comes from.'
 - 'This is the end of dissatisfaction.'
-- 'This is how to end it again.'"
+- 'This is how to end it.'"
 
 The seventh discourse is finished.
 
@@ -100,7 +100,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-17-avijja-sutta-notes.md)
-- **Text last revised:** 2026-11-11 · body version `05dc96e1`
+- **Text last revised:** 2026-12-25 · body version `2b9ab2d0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.17) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

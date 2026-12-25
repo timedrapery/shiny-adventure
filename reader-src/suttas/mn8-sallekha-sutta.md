@@ -43,23 +43,19 @@ relinquish these views, just by paying attention to them at the outset?"
 
 "Cunda, many kinds of views arise in the world, connected with doctrines of the
 self or with doctrines of the world. Where these views arise, where they lie
-underneath, and where they come into play, someone sees it as it is with right
-discernment: 'This is not mine, I am not this, this is not my self.' In that way
+underneath, and where they come into play, someone sees it as it is with right discernment: 'This is not mine, I am not this, this is not my self.' In that way
 these views are abandoned, and in that way they are relinquished.
 
 ### The Mental Themes Are Not Self-Effacement
 
 "It is possible, Cunda, that some bhikkhu here, quite secluded from sensuality,
-secluded from unwholesome things, might enter and remain in the first mental
-theme, with thinking and pondering, and with joy and satisfaction born of
-seclusion.
+secluded from unwholesome things, might enter and remain in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the subsiding of thinking
-and pondering, with inner clarity and singleness of heart, might enter and
+"It is possible, Cunda, that some bhikkhu here, with the subsiding of thinking and pondering, with inner clarity and singleness of heart, might enter and
 remain in the second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
@@ -141,8 +137,7 @@ they are called peaceful abidings.
   Self-effacement should be done in this way.
 - 'Others will be covetous. We will not be covetous here.' Self-effacement
   should be done in this way.
-- 'Others will have hearts full of ill will. We will have hearts free of ill
-  will here.' Self-effacement should be done in this way.
+- 'Others will have hearts full of ill will. We will have hearts free of ill will here.' Self-effacement should be done in this way.
 - 'Others will have wrong view. We will have right view here.' Self-effacement
   should be done in this way.
 - 'Others will have wrong attitude. We will have right attitude here.'
@@ -238,8 +233,7 @@ be turned in this way:
   should be turned in this way.
 - 'Others will be covetous. We will not be covetous here.' The heart should be
   turned in this way.
-- 'Others will have hearts full of ill will. We will have hearts free of ill
-  will here.' The heart should be turned in this way.
+- 'Others will have hearts full of ill will. We will have hearts free of ill will here.' The heart should be turned in this way.
 - 'Others will have wrong view. We will have right view here.' The heart should
   be turned in this way.
 - 'Others will have wrong attitude. We will have right attitude here.' The heart
@@ -445,63 +439,48 @@ train, and completely quench someone else: that is possible. In the same way,
 Cunda:
 
 - For a person who is harmful, non-harming leads to final nibbāna.
-- For a person who takes life, refraining from taking life leads to final
-  nibbāna.
+- For a person who takes life, refraining from taking life leads to final nibbāna.
 - For a person who takes what is not given, refraining from taking what is not
   given leads to final nibbāna.
-- For a person who is unchaste, refraining from unchastity leads to final
-  nibbāna.
-- For a person who speaks falsely, refraining from false speech leads to final
-  nibbāna.
+- For a person who is unchaste, refraining from unchastity leads to final nibbāna.
+- For a person who speaks falsely, refraining from false speech leads to final nibbāna.
 - For a person who speaks divisively, refraining from divisive speech leads to
   final nibbāna.
-- For a person who speaks harshly, refraining from harsh speech leads to final
-  nibbāna.
-- For a person who chatters idly, refraining from idle chatter leads to final
-  nibbāna.
+- For a person who speaks harshly, refraining from harsh speech leads to final nibbāna.
+- For a person who chatters idly, refraining from idle chatter leads to final nibbāna.
 - For a person who is covetous, non-coveting leads to final nibbāna.
-- For a person who has a heart full of ill will, non-ill-will leads to final
-  nibbāna.
+- For a person who has a heart full of ill will, non-ill-will leads to final nibbāna.
 - For a person who has wrong view, right view leads to final nibbāna.
 - For a person who has wrong attitude, right attitude leads to final nibbāna.
 - For a person who has wrong speech, right speech leads to final nibbāna.
 - For a person who has wrong action, right action leads to final nibbāna.
-- For a person who has wrong livelihood, right livelihood leads to final
-  nibbāna.
+- For a person who has wrong livelihood, right livelihood leads to final nibbāna.
 - For a person who has wrong effort, right effort leads to final nibbāna.
-- For a person who has wrong remembering, right remembering leads to final
-  nibbāna.
-- For a person who has wrong collectedness, right collectedness leads to final
-  nibbāna.
+- For a person who has wrong remembering, right remembering leads to final nibbāna.
+- For a person who has wrong collectedness, right collectedness leads to final nibbāna.
 - For a person who has wrong knowledge, right knowledge leads to final nibbāna.
 - For a person who has wrong release, right release leads to final nibbāna.
 - For a person who is overcome by sloth and torpor, freedom from sloth and
   torpor leads to final nibbāna.
-- For a person who is restless, freedom from restlessness leads to final
-  nibbāna.
+- For a person who is restless, freedom from restlessness leads to final nibbāna.
 - For a person who is full of doubt, going beyond doubt leads to final nibbāna.
 - For a person who is angry, freedom from anger leads to final nibbāna.
 - For a person who is resentful, freedom from resentment leads to final nibbāna.
-- For a person who is contemptuous, freedom from contempt leads to final
-  nibbāna.
+- For a person who is contemptuous, freedom from contempt leads to final nibbāna.
 - For a person who is rivalrous, freedom from rivalry leads to final nibbāna.
 - For a person who is envious, freedom from envy leads to final nibbāna.
 - For a person who is stingy, freedom from stinginess leads to final nibbāna.
-- For a person who is fraudulent, freedom from fraudulence leads to final
-  nibbāna.
+- For a person who is fraudulent, freedom from fraudulence leads to final nibbāna.
 - For a person who is deceitful, freedom from deceit leads to final nibbāna.
-- For a person who is stubborn, freedom from stubbornness leads to final
-  nibbāna.
+- For a person who is stubborn, freedom from stubbornness leads to final nibbāna.
 - For a person who is full of inflated conceit, freedom from inflated conceit
   leads to final nibbāna.
-- For a person who is hard to speak to, being easy to speak to leads to final
-  nibbāna.
+- For a person who is hard to speak to, being easy to speak to leads to final nibbāna.
 - For a person who has bad friends, good friendship leads to final nibbāna.
 - For a person who is heedless, heedfulness leads to final nibbāna.
 - For a person who is without confidence, confidence leads to final nibbāna.
 - For a person who is without conscience, conscience leads to final nibbāna.
-- For a person who is without moral caution, moral caution leads to final
-  nibbāna.
+- For a person who is without moral caution, moral caution leads to final nibbāna.
 - For a person who is of little learning, great learning leads to final nibbāna.
 - For a person who is lazy, arousing energy leads to final nibbāna.
 - For a person who has lapsed remembering, established remembering leads to

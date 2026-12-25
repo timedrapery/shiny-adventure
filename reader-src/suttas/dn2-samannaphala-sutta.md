@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,947 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,957 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -541,8 +541,7 @@ such as:
   and scalpel work, children's remedies, roots, and herbal bandages
 
 Seeing no danger anywhere in this ethical restraint, a bhikkhu experiences
-blameless satisfaction within. That is how a bhikkhu is accomplished in good
-habits.
+blameless satisfaction within. That is how a bhikkhu is accomplished in good habits.
 
 ### Guarding the Faculties
 
@@ -601,9 +600,7 @@ keep the body upright, and establish remembering in front of them.
 Giving up coveting for the world, they stay with a heart free of coveting,
 cleansing the heart of coveting.
 
-Giving up angry thinking and malice, they stay with a heart free of angry
-thinking, full of care for all living beings, cleansing the heart of angry
-thinking.
+Giving up angry thinking and malice, they stay with a heart free of angry thinking, full of care for all living beings, cleansing the heart of angry thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,
 recognizing light, remembering and clearly knowing, cleansing the heart of
@@ -613,8 +610,7 @@ Giving up anxious thinking, they stay unagitated, inwardly at peace,
 cleansing the heart of anxious thinking.
 
 Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
-no longer uncertain about wholesome qualities, cleansing the heart of doubtful
-thinking.
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful thinking.
 
 As long as these five hindrances have not been abandoned within, a bhikkhu
 regards them as:
@@ -934,14 +930,14 @@ They directly understand as it really is:
 - `This is dissatisfaction.`
 - `This is the origin of dissatisfaction.`
 - `This is the quenching of dissatisfaction.`
-- `This is how to quench dissatisfaction again.`
+- `This is the method of practice leading to the quenching of dissatisfaction.`
 
 They directly understand as it really is:
 
 - `These are the outflows.`
 - `This is the origin of the outflows.`
 - `This is the quenching of the outflows.`
-- `This is how to quench the outflows again.`
+- `This is the method of practice leading to the quenching of the outflows.`
 
 Knowing and seeing like this, the heart is released from the outflow of
 sensuality, the outflow of becoming, and the outflow of ignorance.
@@ -1016,7 +1012,7 @@ That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (66)</summary>
+<summary>Words used in this translation (67)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -1075,7 +1071,7 @@ Buddha had said.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -1106,6 +1102,8 @@ Buddha had said.
 <dd>Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>outflow</dfn></dt>
@@ -1158,7 +1156,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `90645608`
+- **Text last revised:** 2026-12-25 · body version `47add48d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -1216,6 +1214,7 @@ Buddha had said.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

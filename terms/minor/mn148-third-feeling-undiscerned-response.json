@@ -1,0 +1,46 @@
+{
+  "term": "adukkhamasukhāya vedanāya phuṭṭho samāno tassā vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ na pajānāti",
+  "normalized_term": "mn148-third-feeling-undiscerned-response",
+  "entry_type": "minor",
+  "part_of_speech": "phrase",
+  "preferred_translation": "when a feeling that is neither unpleasant nor pleasant touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be",
+  "alternative_translations": [
+    "when a feeling that is neither unpleasant nor pleasant touches them, they do not clearly know that feeling's arising and vanishing, gratification, danger, and escape as they have come to be"
+  ],
+  "discouraged_translations": [
+    "when mixed feeling touches them, they do not discern it",
+    "one treats the third register as objective neutrality"
+  ],
+  "definition": "MN 148's untrained response to feeling that is neither unpleasant nor pleasant, which leaves the ignorance tendency in place.",
+  "notes": "Use this record for the untrained response to the third kind of feeling in MN 148. Keep `neither unpleasant nor pleasant` rather than neutrality language or `mixed`, and keep the five-part discernment structure explicit even in the negated form.",
+  "example_phrases": [
+    {
+      "pali": "adukkhamasukhāya vedanāya phuṭṭho samāno tassā vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ na pajānāti",
+      "translation": "when a feeling that is neither unpleasant nor pleasant touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be",
+      "notes": "Untrained response to the third kind of feeling in MN 148.",
+      "source": "MN 148"
+    }
+  ],
+  "sutta_references": [
+    "MN 148"
+  ],
+  "tags": [
+    "core-practice",
+    "sense-fields",
+    "translation-sensitive"
+  ],
+  "status": "reviewed",
+  "authority_basis": [
+    {
+      "source": "MN 148",
+      "kind": "context-rule",
+      "scope": "Supports the non-discernment line for the third kind of feeling, which leaves the ignorance tendency in place."
+    }
+  ],
+  "translation_policy": {
+    "default_scope": "Use this as the standard English control line for the untrained response to the third kind of feeling in MN 148.",
+    "when_not_to_apply": "Do not replace the third register with neutral or mixed, and do not flatten the line into generic misunderstanding language.",
+    "compound_inheritance": "blocked",
+    "drift_risk": "Prevents the line from drifting into neutrality wording or losing the five-part discernment structure."
+  }
+}

@@ -3,22 +3,31 @@
   "normalized_term": "adukkhamasukha-vedana",
   "entry_type": "minor",
   "part_of_speech": "compound",
-  "preferred_translation": "mixed feeling",
-  "definition": "Feeling that is neither painful nor pleasant, rendered in this repository as mixed rather than neutral.",
-  "status": "reviewed",
-  "literal_meaning": "neither-painful-nor-pleasant feeling",
-  "tags": [
-    "aggregates"
+  "literal_meaning": "neither-unpleasant-nor-pleasant feeling",
+  "preferred_translation": "feeling that is neither unpleasant nor pleasant",
+  "alternative_translations": [
+    "neither unpleasant nor pleasant feeling"
   ],
+  "discouraged_translations": [
+    "mixed feeling",
+    "neutral feeling",
+    "indifferent feeling"
+  ],
+  "definition": "The third kind of feeling, which is neither unpleasant nor pleasant: \"I don't know if I like it or not.\"",
+  "notes": "Changed on 2026-12-25 from `mixed feeling` (kept on 2026-12-16). The Pali says `neither unpleasant nor pleasant`, and the fourth mental theme already reads that way for the same word. In everyday English, mixed feelings are pleasant and unpleasant at once, which is the opposite of what the word says. `Neutral feeling` stays ruled out: the third kind is still something felt, not an absence of feeling. In the short list `sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā`, use `pleasant, unpleasant, or neither`.",
   "example_phrases": [
     {
       "pali": "adukkhamasukhā vedanā",
-      "translation": "mixed feeling",
+      "translation": "feeling that is neither unpleasant nor pleasant",
       "notes": "MN 44 names the three kinds of feeling.",
       "source": "MN 44"
     }
   ],
   "sutta_references": [
     "MN 44"
-  ]
+  ],
+  "tags": [
+    "aggregates"
+  ],
+  "status": "reviewed"
 }

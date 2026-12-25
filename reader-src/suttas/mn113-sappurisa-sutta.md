@@ -307,8 +307,7 @@ it turns out otherwise.' Putting non-identification first, they do not praise
 themselves or put others down because of attaining the first mental theme.
 Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, with the subsiding of thinking and
-pondering, with inner clarity and singleness of heart, enters and remains in
+Furthermore, bhikkhus, a bad person, with the subsiding of thinking and pondering, with inner clarity and singleness of heart, enters and remains in
 the second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness. They reflect: 'I have attained the second
 mental theme, but these other bhikkhus have not.' Because of attaining the
@@ -361,37 +360,29 @@ put others down. Bhikkhus, this too is a quality of a bad person.
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the sphere of boundless space. For whatever they think
 it is, it turns out otherwise.' Putting non-identification first, they do not
-praise themselves or put others down because of attaining the sphere of
-boundless space. Bhikkhus, this too is a quality of a good person.
+praise themselves or put others down because of attaining the sphere of boundless space. Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, going completely beyond the sphere of
-boundless space, aware that "knowing is boundless," enters and remains in the
-sphere of boundless knowing. They reflect: 'I have attained the sphere of
-boundless knowing, but these other bhikkhus have not.' Because of attaining the
+Furthermore, bhikkhus, a bad person, going completely beyond the sphere of boundless space, aware that "knowing is boundless," enters and remains in the
+sphere of boundless knowing. They reflect: 'I have attained the sphere of boundless knowing, but these other bhikkhus have not.' Because of attaining the
 sphere of boundless knowing, they praise themselves and put others down.
 Bhikkhus, this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the sphere of boundless knowing. For whatever they think
 it is, it turns out otherwise.' Putting non-identification first, they do not
-praise themselves or put others down because of attaining the sphere of
-boundless knowing. Bhikkhus, this too is a quality of a good person.
+praise themselves or put others down because of attaining the sphere of boundless knowing. Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, going completely beyond the sphere of
-boundless knowing, aware that "there is nothing at all," enters and remains in
-the sphere of nothingness. They reflect: 'I have attained the sphere of
-nothingness, but these other bhikkhus have not.' Because of attaining the
+Furthermore, bhikkhus, a bad person, going completely beyond the sphere of boundless knowing, aware that "there is nothing at all," enters and remains in
+the sphere of nothingness. They reflect: 'I have attained the sphere of nothingness, but these other bhikkhus have not.' Because of attaining the
 sphere of nothingness, they praise themselves and put others down. Bhikkhus,
 this too is a quality of a bad person.
 
 But a good person reflects: 'The Buddha has spoken of non-identification even
 with the attainment of the sphere of nothingness. For whatever they think it
 is, it turns out otherwise.' Putting non-identification first, they do not
-praise themselves or put others down because of attaining the sphere of
-nothingness. Bhikkhus, this too is a quality of a good person.
+praise themselves or put others down because of attaining the sphere of nothingness. Bhikkhus, this too is a quality of a good person.
 
-Furthermore, bhikkhus, a bad person, going completely beyond the sphere of
-nothingness, enters and remains in the sphere of
+Furthermore, bhikkhus, a bad person, going completely beyond the sphere of nothingness, enters and remains in the sphere of
 neither-recognition-nor-non-recognition. They reflect: 'I have attained the
 sphere of neither-recognition-nor-non-recognition, but these other bhikkhus
 have not.' Because of attaining the sphere of
@@ -451,7 +442,7 @@ The third discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -528,7 +519,7 @@ The third discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[greed]: This project's rendering of "lobha": I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.

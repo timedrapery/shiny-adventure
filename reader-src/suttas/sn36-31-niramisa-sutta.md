@@ -120,8 +120,7 @@ stimulation: this, bhikkhus, is called worldly dynamic balance.
 
 And what, bhikkhus, is unworldly dynamic balance? Here, bhikkhus, with the
 abandoning of satisfaction and dissatisfaction, and with the earlier ending of
-gladness and distress, a bhikkhu enters and remains in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+gladness and distress, a bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 This, bhikkhus, is called unworldly dynamic balance.

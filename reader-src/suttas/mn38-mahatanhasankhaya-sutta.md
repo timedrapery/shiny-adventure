@@ -362,8 +362,7 @@ for name-and-form, or not?"
 "Knowing is the condition for name-and-form, Bhante. That is how it stands
 here."
 
-"'Putting things together is the condition for knowing.' Is putting things
-together indeed the condition for knowing, or not?"
+"'Putting things together is the condition for knowing.' Is putting things together indeed the condition for knowing, or not?"
 
 "Putting things together is the condition for knowing, Bhante. That is how it
 stands here."
@@ -394,11 +393,9 @@ This is how this entire mass of dissatisfaction originates.
 
 ### The Quenching Chain
 
-With the remainderless fading and quenching of ignorance, putting things
-together ceases. With the quenching of putting things together, knowing ceases.
+With the remainderless fading and quenching of ignorance, putting things together ceases. With the quenching of putting things together, knowing ceases.
 With the quenching of knowing, name-and-form ceases. With the quenching of
-name-and-form, the six sense gates cease. With the quenching of the six sense
-gates, contact ceases. With the quenching of contact, feeling ceases.
+name-and-form, the six sense gates cease. With the quenching of the six sense gates, contact ceases. With the quenching of contact, feeling ceases.
 With the quenching of feeling, ignorant wanting ceases. With the
 quenching of ignorant wanting, grasping ceases. With the quenching of
 grasping, becoming ceases. With the quenching of becoming, birth
@@ -424,8 +421,7 @@ ceases, does becoming cease, or not?"
 "When grasping ceases, becoming ceases, Bhante. That is how it stands
 here."
 
-"'When ignorant wanting ceases, grasping ceases.' When ignorant
-wanting ceases, does grasping cease, or not?"
+"'When ignorant wanting ceases, grasping ceases.' When ignorant wanting ceases, does grasping cease, or not?"
 
 "When ignorant wanting ceases, grasping ceases, Bhante. That is how
 it stands here."
@@ -460,8 +456,7 @@ name-and-form cease, or not?"
 "When knowing ceases, name-and-form ceases, Bhante. That is how it stands
 here."
 
-"'When putting things together ceases, knowing ceases.' When putting things
-together ceases, does knowing cease, or not?"
+"'When putting things together ceases, knowing ceases.' When putting things together ceases, does knowing cease, or not?"
 
 "When putting things together ceases, knowing ceases, Bhante. That is how it
 stands here."
@@ -537,8 +532,7 @@ yourselves realized?"
 apparent in the present life, immediately effective, inviting inspection,
 leading inward — to be known for themselves by those with discernment. When I
 said that this teaching is apparent in the present life, immediately effective,
-inviting inspection, leading inward — to be known for themselves by those with
-discernment — it is this that I was referring to.
+inviting inspection, leading inward — to be known for themselves by those with discernment — it is this that I was referring to.
 
 ### How a Being Is Conceived
 
@@ -576,13 +570,13 @@ unestablished, with a diminished heart. He does not truly understand
 that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever feeling he
-experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is grasping. Grasping is the condition for
-becoming. Becoming is the condition for birth. Birth is the condition for
-aging and dying, and for sorrow, lamentation, pain, distress, and despair.
-This is how this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he experiences
+— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
+clinging to it. From this, relishing arises. The relishing of feeling — that is
+grasping. Grasping is the condition for becoming. Becoming is the condition for
+birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
+pain, distress, and despair. This is how this entire mass of dissatisfaction
+originates.
 
 When he hears a sound with his ears... when he smells a smell with his nose...
 when he tastes a taste with his tongue... when he feels a touch with his
@@ -592,13 +586,13 @@ of the body unestablished, with a diminished heart. He does not truly
 understand that release of heart and release through discernment where those
 arisen bad, unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever feeling he
-experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is grasping. Grasping is the condition for
-becoming. Becoming is the condition for birth. Birth is the condition for
-aging and dying, and for sorrow, lamentation, pain, distress, and despair.
-This is how this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he experiences
+— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
+clinging to it. From this, relishing arises. The relishing of feeling — that is
+grasping. Grasping is the condition for becoming. Becoming is the condition for
+birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
+pain, distress, and despair. This is how this entire mass of dissatisfaction
+originates.
 
 ### The Arising of the Tathāgata
 
@@ -617,8 +611,7 @@ utterly pure.
 A householder hears that Dhamma, or a householder's child, or someone born into
 a family. When they hear it, they gain confidence in the Tathāgata. With that
 confidence, they reflect: 'Household life is cramped and dusty; the going-forth
-is wide open. It is not easy for someone living at home to live the holy
-life perfectly full and perfectly pure, like a polished shell. Why not shave
+is wide open. It is not easy for someone living at home to live the holy life perfectly full and perfectly pure, like a polished shell. Why not shave
 off hair and beard, put on ochre robes, and go forth from home into
 homelessness?'
 
@@ -677,8 +670,7 @@ restraint of the faculty of sight.
 When they hear a sound with their ears... when they smell a smell with their
 nose... when they taste a taste with their tongue... when they feel a touch
 with their body... when they cognize an idea with their thinking mind, they do
-not grasp at its features or its details. Since, if the faculty of thinking
-mind were left unrestrained, bad unwholesome qualities of coveting and distress
+not grasp at its features or its details. Since, if the faculty of thinking mind were left unrestrained, bad unwholesome qualities of coveting and distress
 would overwhelm them, they practice restraint over it — they guard the faculty
 of thinking mind, they arrive at restraint of the faculty of thinking mind.
 
@@ -703,12 +695,9 @@ Returning from the alms-round after the meal, they sit down cross-legged, hold
 their body erect, and establish remembering in front.
 
 Abandoning coveting for the world, they live with a heart rid of
-coveting, cleansing the heart of coveting. Abandoning angry
-thinking and malevolence, they live with a heart free of angry
-thinking, full of care for all living beings, cleansing the heart
+coveting, cleansing the heart of coveting. Abandoning angry thinking and malevolence, they live with a heart free of angry thinking, full of care for all living beings, cleansing the heart
 of angry thinking. Abandoning depressive thinking, they live
-rid of depressive thinking, recognizing light, remembering and clearly
-knowing, cleansing the heart of depressive thinking. Abandoning
+rid of depressive thinking, recognizing light, remembering and clearly knowing, cleansing the heart of depressive thinking. Abandoning
 anxious thinking, they live unrestless, with the heart inwardly
 at peace, cleansing the heart of anxious thinking. Abandoning
 doubtful thinking, they have crossed beyond uncertainty. They are no
@@ -730,8 +719,7 @@ remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
 With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 ### Release Through the Ending of Ignorant Wanting
@@ -743,12 +731,13 @@ that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
-welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the quenching of relishing, grasping ceases; with the quenching of
-grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, aging and dying, sorrow, lamentation, pain, distress,
-and despair cease. This is how this entire mass of dissatisfaction ceases.
+experience — pleasant, unpleasant, or neither — they do not approve of it, do
+not welcome it, do not keep clinging to it. As a result, the relishing of
+feeling ceases. With the quenching of relishing, grasping ceases; with the
+quenching of grasping, becoming ceases; with the quenching of becoming, birth
+ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
+distress, and despair cease. This is how this entire mass of dissatisfaction
+ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
 nose... when they taste a taste with their tongue... when they feel a touch
@@ -759,15 +748,15 @@ truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
-welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the quenching of relishing, grasping ceases; with the quenching of
-grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, aging and dying, sorrow, lamentation, pain, distress,
-and despair cease. This is how this entire mass of dissatisfaction ceases.
+experience — pleasant, unpleasant, or neither — they do not approve of it, do
+not welcome it, do not keep clinging to it. As a result, the relishing of
+feeling ceases. With the quenching of relishing, grasping ceases; with the
+quenching of grasping, becoming ceases; with the quenching of becoming, birth
+ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
+distress, and despair cease. This is how this entire mass of dissatisfaction
+ceases.
 
-Bhikkhus, hold this brief statement on release through the ending of ignorant
-wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
+Bhikkhus, hold this brief statement on release through the ending of ignorant wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
 of ignorant wanting, entangled in a tangle of ignorant wanting."
 
 That is what the Buddha said. Satisfied, those bhikkhus approved of the
@@ -835,7 +824,7 @@ The eighth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -910,7 +899,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn38-mahatanhasankhaya-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `d9e5cbc4`
+- **Text last revised:** 2026-12-25 · body version `173d991c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2038) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -954,7 +943,7 @@ The eighth discourse is finished.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.

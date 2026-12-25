@@ -37,8 +37,7 @@ the world. What seven?
 put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the wearing away of the outflows, they
-realize for themselves with higher knowing release of heart and release through
-discernment, both free of outflows. They enter and live in these releases here
+realize for themselves with higher knowing release of heart and release through discernment, both free of outflows. They enter and live in these releases here
 and now. This, bhikkhus, is the first person who is worthy of offerings,
 hospitality, gifts, and reverential greeting, an unsurpassed field of merit for
 the world.
@@ -54,40 +53,35 @@ greeting, an unsurpassed field of merit for the world.
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna between one life and the next. This, bhikkhus,
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna between one life and the next. This, bhikkhus,
 is the third person who is worthy of offerings, hospitality, gifts, and
 reverential greeting, an unsurpassed field of merit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna soon after being reborn. This, bhikkhus, is
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna soon after being reborn. This, bhikkhus, is
 the fourth person who is worthy of offerings, hospitality, gifts, and
 reverential greeting, an unsurpassed field of merit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna without extra effort. This, bhikkhus, is the
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna without extra effort. This, bhikkhus, is the
 fifth person who is worthy of offerings, hospitality, gifts, and reverential
 greeting, an unsurpassed field of merit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna with extra effort. This, bhikkhus, is the
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna with extra effort. This, bhikkhus, is the
 sixth person who is worthy of offerings, hospitality, gifts, and reverential
 greeting, an unsurpassed field of merit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they head upstream to Akaniṭṭha, the Highest Realm. This, bhikkhus, is
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they head upstream to Akaniṭṭha, the Highest Realm. This, bhikkhus, is
 the seventh person who is worthy of offerings, hospitality, gifts, and
 reverential greeting, an unsurpassed field of merit for the world.
 

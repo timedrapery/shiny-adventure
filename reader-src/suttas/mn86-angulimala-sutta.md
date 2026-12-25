@@ -264,8 +264,7 @@ And the woman was well, and her baby was well.
 Then Venerable Aṅgulimāla, living alone, withdrawn, heedful, ardent, and
 resolute, soon realized the goal for which people of good family rightly go
 forth from the home life into homelessness: the unsurpassed end of the
-holy life. He realized it for himself here and now with his own higher
-knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
+holy life. He realized it for himself here and now with his own higher knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
 holy life has been lived. What had to be done has been done. There is
 no more of this state of being.'
 

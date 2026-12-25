@@ -224,8 +224,7 @@ from here, they were reborn there. Such generosity is found in me too. Those
 devas had such discernment that, passing away from here, they were reborn there.
 Such discernment is found in me too.'
 
-"When a noble disciple remembers their own and those devas' confidence, good
-habits, learning, generosity, and discernment, Mahānāma, at that time their
+"When a noble disciple remembers their own and those devas' confidence, good habits, learning, generosity, and discernment, Mahānāma, at that time their
 heart is not taken over by passion, not taken over by aversion, and not taken
 over by delusion. At that time their heart is pointed straight, based on the
 devas. With the heart pointed straight, Mahānāma, the noble disciple finds

@@ -272,11 +272,9 @@ Because their conduct is in line with the Dhamma and balanced.
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
 might wish: 'If only, with the wearing away of the outflows, I might realize
-for myself with higher knowing release of heart and release through
-discernment, both free of outflows, and enter and live in them here and now!'
+for myself with higher knowing release of heart and release through discernment, both free of outflows, and enter and live in them here and now!'
 It is possible that, with the wearing away of the outflows, they will realize
-for themselves with higher knowing release of heart and release through
-discernment, both free of outflows, and enter and live in them here and now.
+for themselves with higher knowing release of heart and release through discernment, both free of outflows, and enter and live in them here and now.
 Why is that? Because their conduct is in line with the Dhamma and balanced."
 
 ### Going for Refuge

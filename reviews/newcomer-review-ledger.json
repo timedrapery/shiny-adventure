@@ -81,17 +81,21 @@
         }
       },
       "human_read_aloud": {
-        "status": "complete",
-        "body_sha256": "05dc96e1838331fdafe13b8312c68ee43a89bf0562526f52696ba6959ba62df6",
-        "reviewers": [
-          {
-            "label": "A1",
-            "reviewed_on": "2026-11-10",
-            "read_complete": true,
-            "observations": [],
-            "note": "Full text read aloud after the 2026-11-10 revision; nothing caught in delivery."
-          }
-        ]
+        "status": "pending",
+        "reviewers": [],
+        "superseded_review": {
+          "body_sha256": "05dc96e1838331fdafe13b8312c68ee43a89bf0562526f52696ba6959ba62df6",
+          "reviewers": [
+            {
+              "label": "A1",
+              "reviewed_on": "2026-11-10",
+              "read_complete": true,
+              "observations": [],
+              "note": "Full text read aloud after the 2026-11-10 revision; nothing caught in delivery."
+            }
+          ],
+          "note": "Read against an earlier body. The 2026-12-25 ruling changed the plain restatement of the fourth truth from `how to end it again` to `how to end it`, in two places, so the read no longer matches the published text. A fresh full read is needed."
+        }
       },
       "newcomer_reviews": []
     },
@@ -200,7 +204,7 @@
               "note": "Full text read aloud, including the revised fourth-truth wording ('how to quench it again'); nothing caught in delivery."
             }
           ],
-          "note": "Read against an earlier body. The 2026-12-16 renunciant ruling, completed in this text on 2026-12-16, changed `samaṇa` to `renunciant`, so the read no longer matches the published text. A fresh full read is needed. The text changed again on 2026-12-24, when it was compared with the Chaṭṭha Saṅgāyana text and repaired."
+          "note": "Read against an earlier body. The 2026-12-16 renunciant ruling, completed in this text on 2026-12-16, changed `samaṇa` to `renunciant`, so the read no longer matches the published text. A fresh full read is needed. The text changed again on 2026-12-24, when it was compared with the Chaṭṭha Saṅgāyana text and repaired. The 2026-12-25 wording rulings changed it once more."
         }
       },
       "newcomer_reviews": []
@@ -230,7 +234,7 @@
               "note": "Full text read through; nothing caught in delivery. The repeated five-verb grief list, the two bare 'Why?' questions, and the shift into the closing verses all held. Separately, the reviewer raised the triad term 'painful feeling' against 'unpleasant feeling'. That is a lexical question rather than a delivery one, so it is not counted here as a stumble; it was investigated and the rendering was kept. See terms/minor/dukkha-vedana.json."
             }
           ],
-          "note": "Read against an earlier body. The 2026-12-16 vedanā ruling changed `felt experience` to `feeling` and `painful feeling` to `unpleasant feeling`, so the read no longer matches the published text. A fresh full read is needed. The text changed again on 2026-12-24, when it was compared with the Chaṭṭha Saṅgāyana text and repaired."
+          "note": "Read against an earlier body. The 2026-12-16 vedanā ruling changed `felt experience` to `feeling` and `painful feeling` to `unpleasant feeling`, so the read no longer matches the published text. A fresh full read is needed. The text changed again on 2026-12-24, when it was compared with the Chaṭṭha Saṅgāyana text and repaired. The 2026-12-25 wording rulings changed it once more."
         }
       },
       "newcomer_reviews": []

@@ -89,6 +89,15 @@ translation choices, source-audit calls, and edition notes that govern it.
   life is worth. MN 27 asks a different question: when is someone entitled
   to be sure of the teacher?
 
+## Wording Revision: 2026-12-25
+
+- `dukkhanirodhagāminī paṭipadā` is `the method of practice leading to the
+  quenching of dissatisfaction`, in place of `how to quench dissatisfaction
+  again`. The Pali has no word for `again`. The practice is still something done
+  again and again; see the [`paṭipadā` record](../../terms/major/patipada.json).
+  The same holds for `āsavanirodhagāminī paṭipadā`, `the method of practice
+  leading to the quenching of the outflows`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

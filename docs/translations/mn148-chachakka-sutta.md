@@ -9,10 +9,11 @@
 - Source basis: the Pali text of MN 148 as segmented in SuttaCentral's Bilara
   data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
-  `āyatana` is rendered `field`; `saḷāyatana` remains `six sense gates`; `viññāṇa` is rendered `knowing`; `phassa` is rendered
-  `contact`; `vedanā` is `feeling` in the main chain and in the three
-  register lines, `pleasant feeling`, `unpleasant feeling`, and `mixed
-  feeling`; `taṇhā` is rendered `ignorant wanting`; `sakkāya` is rendered
+  `āyatana` is rendered `field`; `saḷāyatana` remains `six sense gates`;
+  `viññāṇa` is rendered `knowing`; `phassa` is rendered `contact`; `vedanā` is
+  `feeling` in the main chain and in the three register lines, `pleasant
+  feeling`, `unpleasant feeling`, and `feeling that is neither unpleasant nor
+  pleasant`; `taṇhā` is rendered `ignorant wanting`; `sakkāya` is rendered
   `personality`; `anattā` is rendered `not-self`; and `dhamma` remains
   untranslated where English would narrow it too fast.
 - This is the first stable study edition of the repository's MN 148
@@ -403,8 +404,8 @@ is not my self.'"
 ### Pleasant, Painful, and Mixed Feeling: The Untrained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for feeling, as pleasant,
-unpleasant, or mixed.
+three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they
 keep grasping at it.
@@ -416,25 +417,25 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When a feeling that is neither unpleasant nor pleasant touches them, they do not
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
 in unpleasant feeling, have not uprooted the underlying tendency toward
-ignorance
-in mixed feeling, have not abandoned ignorance, and have not brought up
-knowledge, there is no possibility that they will make an end of
-dissatisfaction in this very life.
+ignorance in feeling that is neither unpleasant nor pleasant, have not abandoned
+ignorance, and have not brought up knowledge, there is no possibility that they
+will make an end of dissatisfaction in this very life.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and things, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for feeling, as
-pleasant, unpleasant, or mixed.
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
+the three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they
 keep grasping at it.
@@ -446,24 +447,24 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When a feeling that is neither unpleasant nor pleasant touches them, they do not
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
 in unpleasant feeling, have not uprooted the underlying tendency toward
-ignorance
-in mixed feeling, have not abandoned ignorance, and have not brought up
-knowledge, there is no possibility that they will make an end of
-dissatisfaction in this very life."
+ignorance in feeling that is neither unpleasant nor pleasant, have not abandoned
+ignorance, and have not brought up knowledge, there is no possibility that they
+will make an end of dissatisfaction in this very life."
 
 ### Pleasant, Painful, and Mixed Feeling: The Trained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for feeling, as pleasant,
-unpleasant, or mixed.
+three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it,
 and do not keep grasping at it.
@@ -476,24 +477,25 @@ their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
-When they are touched by mixed feeling, they discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When they are touched by a feeling that is neither unpleasant nor pleasant, they
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
 unpleasant feeling, have uprooted the underlying tendency toward ignorance in
-mixed
-feeling, have abandoned ignorance, and have brought up knowledge, there is the
-possibility that they will make an end of dissatisfaction in this very life.
+feeling that is neither unpleasant nor pleasant, have abandoned ignorance, and
+have brought up knowledge, there is the possibility that they will make an end
+of dissatisfaction in this very life.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and things, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for feeling, as
-pleasant, unpleasant, or mixed.
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
+the three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it,
 and do not keep grasping at it.
@@ -506,17 +508,18 @@ their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
-When they are touched by mixed feeling, they discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When they are touched by a feeling that is neither unpleasant nor pleasant, they
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
 unpleasant feeling, have uprooted the underlying tendency toward ignorance in
-mixed
-feeling, have abandoned ignorance, and have brought up knowledge, there is the
-possibility that they will make an end of dissatisfaction in this very life."
+feeling that is neither unpleasant nor pleasant, have abandoned ignorance, and
+have brought up knowledge, there is the possibility that they will make an end
+of dissatisfaction in this very life."
 
 ### Disenchantment, Fading, and Release
 

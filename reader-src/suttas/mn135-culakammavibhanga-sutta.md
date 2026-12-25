@@ -92,8 +92,7 @@ performed and so undertaken, when the body breaks up, after death, they are
 reborn in a woeful state, a bad destination, a downfall state, a hell realm. If,
 when the body breaks up, after death, they are not reborn in a woeful state, a
 bad destination, a downfall state, a hell realm, but come back to the human
-state, then wherever they are reborn, they are sickly. This is the method of
-practice that leads to much sickness, student.
+state, then wherever they are reborn, they are sickly. This is the method of practice that leads to much sickness, student.
 
 "But here, student, some woman or man is not given to harming beings with the
 hand, with a clod of earth, with a stick, or with a knife. Because of that
@@ -188,8 +187,7 @@ revere, and worship. Because of that action, so performed and so undertaken,
 when the body breaks up, after death, they are reborn in a good destination, a
 heavenly world. If, when the body breaks up, after death, they are not reborn in
 a good destination, a heavenly world, but come back to the human state, then
-wherever they are reborn, they are born into a high family. This is the method
-of practice that leads to birth into a high family, student.
+wherever they are reborn, they are born into a high family. This is the method of practice that leads to birth into a high family, student.
 
 ### Lack of Discernment and Great Discernment
 
@@ -223,8 +221,7 @@ that leads to great discernment, student.
 "So, student, the method of practice that leads to a short life brings a short
 life, and the method of practice that leads to a long life brings a long life.
 The method of practice that leads to much sickness brings much sickness, and the
-method of practice that leads to good health brings good health. The method of
-practice that leads to ugliness brings ugliness, and the method of practice that
+method of practice that leads to good health brings good health. The method of practice that leads to ugliness brings ugliness, and the method of practice that
 leads to beauty brings beauty. The method of practice that leads to little
 influence brings little influence, and the method of practice that leads to
 great influence brings great influence. The method of practice that leads to
@@ -232,8 +229,7 @@ poverty brings poverty, and the method of practice that leads to wealth brings
 wealth. The method of practice that leads to birth into a low family brings
 birth into a low family, and the method of practice that leads to birth into a
 high family brings birth into a high family. The method of practice that leads
-to a lack of discernment brings a lack of discernment, and the method of
-practice that leads to great discernment brings great discernment.
+to a lack of discernment brings a lack of discernment, and the method of practice that leads to great discernment brings great discernment.
 
 "Student, beings are the owners of their actions, heirs to their actions, born
 of their actions, related to their actions, and their actions are their

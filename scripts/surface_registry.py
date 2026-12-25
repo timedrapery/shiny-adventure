@@ -1475,7 +1475,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Avijjā Sutta", 2, 2,
         "A bhikkhu asks what ignorance means. The answer is precise: not "
         "seeing dissatisfaction, where it comes from, when it ends, "
-        "and how to end it again.",
+        "and how to end it.",
         reader_title="What Ignorance Means",
     ),
     "sn56_31": ReaderMeta(

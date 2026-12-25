@@ -175,8 +175,7 @@ not go by logical argumentation; do not go by inference; do not go by thinking
 through the apparent reasons; do not go by agreeing with a view after reflecting
 on it; do not go by the apparent competence of a speaker; and do not think "This
 renunciant is our teacher." But when you know for yourselves: "These things are
-unwholesome, these things are blameworthy, these things are criticized by those
-with discernment, and these things, when taken up and undertaken, lead to harm
+unwholesome, these things are blameworthy, these things are criticized by those with discernment, and these things, when taken up and undertaken, lead to harm
 and dissatisfaction," then, Kālāmas, give them up.' That is what I said, and
 this is why I said it.
 
@@ -254,8 +253,7 @@ not go by logical argumentation; do not go by inference; do not go by thinking
 through the apparent reasons; do not go by agreeing with a view after reflecting
 on it; do not go by the apparent competence of a speaker; and do not think "This
 renunciant is our teacher." But when you know for yourselves: "These things are
-wholesome, these things are blameless, these things are praised by those with
-discernment, and these things, when taken up and undertaken, lead to welfare and
+wholesome, these things are blameless, these things are praised by those with discernment, and these things, when taken up and undertaken, lead to welfare and
 satisfaction," then, Kālāmas, take them up and live accordingly.' That is what I
 said, and this is why I said it.
 

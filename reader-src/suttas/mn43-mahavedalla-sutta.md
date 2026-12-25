@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,912 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,922 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -53,8 +53,8 @@ And what do they not discern?
 
 They do not discern 'this is dissatisfaction.' They do not discern 'this is the
 origin of dissatisfaction.' They do not discern 'this is the quenching of
-dissatisfaction.' They do not discern 'this is how to quench dissatisfaction
-again.'
+dissatisfaction.' They do not discern 'this is the method of practice leading to
+the quenching of dissatisfaction.'
 
 'They do not discern, they do not discern,' friend: that is why someone is
 said to be poor in discernment."
@@ -75,8 +75,9 @@ discerning.
 And what do they discern?
 
 They discern 'this is dissatisfaction.' They discern 'this is the origin of
-dissatisfaction.' They discern 'this is the quenching of dissatisfaction.'
-They discern 'this is how to quench dissatisfaction again.'
+dissatisfaction.' They discern 'this is the quenching of dissatisfaction.' They
+discern 'this is the method of practice leading to the quenching of
+dissatisfaction.'
 
 'They discern, they discern,' friend: that is why someone is said to be
 discerning."
@@ -176,9 +177,7 @@ between them."
 faculties?"
 
 "Friend, by purified mind-knowing, released from the five faculties, the
-sphere of boundless space can be reached as 'space is boundless'; the sphere
-of boundless knowing can be reached as 'knowing is boundless'; and the sphere
-of nothingness can be reached as 'there is nothing.'"
+sphere of boundless space can be reached as 'space is boundless'; the sphere of boundless knowing can be reached as 'knowing is boundless'; and the sphere of nothingness can be reached as 'there is nothing.'"
 
 "Friend, with what does someone discern a thing that can be reached?"
 
@@ -199,8 +198,7 @@ another, and wise attention.
 
 Friend, these are the two conditions for the arising of right view."
 
-"Friend, by how many factors is right view supported when it has release of
-heart as its fruit and benefit, and release through discernment as its fruit
+"Friend, by how many factors is right view supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit
 and benefit?"
 
 "Friend, right view is supported by five factors when it has release of heart
@@ -210,8 +208,7 @@ benefit.
 Friend, right view is supported by good habits, supported by learning, supported
 by discussion, supported by tranquility, and supported by insight.
 
-By these five factors, friend, right view is supported when it has release of
-heart as its fruit and benefit, and release through discernment as its fruit
+By these five factors, friend, right view is supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit
 and benefit."
 
 ### Becoming
@@ -236,8 +233,7 @@ quenched, renewed becoming does not arise in the future."
 "Friend, what is the first mental theme?"
 
 "Friend, quite secluded from sensuality, secluded from unwholesome things, a
-bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 Friend, this is called the first mental theme."
 
@@ -256,13 +252,11 @@ factors does it have?"
 "Friend, the first mental theme has left behind five factors and has five
 factors.
 
-Friend, for a bhikkhu who has entered the first mental theme, wishful
-thinking—thinking about how you want things to be different from how they are
+Friend, for a bhikkhu who has entered the first mental theme, wishful thinking—thinking about how you want things to be different from how they are
 right now—is abandoned, angry thinking is abandoned, depressive thinking is
 abandoned, anxious thinking is abandoned, and doubtful thinking is abandoned;
 
-and there occur thinking, pondering, joy, satisfaction, and directness
-of heart.
+and there occur thinking, pondering, joy, satisfaction, and directness of heart.
 
 Friend, that is how the first mental theme has left behind five factors and has
 five factors."
@@ -397,44 +391,34 @@ neither dissatisfying nor satisfying."
 
 ### The Signless Release of Heart
 
-"Friend, how many conditions are there for entering the signless release of
-heart?"
+"Friend, how many conditions are there for entering the signless release of heart?"
 
 "Friend, there are two conditions for entering the signless release of heart:
 not attending to any signs, and attending to the signless element.
 
-Friend, these are the two conditions for entering the signless release of
-heart."
+Friend, these are the two conditions for entering the signless release of heart."
 
-"Friend, how many conditions are there for remaining in the signless release
-of heart?"
+"Friend, how many conditions are there for remaining in the signless release of heart?"
 
-"Friend, there are three conditions for remaining in the signless release of
-heart: not attending to any signs, attending to the signless element, and the
+"Friend, there are three conditions for remaining in the signless release of heart: not attending to any signs, attending to the signless element, and the
 earlier putting together.
 
-Friend, these are the three conditions for remaining in the signless release of
-heart."
+Friend, these are the three conditions for remaining in the signless release of heart."
 
-"Friend, how many conditions are there for emerging from the signless release
-of heart?"
+"Friend, how many conditions are there for emerging from the signless release of heart?"
 
-"Friend, there are two conditions for emerging from the signless release of
-heart: attending to all signs, and not attending to the signless element.
+"Friend, there are two conditions for emerging from the signless release of heart: attending to all signs, and not attending to the signless element.
 
-Friend, these are the two conditions for emerging from the signless release of
-heart."
+Friend, these are the two conditions for emerging from the signless release of heart."
 
 ### Different in Meaning, or Different Only in Letter
 
 "Friend, there is the measureless release of heart, the release of heart through
-nothingness, the release of heart through emptiness, and the signless release
-of heart. Are these things different in meaning and different in letter, or
+nothingness, the release of heart through emptiness, and the signless release of heart. Are these things different in meaning and different in letter, or
 are they one in meaning and different only in letter?"
 
 "Friend, there is the measureless release of heart, the release of heart through
-nothingness, the release of heart through emptiness, and the signless release
-of heart. There is a mode of exposition, friend, by which these things are
+nothingness, the release of heart through emptiness, and the signless release of heart. There is a mode of exposition, friend, by which these things are
 different in meaning and different in letter;
 
 and there is a mode of exposition, friend, by which these things are one in
@@ -500,8 +484,7 @@ For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
 future.
 
-Of all the measureless releases of heart, friend, the unshakable release of
-heart is declared the foremost.
+Of all the measureless releases of heart, friend, the unshakable release of heart is declared the foremost.
 
 And that unshakable release of heart is empty of passion, empty of aversion,
 empty of delusion.
@@ -543,7 +526,7 @@ Venerable Mahākoṭṭhika was satisfied and delighted in what Venerable Sārip
 had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (51)</summary>
+<summary>Words used in this translation (52)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -580,7 +563,7 @@ had said.
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -609,6 +592,8 @@ had said.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
@@ -655,7 +640,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `d779a0d5`
+- **Text last revised:** 2026-12-25 · body version `22c9cd84`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -688,7 +673,7 @@ had said.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness"). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
@@ -703,6 +688,7 @@ had said.
 *[kindness toward others]: This project's rendering of "karuṇā", often translated "compassion". It is an active wish for others to be free of dissatisfaction. It is not "compassion", which carries the idea of suffering alongside others. You cultivate it on purpose, not only when the feeling comes by itself.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.

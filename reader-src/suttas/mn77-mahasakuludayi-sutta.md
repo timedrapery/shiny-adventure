@@ -278,8 +278,7 @@ Again, Udāyī, when my disciples are beset by dissatisfaction, overcome by
 dissatisfaction, they come to me and ask about the noble truth of
 dissatisfaction. Asked, I answer them about the noble truth of
 dissatisfaction, and I satisfy their hearts with my answer to the question.
-They ask me about the noble truth of the origin of dissatisfaction, the noble
-truth of the quenching of dissatisfaction, and the noble truth of the way of
+They ask me about the noble truth of the origin of dissatisfaction, the noble truth of the quenching of dissatisfaction, and the noble truth of the way of
 practice that leads to the quenching of dissatisfaction. Asked, I answer them,
 and I satisfy their hearts with my answer to the question. This is the fourth
 quality because of which my disciples honor me.
@@ -288,8 +287,7 @@ quality because of which my disciples honor me.
 
 Again, Udāyī, I have taught my disciples a way of practice, and practicing it,
 my disciples develop the four establishments of remembering. Here, Udāyī, a
-bhikkhu remains observing the body in relation to the body, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+bhikkhu remains observing the body in relation to the body, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside. They remain observing feeling in relation to feeling, the heart in
 relation to the heart, and things among things, ardent, with clear knowing,
 with remembering, and with coveting and distress about the world put aside.
@@ -305,8 +303,7 @@ harmful, unwholesome qualities, for the arising of unarisen wholesome
 qualities, and for the continuation, non-confusion, increase, abundance,
 development, and fulfillment of arisen wholesome qualities; they make an
 effort, arouse energy, take hold of the heart, and exert themselves. And many
-of my disciples live in it having reached the end and perfection of higher
-knowing.
+of my disciples live in it having reached the end and perfection of higher knowing.
 
 Again, Udāyī, I have taught my disciples a way of practice, and practicing it,
 my disciples develop the four bases of power. Here, Udāyī, a bhikkhu develops
@@ -315,8 +312,7 @@ exertions that put it together. They develop the basis of power that has
 collectedness through energy, the basis of power that has collectedness
 through the heart, and the basis of power that has collectedness through
 investigation, each along with the exertions that put it together. And many
-of my disciples live in it having reached the end and perfection of higher
-knowing.
+of my disciples live in it having reached the end and perfection of higher knowing.
 
 Again, Udāyī, I have taught my disciples a way of practice, and practicing it,
 my disciples develop the five faculties. Here, Udāyī, a bhikkhu develops the
@@ -335,8 +331,7 @@ and perfection of higher knowing.
 Again, Udāyī, I have taught my disciples a way of practice, and practicing it,
 my disciples develop the seven awakening factors. Here, Udāyī, a bhikkhu
 develops the remembering awakening factor, the awakening factor of
-discernment of qualities, the energy awakening factor, the joy awakening
-factor, the relaxation awakening factor, the awakening factor of
+discernment of qualities, the energy awakening factor, the joy awakening factor, the relaxation awakening factor, the awakening factor of
 collectedness, and the dynamic balance awakening factor, each based on
 seclusion, based on fading, based on quenching, culminating in
 relinquishment. And many of my disciples live in it having reached the end
@@ -479,10 +474,8 @@ Again, Udāyī, I have taught my disciples a way of practice, and practicing it,
 my disciples develop the four mental themes.
 
 Here, Udāyī, quite secluded from sensuality, secluded from unwholesome things,
-a bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion. They drench,
-steep, fill, and suffuse this very body with joy and satisfaction born of
-seclusion, so that no part of the whole body remains untouched by joy and
+a bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion. They drench,
+steep, fill, and suffuse this very body with joy and satisfaction born of seclusion, so that no part of the whole body remains untouched by joy and
 satisfaction born of seclusion.
 
 It is like a skilled bath attendant or apprentice who would pour bath powder
@@ -492,8 +485,7 @@ dripping. In the same way, a bhikkhu drenches, steeps, fills, and suffuses
 this very body with joy and satisfaction born of seclusion.
 
 Again, Udāyī, with the subsiding of thinking and pondering, with inner clarity
-and singleness of heart, a bhikkhu enters and remains in the second mental
-theme, without thinking and pondering, with joy and satisfaction born of
+and singleness of heart, a bhikkhu enters and remains in the second mental theme, without thinking and pondering, with joy and satisfaction born of
 collectedness. They drench, steep, fill, and suffuse this very body with joy
 and satisfaction born of collectedness, so that no part of the whole body
 remains untouched by joy and satisfaction born of collectedness.
@@ -776,7 +768,7 @@ The seventh discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five strengths</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pañca balāni&quot; — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
 <dt><dfn>form</dfn></dt>
@@ -919,7 +911,7 @@ The seventh discourse is finished.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five strengths]: This project's rendering of "pañca balāni" — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.

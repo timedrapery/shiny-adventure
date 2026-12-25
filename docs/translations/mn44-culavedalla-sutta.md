@@ -79,12 +79,13 @@ wanting: giving it up, relinquishing it, freedom, non-attachment.
 
 This, friend Visākha, is what the Buddha calls the quenching of personality."
 
-### How to Quench Personality Again
+### The Method of Practice Leading to the Quenching of Personality
 
-"Ayye, people say, 'how to quench personality again,
-how to quench personality again.'
+"Ayye, people say, 'the method of practice leading to the quenching of
+personality, the method of practice leading to the quenching of personality.'
 
-What does the Buddha call how to quench personality again?"
+What does the Buddha call the method of practice leading to the quenching of
+personality?"
 
 "Friend Visākha, it is just this noble eightfold path:
 
@@ -97,7 +98,8 @@ What does the Buddha call how to quench personality again?"
 - right remembering
 - right collectedness
 
-This, friend Visākha, is what the Buddha calls how to quench personality again."
+This, friend Visākha, is what the Buddha calls the method of practice leading to
+the quenching of personality."
 
 ### Grasping
 
@@ -310,10 +312,10 @@ seclusion, slopes to seclusion, and leans to seclusion."
 
 - pleasant feeling
 - unpleasant feeling
-- mixed feeling"
+- feeling that is neither unpleasant nor pleasant"
 
-"Ayye, what is pleasant feeling? What is unpleasant feeling? What is mixed
-feeling?"
+"Ayye, what is pleasant feeling? What is unpleasant feeling? What is feeling
+that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, whatever bodily or mental satisfaction, whatever agreeable
 feeling is felt: this is pleasant feeling.
@@ -321,14 +323,13 @@ feeling is felt: this is pleasant feeling.
 Whatever bodily or mental dissatisfaction, whatever disagreeable feeling is
 felt: this is unpleasant feeling.
 
-Whatever bodily or mental feeling is neither agreeable nor
-disagreeable: this is mixed feeling."
+Whatever bodily or mental feeling is neither agreeable nor disagreeable: this is
+feeling that is neither unpleasant nor pleasant."
 
 "Ayye, in what way is pleasant feeling satisfying, and in what way is it
-dissatisfying? In what way is unpleasant feeling satisfying, and in what way
-is
-it dissatisfying? In what way is mixed feeling satisfying, and in what way is
-it dissatisfying?"
+dissatisfying? In what way is unpleasant feeling satisfying, and in what way is
+it dissatisfying? In what way is feeling that is neither unpleasant nor pleasant
+satisfying, and in what way is it dissatisfying?"
 
 "Friend Visākha, pleasant feeling is satisfying while it stays and
 dissatisfying when it changes.
@@ -342,32 +343,31 @@ there is no knowledge."
 ### Feeling and Underlying Tendencies
 
 "Ayye, what underlying tendency lies underneath pleasant feeling? What
-underlying tendency lies underneath unpleasant feeling? What underlying
-tendency
-lies underneath mixed feeling?"
+underlying tendency lies underneath unpleasant feeling? What underlying tendency
+lies underneath feeling that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, the underlying tendency toward passion lies underneath
 pleasant feeling.
 
 The underlying tendency toward resistance lies underneath unpleasant feeling.
 
-The underlying tendency toward ignorance lies underneath mixed feeling."
+The underlying tendency toward ignorance lies underneath feeling that is neither
+unpleasant nor pleasant."
 
-"Ayye, does the underlying tendency toward passion lie underneath every
-pleasant feeling? Does the underlying tendency toward resistance lie underneath
-every unpleasant feeling? Does the underlying tendency toward ignorance lie
-underneath every mixed feeling?"
+"Ayye, does the underlying tendency toward passion lie underneath every pleasant
+feeling? Does the underlying tendency toward resistance lie underneath every
+unpleasant feeling? Does the underlying tendency toward ignorance lie underneath
+every feeling that is neither unpleasant nor pleasant?"
 
 "No, friend Visākha. The underlying tendency toward passion does not lie
 underneath every pleasant feeling. The underlying tendency toward resistance
-does not lie underneath every unpleasant feeling. The underlying tendency
-toward
-ignorance does not lie underneath every mixed feeling."
+does not lie underneath every unpleasant feeling. The underlying tendency toward
+ignorance does not lie underneath every feeling that is neither unpleasant nor
+pleasant."
 
 "Ayye, what should be abandoned in relation to pleasant feeling? What should be
 abandoned in relation to unpleasant feeling? What should be abandoned in
-relation
-to mixed feeling?"
+relation to feeling that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, the underlying tendency toward passion should be abandoned in
 relation to pleasant feeling.
@@ -376,20 +376,19 @@ The underlying tendency toward resistance should be abandoned in relation to
 unpleasant feeling.
 
 The underlying tendency toward ignorance should be abandoned in relation to
-mixed feeling."
+feeling that is neither unpleasant nor pleasant."
 
-"Ayye, should the underlying tendency toward passion be abandoned in relation
-to every pleasant feeling? Should the underlying tendency toward resistance be
+"Ayye, should the underlying tendency toward passion be abandoned in relation to
+every pleasant feeling? Should the underlying tendency toward resistance be
 abandoned in relation to every unpleasant feeling? Should the underlying
-tendency
-toward ignorance be abandoned in relation to every mixed feeling?"
+tendency toward ignorance be abandoned in relation to every feeling that is
+neither unpleasant nor pleasant?"
 
 "No, friend Visākha. The underlying tendency toward passion should not be
 abandoned in relation to every pleasant feeling. The underlying tendency toward
-resistance should not be abandoned in relation to every unpleasant feeling.
-The
+resistance should not be abandoned in relation to every unpleasant feeling. The
 underlying tendency toward ignorance should not be abandoned in relation to
-every mixed feeling.
+every feeling that is neither unpleasant nor pleasant.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
 things, a bhikkhu enters and remains in the first mental theme, with thinking
@@ -427,9 +426,11 @@ ignorance does not lie there."
 
 "Friend Visākha, pleasant feeling is the counterpart of unpleasant feeling."
 
-"Ayye, what is the counterpart of mixed feeling?"
+"Ayye, what is the counterpart of feeling that is neither unpleasant nor
+pleasant?"
 
-"Friend Visākha, ignorance is the counterpart of mixed feeling."
+"Friend Visākha, ignorance is the counterpart of feeling that is neither
+unpleasant nor pleasant."
 
 "Ayye, what is the counterpart of ignorance?"
 

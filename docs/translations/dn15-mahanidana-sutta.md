@@ -553,17 +553,20 @@ self feels, for my self has the nature of feeling.'
 they should be told:
 
 'Friend, there are these three feelings: pleasant feeling, unpleasant feeling,
-and
-mixed feeling. Which of these three feelings do you regard as self?'
+and feeling that is neither unpleasant nor pleasant. Which of these three
+feelings do you regard as self?'
 
 When someone feels pleasant feeling, they do not at that time feel unpleasant
-feeling or mixed feeling. At that time they feel only pleasant feeling.
+feeling or feeling that is neither unpleasant nor pleasant. At that time they
+feel only pleasant feeling.
 
 When someone feels unpleasant feeling, they do not at that time feel pleasant
-feeling or mixed feeling. At that time they feel only unpleasant feeling.
+feeling or feeling that is neither unpleasant nor pleasant. At that time they
+feel only unpleasant feeling.
 
-When someone feels mixed feeling, they do not at that time feel pleasant
-feeling or unpleasant feeling. At that time they feel only mixed feeling.
+When someone feels a feeling that is neither unpleasant nor pleasant, they do
+not at that time feel pleasant feeling or unpleasant feeling. At that time they
+feel only feeling that is neither unpleasant nor pleasant.
 
 Pleasant feeling, Ānanda, is impermanent, conditioned, dependently arisen,
 liable to wearing away, passing away, fading, and quenching.
@@ -585,10 +588,11 @@ With the quenching of that very unpleasant feeling, they think, 'My self has
 gone
 away.'
 
-Feeling mixed feeling, they think, 'This is my self.'
+Feeling a feeling that is neither unpleasant nor pleasant, they think, 'This is
+my self.'
 
-With the quenching of that very mixed feeling, they think, 'My self has gone
-away.'
+With the quenching of that very feeling that is neither unpleasant nor pleasant,
+they think, 'My self has gone away.'
 
 So, in this very life, someone who says, 'Feeling is my self,' regards
 self as impermanent, mixed with pleasant and painful experience, and liable to

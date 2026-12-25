@@ -47,8 +47,7 @@ great power and such great might?"
 Tathāgata say something that others find unwelcome and disagreeable?' If the
 ascetic Gotama, asked this, answers: 'Prince, the Tathāgata would say something
 that others find unwelcome and disagreeable,' then say to him: 'Then, Bhante,
-what is the difference between you and an ordinary person? For an ordinary
-person too would say something that others find unwelcome and disagreeable.' But
+what is the difference between you and an ordinary person? For an ordinary person too would say something that others find unwelcome and disagreeable.' But
 if the ascetic Gotama, asked this, answers: 'Prince, the Tathāgata would not say
 something that others find unwelcome and disagreeable,' then say to him: 'Then,
 Bhante, why did you declare about Devadatta: "Devadatta is bound for a state of

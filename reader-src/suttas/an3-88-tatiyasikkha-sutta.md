@@ -48,18 +48,15 @@ return to good standing.
 Why is that? I do not say that a minor offense makes them incapable of
 success.
 
-But in the training rules that are fundamental and fitting to the holy
-life, their habits are constant and steady. They undertake those rules and
+But in the training rules that are fundamental and fitting to the holy life, their habits are constant and steady. They undertake those rules and
 train in them.
 
 ### How Far the Training Can Lead
 
-With the wearing away of the outflows, they realize for themselves release of
-heart and release through discernment, both free of outflows. They enter and
+With the wearing away of the outflows, they realize for themselves release of heart and release through discernment, both free of outflows. They enter and
 live in these releases here and now.
 
-If they do not get that far, then with the complete wearing away of the five
-lower fetters, they may reach final nibbāna in one of five ways:
+If they do not get that far, then with the complete wearing away of the five lower fetters, they may reach final nibbāna in one of five ways:
 
 - between one life and the next
 - soon after being reborn

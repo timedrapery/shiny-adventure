@@ -36,8 +36,7 @@ were sitting together in the meeting hall. This conversation came up among
 them:
 
 "It is wonderful, friends, it is amazing, friends, how mighty and powerful the
-Tathāgata is, how the Tathāgata knows of the past Buddhas, who attained final
-nibbāna, cut off proliferation, cut off the road, ended the round, and went
+Tathāgata is, how the Tathāgata knows of the past Buddhas, who attained final nibbāna, cut off proliferation, cut off the road, ended the round, and went
 beyond all dissatisfaction. He knows: 'Those Buddhas were of such birth. Those
 Buddhas had such names. Those Buddhas were of such clans. Those Buddhas were
 of such virtue. Those Buddhas were of such qualities. Those Buddhas were of

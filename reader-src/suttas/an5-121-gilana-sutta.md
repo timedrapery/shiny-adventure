@@ -56,8 +56,7 @@ What five? Here, bhikkhus:
 
 Bhikkhus, when these five things do not leave a bhikkhu who is weak and sick,
 this can be expected of him: 'Before long, with the wearing away of the
-outflows, he will realize for himself with direct knowledge the release of
-heart and release through discernment, both free of outflows, and will enter
+outflows, he will realize for himself with direct knowledge the release of heart and release through discernment, both free of outflows, and will enter
 and live in it in this very life.'"
 
 The first discourse is finished.

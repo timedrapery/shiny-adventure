@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,381 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,418 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -182,8 +182,7 @@ grasping.
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
 ignorant wanting for forms, sounds, smells, tastes, tangibles, or things -
-then with ignorant wanting wholly absent, with the quenching of ignorant
-wanting, would grasping be found?"
+then with ignorant wanting wholly absent, with the quenching of ignorant wanting, would grasping be found?"
 
 "No, bhante."
 
@@ -319,8 +318,7 @@ this is the condition for gain, namely searching.
 "It was said, 'Depending on ignorant wanting, searching.'
 
 If there were no ignorant wanting at all, in any way, of anyone anywhere -
-ignorant wanting for sensuality, ignorant wanting for becoming, or ignorant
-wanting for non-becoming — then with ignorant wanting wholly absent, with the
+ignorant wanting for sensuality, ignorant wanting for becoming, or ignorant wanting for non-becoming — then with ignorant wanting wholly absent, with the
 quenching of ignorant wanting, would searching be found?"
 
 "No, bhante."
@@ -551,17 +549,20 @@ self feels, for my self has the nature of feeling.'
 they should be told:
 
 'Friend, there are these three feelings: pleasant feeling, unpleasant feeling,
-and
-mixed feeling. Which of these three feelings do you regard as self?'
+and feeling that is neither unpleasant nor pleasant. Which of these three
+feelings do you regard as self?'
 
 When someone feels pleasant feeling, they do not at that time feel unpleasant
-feeling or mixed feeling. At that time they feel only pleasant feeling.
+feeling or feeling that is neither unpleasant nor pleasant. At that time they
+feel only pleasant feeling.
 
 When someone feels unpleasant feeling, they do not at that time feel pleasant
-feeling or mixed feeling. At that time they feel only unpleasant feeling.
+feeling or feeling that is neither unpleasant nor pleasant. At that time they
+feel only unpleasant feeling.
 
-When someone feels mixed feeling, they do not at that time feel pleasant
-feeling or unpleasant feeling. At that time they feel only mixed feeling.
+When someone feels a feeling that is neither unpleasant nor pleasant, they do
+not at that time feel pleasant feeling or unpleasant feeling. At that time they
+feel only feeling that is neither unpleasant nor pleasant.
 
 Pleasant feeling, Ānanda, is impermanent, conditioned, dependently arisen,
 liable to wearing away, passing away, fading, and quenching.
@@ -583,10 +584,11 @@ With the quenching of that very unpleasant feeling, they think, 'My self has
 gone
 away.'
 
-Feeling mixed feeling, they think, 'This is my self.'
+Feeling a feeling that is neither unpleasant nor pleasant, they think, 'This is
+my self.'
 
-With the quenching of that very mixed feeling, they think, 'My self has gone
-away.'
+With the quenching of that very feeling that is neither unpleasant nor pleasant,
+they think, 'My self has gone away.'
 
 So, in this very life, someone who says, 'Feeling is my self,' regards
 self as impermanent, mixed with pleasant and painful experience, and liable to
@@ -704,8 +706,7 @@ boundless.'
 
 This is the sixth station of knowing.
 
-There are beings who, by completely going beyond the sphere of boundless
-knowing, have gone to the sphere of nothingness, aware that 'there is nothing.'
+There are beings who, by completely going beyond the sphere of boundless knowing, have gone to the sphere of nothingness, aware that 'there is nothing.'
 
 This is the seventh station of knowing.
 
@@ -844,7 +845,9 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
@@ -867,8 +870,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
 <dt><dfn>outflow</dfn></dt>
@@ -909,7 +910,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `97f2e6e5`
+- **Text last revised:** 2026-12-25 · body version `3a2d0ea2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -940,7 +941,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
@@ -952,7 +954,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

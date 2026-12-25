@@ -9,11 +9,13 @@ This workboard turns the
 handoff-ready queue. The JSON ledger remains authoritative; this page is the
 human-readable operating view.
 
-Current state: **0 of 60 newcomer sessions recorded** and **2 of 12 read-aloud
-reviews complete** (AN 2.9 and SN 56.17). The read-aloud gates for the other ten
-texts reopened in December 2026. Term rulings and spelling changed their wording
-first. On 2026-12-24 the same ten texts were compared with the Chaṭṭha Saṅgāyana
-text and repaired, so each needs a fresh full read.
+Current state: **0 of 60 newcomer sessions recorded** and **1 of 12 read-aloud
+reviews complete** (AN 2.9). The read-aloud gates for the other eleven texts
+reopened in December 2026. Term rulings and spelling changed the wording of ten
+of them first. On 2026-12-24 the same ten texts were compared with the Chaṭṭha
+Saṅgāyana text and repaired. SN 56.17 reopened on 2026-12-25, when its
+restatement of the fourth truth lost the word `again`. Each needs a fresh full
+read.
 
 Source-fidelity review is signed off for none of the twelve cohort texts. The
 2026-12-24 comparison is described in each text's notes. It is a drafting check,
@@ -69,7 +71,7 @@ pilot texts already carry the reader feedback controls on the public site.
 | Text | Public reader page | Read aloud | Newcomers | Passing threshold |
 | --- | --- | --- | ---: | ---: |
 | SN 45.2 | [Good Friendship Is the Whole Path](https://timedrapery.github.io/shiny-adventure/suttas/sn45-2-upaddha-sutta/) | pending | 0/5 | 0/4 |
-| SN 56.17 | [What Ignorance Means](https://timedrapery.github.io/shiny-adventure/suttas/sn56-17-avijja-sutta/) | complete | 0/5 | 0/4 |
+| SN 56.17 | [What Ignorance Means](https://timedrapery.github.io/shiny-adventure/suttas/sn56-17-avijja-sutta/) | pending | 0/5 | 0/4 |
 | AN 8.6 | [When Life Goes Up and Down](https://timedrapery.github.io/shiny-adventure/suttas/an8-6-dutiyalokadhamma-sutta/) | pending | 0/5 | 0/4 |
 | AN 11.12 | [Six Things to Remember Anywhere](https://timedrapery.github.io/shiny-adventure/suttas/an11-12-dutiyamahanama-sutta/) | pending | 0/5 | 0/4 |
 | MN 63 | [The Man Struck by a Poisoned Arrow](https://timedrapery.github.io/shiny-adventure/suttas/mn63-culamalukya-sutta/) | pending | 0/5 | 0/4 |

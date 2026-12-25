@@ -201,9 +201,9 @@ That is how a bhikkhu remains observing the body in relation to the body."
 "And how does a bhikkhu remain observing feeling in relation to feeling?
 
 When a bhikkhu feels pleasant feeling, they know: 'I feel pleasant feeling.'
-When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.'
-When they
-feel mixed feeling, they know: 'I feel mixed feeling.'
+When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.' When
+they feel a feeling that is neither unpleasant nor pleasant, they know: 'I feel
+a feeling that is neither unpleasant nor pleasant.'
 
 When they feel worldly pleasant feeling, they know: 'I feel worldly pleasant
 feeling.' When they feel unworldly pleasant feeling, they know: 'I feel
@@ -214,9 +214,10 @@ unpleasant
 feeling.' When they feel unworldly unpleasant feeling, they know: 'I feel
 unworldly unpleasant feeling.'
 
-When they feel worldly mixed feeling, they know: 'I feel worldly mixed
-feeling.' When they feel unworldly mixed feeling, they know: 'I feel unworldly
-mixed feeling.'
+When they feel worldly feeling that is neither unpleasant nor pleasant, they
+know: 'I feel worldly feeling that is neither unpleasant nor pleasant.' When
+they feel unworldly feeling that is neither unpleasant nor pleasant, they know:
+'I feel unworldly feeling that is neither unpleasant nor pleasant.'
 
 Then they remain observing feeling as internal, observing feeling as external,
 and observing feeling as both internal and

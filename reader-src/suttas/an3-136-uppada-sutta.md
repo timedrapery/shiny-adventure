@@ -32,21 +32,18 @@ uses for dependent arising.
 ### Whether Tathāgatas Arise or Not
 
 "Bhikkhus, whether Tathāgatas arise or not, that element still stands: the
-stability of the pattern, the regularity of the pattern. All that has been put
-together is impermanent. A Tathāgata awakens to this and breaks through to it.
+stability of the pattern, the regularity of the pattern. All that has been put together is impermanent. A Tathāgata awakens to this and breaks through to it.
 Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
 breaks it down, and makes it plain: 'All that has been put together is
 impermanent.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All that has been put together is
+Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern. All that has been put together is
 dissatisfying. A Tathāgata awakens to this and breaks through to it. Once he
 has, he tells it, teaches it, makes it known, sets it out, reveals it, breaks
 it down, and makes it plain: 'All that has been put together is
 dissatisfying.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All things are not-self. A
+Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern. All things are not-self. A
 Tathāgata awakens to this and breaks through to it. Once he has, he tells it,
 teaches it, makes it known, sets it out, reveals it, breaks it down, and makes
 it plain: 'All things are not-self.'"

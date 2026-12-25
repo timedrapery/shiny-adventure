@@ -410,8 +410,7 @@ transmigration through births in future becoming, cut it off at the root, made
 it like a palm stump, done away with it, so that it is not liable to arise in
 the future. That is how a bhikkhu has filled in the moat.
 
-And how has a bhikkhu pulled up the stake? A bhikkhu has abandoned ignorant
-wanting, cut it off at the root, made it like a palm stump, done away with it,
+And how has a bhikkhu pulled up the stake? A bhikkhu has abandoned ignorant wanting, cut it off at the root, made it like a palm stump, done away with it,
 so that it is not liable to arise in the future. That is how a bhikkhu has
 pulled up the stake.
 
@@ -496,8 +495,7 @@ what had to be done, laid down the burden, reached the highest goal, with the
 fetter of becoming fully exhausted, and fully released through right
 understanding — for them there is no further cycle to be found.
 
-In this well-explained teaching, those bhikkhus who have abandoned the five
-lower fetters are all spontaneously reborn — they are fully cooled there, not
+In this well-explained teaching, those bhikkhus who have abandoned the five lower fetters are all spontaneously reborn — they are fully cooled there, not
 liable to return from that world.
 
 In this well-explained teaching, those bhikkhus who have abandoned three
@@ -558,7 +556,7 @@ The second discourse is finished.
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>fetters</dfn></dt>
@@ -662,7 +660,7 @@ The second discourse is finished.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.

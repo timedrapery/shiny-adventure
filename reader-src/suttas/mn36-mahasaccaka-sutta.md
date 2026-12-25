@@ -365,8 +365,7 @@ is lying in water. That man would get nothing but weariness and
 frustration."
 
 "In the same way, Aggivessana, there are renunciants and brahmins who do not
-live withdrawn from sensual pleasures in body and mind. Their sensual
-desire, sensual affection, sensual infatuation, sensual thirst, and sensual
+live withdrawn from sensual pleasures in body and mind. Their sensual desire, sensual affection, sensual infatuation, sensual thirst, and sensual
 fever for sensual pleasures has not been well abandoned and well stilled
 within them. Even if those good renunciants and brahmins feel painful, sharp,
 harsh, bitter feelings that are self-inflicted, they are incapable of
@@ -585,9 +584,7 @@ vision worthy of the noble ones. Could there be another path to awakening?'
 
 "Then I thought: 'I remember sitting in the cool shade of a rose-apple tree
 while my father the Sakyan was working. Quite secluded from sensuality,
-secluded from unwholesome things, I entered and remained in the first mental
-theme, with thinking and pondering, and with joy and satisfaction born
-of seclusion. Could that be the path to awakening?'
+secluded from unwholesome things, I entered and remained in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion. Could that be the path to awakening?'
 
 "Then, following that memory, came the knowing: 'That is the path to
 awakening.'
@@ -633,8 +630,7 @@ dynamic balance and remembering lives in satisfaction.' But even
 pleasant feeling like that, once it arose, did not take over my heart.
 
 "With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, I entered and remained in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering. But even pleasant feeling like that, once it arose,
 did not take over my heart.
 
@@ -672,8 +668,7 @@ the knowledge of the wearing away of the outflows.
 "I directly knew as it has come to be: 'This is dissatisfaction.' I directly
 knew as it has come to be: 'This is the origin of dissatisfaction.' I
 directly knew as it has come to be: 'This is the quenching of
-dissatisfaction.' I directly knew as it has come to be: 'This is the method of
-practice leading to the quenching of dissatisfaction.'
+dissatisfaction.' I directly knew as it has come to be: 'This is the method of practice leading to the quenching of dissatisfaction.'
 
 "I directly knew as it has come to be: 'These are the outflows.' I directly
 knew as it has come to be: 'This is the origin of the outflows.' I directly
@@ -822,7 +817,7 @@ The sixth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
@@ -932,7 +927,7 @@ The sixth discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.

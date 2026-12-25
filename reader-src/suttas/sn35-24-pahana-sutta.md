@@ -35,32 +35,32 @@ hold on to.
 "Bhikkhus, the eye is to be abandoned. Visible forms are to be abandoned.
 Eye-knowing is to be abandoned. Eye-contact is to be abandoned. And whatever
 feeling arises conditioned by eye-contact, whether pleasant, unpleasant, or
-mixed, that too is to be abandoned.
+neither, that too is to be abandoned.
 
 "The ear is to be abandoned. Sounds are to be abandoned. Ear-knowing is to be
 abandoned. Ear-contact is to be abandoned. And whatever feeling arises
-conditioned by ear-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by ear-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The nose is to be abandoned. Smells are to be abandoned. Nose-knowing is to be
 abandoned. Nose-contact is to be abandoned. And whatever feeling arises
-conditioned by nose-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by nose-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The tongue is to be abandoned. Tastes are to be abandoned. Tongue-knowing is to
 be abandoned. Tongue-contact is to be abandoned. And whatever feeling arises
-conditioned by tongue-contact, whether pleasant, unpleasant, or mixed, that too
-is to be abandoned.
+conditioned by tongue-contact, whether pleasant, unpleasant, or neither, that
+too is to be abandoned.
 
 "The body is to be abandoned. Tangibles are to be abandoned. Body-knowing is to
 be abandoned. Body-contact is to be abandoned. And whatever feeling arises
-conditioned by body-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by body-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "The thinking mind is to be abandoned. Things are to be abandoned. Mind-knowing
 is to be abandoned. Mind-contact is to be abandoned. And whatever feeling arises
-conditioned by mind-contact, whether pleasant, unpleasant, or mixed, that too is
-to be abandoned.
+conditioned by mind-contact, whether pleasant, unpleasant, or neither, that too
+is to be abandoned.
 
 "This, bhikkhus, is the Dhamma for abandoning the all."
 
@@ -80,7 +80,7 @@ The second discourse is finished.
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>thinking mind</dfn></dt>
@@ -93,7 +93,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-24-pahana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `fcd23773`
+- **Text last revised:** 2026-12-25 · body version `803c49b3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.24) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -114,6 +114,6 @@ The second discourse is finished.
 *[conditioned]: This project's rendering of "saṅkhata" — anything that came about because other things did, and that stops when they stop. Nearly everything is.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.

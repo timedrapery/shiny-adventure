@@ -579,13 +579,13 @@ unestablished, with a diminished heart. He does not truly understand
 that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever feeling he
-experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is grasping. Grasping is the condition for
-becoming. Becoming is the condition for birth. Birth is the condition for
-aging and dying, and for sorrow, lamentation, pain, distress, and despair.
-This is how this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he experiences
+— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
+clinging to it. From this, relishing arises. The relishing of feeling — that is
+grasping. Grasping is the condition for becoming. Becoming is the condition for
+birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
+pain, distress, and despair. This is how this entire mass of dissatisfaction
+originates.
 
 When he hears a sound with his ears... when he smells a smell with his nose...
 when he tastes a taste with his tongue... when he feels a touch with his
@@ -595,13 +595,13 @@ of the body unestablished, with a diminished heart. He does not truly
 understand that release of heart and release through discernment where those
 arisen bad, unwholesome qualities cease without remainder.
 
-Being full of favoring and opposing in this way, whatever feeling he
-experiences — pleasant, unpleasant, or mixed — he approves of it, welcomes it,
-keeps clinging to it. From this, relishing arises. The relishing of feeling —
-that is grasping. Grasping is the condition for
-becoming. Becoming is the condition for birth. Birth is the condition for
-aging and dying, and for sorrow, lamentation, pain, distress, and despair.
-This is how this entire mass of dissatisfaction originates.
+Being full of favoring and opposing in this way, whatever feeling he experiences
+— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
+clinging to it. From this, relishing arises. The relishing of feeling — that is
+grasping. Grasping is the condition for becoming. Becoming is the condition for
+birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
+pain, distress, and despair. This is how this entire mass of dissatisfaction
+originates.
 
 ### The Arising of the Tathāgata
 
@@ -746,12 +746,13 @@ that release of heart and release through discernment where those arisen bad,
 unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
-welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the quenching of relishing, grasping ceases; with the quenching of
-grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, aging and dying, sorrow, lamentation, pain, distress,
-and despair cease. This is how this entire mass of dissatisfaction ceases.
+experience — pleasant, unpleasant, or neither — they do not approve of it, do
+not welcome it, do not keep clinging to it. As a result, the relishing of
+feeling ceases. With the quenching of relishing, grasping ceases; with the
+quenching of grasping, becoming ceases; with the quenching of becoming, birth
+ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
+distress, and despair cease. This is how this entire mass of dissatisfaction
+ceases.
 
 When they hear a sound with their ears... when they smell a smell with their
 nose... when they taste a taste with their tongue... when they feel a touch
@@ -762,12 +763,13 @@ truly understand that release of heart and release through discernment where
 those arisen bad, unwholesome qualities cease without remainder.
 
 Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or mixed — they do not approve of it, do not
-welcome it, do not keep clinging to it. As a result, the relishing of feeling
-ceases. With the quenching of relishing, grasping ceases; with the quenching of
-grasping, becoming ceases; with the quenching of becoming, birth ceases; with
-the quenching of birth, aging and dying, sorrow, lamentation, pain, distress,
-and despair cease. This is how this entire mass of dissatisfaction ceases.
+experience — pleasant, unpleasant, or neither — they do not approve of it, do
+not welcome it, do not keep clinging to it. As a result, the relishing of
+feeling ceases. With the quenching of relishing, grasping ceases; with the
+quenching of grasping, becoming ceases; with the quenching of becoming, birth
+ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
+distress, and despair cease. This is how this entire mass of dissatisfaction
+ceases.
 
 Bhikkhus, hold this brief statement on release through the ending of ignorant
 wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net

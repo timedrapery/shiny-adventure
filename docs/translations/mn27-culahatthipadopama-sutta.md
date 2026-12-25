@@ -364,14 +364,14 @@ They directly understand as it really is:
 - `This is dissatisfaction.`
 - `This is the origin of dissatisfaction.`
 - `This is the quenching of dissatisfaction.`
-- `This is how to quench dissatisfaction again.`
+- `This is the method of practice leading to the quenching of dissatisfaction.`
 
 They directly understand as it really is:
 
 - `These are the outflows.`
 - `This is the origin of the outflows.`
 - `This is the quenching of the outflows.`
-- `This is how to quench the outflows again.`
+- `This is the method of practice leading to the quenching of the outflows.`
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
 Tathāgata has brushed against, a mark the Tathāgata has scored. The noble

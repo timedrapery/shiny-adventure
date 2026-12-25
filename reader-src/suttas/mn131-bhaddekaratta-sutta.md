@@ -173,9 +173,7 @@ feeling as in self, or self as in feeling.
 They regard recognition as self, or self as having recognition, or recognition
 as in self, or self as in recognition.
 
-They regard putting things together as self, or self as having putting things
-together, or putting things together as in self, or self as in putting things
-together.
+They regard putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
 
 They regard knowing as self, or self as having knowing, or knowing as in self,
 or self as in knowing.
@@ -199,9 +197,7 @@ or feeling as in self, or self as in feeling.
 They do not regard recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.
 
-They do not regard putting things together as self, or self as having putting
-things together, or putting things together as in self, or self as in putting
-things together.
+They do not regard putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
 
 They do not regard knowing as self, or self as having knowing, or knowing as in
 self, or self as in knowing.
@@ -230,8 +226,7 @@ energetic, tireless day and night—
 is what the peaceful sage calls
 someone who has lived one fine night."
 
-"Bhikkhus, when I said, 'I will teach you the summary and explanation of One
-Fine Night,' this is what I was referring to."
+"Bhikkhus, when I said, 'I will teach you the summary and explanation of One Fine Night,' this is what I was referring to."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
@@ -248,7 +243,7 @@ The first discourse is finished.
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -292,7 +287,7 @@ The first discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.

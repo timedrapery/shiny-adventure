@@ -38,31 +38,33 @@ The Buddha said this:
 "And what is the penetrating exposition of the teaching, bhikkhus?
 
 Sensuality should be understood; where sensuality comes from should be
-understood; the differences among kinds of sensuality should be understood;
-the result of sensuality should be understood; the quenching of sensuality
-should be understood; and how to quench sensuality again should be understood.
+understood; the differences among kinds of sensuality should be understood; the
+result of sensuality should be understood; the quenching of sensuality should be
+understood; and the method of practice leading to the quenching of sensuality
+should be understood.
 
-Feeling should be understood, and so on through to how to quench feeling
-again.
+Feeling should be understood, and so on through to the method of practice
+leading to the quenching of feeling.
 
-Recognition should be understood, and so on through to how to quench
-recognition again.
+Recognition should be understood, and so on through to the method of practice
+leading to the quenching of recognition.
 
-The outflows should be understood, and so on through to how to quench the
-outflows again.
+The outflows should be understood, and so on through to the method of practice
+leading to the quenching of the outflows.
 
-Action should be understood, and so on through to how to quench action again.
+Action should be understood, and so on through to the method of practice leading
+to the quenching of action.
 
-Dissatisfaction should be understood, and so on through to how to quench
-dissatisfaction again.
+Dissatisfaction should be understood, and so on through to the method of
+practice leading to the quenching of dissatisfaction.
 
 ### Sensuality
 
 'Sensuality should be understood; where sensuality comes from should be
 understood; the differences among kinds of sensuality should be understood; the
-result of sensuality should be understood; the quenching of sensuality should
-be understood; and how to quench sensuality again should be understood.' That
-is what was said. Why was it said?
+result of sensuality should be understood; the quenching of sensuality should be
+understood; and the method of practice leading to the quenching of sensuality
+should be understood.' That is what was said. Why was it said?
 
 There are these five strands of sensuality, bhikkhus:
 
@@ -103,26 +105,27 @@ called the result of sensuality.
 And what is the quenching of sensuality?
 
 Bhikkhus, the quenching of contact is the quenching of sensuality. And this
-noble eightfold path is how to quench sensuality again: right view, right
-attitude, right speech, right action, right livelihood, right effort, right
-remembering, right collectedness.
+noble eightfold path is the method of practice leading to the quenching of
+sensuality: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, right collectedness.
 
 When a noble disciple understands sensuality this way, understands where it
 comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
-understands how to quench it again this way, then they
+understands the method of practice leading to its quenching this way, then they
 understand this penetrating holy life as the quenching of sensuality.
 
-'Sensuality should be understood, and so on through to how to quench sensuality
-again.' That is what was said, and this is why it was said.
+'Sensuality should be understood, and so on through to the method of practice
+leading to the quenching of sensuality.' That is what was said, and this is why
+it was said.
 
 ### Feeling
 
-'Feeling should be understood, and so on through to how to quench feeling
-again.' That is what was said. Why was it said?
+'Feeling should be understood, and so on through to the method of practice
+leading to the quenching of feeling.' That is what was said. Why was it said?
 
-There are these three kinds of feeling, bhikkhus: pleasant feeling,
-unpleasant feeling, and mixed feeling.
+There are these three kinds of feeling, bhikkhus: pleasant feeling, unpleasant
+feeling, and feeling that is neither unpleasant nor pleasant.
 
 And where does feeling come from?
 
@@ -131,9 +134,9 @@ Bhikkhus, contact is where feeling comes from.
 And what are the differences among kinds of feeling?
 
 There is worldly pleasant feeling and unworldly pleasant feeling; worldly
-unpleasant feeling and unworldly unpleasant feeling; worldly mixed feeling and
-unworldly mixed feeling. This is called the differences among kinds of
-feeling.
+unpleasant feeling and unworldly unpleasant feeling; worldly feeling that is
+neither unpleasant nor pleasant and unworldly feeling that is neither unpleasant
+nor pleasant. This is called the differences among kinds of feeling.
 
 And what is the result of feeling?
 
@@ -143,22 +146,24 @@ called the result of feeling.
 
 And what is the quenching of feeling?
 
-Bhikkhus, the quenching of contact is the quenching of feeling. And
-this noble eightfold path is how to quench feeling again: right view,
-right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right collectedness.
+Bhikkhus, the quenching of contact is the quenching of feeling. And this noble
+eightfold path is the method of practice leading to the quenching of feeling:
+right view, right attitude, right speech, right action, right livelihood, right
+effort, right remembering, right collectedness.
 
-When a noble disciple understands feeling this way, and so on through
-to how to quench it again, then they understand this
+When a noble disciple understands feeling this way, and so on through to the
+method of practice leading to its quenching, then they understand this
 penetrating holy life as the quenching of feeling.
 
-'Feeling should be understood, and so on through to how to quench feeling
-again.' That is what was said, and this is why it was said.
+'Feeling should be understood, and so on through to the method of practice
+leading to the quenching of feeling.' That is what was said, and this is why it
+was said.
 
 ### Recognition
 
-'Recognition should be understood, and so on through to how to quench
-recognition again.' That is what was said. Why was it said?
+'Recognition should be understood, and so on through to the method of practice
+leading to the quenching of recognition.' That is what was said. Why was it
+said?
 
 There are these six kinds of recognition, bhikkhus: recognition of visible
 forms, of sounds, of smells, of tastes, of tangibles, and of things.
@@ -182,21 +187,23 @@ This is called the result of recognition.
 And what is the quenching of recognition?
 
 Bhikkhus, the quenching of contact is the quenching of recognition. And this
-noble eightfold path is how to quench recognition again: right view, right
-attitude, right speech, right action, right livelihood, right effort, right
-remembering, right collectedness.
+noble eightfold path is the method of practice leading to the quenching of
+recognition: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, right collectedness.
 
-When a noble disciple understands recognition this way, and so on through to
-how to quench it again, then they understand this
+When a noble disciple understands recognition this way, and so on through to the
+method of practice leading to its quenching, then they understand this
 penetrating holy life as the quenching of recognition.
 
-'Recognition should be understood, and so on through to how to quench
-recognition again.' That is what was said, and this is why it was said.
+'Recognition should be understood, and so on through to the method of practice
+leading to the quenching of recognition.' That is what was said, and this is why
+it was said.
 
 ### The Outflows
 
-'The outflows should be understood, and so on through to how to quench the
-outflows again.' That is what was said. Why was it said?
+'The outflows should be understood, and so on through to the method of practice
+leading to the quenching of the outflows.' That is what was said. Why was it
+said?
 
 There are these three outflows, bhikkhus: the outflow of sensuality, the
 outflow of becoming, and the outflow of ignorance.
@@ -220,22 +227,23 @@ is called the result of the outflows.
 
 And what is the quenching of the outflows?
 
-The quenching of ignorance, bhikkhus, is the quenching of the outflows. And
-this noble eightfold path is how to quench the outflows again: right view,
-right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right collectedness.
+The quenching of ignorance, bhikkhus, is the quenching of the outflows. And this
+noble eightfold path is the method of practice leading to the quenching of the
+outflows: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, right collectedness.
 
 When a noble disciple understands the outflows this way, and so on through to
-how to quench them again, then they understand this
+the method of practice leading to their quenching, then they understand this
 penetrating holy life as the quenching of the outflows.
 
-'The outflows should be understood, and so on through to how to quench the
-outflows again.' That is what was said, and this is why it was said.
+'The outflows should be understood, and so on through to the method of practice
+leading to the quenching of the outflows.' That is what was said, and this is
+why it was said.
 
 ### Action
 
-'Action should be understood, and so on through to how to quench action again.'
-That is what was said. Why was it said?
+'Action should be understood, and so on through to the method of practice
+leading to the quenching of action.' That is what was said. Why was it said?
 
 Intention, bhikkhus, is what I call action. A person intends, and then acts —
 by body, by speech, by mind.
@@ -259,24 +267,26 @@ being reborn, or on some later occasion. This is called the result of action.
 And what is the quenching of action?
 
 Bhikkhus, the quenching of contact is the quenching of action. And this noble
-eightfold path is how to quench action again:
+eightfold path is the method of practice leading to the quenching of action:
 right view, right attitude, right speech, right action, right livelihood, right
 effort, right remembering, right collectedness.
 
-When a noble disciple understands action this way, and so on through to how to
-quench it again, then they understand this penetrating holy life as the
-quenching of action.
+When a noble disciple understands action this way, and so on through to the
+method of practice leading to its quenching, then they understand this
+penetrating holy life as the quenching of action.
 
-'Action should be understood, and so on through to how to quench action again.'
-That is what was said, and this is why it was said.
+'Action should be understood, and so on through to the method of practice
+leading to the quenching of action.' That is what was said, and this is why it
+was said.
 
 ### Dissatisfaction
 
 'Dissatisfaction should be understood; where dissatisfaction comes from should
 be understood; the differences among kinds of dissatisfaction should be
-understood; the result of dissatisfaction should be understood; the quenching
-of dissatisfaction should be understood; and how to quench dissatisfaction
-again should be understood.' That is what was said. Why was it said?
+understood; the result of dissatisfaction should be understood; the quenching of
+dissatisfaction should be understood; and the method of practice leading to the
+quenching of dissatisfaction should be understood.' That is what was said. Why
+was it said?
 
 Birth is dissatisfaction; aging is dissatisfaction; illness is
 dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain,
@@ -307,22 +317,23 @@ called the result of dissatisfaction.
 And what is the quenching of dissatisfaction?
 
 The quenching of ignorant wanting, bhikkhus, is the quenching of
-dissatisfaction. And this noble eightfold path is how to quench dissatisfaction
-again: right view, right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right collectedness.
+dissatisfaction. And this noble eightfold path is the method of practice leading
+to the quenching of dissatisfaction: right view, right attitude, right speech,
+right action, right livelihood, right effort, right remembering, right
+collectedness.
 
-When a noble disciple understands dissatisfaction this way, understands where
-it comes from this way, understands the differences among its kinds this way,
+When a noble disciple understands dissatisfaction this way, understands where it
+comes from this way, understands the differences among its kinds this way,
 understands its result this way, understands its quenching this way, and
-understands how to quench it again this way, then they
+understands the method of practice leading to its quenching this way, then they
 understand this penetrating holy life as the quenching of dissatisfaction.
 
 'Dissatisfaction should be understood; where dissatisfaction comes from should
 be understood; the differences among kinds of dissatisfaction should be
-understood; the result of dissatisfaction should be understood; the quenching
-of dissatisfaction should be understood; and how to quench dissatisfaction
-again should be understood.' That is what was said, and this is why it was
-said.
+understood; the result of dissatisfaction should be understood; the quenching of
+dissatisfaction should be understood; and the method of practice leading to the
+quenching of dissatisfaction should be understood.' That is what was said, and
+this is why it was said.
 
 Bhikkhus, this is the penetrating exposition of the teaching."
 

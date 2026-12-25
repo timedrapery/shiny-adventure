@@ -67,7 +67,10 @@ replace what a sentence says.
   truths, you do it again and again, as often as you can remember to.
 - Page wording: magga is "path"; paṭipadā is "method of practice".
 - Change: "way of practice", "the way leading to", "the practice leading to",
-  and "path of practice" become "method of practice".
+  and "path of practice" become "method of practice". On 2026-12-25 the fourth
+  truth followed: "how to quench dissatisfaction again" became "the method of
+  practice leading to the quenching of dissatisfaction". The Pali has no word
+  for "again", so introductions and notes carry that point.
 
 **avijjā**
 
@@ -270,8 +273,12 @@ replace what a sentence says.
 
 - Meaning: not emotion. I like it; I do not like it; or I do not know, so I
   spin in circles around it.
-- Page wording: feeling; pleasant, unpleasant, mixed.
-- Change: kept.
+- Page wording: feeling; pleasant feeling, unpleasant feeling, and feeling that
+  is neither unpleasant nor pleasant. In a short list: "pleasant, unpleasant, or
+  neither".
+- Change: kept, except that "mixed feeling" became "feeling that is neither
+  unpleasant nor pleasant" on 2026-12-25. The Pali says that, and in everyday
+  English mixed feelings are both at once.
 
 **phassa**
 

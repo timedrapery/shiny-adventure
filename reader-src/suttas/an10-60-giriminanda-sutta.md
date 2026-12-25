@@ -80,8 +80,7 @@ empty dwelling, and reflects like this:
 
 'The eye is not-self, sights are not-self, the ear is not-self, sounds are
 not-self, the nose is not-self, smells are not-self, the tongue is not-self,
-tastes are not-self, the body is not-self, touches are not-self, the thinking
-mind is not-self, ideas are not-self.'
+tastes are not-self, the body is not-self, touches are not-self, the thinking mind is not-self, ideas are not-self.'
 
 They remain observing not-self in the six inner sense gates and outer sense
 fields.
@@ -148,9 +147,7 @@ And what is the recognition of fading, Ānanda?
 Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
 empty dwelling, and reflects like this:
 
-'This is peaceful, this is sublime — namely, the stilling of all that is put
-together, the relinquishing of all acquisitions, the destruction of ignorant
-wanting, fading, nibbāna.'
+'This is peaceful, this is sublime — namely, the stilling of all that is put together, the relinquishing of all acquisitions, the destruction of ignorant wanting, fading, nibbāna.'
 
 Ānanda, this is called the recognition of fading.
 
@@ -161,9 +158,7 @@ And what is the recognition of quenching, Ānanda?
 Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
 empty dwelling, and reflects like this:
 
-'This is peaceful, this is sublime — namely, the stilling of all that is put
-together, the relinquishing of all acquisitions, the destruction of ignorant
-wanting, quenching, nibbāna.'
+'This is peaceful, this is sublime — namely, the stilling of all that is put together, the relinquishing of all acquisitions, the destruction of ignorant wanting, quenching, nibbāna.'
 
 Ānanda, this is called the recognition of quenching.
 
@@ -180,11 +175,9 @@ mental fixation, insistence, and underlying tendencies there are in the world.
 
 And what is the recognition of no desire for all that is put together, Ānanda?
 
-Ānanda, a bhikkhu is horrified, repelled, and disgusted by all that is put
-together.
+Ānanda, a bhikkhu is horrified, repelled, and disgusted by all that is put together.
 
-Ānanda, this is called the recognition of no desire for all that is put
-together.
+Ānanda, this is called the recognition of no desire for all that is put together.
 
 **10. Remembering of In-and-Out Breathing**
 
@@ -277,7 +270,7 @@ The tenth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -342,7 +335,7 @@ The tenth discourse is finished.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

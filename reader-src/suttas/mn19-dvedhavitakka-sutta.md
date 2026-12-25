@@ -241,18 +241,13 @@ collected and direct.
 remained in the first mental theme, with thinking and pondering, and with joy
 and satisfaction born of seclusion.
 
-"With the subsiding of thinking and pondering, with inner clarity and singleness
-of heart, I entered and remained in the second mental theme, without thinking
-and pondering, with joy and satisfaction born of collectedness.
+"With the subsiding of thinking and pondering, with inner clarity and singleness of heart, I entered and remained in the second mental theme, without thinking and pondering, with joy and satisfaction born of collectedness.
 
-"With the fading of joy, I remained in dynamic balance, remembering and clearly
-knowing, and I experienced satisfaction in the body. I entered and remained in
-the third mental theme, of which the noble ones say: 'Someone with dynamic
-balance and remembering lives in satisfaction.'
+"With the fading of joy, I remained in dynamic balance, remembering and clearly knowing, and I experienced satisfaction in the body. I entered and remained in
+the third mental theme, of which the noble ones say: 'Someone with dynamic balance and remembering lives in satisfaction.'
 
 "With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, I entered and remained in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 "With the heart well collected, purified, bright, stainless, free from
@@ -279,8 +274,7 @@ knowledge of the passing away and reappearance of beings. With the purified
 divine eye, surpassing the human, I saw beings passing away and reappearing, low
 and high, beautiful and ugly, in good destinations and bad destinations. I
 understood beings as moving on according to their actions: 'These beings did bad
-things by body, speech, and mind. They criticized the noble ones, held wrong
-view, and acted from wrong view. When the body broke up, after death, they were
+things by body, speech, and mind. They criticized the noble ones, held wrong view, and acted from wrong view. When the body broke up, after death, they were
 reborn in a plane of loss, a bad destination, the underworld, hell. But these
 beings did good things by body, speech, and mind. They did not criticize the
 noble ones, held right view, and acted from right view. When the body broke up,
@@ -356,9 +350,7 @@ wrong remembering, and wrong collectedness.
 "'The person who wants their welfare, good, and safety' is a term for the
 Tathāgata, the arahant, the fully awakened Buddha.
 
-"'The safe and secure path that leads to joy' is a term for the noble eightfold
-path, that is: right view, right attitude, right speech, right action, right
-livelihood, right effort, right remembering, and right collectedness.
+"'The safe and secure path that leads to joy' is a term for the noble eightfold path, that is: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
 
 "So, bhikkhus, I have opened the safe and secure path that leads to joy. I have
 closed off the bad path. I have removed the male decoy and destroyed the female

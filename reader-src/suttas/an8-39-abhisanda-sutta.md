@@ -97,8 +97,7 @@ way: the fifth, the sixth, and the seventh.
 
 Again, bhikkhus, a noble disciple gives up intoxicants that lead to
 heedlessness and refrains from intoxicants that lead to heedlessness. By
-refraining from intoxicants that lead to heedlessness, bhikkhus, a noble
-disciple gives countless beings freedom from fear, gives them freedom from
+refraining from intoxicants that lead to heedlessness, bhikkhus, a noble disciple gives countless beings freedom from fear, gives them freedom from
 enmity, gives them freedom from affliction. And by giving countless beings
 freedom from fear, freedom from enmity, and freedom from affliction, they come
 to share in freedom from fear, freedom from enmity, and freedom from

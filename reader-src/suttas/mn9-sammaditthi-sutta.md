@@ -7,7 +7,7 @@
 
 *MN 9, the Sammādiṭṭhi Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,448 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,568 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -116,8 +116,7 @@ This is called the root of the wholesome.
 
 When a noble disciple discerns the unwholesome in this way, discerns the root
 of the unwholesome in this way, discerns the wholesome in this way, and
-discerns the root of the wholesome in this way, then he abandons the underlying
-tendency toward passion entirely, dispels the underlying tendency toward
+discerns the root of the wholesome in this way, then he abandons the underlying tendency toward passion entirely, dispels the underlying tendency toward
 resistance, uproots the underlying tendency to the view and conceit 'I am,'
 abandons ignorance, gives rise to clear knowledge, and makes an end of
 dissatisfaction in this very life.
@@ -140,13 +139,13 @@ Dhamma, and who has arrived at this true Dhamma?"
 ### Nutriment
 
 When a noble disciple discerns nutriment, discerns the origin of nutriment,
-discerns the quenching of nutriment, and discerns how to quench nutriment
-again, to that extent the noble disciple is someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma.
+discerns the quenching of nutriment, and discerns the method of practice leading
+to the quenching of nutriment, to that extent the noble disciple is someone with
+right view, whose view has become direct, who has verified confidence in the
+Dhamma, and who has arrived at this true Dhamma.
 
-And what is nutriment? What is the origin of nutriment? What is the quenching
-of nutriment? What is the way to quench nutriment again?
+And what is nutriment? What is the origin of nutriment? What is the quenching of
+nutriment? What is the method of practice leading to the quenching of nutriment?
 
 There are these four nutriments for the maintenance of beings who have come to
 be, and for the support of those seeking to come to be.
@@ -161,7 +160,8 @@ Which four?
 With the origin of ignorant wanting, the origin of nutriment comes to be. With
 the quenching of ignorant wanting, the quenching of nutriment comes to be.
 
-This same noble eightfold path is how to quench nutriment again:
+This same noble eightfold path is the method of practice leading to the
+quenching of nutriment:
 
 - right view
 - right attitude
@@ -174,7 +174,7 @@ This same noble eightfold path is how to quench nutriment again:
 
 When a noble disciple discerns nutriment in this way, discerns the origin of
 nutriment in this way, discerns the quenching of nutriment in this way, and
-discerns how to quench nutriment again in this
+discerns the method of practice leading to the quenching of nutriment in this
 way, then he abandons the underlying tendency toward passion entirely, dispels
 the underlying tendency toward resistance, uproots the underlying tendency to
 the view and conceit 'I am,' abandons ignorance, gives rise to clear knowledge,
@@ -192,9 +192,9 @@ said:
 "Yes, friends, there is.
 
 When a noble disciple discerns dissatisfaction, discerns the origin of
-dissatisfaction, discerns the quenching of dissatisfaction, and discerns how to
-quench dissatisfaction again, to that extent the noble disciple is someone with
-right view.
+dissatisfaction, discerns the quenching of dissatisfaction, and discerns the
+method of practice leading to the quenching of dissatisfaction, to that extent
+the noble disciple is someone with right view.
 
 And what is dissatisfaction?
 
@@ -224,7 +224,7 @@ relinquishing it, freedom, non-attachment.
 
 This is called the quenching of dissatisfaction.
 
-And what is the way to quench dissatisfaction again?
+And what is the method of practice leading to the quenching of dissatisfaction?
 
 It is just this noble eightfold path:
 
@@ -237,7 +237,8 @@ It is just this noble eightfold path:
 - right remembering
 - right collectedness
 
-This is called how to quench dissatisfaction again.
+This is called the method of practice leading to the quenching of
+dissatisfaction.
 
 When a noble disciple discerns this in this way, then he abandons the
 underlying tendency toward passion entirely, dispels the underlying tendency
@@ -252,13 +253,12 @@ To that extent, too, the noble disciple is someone with right view."
 Again the bhikkhus approved and asked whether there was another way.
 
 For each analysis that follows, Sāriputta gives the same right-view frame: a
-noble disciple discerns the term, its origin, its quenching, and how to quench
-it again. Discerning in this way, the noble disciple abandons the underlying
-tendency toward passion, dispels the underlying tendency toward resistance,
-uproots the underlying tendency to the view and conceit "I am," abandons
-ignorance, gives rise to clear knowledge, and makes an end of dissatisfaction
-in this very life. To that extent, too, the noble disciple is someone with
-right view.
+noble disciple discerns the term, its origin, its quenching, and the method of practice leading to its quenching. Discerning in this way, the noble disciple
+abandons the underlying tendency toward passion, dispels the underlying tendency
+toward resistance, uproots the underlying tendency to the view and conceit "I
+am," abandons ignorance, gives rise to clear knowledge, and makes an end of
+dissatisfaction in this very life. To that extent, too, the noble disciple is
+someone with right view.
 
 ### Aging and Dying
 
@@ -277,7 +277,7 @@ Such is aging, and such is death. This is called aging and dying.
 
 With the origin of birth, the origin of aging and dying comes to be. With the
 quenching of birth, the quenching of aging and dying comes to be. This same
-noble eightfold path is how to quench aging and dying again.
+noble eightfold path is the method of practice leading to the quenching of aging and dying.
 
 ### Birth
 
@@ -287,9 +287,9 @@ Whatever birth, being born, descent, appearance, manifestation of the heaps,
 and obtaining of the fields there is for the various beings in the various
 classes of beings: this is called birth.
 
-With the origin of becoming, the origin of birth comes to be. With the
-quenching of becoming, the quenching of birth comes to be. This same noble
-eightfold path is how to quench birth again.
+With the origin of becoming, the origin of birth comes to be. With the quenching
+of becoming, the quenching of birth comes to be. This same noble eightfold path
+is the method of practice leading to the quenching of birth.
 
 ### Becoming
 
@@ -303,9 +303,8 @@ There are these three kinds of becoming:
 
 This is called becoming.
 
-With the origin of grasping, the origin of becoming comes to be. With
-the quenching of grasping, the quenching of becoming comes to be. This
-same noble eightfold path is how to quench becoming again.
+With the origin of grasping, the origin of becoming comes to be. With the
+quenching of grasping, the quenching of becoming comes to be. This same noble eightfold path is the method of practice leading to the quenching of becoming.
 
 ### Grasping
 
@@ -320,10 +319,10 @@ There are these four ways of grasping:
 
 This is called grasping.
 
-With the origin of ignorant wanting, the origin of grasping comes to
-be. With the quenching of ignorant wanting, the quenching of grasping
-comes to be. This same noble eightfold path is how to quench grasping
-again.
+With the origin of ignorant wanting, the origin of grasping comes to be. With
+the quenching of ignorant wanting, the quenching of grasping comes to be. This
+same noble eightfold path is the method of practice leading to the quenching of
+grasping.
 
 ### Ignorant Wanting
 
@@ -340,9 +339,10 @@ There are these six classes of ignorant wanting:
 
 This is called ignorant wanting.
 
-With the origin of feeling, the origin of ignorant wanting comes to be.
-With the quenching of feeling, the quenching of ignorant wanting comes
-to be. This same noble eightfold path is how to quench ignorant wanting again.
+With the origin of feeling, the origin of ignorant wanting comes to be. With the
+quenching of feeling, the quenching of ignorant wanting comes to be. This same
+noble eightfold path is the method of practice leading to the quenching of
+ignorant wanting.
 
 ### Feeling
 
@@ -360,8 +360,7 @@ There are these six classes of feeling:
 This is called feeling.
 
 With the origin of contact, the origin of feeling comes to be. With the
-quenching of contact, the quenching of feeling comes to be. This same
-noble eightfold path is how to quench feeling again.
+quenching of contact, the quenching of feeling comes to be. This same noble eightfold path is the method of practice leading to the quenching of feeling.
 
 ### Contact
 
@@ -378,10 +377,10 @@ There are these six classes of contact:
 
 This is called contact.
 
-With the origin of the six sense gates, the origin of contact comes to
-be. With the quenching of the six sense gates, the quenching of
-contact comes to be. This same noble eightfold path is how to quench contact
-again.
+With the origin of the six sense gates, the origin of contact comes to be. With
+the quenching of the six sense gates, the quenching of contact comes to be. This
+same noble eightfold path is the method of practice leading to the quenching of
+contact.
 
 ### The Six Sense Gates
 
@@ -398,10 +397,10 @@ There are these six fields:
 
 These are called the six sense gates.
 
-With the origin of name-and-form, the origin of the six sense gates
-comes to be. With the quenching of name-and-form, the quenching of the six
-sense gates comes to be. This same noble eightfold path is how to
-quench the six sense gates again.
+With the origin of name-and-form, the origin of the six sense gates comes to be.
+With the quenching of name-and-form, the quenching of the six sense gates comes
+to be. This same noble eightfold path is the method of practice leading to the
+quenching of the six sense gates.
 
 ### Name-And-Form
 
@@ -422,7 +421,8 @@ Such is name, and such is form. This is called name-and-form.
 
 With the origin of knowing, the origin of name-and-form comes to be. With the
 quenching of knowing, the quenching of name-and-form comes to be. This same
-noble eightfold path is how to quench name-and-form again.
+noble eightfold path is the method of practice leading to the quenching of
+name-and-form.
 
 ### Knowing
 
@@ -440,8 +440,9 @@ There are these six classes of knowing:
 This is called knowing.
 
 With the origin of putting things together, the origin of knowing comes to be.
-With the quenching of putting things together, the quenching of knowing comes
-to be. This same noble eightfold path is how to quench knowing again.
+With the quenching of putting things together, the quenching of knowing comes to
+be. This same noble eightfold path is the method of practice leading to the
+quenching of knowing.
 
 ### Putting Things Together
 
@@ -455,10 +456,10 @@ There are these three kinds of putting things together:
 
 These are called putting things together.
 
-With the origin of ignorance, the origin of putting things together comes to
-be. With the quenching of ignorance, the quenching of putting things together
-comes to be. This same noble eightfold path is how to quench putting things
-together again.
+With the origin of ignorance, the origin of putting things together comes to be.
+With the quenching of ignorance, the quenching of putting things together comes
+to be. This same noble eightfold path is the method of practice leading to the
+quenching of putting things together.
 
 ### Ignorance
 
@@ -466,12 +467,11 @@ What is ignorance?
 
 Not knowing about dissatisfaction, not knowing about the origin of
 dissatisfaction, not knowing about the quenching of dissatisfaction, and not
-knowing about how to quench dissatisfaction again:
-this is called ignorance.
+knowing about the method of practice leading to the quenching of
+dissatisfaction: this is called ignorance.
 
 With the origin of outflows, the origin of ignorance comes to be. With the
-quenching of outflows, the quenching of ignorance comes to be. This same noble
-eightfold path is how to quench ignorance again.
+quenching of outflows, the quenching of ignorance comes to be. This same noble eightfold path is the method of practice leading to the quenching of ignorance.
 
 ### Outflows
 
@@ -480,14 +480,13 @@ said:
 
 "Yes, friends, there is.
 
-When a noble disciple discerns outflow, discerns the origin of outflow,
-discerns the quenching of outflow, and discerns how to quench outflow again, to
-that extent the noble disciple is someone with right view, whose view has
-become direct, who has verified confidence in the Dhamma, and who has arrived
-at this true Dhamma.
+When a noble disciple discerns outflow, discerns the origin of outflow, discerns
+the quenching of outflow, and discerns the method of practice leading to the
+quenching of outflow, to that extent the noble disciple is someone with right view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma.
 
 And what is outflow? What is the origin of outflow? What is the quenching of
-outflow? What is the way to quench outflow again?
+outflow? What is the method of practice leading to the quenching of outflow?
 
 There are these three outflows:
 
@@ -496,8 +495,7 @@ There are these three outflows:
 - outflow of ignorance
 
 With the origin of ignorance, the origin of outflows comes to be. With the
-quenching of ignorance, the quenching of outflows comes to be. This same noble
-eightfold path is how to quench outflows again:
+quenching of ignorance, the quenching of outflows comes to be. This same noble eightfold path is the method of practice leading to the quenching of outflows:
 
 - right view
 - right attitude
@@ -509,12 +507,11 @@ eightfold path is how to quench outflows again:
 - right collectedness
 
 When a noble disciple discerns outflow in this way, discerns the origin of
-outflow in this way, discerns the quenching of outflow in this way, and
-discerns how to quench outflow again in this way,
-then he abandons the underlying tendency toward passion entirely, dispels the
-underlying tendency toward resistance, uproots the underlying tendency to the
-view and conceit 'I am,' abandons ignorance, gives rise to clear knowledge, and
-makes an end of dissatisfaction in this very life.
+outflow in this way, discerns the quenching of outflow in this way, and discerns
+the method of practice leading to the quenching of outflow in this way, then he
+abandons the underlying tendency toward passion entirely, dispels the underlying tendency toward resistance, uproots the underlying tendency to the view and
+conceit 'I am,' abandons ignorance, gives rise to clear knowledge, and makes an
+end of dissatisfaction in this very life.
 
 To that extent, too, the noble disciple is someone with right view, whose view
 has become direct, who has verified confidence in the Dhamma, and who has
@@ -527,7 +524,7 @@ The bhikkhus were satisfied and welcomed what Venerable Sāriputta had said.
 The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (51)</summary>
+<summary>Words used in this translation (52)</summary>
 <dl>
 <dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -558,7 +555,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -579,6 +576,8 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
 <dt><dfn>noble</dfn></dt>
@@ -639,7 +638,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn9-sammaditthi-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `822d4d36`
+- **Text last revised:** 2026-12-25 · body version `3dafe1bd`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%209) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -667,7 +666,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
@@ -677,6 +676,7 @@ The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.

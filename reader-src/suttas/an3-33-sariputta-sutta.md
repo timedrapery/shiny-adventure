@@ -46,15 +46,12 @@ those who understand the Dhamma."
 "So, Sāriputta, you should train like this: 'In this conscious body there
 will be no I-making, mine-making, or underlying tendency to conceit. In all
 outer signs there will be no I-making, mine-making, or underlying tendency to
-conceit. And we will enter and live in that release of heart and release
-through discernment in which, for one who enters and lives in it, there is no
+conceit. And we will enter and live in that release of heart and release through discernment in which, for one who enters and lives in it, there is no
 I-making, mine-making, or underlying tendency to conceit.' That is how you
 should train, Sāriputta.
 
-"Sāriputta, a bhikkhu may have no I-making, mine-making, or underlying
-tendency to conceit in this conscious body. They may have none in all outer
-signs. And they may enter and live in that release of heart and release
-through discernment in which, for one who enters and lives in it, there is no
+"Sāriputta, a bhikkhu may have no I-making, mine-making, or underlying tendency to conceit in this conscious body. They may have none in all outer
+signs. And they may enter and live in that release of heart and release through discernment in which, for one who enters and lives in it, there is no
 I-making, mine-making, or underlying tendency to conceit. Then, Sāriputta,
 that bhikkhu is called one who has cut off ignorant wanting, undone the
 fetter, and by rightly comprehending conceit has made an end of

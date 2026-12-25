@@ -82,8 +82,7 @@ have lived the life, done what had to be done, laid down the burden, reached
 their own goal, ended the fetter of becoming, and been fully released through
 right knowledge. There are such bhikkhus in this Saṅgha.
 
-"In this Saṅgha there are bhikkhus who, with the ending of the five lower
-fetters, are spontaneously reborn, are finally quenched there, and are not
+"In this Saṅgha there are bhikkhus who, with the ending of the five lower fetters, are spontaneously reborn, are finally quenched there, and are not
 liable ever to return from that world. There are such bhikkhus in this Saṅgha.
 
 "In this Saṅgha there are bhikkhus who, with the ending of three fetters and
@@ -95,13 +94,10 @@ There are such bhikkhus in this Saṅgha.
 stream-enterers, no longer headed for downfall, certain, bound for full
 awakening. There are such bhikkhus in this Saṅgha.
 
-"In this Saṅgha there are bhikkhus devoted to developing the four establishments
-of remembering, the four right efforts, the four bases of power, the five
-faculties, the five strengths, the seven awakening factors, and the noble
-eightfold path. There are such bhikkhus in this Saṅgha.
+"In this Saṅgha there are bhikkhus devoted to developing the four establishments of remembering, the four right efforts, the four bases of power, the five
+faculties, the five strengths, the seven awakening factors, and the noble eightfold path. There are such bhikkhus in this Saṅgha.
 
-"In this Saṅgha there are bhikkhus devoted to developing friendliness, kindness
-toward others, gladness for others, dynamic balance, contemplation of the
+"In this Saṅgha there are bhikkhus devoted to developing friendliness, kindness toward others, gladness for others, dynamic balance, contemplation of the
 unattractive, and the recognition of impermanence. There are such bhikkhus in
 this Saṅgha.
 
@@ -175,8 +171,7 @@ great benefit."
 "Whenever a bhikkhu knows, 'I breathe in long,' or knows, 'I breathe out long,'
 or knows, 'I breathe in short,' or knows, 'I breathe out short,' or trains in
 experiencing the whole body, or in calming what puts the body together, then
-they remain observing the body in relation to the body, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+they remain observing the body in relation to the body, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside. Bhikkhus, this is because I say that the in-breaths and out-breaths are
 one kind of body. Therefore they remain observing the body in relation to the
 body, ardent, with clear knowing, with remembering, and with coveting and
@@ -193,8 +188,7 @@ distress about the world put aside.
 
 "Whenever a bhikkhu trains in experiencing the heart, or gladdening the heart,
 or bringing the heart to collectedness, or freeing the heart, then they
-remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside. Bhikkhus, I do not call it ānāpānasati when remembering has slipped and
 clear knowing is absent. Therefore they remain observing the heart in relation
 to the heart, ardent, with clear knowing, with remembering, and with coveting
@@ -223,13 +217,11 @@ When remembering is present and does not slip, the remembering awakening factor
 is aroused. They develop it, and it comes to fulfillment through development.
 
 "Living in that way, with remembering present, they discern, investigate, and
-thoroughly examine that thing. Then the awakening factor of discernment of
-qualities is aroused. They develop it, and it comes to
+thoroughly examine that thing. Then the awakening factor of discernment of qualities is aroused. They develop it, and it comes to
 fulfillment through development.
 
 "As they discern, investigate, and thoroughly examine that thing with
-discernment, energy is aroused and does not slacken. Then the energy awakening
-factor is aroused. They develop it, and it comes to fulfillment
+discernment, energy is aroused and does not slacken. Then the energy awakening factor is aroused. They develop it, and it comes to fulfillment
 through development.
 
 "When energy is aroused, unworldly joy arises. Then the joy
@@ -326,7 +318,7 @@ Buddha had said.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>fetters</dfn></dt>
@@ -416,7 +408,7 @@ Buddha had said.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.

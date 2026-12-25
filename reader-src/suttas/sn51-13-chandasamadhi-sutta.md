@@ -54,8 +54,7 @@ These are called the exertions that put it together.
 So there is this wise wanting, and this collectedness through wise wanting, and
 these exertions that put it together.
 
-Bhikkhus, this is called the basis of power that has collectedness through wise
-wanting along with the exertions that put it together.
+Bhikkhus, this is called the basis of power that has collectedness through wise wanting along with the exertions that put it together.
 
 ### Collectedness Through Energy
 

@@ -7,7 +7,7 @@
 
 *MN 2, the Sabbāsava Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,184 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,189 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -212,10 +212,9 @@ are abandoned.
 
 He wisely attends:
 
-"This is dissatisfaction."
-"This is the origin of dissatisfaction."
-"This is the quenching of dissatisfaction."
-"This is how to quench dissatisfaction again."
+"This is dissatisfaction." "This is the origin of dissatisfaction." "This is the
+quenching of dissatisfaction." "This is the method of practice leading to the
+quenching of dissatisfaction."
 
 When he attends wisely in this way, three fetters are abandoned:
 
@@ -267,8 +266,7 @@ reptiles, and only for covering the private parts.
 
 Reflecting wisely, he uses almsfood not for amusement, not for intoxication,
 not for adornment, and not for beautification, but only for the maintenance and
-continuance of this body, for ending harm, and for supporting the holy
-life, thinking:
+continuance of this body, for ending harm, and for supporting the holy life, thinking:
 
 "In this way I will put down old feeling and not give rise to new feeling. I
 will have maintenance, blamelessness, and easeful living."
@@ -310,8 +308,7 @@ horse, a dangerous ox, a dangerous dog, a snake, a stump, a thorny place, a
 pit, a cliff, a cesspit, and a sewer.
 
 Reflecting wisely, he avoids an unsuitable seat, an unsuitable resort, and bad
-friends. Such situations could make knowledgeable companions in the holy
-life suspect him of wrongdoing.
+friends. Such situations could make knowledgeable companions in the holy life suspect him of wrongdoing.
 
 If he did not avoid these things, outflows, distress, and fever might arise.
 When he avoids them, those outflows, distress, and fever do not arise.
@@ -343,8 +340,7 @@ These are called the outflows to be abandoned by dispelling.
 
 And what are the outflows to be abandoned by developing, bhikkhus?
 
-Bhikkhus, reflecting wisely, a bhikkhu develops the remembering awakening
-factor, based on seclusion, based on fading, based on quenching, maturing in
+Bhikkhus, reflecting wisely, a bhikkhu develops the remembering awakening factor, based on seclusion, based on fading, based on quenching, maturing in
 relinquishment.
 
 Reflecting wisely, he develops the discernment-of-qualities awakening factor,
@@ -389,7 +385,7 @@ The bhikkhus were satisfied and welcomed what the Buddha had said.
 The Sabbāsava Sutta, the second discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (40)</summary>
+<summary>Words used in this translation (41)</summary>
 <dl>
 <dt><dfn>awakening factor</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.</dd>
@@ -420,7 +416,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>fetters</dfn></dt>
@@ -439,6 +435,8 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -479,7 +477,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn2-sabbasava-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `871267f9`
+- **Text last revised:** 2026-12-25 · body version `65878af3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -510,7 +508,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
@@ -520,6 +518,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.

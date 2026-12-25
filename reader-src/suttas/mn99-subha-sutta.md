@@ -257,8 +257,7 @@ Subhaga grove speak in agreement or not in agreement?"
 
 "Student, there are these five hindrances. What five? Wishful thinking, which
 is thinking about how you want things to be different from how they are right
-now; angry thinking; depressive thinking; anxious thinking; and doubtful
-thinking. These are the five hindrances.
+now; angry thinking; depressive thinking; anxious thinking; and doubtful thinking. These are the five hindrances.
 
 Pokkharasāti Opamañña of the Subhaga grove is wrapped up, shut in, flooded
 over, and covered by these five hindrances. It is impossible for him to
@@ -300,8 +299,7 @@ And what is the delight that is apart from sensuality and apart from
 unwholesome things?
 
 Student, a bhikkhu, quite secluded from sensuality, secluded from unwholesome
-things, enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion. This too is
+things, enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion. This too is
 delight apart from sensuality and apart from unwholesome things.
 
 Again, with the subsiding of thinking and pondering, with inner clarity and
@@ -436,8 +434,7 @@ asked the road to Naḷakāra, there is no hesitation or confusion in the Tathā
 when asked about the realm of divinity or the method of practice leading to the
 realm of divinity.
 
-Student, I know divinity, I know the realm of divinity, and I know the method of
-practice that leads to the realm of divinity. And I know who is reborn in the
+Student, I know divinity, I know the realm of divinity, and I know the method of practice that leads to the realm of divinity. And I know who is reborn in the
 realm of divinity by practicing in that way."
 
 "Master Gotama, I have heard:
@@ -467,14 +464,12 @@ way, any action measured out in a limited way does not remain there and does not
 persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through friendliness has been developed in this way, any action measured
+four directions without difficulty. In the same way, when the release of heart through friendliness has been developed in this way, any action measured
 out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu pervades one direction with a heart filled with kindness
-toward others, then the second, then the third, then the fourth. In the same
+Again, a bhikkhu pervades one direction with a heart filled with kindness toward others, then the second, then the third, then the fourth. In the same
 way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with kindness toward others:
 vast, expansive, measureless, without enmity and without ill will.
@@ -484,15 +479,13 @@ in this way, any action measured out in a limited way does not remain there and
 does not persist there.
 
 Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through kindness toward others has been developed in this way, any action
+four directions without difficulty. In the same way, when the release of heart through kindness toward others has been developed in this way, any action
 measured out in a limited way does not remain there and does not persist
 there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu pervades one direction with a heart filled with gladness for
-others, then the second, then the third, then the fourth. In the same way above,
+Again, a bhikkhu pervades one direction with a heart filled with gladness for others, then the second, then the third, then the fourth. In the same way above,
 below, across, everywhere, for all as for themselves, they keep pervading the
 entire world with a heart filled with gladness for others: vast, expansive,
 measureless, without enmity and without ill will.
@@ -508,8 +501,7 @@ out in a limited way does not remain there and does not persist there.
 
 This too is a path to company with divinity.
 
-Again, a bhikkhu pervades one direction with a heart filled with dynamic
-balance, then the second, then the third, then the fourth. In the same way
+Again, a bhikkhu pervades one direction with a heart filled with dynamic balance, then the second, then the third, then the fourth. In the same way
 above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with dynamic balance: vast,
 expansive, measureless, without enmity and without ill will.

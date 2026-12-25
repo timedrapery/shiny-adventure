@@ -7,7 +7,7 @@
 
 *MN 44, the Cūḷavedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,431 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,526 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -78,17 +78,17 @@ This, friend Visākha, is what the Buddha calls the origin of personality."
 
 What does the Buddha call the quenching of personality?"
 
-"Friend Visākha, it is the complete fading and quenching of that very ignorant
-wanting: giving it up, relinquishing it, freedom, non-attachment.
+"Friend Visākha, it is the complete fading and quenching of that very ignorant wanting: giving it up, relinquishing it, freedom, non-attachment.
 
 This, friend Visākha, is what the Buddha calls the quenching of personality."
 
-### How to Quench Personality Again
+### The Method of Practice Leading to the Quenching of Personality
 
-"Ayye, people say, 'how to quench personality again,
-how to quench personality again.'
+"Ayye, people say, 'the method of practice leading to the quenching of
+personality, the method of practice leading to the quenching of personality.'
 
-What does the Buddha call how to quench personality again?"
+What does the Buddha call the method of practice leading to the quenching of
+personality?"
 
 "Friend Visākha, it is just this noble eightfold path:
 
@@ -101,7 +101,8 @@ What does the Buddha call how to quench personality again?"
 - right remembering
 - right collectedness
 
-This, friend Visākha, is what the Buddha calls how to quench personality again."
+This, friend Visākha, is what the Buddha calls the method of practice leading to
+the quenching of personality."
 
 ### Grasping
 
@@ -130,9 +131,7 @@ in self, or self as in feeling.
 That person regards recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.
 
-That person regards putting things together as self, or self as having putting
-things together, or putting things together as in self, or self as in putting
-things together.
+That person regards putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
 
 That person regards knowing as self, or self as having knowing, or knowing as
 in self, or self as in knowing.
@@ -184,8 +183,7 @@ This, friend Visākha, is how personality belief does not come to be."
 "Ayye, are the three heaps included within the noble eightfold path, or is the
 noble eightfold path included within the three heaps?"
 
-"Friend Visākha, the three heaps are not included within the noble eightfold
-path. Rather, the noble eightfold path is included within the three heaps.
+"Friend Visākha, the three heaps are not included within the noble eightfold path. Rather, the noble eightfold path is included within the three heaps.
 
 Right speech, right action, and right livelihood are included within the
 habits heap.
@@ -314,10 +312,9 @@ seclusion, slopes to seclusion, and leans to seclusion."
 
 - pleasant feeling
 - unpleasant feeling
-- mixed feeling"
+- feeling that is neither unpleasant nor pleasant"
 
-"Ayye, what is pleasant feeling? What is unpleasant feeling? What is mixed
-feeling?"
+"Ayye, what is pleasant feeling? What is unpleasant feeling? What is feeling that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, whatever bodily or mental satisfaction, whatever agreeable
 feeling is felt: this is pleasant feeling.
@@ -325,14 +322,13 @@ feeling is felt: this is pleasant feeling.
 Whatever bodily or mental dissatisfaction, whatever disagreeable feeling is
 felt: this is unpleasant feeling.
 
-Whatever bodily or mental feeling is neither agreeable nor
-disagreeable: this is mixed feeling."
+Whatever bodily or mental feeling is neither agreeable nor disagreeable: this is
+feeling that is neither unpleasant nor pleasant."
 
 "Ayye, in what way is pleasant feeling satisfying, and in what way is it
-dissatisfying? In what way is unpleasant feeling satisfying, and in what way
-is
-it dissatisfying? In what way is mixed feeling satisfying, and in what way is
-it dissatisfying?"
+dissatisfying? In what way is unpleasant feeling satisfying, and in what way is
+it dissatisfying? In what way is feeling that is neither unpleasant nor pleasant
+satisfying, and in what way is it dissatisfying?"
 
 "Friend Visākha, pleasant feeling is satisfying while it stays and
 dissatisfying when it changes.
@@ -346,32 +342,29 @@ there is no knowledge."
 ### Feeling and Underlying Tendencies
 
 "Ayye, what underlying tendency lies underneath pleasant feeling? What
-underlying tendency lies underneath unpleasant feeling? What underlying
-tendency
-lies underneath mixed feeling?"
+underlying tendency lies underneath unpleasant feeling? What underlying tendency
+lies underneath feeling that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, the underlying tendency toward passion lies underneath
 pleasant feeling.
 
 The underlying tendency toward resistance lies underneath unpleasant feeling.
 
-The underlying tendency toward ignorance lies underneath mixed feeling."
+The underlying tendency toward ignorance lies underneath feeling that is neither unpleasant nor pleasant."
 
-"Ayye, does the underlying tendency toward passion lie underneath every
-pleasant feeling? Does the underlying tendency toward resistance lie underneath
-every unpleasant feeling? Does the underlying tendency toward ignorance lie
-underneath every mixed feeling?"
+"Ayye, does the underlying tendency toward passion lie underneath every pleasant
+feeling? Does the underlying tendency toward resistance lie underneath every
+unpleasant feeling? Does the underlying tendency toward ignorance lie underneath
+every feeling that is neither unpleasant nor pleasant?"
 
 "No, friend Visākha. The underlying tendency toward passion does not lie
 underneath every pleasant feeling. The underlying tendency toward resistance
-does not lie underneath every unpleasant feeling. The underlying tendency
-toward
-ignorance does not lie underneath every mixed feeling."
+does not lie underneath every unpleasant feeling. The underlying tendency toward
+ignorance does not lie underneath every feeling that is neither unpleasant nor pleasant."
 
 "Ayye, what should be abandoned in relation to pleasant feeling? What should be
 abandoned in relation to unpleasant feeling? What should be abandoned in
-relation
-to mixed feeling?"
+relation to feeling that is neither unpleasant nor pleasant?"
 
 "Friend Visākha, the underlying tendency toward passion should be abandoned in
 relation to pleasant feeling.
@@ -380,24 +373,20 @@ The underlying tendency toward resistance should be abandoned in relation to
 unpleasant feeling.
 
 The underlying tendency toward ignorance should be abandoned in relation to
-mixed feeling."
+feeling that is neither unpleasant nor pleasant."
 
-"Ayye, should the underlying tendency toward passion be abandoned in relation
-to every pleasant feeling? Should the underlying tendency toward resistance be
-abandoned in relation to every unpleasant feeling? Should the underlying
-tendency
-toward ignorance be abandoned in relation to every mixed feeling?"
+"Ayye, should the underlying tendency toward passion be abandoned in relation to
+every pleasant feeling? Should the underlying tendency toward resistance be
+abandoned in relation to every unpleasant feeling? Should the underlying tendency toward ignorance be abandoned in relation to every feeling that is neither unpleasant nor pleasant?"
 
 "No, friend Visākha. The underlying tendency toward passion should not be
 abandoned in relation to every pleasant feeling. The underlying tendency toward
-resistance should not be abandoned in relation to every unpleasant feeling.
-The
+resistance should not be abandoned in relation to every unpleasant feeling. The
 underlying tendency toward ignorance should not be abandoned in relation to
-every mixed feeling.
+every feeling that is neither unpleasant nor pleasant.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
-things, a bhikkhu enters and remains in the first mental theme, with thinking
-and pondering, and with joy and satisfaction born of seclusion.
+things, a bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 Through that, they abandon passion, and the underlying tendency toward passion
 does not lie there.
@@ -431,9 +420,9 @@ ignorance does not lie there."
 
 "Friend Visākha, pleasant feeling is the counterpart of unpleasant feeling."
 
-"Ayye, what is the counterpart of mixed feeling?"
+"Ayye, what is the counterpart of feeling that is neither unpleasant nor pleasant?"
 
-"Friend Visākha, ignorance is the counterpart of mixed feeling."
+"Friend Visākha, ignorance is the counterpart of feeling that is neither unpleasant nor pleasant."
 
 "Ayye, what is the counterpart of ignorance?"
 
@@ -485,7 +474,7 @@ Visākha the lay follower was satisfied and welcomed what the Buddha had said.
 The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (57)</summary>
+<summary>Words used in this translation (58)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
@@ -518,7 +507,9 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -545,8 +536,8 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble</dfn></dt>
@@ -609,7 +600,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `ee369875`
+- **Text last revised:** 2026-12-25 · body version `e95ff858`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -640,7 +631,8 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
@@ -654,7 +646,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.

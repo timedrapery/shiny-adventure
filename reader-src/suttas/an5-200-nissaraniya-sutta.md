@@ -35,16 +35,14 @@ leaps forward into renunciation, becomes clear, settles, and is released. That
 heart of theirs is well gone, well developed, well risen, well released, and
 well detached from sensual pleasures. And the outflows, vexation, and fever
 that arise because of sensual pleasures: they are free of these, and they do
-not feel that feeling. This is declared to be the escape from sensual
-pleasures.
+not feel that feeling. This is declared to be the escape from sensual pleasures.
 
 Again, bhikkhus, when a bhikkhu attends to ill will, their heart does not leap
 forward into ill will, does not become clear, does not settle, and is not
 released. But when they attend to non-ill-will, their heart leaps forward into
 non-ill-will, becomes clear, settles, and is released. That heart of theirs is
 well gone, well developed, well risen, well released, and well detached from
-ill will. And the outflows, vexation, and fever that arise because of ill
-will: they are free of these, and they do not feel that feeling. This is
+ill will. And the outflows, vexation, and fever that arise because of ill will: they are free of these, and they do not feel that feeling. This is
 declared to be the escape from ill will.
 
 Again, bhikkhus, when a bhikkhu attends to harming, their heart does not leap
@@ -77,13 +75,11 @@ personality.
 
 ### Free of Underlying Tendencies
 
-In them, relishing of sensual pleasures does not lie latent, relishing of ill
-will does not lie latent, relishing of harming does not lie latent, relishing
+In them, relishing of sensual pleasures does not lie latent, relishing of ill will does not lie latent, relishing of harming does not lie latent, relishing
 of forms does not lie latent, and relishing of personality does not lie
 latent. Because relishing of sensual pleasures, of ill will, of harming, of
 forms, and of personality does not lie latent in them, bhikkhus, this is
-called a bhikkhu free of underlying tendencies, who has cut off ignorant
-wanting, undone the fetter, and by rightly comprehending conceit has made an
+called a bhikkhu free of underlying tendencies, who has cut off ignorant wanting, undone the fetter, and by rightly comprehending conceit has made an
 end of dissatisfaction.
 
 Bhikkhus, these are the five elements of escape."
@@ -102,7 +98,7 @@ The tenth discourse is finished.
 <dt><dfn>escape</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>form</dfn></dt>
@@ -149,7 +145,7 @@ The tenth discourse is finished.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

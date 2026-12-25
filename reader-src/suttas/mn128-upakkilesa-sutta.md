@@ -317,8 +317,7 @@ forms. But soon that light and the seeing of forms disappeared. I thought: 'What
 is the cause, what is the reason, why the light and the seeing of forms
 disappear for me?' Then I thought: 'Longing arose in me, and because of longing
 my collectedness fell away. When collectedness fell away, the light and the
-seeing of forms disappeared. I will act so that doubt, inattention, depressive
-thinking, fear, elation, heaviness, too much energy, too little energy, and
+seeing of forms disappeared. I will act so that doubt, inattention, depressive thinking, fear, elation, heaviness, too much energy, too little energy, and
 longing will not arise in me again.'
 
 "Living heedful, ardent, and resolute, Anuruddha, I recognized light and saw
@@ -345,8 +344,7 @@ staring too hard at forms will not arise in me again.'
 
 "Anuruddha, knowing that doubt is a corruption of the heart, I gave up doubt, a
 corruption of the heart. Knowing that inattention is a corruption of the heart,
-I gave up inattention, a corruption of the heart. Knowing that depressive
-thinking is a corruption of the heart, I gave up depressive thinking, a
+I gave up inattention, a corruption of the heart. Knowing that depressive thinking is a corruption of the heart, I gave up depressive thinking, a
 corruption of the heart. Knowing that fear is a corruption of the heart, I gave
 up fear, a corruption of the heart. Knowing that elation is a corruption of the
 heart, I gave up elation, a corruption of the heart. Knowing that heaviness is a
@@ -392,8 +390,7 @@ a whole day, for a whole night and day.'
 "Anuruddha, when, knowing that doubt is a corruption of the heart, I had given
 up doubt, a corruption of the heart; knowing that inattention is a corruption of
 the heart, I had given up inattention, a corruption of the heart; knowing that
-depressive thinking is a corruption of the heart, I had given up depressive
-thinking, a corruption of the heart; knowing that fear is a corruption of the
+depressive thinking is a corruption of the heart, I had given up depressive thinking, a corruption of the heart; knowing that fear is a corruption of the
 heart, I had given up fear, a corruption of the heart; knowing that elation is a
 corruption of the heart, I had given up elation, a corruption of the heart;
 knowing that heaviness is a corruption of the heart, I had given up heaviness, a

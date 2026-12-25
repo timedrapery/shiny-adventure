@@ -332,8 +332,7 @@ The Buddha said this:
 "Bhikkhus, as long as the bhikkhus develop the remembering awakening factor,
 they can expect only growth, not decline.
 
-As long as the bhikkhus develop the discernment-of-qualities awakening
-factor, they can expect only growth, not decline.
+As long as the bhikkhus develop the discernment-of-qualities awakening factor, they can expect only growth, not decline.
 
 As long as the bhikkhus develop the energy awakening factor, they can expect
 only growth, not decline.
@@ -397,8 +396,7 @@ pay close attention. I will speak."
 
 The Buddha said this:
 
-"Bhikkhus, as long as the bhikkhus treat their companions in the holy
-life with friendliness in what they do with the body, both in public and in
+"Bhikkhus, as long as the bhikkhus treat their companions in the holy life with friendliness in what they do with the body, both in public and in
 private, they can expect only growth, not decline.
 
 As long as the bhikkhus treat their companions in the holy life with
@@ -532,8 +530,7 @@ In the same way, Bhante, I know how the Dhamma runs.
 
 All the arahants, the fully awakened Buddhas, of the past did the same. They
 abandoned the five hindrances, those corruptions of the heart that weaken
-discernment. Their minds were well established in the four establishments of
-remembering. They developed the seven awakening factors as they really are. And
+discernment. Their minds were well established in the four establishments of remembering. They developed the seven awakening factors as they really are. And
 so they awoke to the unsurpassed full awakening.
 
 All the arahants, the fully awakened Buddhas, of the future will do the same.
@@ -544,8 +541,7 @@ they really are. And so they will awaken to the unsurpassed full awakening.
 
 And the Buddha, the arahant, the fully awakened Buddha, now has done the same.
 He abandoned the five hindrances, those corruptions of the heart that weaken
-discernment. His mind is well established in the four establishments of
-remembering. He developed the seven awakening factors as they really are. And so
+discernment. His mind is well established in the four establishments of remembering. He developed the seven awakening factors as they really are. And so
 he has awoken to the unsurpassed full awakening."
 
 ### The Talk at Nāḷandā
@@ -774,8 +770,7 @@ Then, as quickly as a strong person might stretch out a bent arm or bend an
 outstretched arm, the Buddha vanished from the near bank of the Ganges and
 reappeared on the far bank with the bhikkhu sangha.
 
-The Buddha saw the people who wanted to cross from the near shore to the far
-shore. Some were looking for a boat, some were looking for a float, and some
+The Buddha saw the people who wanted to cross from the near shore to the far shore. Some were looking for a boat, some were looking for a float, and some
 were tying together a raft.
 
 Then, understanding what this meant, the Buddha expressed this inspired
@@ -811,8 +806,7 @@ dissatisfaction, you and I have wandered and roamed for such a long time.
 Because we did not understand and penetrate the noble truth of the quenching
 of dissatisfaction, you and I have wandered and roamed for such a long time.
 
-Because we did not understand and penetrate the noble truth of the method of
-practice that leads to the quenching of dissatisfaction, you and I have
+Because we did not understand and penetrate the noble truth of the method of practice that leads to the quenching of dissatisfaction, you and I have
 wandered and roamed for such a long time.
 
 But now, bhikkhus, the noble truth of dissatisfaction has been understood and
@@ -914,36 +908,28 @@ Sujātā the lay follower, with the complete wearing away of three fetters, is a
 stream-enterer. She is not liable to fall into the lower realms, she is
 certain, and she is bound for awakening.
 
-Kukkuṭa the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Kukkuṭa the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Kāḷimba the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Kāḷimba the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Nikaṭa the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Nikaṭa the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Kaṭissaha the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Kaṭissaha the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Tuṭṭha the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Tuṭṭha the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Santuṭṭha the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Santuṭṭha the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Bhadda the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Bhadda the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
-Subhadda the lay follower, with the complete wearing away of the five lower
-fetters, was spontaneously reborn. He will reach final nibbāna there, and is
+Subhadda the lay follower, with the complete wearing away of the five lower fetters, was spontaneously reborn. He will reach final nibbāna there, and is
 not liable to return from that world.
 
 Ānanda, more than fifty lay followers have died at Nātika who, with the
@@ -1007,8 +993,7 @@ They have the good habits that the noble ones love. Those habits are unbroken,
 untorn, unspotted, and unblemished. They free a person. Wise people praise them.
 They are not held onto wrongly, and they lead to collectedness.
 
-This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble
-disciple who has it could, if they wished, declare of themselves:
+This, Ānanda, is the way of teaching called the mirror of the Dhamma. A noble disciple who has it could, if they wished, declare of themselves:
 
 'I have finished with hell, the animal realm, and the hungry-ghost realm. I
 have finished with the woeful state, the bad destination, the downfall state.
@@ -1048,8 +1033,7 @@ They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
-They remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
 They remain observing things among things, ardent, with clear knowing, with
@@ -1255,8 +1239,7 @@ They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
-They remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
 They remain observing things among things, ardent, with clear knowing, with
@@ -1363,8 +1346,7 @@ far away.
 Soon after Ānanda had left, Māra the Wicked One went to the Buddha, stood to
 one side, and said:
 
-"Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna.
+"Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
 bhikkhus are my disciples who are competent, trained, assured, and learned.
@@ -1382,8 +1364,7 @@ own teacher's doctrine and can explain it, teach it, set it out, establish it,
 open it up, analyze it, and make it clear. When other doctrines come up, they
 refute them thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna.
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
 bhikkhunīs are my disciples who are competent, trained, assured, and learned.
@@ -1401,8 +1382,7 @@ own teacher's doctrine and can explain it, teach it, set it out, establish it,
 open it up, analyze it, and make it clear. When other doctrines come up, they
 refute them thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna.
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
 laymen are my disciples who are competent, trained, assured, and learned. They
@@ -1419,8 +1399,7 @@ own teacher's doctrine and can explain it, teach it, set it out, establish it,
 open it up, analyze it, and make it clear. When other doctrines come up, they
 refute them thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna.
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until my
 laywomen are my disciples who are competent, trained, assured, and learned.
@@ -1438,8 +1417,7 @@ own teacher's doctrine and can explain it, teach it, set it out, establish it,
 open it up, analyze it, and make it clear. When other doctrines come up, they
 refute them thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna.
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.
 
 For the Buddha once said: 'Wicked One, I will not reach final nibbāna until
 this holy life of mine is successful, prosperous, extensive, popular,
@@ -1448,8 +1426,7 @@ widespread, and well proclaimed among gods and humans.'
 But now, Bhante, the Buddha's holy life is successful, prosperous,
 extensive, popular, widespread, and well proclaimed among gods and humans.
 
-Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna."
+Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna."
 
 When he had said this, the Buddha said to Māra the Wicked One:
 
@@ -1758,8 +1735,7 @@ among gods and humans.'
 And just now, Ānanda, today at the Cāpāla shrine, Māra the Wicked One came to
 me, stood to one side, and said:
 
-'Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
-nibbāna! Now is the time for the Buddha's final nibbāna. For the Buddha once
+'Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna. For the Buddha once
 said: "Wicked One, I will not reach final nibbāna until my bhikkhus are my
 disciples who are competent, trained, assured, and learned. They must remember
 the Dhamma, practice in line with the Dhamma, practice properly, and live by
@@ -2158,8 +2134,7 @@ that what is born, has come to be, is conditioned, and is liable to fall apart
 should not fall apart? That is not possible.
 
 The Tathāgata has given up, spat out, freed, abandoned, and let go of the
-force of vitality. He has spoken with certainty: 'The Tathāgata's final
-nibbāna will not be long. Three months from now, the Tathāgata will reach
+force of vitality. He has spoken with certainty: 'The Tathāgata's final nibbāna will not be long. Three months from now, the Tathāgata will reach
 final nibbāna.' It is not possible that the Tathāgata would take that back for
 the sake of staying alive.
 
@@ -2707,8 +2682,7 @@ Cundaka. I will lie down."
 
 "Yes, Bhante," Cundaka replied, and he folded the outer robe in four and
 spread it out. Then the Buddha lay down on his right side in the lion's
-posture, with one foot on top of the other, with remembering and clear
-knowing, keeping in mind the time to get up. And Venerable Cundaka sat right
+posture, with one foot on top of the other, with remembering and clear knowing, keeping in mind the time to get up. And Venerable Cundaka sat right
 there in front of the Buddha.
 
 > The Buddha went to the Kakudhā river,
@@ -2862,8 +2836,7 @@ were cut off, and roll back and forth, crying: 'Too soon the Buddha will reach
 final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one
 with vision will vanish from the world!'
 
-But the devas who are free of passion endure it with remembering and clear
-knowing: 'Things that are put together are impermanent. How could it be
+But the devas who are free of passion endure it with remembering and clear knowing: 'Things that are put together are impermanent. How could it be
 otherwise?'"
 
 ### Four Places That Inspire Urgency
@@ -3107,8 +3080,7 @@ When he had said this, Venerable Ānanda said to the Buddha:
 
 "Bhante, please do not reach final nibbāna in this little town, this jungle
 town, this branch town. There are other great cities, Bhante, such as Campā,
-Rājagaha, Sāvatthī, Sāketa, Kosambī, and Benares. Let the Buddha reach final
-nibbāna there. There are many wealthy aristocrats, wealthy brahmins, and
+Rājagaha, Sāvatthī, Sāketa, Kosambī, and Benares. Let the Buddha reach final nibbāna there. There are many wealthy aristocrats, wealthy brahmins, and
 wealthy householders there who have great confidence in the Tathāgata. They
 will honor the Tathāgata's body."
 
@@ -3136,8 +3108,7 @@ conches, cymbals, and gongs, and the tenth, the cry: 'Eat, drink, and enjoy!'
 ### The Mallas Pay Their Respects
 
 Go, Ānanda. Enter Kusinārā and tell the Mallas of Kusinārā: 'Vāseṭṭhas,
-tonight, in the last watch of the night, the Tathāgata will reach final
-nibbāna. Come, Vāseṭṭhas! Come, Vāseṭṭhas! Do not regret it later, thinking:
+tonight, in the last watch of the night, the Tathāgata will reach final nibbāna. Come, Vāseṭṭhas! Come, Vāseṭṭhas! Do not regret it later, thinking:
 "The Tathāgata reached final nibbāna in our own village district, and we did
 not get to see him at the very end."'"
 
@@ -3156,8 +3127,7 @@ When they heard what Venerable Ānanda said, the Mallas, their sons, their
 daughters-in-law, and their wives were shocked, saddened, and distressed. Some
 of them tore their hair and wept. They raised their arms and wept. They fell
 down as if their legs were cut off, and rolled back and forth, crying: "Too
-soon the Buddha will reach final nibbāna! Too soon the Sugata will reach final
-nibbāna! Too soon the one with vision will vanish from the world!"
+soon the Buddha will reach final nibbāna! Too soon the Sugata will reach final nibbāna! Too soon the one with vision will vanish from the world!"
 
 Then, shocked, saddened, and distressed, the Mallas, their sons, their
 daughters-in-law, and their wives went to Venerable Ānanda at Upavattana, the
@@ -3185,8 +3155,7 @@ the night. Then he thought:
 
 "I have heard old and senior wanderers, teachers of teachers, saying: 'Only
 rarely do Tathāgatas, arahants, fully awakened Buddhas, arise in the world.'
-Tonight, in the last watch of the night, the renunciant Gotama will reach final
-nibbāna. And a doubt has come up in me. I have confidence in the renunciant
+Tonight, in the last watch of the night, the renunciant Gotama will reach final nibbāna. And a doubt has come up in me. I have confidence in the renunciant
 Gotama. The renunciant Gotama could teach me the Dhamma in such a way that I
 could give up this doubt."
 
@@ -3301,8 +3270,7 @@ probation for four months. After four months, if the bhikkhus are satisfied,
 they give the going forth and full ordination into the state of a bhikkhu. But
 I know that people differ in this."
 
-"Bhante, those who were formerly followers of another path and want the going
-forth and full ordination in this Dhamma and training must live on probation
+"Bhante, those who were formerly followers of another path and want the going forth and full ordination in this Dhamma and training must live on probation
 for four months. After four months, if the bhikkhus are satisfied, they give
 the going forth and full ordination into the state of a bhikkhu. If that is
 so, then I will live on probation for four years. After four years, if
@@ -3417,12 +3385,7 @@ These were the Tathāgata's last words.
 
 ### The Final Nibbāna
 
-Then the Buddha entered the first mental theme. Emerging from the first mental
-theme, he entered the second mental theme. Emerging from the second mental
-theme, he entered the third mental theme. Emerging from the third mental
-theme, he entered the fourth mental theme. Emerging from the fourth mental
-theme, he entered the sphere of boundless space. Emerging from the sphere of
-boundless space, he entered the sphere of boundless knowing. Emerging from the
+Then the Buddha entered the first mental theme. Emerging from the first mental theme, he entered the second mental theme. Emerging from the second mental theme, he entered the third mental theme. Emerging from the third mental theme, he entered the fourth mental theme. Emerging from the fourth mental theme, he entered the sphere of boundless space. Emerging from the sphere of boundless space, he entered the sphere of boundless knowing. Emerging from the
 sphere of boundless knowing, he entered the sphere of nothingness. Emerging
 from the sphere of nothingness, he entered the sphere of
 neither-recognition-nor-non-recognition. Emerging from the sphere of
@@ -3439,15 +3402,7 @@ Buddha entered the sphere of neither-recognition-nor-non-recognition. Emerging
 from the sphere of neither-recognition-nor-non-recognition, he entered the
 sphere of nothingness. Emerging from the sphere of nothingness, he entered the
 sphere of boundless knowing. Emerging from the sphere of boundless knowing, he
-entered the sphere of boundless space. Emerging from the sphere of boundless
-space, he entered the fourth mental theme. Emerging from the fourth mental
-theme, he entered the third mental theme. Emerging from the third mental
-theme, he entered the second mental theme. Emerging from the second mental
-theme, he entered the first mental theme. Emerging from the first mental
-theme, he entered the second mental theme. Emerging from the second mental
-theme, he entered the third mental theme. Emerging from the third mental
-theme, he entered the fourth mental theme. Emerging from the fourth mental
-theme, the Buddha immediately reached final nibbāna.
+entered the sphere of boundless space. Emerging from the sphere of boundless space, he entered the fourth mental theme. Emerging from the fourth mental theme, he entered the third mental theme. Emerging from the third mental theme, he entered the second mental theme. Emerging from the second mental theme, he entered the first mental theme. Emerging from the first mental theme, he entered the second mental theme. Emerging from the second mental theme, he entered the third mental theme. Emerging from the third mental theme, he entered the fourth mental theme. Emerging from the fourth mental theme, the Buddha immediately reached final nibbāna.
 
 When the Buddha reached final nibbāna, at that very moment there was a great
 earthquake, terrifying and hair-raising, and the thunder of the heavens burst
@@ -3524,8 +3479,7 @@ their legs were cut off, and roll back and forth, crying: 'Too soon the Buddha
 has reached final nibbāna! Too soon the Sugata has reached final nibbāna! Too
 soon the one with vision has vanished from the world!'
 
-But the devas who are free of passion endure it with remembering and clear
-knowing: 'Things that are put together are impermanent. How could it be
+But the devas who are free of passion endure it with remembering and clear knowing: 'Things that are put together are impermanent. How could it be
 otherwise?'"
 
 Then Venerable Anuruddha and Venerable Ānanda spent the rest of that night in
@@ -3907,7 +3861,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
@@ -4071,7 +4025,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.

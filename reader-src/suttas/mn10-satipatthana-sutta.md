@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,840 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,872 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -43,8 +43,7 @@ The Buddha said this:
 
 "Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of
-remembering.
+right way, for directly realizing nibbāna: the four establishments of remembering.
 
 And what four?
 
@@ -56,8 +55,7 @@ They remain observing feeling in relation to feeling, ardent,
 with clear knowing, with remembering, and with coveting and distress about the
 world put aside.
 
-They remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
 They remain observing things among things, ardent, with clear knowing, with
@@ -206,9 +204,9 @@ That is how a bhikkhu remains observing the body in relation to the body."
 "And how does a bhikkhu remain observing feeling in relation to feeling?
 
 When a bhikkhu feels pleasant feeling, they know: 'I feel pleasant feeling.'
-When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.'
-When they
-feel mixed feeling, they know: 'I feel mixed feeling.'
+When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.' When
+they feel a feeling that is neither unpleasant nor pleasant, they know: 'I feel
+a feeling that is neither unpleasant nor pleasant.'
 
 When they feel worldly pleasant feeling, they know: 'I feel worldly pleasant
 feeling.' When they feel unworldly pleasant feeling, they know: 'I feel
@@ -219,9 +217,10 @@ unpleasant
 feeling.' When they feel unworldly unpleasant feeling, they know: 'I feel
 unworldly unpleasant feeling.'
 
-When they feel worldly mixed feeling, they know: 'I feel worldly mixed
-feeling.' When they feel unworldly mixed feeling, they know: 'I feel unworldly
-mixed feeling.'
+When they feel worldly feeling that is neither unpleasant nor pleasant, they
+know: 'I feel worldly feeling that is neither unpleasant nor pleasant.' When
+they feel unworldly feeling that is neither unpleasant nor pleasant, they know:
+'I feel unworldly feeling that is neither unpleasant nor pleasant.'
 
 Then they remain observing feeling as internal, observing feeling as external,
 and observing feeling as both internal and
@@ -282,14 +281,11 @@ heart."
 
 A bhikkhu remains observing things among things in the five hindrances.
 
-And how does a bhikkhu remain observing things among things in the five
-hindrances?
+And how does a bhikkhu remain observing things among things in the five hindrances?
 
 When wishful thinking—thinking about how you want things to be different from
-how they are right now—is present internally, they discern: 'There is wishful
-thinking in me.' When wishful thinking is absent internally, they discern:
-'There is no wishful thinking in me.' They also discern how unarisen wishful
-thinking arises, how arisen wishful thinking is given up, and how abandoned
+how they are right now—is present internally, they discern: 'There is wishful thinking in me.' When wishful thinking is absent internally, they discern:
+'There is no wishful thinking in me.' They also discern how unarisen wishful thinking arises, how arisen wishful thinking is given up, and how abandoned
 wishful thinking does not arise again in the future.
 
 When angry thinking is present internally, they discern: 'There is
@@ -340,8 +336,7 @@ A bhikkhu discerns:
 - 'This is recognition; this is the arising of recognition; this is the
   vanishing of recognition.'
 - 'These are putting-together activities; this is the arising of
-  putting-together activities; this is the vanishing of putting-together
-  activities.'
+  putting-together activities; this is the vanishing of putting-together activities.'
 - 'This is knowing; this is the arising of knowing; this is the vanishing of
   knowing.'
 
@@ -387,8 +382,7 @@ arisen remembering awakening factor comes to fulfillment through development.
 
 The same pattern applies for the awakening factor of discernment of qualities,
 the energy awakening factor, the joy awakening factor, the relaxation
-awakening factor, the collectedness awakening factor, and the dynamic
-balance awakening factor.
+awakening factor, the collectedness awakening factor, and the dynamic balance awakening factor.
 
 [The same refrain for things follows here.]"
 
@@ -436,8 +430,7 @@ So when it was said:
 
 'Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of
-remembering,'
+right way, for directly realizing nibbāna: the four establishments of remembering,'
 
 it was said on account of this."
 
@@ -486,7 +479,9 @@ Buddha had said.
 <dt><dfn>establishments of remembering</dfn></dt>
 <dd>The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five hindrances</dfn></dt>
@@ -505,8 +500,6 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble</dfn></dt>
@@ -535,7 +528,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `06883c3f`
+- **Text last revised:** 2026-12-25 · body version `f7547eff`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -570,7 +563,8 @@ Buddha had said.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
@@ -580,7 +574,6 @@ Buddha had said.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[passion]: This project's rendering of "rāga": I want to get it.

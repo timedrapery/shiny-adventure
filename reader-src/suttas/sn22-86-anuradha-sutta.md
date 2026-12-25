@@ -160,18 +160,15 @@ regard it like this: 'This is mine, I am this, this is my self'?"
 
 "So then, Anurādha, any kind of form there is, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near:
-all form should be seen with right discernment as it has come to be: 'This is
-not mine, I am not this, this is not my self.'
+all form should be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
 Any kind of feeling there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near: all feeling
-should be seen with right discernment as it has come to be: 'This
-is not mine, I am not this, this is not my self.'
+should be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
 Any kind of recognition there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near: all recognition
-should be seen with right discernment as it has come to be: 'This is not mine,
-I am not this, this is not my self.'
+should be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
 Any kind of putting-together activities there are, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near: all
@@ -180,8 +177,7 @@ come to be: 'This is not mine, I am not this, this is not my self.'
 
 Any kind of knowing there is, past, future, or present, internal or external,
 coarse or subtle, inferior or superior, far or near: all knowing should be
-seen with right discernment as it has come to be: 'This is not mine, I am not
-this, this is not my self.'
+seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
 Anurādha, seeing this, a learned noble disciple becomes disenchanted with form,
 feeling, recognition, putting-together activities, and knowing.
@@ -304,7 +300,7 @@ The fourth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heaps</dfn></dt>
@@ -359,7 +355,7 @@ The fourth discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.

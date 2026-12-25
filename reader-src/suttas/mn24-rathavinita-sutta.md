@@ -136,8 +136,7 @@ path that the holy life is lived under the Buddha?"
 
 "No, friend."
 
-"Then is it for the sake of purification by knowing and seeing the method of
-practice that the holy life is lived under the Buddha?"
+"Then is it for the sake of purification by knowing and seeing the method of practice that the holy life is lived under the Buddha?"
 
 "No, friend."
 
@@ -151,14 +150,12 @@ is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for the
 sake of purification of heart that the holy life is lived under the Buddha?',
 you say, 'No, friend.' When asked, 'Is it for the sake of purification of view
 that the holy life is lived under the Buddha?', you say, 'No, friend.' When
-asked, 'Is it for the sake of purification by overcoming doubt that the holy
-life is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for
+asked, 'Is it for the sake of purification by overcoming doubt that the holy life is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for
 the sake of purification by knowing and seeing what is and is not the path that
 the holy life is lived under the Buddha?', you say, 'No, friend.' When asked,
 'Is it for the sake of purification by knowing and seeing the method of practice
 that the holy life is lived under the Buddha?', you say, 'No, friend.' When
-asked, 'Is it for the sake of purification by knowing and seeing that the holy
-life is lived under the Buddha?', you say, 'No, friend.' Then what, friend, is
+asked, 'Is it for the sake of purification by knowing and seeing that the holy life is lived under the Buddha?', you say, 'No, friend.' Then what, friend, is
 the holy life lived under the Buddha for?"
 
 "Friend, the holy life is lived under the Buddha for the sake of final nibbāna
@@ -200,23 +197,19 @@ without grasping?"
 
 "When asked, 'Is purification of conduct final nibbāna without grasping?', you
 say, 'No, friend.' When asked, 'Is purification of heart final nibbāna without
-grasping?', you say, 'No, friend.' When asked, 'Is purification of view final
-nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is purification
+grasping?', you say, 'No, friend.' When asked, 'Is purification of view final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is purification
 by overcoming doubt final nibbāna without grasping?', you say, 'No, friend.'
 When asked, 'Is purification by knowing and seeing what is and is not the path
 final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
 purification by knowing and seeing the method of practice final nibbāna without
-grasping?', you say, 'No, friend.' When asked, 'Is purification by knowing and
-seeing final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
+grasping?', you say, 'No, friend.' When asked, 'Is purification by knowing and seeing final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
 final nibbāna without grasping something apart from these qualities?', you say,
 'No, friend.' How, friend, should the meaning of this be understood?"
 
 ### Neither the Same Nor Apart
 
 "Friend, if the Buddha described purification of conduct as final nibbāna
-without grasping, he would be describing something still with grasping as final
-nibbāna without grasping. If the Buddha described purification of heart as final
-nibbāna without grasping, he would be describing something still with grasping
+without grasping, he would be describing something still with grasping as final nibbāna without grasping. If the Buddha described purification of heart as final nibbāna without grasping, he would be describing something still with grasping
 as final nibbāna without grasping. If the Buddha described purification of view
 as final nibbāna without grasping, he would be describing something still with
 grasping as final nibbāna without grasping. If the Buddha described purification
@@ -227,11 +220,9 @@ final nibbāna without grasping, he would be describing something still with
 grasping as final nibbāna without grasping. If the Buddha described purification
 by knowing and seeing the method of practice as final nibbāna without grasping,
 he would be describing something still with grasping as final nibbāna without
-grasping. If the Buddha described purification by knowing and seeing as final
-nibbāna without grasping, he would be describing something still with grasping
+grasping. If the Buddha described purification by knowing and seeing as final nibbāna without grasping, he would be describing something still with grasping
 as final nibbāna without grasping. And if final nibbāna without grasping were
-something apart from these qualities, an ordinary person would reach final
-nibbāna, for an ordinary person is apart from these qualities. So, friend, I
+something apart from these qualities, an ordinary person would reach final nibbāna, for an ordinary person is apart from these qualities. So, friend, I
 will give you a simile. Some wise people here understand the meaning of what is
 said through a simile.
 

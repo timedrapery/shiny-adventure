@@ -163,8 +163,7 @@ established, not brought under training, a lower fetter.
 "But, Ānanda, a learned noble disciple, someone who has seen the noble ones,
 who is skilled and trained in the noble Dhamma, someone who has seen true
 persons, who is skilled and trained in the true person's Dhamma, does not live
-with a heart overwhelmed by personality belief, or possessed by personality
-belief.
+with a heart overwhelmed by personality belief, or possessed by personality belief.
 
 When personality belief has arisen, that disciple discerns its escape as it has
 come to be. For that disciple, personality belief is abandoned together with its
@@ -191,8 +190,7 @@ When passion for sensuality has arisen, that disciple discerns its escape as
 it has come to be. For that disciple, passion for sensuality is abandoned
 together with its underlying tendency.
 
-That disciple does not live with a heart overwhelmed by ill
-will, or possessed by ill will.
+That disciple does not live with a heart overwhelmed by ill will, or possessed by ill will.
 
 When ill will has arisen, that disciple discerns its escape as it
 has come to be. For that disciple, ill will is abandoned together
@@ -202,8 +200,7 @@ with its underlying tendency.
 
 "Ānanda, suppose someone were to say:
 
-'Without coming to the path and the method of practice for abandoning the five
-lower fetters, I will know, see, and abandon the five lower fetters.'
+'Without coming to the path and the method of practice for abandoning the five lower fetters, I will know, see, and abandon the five lower fetters.'
 
 That is not possible.
 
@@ -220,8 +217,7 @@ abandon the five lower fetters.
 
 "But suppose someone were to say:
 
-'By coming to the path and the method of practice for abandoning the five lower
-fetters, I will know, see, and abandon the five lower fetters.'
+'By coming to the path and the method of practice for abandoning the five lower fetters, I will know, see, and abandon the five lower fetters.'
 
 That is possible.
 
@@ -233,8 +229,7 @@ through its bark and sapwood.'
 That is possible.
 
 In the same way, by coming to the path and the method of practice for abandoning
-the five lower fetters, it is possible to know, see, and abandon the five
-lower fetters.
+the five lower fetters, it is possible to know, see, and abandon the five lower fetters.
 
 ### The Ganges Simile
 
@@ -281,8 +276,7 @@ from sensuality, secluded from unwholesome things, a bhikkhu enters and
 remains in the first mental theme, with thinking and pondering, and with
 joy and satisfaction born of seclusion.
 
-Whatever is there connected with form, feeling, recognition, putting
-things together, and knowing: that bhikkhu observes those things as
+Whatever is there connected with form, feeling, recognition, putting things together, and knowing: that bhikkhu observes those things as
 impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
 as affliction, as alien, as disintegrating, as empty, as not-self.
 
@@ -342,8 +336,7 @@ ending of recognitions of resistance, and not attending to recognitions of
 diversity, a bhikkhu enters and remains in the sphere of boundless space,
 aware that 'space is boundless.'
 
-Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those things as impermanent, as
+Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things as impermanent, as
 dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
 alien, as disintegrating, as empty, as not-self.
 
@@ -363,8 +356,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of boundless knowing, aware that
 'knowing is boundless.'
 
-Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those things in the same way, turn the
+Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things in the same way, turn the
 heart back from those things, and bring it to the element of the
 deathless.
 
@@ -381,8 +373,7 @@ five lower fetters.
 bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
 nothing.'
 
-Whatever is there connected with feeling, recognition, putting things
-together, and knowing, they observe those things in the same way, turn the
+Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things in the same way, turn the
 heart back from those things, and bring it to the element of the
 deathless.
 
@@ -397,8 +388,7 @@ five lower fetters."
 
 ### Release of Heart and Release Through Discernment
 
-"Bhante, if this is the path and the method of practice for abandoning the five
-lower fetters, why do some bhikkhus have release of heart while others have
+"Bhante, if this is the path and the method of practice for abandoning the five lower fetters, why do some bhikkhus have release of heart while others have
 release through discernment?"
 
 "Ānanda, I say the difference is in their faculties."
@@ -439,7 +429,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
@@ -559,7 +549,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.

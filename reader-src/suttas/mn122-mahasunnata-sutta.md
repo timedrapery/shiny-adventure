@@ -113,8 +113,7 @@ And how does a bhikkhu steady the heart within, settle it, make it single, and
 collect it?
 
 Ānanda, quite secluded from sensuality, secluded from unwholesome things, a
-bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 With the subsiding of thinking and pondering, with inner clarity and
 singleness of heart, they enter and remain in the second mental theme, without
@@ -126,8 +125,7 @@ remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
 With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 Ānanda, this is how a bhikkhu steadies the heart within, settles it, makes it
@@ -160,8 +158,7 @@ and is not released.' In this way they clearly know it.
 They attend to the imperturbable. As they attend to the imperturbable, their
 heart does not leap forward into the imperturbable, does not become clear, does
 not settle, and is not released. Ānanda, when that is so, the bhikkhu discerns:
-'As I attend to the imperturbable, my heart does not leap forward into the
-imperturbable, does not become clear, does not settle, and is not released.' In
+'As I attend to the imperturbable, my heart does not leap forward into the imperturbable, does not become clear, does not settle, and is not released.' In
 this way they clearly know it.
 
 Then, Ānanda, that bhikkhu should steady their heart within, settle it, make
@@ -188,8 +185,7 @@ becomes clear, settles, and is released.' In this way they clearly know it.
 
 They attend to the imperturbable. As they attend to the imperturbable, their
 heart leaps forward into the imperturbable, becomes clear, settles, and is
-released. Ānanda, when that is so, the bhikkhu discerns: 'As I attend to the
-imperturbable, my heart leaps forward into the imperturbable, becomes clear,
+released. Ānanda, when that is so, the bhikkhu discerns: 'As I attend to the imperturbable, my heart leaps forward into the imperturbable, becomes clear,
 settles, and is released.' In this way they clearly know it.
 
 ### Walking, Standing, Sitting, and Lying Down
@@ -227,8 +223,7 @@ In this way they clearly know it.
 
 'But there is talk, Ānanda, that is wholly self-effacing, that helps the
 heart come free of hindrances, and that leads only to disenchantment, fading,
-quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
-wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. I will engage in talk like that.' In this way
 they clearly know it.
@@ -284,14 +279,12 @@ vanishing of feeling.
 Such is recognition. Such is the arising of recognition. Such is the
 vanishing of recognition.
 
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
+Such are putting-together activities. Such is the arising of putting-together activities. Such is the vanishing of putting-together activities.
 
 Such is knowing. Such is the arising of knowing. Such is the vanishing of
 knowing.'
 
-As they remain observing arising and passing away in these five grasped-at
-heaps, the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda,
+As they remain observing arising and passing away in these five grasped-at heaps, the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda,
 when that is so, the bhikkhu discerns: 'The conceit "I am" in these five
 grasped-at heaps has been abandoned in me.' In this way they clearly know it.
 
@@ -315,8 +308,7 @@ with the mind, and penetrated them well by view.
 
 But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
 come free of hindrances, and that leads only to disenchantment, fading,
-quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
-wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
+quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
 energy, on good habits, on collectedness, on discernment, on release, and on the
 knowing and seeing of release. It is for the sake of talk like that, Ānanda,
 that a disciple is worthy to follow the teacher, even when told to go away.
@@ -453,7 +445,7 @@ The second discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fewness of wishes</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;appicchatā&quot; — wanting little for oneself.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -568,7 +560,7 @@ The second discourse is finished.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fewness of wishes]: This project's rendering of "appicchatā" — wanting little for oneself.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.

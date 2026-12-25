@@ -48,10 +48,8 @@ and by mind.
 
 Because of the ill will element, recognition of ill will arises. Because of
 recognition of ill will, an attitude of ill will arises. Because of an
-attitude of ill will, desire for ill will arises. Because of desire for ill
-will, fever for ill will arises. Because of fever for ill will, a search for
-ill will arises. Bhikkhus, an unlearned ordinary person, searching for ill
-will, practices wrongly in three ways: by body, by speech, and by mind.
+attitude of ill will, desire for ill will arises. Because of desire for ill will, fever for ill will arises. Because of fever for ill will, a search for
+ill will arises. Bhikkhus, an unlearned ordinary person, searching for ill will, practices wrongly in three ways: by body, by speech, and by mind.
 
 Because of the harming element, recognition of harming arises. Because of
 recognition of harming, an attitude of harming arises. Because of an attitude

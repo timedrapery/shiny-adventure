@@ -8,12 +8,20 @@ change in `CHANGELOG.md`.
 
 - **House terms stay.** Plain-English work changes the sentences around the
   OSF glossary terms, not the terms. `ignorant wanting`, `grasping`,
-  `quenching`, `feeling`, `unification of mind`, `putting things
-  together`, `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
+  `quenching`, `feeling`, `collectedness`, `putting things together`,
+  `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
   translations.
-- **`mixed feeling` stays** for `adukkhamasukhā vedanā`. `neutral feeling` is
-  inaccurate: the third register is still something felt, not an absence of
-  feeling. Do not propose `neutral` again.
+- **`feeling that is neither unpleasant nor pleasant`** (2026-12-25) renders
+  `adukkhamasukhā vedanā`, replacing `mixed feeling`. The Pali says that, and
+  the fourth mental theme already did. In a short list, `pleasant, unpleasant,
+  or neither`. `neutral feeling` stays ruled out: the third kind is still
+  something felt, not an absence of feeling. Do not propose `neutral` again.
+- **The fourth noble truth says `the method of practice leading to the quenching
+  of dissatisfaction`** (2026-12-25), replacing `how to quench dissatisfaction
+  again` (2026-11-10). The same holds for its parallels, such as the quenching
+  of the outflows. The Pali has no word for `again`. Introductions and notes
+  explain that the practice is done again and again. Record:
+  `terms/major/patipada.json`.
 - **Taṇhā for newcomers** is explained as "wanting something you can't have
   right now". That phrase opens the `ignorant wanting` definition in
   [`includes/glossary.md`](../includes/glossary.md) and is a context rule on
@@ -38,9 +46,9 @@ change in `CHANGELOG.md`.
   wording.
 - **`feeling`** (2026-12-16) renders `vedanā`, replacing `felt experience`.
   The three kinds are `pleasant feeling`, `unpleasant feeling` (replacing
-  `painful feeling`), and `mixed feeling`: "I like it", "I don't like it",
-  and "I don't know if I like it or not". `asāta` stays `unpleasant`;
-  `painful` is kept for bodily pain.
+  `painful feeling`), and `feeling that is neither unpleasant nor pleasant`:
+  "I like it", "I don't like it", and "I don't know if I like it or not".
+  `asāta` stays `unpleasant`; `painful` is kept for bodily pain.
 - **Plain English in the translations** (2026-12-16). The support-text rules
   apply to the translations with care: never shorten repetition, never change
   verse, never change house terms, and split or reorder a sentence only when
@@ -79,11 +87,11 @@ None open.
 ## Human review
 
 All 176 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 2 of 12
-read-aloud reviews (AN 2.9 and SN 56.17), and 0 of 12 source-fidelity sign-offs.
-The other ten texts of the First 12 were compared with the VRI text and repaired
-on 2026-12-24, so each needs a fresh full read and a review of the whole text
-against the Pali. The automated checks establish structure and consistency, not
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 1 of 12
+read-aloud reviews (AN 2.9), and 0 of 12 source-fidelity sign-offs. Ten texts of
+the First 12 were compared with the VRI text and repaired on 2026-12-24, so each
+needs a fresh full read and a review of the whole text against the Pali. SN 56.17
+needs a fresh read too, after a one-word change on 2026-12-25. The automated checks establish structure and consistency, not
 accuracy or comprehension.
 
 - Run the three-text newcomer pilot in [`reviews/README.md`](../reviews/README.md).
@@ -150,7 +158,3 @@ accuracy or comprehension.
    or `Verses` (`VERSE_HEADING_RE` in `scripts/generate_reader.py`). The verses
    of AN 4.5 (`The Four in Verse`), AN 5.57 (`In Verse`), and SN 1.1
    (`The Deity's Verse`) print as running prose.
-3. A glossary phrase that breaks across a line in `reader-src/` gets no pop-up
-   definition, because the abbreviation extension matches one line at a time.
-   That was so in 478 places in 97 texts on 2026-12-25. The words-used panel
-   still lists the phrase.

@@ -28,32 +28,26 @@ confidence, the wealth of good habits, the wealth of conscience, the wealth of
 moral caution, the wealth of learning, the wealth of generosity, and the
 wealth of discernment.
 
-And what, bhikkhus, is the wealth of confidence? Here, bhikkhus, a noble
-disciple has confidence. They place confidence in the awakening of the
+And what, bhikkhus, is the wealth of confidence? Here, bhikkhus, a noble disciple has confidence. They place confidence in the awakening of the
 Tathāgata: 'So indeed is the Buddha — an arahant, perfectly and fully
 awakened, accomplished in knowledge and conduct, well-departed, knower of the
 world, unsurpassed guide for those to be tamed, teacher of gods and humans,
 awakened, blessed.' This, bhikkhus, is called the wealth of confidence.
 
-And what, bhikkhus, is the wealth of good habits? Here, bhikkhus, a noble
-disciple refrains from taking life, from taking what is not given, from sexual
+And what, bhikkhus, is the wealth of good habits? Here, bhikkhus, a noble disciple refrains from taking life, from taking what is not given, from sexual
 misconduct, from false speech, and from intoxicants that lead to heedlessness.
 This, bhikkhus, is called the wealth of good habits.
 
-And what, bhikkhus, is the wealth of conscience? Here, bhikkhus, a noble
-disciple has a conscience. Their conscience turns them away from bad conduct
+And what, bhikkhus, is the wealth of conscience? Here, bhikkhus, a noble disciple has a conscience. Their conscience turns them away from bad conduct
 by body, bad conduct by speech, and bad conduct by mind. It turns them away
 from taking up harmful, unwholesome qualities. This, bhikkhus, is called the
 wealth of conscience.
 
-And what, bhikkhus, is the wealth of moral caution? Here, bhikkhus, a noble
-disciple has moral caution. They are cautious about bad conduct by body, bad
+And what, bhikkhus, is the wealth of moral caution? Here, bhikkhus, a noble disciple has moral caution. They are cautious about bad conduct by body, bad
 conduct by speech, and bad conduct by mind. They are cautious about taking up
-harmful, unwholesome qualities. This, bhikkhus, is called the wealth of moral
-caution.
+harmful, unwholesome qualities. This, bhikkhus, is called the wealth of moral caution.
 
-And what, bhikkhus, is the wealth of learning? Here, bhikkhus, a noble
-disciple is learned. They remember what they have learned and store it up.
+And what, bhikkhus, is the wealth of learning? Here, bhikkhus, a noble disciple is learned. They remember what they have learned and store it up.
 Some teachings are good in the beginning, good in the middle, and good in the
 end, meaningful and well-phrased, and they make known a holy life that is
 completely full and pure. A noble disciple has learned many such teachings.
@@ -61,13 +55,11 @@ They remember them, recite them aloud, examine them in the mind, and
 understand them thoroughly through right view. This, bhikkhus, is called the
 wealth of learning.
 
-And what, bhikkhus, is the wealth of generosity? Here, bhikkhus, a noble
-disciple lives at home with a heart free from the stain of stinginess. They
+And what, bhikkhus, is the wealth of generosity? Here, bhikkhus, a noble disciple lives at home with a heart free from the stain of stinginess. They
 are openhanded, glad to let go, responsive when asked, and glad to give and
 share. This, bhikkhus, is called the wealth of generosity.
 
-And what, bhikkhus, is the wealth of discernment? Here, bhikkhus, a noble
-disciple discerns. They have the discernment that leads to arising and passing
+And what, bhikkhus, is the wealth of discernment? Here, bhikkhus, a noble disciple discerns. They have the discernment that leads to arising and passing
 away — noble, penetrating, rightly leading to the wearing away of
 dissatisfaction. This, bhikkhus, is called the wealth of discernment.
 

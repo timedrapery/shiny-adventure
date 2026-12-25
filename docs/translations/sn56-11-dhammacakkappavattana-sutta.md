@@ -92,9 +92,10 @@ relishing and passion, delighting here and there. That is:
 "It is the complete fading and quenching of that very ignorant wanting: giving
 it up, relinquishing it, freedom, non-attachment.
 
-### The Noble Truth of How to Quench It Again
+### The Noble Truth of the Method of Practice
 
-"Bhikkhus, this is the noble truth of how to quench dissatisfaction again.
+"Bhikkhus, this is the noble truth of the method of practice leading to the
+quenching of dissatisfaction.
 
 "It is just this noble eightfold path:
 
@@ -164,19 +165,22 @@ before.
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This is the noble truth of how to quench dissatisfaction again.'
+"'This is the noble truth of the method of practice leading to the quenching of
+dissatisfaction.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This noble truth of how to quench dissatisfaction again should be developed.'
+"'This noble truth of the method of practice leading to the quenching of
+dissatisfaction should be developed.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This noble truth of how to quench dissatisfaction again has been developed.'
+"'This noble truth of the method of practice leading to the quenching of
+dissatisfaction has been developed.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard

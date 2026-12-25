@@ -7,7 +7,7 @@
 
 *MN 27, the Cūḷahatthipadopama Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,166 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,176 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -117,8 +117,7 @@ chariot drawn by mares, arranged his upper robe over one shoulder, raised his
 joined palms toward the Buddha, and three times spoke this inspired saying:
 
 "Homage to the Blessed One, the arahant, the fully awakened Buddha! Homage to
-the Blessed One, the arahant, the fully awakened Buddha! Homage to the Blessed
-One, the arahant, the fully awakened Buddha! Perhaps some time or other we
+the Blessed One, the arahant, the fully awakened Buddha! Homage to the Blessed One, the arahant, the fully awakened Buddha! Perhaps some time or other we
 might meet Master Gotama, and perhaps we might have some conversation."
 
 ### The Simile Is Not Yet Complete
@@ -280,9 +279,7 @@ keep the body upright, and establish remembering in front of them.
 Giving up coveting for the world, they stay with a heart free of coveting,
 cleansing the heart of coveting.
 
-Giving up angry thinking and malice, they stay with a heart free of angry
-thinking, full of care for all living beings, cleansing the heart of angry
-thinking.
+Giving up angry thinking and malice, they stay with a heart free of angry thinking, full of care for all living beings, cleansing the heart of angry thinking.
 
 Giving up depressive thinking, they stay free from depressive thinking,
 recognizing light, remembering and clearly knowing, cleansing the heart of
@@ -292,19 +289,16 @@ Giving up anxious thinking, they stay unagitated, inwardly at peace,
 cleansing the heart of anxious thinking.
 
 Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
-no longer uncertain about wholesome qualities, cleansing the heart of doubtful
-thinking.
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful thinking.
 
 ### Footprints in the Mental Themes
 
 When they have given up these five hindrances, corruptions of the heart that
 weaken wisdom, quite secluded from sensuality, secluded from unwholesome
-things, they enter and remain in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+things, they enter and remain in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
 Dhamma is well taught by the Buddha, the Buddha's Saṅgha of disciples is
 practicing well.'
 
@@ -314,8 +308,7 @@ mental theme, without thinking and pondering, with joy and satisfaction born
 of collectedness.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion.
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion.
 
 Again, brahmin, with the fading of joy, a bhikkhu remains in dynamic balance,
 remembering and clearly knowing, and experiences satisfaction in the body.
@@ -323,8 +316,7 @@ They enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion.
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion.
 
 Again, brahmin, with the abandoning of satisfaction and dissatisfaction, and
 with the earlier ending of gladness and distress, a bhikkhu enters and remains
@@ -332,8 +324,7 @@ in the fourth mental theme, neither unpleasant nor pleasant, purified by
 dynamic balance and remembering.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
 Dhamma is well taught by the Buddha, the Buddha's Saṅgha of disciples is
 practicing well.'
 
@@ -346,8 +337,7 @@ two births, and so on. That is how they recollect many kinds of past lives,
 with aspects and particulars.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
 Dhamma is well taught by the Buddha, the Buddha's Saṅgha of disciples is
 practicing well.'
 
@@ -358,8 +348,7 @@ divine eye, beyond the human, they understand beings as moving on according
 to their actions.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
-disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
+Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
 Dhamma is well taught by the Buddha, the Buddha's Saṅgha of disciples is
 practicing well.'
 
@@ -372,18 +361,17 @@ They directly understand as it really is:
 - `This is dissatisfaction.`
 - `This is the origin of dissatisfaction.`
 - `This is the quenching of dissatisfaction.`
-- `This is how to quench dissatisfaction again.`
+- `This is the method of practice leading to the quenching of dissatisfaction.`
 
 They directly understand as it really is:
 
 - `These are the outflows.`
 - `This is the origin of the outflows.`
 - `This is the quenching of the outflows.`
-- `This is how to quench the outflows again.`
+- `This is the method of practice leading to the quenching of the outflows.`
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
-Tathāgata has brushed against, a mark the Tathāgata has scored. The noble
-disciple has not yet reached the conclusion, but is coming to it: 'The Buddha
+Tathāgata has brushed against, a mark the Tathāgata has scored. The noble disciple has not yet reached the conclusion, but is coming to it: 'The Buddha
 is fully awakened, the Dhamma is well taught by the Buddha, the Buddha's
 Saṅgha of disciples is practicing well.'
 
@@ -424,7 +412,7 @@ refuge from this day for life."
 The seventh discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (57)</summary>
+<summary>Words used in this translation (58)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -506,6 +494,8 @@ The seventh discourse is finished.
 <dd>Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -548,7 +538,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn27-culahatthipadopama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c25dc0fc`
+- **Text last revised:** 2026-12-25 · body version `4e43a934`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -602,6 +592,7 @@ The seventh discourse is finished.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".

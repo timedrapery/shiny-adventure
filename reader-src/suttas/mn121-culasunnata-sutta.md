@@ -136,8 +136,7 @@ and purely.
 Then again, Ānanda, not attending to the recognition of earth, not attending to
 the recognition of the sphere of boundless space, a bhikkhu attends to the
 oneness that depends on the recognition of the sphere of boundless knowing.
-Their heart leaps forward into the recognition of the sphere of boundless
-knowing, becomes clear, settles, and commits to it.
+Their heart leaps forward into the recognition of the sphere of boundless knowing, becomes clear, settles, and commits to it.
 
 They discern: 'Whatever disturbances there would be dependent on the
 recognition of earth are not present here. Whatever disturbances there would be
@@ -155,30 +154,24 @@ regard it as empty of whatever is not there, and of what remains they discern:
 Ānanda, this too is how they come into emptiness genuinely, without distortion,
 and purely.
 
-Then again, Ānanda, not attending to the recognition of the sphere of boundless
-space, not attending to the recognition of the sphere of boundless knowing, a
-bhikkhu attends to the oneness that depends on the recognition of the sphere of
-nothingness. Their heart leaps forward into the recognition of the sphere of
-nothingness, becomes clear, settles, and commits to it.
+Then again, Ānanda, not attending to the recognition of the sphere of boundless space, not attending to the recognition of the sphere of boundless knowing, a
+bhikkhu attends to the oneness that depends on the recognition of the sphere of nothingness. Their heart leaps forward into the recognition of the sphere of nothingness, becomes clear, settles, and commits to it.
 
 They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of boundless space are not present here. Whatever
-disturbances there would be dependent on the recognition of the sphere of
-boundless knowing are not present here. There is only this much disturbance:
+disturbances there would be dependent on the recognition of the sphere of boundless knowing are not present here. There is only this much disturbance:
 the oneness that depends on the recognition of the sphere of nothingness.'
 
 They discern: 'This field of recognition is empty of the recognition of the
 sphere of boundless space.' They discern: 'This field of recognition is empty
 of the recognition of the sphere of boundless knowing. There is only this that
-is not empty: the oneness that depends on the recognition of the sphere of
-nothingness.' So they regard it as empty of whatever is not there, and of what
+is not empty: the oneness that depends on the recognition of the sphere of nothingness.' So they regard it as empty of whatever is not there, and of what
 remains they discern: 'This is present.'
 
 Ānanda, this too is how they come into emptiness genuinely, without distortion,
 and purely.
 
-Then again, Ānanda, not attending to the recognition of the sphere of boundless
-knowing, not attending to the recognition of the sphere of nothingness, a
+Then again, Ānanda, not attending to the recognition of the sphere of boundless knowing, not attending to the recognition of the sphere of nothingness, a
 bhikkhu attends to the oneness that depends on the recognition of the sphere of
 neither-recognition-nor-non-recognition. Their heart leaps forward into the
 recognition of the sphere of neither-recognition-nor-non-recognition, becomes
@@ -186,8 +179,7 @@ clear, settles, and commits to it.
 
 They discern: 'Whatever disturbances there would be dependent on the
 recognition of the sphere of boundless knowing are not present here. Whatever
-disturbances there would be dependent on the recognition of the sphere of
-nothingness are not present here. There is only this much disturbance: the
+disturbances there would be dependent on the recognition of the sphere of nothingness are not present here. There is only this much disturbance: the
 oneness that depends on the recognition of the sphere of
 neither-recognition-nor-non-recognition.'
 
@@ -203,8 +195,7 @@ and purely.
 
 ### The Signless Collectedness
 
-Then again, Ānanda, not attending to the recognition of the sphere of
-nothingness, not attending to the recognition of the sphere of
+Then again, Ānanda, not attending to the recognition of the sphere of nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
 depends on the signless collectedness. Their heart leaps forward into the
 signless collectedness, becomes clear, settles, and commits to it.
@@ -228,8 +219,7 @@ and purely.
 
 ### The Release of the Heart
 
-Then again, Ānanda, not attending to the recognition of the sphere of
-nothingness, not attending to the recognition of the sphere of
+Then again, Ānanda, not attending to the recognition of the sphere of nothingness, not attending to the recognition of the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
 depends on the signless collectedness. Their heart leaps forward into the
 signless collectedness, becomes clear, settles, and commits to it.

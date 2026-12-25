@@ -47,8 +47,9 @@ It is:
 
 And what is right view?
 
-Knowledge of dissatisfaction, knowledge of its origin, knowledge of its
-quenching, and knowledge of how to quench it again.
+Knowledge of dissatisfaction, knowledge of the origin of dissatisfaction,
+knowledge of the quenching of dissatisfaction, and knowledge of the method of
+practice leading to the quenching of dissatisfaction.
 
 This is called right view.
 

@@ -7,7 +7,7 @@
 
 *MN 148, the Chachakka Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,062 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,106 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -241,8 +241,7 @@ would follow: 'My self arises and vanishes.'
 So it would not hold to say: 'ignorant wanting is self.'
 
 So the eye is not-self; visible forms are not-self; eye-knowing is
-not-self; eye-contact is not-self; feeling is not-self; ignorant
-wanting is not-self.
+not-self; eye-contact is not-self; feeling is not-self; ignorant wanting is not-self.
 
 The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
 and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
@@ -364,23 +363,17 @@ self.'"
 "Bhikkhus, this is the method of practice leading to the quenching of
 personality:
 
-they regard the eye like this: 'This is not mine, I am not this, this is not my
-self.'
+they regard the eye like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard visible forms like this: 'This is not mine, I am not this, this is
-not my self.'
+They regard visible forms like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard eye-knowing like this: 'This is not mine, I am not this, this is
-not my self.'
+They regard eye-knowing like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard eye-contact like this: 'This is not mine, I am not this, this is
-not my self.'
+They regard eye-contact like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard feeling like this: 'This is not mine, I am not this, this
-is not my self.'
+They regard feeling like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard ignorant wanting like this: 'This is not mine, I am not this, this
-is not my self.'
+They regard ignorant wanting like this: 'This is not mine, I am not this, this is not my self.'
 
 The same pattern applies for ear, sounds, ear-knowing, ear-contact, feeling,
 and ignorant wanting; for nose, smells, nose-knowing, nose-contact,
@@ -388,29 +381,23 @@ feeling, and ignorant wanting; for tongue, tastes, tongue-knowing,
 tongue-contact, feeling, and ignorant wanting; and for body,
 tangibles, body-knowing, body-contact, feeling, and ignorant wanting.
 
-They regard mind like this: 'This is not mine, I am not this, this is not my
-self.'
+They regard mind like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard things like this: 'This is not mine, I am not this, this is not my
-self.'
+They regard things like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard mind-knowing like this: 'This is not mine, I am not this, this is
-not my self.'
+They regard mind-knowing like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard mind-contact like this: 'This is not mine, I am not this, this is
-not my self.'
+They regard mind-contact like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard feeling like this: 'This is not mine, I am not this, this
-is not my self.'
+They regard feeling like this: 'This is not mine, I am not this, this is not my self.'
 
-They regard ignorant wanting like this: 'This is not mine, I am not this, this
-is not my self.'"
+They regard ignorant wanting like this: 'This is not mine, I am not this, this is not my self.'"
 
 ### Pleasant, Painful, and Mixed Feeling: The Untrained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for feeling, as pleasant,
-unpleasant, or mixed.
+three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they
 keep grasping at it.
@@ -422,25 +409,25 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When a feeling that is neither unpleasant nor pleasant touches them, they do not
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
 in unpleasant feeling, have not uprooted the underlying tendency toward
-ignorance
-in mixed feeling, have not abandoned ignorance, and have not brought up
-knowledge, there is no possibility that they will make an end of
-dissatisfaction in this very life.
+ignorance in feeling that is neither unpleasant nor pleasant, have not abandoned
+ignorance, and have not brought up knowledge, there is no possibility that they
+will make an end of dissatisfaction in this very life.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and things, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for feeling, as
-pleasant, unpleasant, or mixed.
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
+the three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they delight in it, they affirm it, and they
 keep grasping at it.
@@ -452,24 +439,24 @@ they wail, they beat their chest and cry, and they lose their bearings.
 
 The underlying tendency toward resistance lies underneath that.
 
-When mixed feeling touches them, they do not discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When a feeling that is neither unpleasant nor pleasant touches them, they do not
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance lies underneath that.
 
 Bhikkhus, if they have not abandoned the underlying tendency toward passion in
 pleasant feeling, have not driven out the underlying tendency toward resistance
 in unpleasant feeling, have not uprooted the underlying tendency toward
-ignorance
-in mixed feeling, have not abandoned ignorance, and have not brought up
-knowledge, there is no possibility that they will make an end of
-dissatisfaction in this very life."
+ignorance in feeling that is neither unpleasant nor pleasant, have not abandoned
+ignorance, and have not brought up knowledge, there is no possibility that they
+will make an end of dissatisfaction in this very life."
 
 ### Pleasant, Painful, and Mixed Feeling: The Trained Pattern
 
 "Dependent on eye and visible forms, eye-knowing arises. The meeting of the
-three is contact. Contact is the condition for feeling, as pleasant,
-unpleasant, or mixed.
+three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it,
 and do not keep grasping at it.
@@ -482,24 +469,25 @@ their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
-When they are touched by mixed feeling, they discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When they are touched by a feeling that is neither unpleasant nor pleasant, they
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
 unpleasant feeling, have uprooted the underlying tendency toward ignorance in
-mixed
-feeling, have abandoned ignorance, and have brought up knowledge, there is the
-possibility that they will make an end of dissatisfaction in this very life.
+feeling that is neither unpleasant nor pleasant, have abandoned ignorance, and
+have brought up knowledge, there is the possibility that they will make an end
+of dissatisfaction in this very life.
 
 The same pattern applies for ear and sounds, nose and smells, tongue and
 tastes, and body and tangibles.
 
-Dependent on the thinking mind and things, mind-knowing arises. The meeting
-of the three is contact. Contact is the condition for feeling, as
-pleasant, unpleasant, or mixed.
+Dependent on the thinking mind and things, mind-knowing arises. The meeting of
+the three is contact. Contact is the condition for feeling, whether pleasant,
+unpleasant, or neither.
 
 When pleasant feeling touches them, they do not delight in it, do not affirm it,
 and do not keep grasping at it.
@@ -512,17 +500,18 @@ their bearings.
 
 The underlying tendency toward resistance does not lie underneath that.
 
-When they are touched by mixed feeling, they discern that feeling's arising and
-vanishing, gratification, danger, and escape as they have come to be.
+When they are touched by a feeling that is neither unpleasant nor pleasant, they
+discern that feeling's arising and vanishing, gratification, danger, and escape
+as they have come to be.
 
 The underlying tendency toward ignorance does not lie underneath that.
 
 Bhikkhus, if they have abandoned the underlying tendency toward passion in
 pleasant feeling, have driven out the underlying tendency toward resistance in
 unpleasant feeling, have uprooted the underlying tendency toward ignorance in
-mixed
-feeling, have abandoned ignorance, and have brought up knowledge, there is the
-possibility that they will make an end of dissatisfaction in this very life."
+feeling that is neither unpleasant nor pleasant, have abandoned ignorance, and
+have brought up knowledge, there is the possibility that they will make an end
+of dissatisfaction in this very life."
 
 ### Disenchantment, Fading, and Release
 
@@ -578,7 +567,9 @@ released from the outflows through not grasping at anything.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -595,8 +586,6 @@ released from the outflows through not grasping at anything.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>not-self</dfn></dt>
@@ -625,7 +614,7 @@ released from the outflows through not grasping at anything.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn148-chachakka-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `585a7d44`
+- **Text last revised:** 2026-12-25 · body version `dfa2308f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20148) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -650,7 +639,8 @@ released from the outflows through not grasping at anything.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
@@ -659,7 +649,6 @@ released from the outflows through not grasping at anything.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

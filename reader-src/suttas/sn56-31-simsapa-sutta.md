@@ -54,8 +54,7 @@ nibbāna. That is why I have not taught it.
 
 And what, bhikkhus, have I taught? 'This is dissatisfaction' — this I have
 taught. 'This is the origin of dissatisfaction' — this I have taught. 'This
-is the quenching of dissatisfaction' — this I have taught. 'This is the method
-of practice leading to the quenching of dissatisfaction' — this I have taught.
+is the quenching of dissatisfaction' — this I have taught. 'This is the method of practice leading to the quenching of dissatisfaction' — this I have taught.
 
 And why, bhikkhus, have I taught this? Because it is beneficial, it is
 relevant to the fundamentals of the holy life, and it leads to

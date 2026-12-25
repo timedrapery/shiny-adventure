@@ -40,8 +40,7 @@ live alone, withdrawn, heedful, ardent, and resolute."
 
 "Gotamī, you might know of some qualities: 'These qualities lead to passion,
 not to fading. They lead to being bound, not to being unbound. They lead to
-building up, not to taking down. They lead to many wishes, not to fewness of
-wishes. They lead to discontent, not to contentment. They lead to company,
+building up, not to taking down. They lead to many wishes, not to fewness of wishes. They lead to discontent, not to contentment. They lead to company,
 not to deep seclusion. They lead to laziness, not to arousing energy. They
 lead to being hard to support, not to being easy to support.' You can be
 certain, Gotamī: 'This is not the Dhamma. This is not the discipline. This is

@@ -40,8 +40,7 @@ In the same way, bhikkhus, an unlearned ordinary person regards form like
 this: 'This is mine, I am this, this is my self.' They regard feeling,
 recognition, putting-together activities, and knowing like this: 'This is
 mine, I am this, this is my self.' If they walk, they walk close to these five
-grasped-at heaps. If they stand, they stand close to these five grasped-at
-heaps. If they sit, they sit close to these five grasped-at heaps. If they lie
+grasped-at heaps. If they stand, they stand close to these five grasped-at heaps. If they sit, they sit close to these five grasped-at heaps. If they lie
 down, they lie down close to these five grasped-at heaps.
 
 So then, bhikkhus, look back at your own heart again and again: 'For a long
@@ -88,8 +87,7 @@ What do you think, bhikkhus? Is form permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"Is feeling permanent or impermanent? Is recognition? Are putting-together
-activities? Is knowing permanent or impermanent?"
+"Is feeling permanent or impermanent? Is recognition? Are putting-together activities? Is knowing permanent or impermanent?"
 
 "Impermanent, Bhante."
 
@@ -135,7 +133,7 @@ The eighth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -193,7 +191,7 @@ The eighth discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

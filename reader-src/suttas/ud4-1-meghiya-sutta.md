@@ -121,8 +121,7 @@ difficulty, talk that is wholly self-effacing, that helps the heart come free
 of hindrances, and that leads only to disenchantment, fading, quenching,
 calming, higher knowing, awakening, and nibbāna: talk on fewness of wishes,
 on contentment, on deep seclusion, on non-entanglement, on arousing energy, on
-good habits, on collectedness, on discernment, on release, and on the knowing
-and seeing of release. When release of heart is not yet ripe, Meghiya, this
+good habits, on collectedness, on discernment, on release, and on the knowing and seeing of release. When release of heart is not yet ripe, Meghiya, this
 is the third thing that helps it ripen.
 
 "Next, Meghiya, a bhikkhu lives with aroused energy for the abandoning of
@@ -153,8 +152,7 @@ talk that is wholly self-effacing, that helps the heart come free of
 hindrances, and that leads only to disenchantment, fading, quenching,
 calming, higher knowing, awakening, and nibbāna: talk on fewness of wishes,
 on contentment, on deep seclusion, on non-entanglement, on arousing energy, on
-good habits, on collectedness, on discernment, on release, and on the knowing
-and seeing of release.
+good habits, on collectedness, on discernment, on release, and on the knowing and seeing of release.
 
 "When a bhikkhu has a good friend, a good companion, a good comrade, it can be
 expected that they will live with aroused energy for the abandoning of

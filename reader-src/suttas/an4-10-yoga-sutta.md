@@ -100,8 +100,7 @@ of becoming.
 understands the arising, vanishing, gratification, danger, and escape of views
 as they have come to be. When they understand these as they have come to be,
 passion for views, relishing of views, affection for views, infatuation with
-views, thirst for views, fever for views, holding on to views, and ignorant
-wanting for views do not lie underneath in regard to views. This, bhikkhus, is
+views, thirst for views, fever for views, holding on to views, and ignorant wanting for views do not lie underneath in regard to views. This, bhikkhus, is
 called unyoking from the yoke of views. So there are unyoking from the sensual
 yoke, unyoking from the yoke of becoming, and unyoking from the yoke of views.
 

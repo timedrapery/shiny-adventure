@@ -49,8 +49,7 @@ The Buddha said this:
 
 Birth, bhikkhus, is the condition for aging and dying.
 
-Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern, conditionality. A Tathāgata
+Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern, conditionality. A Tathāgata
 awakens to this and breaks through to it. Once he has, he tells it, teaches
 it, makes it known, sets it out, reveals it, breaks it down, and makes it
 plain. And he says: 'Look—birth is the condition for aging and dying.'
@@ -69,15 +68,13 @@ The same holds at every other step:
 - Ignorance is the condition for putting things together.
 
 Of each one of these it is the same. Whether Tathāgatas arise or not, that
-element still stands: the stability of the pattern, the regularity of the
-pattern, conditionality. A Tathāgata awakens to it and breaks through to it.
+element still stands: the stability of the pattern, the regularity of the pattern, conditionality. A Tathāgata awakens to it and breaks through to it.
 Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
 breaks it down, and makes it plain. And he says: 'Look—ignorance is the
 condition for putting things together.'
 
 So, bhikkhus: the suchness of it, that it is not otherwise, that it does not
-become something else, this conditionality—this is what is called dependent
-arising.
+become something else, this conditionality—this is what is called dependent arising.
 
 ### What Arises Dependently
 
@@ -157,7 +154,7 @@ The tenth discourse is finished.
 <dt><dfn>dependently arisen</dfn></dt>
 <dd>Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -220,7 +217,7 @@ The tenth discourse is finished.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dependently arisen]: Having come about because something else was in place. Said of the individual items in the sequence, as distinct from the pattern they follow.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.

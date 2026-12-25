@@ -104,8 +104,7 @@ fettered by ignorant wanting. For a long time, bhikkhus, you have
 experienced dissatisfaction, experienced pain, experienced misfortune, and
 swelled the cemeteries.
 
-This is enough, bhikkhus, to grow disenchanted with all that has been put
-together, enough for passion for it to fade, enough to be freed from it."
+This is enough, bhikkhus, to grow disenchanted with all that has been put together, enough for passion for it to fade, enough to be freed from it."
 
 The third discourse is finished.
 

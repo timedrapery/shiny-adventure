@@ -216,12 +216,10 @@ their legs, set their body upright, and establish remembering before them.
 Giving up coveting for the world, they remain with a heart free of coveting,
 and purify the heart of coveting.
 
-Giving up angry thinking and malice, they remain with a heart free of angry
-thinking, full of care for all living beings, and purify the heart
+Giving up angry thinking and malice, they remain with a heart free of angry thinking, full of care for all living beings, and purify the heart
 of angry thinking.
 
-Giving up depressive thinking, they remain with the heart free of depressive
-thinking, with recognition of light, with remembering and clear knowing, and
+Giving up depressive thinking, they remain with the heart free of depressive thinking, with recognition of light, with remembering and clear knowing, and
 purify the heart of depressive thinking.
 
 Giving up anxious thinking, they remain without agitation, the heart
@@ -294,8 +292,7 @@ freedom, and safe ground.
 
 Giving up these five hindrances — corruptions of the heart that
 weaken discernment — quite secluded from sensuality, secluded from unwholesome
-things, they enter and remain in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+things, they enter and remain in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with joy and
 satisfaction born of seclusion, so that no part of the whole body goes
@@ -408,8 +405,7 @@ toward the knowledge of the destruction of outflows.
 
 They truly understand: 'This is dissatisfaction.' They truly understand: 'This
 is the arising of dissatisfaction.' They truly understand: 'This is the
-quenching of dissatisfaction.' They truly understand: 'This is the method
-of practice leading to the quenching of dissatisfaction.'
+quenching of dissatisfaction.' They truly understand: 'This is the method of practice leading to the quenching of dissatisfaction.'
 
 They truly understand: 'These are the outflows.' They truly understand: 'This is
 the arising of outflows.' They truly understand: 'This is the quenching of
@@ -522,7 +518,7 @@ The Greater Discourse at Assapura is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -624,7 +620,7 @@ The Greater Discourse at Assapura is finished.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[going forth]: Leaving household life to live as a monastic.

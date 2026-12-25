@@ -47,8 +47,7 @@ Then the Buddha looked back and said to Venerable Rāhula:
 
 "Rāhula, any kind of form there is, past, future, or present, internal or
 external, coarse or subtle, inferior or superior, far or near: all form should
-be seen with right discernment as it has come to be: 'This is not mine, I am
-not this, this is not my self.'"
+be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'"
 
 "Only form, Buddha? Only form, Sugata?"
 
@@ -79,8 +78,7 @@ intestines, mesentery, stomach contents, and feces, or whatever else is
 internal, belonging to oneself, hard, solid, and grasped at. This, Rāhula, is
 called the internal earth element. Now both the internal earth element and the
 external earth element are simply the earth element. It should be seen with
-right discernment as it has come to be: 'This is not mine, I am not this, this
-is not my self.' Seeing it with right discernment as it has come to be, one
+right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.' Seeing it with right discernment as it has come to be, one
 grows disenchanted with the earth element, and the heart's passion for the
 earth element fades.
 
@@ -104,8 +102,7 @@ eaten, drunk, chewed, and tasted is properly digested, or whatever else is
 internal, belonging to oneself, fire, fiery, and grasped at. This, Rāhula, is
 called the internal fire element. Now both the internal fire element and the
 external fire element are simply the fire element. It should be seen with
-right discernment as it has come to be: 'This is not mine, I am not this, this
-is not my self.' Seeing it with right discernment as it has come to be, one
+right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.' Seeing it with right discernment as it has come to be, one
 grows disenchanted with the fire element, and the heart's passion for the fire
 element fades.
 
@@ -116,9 +113,7 @@ up, winds going down, winds in the belly, winds in the bowels, winds that flow
 through the limbs, the in-breath and the out-breath, or whatever else is
 internal, belonging to oneself, air, airy, and grasped at. This, Rāhula, is
 called the internal air element. Now both the internal air element and the
-external air element are simply the air element. It should be seen with right
-discernment as it has come to be: 'This is not mine, I am not this, this is
-not my self.' Seeing it with right discernment as it has come to be, one grows
+external air element are simply the air element. It should be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.' Seeing it with right discernment as it has come to be, one grows
 disenchanted with the air element, and the heart's passion for the air element
 fades.
 
@@ -132,8 +127,7 @@ space, spacious, a hollow, empty, an opening, open, untouched by flesh and
 blood, and grasped at. This, Rāhula, is called the internal space element. Now
 both the internal space element and the external space element are simply the
 space element. It should be seen with right discernment as it has come to be:
-'This is not mine, I am not this, this is not my self.' Seeing it with right
-discernment as it has come to be, one grows disenchanted with the space
+'This is not mine, I am not this, this is not my self.' Seeing it with right discernment as it has come to be, one grows disenchanted with the space
 element, and the heart's passion for the space element fades.
 
 ### Like the Earth, Water, Fire, Air, and Space
@@ -184,8 +178,7 @@ over your heart and stay there.
 "Rāhula, develop friendliness. When you develop friendliness, ill will will be
 given up.
 
-"Rāhula, develop kindness toward others. When you develop kindness toward
-others, cruelty will be given up.
+"Rāhula, develop kindness toward others. When you develop kindness toward others, cruelty will be given up.
 
 "Rāhula, develop gladness for others. When you develop gladness for others, discontent will be given
 up.
@@ -270,7 +263,7 @@ The second discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -339,7 +332,7 @@ The second discourse is finished.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness"). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.
 *[gladness for others]: This project's rendering of "muditā", often translated "sympathetic joy". It means loving the game even when you are not winning: still cheering for others when the win is not yours.

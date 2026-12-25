@@ -91,8 +91,7 @@ guides them further:
 
 "'Come, bhikkhu, know measure in eating. Reflecting wisely, take food: not for
 fun, not for indulgence, not for adornment, not for decoration, but only to
-sustain this body, to keep it going, to prevent harm, and to support the holy
-life. Think: "In this way I will put an end to the old feeling and not give
+sustain this body, to keep it going, to prevent harm, and to support the holy life. Think: "In this way I will put an end to the old feeling and not give
 rise to a new one, and I will live in health, blamelessness, and ease."'
 
 ### Wakefulness
@@ -139,10 +138,8 @@ and purify the heart of coveting. Giving up angry thinking and malice, they
 remain with a heart free of angry thinking, full of care for all living
 beings, and purify the heart of angry thinking. Giving up depressive thinking,
 they remain with the heart free of depressive thinking, with recognition of
-light, with remembering and clear knowing, and purify the heart of depressive
-thinking. Giving up anxious thinking, they remain without agitation, the heart
-inwardly stilled, and purify the heart of anxious thinking. Giving up doubtful
-thinking, they have crossed over uncertainty. They do not waver over
+light, with remembering and clear knowing, and purify the heart of depressive thinking. Giving up anxious thinking, they remain without agitation, the heart
+inwardly stilled, and purify the heart of anxious thinking. Giving up doubtful thinking, they have crossed over uncertainty. They do not waver over
 wholesome qualities, and they purify the heart of doubtful thinking.
 
 ### The Four Mental Themes
@@ -163,8 +160,7 @@ remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
 "With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 "Brahmin, for bhikkhus who are trainees, who have not reached their heart's
@@ -328,7 +324,7 @@ The seventh discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five hindrances</dfn></dt>
@@ -427,7 +423,7 @@ The seventh discourse is finished.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.

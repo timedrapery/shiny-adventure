@@ -154,8 +154,7 @@ without outflows, beyond-the-world, a factor of the path.
 "They make effort to abandon wrong attitude and to take up right attitude; that
 is their right effort.
 
-"Remembering, they abandon wrong attitude; remembering, they take up right
-attitude and live in it; that is their right remembering.
+"Remembering, they abandon wrong attitude; remembering, they take up right attitude and live in it; that is their right remembering.
 
 "These three qualities keep running and circling around right attitude, namely:
 right view, right effort, and right remembering.
@@ -255,8 +254,7 @@ right view, right effort, and right remembering.
 "In this case, bhikkhus, right view comes first.
 
 "And how does right view come first? They discern wrong livelihood as 'wrong
-livelihood' and right livelihood as 'right livelihood'; that is their right
-view.
+livelihood' and right livelihood as 'right livelihood'; that is their right view.
 
 "And what is wrong livelihood?
 
@@ -275,8 +273,7 @@ beyond-the-world, a factor of the path.
 "And what is right livelihood with outflows, on the side of merit, ripening in
 acquisitions?
 
-"A noble disciple abandons wrong livelihood and earns a living by right
-livelihood.
+"A noble disciple abandons wrong livelihood and earns a living by right livelihood.
 
 "This is right livelihood with outflows, on the side of merit, ripening in
 acquisitions.
@@ -292,8 +289,7 @@ outflows, beyond-the-world, a factor of the path.
 "They make effort to abandon wrong livelihood and to take up right livelihood;
 that is their right effort.
 
-"Remembering, they abandon wrong livelihood; remembering, they take up right
-livelihood and live in it; that is their right remembering.
+"Remembering, they abandon wrong livelihood; remembering, they take up right livelihood and live in it; that is their right remembering.
 
 "These three qualities keep running and circling around right livelihood,
 namely:
@@ -342,8 +338,7 @@ worn away.
 "And through right view, many wholesome qualities come to fulfillment in
 development.
 
-"The same pattern applies to right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right collectedness, right
+"The same pattern applies to right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness, right
 knowledge, and right release: the corresponding wrong factor is worn away, the
 many bad and unwholesome qualities that arise because of that wrong factor are
 worn away, and through the right factor many wholesome qualities come to

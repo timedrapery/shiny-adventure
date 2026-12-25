@@ -277,8 +277,7 @@ Supported by the six dynamic balances tied to renunciation, give up and go
 beyond the six gladnesses tied to renunciation. That is how they are given up.
 That is how they are gone beyond.
 
-There is a dynamic balance that is tied to diversity, and there is a dynamic
-balance that is tied to oneness.
+There is a dynamic balance that is tied to diversity, and there is a dynamic balance that is tied to oneness.
 
 And what is the dynamic balance tied to diversity?
 
@@ -287,8 +286,7 @@ tangibles. This is called dynamic balance tied to diversity.
 
 And what is the dynamic balance tied to oneness?
 
-There is dynamic balance supported by the sphere of boundless space, dynamic
-balance supported by the sphere of boundless knowing, dynamic balance supported
+There is dynamic balance supported by the sphere of boundless space, dynamic balance supported by the sphere of boundless knowing, dynamic balance supported
 by the sphere of nothingness, and dynamic balance supported by the sphere of
 neither-recognition-nor-non-recognition. This is called dynamic balance tied
 to oneness.
@@ -420,7 +418,7 @@ Buddha had said.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -488,7 +486,7 @@ Buddha had said.
 *[establishment of remembering]: This project's rendering of "satipaṭṭhāna": the foundations for establishing remembering the Dhamma. Often translated "foundation of mindfulness".
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.

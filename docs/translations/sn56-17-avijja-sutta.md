@@ -21,7 +21,7 @@ A bhikkhu sitting to one side said to the Buddha:
 said to be caught in it?"
 
 "Bhikkhu, it means not seeing dissatisfaction, where it comes from, when it
-ends, or how to end it again.
+ends, or how to end it.
 
 This is what ignorance means. This is when someone can be said to be caught in
 it.
@@ -31,6 +31,6 @@ So apply yourself to seeing:
 - 'This is dissatisfaction.'
 - 'This is where dissatisfaction comes from.'
 - 'This is the end of dissatisfaction.'
-- 'This is how to end it again.'"
+- 'This is how to end it.'"
 
 The seventh discourse is finished.

@@ -62,7 +62,7 @@ It is governed as `sensual desire`, following Dhammarato's name for this hindran
 - `nandī`
   Relishing or delighting.
 - `vedanā`
-  Feeling: pleasant, unpleasant, or mixed.
+  Feeling: pleasant, unpleasant, or neither.
 - `sukha`
   Satisfaction or ease.
 - `pīti`

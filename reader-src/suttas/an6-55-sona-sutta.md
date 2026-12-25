@@ -109,8 +109,7 @@ Buddha:
 lived the holy life, done what had to be done, laid down the burden, reached the
 goal, worn away the fetters of becoming, and is rightly released through final
 knowledge, is intent on six things: intent on renunciation, intent on deep
-seclusion, intent on non-ill-will, intent on the wearing away of ignorant
-wanting, intent on the wearing away of grasping, and intent on clarity.
+seclusion, intent on non-ill-will, intent on the wearing away of ignorant wanting, intent on the wearing away of grasping, and intent on clarity.
 
 "Now, Bhante, some venerable here might think: 'Perhaps this venerable is intent
 on renunciation relying on nothing more than confidence.' But it should not be
