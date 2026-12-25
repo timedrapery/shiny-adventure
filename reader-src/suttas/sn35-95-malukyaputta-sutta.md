@@ -458,7 +458,7 @@ got up from his seat, bowed to the Buddha, walked around him with his right side
 toward him, and left.
 
 Then Venerable Mālukyaputta, living alone, withdrawn, heedful, ardent, and
-committed, before long realized for himself with direct knowledge, in this very
+resolute, before long realized for himself with direct knowledge, in this very
 life, the unsurpassed end of the holy life, for which children of good families
 rightly go forth from home into homelessness, and he entered it and lived in it.
 He directly knew: 'Birth is worn away, the holy life has been lived, what had to
@@ -513,7 +513,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-95-malukyaputta-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a2b5bf1d`
+- **Text last revised:** 2026-12-25 · body version `215d2f77`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.95) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -108,6 +108,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Stock sentences that other texts share now have the same words here, such as
   the greeting, the leave-taking, and the sentences on realization.
 
+## Second Pali Check: 2026-12-25
+
+- `pahitatta` is `resolute` in the phrase `heedful, ardent, and resolute`, the one
+  wording for this phrase in every text. It was `committed` here.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

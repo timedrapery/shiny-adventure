@@ -51,7 +51,7 @@ source-audit calls, and edition notes that govern it.
   written out. The conduct definition writes out the five precepts in AN
   8.39's wording, compressed into one sentence.
 - The generosity formula follows AN 11.12: `free from the stain of
-  stinginess. ... openhanded, glad to let go, responsive when asked, and glad
+  stinginess. ... freely generous, openhanded, glad to let go, responsive when asked, and glad
   to give and share.`
 - The discernment definition follows SN 48.10 and AN 5.14.
 - `saccanāmena` is `the one truly named`, an epithet of the Buddha.
@@ -90,6 +90,11 @@ source-audit calls, and edition notes that govern it.
   earlier decision in this file quotes a wording that is listed here as changed,
   this section replaces it.
 - `happiness` is now `satisfaction`.
+
+## Second Pali Check: 2026-12-25
+
+- `muttacāgo` was missing from the English list of generous qualities. It is
+  `freely generous`, before `openhanded` (`payatapāṇi`).
 
 ## Readability Review
 

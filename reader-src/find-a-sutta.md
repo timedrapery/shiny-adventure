@@ -161,7 +161,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="the scent that goes against the wind an 3.79 gandha sutta the scent of flowers goes only with the wind. the good name of a person who keeps the precepts and gives goes against it. getting started · ethics and conduct">
 <h2><a href="../suttas/an3-79-gandha-sutta/">The Scent That Goes Against the Wind</a></h2>
 <p class="sutta-card__reference">AN 3.79 · <span lang="pi">Gandha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 497 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 503 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>The scent of flowers goes only with the wind. The good name of a person who keeps the precepts and gives goes against it.</p>
 </article>
@@ -196,7 +196,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="seven kinds of wealth an 7.6 vitthatadhana sutta whoever has these seven kinds of wealth is not poor, and their life is not in vain. none of the seven is money. getting started · ethics and conduct">
 <h2><a href="../suttas/an7-6-vitthatadhana-sutta/">Seven Kinds of Wealth</a></h2>
 <p class="sutta-card__reference">AN 7.6 · <span lang="pi">Vitthatadhana Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 533 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 535 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Whoever has these seven kinds of wealth is not poor, and their life is not in vain. None of the seven is money.</p>
 </article>
@@ -427,7 +427,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="a good life now and later an 8.54 dīghajāṇu sutta a householder asks how to live well now and later. four things for this life, four drains on wealth, and four things for the life to come. ethics and conduct">
 <h2><a href="../suttas/an8-54-dighajanu-sutta/">A Good Life Now and Later</a></h2>
 <p class="sutta-card__reference">AN 8.54 · <span lang="pi">Dīghajāṇu Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,204 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,206 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A householder asks how to live well now and later. Four things for this life, four drains on wealth, and four things for the life to come.</p>
 </article>
@@ -644,7 +644,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
 <h2><a href="../suttas/an11-12-dutiyamahanama-sutta/">Six Things to Remember Anywhere</a></h2>
 <p class="sutta-card__reference">AN 11.12 · <span lang="pi">Dutiyamahānāma Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,483 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,485 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.</p>
 </article>

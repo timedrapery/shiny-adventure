@@ -47,7 +47,7 @@ translation choices, source-audit calls, and edition notes that govern it.
   toward that the heart inclines` so the line stays active, practical,
   and closer to the directional force of the source.
 - The `viharantaṁ` lines are rendered with direct timing language such as
-  `while I was diligent, ardent, and resolved` rather than inherited
+  `while I was diligent, ardent, and resolute` rather than inherited
   dwelling-language. That keeps the cadence modern without weakening the
   practical force of the line.
 - `satikaraṇīyameva ahosi: ete dhammā` is rendered `I only needed to remember:
@@ -183,6 +183,11 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `the outflow of sensuality` is now `the sensual outflow`.
 - The three clear knowledges have the wording of MN 36, and each number of
   births is named in full.
+
+## Second Pali Check: 2026-12-25
+
+- `pahitatta` is `resolute` in the phrase `heedful, ardent, and resolute`, the one
+  wording for this phrase in every text. It was `committed` and `resolved` here.
 
 ## Readability Review
 

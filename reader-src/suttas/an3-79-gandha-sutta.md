@@ -7,7 +7,7 @@
 
 *AN 3.79, the Gandha Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 497 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 503 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -44,24 +44,23 @@ the Buddha, to the Dhamma, and to the Saṅgha. They refrain from taking life,
 from taking what is not given, from sexual misconduct, from false speech, and
 from intoxicants that lead to heedlessness. They have good habits and a good
 character. They live at home with a heart free from the stain of stinginess.
-They are openhanded, glad to let go, responsive when asked, and glad to give
-and share.
+They are freely generous, openhanded, glad to let go, responsive when asked, and
+glad to give and share.
 
 Renunciants and brahmins in every direction speak their praise: 'In such a
 village or town, a woman or a man has gone for refuge to the Buddha, to the
 Dhamma, and to the Saṅgha. They refrain from taking life, from taking what is
-not given, from sexual misconduct, from false speech, and from intoxicants
-that lead to heedlessness. They have good habits and a good character. They
-live at home with a heart free from the stain of stinginess. They are
-openhanded, glad to let go, responsive when asked, and glad to give and
-share.'
+not given, from sexual misconduct, from false speech, and from intoxicants that
+lead to heedlessness. They have good habits and a good character. They live at
+home with a heart free from the stain of stinginess. They are freely generous,
+openhanded, glad to let go, responsive when asked, and glad to give and share.'
 
-The devas, too, speak their praise: 'In such a village or town, a woman or a
-man has gone for refuge to the Buddha, to the Dhamma, and to the Saṅgha. They
-refrain from taking life, from taking what is not given, from sexual
-misconduct, from false speech, and from intoxicants that lead to heedlessness.
-They have good habits and a good character. They live at home with a heart
-free from the stain of stinginess. They are openhanded, glad to let go,
+The devas, too, speak their praise: 'In such a village or town, a woman or a man
+has gone for refuge to the Buddha, to the Dhamma, and to the Saṅgha. They
+refrain from taking life, from taking what is not given, from sexual misconduct,
+from false speech, and from intoxicants that lead to heedlessness. They have
+good habits and a good character. They live at home with a heart free from the
+stain of stinginess. They are freely generous, openhanded, glad to let go,
 responsive when asked, and glad to give and share.'
 
 This, Ānanda, is the kind of scent whose scent goes with the wind, goes
@@ -103,7 +102,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-79-gandha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a1fdd1a1`
+- **Text last revised:** 2026-12-25 · body version `6d31f7c0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.79) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

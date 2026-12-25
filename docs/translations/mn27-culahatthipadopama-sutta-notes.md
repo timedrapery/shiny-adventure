@@ -128,6 +128,11 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `best among gods and humans` is now `best among devas and humans`.
 - `the outflow of sensuality` is now `the sensual outflow`.
 
+## Second Pali Check: 2026-12-25
+
+- `pahitatta` is `resolute` in the phrase `heedful, ardent, and resolute`, the one
+  wording for this phrase in every text. It was `committed` here.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

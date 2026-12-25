@@ -60,6 +60,11 @@ source-audit calls, and edition notes that govern it.
 - Stock sentences that other texts share now have the same words here, such as
   the greeting, the leave-taking, and the sentences on realization.
 
+## Second Pali Check: 2026-12-25
+
+- `muttacāgo` was missing from the English list of generous qualities. It is
+  `freely generous`, before `openhanded` (`payatapāṇi`).
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

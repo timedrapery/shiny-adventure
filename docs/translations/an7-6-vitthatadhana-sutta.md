@@ -59,9 +59,9 @@ understand them thoroughly through right view. This, bhikkhus, is called the
 wealth of learning.
 
 And what, bhikkhus, is the wealth of generosity? Here, bhikkhus, a noble
-disciple lives at home with a heart free from the stain of stinginess. They
-are openhanded, glad to let go, responsive when asked, and glad to give and
-share. This, bhikkhus, is called the wealth of generosity.
+disciple lives at home with a heart free from the stain of stinginess. They are
+freely generous, openhanded, glad to let go, responsive when asked, and glad to
+give and share. This, bhikkhus, is called the wealth of generosity.
 
 And what, bhikkhus, is the wealth of discernment? Here, bhikkhus, a noble
 disciple discerns. They have the discernment that leads to arising and passing

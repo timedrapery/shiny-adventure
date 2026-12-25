@@ -40,24 +40,23 @@ the Buddha, to the Dhamma, and to the Saṅgha. They refrain from taking life,
 from taking what is not given, from sexual misconduct, from false speech, and
 from intoxicants that lead to heedlessness. They have good habits and a good
 character. They live at home with a heart free from the stain of stinginess.
-They are openhanded, glad to let go, responsive when asked, and glad to give
-and share.
+They are freely generous, openhanded, glad to let go, responsive when asked, and
+glad to give and share.
 
 Renunciants and brahmins in every direction speak their praise: 'In such a
 village or town, a woman or a man has gone for refuge to the Buddha, to the
 Dhamma, and to the Saṅgha. They refrain from taking life, from taking what is
-not given, from sexual misconduct, from false speech, and from intoxicants
-that lead to heedlessness. They have good habits and a good character. They
-live at home with a heart free from the stain of stinginess. They are
-openhanded, glad to let go, responsive when asked, and glad to give and
-share.'
+not given, from sexual misconduct, from false speech, and from intoxicants that
+lead to heedlessness. They have good habits and a good character. They live at
+home with a heart free from the stain of stinginess. They are freely generous,
+openhanded, glad to let go, responsive when asked, and glad to give and share.'
 
-The devas, too, speak their praise: 'In such a village or town, a woman or a
-man has gone for refuge to the Buddha, to the Dhamma, and to the Saṅgha. They
-refrain from taking life, from taking what is not given, from sexual
-misconduct, from false speech, and from intoxicants that lead to heedlessness.
-They have good habits and a good character. They live at home with a heart
-free from the stain of stinginess. They are openhanded, glad to let go,
+The devas, too, speak their praise: 'In such a village or town, a woman or a man
+has gone for refuge to the Buddha, to the Dhamma, and to the Saṅgha. They
+refrain from taking life, from taking what is not given, from sexual misconduct,
+from false speech, and from intoxicants that lead to heedlessness. They have
+good habits and a good character. They live at home with a heart free from the
+stain of stinginess. They are freely generous, openhanded, glad to let go,
 responsive when asked, and glad to give and share.'
 
 This, Ānanda, is the kind of scent whose scent goes with the wind, goes

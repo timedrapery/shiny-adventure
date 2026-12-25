@@ -128,8 +128,9 @@ accomplishment in good habits.
 
 And what, Byagghapajja, is accomplishment in generosity? Here, Byagghapajja, a
 son of good family lives at home with a heart free from the stain of stinginess.
-He is openhanded, glad to let go, responsive when asked, and glad to give and
-share. This, Byagghapajja, is called accomplishment in generosity.
+He is freely generous, openhanded, glad to let go, responsive when asked, and
+glad to give and share. This, Byagghapajja, is called accomplishment in
+generosity.
 
 And what, Byagghapajja, is accomplishment in discernment? Here, Byagghapajja, a
 son of good family has discernment. He has the discernment that sees arising and

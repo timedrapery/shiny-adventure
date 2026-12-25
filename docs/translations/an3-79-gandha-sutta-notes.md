@@ -28,7 +28,7 @@ source-audit calls, and edition notes that govern it.
 - **`sīlavā hoti kalyāṇadhammo` is `They have good habits and a good
   character`.**
 - **Generosity keeps AN 8.54's words:** `live at home with a heart free from
-  the stain of stinginess … openhanded, glad to let go, responsive when
+  the stain of stinginess … freely generous, openhanded, glad to let go, responsive when
   asked, and glad to give and share`.
 - **The verse.** `candanaṃ tagaramallikā` is `sandalwood, tagara, or
   jasmine`; `tagara` is a fragrant shrub and is kept. `satañca gandho` is
@@ -49,6 +49,11 @@ source-audit calls, and edition notes that govern it.
   earlier decision in this file quotes a wording that is listed here as changed,
   this section replaces it.
 - `bbhanteb` is now `Bhante`.
+
+## Second Pali Check: 2026-12-25
+
+- `muttacāgo` was missing from the English list of generous qualities. It is
+  `freely generous`, before `openhanded` (`payatapāṇi`).
 
 ## Readability Review
 

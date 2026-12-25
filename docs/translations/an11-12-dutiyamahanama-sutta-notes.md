@@ -140,6 +140,11 @@ source's abbreviation.
 - The Saṅgha is `worthy of offerings, worthy of hospitality, worthy of gifts,
   worthy of reverential greeting`, as in MN 7.
 
+## Second Pali Check: 2026-12-25
+
+- `muttacāgo` was missing from the English list of generous qualities. It is
+  `freely generous`, before `openhanded` (`payatapāṇi`).
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

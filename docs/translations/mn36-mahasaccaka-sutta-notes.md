@@ -257,6 +257,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   this section replaces it.
 - `the outflow of sensuality` is now `the sensual outflow`.
 
+## Second Pali Check: 2026-12-25
+
+- `pahitatta` is `resolute` in the phrase `heedful, ardent, and resolute`, the one
+  wording for this phrase in every text. It was `committed` here.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -136,7 +136,7 @@ roused, and gladdened by the renunciant Gotama's talk on the Dhamma, they do not
 even ask him the question, so how could they refute him? In fact, they ask the
 renunciant Gotama for permission to go forth from home into homelessness. The
 renunciant Gotama gives them the going forth. Once they have gone forth, they
-live withdrawn, heedful, ardent, and committed. Before long they realize for
+live withdrawn, heedful, ardent, and resolute. Before long they realize for
 themselves with direct knowledge, in this very life, the unsurpassed end of the
 holy life, for which children of good families rightly go forth from home into
 homelessness, and they enter it and live in it.
@@ -646,7 +646,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn27-culahatthipadopama-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `1c91f74a`
+- **Text last revised:** 2026-12-25 · body version `fd8590a7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

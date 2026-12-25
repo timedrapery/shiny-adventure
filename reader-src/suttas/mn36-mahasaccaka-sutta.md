@@ -658,7 +658,7 @@ particulars.
 "This was the first clear knowledge I reached, Aggivessana, in the first watch
 of the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 "When my heart was collected like this, purified, bright, stainless, free from
@@ -684,7 +684,7 @@ according to their actions.
 "This was the second clear knowledge I reached, Aggivessana, in the middle watch
 of the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 "When my heart was collected like this, purified, bright, stainless, free from
@@ -712,7 +712,7 @@ done has been done, there is no more of this state of being.'
 "This was the third clear knowledge I reached, Aggivessana, in the last watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 ### Teaching and Resting
@@ -951,7 +951,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `3d289ba4`
+- **Text last revised:** 2026-12-25 · body version `1f5971df`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

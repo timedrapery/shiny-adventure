@@ -501,6 +501,11 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- A second line-by-line comparison of the First 12 with the Chaṭṭha Saṅgāyana
+  text found two slips. `muttacāgo` (`freely generous`) was missing from the
+  list of generous qualities in AN 3.79, 7.6, 8.54, and 11.12. `pahitatta` had
+  three wordings in the phrase `heedful, ardent, and resolute`; nine more texts
+  now use `resolute`.
 - The old reader address, timedrapery.github.io/shiny-adventure, sends visitors
   to the same page on readings.brickwallunlimited.com.
 - Every text was compared sentence by sentence with the Chaṭṭha Saṅgāyana
