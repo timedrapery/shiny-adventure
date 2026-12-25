@@ -62,15 +62,17 @@ by rightly comprehending conceit has made an end of dissatisfaction.
 "And it was about this, Sāriputta, that I spoke in the Pārāyana, in Udaya's
 question:
 
-> 'The abandoning of sensual recognitions
-> and of distress, both of these,
-> the dispelling of sluggishness,
-> the blocking of remorse;
+> <span class="verse-line">'The abandoning of sensual recognitions</span>
+> <span class="verse-line">and of distress, both of these,</span>
+> <span class="verse-line">the dispelling of sluggishness,</span>
+> <span class="verse-line verse-line--last">the blocking of remorse;</span>
+> {: .verse }
 >
-> purified by dynamic balance and remembering,
-> led by thought about the Dhamma:
-> this I call release by final knowledge,
-> the breaking up of ignorance.'"
+> <span class="verse-line">purified by dynamic balance and remembering,</span>
+> <span class="verse-line">led by thought about the Dhamma:</span>
+> <span class="verse-line">this I call release by final knowledge,</span>
+> <span class="verse-line verse-line--last">the breaking up of ignorance.'"</span>
+> {: .verse }
 
 The third discourse is finished.
 

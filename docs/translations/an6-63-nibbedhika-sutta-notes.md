@@ -7,8 +7,8 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 6.63 as segmented in SuttaCentral's
-  Bilara data (142 segments).
+- First draft made from: the Pali text of AN 6.63 as segmented in
+  SuttaCentral's Bilara data (142 segments).
 - Source check, 2026-12-25: the Pali text of AN 6.63 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Chakkanipātapāḷi), read through
   `scripts/vri_source.py`. 1,130 Pali words.

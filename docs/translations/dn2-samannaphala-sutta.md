@@ -6,9 +6,9 @@
   a single Markdown document.
 - Companion translator notes:
   [DN 2 Translation Notes](dn2-samannaphala-sutta-notes.md)
-- Source basis: the Pali text of DN 2 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of DN 2 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `sīla` is rendered `good habits`;
   `pāṭimokkha` remains `pāṭimokkha`; `indriyasaṃvara` is rendered `guarding
   the faculties`; `sampajañña` is rendered `clear knowing`; `nīvaraṇa` is

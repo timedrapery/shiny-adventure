@@ -691,6 +691,11 @@
   padding-inline-start: 2.5rem;
 }
 
+/* A quoted stanza is already set in by the quote. */
+.md-typeset blockquote p.verse {
+  padding-inline-start: 0;
+}
+
 .md-typeset .verse-line {
   display: block;
   padding-inline-start: 1.5em;

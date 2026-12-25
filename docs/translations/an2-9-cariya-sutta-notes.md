@@ -5,10 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an2.9:1.1`–`an2.9:1.7`, stored in the bundled
   `.bilara-cache/an2.1-10_root-pli-ms.json` file.
-- Canonical reader source: <https://suttacentral.net/an2.9/pli/ms>.
+- Source check, 2026-12-25: the Pali text of AN 2.9 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Dukanipātapāḷi), read through
+  `scripts/vri_source.py`. 65 Pali words.
 - The six substantive Pali segments contain 63 words. The prior roadmap's
   843-word figure counted the entire AN 2.1–10 bundle rather than AN 2.9.
 - The Mahāsaṅgīti root title is `Cariyasutta`. Some English editions call the
@@ -37,6 +39,13 @@ This document records the source and editorial decisions for
   uncle's wife, teacher's wife, and the wife of a respected person. The
   translation keeps that historical shape. The reader introduction explains
   the broader ethical point without silently rewriting the list.
+
+## Source Check: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Nothing is
+  missing and nothing is added. The wording did not change.
+- `Nayidha paññāyetha` is still freer than the Pali, for the reason given in
+  Governing Decisions.
 
 ## Readability Review
 

@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an8.39:1.1`–`an8.39:8.1`.
 - Source check, 2026-12-25: the Pali text of AN 8.39 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Aṭṭhakanipātapāḷi), read through
   `scripts/vri_source.py`. 264 Pali words.
-- Canonical reader source: <https://suttacentral.net/an8.39/pli/ms>.
 - Source boundary: the discourse ends at `an8.39:8.1`. The segment after it,
   `8.2` (`Navamaṁ`), is collection apparatus marking the ninth discourse of
   the Dānavagga. The closing line `The ninth discourse is finished.` renders

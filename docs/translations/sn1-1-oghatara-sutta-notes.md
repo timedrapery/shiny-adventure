@@ -5,13 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn1.1:1.1`–`sn1.1:3.4`, stored in
   `.bilara-cache/sn1.1_root-pli-ms.json`.
 - Source check, 2026-12-25: the Pali text of SN 1.1 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Sagāthāvaggapāḷi), read through
   `scripts/vri_source.py`. 103 Pali words.
-- Canonical reader source: <https://suttacentral.net/sn1.1/pli/ms>.
 - Comparison reference: Bhikkhu Sujato's published English translation in
   SuttaCentral's Bilara data.
 - The source contains 97 Pali words.

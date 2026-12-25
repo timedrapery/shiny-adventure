@@ -55,38 +55,45 @@ heart of friendliness, to guard, shield, and protect yourselves."
 
 ### The Protection
 
-> "I have friendliness for the Virūpakkhas,
-> friendliness for the Erāpathas,
-> friendliness for the Chabyāputtas,
-> and friendliness for the Kaṇhāgotamakas.
+> <span class="verse-line">"I have friendliness for the Virūpakkhas,</span>
+> <span class="verse-line">friendliness for the Erāpathas,</span>
+> <span class="verse-line">friendliness for the Chabyāputtas,</span>
+> <span class="verse-line verse-line--last">and friendliness for the Kaṇhāgotamakas.</span>
+> {: .verse }
 >
-> I have friendliness for the footless,
-> friendliness for the two-footed,
-> friendliness for the four-footed,
-> friendliness for the many-footed.
+> <span class="verse-line">I have friendliness for the footless,</span>
+> <span class="verse-line">friendliness for the two-footed,</span>
+> <span class="verse-line">friendliness for the four-footed,</span>
+> <span class="verse-line verse-line--last">friendliness for the many-footed.</span>
+> {: .verse }
 >
-> May the footless not harm me,
-> may the two-footed not harm me,
-> may the four-footed not harm me,
-> may the many-footed not harm me.
+> <span class="verse-line">May the footless not harm me,</span>
+> <span class="verse-line">may the two-footed not harm me,</span>
+> <span class="verse-line">may the four-footed not harm me,</span>
+> <span class="verse-line verse-line--last">may the many-footed not harm me.</span>
+> {: .verse }
 >
-> All beings, all living things,
-> all creatures without exception:
-> may they all see good fortune,
-> and may no harm come to any of them.
+> <span class="verse-line">All beings, all living things,</span>
+> <span class="verse-line">all creatures without exception:</span>
+> <span class="verse-line">may they all see good fortune,</span>
+> <span class="verse-line verse-line--last">and may no harm come to any of them.</span>
+> {: .verse }
 >
-> The Buddha is measureless,
-> the Dhamma is measureless,
-> the Saṅgha is measureless.
-> Creeping things are limited:
+> <span class="verse-line">The Buddha is measureless,</span>
+> <span class="verse-line">the Dhamma is measureless,</span>
+> <span class="verse-line">the Saṅgha is measureless.</span>
+> <span class="verse-line verse-line--last">Creeping things are limited:</span>
+> {: .verse }
 >
-> snakes and scorpions, centipedes,
-> spiders, lizards, and rats.
-> I have made my safeguard, I have made my protection.
-> Let the creatures go away.
+> <span class="verse-line">snakes and scorpions, centipedes,</span>
+> <span class="verse-line">spiders, lizards, and rats.</span>
+> <span class="verse-line">I have made my safeguard, I have made my protection.</span>
+> <span class="verse-line verse-line--last">Let the creatures go away.</span>
+> {: .verse }
 >
-> I pay homage to the Buddha,
-> homage to the seven fully awakened Buddhas."
+> <span class="verse-line">I pay homage to the Buddha,</span>
+> <span class="verse-line verse-line--last">homage to the seven fully awakened Buddhas."</span>
+> {: .verse }
 
 The seventh discourse is finished.
 

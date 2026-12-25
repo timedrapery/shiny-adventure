@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 117 Translation Notes](mn117-mahacattarisaka-sutta-notes.md)
-- Source basis: the Pali text of MN 117 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 117 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `sammā-saṅkappa` is rendered `right attitude`; `sammā-sati` is rendered
   `right remembering`; `sammā-samādhi` is rendered `right collectedness`;

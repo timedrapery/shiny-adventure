@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 12.23 Translation Notes](sn12-23-upanisa-sutta-notes.md)
-- Source basis: the Pali text of SN 12. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).23 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 12.23 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `upanisā` is rendered `vital
   condition`; the positive sequence uses `confidence`, `actively happy state`,
   `joy`, `relaxation`, `satisfaction`, and `collectedness`; the negative

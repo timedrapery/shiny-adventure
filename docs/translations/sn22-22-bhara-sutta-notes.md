@@ -7,9 +7,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of SN 22.22 as segmented in SuttaCentral's
-  Bilara data (`sn22.22:0.1` to `sn22.22:7.5`), fetched from the upstream
-  Bilara root and matching its hash in `reviews/source-pins.json`.
+- First draft made from: the Pali text of SN 22.22 as segmented in
+  SuttaCentral's Bilara data (`sn22.22:0.1` to `sn22.22:7.5`), fetched from the
+  upstream Bilara root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of SN 22.22 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
   `scripts/vri_source.py`. 111 Pali words.

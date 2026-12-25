@@ -262,34 +262,40 @@ Bāhukā River many people wash away the harmful actions they have done."
 
 Then the Buddha addressed the brahmin Sundarika Bhāradvāja in verses:
 
-"Bāhuka and Adhikakka,
-Gayā, Sundarikā too,
-Sarassatī and Payāga,
-and the Bāhumatī River:
+<span class="verse-line">"Bāhuka and Adhikakka,</span>
+<span class="verse-line">Gayā, Sundarikā too,</span>
+<span class="verse-line">Sarassatī and Payāga,</span>
+<span class="verse-line verse-line--last">and the Bāhumatī River:</span>
+{: .verse }
 
-even if a fool, dark in action,
-were to plunge into them constantly,
-he would not be purified.
+<span class="verse-line">even if a fool, dark in action,</span>
+<span class="verse-line">were to plunge into them constantly,</span>
+<span class="verse-line verse-line--last">he would not be purified.</span>
+{: .verse }
 
-What will Sundarikā do?
-What Payāga, what Bāhuka River?
-They cannot purify a hostile person
-who has done wrong and acts in evil.
+<span class="verse-line">What will Sundarikā do?</span>
+<span class="verse-line">What Payāga, what Bāhuka River?</span>
+<span class="verse-line">They cannot purify a hostile person</span>
+<span class="verse-line verse-line--last">who has done wrong and acts in evil.</span>
+{: .verse }
 
-For the pure, Phaggu is always;
-for the pure, uposatha is always.
-For the pure one of clean action,
-the vow always succeeds.
+<span class="verse-line">For the pure, Phaggu is always;</span>
+<span class="verse-line">for the pure, uposatha is always.</span>
+<span class="verse-line">For the pure one of clean action,</span>
+<span class="verse-line verse-line--last">the vow always succeeds.</span>
+{: .verse }
 
-Bathe right here, brahmin.
-Make safety for all beings.
+<span class="verse-line">Bathe right here, brahmin.</span>
+<span class="verse-line verse-line--last">Make safety for all beings.</span>
+{: .verse }
 
-If you do not speak falsely,
-if you do not harm life,
-if you do not take what is not given,
-if you have confidence and are not stingy,
-what will you do by going to Gayā?
-Even a well is Gayā for you."
+<span class="verse-line">If you do not speak falsely,</span>
+<span class="verse-line">if you do not harm life,</span>
+<span class="verse-line">if you do not take what is not given,</span>
+<span class="verse-line">if you have confidence and are not stingy,</span>
+<span class="verse-line">what will you do by going to Gayā?</span>
+<span class="verse-line verse-line--last">Even a well is Gayā for you."</span>
+{: .verse }
 
 ### Bhāradvāja Goes Forth
 

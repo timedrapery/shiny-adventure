@@ -71,19 +71,22 @@ gains heaven."
 
 ### Verses
 
-> "For someone who wishes for long life,
-> beauty, fame, renown, heaven, and high birth,
-> and for delights, lofty, one after another,
+> <span class="verse-line">"For someone who wishes for long life,</span>
+> <span class="verse-line">beauty, fame, renown, heaven, and high birth,</span>
+> <span class="verse-line verse-line--last">and for delights, lofty, one after another,</span>
+> {: .verse }
 >
-> the wise praise heedfulness
-> in doing what brings benefit.
-> The heedful wise person
-> secures both kinds of good:
+> <span class="verse-line">the wise praise heedfulness</span>
+> <span class="verse-line">in doing what brings benefit.</span>
+> <span class="verse-line">The heedful wise person</span>
+> <span class="verse-line verse-line--last">secures both kinds of good:</span>
+> {: .verse }
 >
-> the good in this very life
-> and the good of the life to come.
-> The steady one, by breaking through to the good,
-> is called a wise person."
+> <span class="verse-line">the good in this very life</span>
+> <span class="verse-line">and the good of the life to come.</span>
+> <span class="verse-line">The steady one, by breaking through to the good,</span>
+> <span class="verse-line verse-line--last">is called a wise person."</span>
+> {: .verse }
 
 The third discourse is finished.
 

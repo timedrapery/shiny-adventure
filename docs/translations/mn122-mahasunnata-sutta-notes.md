@@ -7,7 +7,7 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of MN 122 as segmented in SuttaCentral's
+- First draft made from: the Pali text of MN 122 as segmented in SuttaCentral's
   Bilara data (`mn122:0.1` to `mn122:27.7`), fetched from the upstream Bilara
   root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of MN 122 in the Chaṭṭha Saṅgāyana

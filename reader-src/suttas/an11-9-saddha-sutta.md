@@ -118,10 +118,11 @@ explored by the thinking mind. And yet they do think.
 And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
-'Homage to you, thoroughbred individual,
-homage to you, supreme among persons.
-We do not understand
-on what your thinking stands.'
+<span class="verse-line">'Homage to you, thoroughbred individual,</span>
+<span class="verse-line">homage to you, supreme among persons.</span>
+<span class="verse-line">We do not understand</span>
+<span class="verse-line verse-line--last">on what your thinking stands.'</span>
+{: .verse }
 
 ### Saddha's Question
 
@@ -138,10 +139,11 @@ thinking mind, and yet they do think?
 And how is it, Bhante, that when a fine thoroughbred person thinks like this,
 the devas together with Indra, Brahmā, and Pajāpati worship them from afar:
 
-'Homage to you, thoroughbred individual,
-homage to you, supreme among persons.
-We do not understand
-on what your thinking stands.'"
+<span class="verse-line">'Homage to you, thoroughbred individual,</span>
+<span class="verse-line">homage to you, supreme among persons.</span>
+<span class="verse-line">We do not understand</span>
+<span class="verse-line verse-line--last">on what your thinking stands.'"</span>
+{: .verse }
 
 ### Recognition Has Vanished
 
@@ -170,10 +172,11 @@ thinking mind. And yet they do think.
 And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
-'Homage to you, thoroughbred individual,
-homage to you, supreme among persons.
-We do not understand
-on what your thinking stands.'"
+<span class="verse-line">'Homage to you, thoroughbred individual,</span>
+<span class="verse-line">homage to you, supreme among persons.</span>
+<span class="verse-line">We do not understand</span>
+<span class="verse-line verse-line--last">on what your thinking stands.'"</span>
+{: .verse }
 
 The ninth discourse is finished.
 

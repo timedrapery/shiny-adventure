@@ -7,8 +7,8 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of SN 22.59 as segmented in SuttaCentral's
-  Bilara data.
+- First draft made from: the Pali text of SN 22.59 as segmented in
+  SuttaCentral's Bilara data.
 - Source check, 2026-12-24: the Pali text of SN 22.59 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
   `scripts/vri_source.py`. 468 Pali words.

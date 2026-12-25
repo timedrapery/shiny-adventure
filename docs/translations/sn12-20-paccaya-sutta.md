@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [SN 12.20 Translation Notes](sn12-20-paccaya-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of SN 12.20 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - The discourse separates two things that are easy to run together: dependent
   arising, the pattern by which one thing conditions another, and the things
   that arise dependently, which are the changing items the pattern runs

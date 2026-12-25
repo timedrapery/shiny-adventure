@@ -6,9 +6,9 @@
   a single Markdown document.
 - Companion translator notes:
   [MN 11 Translation Notes](mn11-culasihanada-sutta-notes.md)
-- Source basis: the Pali text of MN 11 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 11 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: the four `upādāna` types keep
   their governed compound renderings, which are not currently consistent with
   each other; see the re-audit call in the notes. `upādāna` itself is `grasping`; `samaṇa` is `renunciant`; `paribbājaka` is `wanderer`; `papañca` is

@@ -6,10 +6,10 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 122 Translation Notes](mn122-mahasunnata-sutta-notes.md)
-- Source basis: the Pali text of MN 122 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI). The passages the source abbreviates are written out
-  in full.
+- Source basis: the Pali text of MN 122 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition. The passages the source abbreviates are written
+  out in full.
 - House choices that most affect this sutta: `suññatā` is rendered
   `emptiness`; `nimitta` is `sign`; `āneñja` is `the imperturbable`; `citta`
   is `heart`; `samādhi` is `collectedness`; `sampajāna` is `clearly knowing`;

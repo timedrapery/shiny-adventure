@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 1 Translation Notes](mn1-mulapariyaya-sutta-notes.md)
-- Source basis: the Pali text of MN 1 in the SuttaCentral / Bilara tradition.
-  Every sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana
-  edition (VRI).
+- Source basis: the Pali text of MN 1 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `puthujjana` is rendered `ordinary person`; `sekha` is rendered `trainee`;
   `sañjānāti` is rendered `recognizes`; the `pariññā` family is rendered with

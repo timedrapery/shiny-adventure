@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 8.39 Translation Notes](an8-39-abhisanda-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of AN 8.39 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `puññābhisanda` and `kusalābhisanda` are `stream of benefit` and `stream of
   what is wholesome`, keeping the governed `puñña` (`benefit`) and `kusala`
   (`wholesome`).

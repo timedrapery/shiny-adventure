@@ -5,13 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an3.69:1.1`–`an3.69:16.6`, stored in
   `.bilara-cache/an3.69_root-pli-ms.json`.
 - Source check, 2026-12-25: the Pali text of AN 3.69 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
   `scripts/vri_source.py`. 716 Pali words.
-- Canonical reader source: <https://suttacentral.net/an3.69/pli/ms>.
 - The source contains 713 Pali words, counting expanded source segments but
   not reconstructing material represented by `…pe…`.
 - The Pali title `Akusalamūlasutta` means "The Discourse on the Roots of What

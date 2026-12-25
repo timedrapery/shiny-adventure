@@ -5,13 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `iti49:1.1`–`iti49:8.2`, stored locally in
   `.bilara-cache/iti49_root-pli-ms.json`.
 - Source check, 2026-12-25: the Pali text of Iti 49 in the Chaṭṭha Saṅgāyana
   edition (VRI, Khuddakanikāya, Itivuttakapāḷi), read through
   `scripts/vri_source.py`. 178 Pali words.
-- Canonical reader source: <https://suttacentral.net/iti49/pli/ms>.
 - The source has about 173 Pali words after collection and chapter headings
   are excluded. The chapter summary after `iti49:8.2` is not part of the
   discourse.

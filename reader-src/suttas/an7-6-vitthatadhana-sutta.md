@@ -67,20 +67,23 @@ Bhikkhus, these are the seven kinds of wealth."
 
 ### Verses
 
-> "The wealth of confidence, the wealth of good habits,
-> the wealth of conscience and moral caution,
-> the wealth of learning, and generosity,
-> with discernment as the seventh wealth:
+> <span class="verse-line">"The wealth of confidence, the wealth of good habits,</span>
+> <span class="verse-line">the wealth of conscience and moral caution,</span>
+> <span class="verse-line">the wealth of learning, and generosity,</span>
+> <span class="verse-line verse-line--last">with discernment as the seventh wealth:</span>
+> {: .verse }
 >
-> whoever has these kinds of wealth,
-> a woman or a man,
-> is not poor, they say.
-> Their life is not in vain.
+> <span class="verse-line">whoever has these kinds of wealth,</span>
+> <span class="verse-line">a woman or a man,</span>
+> <span class="verse-line">is not poor, they say.</span>
+> <span class="verse-line verse-line--last">Their life is not in vain.</span>
+> {: .verse }
 >
-> So let a wise person be devoted
-> to confidence and good habits,
-> to clarity and seeing the Dhamma,
-> remembering the teaching of the Buddhas."
+> <span class="verse-line">So let a wise person be devoted</span>
+> <span class="verse-line">to confidence and good habits,</span>
+> <span class="verse-line">to clarity and seeing the Dhamma,</span>
+> <span class="verse-line verse-line--last">remembering the teaching of the Buddhas."</span>
+> {: .verse }
 
 The sixth discourse is finished.
 

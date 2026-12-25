@@ -4,7 +4,9 @@
 
 - Companion translator notes:
   [SN 56.17 Translation Notes](sn56-17-avijja-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 56.17 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `avijjā` is rendered `ignorance`, then explained in the Buddha's own terms:
   not understanding dissatisfaction, where it comes from, how it ends, or the
   path that leads to its ending.

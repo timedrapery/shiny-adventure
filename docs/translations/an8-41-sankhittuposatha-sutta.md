@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 8.41 Translation Notes](an8-41-sankhittuposatha-sutta-notes.md)
-- Source basis: the Pali text of AN 8. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).41 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 8.41 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `uposatha` is `the observance
   day`; `arahant` is left untranslated; the first four factors follow DN 2's
   wording for the same precepts; `pamāda` is `heedlessness`, as in Dhp 21-32;

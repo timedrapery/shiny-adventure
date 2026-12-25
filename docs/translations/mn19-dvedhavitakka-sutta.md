@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 19 Translation Notes](mn19-dvedhavitakka-sutta-notes.md)
-- Source basis: the Pali text of MN 19 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 19 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-24. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `vitakka` is rendered `thinking`; `nekkhamma` is rendered `renunciation`;
   `abyāpāda` is rendered `non-ill-will`; `avihiṁsā` is rendered

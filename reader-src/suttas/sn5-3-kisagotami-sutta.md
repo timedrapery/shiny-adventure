@@ -42,10 +42,11 @@ Then Māra the Wicked One wanted to make the bhikkhuni Kisāgotamī feel fear,
 terror, and dread, and to make her fall away from collectedness. He went up to
 her and spoke to her in verse:
 
-> "Why do you sit alone, your face in tears,
-> like a woman whose child has died?
-> Alone, deep in the woods,
-> are you looking for a man?"
+> <span class="verse-line">"Why do you sit alone, your face in tears,</span>
+> <span class="verse-line">like a woman whose child has died?</span>
+> <span class="verse-line">Alone, deep in the woods,</span>
+> <span class="verse-line verse-line--last">are you looking for a man?"</span>
+> {: .verse }
 
 Then the bhikkhuni Kisāgotamī thought: "Who is this that speaks a verse, a
 human being or a being that is not human?"
@@ -59,15 +60,17 @@ collectedness."
 Then the bhikkhuni Kisāgotamī, knowing, "This is Māra the Wicked One,"
 answered him in verse:
 
-> "The death of children is over for me,
-> and men have come to an end with it.
-> I do not grieve, I do not weep,
-> and I am not afraid of you, friend.
+> <span class="verse-line">"The death of children is over for me,</span>
+> <span class="verse-line">and men have come to an end with it.</span>
+> <span class="verse-line">I do not grieve, I do not weep,</span>
+> <span class="verse-line verse-line--last">and I am not afraid of you, friend.</span>
+> {: .verse }
 >
-> Everywhere relishing is destroyed.
-> The mass of darkness is torn apart.
-> I have beaten the army of death,
-> and I live without outflows."
+> <span class="verse-line">Everywhere relishing is destroyed.</span>
+> <span class="verse-line">The mass of darkness is torn apart.</span>
+> <span class="verse-line">I have beaten the army of death,</span>
+> <span class="verse-line verse-line--last">and I live without outflows."</span>
+> {: .verse }
 
 Then Māra the Wicked One, thinking, "The bhikkhuni Kisāgotamī knows me," was
 unhappy and downcast, and he disappeared right there.

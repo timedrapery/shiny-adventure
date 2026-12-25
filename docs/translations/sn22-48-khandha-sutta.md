@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.48 Translation Notes](sn22-48-khandha-sutta-notes.md)
-- Source basis: the Pali text of SN 22. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).48 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 22.48 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `khandha` is rendered `heap`;
   `pañcakkhandhā` is rendered `five heaps`; `pañcupādānakkhandhā` is rendered
   `five grasped-at heaps`; `rūpa` is rendered `form`; `vedanā` is rendered

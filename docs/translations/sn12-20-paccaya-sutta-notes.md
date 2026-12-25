@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn12.20:1.1`–`sn12.20:5.9`.
 - Source check, 2026-12-25: the Pali text of SN 12.20 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
   `scripts/vri_source.py`. 346 Pali words.
-- Canonical reader source: <https://suttacentral.net/sn12.20/pli/ms>.
 - Source boundary: the discourse ends at `sn12.20:5.9`. The segments after it
   are collection apparatus, not discourse content: `5.10` (`Dasamaṁ`) marks
   the tenth discourse, `5.11` closes the Āhāravagga, and `6.0`–`6.6` are the

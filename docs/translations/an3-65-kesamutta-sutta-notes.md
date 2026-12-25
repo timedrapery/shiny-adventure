@@ -7,8 +7,8 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 3.65 as segmented in SuttaCentral's
-  Bilara data.
+- First draft made from: the Pali text of AN 3.65 as segmented in
+  SuttaCentral's Bilara data.
 - Source check, 2026-12-24: the Pali text of AN 3.65 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
   `scripts/vri_source.py`. 1,043 Pali words.

@@ -119,20 +119,23 @@ from the yoke. These, bhikkhus, are the four unyokings."
 
 ### Verses
 
-> "Yoked by the sensual yoke
-> and by the yoke of becoming,
-> yoked by the yoke of views,
-> led on by ignorance,
+> <span class="verse-line">"Yoked by the sensual yoke</span>
+> <span class="verse-line">and by the yoke of becoming,</span>
+> <span class="verse-line">yoked by the yoke of views,</span>
+> <span class="verse-line verse-line--last">led on by ignorance,</span>
+> {: .verse }
 >
-> beings go on in saṃsāra,
-> heading for birth and death.
-> But those who fully understand sensualities
-> and the yoke of becoming completely,
+> <span class="verse-line">beings go on in saṃsāra,</span>
+> <span class="verse-line">heading for birth and death.</span>
+> <span class="verse-line">But those who fully understand sensualities</span>
+> <span class="verse-line verse-line--last">and the yoke of becoming completely,</span>
+> {: .verse }
 >
-> who uproot the yoke of views
-> and let ignorance fade away,
-> unyoked from every yoke:
-> they are sages gone beyond the yokes."
+> <span class="verse-line">who uproot the yoke of views</span>
+> <span class="verse-line">and let ignorance fade away,</span>
+> <span class="verse-line">unyoked from every yoke:</span>
+> <span class="verse-line verse-line--last">they are sages gone beyond the yokes."</span>
+> {: .verse }
 
 The tenth discourse is finished.
 

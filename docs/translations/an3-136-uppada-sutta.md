@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 3.136 Translation Notes](an3-136-uppada-sutta-notes.md)
-- Source basis: the Pali text of AN 3. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).136 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 3.136 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: the three lines keep their
   governed formula wording, `all that has been put together is impermanent`,
   `all that has been put together is dissatisfying`, and `all things are not-self`; and the frame around them is copied from SN 12.20, where the same

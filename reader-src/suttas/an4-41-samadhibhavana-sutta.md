@@ -131,10 +131,11 @@ These, bhikkhus, are the four developments of collectedness.
 And it was about this that I spoke in the Way to the Far Shore, in
 Puṇṇaka's Question:
 
-> Having weighed the high and the low in the world,
-> stirred by nothing anywhere in the world,
-> peaceful, smokeless, untroubled, without longing,
-> that person has crossed over birth and aging, I say."
+> <span class="verse-line">Having weighed the high and the low in the world,</span>
+> <span class="verse-line">stirred by nothing anywhere in the world,</span>
+> <span class="verse-line">peaceful, smokeless, untroubled, without longing,</span>
+> <span class="verse-line verse-line--last">that person has crossed over birth and aging, I say."</span>
+> {: .verse }
 
 The first discourse is finished.
 

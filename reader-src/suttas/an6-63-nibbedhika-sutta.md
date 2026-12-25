@@ -101,11 +101,12 @@ There are these five strands of sensuality, bhikkhus:
 But these, bhikkhus, are not sensuality. In the noble discipline these are
 called the strands of sensuality:
 
-> The passion in a person's attitude is their sensuality.
-> The pretty things in the world are not sensuality.
-> The passion in a person's attitude is their sensuality.
-> The pretty things stand just as they are in the world,
-> and the wise remove the desire for them.
+> <span class="verse-line">The passion in a person's attitude is their sensuality.</span>
+> <span class="verse-line">The pretty things in the world are not sensuality.</span>
+> <span class="verse-line">The passion in a person's attitude is their sensuality.</span>
+> <span class="verse-line">The pretty things stand just as they are in the world,</span>
+> <span class="verse-line verse-line--last">and the wise remove the desire for them.</span>
+> {: .verse }
 
 And where, bhikkhus, does sensuality come from? Contact, bhikkhus, is where
 sensuality comes from.

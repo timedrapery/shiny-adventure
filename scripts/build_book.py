@@ -133,7 +133,7 @@ def find_pandoc() -> str | None:
 # assembling the manuscript
 # --------------------------------------------------------------------------
 
-VERSE_STANZA = re.compile(r"(?m)^((?:.+\n)+?)\{: \.verse \}[ \t]*$")
+VERSE_STANZA = re.compile(r"(?m)^((?:.+\n)+?)(> )?\{: \.verse \}[ \t]*$")
 VERSE_NUMBER_SPAN = re.compile(r'<span class="verse-number">(\d+)</span>')
 VERSE_LINE_SPAN = re.compile(r'</?span class="verse-line[^"]*">|</span>')
 
@@ -144,13 +144,15 @@ def verse_to_line_blocks(text: str) -> str:
     The website marks a stanza with an attribute line (`{: .verse }`) and one
     span per line, which pandoc does not understand: the marker would print
     as text and the lines would run together. A pandoc line block (`| line`)
-    keeps each verse line, and a verse number is kept in bold.
+    keeps each verse line, and a verse number is kept in bold. A stanza in a
+    block quote stays in the quote.
     """
     def convert(match: re.Match[str]) -> str:
         stanza = VERSE_NUMBER_SPAN.sub(r"**\1** ", match.group(1))
         stanza = VERSE_LINE_SPAN.sub("", stanza)
-        lines = [line.strip() for line in stanza.splitlines() if line.strip()]
-        return "\n".join(f"| {line}" for line in lines)
+        quote = match.group(2) or ""
+        lines = [line.removeprefix(quote).strip() for line in stanza.splitlines()]
+        return "\n".join(f"{quote}| {line}" for line in lines if line)
 
     return VERSE_STANZA.sub(convert, text)
 
