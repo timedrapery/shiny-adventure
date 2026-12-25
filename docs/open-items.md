@@ -150,3 +150,7 @@ accuracy or comprehension.
    or `Verses` (`VERSE_HEADING_RE` in `scripts/generate_reader.py`). The verses
    of AN 4.5 (`The Four in Verse`), AN 5.57 (`In Verse`), and SN 1.1
    (`The Deity's Verse`) print as running prose.
+3. A glossary phrase that breaks across a line in `reader-src/` gets no pop-up
+   definition, because the abbreviation extension matches one line at a time.
+   That was so in 478 places in 97 texts on 2026-12-25. The words-used panel
+   still lists the phrase.

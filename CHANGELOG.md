@@ -462,6 +462,9 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 - The review ledger says that the ten repaired texts need a fresh read-aloud and
   a review of the whole text against the Pali. The comparison made now is a
   drafting check, not a source-fidelity sign-off.
+- The reader's glossary has entries for `dissatisfying` and `ruling noble`.
+  `noble` in `a ruling noble` had shown the definition of `ariya`, which says
+  that the word does not mean noble birth.
 - `scripts/paragraph_ids.py` keeps a passage id on its own passage when a
   revision edits every paragraph and also adds or merges some. It paired them by
   position before, so later ids moved to other passages. It also keeps the

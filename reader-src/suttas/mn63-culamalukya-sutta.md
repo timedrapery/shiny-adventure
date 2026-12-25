@@ -393,10 +393,10 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
-<dt><dfn>noble</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
+<dt><dfn>ruling noble</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;khattiya&quot;: a member of the class that ruled and fought in the Buddha&#x27;s India. A ruling noble is noble by birth. A noble disciple is noble by practice.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>soul</dfn></dt>
@@ -445,8 +445,8 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
-*[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
+*[ruling noble]: This project's rendering of "khattiya": a member of the class that ruled and fought in the Buddha's India. A ruling noble is noble by birth. A noble disciple is noble by practice.
 *[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[soul]: This translation's rendering of "jīva" — the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

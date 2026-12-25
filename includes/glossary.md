@@ -61,6 +61,8 @@
 
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
+
 *[greed]: This project's rendering of "lobha": I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.
 
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
@@ -411,6 +413,8 @@
 *[cooled]: This project's rendering of "nibbuta": cooled, as everything is cool when the thirst ends.
 
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+
+*[ruling noble]: This project's rendering of "khattiya": a member of the class that ruled and fought in the Buddha's India. A ruling noble is noble by birth. A noble disciple is noble by practice.
 
 *[establishment of remembering]: This project's rendering of "satipaṭṭhāna": the foundations for establishing remembering the Dhamma. Often translated "foundation of mindfulness".
 
