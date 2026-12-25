@@ -138,19 +138,19 @@ gone over to it and hold to it, are opposed to the view of becoming.
 
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
-two views — they have passion, they have aversion, they have delusion, they
-have ignorant wanting, they grasp at things, they do not understand,
-they favor and oppose, they enjoy and delight in proliferation. They are not
-freed from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
-distress, and despair. They are not freed from dissatisfaction, I say.
+two views — they have passion, they have aversion, they have delusion, they have
+ignorant wanting, they grasp at things, they do not understand, they favor and
+oppose, they enjoy and delight in proliferation. They are not freed from birth,
+aging, and death, from sorrow, lamentation, pain, distress, and despair. They
+are not freed from dissatisfaction, I say.
 
 Any renunciants or brahmins who do discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they are free of passion, free of aversion, free of delusion, free
 of ignorant wanting, they do not grasp at things, they understand, they neither
 favor nor oppose, they enjoy and delight in non-proliferation. They are freed
-from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
-distress, and despair. They are freed from dissatisfaction, I say.
+from birth, aging, and death, from sorrow, lamentation, pain, distress, and
+despair. They are freed from dissatisfaction, I say.
 
 ### The Four Kinds of Grasping
 

@@ -145,19 +145,19 @@ gone over to it and hold to it, are opposed to the view of becoming.
 
 Any renunciants or brahmins who do not discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
-two views — they have passion, they have aversion, they have delusion, they
-have ignorant wanting, they grasp at things, they do not understand,
-they favor and oppose, they enjoy and delight in proliferation. They are not
-freed from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
-distress, and despair. They are not freed from dissatisfaction, I say.
+two views — they have passion, they have aversion, they have delusion, they have
+ignorant wanting, they grasp at things, they do not understand, they favor and
+oppose, they enjoy and delight in proliferation. They are not freed from birth,
+aging, and death, from sorrow, lamentation, pain, distress, and despair. They
+are not freed from dissatisfaction, I say.
 
 Any renunciants or brahmins who do discern, as they have come to be, the
 arising, the vanishing, the gratification, the danger, and the escape of these
 two views — they are free of passion, free of aversion, free of delusion, free
 of ignorant wanting, they do not grasp at things, they understand, they neither
 favor nor oppose, they enjoy and delight in non-proliferation. They are freed
-from birth, aging, and death, from sorrow, lamentation, dissatisfaction,
-distress, and despair. They are freed from dissatisfaction, I say.
+from birth, aging, and death, from sorrow, lamentation, pain, distress, and
+despair. They are freed from dissatisfaction, I say.
 
 ### The Four Kinds of Grasping
 
@@ -369,7 +369,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `13123bfb`
+- **Text last revised:** 2026-12-25 · body version `1c92c255`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

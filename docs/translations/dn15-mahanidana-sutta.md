@@ -112,16 +112,12 @@ If they ask, 'What is the condition for knowing?' they should answer,
 
 So, Ānanda:
 
-Name-and-form is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+Name-and-form is the condition for knowing. Knowing is the condition for
+name-and-form. Name-and-form is the condition for contact. Contact is the
+condition for feeling. Feeling is the condition for ignorant wanting. Ignorant
+wanting is the condition for grasping. Grasping is the condition for becoming.
+Becoming is the condition for birth. Birth is the condition for aging and dying,
+and for sorrow, lamentation, pain, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 

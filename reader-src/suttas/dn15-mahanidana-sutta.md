@@ -110,16 +110,12 @@ If they ask, 'What is the condition for knowing?' they should answer,
 
 So, Ānanda:
 
-Name-and-form is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+Name-and-form is the condition for knowing. Knowing is the condition for
+name-and-form. Name-and-form is the condition for contact. Contact is the
+condition for feeling. Feeling is the condition for ignorant wanting. Ignorant
+wanting is the condition for grasping. Grasping is the condition for becoming.
+Becoming is the condition for birth. Birth is the condition for aging and dying,
+and for sorrow, lamentation, pain, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
@@ -910,7 +906,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `3a2d0ea2`
+- **Text last revised:** 2026-12-25 · body version `fe3141b1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

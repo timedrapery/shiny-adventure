@@ -7,6 +7,9 @@ Tatiyanibbānapaṭisaṁyutta Sutta](ud8-3-tatiyanibbanapatisamyutta-sutta.md).
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `ud8.3:1.1`–`ud8.3:3.3`.
+- Source check, 2026-12-25: the Pali text of Ud 8.3 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Khuddakanikāya, Udānapāḷi), read through
+  `scripts/vri_source.py`. 86 Pali words.
 - Canonical reader source: <https://suttacentral.net/ud8.3/pli/ms>.
 - Source boundary: the discourse ends at `ud8.3:3.3`. The segment after it,
   `3.4` (`Tatiyaṁ`), is collection apparatus marking the third discourse of
@@ -95,6 +98,11 @@ keep those two things distinguishable.
   talk about nibbāna, and the saying is what that occasion drew out of the
   Buddha. The Udāna presents its sayings as prompted rather than freestanding.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The translation
+  already says everything the Pali says, and its wording did not change.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -102,8 +110,11 @@ keep those two things distinguishable.
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-09-13.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

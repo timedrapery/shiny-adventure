@@ -8,6 +8,9 @@ This document records the source and editorial decisions for
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn1.1:1.1`–`sn1.1:3.4`, stored in
   `.bilara-cache/sn1.1_root-pli-ms.json`.
+- Source check, 2026-12-25: the Pali text of SN 1.1 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Sagāthāvaggapāḷi), read through
+  `scripts/vri_source.py`. 103 Pali words.
 - Canonical reader source: <https://suttacentral.net/sn1.1/pli/ms>.
 - Comparison reference: Bhikkhu Sujato's published English translation in
   SuttaCentral's Bilara data.
@@ -52,6 +55,15 @@ This document records the source and editorial decisions for
 - `padakkhiṇaṃ katvā` is `circled him clockwise`, a concise description of
   the ancient gesture of respect before the deity vanishes.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The opening is `So I heard`, and the deity's approach is told step by step, as
+  in the Pali.
+- `Friend` is back in each part of the Buddha's answer.
+- `Padakkhiṇaṃ katvā` is `walked around him with his right side toward him`, the
+  shared house wording. It had been `circled him clockwise`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -59,8 +71,11 @@ This document records the source and editorial decisions for
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; all 507 tests and the full repository
-  suite passed on 2026-08-24.
+  suite passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

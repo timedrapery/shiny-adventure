@@ -7,6 +7,9 @@ This document records the source and editorial decisions for
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn45.8:1.1`–`sn45.8:10.7`.
+- Source check, 2026-12-25: the Pali text of SN 45.8 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 309 Pali words.
 - Canonical reader source: <https://suttacentral.net/sn45.8/pli/ms>.
 - Control surfaces: the matching path definitions in MN 141, the right-effort
   formula in SN 51.13, the remembering and unification of mind definitions in SN 48.10,
@@ -80,6 +83,19 @@ only the repeated wording represented by the source's peyyāla is restored.
 - `pīti` as a noun is `joy` (`joy and satisfaction born of seclusion`, `the joy awakening factor`, `the fading of joy`) in place of `rejoicing`; the verb stays `rejoice`. `sukha` in practice passages is `satisfaction`, replacing `ease` and `happiness` where they had crept in.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The four right efforts use one wording in every text: `generates wise wanting
+  so that unarisen harmful, unwholesome qualities do not arise`, with the
+  effort, the energy, the heart, and the exertion repeated each time.
+- `Chandaṃ janeti` is `generates wise wanting`. It had been `generates desire`,
+  the word kept for the unwholesome kind.
+- `Abstaining` is repeated for each kind of speech and action, `bhikkhus` is
+  back wherever the Buddha says it, and the second mental theme uses the shared
+  wording.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -87,8 +103,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-25.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

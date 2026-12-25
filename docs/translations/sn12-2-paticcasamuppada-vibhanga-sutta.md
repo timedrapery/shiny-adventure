@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 12.2 Translation Notes](sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- Source basis: the Pali text of SN 12.2 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 12. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).2 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `paṭiccasamuppāda` is rendered
   `dependent arising`; `paccaya` remains `condition`; `saṅkhārā` in the chain
   is rendered `putting things together`; `viññāṇa` is rendered `knowing`;
@@ -23,94 +24,97 @@
 
 ### The Setting
 
-So I heard.
-
-At one time the Buddha was staying at Sāvatthī.
-
-There the Buddha addressed the bhikkhus: "Bhikkhus."
-
-"Bhante," they replied.
-
-The Buddha said this:
+At Sāvatthī, the Buddha said:
 
 ### The Dependent-Arising Sequence
 
-"Bhikkhus, I will teach and analyze dependent arising for you. Listen
-carefully and pay close attention. I will speak."
+"Bhikkhus, I will teach you dependent arising and explain it. Listen and pay
+close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"And what is dependent arising, bhikkhus?
+"And what, bhikkhus, is dependent arising?
 
-Ignorance is the condition for putting things together.
+Ignorance, bhikkhus, is the condition for putting things together.
+
 Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
 
-That is how this whole heap of dissatisfaction comes to arise."
+Knowing is the condition for name-and-form.
+
+Name-and-form is the condition for the six sense gates.
+
+The six sense gates are the condition for contact.
+
+Contact is the condition for feeling.
+
+Feeling is the condition for ignorant wanting.
+
+Ignorant wanting is the condition for grasping.
+
+Grasping is the condition for becoming.
+
+Becoming is the condition for birth.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
+
+That is how this whole heap of dissatisfaction comes to arise.
 
 ### Aging And Dying
 
-"And what is aging and dying, bhikkhus?
+And what, bhikkhus, is aging and dying?
 
-Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
-of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called aging.
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling of
+skin, decline of life, and maturing of the faculties there is for the various
+beings in the various classes of beings: this is called aging.
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
 time-ending, breakup of the heaps, and laying down of the corpse there is for
-the various beings in the various classes of beings: this is called death.
+the various beings from the various classes of beings: this is called death.
 
-Such is aging, and such is death. This is called aging and dying."
+Such is this aging, and such is this death. This, bhikkhus, is called aging and
+dying.
 
 ### Birth
 
-"And what is birth, bhikkhus?
+And what, bhikkhus, is birth?
 
-Whatever birth, being born, descent, appearance, manifestation of the heaps,
-and obtaining of the fields there is for the various beings in the various
-classes of beings: this is called birth."
+Whatever birth, being born, descent, coming to be, appearance, manifestation of
+the heaps, and obtaining of the sense gates there is for the various beings in
+the various classes of beings: this, bhikkhus, is called birth.
 
 ### Becoming
 
-"And what is becoming, bhikkhus?
+And what, bhikkhus, is becoming?
 
-There are these three kinds of becoming:
+There are these three kinds of becoming, bhikkhus:
 
 - sensual becoming
 - form becoming
 - formless becoming
 
-This is called becoming."
+This, bhikkhus, is called becoming.
 
 ### Grasping
 
-"And what is grasping, bhikkhus?
+And what, bhikkhus, is grasping?
 
-There are these four ways of grasping:
+There are these four kinds of grasping, bhikkhus:
 
 - grasping at sensuality
 - grasping at views
 - grasping at habits and observances
 - grasping at self-doctrine
 
-This is called grasping."
+This, bhikkhus, is called grasping.
 
 ### Ignorant Wanting
 
-"And what is ignorant wanting, bhikkhus?
+And what, bhikkhus, is ignorant wanting?
 
-There are these six classes of ignorant wanting:
+There are these six classes of ignorant wanting, bhikkhus:
 
 - ignorant wanting for forms
 - ignorant wanting for sounds
@@ -119,13 +123,13 @@ There are these six classes of ignorant wanting:
 - ignorant wanting for tangibles
 - ignorant wanting for things
 
-This is called ignorant wanting."
+This, bhikkhus, is called ignorant wanting.
 
 ### Feeling
 
-"And what is feeling, bhikkhus?
+And what, bhikkhus, is feeling?
 
-There are these six classes of feeling:
+There are these six classes of feeling, bhikkhus:
 
 - feeling born of eye-contact
 - feeling born of ear-contact
@@ -134,13 +138,13 @@ There are these six classes of feeling:
 - feeling born of body-contact
 - feeling born of mind-contact
 
-This is called feeling."
+This, bhikkhus, is called feeling.
 
 ### Contact
 
-"And what is contact, bhikkhus?
+And what, bhikkhus, is contact?
 
-There are these six classes of contact:
+There are these six classes of contact, bhikkhus:
 
 - eye-contact
 - ear-contact
@@ -149,11 +153,11 @@ There are these six classes of contact:
 - body-contact
 - mind-contact
 
-This is called contact."
+This, bhikkhus, is called contact.
 
 ### The Six Sense Gates
 
-"And what are the six sense gates, bhikkhus?
+And what, bhikkhus, are the six sense gates?
 
 - the eye gate
 - the ear gate
@@ -162,11 +166,11 @@ This is called contact."
 - the body gate
 - the mind gate
 
-These are called the six sense gates."
+These, bhikkhus, are called the six sense gates.
 
 ### Name-And-Form
 
-"And what is name-and-form, bhikkhus?
+And what, bhikkhus, is name-and-form?
 
 - feeling
 - recognition
@@ -176,16 +180,17 @@ These are called the six sense gates."
 
 This is called name.
 
-The four great elements, and form derived from the four great elements: this
-is called form.
+The four great elements, and form derived from the four great elements: this is
+called form.
 
-Such is name, and such is form. This is called name-and-form."
+Such is this name, and such is this form. This, bhikkhus, is called
+name-and-form.
 
 ### Knowing
 
-"And what is knowing, bhikkhus?
+And what, bhikkhus, is knowing?
 
-There are these six classes of knowing:
+There are these six classes of knowing, bhikkhus:
 
 - eye-knowing
 - ear-knowing
@@ -194,62 +199,81 @@ There are these six classes of knowing:
 - body-knowing
 - mind-knowing
 
-This is called knowing."
+This, bhikkhus, is called knowing.
 
 ### Putting Things Together
 
-"And what is putting things together, bhikkhus?
+And what, bhikkhus, is putting things together?
 
-There are these three kinds of putting things together:
+There are these three kinds of putting things together, bhikkhus:
 
-- bodily putting things together
-- verbal putting things together
-- mental putting things together
+- what puts the body together
+- what puts speech together
+- what puts the heart together
 
-These are called putting things together."
+These, bhikkhus, are called putting things together.
 
 ### Ignorance
 
-"And what is ignorance, bhikkhus?
+And what, bhikkhus, is ignorance?
 
-Not knowing about dissatisfaction, the origin of dissatisfaction, the quenching
-of dissatisfaction, and the method of practice leading to the quenching of
-dissatisfaction.
+Not knowing dissatisfaction, not knowing the origin of dissatisfaction, not
+knowing the quenching of dissatisfaction, and not knowing the method of practice
+leading to the quenching of dissatisfaction.
 
-This is called ignorance."
+This, bhikkhus, is called ignorance.
 
 ### The Forward And Reverse Summary
 
-"Bhikkhus, so ignorance is the condition for putting things together.
+So, bhikkhus, ignorance is the condition for putting things together.
+
 Putting things together is the condition for knowing.
+
 Knowing is the condition for name-and-form.
+
 Name-and-form is the condition for the six sense gates.
+
 The six sense gates are the condition for contact.
+
 Contact is the condition for feeling.
+
 Feeling is the condition for ignorant wanting.
+
 Ignorant wanting is the condition for grasping.
+
 Grasping is the condition for becoming.
+
 Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
 quenches.
+
 When putting things together quenches, knowing quenches.
+
 When knowing quenches, name-and-form quenches.
+
 When name-and-form quenches, the six sense gates quench.
+
 When the six sense gates quench, contact quenches.
+
 When contact quenches, feeling quenches.
+
 When feeling quenches, ignorant wanting quenches.
+
 When ignorant wanting quenches, grasping quenches.
+
 When grasping quenches, becoming quenches.
+
 When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 
-That is what the Buddha said. The bhikkhus were glad and welcomed what the
-Buddha had said.
+The second discourse is finished.

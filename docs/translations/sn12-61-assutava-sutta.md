@@ -82,34 +82,25 @@ arising itself:
 'When this is, this comes to be; from the arising of this, this arises. When
 this is not, this does not come to be; with the quenching of this, this ceases.
 
-That is: Ignorance is the condition for putting things together.
-Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+That is: Ignorance is the condition for putting things together. Putting things
+together is the condition for knowing. Knowing is the condition for
+name-and-form. Name-and-form is the condition for the six sense gates. The six
+sense gates are the condition for contact. Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting. Ignorant wanting is the condition
+for grasping. Grasping is the condition for becoming. Becoming is the condition
+for birth. Birth is the condition for aging and dying, and for sorrow,
+lamentation, pain, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
-quenches.
-When putting things together quenches, knowing quenches.
-When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six sense gates quench.
-When the six sense gates quench, contact quenches.
-When contact quenches, feeling quenches.
-When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, grasping quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+quenches. When putting things together quenches, knowing quenches. When knowing
+quenches, name-and-form quenches. When name-and-form quenches, the six sense
+gates quench. When the six sense gates quench, contact quenches. When contact
+quenches, feeling quenches. When feeling quenches, ignorant wanting quenches.
+When ignorant wanting quenches, grasping quenches. When grasping quenches,
+becoming quenches. When becoming quenches, birth quenches. When birth quenches,
+aging and dying, sorrow, lamentation, pain, distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches.'
 

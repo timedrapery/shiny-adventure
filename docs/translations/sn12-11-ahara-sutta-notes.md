@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 12.11 as segmented in SuttaCentral's
   Bilara data (32 segments).
+- Source check, 2026-12-25: the Pali text of SN 12.11 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 172 Pali words.
 - Control surface: the repository's current term policy, especially `āhāra`
   and its four compounds, `taṇhā`, `vedanā`, `phassa`, `saḷāyatana`,
   `nāmarūpa`, `viññāṇa`, `saṅkhārā`, `avijjā`, `nidāna`, `samudaya`, and
@@ -121,6 +124,15 @@ finally governs running text.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The Pali shortens the setting with `…pe…`. The Buddha's address and the
+  bhikkhus' answer are now written out.
+- In the list `soka, parideva, dukkha, domanassa, upāyāsa`, `dukkha` is `pain`,
+  as in MN 141. It had been `dissatisfaction`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -128,8 +140,11 @@ finally governs running text.
 - Review result: the direct source questions and repeated answers make the
   nutriment sequence hearable; the governed dependent-arising chain remains
   unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

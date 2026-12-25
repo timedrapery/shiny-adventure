@@ -7,7 +7,8 @@
 - Companion translator notes:
   [Iti 44 Translation Notes](iti44-nibbanadhatu-sutta-notes.md)
 - Source basis: the Pali text of Iti 44 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `nibbānadhātu` is rendered
   `nibbāna element`; `saupādisesā nibbānadhātu` is `the nibbāna element with
   remainder` and `anupādisesā nibbānadhātu` is `the nibbāna element without
@@ -37,9 +38,9 @@ with remainder, and the nibbāna element without remainder.
 
 And what is the nibbāna element with remainder, bhikkhus?
 
-Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+Here, bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge.
 
 Their five sense faculties still stand, and because these are unimpaired they
@@ -54,9 +55,9 @@ remainder.
 
 And what is the nibbāna element without remainder, bhikkhus?
 
-Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+Here, bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge.
 
 Bhikkhus, for them, right here, everything felt — being not relished — will

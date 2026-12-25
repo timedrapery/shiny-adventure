@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 48.10 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 48.10 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 301 Pali words.
 - Control surface: the repository's current term policy, especially `indriya`,
   `saddhā`, `vīriya`, `sati`, `samādhi`, `paññā`, `jhāna`, `pīti`, `sukha`,
   `ekaggatā`, `upekkhā`, `vossagga`, `citta`, and `chanda`.
@@ -66,10 +69,8 @@ faculties and elides the middle three (`saddhindriyaṁ …pe… paññindriya�
 the establishments-of-remembering formula gives the first and fourth and
 elides the middle two.
 
-This edition marks the elisions where the source marks them. The list is a
-special case worth noting: the three elided faculties are each defined in full
-immediately afterwards, so nothing is lost by not expanding the header — the
-discourse expands it itself.
+Since 2026-12-25 this edition writes both passages in full, as the other texts
+do.
 
 The peyyala matters for citation. Any phrase quoted from inside an elision
 verifies as `inconclusive` rather than `ok`, so all citations added from this
@@ -163,6 +164,21 @@ Wholesome `chanda` (right effort, the bases of power) now reads `wise wanting`, 
 `satipaṭṭhāna` now reads `establishment of remembering` (plural `establishments of remembering`) in place of `establishment of sati`. The Pali name stays in sutta titles. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The four right efforts use one wording in every text: `generates wise wanting
+  so that unarisen harmful, unwholesome qualities do not arise`, with the
+  effort, the energy, the heart, and the exertion repeated each time.
+- The opening list names all five faculties, and the establishments of feeling
+  and the heart are written out. They had been marked with an ellipsis.
+- The epithets of the Buddha use the wording shared with AN 3.65 and AN 11.12.
+  `Sugato` is `holy` in this formula.
+- `Here, bhikkhus, a noble disciple` opens each answer, as in the Pali. The
+  closing lines are translated. The summary verse for the chapter is not
+  translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -170,8 +186,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Review result: each faculty is introduced by the same direct question and
   then shown through action; the governed right-effort, remembering,
   mental-theme, and truth formulas remain stable.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

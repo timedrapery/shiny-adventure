@@ -259,14 +259,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="analysis" data-length="short" data-search="what the eightfold path means sn 45.8 vibhaṅga sutta the eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart. four truths and path">
 <h2><a href="../suttas/sn45-8-vibhanga-sutta/">What the Eightfold Path Means</a></h2>
 <p class="sutta-card__reference">SN 45.8 · <span lang="pi">Vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Analysis · Short · about 3 min · 532 words</p>
+<p class="sutta-card__meta">Introductory · Analysis · Short · about 4 min · 631 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="three trainings cover everything an 3.88 tatiyasikkhā sutta more than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. you can repair minor mistakes, and even partial training still bears fruit. four truths and path">
 <h2><a href="../suttas/an3-88-tatiyasikkha-sutta/">Three Trainings Cover Everything</a></h2>
 <p class="sutta-card__reference">AN 3.88 · <span lang="pi">Tatiyasikkhā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 3 min · 366 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 4 min · 563 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment. You can repair minor mistakes, and even partial training still bears fruit.</p>
 </article>
@@ -448,14 +448,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="how do you cross the flood? sn 1.1 oghataraṇa sutta a deity asks how the buddha crossed a flood. the answer refuses both standing still and forceful struggle, preserving a compact paradox. four truths and path · mind and senses">
 <h2><a href="../suttas/sn1-1-oghatara-sutta/">How Do You Cross the Flood?</a></h2>
 <p class="sutta-card__reference">SN 1.1 · <span lang="pi">Oghataraṇa Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 1 min · 170 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 196 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>A deity asks how the Buddha crossed a flood. The answer refuses both standing still and forceful struggle, preserving a compact paradox.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="four horses an 4.113 patoda sutta four kinds of horses, four kinds of people, and what it takes to move someone to practice. a jolt of urgency after three fairly calm texts. ethics and conduct">
 <h2><a href="../suttas/an4-113-patoda-sutta/">Four Horses</a></h2>
 <p class="sutta-card__reference">AN 4.113 · <span lang="pi">Patoda Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 798 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 6 min · 932 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Four kinds of horses, four kinds of people, and what it takes to move someone to practice. A jolt of urgency after three fairly calm texts.</p>
 </article>
@@ -648,10 +648,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.</p>
 </article>
-<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering the dhamma while breathing in and out mn 118 ānāpānasati sutta step-by-step instructions for remembering the dhamma while breathing in and out. the first text on this list that is a practice manual rather than a teaching about practice. meditation">
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="remembering the dhamma while breathing in and out mn 118 ānāpānasati sutta step-by-step instructions for remembering the dhamma while breathing in and out. the first text on this list that is a practice manual rather than a teaching about practice. meditation">
 <h2><a href="../suttas/mn118-anapanasati-sutta/">Remembering the Dhamma While Breathing In and Out</a></h2>
 <p class="sutta-card__reference">MN 118 · <span lang="pi">Ānāpānasati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,035 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 26 min · 4,646 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Step-by-step instructions for remembering the Dhamma while breathing in and out. The first text on this list that is a practice manual rather than a teaching about practice.</p>
 </article>
@@ -683,10 +683,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A quail is safe on its own ground and caught off it. A bhikkhu&#x27;s own ground is the four establishments of remembering.</p>
 </article>
-<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="remembering directed to the body mn 119 kāyagatāsati sutta a long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results. meditation">
+<article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="remembering directed to the body mn 119 kāyagatāsati sutta a long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results. meditation">
 <h2><a href="../suttas/mn119-kayagatasati-sutta/">Remembering Directed to the Body</a></h2>
 <p class="sutta-card__reference">MN 119 · <span lang="pi">Kāyagatāsati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,087 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 25 min · 4,495 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A long practice sequence directing remembering to breathing, movement, the body&#x27;s contents and fate, deep unification of mind, resilience, and ten claimed results.</p>
 </article>
@@ -749,7 +749,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="recollecting death, one breath at a time an 6.19 maraṇassati sutta six monks say how they recollect death, each with less time than the last. the buddha sorts the heedless from the heedful. meditation">
 <h2><a href="../suttas/an6-19-maranassati-sutta/">Recollecting Death, One Breath at a Time</a></h2>
 <p class="sutta-card__reference">AN 6.19 · <span lang="pi">Maraṇassati Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 748 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 5 min · 761 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Six monks say how they recollect death, each with less time than the last. The Buddha sorts the heedless from the heedful.</p>
 </article>
@@ -973,14 +973,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="dialogue" data-length="short" data-search="between &#x27;it exists&#x27; and &#x27;it doesn&#x27;t&#x27; sn 12.15 kaccānagotta sutta one page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; the clearest, shortest bridge into dependent arising. dependent arising">
 <h2><a href="../suttas/sn12-15-kaccanagotta-sutta/">Between &#x27;It Exists&#x27; and &#x27;It Doesn&#x27;t&#x27;</a></h2>
 <p class="sutta-card__reference">SN 12.15 · <span lang="pi">Kaccānagotta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 421 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Short · about 3 min · 446 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>One page, defining right view as the middle between &quot;it exists&quot; and &quot;it doesn&#x27;t.&quot; The clearest, shortest bridge into dependent arising.</p>
 </article>
 <article class="sutta-card" data-topic="not-self|dependent arising" data-difficulty="intermediate" data-form="teaching with verse" data-length="short" data-search="taken over by views iti 49 diṭṭhigata sutta two views can take over: clinging to continued becoming, or treating annihilation as peace. the alternative is to see what has come to be without turning it into something permanent. not-self · dependent arising">
 <h2><a href="../suttas/iti49-ditthigata-sutta/">Taken Over by Views</a></h2>
 <p class="sutta-card__reference">Iti 49 · <span lang="pi">Diṭṭhigata Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 2 min · 310 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 2 min · 311 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Dependent arising</p>
 <p>Two views can take over: clinging to continued becoming, or treating annihilation as peace. The alternative is to see what has come to be without turning it into something permanent.</p>
 </article>
@@ -1008,21 +1008,21 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="what keeps a life going sn 12.11 āhāra sutta four things that keep a life going, traced back to wanting and then all the way back along the chain. it shares its name with sn 46.51, a different text. dependent arising">
 <h2><a href="../suttas/sn12-11-ahara-sutta/">What Keeps a Life Going</a></h2>
 <p class="sutta-card__reference">SN 12.11 · <span lang="pi">Āhāra Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 620 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 634 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Four things that keep a life going, traced back to wanting and then all the way back along the chain. It shares its name with SN 46.51, a different text.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="dependent arising, term by term sn 12.2 paṭiccasamuppāda-vibhaṅga sutta the standard formula of dependent arising, defined term by term. dependent arising">
 <h2><a href="../suttas/sn12-2-paticcasamuppada-vibhanga-sutta/">Dependent Arising, Term by Term</a></h2>
 <p class="sutta-card__reference">SN 12.2 · <span lang="pi">Paṭiccasamuppāda-vibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 843 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 844 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The standard formula of dependent arising, defined term by term.</p>
 </article>
-<article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="discovered, not invented sn 12.20 paccaya sutta dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. and why someone who sees this stops questioning their own past and future. dependent arising">
+<article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="discovered, not invented sn 12.20 paccaya sutta dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. and why someone who sees this stops questioning their own past and future. dependent arising">
 <h2><a href="../suttas/sn12-20-paccaya-sutta/">Discovered, Not Invented</a></h2>
 <p class="sutta-card__reference">SN 12.20 · <span lang="pi">Paccaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 576 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 9 min · 1,467 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through. And why someone who sees this stops questioning their own past and future.</p>
 </article>
@@ -1092,14 +1092,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the four bases of power sn 51.13 chandasamādhi sutta one short formula, stated four times, defining the four bases of power. useful mainly as a reference for how the effort formula is built. meditation">
 <h2><a href="../suttas/sn51-13-chandasamadhi-sutta/">The Four Bases of Power</a></h2>
 <p class="sutta-card__reference">SN 51.13 · <span lang="pi">Chandasamādhi Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 537 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 5 min · 740 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>One short formula, stated four times, defining the four bases of power. Useful mainly as a reference for how the effort formula is built.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the five faculties sn 48.10 dutiyavibhaṅga sutta five definitions, one per faculty, each written as something a person does rather than something they have. the shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set. meditation">
 <h2><a href="../suttas/sn48-10-dutiyavibhanga-sutta/">The Five Faculties</a></h2>
 <p class="sutta-card__reference">SN 48.10 · <span lang="pi">Dutiyavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 641 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 5 min · 729 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Five definitions, one per faculty, each written as something a person does rather than something they have. The shortest place to see confidence, energy, remembering, unification of mind, and discernment treated as one set.</p>
 </article>
@@ -1155,7 +1155,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the four truths in detail mn 141 saccavibhaṅga sutta the four noble truths again, now in full analytical detail rather than the compressed form from stage 2. four truths and path">
 <h2><a href="../suttas/mn141-saccavibhanga-sutta/">The Four Truths in Detail</a></h2>
 <p class="sutta-card__reference">MN 141 · <span lang="pi">Saccavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 9 min · 1,509 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 12 min · 2,051 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The four noble truths again, now in full analytical detail rather than the compressed form from Stage 2.</p>
 </article>
@@ -1225,7 +1225,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="advanced" data-form="teaching with verse" data-length="short" data-search="the two nibbāna elements iti 44 nibbānadhātu sutta a short reference text defining the two nibbāna elements. read it for one distinction: what has already happened to a living arahant&#x27;s mind, and what happens to everything they feel. not-self">
 <h2><a href="../suttas/iti44-nibbanadhatu-sutta/">The Two Nibbāna Elements</a></h2>
 <p class="sutta-card__reference">Iti 44 · <span lang="pi">Nibbānadhātu Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching with verse · Short · about 2 min · 345 words</p>
+<p class="sutta-card__meta">Advanced · Teaching with verse · Short · about 2 min · 347 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A short reference text defining the two nibbāna elements. Read it for one distinction: what has already happened to a living arahant&#x27;s mind, and what happens to everything they feel.</p>
 </article>

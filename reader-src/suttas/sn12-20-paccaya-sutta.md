@@ -7,7 +7,7 @@
 
 *SN 12.20, the Paccaya Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 576 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,467 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -45,93 +45,156 @@ that arise dependently. Listen and pay close attention. I will speak."
 
 The Buddha said this:
 
-"And what is dependent arising?
+"And what, bhikkhus, is dependent arising?
 
-Birth, bhikkhus, is the condition for aging and dying.
+Birth, bhikkhus, is the condition for aging and dying. Whether Tathāgatas arise
+or do not arise, that element still stands: the stability of the pattern, the
+regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Birth is the condition for aging and dying.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern, conditionality. A Tathāgata
-awakens to this and breaks through to it. Once he has, he tells it, teaches
-it, makes it known, sets it out, reveals it, breaks it down, and makes it
-plain. And he says: 'Look—birth is the condition for aging and dying.'
+Becoming, bhikkhus, is the condition for birth. Whether Tathāgatas arise or do
+not arise, that element still stands: the stability of the pattern, the
+regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Becoming is the condition for birth.'
 
-The same holds at every other step:
+Grasping, bhikkhus, is the condition for becoming. Whether Tathāgatas arise or
+do not arise, that element still stands: the stability of the pattern, the
+regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Grasping is the condition for becoming.'
 
-- Becoming is the condition for birth.
-- Grasping is the condition for becoming.
-- Ignorant wanting is the condition for grasping.
-- Feeling is the condition for ignorant wanting.
-- Contact is the condition for feeling.
-- The six sense gates are the condition for contact.
-- Name-and-form is the condition for the six sense gates.
-- Knowing is the condition for name-and-form.
-- Putting things together is the condition for knowing.
-- Ignorance is the condition for putting things together.
+Ignorant wanting, bhikkhus, is the condition for grasping. Whether Tathāgatas
+arise or do not arise, that element still stands: the stability of the pattern,
+the regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Ignorant wanting is the condition for
+grasping.'
 
-Of each one of these it is the same. Whether Tathāgatas arise or not, that
-element still stands: the stability of the pattern, the regularity of the pattern, conditionality. A Tathāgata awakens to it and breaks through to it.
-Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
-breaks it down, and makes it plain. And he says: 'Look—ignorance is the
+Feeling, bhikkhus, is the condition for ignorant wanting. Whether Tathāgatas
+arise or do not arise, that element still stands: the stability of the pattern,
+the regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Feeling is the condition for ignorant wanting.'
+
+Contact, bhikkhus, is the condition for feeling. Whether Tathāgatas arise or do
+not arise, that element still stands: the stability of the pattern, the
+regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Contact is the condition for feeling.'
+
+The six sense gates, bhikkhus, are the condition for contact. Whether Tathāgatas
+arise or do not arise, that element still stands: the stability of the pattern,
+the regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! The six sense gates are the condition
+for contact.'
+
+Name-and-form, bhikkhus, is the condition for the six sense gates. Whether
+Tathāgatas arise or do not arise, that element still stands: the stability of the pattern, the regularity of the pattern, conditionality. The Tathāgata
+awakens to it and breaks through to it. When he has awakened to it and broken
+through to it, he tells it, teaches it, makes it known, sets it out, reveals it,
+breaks it down, and makes it plain. And he says: 'Look! Name-and-form is the
+condition for the six sense gates.'
+
+Knowing, bhikkhus, is the condition for name-and-form. Whether Tathāgatas arise
+or do not arise, that element still stands: the stability of the pattern, the
+regularity of the pattern, conditionality. The Tathāgata awakens to it and
+breaks through to it. When he has awakened to it and broken through to it, he
+tells it, teaches it, makes it known, sets it out, reveals it, breaks it down,
+and makes it plain. And he says: 'Look! Knowing is the condition for
+name-and-form.'
+
+Putting things together, bhikkhus, is the condition for knowing. Whether
+Tathāgatas arise or do not arise, that element still stands: the stability of the pattern, the regularity of the pattern, conditionality. The Tathāgata
+awakens to it and breaks through to it. When he has awakened to it and broken
+through to it, he tells it, teaches it, makes it known, sets it out, reveals it,
+breaks it down, and makes it plain. And he says: 'Look! Putting things together
+is the condition for knowing.'
+
+Ignorance, bhikkhus, is the condition for putting things together. Whether
+Tathāgatas arise or do not arise, that element still stands: the stability of the pattern, the regularity of the pattern, conditionality. The Tathāgata
+awakens to it and breaks through to it. When he has awakened to it and broken
+through to it, he tells it, teaches it, makes it known, sets it out, reveals it,
+breaks it down, and makes it plain. And he says: 'Look! Ignorance is the
 condition for putting things together.'
 
-So, bhikkhus: the suchness of it, that it is not otherwise, that it does not
-become something else, this conditionality—this is what is called dependent arising.
+So, bhikkhus, what is real in it, what is not unreal in it, what is not
+otherwise in it, conditionality: this, bhikkhus, is called dependent arising.
 
 ### What Arises Dependently
 
-And what are the things that arise dependently?
+And what, bhikkhus, are the things that arise dependently?
 
 Aging and dying, bhikkhus, are impermanent, conditioned, dependently arisen,
 bound to wear away, bound to pass away, bound to fade, bound to quench.
 
-So is every other item in the sequence:
+Birth, bhikkhus, is impermanent, conditioned, dependently arisen, bound to wear
+away, bound to pass away, bound to fade, bound to quench.
 
-- birth
-- becoming
-- grasping
-- ignorant wanting
-- feeling
-- contact
-- the six sense gates
-- name-and-form
-- knowing
-- putting things together
-- ignorance
+Becoming, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
 
-Each of these too, bhikkhus, is impermanent, conditioned, dependently arisen,
+Grasping, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
+
+Ignorant wanting, bhikkhus, is impermanent, conditioned, dependently arisen,
 bound to wear away, bound to pass away, bound to fade, bound to quench.
 
-These are called the things that arise dependently.
+Feeling, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
+
+Contact, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
+
+The six sense gates, bhikkhus, are impermanent, conditioned, dependently arisen,
+bound to wear away, bound to pass away, bound to fade, bound to quench.
+
+Name-and-form, bhikkhus, is impermanent, conditioned, dependently arisen, bound
+to wear away, bound to pass away, bound to fade, bound to quench.
+
+Knowing, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
+
+Putting things together, bhikkhus, is impermanent, conditioned, dependently arisen, bound to wear away, bound to pass away, bound to fade, bound to quench.
+
+Ignorance, bhikkhus, is impermanent, conditioned, dependently arisen, bound to
+wear away, bound to pass away, bound to fade, bound to quench.
+
+These, bhikkhus, are called the things that arise dependently.
 
 ### Nothing Left to Ask About Yourself
 
-When a noble disciple has clearly seen, with right discernment as they have
-come to be, both this dependent arising and these things that arise
-dependently, then for them to run back to the past—
+When a noble disciple, bhikkhus, has clearly seen, with right discernment as
+they have come to be, both this dependent arising and these things that arise
+dependently, it is impossible that they would run back to the past: 'Was I in
+the past? Was I not in the past? What was I in the past? How was I in the past?
+After being what, what did I become in the past?'
 
-'Was I in the past? Was I not in the past? What was I in the past? How was I in
-the past? After being what, what did I become in the past?'
+It is impossible that they would run ahead to the future: 'Will I be in the
+future? Will I not be in the future? What will I be in the future? How will I be
+in the future? After being what, what will I become in the future?'
 
-—or run ahead to the future—
+It is impossible that they would now be inwardly unsure about the present: 'Am
+I? Am I not? What am I? How am I? Where has this being come from? Where will it
+go?'
 
-'Will I be in the future? Will I not be in the future? What will I be in the
-future? How will I be in the future? After being what, what will I become in
-the future?'
+Why is that? Because, bhikkhus, a noble disciple has clearly seen, with right discernment as they have come to be, both this dependent arising and these
+things that arise dependently."
 
-—or be inwardly unsure about the present—
-
-'Am I? Am I not? What am I? How am I? Where has this being come from, and
-where will it go?'
-
-—that is impossible.
-
-Why is that? Because a noble disciple has clearly seen, with right discernment
-as they have come to be, both this dependent arising and these things that
-arise dependently."
-
-The tenth discourse is finished.
+The tenth discourse is finished. The second chapter, the chapter on nutriment,
+is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (25)</summary>
+<summary>Words used in this translation (24)</summary>
 <dl>
 <dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -179,8 +242,6 @@ The tenth discourse is finished.
 <dd>The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say &quot;sense bases&quot;.</dd>
 <dt><dfn>stability of the pattern</dfn></dt>
 <dd>That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.</dd>
-<dt><dfn>suchness</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;tathatā&quot;: things are just as they are, and not otherwise. The word stops anyone turning the pattern into a hidden essence.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 </dl>
@@ -191,7 +252,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-20-paccaya-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `cdcc902f`
+- **Text last revised:** 2026-12-25 · body version `28ac0271`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.20) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -220,7 +281,6 @@ The tenth discourse is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
-*[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
@@ -231,5 +291,4 @@ The tenth discourse is finished.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[six sense gates]: The six gates through which you experience anything at all: the eye, ear, nose, tongue, body, and mind. What comes through them, sights, sounds, and so on, are the external sense fields. Other translations often say "sense bases".
 *[stability of the pattern]: That the way conditions give rise to results holds steady. It names a reliable regularity, not a permanent thing standing behind events.
-*[suchness]: This project's rendering of "tathatā": things are just as they are, and not otherwise. The word stops anyone turning the pattern into a hidden essence.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
