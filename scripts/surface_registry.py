@@ -1380,7 +1380,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "an4_62": ReaderMeta(
         "Ānaṇya Sutta", 1, 11,
-        "Four kinds of happiness for a householder: owning, enjoying, "
+        "Four kinds of satisfaction for a householder: owning, enjoying, "
         "owing nothing, and a blameless life, the best of the four.",
         reader_title="Four Kinds of Satisfaction",
     ),

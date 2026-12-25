@@ -116,12 +116,12 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Good habits need no wishing to bring a clear conscience. One good quality leads to the next, all the way to release.</p>
 </article>
-<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four kinds of satisfaction an 4.62 ānaṇya sutta four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four. getting started · ethics and conduct">
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four kinds of satisfaction an 4.62 ānaṇya sutta four kinds of satisfaction for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four. getting started · ethics and conduct">
 <h2><a href="../suttas/an4-62-ananya-sutta/">Four Kinds of Satisfaction</a></h2>
 <p class="sutta-card__reference">AN 4.62 · <span lang="pi">Ānaṇya Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 450 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
-<p>Four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four.</p>
+<p>Four kinds of satisfaction for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four.</p>
 </article>
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="who holds themselves dear sn 3.4 piya sutta king pasenadi asks who truly holds themselves dear. those who do wrong treat themselves as an enemy, whatever they say. getting started · ethics and conduct">
 <h2><a href="../suttas/sn3-4-piya-sutta/">Who Holds Themselves Dear</a></h2>
