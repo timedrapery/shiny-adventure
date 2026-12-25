@@ -114,8 +114,10 @@ class VerseTests(unittest.TestCase):
             '> <span class="verse-line verse-line--last">second line.</span>\n'
             "> {: .verse }\n"
         )
+        stanza = "> | First line,\n> | second line.\n"
+        self.assertEqual(book.verse_to_line_blocks(page), stanza)
         self.assertEqual(
-            book.verse_to_line_blocks(page), "> | First line,\n> | second line.\n"
+            book.verse_to_line_blocks(f"{page}>\n{page}"), f"{stanza}>\n{stanza}"
         )
 
     def test_web_verse_becomes_a_pandoc_line_block(self) -> None:

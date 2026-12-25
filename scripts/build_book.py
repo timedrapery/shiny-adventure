@@ -133,7 +133,7 @@ def find_pandoc() -> str | None:
 # assembling the manuscript
 # --------------------------------------------------------------------------
 
-VERSE_STANZA = re.compile(r"(?m)^((?:.+\n)+?)(> )?\{: \.verse \}[ \t]*$")
+VERSE_STANZA = re.compile(r"(?m)^((?:(?!>[ \t]*$).+\n)+?)(> )?\{: \.verse \}[ \t]*$")
 VERSE_NUMBER_SPAN = re.compile(r'<span class="verse-number">(\d+)</span>')
 VERSE_LINE_SPAN = re.compile(r'</?span class="verse-line[^"]*">|</span>')
 
