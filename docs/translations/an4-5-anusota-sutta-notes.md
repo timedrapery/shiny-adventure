@@ -8,6 +8,9 @@ This document records the source and editorial decisions for
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an4.5:1.1`–`an4.5:8.5`, stored in
   `.bilara-cache/an4.5_root-pli-ms.json`.
+- Source check, 2026-12-25: the Pali text of AN 4.5 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Catukkanipātapāḷi), read through
+  `scripts/vri_source.py`. 197 Pali words.
 - Canonical reader source: <https://suttacentral.net/an4.5/pli/ms>.
 - Comparison reference: Bhikkhu Sujato's published English translation in
   SuttaCentral's Bilara data.
@@ -77,6 +80,17 @@ This document records the source and editorial decisions for
 - `cetovimutti` now reads `release of heart` everywhere, in place of `release of mind` and `liberation of mind`; `vimutta` / `vimuccati` read `released`, in place of `freed`, `freedom`, or `liberation`; `cetaso ekodibhāva` now reads `singleness of heart`; and `citta` leaks that read `mind` now read `heart`. Earlier notes above keep the older wording as history.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- `Diṭṭheva dhamme` is `in this very life`, and the release of heart uses the
+  shared wording.
+- `Dukkha` in the description of the person who goes against the stream is
+  `pain`. It had been `suffering`.
+- `Bhikkhus` is back wherever the Buddha says it.
+- In the verses, `jātijarūpagāmi` is `go to birth and aging`. The other lines
+  did not change.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -84,8 +98,11 @@ This document records the source and editorial decisions for
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; all 507 tests and the full repository
-  suite passed on 2026-08-24.
+  suite passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

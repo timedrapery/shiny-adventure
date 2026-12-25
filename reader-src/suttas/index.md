@@ -81,9 +81,9 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Tears**](sn15-3-assu-sutta.md) — SN 15.3 · Assu Sutta · about 4 min · 685 words · Set 2. The tears shed over countless lives are more than the water in the four oceans.
 - [**Sick in Body, Not in Heart**](sn22-1-nakulapita-sutta.md) — SN 22.1 · Nakulapitā Sutta · about 9 min · 1,508 words · Set 2. An old, sick man is told to train so that, though his body is sick, his heart is not.
 - [**Putting Down the Burden**](sn22-22-bhara-sutta.md) — SN 22.22 · Bhāra Sutta · about 2 min · 303 words · Set 4. The five heaps as a burden, ignorant wanting as picking it up, and its fading as putting it down.
-- [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 551 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
+- [**What the Heaps Offer, and the Way Out**](sn22-26-assada-sutta.md) — SN 22.26 · Assāda Sutta · about 4 min · 552 words · Set 4. Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.
 - [**Be Your Own Island**](sn22-43-attadipa-sutta.md) — SN 22.43 · Attadīpa Sutta · about 5 min · 766 words · Set 4. The Buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are.
-- [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 2 min · 356 words · Set 4. What the five heaps actually are, stated directly.
+- [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 3 min · 387 words · Set 4. What the five heaps actually are, stated directly.
 - [**Five Kinds of Seed**](sn22-54-bija-sutta.md) — SN 22.54 · Bīja Sutta · about 3 min · 478 words · Set 4. A seed grows when it has earth and water.
 - [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,033 words · Set 4. The second sermon.
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
@@ -93,7 +93,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Hen and the Adze Handle**](sn22-101-vasijata-sutta.md) — SN 22.101 · Vāsijaṭa Sutta · about 6 min · 909 words · Set 3. Wishing for release does nothing; steady practice does the work.
 - [**What Is the All?**](sn35-23-sabba-sutta.md) — SN 35.23 · Sabba Sutta · about 1 min · 118 words · Set 5. What is the all?
 - [**Abandoning the All**](sn35-24-pahana-sutta.md) — SN 35.24 · Pahāna Sutta · about 2 min · 278 words · Set 5. The Dhamma for abandoning the all: each sense, its objects, its knowing, its contact, and the feeling that comes from it.
-- [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
+- [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 5 min · 745 words · Set 5. The fire sermon.
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**Vipers, Killers, and a Raft**](sn35-238-asivisopama-sutta.md) — SN 35.238 · Āsīvisopama Sutta · about 6 min · 911 words · Set 4. A man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself.
 - [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 6 min · 928 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
@@ -101,7 +101,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Khemā Teaches the King**](sn44-1-khema-sutta.md) — SN 44.1 · Khemā Sutta · about 13 min · 2,206 words · Set 5. King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.
 - [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 3 min · 361 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 4 min · 631 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
-- [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
+- [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 328 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
 - [**What the Mind Lives On**](sn46-2-kaya-sutta.md) — SN 46.2 · Kāya Sutta · about 6 min · 923 words · Set 3. The body lasts because of food.
 - [**What Feeds and Starves the Hindrances**](sn46-51-ahara-sutta.md) — SN 46.51 · Āhāra Sutta · about 9 min · 1,533 words · Set 3. What feeds the hindrances that block practice, and what starves them.
 - [**The Quail and the Hawk**](sn47-6-sakunagghi-sutta.md) — SN 47.6 · Sakuṇagghi Sutta · about 4 min · 573 words · Set 3. A quail is safe on its own ground and caught off it.
@@ -112,7 +112,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**One Stream or Two**](sn48-43-saketa-sutta.md) — SN 48.43 · Sāketa Sutta · about 3 min · 520 words · Set 5. The five faculties and the five strengths are the same five qualities, like a river seen as one stream or two.
 - [**The Four Bases of Power**](sn51-13-chandasamadhi-sutta.md) — SN 51.13 · Chandasamādhi Sutta · about 5 min · 740 words · Set 5. One short formula, stated four times, defining the four bases of power.
 - [**The Buddha's Three-Month Retreat**](sn54-11-icchanangala-sutta.md) — SN 54.11 · Icchānaṅgala Sutta · about 3 min · 431 words · Set 3. The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.
-- [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 252 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it.
+- [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 265 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it.
 - [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 9 min · 1,528 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.
 - [**What Ignorance Means**](sn56-17-avijja-sutta.md) — SN 56.17 · Avijjā Sutta · about 1 min · 97 words · Set 2. A bhikkhu asks what ignorance means.
 - [**The Handful of Leaves**](sn56-31-simsapa-sutta.md) — SN 56.31 · Siṁsapā Sutta · about 2 min · 302 words · Set 2. A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.
@@ -124,12 +124,12 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**No 'I', No 'Mine'**](an3-33-sariputta-sutta.md) — AN 3.33 · Sāriputta Sutta · about 2 min · 327 words · Set 4. The Buddha teaches Sāriputta a short training: no I-making, mine-making, or conceit, about this body or anything outside it.
 - [**Three Kinds of Pride**](an3-39-sukhumala-sutta.md) — AN 3.39 · Sukhumāla Sutta · about 5 min · 808 words · Set 1. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
 - [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 13 min · 2,195 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
-- [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 7 min · 1,217 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
+- [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 11 min · 1,945 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
 - [**The Scent That Goes Against the Wind**](an3-79-gandha-sutta.md) — AN 3.79 · Gandha Sutta · about 3 min · 497 words · Set 1. The scent of flowers goes only with the wind.
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 4 min · 563 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
 - [**A Pinch of Salt**](an3-100-lonakapalla-sutta.md) — AN 3.100 · Loṇakapalla Sutta · about 9 min · 1,577 words · Set 2. A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.
-- [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 207 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
-- [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 416 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
+- [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 239 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
+- [**Going With the Stream—or Against It**](an4-5-anusota-sutta.md) — AN 4.5 · Anusota Sutta · about 3 min · 449 words · Set 2. Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.
 - [**The Four Yokes**](an4-10-yoga-sutta.md) — AN 4.10 · Yoga Sutta · about 6 min · 980 words · Set 5. Four yokes tie a person to the round of birth and death: sensual pleasures, becoming, views, and ignorance.
 - [**Four Ways Bias Leads Us Wrong**](an4-19-tatiyaagati-sutta.md) — AN 4.19 · Tatiyaagati Sutta · about 1 min · 170 words · Set 1. Bias through desire, aversion, delusion, or fear leads people wrong.
 - [**Four Practices That Keep You From Falling Away**](an4-37-aparihaniya-sutta.md) — AN 4.37 · Aparihāniya Sutta · about 4 min · 550 words · Set 3. Good habits, guarded senses, measure in eating, and wakefulness.
@@ -142,7 +142,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Horse Trainer**](an4-111-kesi-sutta.md) — AN 4.111 · Kesi Sutta · about 5 min · 732 words · Set 2. A horse trainer asks how the Buddha trains people: gently, harshly, or both.
 - [**Four Horses**](an4-113-patoda-sutta.md) — AN 4.113 · Patoda Sutta · about 6 min · 932 words · Set 2. Four kinds of horses, four kinds of people, and what it takes to move someone to practice.
 - [**Tranquility and Insight, Yoked Together**](an4-170-yuganaddha-sutta.md) — AN 4.170 · Yuganaddha Sutta · about 2 min · 317 words · Set 3. Four ways to the end of the path: tranquility first, insight first, both yoked together, or a restless mind that finally settles.
-- [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 3 min · 400 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
+- [**The Five Strengths**](an5-14-vitthata-sutta.md) — AN 5.14 · Vitthata Sutta · about 4 min · 626 words · Set 5. The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.
 - [**Five Good Uses of Wealth**](an5-41-adiya-sutta.md) — AN 5.41 · Ādiya Sutta · about 4 min · 593 words · Set 1. Wealth is for using well.
 - [**Not by Prayer**](an5-43-ittha-sutta.md) — AN 5.43 · Iṭṭha Sutta · about 4 min · 571 words · Set 1. Long life, beauty, happiness, fame, and heaven do not come from prayer.
 - [**Five Things to Reflect On Often**](an5-57-upajjhatthabba-sutta.md) — AN 5.57 · Upajjhatthabba Sutta · about 9 min · 1,491 words · Set 2. Five facts to reflect on often: aging, illness, death, separation from loved ones, and owning your actions.
@@ -157,11 +157,11 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 630 words · Set 5. Seven people worth giving to.
 - [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 6 min · 1,037 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.
 - [**Like a Great Rain Cloud**](an8-38-sappurisa-sutta.md) — AN 8.38 · Sappurisa Sutta · about 2 min · 271 words · Set 1. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
-- [**Eight Streams of Benefit**](an8-39-abhisanda-sutta.md) — AN 8.39 · Abhisanda Sutta · about 5 min · 732 words · Set 2. The five precepts seen from the other side.
-- [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
+- [**Eight Streams of Benefit**](an8-39-abhisanda-sutta.md) — AN 8.39 · Abhisanda Sutta · about 7 min · 1,115 words · Set 2. The five precepts seen from the other side.
+- [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 803 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,069 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**Where Does It Lead?**](an8-53-sankhitta-sutta.md) — AN 8.53 · Saṅkhitta Sutta · about 2 min · 284 words · Set 1. Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.
-- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,155 words · Set 2. A householder asks how to live well now and later.
+- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,204 words · Set 2. A householder asks how to live well now and later.
 - [**No Need to Wish**](an10-2-cetanakaraniya-sutta.md) — AN 10.2 · Cetanākaraṇīya Sutta · about 3 min · 515 words · Set 1. Good habits need no wishing to bring a clear conscience.
 - [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,458 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 8 min · 1,262 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
@@ -197,7 +197,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 ## Sutta Nipāta (Snp) — the collection of discourses, in the Khuddaka Nikāya
 
 - [**Like a Snake Shedding Its Skin**](snp1-1-uraga-sutta.md) — Snp 1.1 · Uraga Sutta · about 4 min · 606 words · Set 2. Seventeen verses on letting go, each ending with the same refrain: as a snake sheds its old, worn-out skin.
-- [**May All Beings Be Happy**](snp1-8-metta-sutta.md) — Snp 1.8 · Metta Sutta · about 2 min · 267 words · Set 2. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
+- [**May All Beings Be Happy**](snp1-8-metta-sutta.md) — Snp 1.8 · Metta Sutta · about 2 min · 265 words · Set 2. Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother's care for her only child.
 - [**Looking at the Body as It Is**](snp1-11-vijaya-sutta.md) — Snp 1.11 · Vijaya Sutta · about 2 min · 323 words · Set 3. Plain verses about what the body is made of, and what a wise person does with that knowledge.
 - [**The Three Jewels**](snp2-1-ratana-sutta.md) — Snp 2.1 · Ratana Sutta · about 4 min · 670 words · Set 2. The Jewel verses, a protection chant: the Buddha, the Dhamma, and the Saṅgha praised as truths that bring well-being.
 - [**The Highest Blessings**](snp2-4-mangala-sutta.md) — Snp 2.4 · Maṅgala Sutta · about 2 min · 302 words · Set 2. A deity asks for the highest blessing.

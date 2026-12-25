@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 8.41 Translation Notes](an8-41-sankhittuposatha-sutta-notes.md)
-- Source basis: the Pali text of AN 8.41 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of AN 8. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).41 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `uposatha` is `the observance
   day`; `arahant` is left untranslated; the first four factors follow DN 2's
   wording for the same precepts; `pamāda` is `heedlessness`, as in Dhp 21-32;
@@ -24,19 +25,19 @@ So I heard.
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
-"Bhadante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 ### The Eight Factors
 
 "Bhikkhus, when the observance day is kept with its eight factors, it bears
-great fruit and great benefit; it is glorious and far-reaching. And how is the
-observance day kept with its eight factors so that it bears great fruit and
-great benefit, and is glorious and far-reaching?
+great fruit and great benefit; it is glorious and far-reaching. And how,
+bhikkhus, is the observance day kept with its eight factors so that it bears
+great fruit and great benefit, and is glorious and far-reaching?
 
-Bhikkhus, a noble disciple reflects: 'For as long as they live, the arahants
-give up killing living beings and refrain from it. They have set aside rod and
-sword. They are scrupulous and kind, and live full of care for all living
-beings.
+Here, bhikkhus, a noble disciple reflects: 'For as long as they live, the
+arahants give up killing living beings and refrain from it. They have set aside
+rod and sword. They are scrupulous and kind, and live full of care for all
+living beings.
 
 'Today, for this night and day, I give up killing living beings and refrain
 from it. I set aside rod and sword. I am scrupulous and kind, and I live full

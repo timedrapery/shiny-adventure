@@ -7,7 +7,7 @@
 
 *SN 46.1, the Himavanta Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 312 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 328 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -34,49 +34,51 @@ introduces them at length. This page just says what they need underneath them.
 
 ### Growing Big Enough for the Ocean
 
-At Sāvatthī.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, relying on the Himalaya, the king of mountains, nāgas grow in body
-and gather strength. Once they have grown in body and gathered strength
-there, they go down into the little pools. From the little pools they go down
-into the big pools. From the big pools they go down into the small rivers.
-From the small rivers they go down into the great rivers. From the great
-rivers they go down into the sea, the great ocean. And there they come to
-greatness and fullness in body.
+"Relying on the Himalaya, bhikkhus, the king of mountains, nāgas grow in body
+and gather strength. When they have grown in body and gathered strength there,
+they go down into the little pools. From the little pools they go down into the
+big pools. From the big pools they go down into the small rivers. From the small
+rivers they go down into the great rivers. From the great rivers they go down
+into the sea, the great ocean. There they come to greatness and fullness in
+body.
 
-Bhikkhus, in just the same way, a bhikkhu who relies on good habits and
-is established in good habits, developing the seven awakening factors and cultivating
-them, reaches greatness and fullness in qualities.
+In the same way, bhikkhus, a bhikkhu, relying on good habits, established in
+good habits, develops the seven awakening factors, cultivates the seven
+awakening factors, and reaches greatness and fullness in qualities.
 
-And how does a bhikkhu who relies on good habits and is established in good habits,
-developing the seven awakening factors and cultivating them, reach greatness
-and fullness in qualities?
+And how, bhikkhus, does a bhikkhu, relying on good habits, established in good habits, develop the seven awakening factors, cultivate the seven awakening
+factors, and reach greatness and fullness in qualities?
 
-Bhikkhus, a bhikkhu develops:
+Here, bhikkhus, a bhikkhu develops the remembering awakening factor, based on
+seclusion, based on fading, based on quenching, culminating in relinquishment.
 
-- the remembering awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the discernment-of-qualities awakening factor, based on seclusion, based on
-  fading, based on quenching, culminating in relinquishment;
-- the energy awakening factor, based on seclusion, based on fading, based on
-  quenching, culminating in relinquishment;
-- the joy awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the relaxation awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the collectedness awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the dynamic-balance awakening factor, based on seclusion, based on fading,
-  based on quenching, culminating in relinquishment.
+They develop the discernment-of-qualities awakening factor, based on seclusion,
+based on fading, based on quenching, culminating in relinquishment.
 
-Bhikkhus, that is how a bhikkhu who relies on good habits and is established
-in good habits, developing the seven awakening factors and cultivating them, reaches
-greatness and fullness in qualities."
+They develop the energy awakening factor, based on seclusion, based on fading,
+based on quenching, culminating in relinquishment.
+
+They develop the joy awakening factor, based on seclusion, based on fading,
+based on quenching, culminating in relinquishment.
+
+They develop the relaxation awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+They develop the collectedness awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+They develop the dynamic balance awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+That is how, bhikkhus, a bhikkhu, relying on good habits, established in good habits, develops the seven awakening factors, cultivates the seven awakening
+factors, and reaches greatness and fullness in qualities."
 
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (16)</summary>
+<summary>Words used in this translation (17)</summary>
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
@@ -92,6 +94,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>discernment-of-qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
+<dt><dfn>dynamic balance</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>good habits</dfn></dt>
@@ -118,7 +122,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn46-1-himavanta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2469c105`
+- **Text last revised:** 2026-12-25 · body version `3da73391`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2046.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -137,9 +141,11 @@ The first discourse is finished.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
+*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.

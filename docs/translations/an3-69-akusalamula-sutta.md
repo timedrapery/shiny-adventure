@@ -4,186 +4,219 @@
 
 - Companion translator notes:
   [AN 3.69 Translation Notes](an3-69-akusalamula-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
+- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
+  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
+  (VRI).
 - `lobha`, `dosa`, and `moha` are rendered as `greed`, `aversion`, and
   `delusion`.
 - Their opposites are `non-greed`, `non-aversion`, and `clarity`. Here
   `clarity` renders `amoha`, literally "non-delusion."
-- The Pali says that complete quenching is reached "here and now." This is not
+- The Pali says that final nibbāna is attained `in this very life`. This is not
   a reference to an awakened person's death.
 
 ## Translation
 
-### Three Roots of Harm
+### Three Roots of What Is Unwholesome
 
-"Bhikkhus, there are three roots of what is unwholesome.
+"There are these three roots of what is unwholesome, bhikkhus. What three? Greed
+is a root of what is unwholesome, aversion is a root of what is unwholesome, and
+delusion is a root of what is unwholesome.
 
-Which three?
+Whatever is greed, bhikkhus, is a root of what is unwholesome. Whatever a greedy
+person puts together with body, speech, and mind is also unwholesome. When a
+greedy person, overcome by greed, with the heart taken over by it, causes
+someone else pain without just cause, by killing, imprisoning, confiscating,
+blaming, or banishing them, thinking: 'I have power. I am powerful', that too is
+unwholesome.
 
-Greed is a root of what is unwholesome. Aversion is a root of what is
-unwholesome. Delusion is a root of what is unwholesome.
+In this way, many harmful, unwholesome qualities come to be in them, born of
+greed, with greed as their source, with greed as their origin, and with greed as
+their condition.
 
-Greed itself is unwholesome. Whatever a greedy person does through body,
-speech, or mind is also unwholesome.
+Whatever is aversion, bhikkhus, is a root of what is unwholesome. Whatever a
+person with aversion puts together with body, speech, and mind is also
+unwholesome. When a person with aversion, overcome by aversion, with the heart
+taken over by it, causes someone else pain without just cause, by killing,
+imprisoning, confiscating, blaming, or banishing them, thinking: 'I have power.
+I am powerful', that too is unwholesome.
 
-Overwhelmed by greed, with the heart taken over by it, a person may unjustly
-make someone else suffer. They may attack them, imprison them, take their
-property, condemn them, or drive them away, thinking, 'I have power, and I
-want power.' All of that is unwholesome.
+In this way, many harmful, unwholesome qualities come to be in them, born of
+aversion, with aversion as their source, with aversion as their origin, and with
+aversion as their condition.
 
-In this way, many harmful, unwholesome qualities arise. Greed is their source,
-greed is their origin; they are born from greed, and greed produces them.
+Whatever is delusion, bhikkhus, is a root of what is unwholesome. Whatever a
+deluded person puts together with body, speech, and mind is also unwholesome.
+When a deluded person, overcome by delusion, with the heart taken over by it,
+causes someone else pain without just cause, by killing, imprisoning,
+confiscating, blaming, or banishing them, thinking: 'I have power. I am
+powerful', that too is unwholesome.
 
-Aversion itself is unwholesome. Whatever a person acting from aversion does
-through body, speech, or mind is also unwholesome.
-
-Overwhelmed by aversion, with the heart taken over by it, a person may
-unjustly make someone else suffer. They may attack them, imprison them, take
-their property, condemn them, or drive them away, thinking, 'I have power, and
-I want power.' All of that is unwholesome.
-
-In this way, many harmful, unwholesome qualities arise. Aversion is their
-source, aversion is their origin; they are born from aversion, and aversion
-produces them.
-
-Delusion itself is unwholesome. Whatever a person acting from delusion does
-through body, speech, or mind is also unwholesome.
-
-Overwhelmed by delusion, with the heart taken over by it, a person may
-unjustly make someone else suffer. They may attack them, imprison them, take
-their property, condemn them, or drive them away, thinking, 'I have power, and
-I want power.' All of that is unwholesome.
-
-In this way, many harmful, unwholesome qualities arise. Delusion is their
-source, delusion is their origin; they are born from delusion, and delusion
-produces them.
+In this way, many harmful, unwholesome qualities come to be in them, born of
+delusion, with delusion as their source, with delusion as their origin, and with
+delusion as their condition.
 
 ### What Being Taken Over Looks Like
 
-A person like this speaks at the wrong time, falsely, harmfully, against the
-Dhamma, and against the training.
+A person like this, bhikkhus, is called 'someone who speaks at the wrong time,'
+'someone who speaks what is not so,' 'someone who speaks what is of no benefit,'
+'someone who speaks against the Dhamma,' and 'someone who speaks against the
+training'.
 
-Why are they described this way?
+And why, bhikkhus, is a person like this called 'someone who speaks at the wrong
+time,' 'someone who speaks what is not so,' 'someone who speaks what is of no
+benefit,' 'someone who speaks against the Dhamma,' and 'someone who speaks
+against the training'? Because this person, bhikkhus, causes someone else pain
+without just cause, by killing, imprisoning, confiscating, blaming, or banishing
+them, thinking: 'I have power. I am powerful'. When told what is so, they deny
+it and do not admit it. When told what is not so, they make no effort to
+untangle it: 'This is not right for this reason. This is not so for this
+reason.' That is why a person like this is called 'someone who speaks at the
+wrong time,' 'someone who speaks what is not so,' 'someone who speaks what is of
+no benefit,' 'someone who speaks against the Dhamma,' and 'someone who speaks
+against the training'.
 
-Because they unjustly make someone else suffer. They may attack them, imprison
-them, take their property, condemn them, or drive them away, thinking, 'I have
-power, and I want power.'
+A person like this, bhikkhus, overcome by harmful, unwholesome qualities born of
+greed, with the heart taken over by them, lives in dissatisfaction in this very
+life, with vexation, despair, and fever. With the breakup of the body, after
+death, a bad destination can be expected.
 
-When told something true, they deny it and will not admit it. When told
-something untrue, they make no effort to sort it out by saying, 'That is
-incorrect. That is not true.'
+A person like this, bhikkhus, overcome by harmful, unwholesome qualities born of
+aversion, with the heart taken over by them, lives in dissatisfaction in this
+very life, with vexation, despair, and fever. With the breakup of the body,
+after death, a bad destination can be expected.
 
-That is why they are said to speak at the wrong time, falsely, harmfully,
-against the Dhamma, and against the training.
+A person like this, bhikkhus, overcome by harmful, unwholesome qualities born of
+delusion, with the heart taken over by them, lives in dissatisfaction in this
+very life, with vexation, despair, and fever. With the breakup of the body,
+after death, a bad destination can be expected.
 
-Overwhelmed by harmful, unwholesome qualities born of greed, with the heart
-taken over by them, such a person lives in dissatisfaction here and
-now—troubled, distressed, and feverish. After death, a bad destination can be
-expected.
+Suppose, bhikkhus, a sal tree, an axlewood tree, or a flame tree were smothered
+and wrapped by three māluvā creepers. It would come to ruin, it would come to
+disaster, it would come to ruin and disaster. In the same way, bhikkhus, a
+person like this, overcome by harmful, unwholesome qualities born of greed, with
+the heart taken over by them, lives in dissatisfaction in this very life, with
+vexation, despair, and fever. With the breakup of the body, after death, a bad
+destination can be expected.
 
-The same is true of qualities born of aversion and delusion.
+In the same way, a person like this, overcome by harmful, unwholesome qualities
+born of aversion, with the heart taken over by them, lives in dissatisfaction in
+this very life, with vexation, despair, and fever. With the breakup of the body,
+after death, a bad destination can be expected.
 
-Suppose a large forest tree were smothered and wrapped in three choking vines.
-The tree would come to ruin and destruction. In the same way, a person
-overwhelmed by harmful, unwholesome qualities born of greed, aversion, and
-delusion lives in dissatisfaction here and now—troubled, distressed, and
-feverish. After death, a bad destination can be expected.
+In the same way, a person like this, overcome by harmful, unwholesome qualities
+born of delusion, with the heart taken over by them, lives in dissatisfaction in
+this very life, with vexation, despair, and fever. With the breakup of the body,
+after death, a bad destination can be expected.
 
-These are the three roots of what is unwholesome.
+These, bhikkhus, are the three roots of what is unwholesome.
 
-### Three Roots of Well-Being
+### Three Roots of What Is Wholesome
 
-There are three roots of what is wholesome.
+There are these three roots of what is wholesome, bhikkhus. What three?
+Non-greed is a root of what is wholesome, non-aversion is a root of what is
+wholesome, and clarity is a root of what is wholesome.
 
-Which three?
+Whatever is non-greed, bhikkhus, is a root of what is wholesome. Whatever a
+person without greed puts together with body, speech, and mind is also
+wholesome. When a person without greed, not overcome by greed, with the heart
+not taken over by it, does not cause someone else pain without just cause, by
+killing, imprisoning, confiscating, blaming, or banishing them, thinking: 'I
+have power. I am powerful', that too is wholesome.
 
-Non-greed is a root of what is wholesome. Non-aversion is a root of what is
-wholesome. Clarity is a root of what is wholesome.
+In this way, many wholesome qualities come to be in them, born of non-greed,
+with non-greed as their source, with non-greed as their origin, and with
+non-greed as their condition.
 
-Non-greed itself is wholesome. Whatever a person free of greed does through
-body, speech, or mind is also wholesome.
+Whatever is non-aversion, bhikkhus, is a root of what is wholesome. Whatever a
+person without aversion puts together with body, speech, and mind is also
+wholesome. When a person without aversion, not overcome by aversion, with the
+heart not taken over by it, does not cause someone else pain without just cause,
+by killing, imprisoning, confiscating, blaming, or banishing them, thinking: 'I
+have power. I am powerful', that too is wholesome.
 
-Not overwhelmed by greed, with the heart no longer taken over by it, a person
-does not unjustly make someone else suffer. They do not attack them, imprison
-them, take their property, condemn them, or drive them away, thinking, 'I have
-power, and I want power.' That is wholesome.
+In this way, many wholesome qualities come to be in them, born of non-aversion,
+with non-aversion as their source, with non-aversion as their origin, and with
+non-aversion as their condition.
 
-In this way, many wholesome qualities arise. Non-greed is their source,
-non-greed is their origin; they are born from non-greed, and non-greed
-produces them.
+Whatever is clarity, bhikkhus, is a root of what is wholesome. Whatever a person
+without delusion puts together with body, speech, and mind is also wholesome.
+When a person without delusion, not overcome by delusion, with the heart not
+taken over by it, does not cause someone else pain without just cause, by
+killing, imprisoning, confiscating, blaming, or banishing them, thinking: 'I
+have power. I am powerful', that too is wholesome.
 
-Non-aversion itself is wholesome. Whatever a person free of aversion does
-through body, speech, or mind is also wholesome.
-
-Not overwhelmed by aversion, with the heart no longer taken over by it, a
-person does not unjustly make someone else suffer. They do not attack them,
-imprison them, take their property, condemn them, or drive them away, thinking,
-'I have power, and I want power.' That is wholesome.
-
-In this way, many wholesome qualities arise. Non-aversion is their source,
-non-aversion is their origin; they are born from non-aversion, and
-non-aversion produces them.
-
-Clarity itself is wholesome. Whatever a person free of delusion does through
-body, speech, or mind is also wholesome.
-
-Not overwhelmed by delusion, with the heart no longer taken over by it, a
-person does not unjustly make someone else suffer. They do not attack them,
-imprison them, take their property, condemn them, or drive them away, thinking,
-'I have power, and I want power.' That is wholesome.
-
-In this way, many wholesome qualities arise. Clarity is their source, clarity
-is their origin; they are born from clarity, and clarity produces them.
+In this way, many wholesome qualities come to be in them, born of clarity, with
+clarity as their source, with clarity as their origin, and with clarity as their
+condition.
 
 ### What Clarity Makes Possible
 
-A person like this speaks at the right time, truthfully, beneficially, in line
-with the Dhamma, and in line with the training.
+A person like this, bhikkhus, is called 'someone who speaks at the right time,'
+'someone who speaks what is so,' 'someone who speaks what is beneficial,'
+'someone who speaks in line with the Dhamma,' and 'someone who speaks in line
+with the training'.
 
-Why are they described this way?
-
-Because they do not unjustly make someone else suffer. They do not attack
-them, imprison them, take their property, condemn them, or drive them away,
-thinking, 'I have power, and I want power.'
-
-When told something true, they admit it and do not deny it. When told
-something untrue, they make an effort to sort it out by saying, 'That is
-incorrect. That is not true.'
-
-That is why they are said to speak at the right time, beneficially, in line
-with the Dhamma, and in line with the training.
+And why, bhikkhus, is a person like this called 'someone who speaks at the right
+time,' 'someone who speaks what is so,' 'someone who speaks what is beneficial,'
+'someone who speaks in line with the Dhamma,' and 'someone who speaks in line
+with the training'? Because this person, bhikkhus, does not cause someone else
+pain without just cause, by killing, imprisoning, confiscating, blaming, or
+banishing them, thinking: 'I have power. I am powerful'. When told what is so,
+they admit it and do not deny it. When told what is not so, they make an effort
+to untangle it: 'This is not right for this reason. This is not so for this
+reason.' That is why a person like this is called 'someone who speaks at the
+right time,' 'someone who speaks what is beneficial,' 'someone who speaks in
+line with the Dhamma,' and 'someone who speaks in line with the training'.
 
 ### Pulling the Roots Out Completely
 
-For such a person, the harmful, unwholesome qualities born of greed have been
-abandoned: cut off at the root, made like a palm stump, done away with, and
-unable to arise in the future.
+In a person like this, bhikkhus, the harmful, unwholesome qualities born of
+greed have been given up, cut off at the root, made like a palm stump, done away
+with, and not subject to arising in the future. They live in satisfaction in
+this very life, without vexation, without despair, and without fever. They
+attain final nibbāna in this very life.
 
-They live at ease here and now—untroubled, undistressed, and unfeverish. They
-reach complete quenching here and now.
+In a person like this, the harmful, unwholesome qualities born of aversion have
+been given up, cut off at the root, made like a palm stump, done away with, and
+not subject to arising in the future. They live in satisfaction in this very
+life, without vexation, without despair, and without fever. They attain final
+nibbāna in this very life.
 
-The same is true of the harmful, unwholesome qualities born of aversion and
-delusion.
+In a person like this, the harmful, unwholesome qualities born of delusion have
+been given up, cut off at the root, made like a palm stump, done away with, and
+not subject to arising in the future. They live in satisfaction in this very
+life, without vexation, without despair, and without fever. They attain final
+nibbāna in this very life.
 
-Suppose a large forest tree were smothered and wrapped in three choking vines.
-A person comes along with a spade and basket. They cut each vine at its root,
-dig around it, and pull out every root, even the smallest strand.
+Suppose, bhikkhus, a sal tree, an axlewood tree, or a flame tree were smothered
+and wrapped by three māluvā creepers. Then someone would come along with a spade
+and a basket. They would cut the māluvā creeper at the root, dig around it, and
+pull out the roots, even the ones as fine as grass stems. They would cut the
+creeper into pieces, split the pieces, and make them into splinters. They would
+dry the splinters in the wind and sun, burn them with fire, and reduce them to
+ash. They would scatter the ash in a strong wind or let it be carried off by a
+swift river. In this way, bhikkhus, those māluvā creepers would be cut off at
+the root, made like palm stumps, done away with, and not subject to arising in
+the future.
 
-Then they cut the vines into pieces, split the pieces, shred them into
-splinters, dry the splinters in the wind and sun, burn them, reduce them to
-ashes, and scatter the ashes in a strong wind or wash them away in a swift
-river.
+In the same way, bhikkhus, in a person like this, the harmful, unwholesome
+qualities born of greed have been given up, cut off at the root, made like a
+palm stump, done away with, and not subject to arising in the future. They live
+in satisfaction in this very life, without vexation, without despair, and
+without fever. They attain final nibbāna in this very life.
 
-Those vines have been cut off at the root, made like palm stumps, done away
-with, and made unable to grow again.
+In the same way, in a person like this, the harmful, unwholesome qualities born
+of aversion have been given up, cut off at the root, made like a palm stump,
+done away with, and not subject to arising in the future. They live in
+satisfaction in this very life, without vexation, without despair, and without
+fever. They attain final nibbāna in this very life.
 
-In the same way, the harmful, unwholesome qualities born of greed, aversion,
-and delusion have been abandoned: cut off at the root, made like palm stumps,
-done away with, and unable to arise in the future.
+In the same way, in a person like this, the harmful, unwholesome qualities born
+of delusion have been given up, cut off at the root, made like a palm stump,
+done away with, and not subject to arising in the future. They live in
+satisfaction in this very life, without vexation, without despair, and without
+fever. They attain final nibbāna in this very life.
 
-Such a person lives at ease here and now—untroubled, undistressed, and
-unfeverish. They reach complete quenching here and now.
-
-These are the three roots of what is wholesome."
+These, bhikkhus, are the three roots of what is wholesome."
 
 The ninth discourse is finished.

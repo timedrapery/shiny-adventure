@@ -252,7 +252,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path|not-self" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="true whether or not a buddha appears an 3.136 uppāda sutta three short claims about everything that has been put together, and a frame that says they hold whether or not a buddha ever appears. four truths and path · not-self">
 <h2><a href="../suttas/an3-136-uppada-sutta/">True Whether or Not a Buddha Appears</a></h2>
 <p class="sutta-card__reference">AN 3.136 · <span lang="pi">Uppāda Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 207 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 239 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Not-self</p>
 <p>Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.</p>
 </article>
@@ -305,10 +305,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.</p>
 </article>
-<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="eight streams of benefit an 8.39 abhisanda sutta the five precepts seen from the other side. keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom. ethics and conduct">
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="eight streams of benefit an 8.39 abhisanda sutta the five precepts seen from the other side. keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom. ethics and conduct">
 <h2><a href="../suttas/an8-39-abhisanda-sutta/">Eight Streams of Benefit</a></h2>
 <p class="sutta-card__reference">AN 8.39 · <span lang="pi">Abhisanda Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 732 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,115 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>The five precepts seen from the other side. Keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom.</p>
 </article>
@@ -350,7 +350,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="may all beings be happy snp 1.8 metta sutta ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother&#x27;s care for her only child. ethics and conduct · meditation">
 <h2><a href="../suttas/snp1-8-metta-sutta/">May All Beings Be Happy</a></h2>
 <p class="sutta-card__reference">Snp 1.8 · <span lang="pi">Metta Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 267 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 265 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>Ten verses on friendliness: the character it starts from, the wish for all beings to be happy, and a mother&#x27;s care for her only child.</p>
 </article>
@@ -420,28 +420,28 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="practice instructions" data-length="short" data-search="living like an arahant for a day an 8.41 saṅkhittūposatha sutta the eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life. ethics and conduct">
 <h2><a href="../suttas/an8-41-sankhittuposatha-sutta/">Living Like an Arahant for a Day</a></h2>
 <p class="sutta-card__reference">AN 8.41 · <span lang="pi">Saṅkhittūposatha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Practice instructions · Short · about 5 min · 802 words</p>
+<p class="sutta-card__meta">Introductory · Practice instructions · Short · about 5 min · 803 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="a good life now and later an 8.54 dīghajāṇu sutta a householder asks how to live well now and later. four things for this life, four drains on wealth, and four things for the life to come. ethics and conduct">
 <h2><a href="../suttas/an8-54-dighajanu-sutta/">A Good Life Now and Later</a></h2>
 <p class="sutta-card__reference">AN 8.54 · <span lang="pi">Dīghajāṇu Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,155 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,204 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A householder asks how to live well now and later. Four things for this life, four drains on wealth, and four things for the life to come.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|mind and senses" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="what drives harm—and what ends it an 3.69 akusalamūla sutta the text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart. then it contrasts them with non-greed, non-aversion, and clarity. ethics and conduct · mind and senses">
 <h2><a href="../suttas/an3-69-akusalamula-sutta/">What Drives Harm—and What Ends It</a></h2>
 <p class="sutta-card__reference">AN 3.69 · <span lang="pi">Akusalamūla Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,217 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 11 min · 1,945 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Mind and senses</p>
 <p>The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart. Then it contrasts them with non-greed, non-aversion, and clarity.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="going with the stream—or against it an 4.5 anusota sutta four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land. ethics and conduct · four truths and path">
 <h2><a href="../suttas/an4-5-anusota-sutta/">Going With the Stream—or Against It</a></h2>
 <p class="sutta-card__reference">AN 4.5 · <span lang="pi">Anusota Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 416 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 449 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Four truths and path</p>
 <p>Four ways of meeting the current: drifting with it, struggling against it, standing firm, and completing the crossing to dry land.</p>
 </article>
@@ -462,7 +462,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="four steps that lead to the path sn 55.5 dutiyasāriputta sutta what leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it. the first step is social, not inward. four truths and path">
 <h2><a href="../suttas/sn55-5-dutiyasariputta-sutta/">Four Steps That Lead to the Path</a></h2>
 <p class="sutta-card__reference">SN 55.5 · <span lang="pi">Dutiyasāriputta Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 252 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 2 min · 265 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it. The first step is social, not inward.</p>
 </article>
@@ -812,7 +812,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="conduct is where practice grows sn 46.1 himavanta sutta nāgas grow big enough for the ocean by first growing on a mountain. conduct is put in the mountain&#x27;s place: it is what the seven awakening factors get large on. ethics and conduct · meditation">
 <h2><a href="../suttas/sn46-1-himavanta-sutta/">Conduct Is Where Practice Grows</a></h2>
 <p class="sutta-card__reference">SN 46.1 · <span lang="pi">Himavanta Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 312 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 328 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>Nāgas grow big enough for the ocean by first growing on a mountain. Conduct is put in the mountain&#x27;s place: it is what the seven awakening factors get large on.</p>
 </article>
@@ -903,7 +903,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="the five heaps sn 22.48 khandha sutta what the five heaps actually are, stated directly. not-self">
 <h2><a href="../suttas/sn22-48-khandha-sutta/">The Five Heaps</a></h2>
 <p class="sutta-card__reference">SN 22.48 · <span lang="pi">Khandha Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 356 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 387 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>What the five heaps actually are, stated directly.</p>
 </article>
@@ -917,7 +917,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="what the heaps offer, and the way out sn 22.26 assāda sutta before awakening, the buddha asks three things of each of the five heaps: its appeal, its danger, and the way out. not-self">
 <h2><a href="../suttas/sn22-26-assada-sutta/">What the Heaps Offer, and the Way Out</a></h2>
 <p class="sutta-card__reference">SN 22.26 · <span lang="pi">Assāda Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 551 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 552 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.</p>
 </article>
@@ -1106,7 +1106,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the five strengths an 5.14 vitthata sutta the five strengths named and defined, in the same words sn 48.10 uses for the five faculties. meditation">
 <h2><a href="../suttas/an5-14-vitthata-sutta/">The Five Strengths</a></h2>
 <p class="sutta-card__reference">AN 5.14 · <span lang="pi">Vitthata Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 3 min · 400 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 626 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.</p>
 </article>
@@ -1190,7 +1190,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="teaching" data-length="short" data-search="the fire sermon sn 35.28 āditta sutta the fire sermon. iconic imagery carrying a genuinely abstract point about the senses. mind and senses">
 <h2><a href="../suttas/sn35-28-aditta-sutta/">The Fire Sermon</a></h2>
 <p class="sutta-card__reference">SN 35.28 · <span lang="pi">Āditta Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Short · about 4 min · 677 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Short · about 5 min · 745 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The fire sermon. Iconic imagery carrying a genuinely abstract point about the senses.</p>
 </article>

@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 22.22 as segmented in SuttaCentral's
   Bilara data (`sn22.22:0.1` to `sn22.22:7.5`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of SN 22.22 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 111 Pali words.
 - Control surfaces: SN 22.48 for the grasped-at heap names, SN 56.11 for the
   origin and quenching formulas, and SN 1.1 for `parinibbuta`.
 - Working method: the discourse is a short definition text built on four
@@ -84,14 +87,23 @@ question should meet it here, in the notes, and not in the translation.
 - The two verses are set as quoted stanzas under a `Verses` heading, as in
   SN 36.6. They are part of the discourse, not a later addition.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The translation already says everything the Pali says. The questions and
+  answers use the shared order, `And what, bhikkhus, is the burden?`
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `sn22.22:1.1` to `sn22.22:7.5` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-08.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

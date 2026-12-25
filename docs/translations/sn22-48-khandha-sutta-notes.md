@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 22.48 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 22.48 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 153 Pali words.
 - Control surface: the repository's current term policy, especially `khandha`,
   `pañcakkhandhā`, `pañcupādānakkhandhā`, `rūpa`, `vedanā`, `saññā`,
   `saṅkhārā`, `viññāṇa`, `āsava`, `upādāna`, and the generated five-heaps
@@ -75,6 +78,14 @@ source-audit calls, and edition notes that govern it.
 - Future revisions should be driven by source-audit gains, term-policy
   expansion, or real readability improvements, not routine wording churn.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Yaṃ kiñci rūpaṃ` is `Any kind of form there is`, as in SN 22.59.
+- `Bhikkhus` is back wherever the Buddha says it.
+- The closing line is translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -82,8 +93,11 @@ source-audit calls, and edition notes that govern it.
 - Review result: the two five-part lists keep identical cadence so the added
   `with outflows and fit to be grasped` clause is easy to hear; the
   governed heap labels remain unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -7,7 +7,7 @@
 
 *Snp 1.8, the Metta Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 267 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 265 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -89,10 +89,10 @@ The numbers beside the verses count the verses within this discourse.
 <span class="verse-number">10</span><span class="verse-line">Not taking up views,</span>
 <span class="verse-line">virtuous and accomplished in vision,</span>
 <span class="verse-line">with greed for sensuality removed,</span>
-<span class="verse-line verse-line--last">they do not come again to lie in a womb.</span>
+<span class="verse-line verse-line--last">they surely never again come to lie in a womb.</span>
 {: .verse }
 
-The eighth discourse, on friendliness, is finished.
+The eighth discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (5)</summary>
@@ -115,7 +115,7 @@ The eighth discourse, on friendliness, is finished.
 
 - **Pali text:** Khuddakanikāya, Suttanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/snp1-8-metta-sutta-notes.md)
-- **Text last revised:** 2026-11-09 · body version `41bc1fb2`
+- **Text last revised:** 2026-12-25 · body version `73792e3b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Snp%201.8) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

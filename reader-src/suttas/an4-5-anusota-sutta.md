@@ -7,7 +7,7 @@
 
 *AN 4.5, the Anusota Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 416 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 449 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,67 +32,48 @@ peaceful, but it changes the direction of travel.
 
 ### Four Ways of Meeting the Stream
 
-"Bhikkhus, four kinds of people are found in the world.
-
-Which four?
-
-A person going with the stream.
-
-A person going against the stream.
-
-A person standing firm.
-
-And a brahmin who has crossed over, gone to the far shore, and stands on dry
-land.
+"These four kinds of people, bhikkhus, are found in the world. What four? The
+person who goes with the stream, the person who goes against the stream, the
+person who stands firm, and the one who has crossed over, gone to the far shore,
+and stands on dry land, a brahmin.
 
 ### Going With the Stream
 
-Who is the person who goes with the stream?
-
-It is someone who indulges in sensual pleasures and does harmful actions.
-
-This is called a person who goes with the stream.
+And who, bhikkhus, is the person who goes with the stream? Here, bhikkhus, a
+certain person indulges in sensual pleasures and does harmful actions. This,
+bhikkhus, is called the person who goes with the stream.
 
 ### Going Against the Stream
 
-Who is the person who goes against the stream?
-
-It is someone who does not indulge in sensual pleasures or do harmful
-actions. Even while suffering and distressed—weeping, with tears on their
-face—they live the full and pure holy life.
-
-This is called a person who goes against the stream.
+And who, bhikkhus, is the person who goes against the stream? Here, bhikkhus, a
+certain person does not indulge in sensual pleasures and does not do harmful
+actions. Even with pain, even with distress, weeping, with tears on their face,
+they live the full and pure holy life. This, bhikkhus, is called the person who
+goes against the stream.
 
 ### Standing Firm
 
-Who is the person who stands firm?
-
-It is someone who, with the wearing away of the five lower fetters, is
-spontaneously reborn elsewhere. They reach final nibbāna there and will not
-return from that world.
-
-This is called a person who stands firm.
+And who, bhikkhus, is the person who stands firm? Here, bhikkhus, a certain
+person, with the wearing away of the five lower fetters, is spontaneously reborn, attains final nibbāna there, and is not subject to return from that
+world. This, bhikkhus, is called the person who stands firm.
 
 ### Reaching Dry Land
 
-Who is the brahmin who has crossed over, gone to the far shore, and stands on
-dry land?
+And who, bhikkhus, is the person who has crossed over, gone to the far shore,
+and stands on dry land, a brahmin? Here, bhikkhus, a certain person, with the
+wearing away of the outflows, realizes for themselves with direct knowledge the
+release of heart and release through discernment, both free of outflows, and
+they enter and live in it in this very life. This, bhikkhus, is called the
+person who has crossed over, gone to the far shore, and stands on dry land, a
+brahmin.
 
-It is someone who, with the wearing away of the outflows, realizes for
-themselves the release of heart and release through discernment, both free of
-outflows. They enter and live in these releases here and now.
-
-This is called a brahmin who has crossed over, gone to the far shore, and
-stands on dry land.
-
-These are the four kinds of people found in the world.
+These, bhikkhus, are the four kinds of people found in the world.
 
 ### The Four in Verse
 
-People unrestrained in sensual pleasures,
-still caught in passion and enjoying those pleasures here,
-return to birth and old age again and again.
-Overwhelmed by ignorant wanting, they go with the stream.
+People unrestrained in sensual pleasures, still caught in passion and enjoying
+those pleasures here, go to birth and aging again and again. Overwhelmed by
+ignorant wanting, they go with the stream.
 
 So a clear-sighted person, with remembering established,
 does not indulge in sensual pleasures or harmful actions.
@@ -172,7 +153,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-5-anusota-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f69926a5`
+- **Text last revised:** 2026-12-25 · body version `771c568c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.5) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -189,6 +170,7 @@ The fifth discourse is finished.
 
 
 *[against the stream]: Resisting the current of sensual indulgence and harmful action, even when changing direction is difficult.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.

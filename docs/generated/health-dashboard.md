@@ -20,9 +20,9 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 5117 |
-| Governed surfaces | 1391 |
-| Ungoverned surfaces | 3726 |
+| Distinct surfaces | 5125 |
+| Governed surfaces | 1392 |
+| Ungoverned surfaces | 3733 |
 | Coverage by surface | 27.2% |
 | Coverage by occurrence | 50.1% |
 
@@ -35,11 +35,11 @@ single row as a lead rather than a fact.
 | Route | Surfaces |
 | --- | --- |
 | `compound` | 156 |
-| `exact` | 532 |
+| `exact` | 533 |
 | `inflected` | 703 |
-| `none` | 3726 |
+| `none` | 3733 |
 
-### Ungoverned surfaces by frequency (3726 total)
+### Ungoverned surfaces by frequency (3733 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -50,13 +50,13 @@ single row as a lead rather than a fact.
 | `parinibbayi` | 23 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md |
 | `pathamam` | 23 | an1-49-52-pabhassara-suttas-notes.md, an4-111-kesi-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-161-aghatapativinaya-sutta-notes.md, an6-55-sona-sutta-notes.md |
 | `cetasa` | 20 | an11-9-saddha-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, mn119-kayagatasati-sutta-notes.md |
+| `final` | 18 | an3-69-akusalamula-sutta-notes.md, an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `nitthitam` | 18 | mn107-ganakamoggallana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, mn121-culasunnata-sutta-notes.md, mn128-upakkilesa-sutta-notes.md, mn135-culakammavibhanga-sutta-notes.md |
 | `panca` | 18 | an4-5-anusota-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-39-abhisanda-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn122-mahasunnata-sutta-notes.md |
 | `yathabhutam` | 18 | an1-49-52-pabhassara-suttas-notes.md, an10-2-cetanakaraniya-sutta-notes.md, an4-10-yoga-sutta-notes.md, dn15-mahanidana-sutta-notes.md, mn148-chachakka-sutta-notes.md |
-| `final` | 17 | an4-5-anusota-sutta-notes.md, an7-16-aniccanupassi-sutta-notes.md, dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, dn16-mahaparinibbana-sutta.md |
 | `mama` | 17 | mn148-chachakka-sutta-notes.md, mn22-alagaddupama-sutta-notes.md, mn22-alagaddupama-sutta.md, mn8-sallekha-sutta-notes.md, sn12-61-assutava-sutta-notes.md |
 | `sabbe` | 17 | an3-136-uppada-sutta-notes.md, an4-67-ahiraja-sutta-notes.md, sn15-3-assu-sutta-notes.md, sn15-3-assu-sutta.md, sn3-25-pabbatupama-sutta-notes.md |
-| `kinci` | 14 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn5-2-soma-sutta-notes.md, terms/ |
+| `kinci` | 15 | dn21-sakkapanha-sutta-notes.md, mn10-satipatthana-sutta-notes.md, mn113-sappurisa-sutta-notes.md, sn22-48-khandha-sutta-notes.md, sn5-2-soma-sutta-notes.md |
 | `pahaya` | 14 | an8-39-abhisanda-sutta-notes.md, terms/ |
 | `titthati` | 14 | an8-6-dutiyalokadhamma-sutta-notes.md, mn148-chachakka-sutta-notes.md, mn36-mahasaccaka-sutta-notes.md, sn3-17-appamada-sutta-notes.md, sn35-238-asivisopama-sutta-notes.md |
 | `bahulikata` | 13 | an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md, sn46-1-himavanta-sutta-notes.md |
@@ -67,7 +67,7 @@ single row as a lead rather than a fact.
 | `karoti` | 12 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-62-ananya-sutta-notes.md, an5-41-adiya-sutta-notes.md, mn121-culasunnata-sutta-notes.md |
 | `katamanca` | 12 | terms/ |
 | `catuttham` | 11 | an3-136-uppada-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an5-14-vitthata-sutta-notes.md, an8-54-dighajanu-sutta-notes.md |
-| `itipi` | 11 | mn27-culahatthipadopama-sutta-notes.md, sn12-61-assutava-sutta-notes.md, sn48-10-dutiyavibhanga-sutta-notes.md, terms/ |
+| `dittheva` | 11 | an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md |
 
 ## Drift
 

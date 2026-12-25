@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 35.28 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 35.28 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Saḷāyatanavaggapāḷi), read through
+  `scripts/vri_source.py`. 205 Pali words.
 - Control surface: the repository's current term policy, especially `āditta`,
   `rāga`, `dosa`, `moha`, `mano`, `citta`, `vedanā`, `nibbindati`, `virāga`,
   `vimutti`, and `āsava`.
@@ -126,6 +129,16 @@ records:
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Grows disenchanted with` is repeated for each thing at all six sense gates.
+  Four of the gates had been shortened.
+- `Kena ādittaṃ` is `Burning with what?` It had been `With what fires?`
+- `Phoṭṭhabbā` is `tangibles`, and the closing passage follows SN 22.59.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -133,8 +146,11 @@ records:
 - Review result: the repeated `is burning` unit stays short and forceful while
   the changed sense field remains obvious; the release sequence and governed
   sense vocabulary are preserved.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

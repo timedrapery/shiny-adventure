@@ -7,7 +7,7 @@
 
 *AN 3.136, the Uppāda Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 207 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 239 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,22 +31,26 @@ uses for dependent arising.
 
 ### Whether Tathāgatas Arise or Not
 
-"Bhikkhus, whether Tathāgatas arise or not, that element still stands: the
-stability of the pattern, the regularity of the pattern. All that has been put together is impermanent. A Tathāgata awakens to this and breaks through to it.
-Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
-breaks it down, and makes it plain: 'All that has been put together is
-impermanent.'
+"Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All that has been
+put together is impermanent. The Tathāgata awakens to it and breaks through to
+it. When he has awakened to it and broken through to it, he tells it, teaches
+it, makes it known, sets it out, reveals it, breaks it down, and makes it plain:
+'All that has been put together is impermanent.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern. All that has been put together is
-dissatisfying. A Tathāgata awakens to this and breaks through to it. Once he
-has, he tells it, teaches it, makes it known, sets it out, reveals it, breaks
-it down, and makes it plain: 'All that has been put together is
-dissatisfying.'
+Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All that has been
+put together is dissatisfying. The Tathāgata awakens to it and breaks through to
+it. When he has awakened to it and broken through to it, he tells it, teaches
+it, makes it known, sets it out, reveals it, breaks it down, and makes it plain:
+'All that has been put together is dissatisfying.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of the pattern, the regularity of the pattern. All things are not-self. A
-Tathāgata awakens to this and breaks through to it. Once he has, he tells it,
-teaches it, makes it known, sets it out, reveals it, breaks it down, and makes
-it plain: 'All things are not-self.'"
+Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All things are
+not-self. The Tathāgata awakens to it and breaks through to it. When he has
+awakened to it and broken through to it, he tells it, teaches it, makes it
+known, sets it out, reveals it, breaks it down, and makes it plain: 'All things
+are not-self.'"
 
 The fourth discourse is finished.
 
@@ -77,7 +81,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-136-uppada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `b114dd79`
+- **Text last revised:** 2026-12-25 · body version `4f7cb990`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.136) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -93,6 +97,7 @@ The fourth discourse is finished.
 </nav>
 
 
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.

@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 55.5 Translation Notes](sn55-5-dutiyasariputta-sutta-notes.md)
-- Source basis: the Pali text of SN 55.5 as segmented in SuttaCentral's Bilara
-  data.
+- Source basis: the Pali text of SN 55. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).5 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `sotāpatti` is rendered
   `stream-entry` and `sotāpanna` `stream-enterer`; `sappurisa` is `good
   person`; `yoniso manasikāra` is `wise attention`; `ariyo aṭṭhaṅgiko maggo` is
@@ -30,43 +31,46 @@
 ### The Setting
 
 Then Venerable Sāriputta went to the Buddha, bowed, and sat down to one side.
-The Buddha said to him:
+When he was sitting there, the Buddha said to him:
 
 ### The Factors of Stream-Entry
 
-"Sāriputta, they speak of 'a factor of stream-entry, a factor of
-stream-entry.' What is a factor of stream-entry?"
+"Sāriputta, they speak of 'a factor of stream-entry, a factor of stream-entry.'
+What, Sāriputta, is a factor of stream-entry?"
 
 "Bhante, keeping company with good persons is a factor of stream-entry.
 Hearing the true Dhamma is a factor of stream-entry. Wise attention is a factor
 of stream-entry. Practicing in line with the Dhamma is a factor of
 stream-entry."
 
-"Good, good, Sāriputta. Keeping company with good persons is a factor of
-stream-entry. Hearing the true Dhamma is a factor of stream-entry. Wise
-attention is a factor of stream-entry. Practicing in line with the Dhamma is a
-factor of stream-entry.
+"Good, good, Sāriputta! Keeping company with good persons, Sāriputta, is a
+factor of stream-entry. Hearing the true Dhamma is a factor of stream-entry.
+Wise attention is a factor of stream-entry. Practicing in line with the Dhamma
+is a factor of stream-entry.
 
 ### The Stream
 
-They speak of 'the stream, the stream.' What is the stream?"
+They speak, Sāriputta, of 'the stream, the stream.' What, Sāriputta, is the
+stream?"
 
 "Bhante, this noble eightfold path is itself the stream: right view, right
 attitude, right speech, right action, right livelihood, right effort, right
 remembering, right collectedness."
 
-"Good, good, Sāriputta. This noble eightfold path is itself the stream: right
-view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right collectedness.
+"Good, good, Sāriputta! This noble eightfold path, Sāriputta, is itself the
+stream: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, right collectedness.
 
 ### The Stream-Enterer
 
-They speak of 'a stream-enterer, a stream-enterer.' What is a stream-enterer?"
+They speak, Sāriputta, of 'a stream-enterer, a stream-enterer.' What, Sāriputta,
+is a stream-enterer?"
 
 "Bhante, anyone who has this noble eightfold path is called a stream-enterer —
 this venerable one, with such a name, from such a family."
 
-"Good, good, Sāriputta. Anyone who has this noble eightfold path is called a
-stream-enterer — this venerable one, with such a name, from such a family."
+"Good, good, Sāriputta! Anyone, Sāriputta, who has this noble eightfold path is
+called a stream-enterer — this venerable one, with such a name, from such a
+family."
 
 The fifth discourse is finished.

@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of AN 8.41 as segmented in SuttaCentral's
   Bilara data (`an8.41:1.1` to `an8.41:10.2`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of AN 8.41 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Aṭṭhakanipātapāḷi), read through
+  `scripts/vri_source.py`. 353 Pali words.
 - Control surfaces: DN 2 for the first four precepts (killing, stealing,
   unchaste conduct, false speech) and for the high and luxurious beds; MN 118
   for `mahapphalo hoti mahānisaṁso`; Dhp 21-32 for `pamāda`; MN 11 and
@@ -69,14 +72,23 @@ translation choices, source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The translation already says everything the Pali says. `Bhadante` is `Bhante`,
+  as in the other texts, and `bhikkhus` is back in the question.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `an8.41:1.1` to `an8.41:10.2` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

@@ -7,6 +7,9 @@ This document records the source and editorial decisions for
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn46.1:1.1`–`sn46.1:1.13`.
+- Source check, 2026-12-25: the Pali text of SN 46.1 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 120 Pali words.
 - Canonical reader source: <https://suttacentral.net/sn46.1/pli/ms>.
 - Source boundary: the discourse ends at `sn46.1:1.13`. The segment after it,
   `1.14` (`Paṭhamaṁ`), is collection apparatus marking the first discourse of
@@ -151,6 +154,15 @@ No factor is added, removed, or reordered.
 - `pīti` as a noun is `joy` (`joy and satisfaction born of seclusion`, `the joy awakening factor`, `the fading of joy`) in place of `rejoicing`; the verb stays `rejoice`. `sukha` in practice passages is `satisfaction`, replacing `ease` and `happiness` where they had crept in.
 - `sīla` now reads `habits` where it fits best, often `good habits` where the text praises it, with `conduct` kept where it reads better. How you conduct yourself is often your habit. `adhisīla` is `higher habits` and `adhicitta` is `higher heart`. Other words rendered `conduct` (`caraṇa`, `samācāra`, `duccarita`) are unchanged. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The question and the answer repeat `the seven awakening factors` with both
+  verbs, as in the Pali.
+- The seven factors are seven sentences. They had been a list.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -158,8 +170,11 @@ No factor is added, removed, or reordered.
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-09-13.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

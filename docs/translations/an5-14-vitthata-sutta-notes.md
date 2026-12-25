@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of AN 5.14 as segmented in SuttaCentral's
   Bilara data (`an5.14:1.1` to `an5.14:6.5`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of AN 5.14 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Pañcakanipātapāḷi), read through
+  `scripts/vri_source.py`. 183 Pali words.
 - Control surface: SN 48.10, which defines the five faculties in the same
   words. Every definition here is copied from it, including the Tathāgata's
   epithets and the four mental themes, so that the faculties and the
@@ -76,14 +79,26 @@ source-audit calls, and edition notes that govern it.
 - `cetovimutti` now reads `release of heart` everywhere, in place of `release of mind` and `liberation of mind`; `vimutta` / `vimuccati` read `released`, in place of `freed`, `freedom`, or `liberation`; `cetaso ekodibhāva` now reads `singleness of heart`; and `citta` leaks that read `mind` now read `heart`. Earlier notes above keep the older wording as history.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The definitions again match SN 48.10 word for word where the Pali is the same.
+- `Udayatthagāminiyā paññāya` is `the discernment that sees arising and passing
+  away`. The earlier version said that discernment `leads to` them.
+- The epithets of the Buddha use the shared house wording.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `an5.14:1.1` to `an5.14:6.5` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 
