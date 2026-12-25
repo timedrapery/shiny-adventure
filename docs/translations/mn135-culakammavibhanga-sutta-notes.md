@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 135 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 1,450 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 135 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,450 Pali words.
 - After each description the edition repeats it in full after `yadidaṁ`. The
   English names the method of practice once and does not repeat the
   description. Every other sentence is rendered.
@@ -67,14 +70,25 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The discourse does not say that every difference between people comes from
   past action. It answers one young man's question with seven examples.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each method of practice is named again at the end of
+  its paragraph, as in the Pali. This replaces the earlier decision to name it
+  once.
+- `Hitāya sukhāya` is `welfare and satisfaction`, as in the other texts.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence of the
   discourse is rendered, except the repeated descriptions named above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

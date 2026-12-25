@@ -7,7 +7,7 @@
 
 *SN 35.95, the Mālukyaputta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,625 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,265 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -187,7 +187,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with sights.</span>
-<span class="verse-line">seeing a sight, they keep remembering.</span>
+<span class="verse-line">Seeing a sight, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -201,7 +201,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with sounds.</span>
-<span class="verse-line">hearing a sound, they keep remembering.</span>
+<span class="verse-line">Hearing a sound, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -215,7 +215,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with smells.</span>
-<span class="verse-line">smelling a smell, they keep remembering.</span>
+<span class="verse-line">Smelling a smell, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -229,7 +229,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with tastes.</span>
-<span class="verse-line">enjoying a taste, they keep remembering.</span>
+<span class="verse-line">Enjoying a taste, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -243,7 +243,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with touches.</span>
-<span class="verse-line">meeting a touch, they keep remembering.</span>
+<span class="verse-line">Meeting a touch, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -257,7 +257,7 @@ said in brief:"
 {: .verse }
 
 <span class="verse-line">They are not infatuated with ideas.</span>
-<span class="verse-line">knowing an idea, they keep remembering.</span>
+<span class="verse-line">Knowing an idea, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -294,10 +294,148 @@ meaning of what I said in brief like this:"
 <span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
 {: .verse }
 
-…
+<span class="verse-line">Hearing a sound, remembering lapses</span>
+<span class="verse-line">in someone who attends to its pleasing sign.</span>
+<span class="verse-line">With an infatuated heart they feel it,</span>
+<span class="verse-line verse-line--last">and they stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">Their feelings grow,</span>
+<span class="verse-line">many, born of the sound,</span>
+<span class="verse-line">and coveting and harming too.</span>
+<span class="verse-line">Their heart is damaged by them.</span>
+<span class="verse-line">Piling up dissatisfaction like this,</span>
+<span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">Smelling a smell, remembering lapses</span>
+<span class="verse-line">in someone who attends to its pleasing sign.</span>
+<span class="verse-line">With an infatuated heart they feel it,</span>
+<span class="verse-line verse-line--last">and they stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">Their feelings grow,</span>
+<span class="verse-line">many, born of the smell,</span>
+<span class="verse-line">and coveting and harming too.</span>
+<span class="verse-line">Their heart is damaged by them.</span>
+<span class="verse-line">Piling up dissatisfaction like this,</span>
+<span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">Enjoying a taste, remembering lapses</span>
+<span class="verse-line">in someone who attends to its pleasing sign.</span>
+<span class="verse-line">With an infatuated heart they feel it,</span>
+<span class="verse-line verse-line--last">and they stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">Their feelings grow,</span>
+<span class="verse-line">many, born of the taste,</span>
+<span class="verse-line">and coveting and harming too.</span>
+<span class="verse-line">Their heart is damaged by them.</span>
+<span class="verse-line">Piling up dissatisfaction like this,</span>
+<span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">Meeting a touch, remembering lapses</span>
+<span class="verse-line">in someone who attends to its pleasing sign.</span>
+<span class="verse-line">With an infatuated heart they feel it,</span>
+<span class="verse-line verse-line--last">and they stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">Their feelings grow,</span>
+<span class="verse-line">many, born of the touch,</span>
+<span class="verse-line">and coveting and harming too.</span>
+<span class="verse-line">Their heart is damaged by them.</span>
+<span class="verse-line">Piling up dissatisfaction like this,</span>
+<span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">Knowing an idea, remembering lapses</span>
+<span class="verse-line">in someone who attends to its pleasing sign.</span>
+<span class="verse-line">With an infatuated heart they feel it,</span>
+<span class="verse-line verse-line--last">and they stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">Their feelings grow,</span>
+<span class="verse-line">many, born of the idea,</span>
+<span class="verse-line">and coveting and harming too.</span>
+<span class="verse-line">Their heart is damaged by them.</span>
+<span class="verse-line">Piling up dissatisfaction like this,</span>
+<span class="verse-line verse-line--last">they are said to be far from nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">They are not infatuated with sights.</span>
+<span class="verse-line">Seeing a sight, they keep remembering.</span>
+<span class="verse-line">With passion faded from the heart they feel it,</span>
+<span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">As they see the sight,</span>
+<span class="verse-line">and even as they experience feeling,</span>
+<span class="verse-line">it wears away and does not pile up:</span>
+<span class="verse-line">this is how they go on, remembering.</span>
+<span class="verse-line">Taking dissatisfaction apart like this,</span>
+<span class="verse-line verse-line--last">they are said to be close to nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">They are not infatuated with sounds.</span>
+<span class="verse-line">Hearing a sound, they keep remembering.</span>
+<span class="verse-line">With passion faded from the heart they feel it,</span>
+<span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">As they hear the sound,</span>
+<span class="verse-line">and even as they experience feeling,</span>
+<span class="verse-line">it wears away and does not pile up:</span>
+<span class="verse-line">this is how they go on, remembering.</span>
+<span class="verse-line">Taking dissatisfaction apart like this,</span>
+<span class="verse-line verse-line--last">they are said to be close to nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">They are not infatuated with smells.</span>
+<span class="verse-line">Smelling a smell, they keep remembering.</span>
+<span class="verse-line">With passion faded from the heart they feel it,</span>
+<span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">As they smell the smell,</span>
+<span class="verse-line">and even as they experience feeling,</span>
+<span class="verse-line">it wears away and does not pile up:</span>
+<span class="verse-line">this is how they go on, remembering.</span>
+<span class="verse-line">Taking dissatisfaction apart like this,</span>
+<span class="verse-line verse-line--last">they are said to be close to nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">They are not infatuated with tastes.</span>
+<span class="verse-line">Enjoying a taste, they keep remembering.</span>
+<span class="verse-line">With passion faded from the heart they feel it,</span>
+<span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">As they taste the taste,</span>
+<span class="verse-line">and even as they experience feeling,</span>
+<span class="verse-line">it wears away and does not pile up:</span>
+<span class="verse-line">this is how they go on, remembering.</span>
+<span class="verse-line">Taking dissatisfaction apart like this,</span>
+<span class="verse-line verse-line--last">they are said to be close to nibbāna.</span>
+{: .verse }
+
+<span class="verse-line">They are not infatuated with touches.</span>
+<span class="verse-line">Meeting a touch, they keep remembering.</span>
+<span class="verse-line">With passion faded from the heart they feel it,</span>
+<span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
+{: .verse }
+
+<span class="verse-line">As they meet the touch,</span>
+<span class="verse-line">and even as they experience feeling,</span>
+<span class="verse-line">it wears away and does not pile up:</span>
+<span class="verse-line">this is how they go on, remembering.</span>
+<span class="verse-line">Taking dissatisfaction apart like this,</span>
+<span class="verse-line verse-line--last">they are said to be close to nibbāna.</span>
+{: .verse }
 
 <span class="verse-line">They are not infatuated with ideas.</span>
-<span class="verse-line">knowing an idea, they keep remembering.</span>
+<span class="verse-line">Knowing an idea, they keep remembering.</span>
 <span class="verse-line">With passion faded from the heart they feel it,</span>
 <span class="verse-line verse-line--last">and they do not stay holding on to it.</span>
 {: .verse }
@@ -377,7 +515,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-95-malukyaputta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `35f1daf9`
+- **Text last revised:** 2026-12-25 · body version `c27dea9f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.95) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -404,7 +542,6 @@ The second discourse is finished.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.

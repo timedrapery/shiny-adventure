@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 123 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 1,203 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 123 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,203 Pali words.
 - The Pali repeats each wonder after `yampi, bhante` in the first items and
   then shortens the repeat to `…pe…`. The English gives each wonder once,
   followed by Ānanda's closing sentence.
@@ -54,13 +57,25 @@ source-audit calls, and edition notes that govern it.
 - This is the only wonder on the list that anyone can practice. It pairs with
   AN 4.41, where the Buddha teaches it to the bhikkhus.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: Venerable Ānanda says each wonder again before he
+  says that he remembers it, and the bhikkhus repeat their conversation in full.
+  This replaces the earlier decision to give each wonder once.
+- `Kāmaguṇa` is `strands of sensuality`. It had been `kinds of sensual
+  pleasure`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-23.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

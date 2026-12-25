@@ -1212,8 +1212,8 @@ satisfaction. In someone who feels satisfaction, the heart becomes collected.
 
 ### The First Mental Theme
 
-"Quite secluded from sensuality, secluded from unwholesome things, They enter
-and remain in the first mental theme, with thinking and pondering, and with joy
+"Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu enters and
+remains in the first mental theme, with thinking and pondering, and with joy
 and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with joy and satisfaction

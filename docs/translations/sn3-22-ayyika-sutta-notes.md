@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 3.22 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṃyuttanikāya, Sagāthāvaggapāḷi), read through
   `scripts/vri_source.py`. 175 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 3.22 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Sagāthāvaggapāḷi), read through
+  `scripts/vri_source.py`. 175 Pali words.
 - The verses have the standard lead-in, which the Pali shortens to
   `idamavoca…pe…`. The English gives it as in the other SN 3 texts.
 - Control surfaces: SN 3.25 for the setting and the king's greeting; SN 3.4
@@ -43,13 +46,22 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 3.25, where the Buddha asks the same king about mountains
   closing in from every side.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: the king repeats his wish in each of his four offers.
+  This replaces the earlier decision to shorten them.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-23.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

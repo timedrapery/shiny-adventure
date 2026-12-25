@@ -7,7 +7,7 @@
 
 *MN 107, the Gaṇakamoggallāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,173 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,354 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -69,35 +69,51 @@ restraint in the pātimokkha, of good conduct and proper resort, seeing danger
 in the slightest fault, and trains by undertaking the training rules, then the
 Tathāgata guides them further:
 
-"'Come, bhikkhu, be guarded at the faculty doors. On seeing a sight with the
-eye, do not grasp at the overall sign or at its details. Since living with the
-eye-faculty unguarded would let bad, unwholesome qualities of coveting and
-distress overwhelm you, practice restraint, guard the eye-faculty, and reach
-restraint of the eye-faculty.
+"'Come, bhikkhu, guard the doors of the faculties. When seeing a visible form
+with the eye, do not get caught up in its features and details. If the
+eye-faculty were left unguarded, harmful and unwholesome states of coveting and
+distress would flood in. So practice restraint, guard the eye-faculty, and keep
+the eye-faculty restrained.
 
-"'On hearing a sound with the ear, on smelling a smell with the nose, on
-tasting a flavor with the tongue, on touching a contact with the body, do not
-grasp at the overall sign or at its details.
+"'When hearing a sound with the ear, do not get caught up in its features and
+details. If the ear-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+ear-faculty, and keep the ear-faculty restrained.
 
-"'On knowing an idea with the mind, do not grasp at the overall sign or at its
-details. Since living with the mind-faculty unguarded would let bad,
-unwholesome qualities of coveting and distress overwhelm you, practice
-restraint, guard the mind-faculty, and reach restraint of the mind-faculty.'
+"'When smelling a smell with the nose, do not get caught up in its features and
+details. If the nose-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+nose-faculty, and keep the nose-faculty restrained.
+
+"'When tasting a taste with the tongue, do not get caught up in its features and
+details. If the tongue-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So practice restraint, guard the
+tongue-faculty, and keep the tongue-faculty restrained.
+
+"'When touching a tangible with the body, do not get caught up in its features
+and details. If the body-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So practice restraint, guard the
+body-faculty, and keep the body-faculty restrained.
+
+"'When knowing a thing with the mind, do not get caught up in its features and
+details. If the mind-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+mind-faculty, and keep the mind-faculty restrained.'
 
 ### Measure in Eating
 
-"When, brahmin, the bhikkhu is guarded at the faculty doors, the Tathāgata
-guides them further:
+"When, brahmin, the bhikkhu is someone who guards the doors of the faculties,
+the Tathāgata guides them further:
 
-"'Come, bhikkhu, know measure in eating. Reflecting wisely, take food: not for
-fun, not for indulgence, not for adornment, not for decoration, but only to
-sustain this body, to keep it going, to prevent harm, and to support the holy life. Think: "In this way I will put an end to the old feeling and not give
-rise to a new one, and I will live in health, blamelessness, and ease."'
+"'Come, bhikkhu, know the right measure in eating. Reflecting wisely, take food:
+not for fun, not for indulgence, not for adornment, not for decoration, but only
+to sustain this body, to keep it going, to prevent harm, and to support the holy life. Think: "In this way I will put an end to the old feeling and not give rise
+to a new one, and I will live in health, blamelessness, and ease."'
 
 ### Wakefulness
 
-"When, brahmin, the bhikkhu knows measure in eating, the Tathāgata guides them
-further:
+"When, brahmin, the bhikkhu knows the right measure in eating, the Tathāgata
+guides them further:
 
 "'Come, bhikkhu, be devoted to wakefulness. During the day, by walking and
 sitting, purify the heart from obstructing qualities. In the first watch of
@@ -112,35 +128,42 @@ and sitting, purify the heart from obstructing qualities.'
 "When, brahmin, the bhikkhu is devoted to wakefulness, the Tathāgata guides
 them further:
 
-"'Come, bhikkhu, have remembering and clear knowing. Act with clear knowing
-when going out and coming back; when looking ahead and looking aside; when
-bending and extending; when bearing the outer robe, bowl, and robes; when
-eating, drinking, chewing, and tasting; when using the toilet; when walking,
-standing, sitting, lying down, waking, speaking, and keeping silent.'
+"'Come, bhikkhu, have remembering and clear knowing. Act with clear knowing when
+going forward and coming back. Act with clear knowing when looking ahead and
+looking away. Act with clear knowing when bending and stretching. Act with clear knowing when carrying outer robe, bowl, and robes. Act with clear knowing when
+eating, drinking, chewing, and tasting. Act with clear knowing when urinating
+and defecating. Act with clear knowing when walking, standing, sitting, falling
+asleep, waking, speaking, and keeping silent.'
 
 ### Seclusion and the Hindrances
 
 "When, brahmin, the bhikkhu has remembering and clear knowing, the Tathāgata
 guides them further:
 
-"'Come, bhikkhu, frequent a secluded lodging: a wilderness, the root of a
-tree, a hillside, a ravine, a mountain cave, a charnel ground, a forest, the
-open air, a heap of straw.'
+"'Come, bhikkhu, resort to a secluded lodging: the wilderness, the root of a
+tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest thicket,
+the open air, or a heap of straw.'
 
-"They frequent a secluded lodging: a wilderness, the root of a tree, a
-hillside, a ravine, a mountain cave, a charnel ground, a forest, the open air,
-a heap of straw. After returning from the alms round following the meal, they
-sit down, cross their legs, set their body upright, and establish remembering
-before them.
+"They resort to a secluded lodging: the wilderness, the root of a tree, a
+mountain, a ravine, a hillside cave, a charnel ground, a forest thicket, the
+open air, or a heap of straw. After the meal, when they have returned from the
+almsround, they sit down, fold their legs crosswise, set their body upright, and
+set remembering to the fore.
 
-"Giving up coveting for the world, they remain with a heart free of coveting,
-and purify the heart of coveting. Giving up angry thinking and malice, they
-remain with a heart free of angry thinking, full of care for all living
-beings, and purify the heart of angry thinking. Giving up depressive thinking,
-they remain with the heart free of depressive thinking, with recognition of
-light, with remembering and clear knowing, and purify the heart of depressive thinking. Giving up anxious thinking, they remain without agitation, the heart
-inwardly stilled, and purify the heart of anxious thinking. Giving up doubtful thinking, they have crossed over uncertainty. They do not waver over
-wholesome qualities, and they purify the heart of doubtful thinking.
+"Giving up coveting for the world, they stay with a heart free of coveting,
+cleansing the heart of coveting.
+
+"Giving up angry thinking and malice, they stay with a heart free of angry thinking, full of care for all living beings, cleansing the heart of angry thinking and malice.
+
+"Giving up depressive thinking, they stay free from depressive thinking,
+recognizing light, remembering and clearly knowing, cleansing the heart of
+depressive thinking.
+
+"Giving up anxious thinking, they stay unagitated, with the heart inwardly at
+peace, cleansing the heart of anxious thinking.
+
+"Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful thinking.
 
 ### The Four Mental Themes
 
@@ -166,11 +189,11 @@ remembering.
 
 "Brahmin, for bhikkhus who are trainees, who have not reached their heart's
 goal, and who live longing for the unsurpassed security from the yoke, this is
-my instruction. But for bhikkhus who are arahants, whose outflows are worn
-away, who have lived the holy life, done what had to be done, laid down the
-burden, reached the goal, worn away the fetters of becoming, and are rightly
-released through final knowledge, these qualities lead to a pleasant life here
-and now, and to remembering and clear knowing."
+my instruction. But for bhikkhus who are arahants, whose outflows are worn away,
+who have lived the holy life, done what had to be done, laid down the burden,
+reached the goal, worn away the fetters of becoming, and are rightly released
+through final knowledge, these qualities lead to living in satisfaction in this
+very life, and to remembering and clear knowing."
 
 ### Some Reach It and Some Do Not
 
@@ -232,26 +255,25 @@ shows the way."
 When this was said, the brahmin Moggallāna the accountant said to the Buddha:
 
 "Master Gotama, there are people without confidence who went forth from home
-into homelessness not out of confidence but to make a living. They are
-scheming, deceitful, treacherous, restless, vain, fickle, talkative, and loose
-in speech. They are unguarded at the faculty doors, know no measure in eating,
-and are not devoted to wakefulness. They do not care about the renunciant
-life, and they have no deep respect for the training. They live in luxury and
-are lax. They lead the way in backsliding and put aside the task of seclusion.
-They are lazy and low in energy, without remembering, without clear knowing,
-uncollected, with scattered hearts, lacking discernment, and dull. Master
-Gotama does not live with them.
+into homelessness not out of confidence but to make a living. They are scheming,
+deceitful, treacherous, restless, vain, fickle, talkative, and loose in speech.
+They are unguarded at the doors of the faculties, do not know the right measure
+in eating, and are not devoted to wakefulness. They do not care about the
+renunciant life, and they have no deep respect for the training. They live in
+luxury and are lax. They lead the way in backsliding and put aside the task of
+seclusion. They are lazy and low in energy, without remembering, without clear knowing, uncollected, with scattered hearts, lacking discernment, and dull.
+Master Gotama does not live with them.
 
-"But there are people of good family who went forth from home into
-homelessness out of confidence. They are not scheming, deceitful, treacherous,
-restless, vain, fickle, talkative, or loose in speech. They are guarded at the
-faculty doors, know measure in eating, and are devoted to wakefulness. They
-care about the renunciant life, and they have deep respect for the training.
-They do not live in luxury, and they are not lax. They put aside
-backsliding and lead the way in seclusion. They stir up energy and are
-resolute. They have remembering established, clear knowing, and collectedness,
-with directness of heart. They have discernment and are not dull. Master
-Gotama lives with them.
+"But there are people of good family who went forth from home into homelessness
+out of confidence. They are not scheming, deceitful, treacherous, restless,
+vain, fickle, talkative, or loose in speech. They guard the doors of the
+faculties, know the right measure in eating, and are devoted to wakefulness.
+They care about the renunciant life, and they have deep respect for the
+training. They do not live in luxury, and they are not lax. They put aside
+backsliding and lead the way in seclusion. They stir up energy and are resolute.
+They have remembering established, clear knowing, and collectedness, with
+directness of heart. They have discernment and are not dull. Master Gotama lives
+with them.
 
 "Master Gotama, of all fragrant roots, black orris is called the best. Of all
 fragrant heartwoods, red sandalwood is called the best. Of all fragrant
@@ -274,7 +296,7 @@ refuge from this day for life."
 The seventh discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (50)</summary>
+<summary>Words used in this translation (51)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -306,10 +328,6 @@ The seventh discourse is finished.
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>confidence</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saddhā&quot; (often translated &quot;faith&quot;): confidence that you can change, and in your ability to do so.</dd>
-<dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>crossed over</dfn></dt>
-<dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -318,10 +336,14 @@ The seventh discourse is finished.
 <dd>This project&#x27;s rendering of &quot;cittekaggatā&quot;: the heart going directly, not taking the long way home.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>doubt</dfn></dt>
+<dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
+<dt><dfn>faculties</dfn></dt>
+<dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
@@ -330,6 +352,10 @@ The seventh discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
+<dt><dfn>flood</dfn></dt>
+<dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
+<dt><dfn>form</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>good habits</dfn></dt>
@@ -350,8 +376,6 @@ The seventh discourse is finished.
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
-<dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>refuge</dfn></dt>
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>remembering</dfn></dt>
@@ -384,7 +408,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn107-ganakamoggallana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a3b76e2f`
+- **Text last revised:** 2026-12-25 · body version `265479aa`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20107) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -415,18 +439,20 @@ The seventh discourse is finished.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[confidence]: This project's rendering of "saddhā" (often translated "faith"): confidence that you can change, and in your ability to do so.
-*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[directness of heart]: This project's rendering of "cittekaggatā": the heart going directly, not taking the long way home.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
+*[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
+*[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
+*[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
@@ -437,7 +463,6 @@ The seventh discourse is finished.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
-*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

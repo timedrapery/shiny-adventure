@@ -177,8 +177,68 @@ and love:
 > "'Lady Sunshine, I honor your father Timbaru,
 > who fathered you, so lovely,
 > who brings me such joy.
-> …
-> Like a sal tree that has just come into flower
+
+> "'As a breeze is welcome to one who sweats,
+> as a drink to one who thirsts,
+> you are dear to me, radiant one,
+> as the Dhamma is dear to arahants.
+
+> "'Like medicine for one who is sick,
+> like food for one who is hungry,
+> cool me, lady, put out my fire,
+> as water puts out a blaze.
+
+> "'As an elephant burning in the summer heat
+> plunges into a cool lotus pond
+> dusted with pollen from the flowers,
+> I would plunge into your breasts and belly.
+
+> "'Like an elephant past the goad,
+> I ignore the prod and spear.
+> I do not know the reason:
+> I am drunk on your lovely thighs.
+
+> "'My heart is bound up in you.
+> My heart is changed.
+> I cannot turn back,
+> like a fish that has taken the hook.
+
+> "'Embrace me, lady with lovely thighs.
+> Embrace me, lady with soft eyes.
+> Hold me close, lovely one.
+> This is all I long for.
+
+> "'My desire was small at first,
+> lady with curling hair,
+> but it has grown in many ways,
+> as gifts to arahants grow.
+
+> "'Whatever benefit I have made
+> through gifts to arahants such as these,
+> lady lovely in every limb,
+> may it ripen for me together with you.
+
+> "'Whatever benefit I have made
+> anywhere on this round earth,
+> lady lovely in every limb,
+> may it ripen for me together with you.
+
+> "'As the Sakyan son, through mental theme,
+> collected, wise, and remembering,
+> the sage, seeks the deathless,
+> so I seek you, Lady Sunshine.
+
+> "'As the sage would rejoice
+> on reaching supreme awakening,
+> so I would rejoice, lovely one,
+> on becoming one with you.
+
+> "'If Sakka, lord of the Thirty-Three,
+> were to grant me a wish,
+> lady, I would wish for you,
+> so strong is my desire.
+
+> "'Like a sal tree that has just come into flower
 > is your father, wise lady.
 > I bow down and honor him,
 > who has a daughter such as you.'
@@ -588,13 +648,35 @@ sight known by the eye is not to be pursued. And when someone pursues a sight
 known by the eye and unwholesome qualities decline and wholesome qualities
 grow, that kind of sight known by the eye is to be pursued.
 
-"Bhante, when someone pursues a sound known by the ear … a smell known by
-the nose … a taste known by the tongue … a touch known by the body … an idea
-known by the thinking mind and unwholesome qualities grow and wholesome
-qualities decline, that kind of idea known by the thinking mind is not to be
-pursued. And when someone pursues an idea known by the thinking mind and
-unwholesome qualities decline and wholesome qualities grow, that kind of idea
-known by the thinking mind is to be pursued.
+"Bhante, when someone pursues a sound known by the ear and unwholesome qualities
+grow and wholesome qualities decline, that kind of sound known by the ear is not
+to be pursued. And when someone pursues a sound known by the ear and unwholesome
+qualities decline and wholesome qualities grow, that kind of sound known by the
+ear is to be pursued.
+
+"Bhante, when someone pursues a smell known by the nose and unwholesome
+qualities grow and wholesome qualities decline, that kind of smell known by the
+nose is not to be pursued. And when someone pursues a smell known by the nose
+and unwholesome qualities decline and wholesome qualities grow, that kind of
+smell known by the nose is to be pursued.
+
+"Bhante, when someone pursues a taste known by the tongue and unwholesome
+qualities grow and wholesome qualities decline, that kind of taste known by the
+tongue is not to be pursued. And when someone pursues a taste known by the
+tongue and unwholesome qualities decline and wholesome qualities grow, that kind
+of taste known by the tongue is to be pursued.
+
+"Bhante, when someone pursues a tangible known by the body and unwholesome
+qualities grow and wholesome qualities decline, that kind of tangible known by
+the body is not to be pursued. And when someone pursues a tangible known by the
+body and unwholesome qualities decline and wholesome qualities grow, that kind
+of tangible known by the body is to be pursued.
+
+"Bhante, when someone pursues an idea known by the thinking mind and unwholesome
+qualities grow and wholesome qualities decline, that kind of idea known by the
+thinking mind is not to be pursued. And when someone pursues an idea known by
+the thinking mind and unwholesome qualities decline and wholesome qualities
+grow, that kind of idea known by the thinking mind is to be pursued.
 
 "Bhante, as I understand in detail the meaning of what the Buddha has said in
 brief, hearing the Buddha's answer to my question, I have crossed over doubt

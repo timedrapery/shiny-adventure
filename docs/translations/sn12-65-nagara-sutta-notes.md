@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṁyuttanikāya, Nidānavaggapāḷi), read through `scripts/vri_source.py`.
   546 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 12.65 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 546 Pali words.
 - The edition opens with `Sāvatthinidānaṁ`, the abbreviation for the
   standard Sāvatthī setting. The English writes the setting out in the SN 12.2
   form.
@@ -79,14 +82,24 @@ source-audit calls, and edition notes that govern it.
 - `paṭipadā` now reads `method of practice` everywhere, in place of `path of practice`, `way of practice`, `way leading to`, and `practice leading to`. It is what you do again and again, as often as you remember, once you see the first three noble truths. Where `nirodha` read `cessation` in the four-truths lines, it now reads `quenching`. Earlier notes above keep the older wording as history.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each link of the chain has its own question and
+  answer, forward and back, and each has its own four parts in the last section.
+  This replaces the earlier decision to keep the ellipses.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence of the
   discourse is rendered, keeping the edition's abbreviations.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-18.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

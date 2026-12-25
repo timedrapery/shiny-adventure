@@ -77,12 +77,132 @@ practices for the complete and right wearing away of dissatisfaction, for the
 quenching of birth.
 
 Then, inquiring further, they inquire: 'And this becoming: what is its source?
-… And this grasping: what is its source? … And this ignorant wanting … this
-feeling … this contact … these six sense gates … this name-and-form … this
-knowing … And these putting-together activities: what is their source? What is
-their origin? What are they born from? What produces them? When what exists
-are there putting-together activities? When what does not exist are there no
-putting-together activities?'
+What is its origin? What is it born from? What produces it? When what exists is
+there becoming? When what does not exist is there no becoming?'
+
+As they inquire, they discern: 'Grasping is the source of becoming, and grasping
+is its origin. It is born from grasping, and grasping produces it. When grasping
+exists, there is becoming. When grasping does not exist, there is no becoming.'
+
+They discern becoming, the origin of becoming, the quenching of becoming, and
+the practice that fits and leads to the quenching of becoming. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of becoming.
+
+Then, inquiring further, they inquire: 'And this grasping: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there grasping? When what does not exist is there no grasping?'
+
+As they inquire, they discern: 'Ignorant wanting is the source of grasping, and
+ignorant wanting is its origin. It is born from ignorant wanting, and ignorant
+wanting produces it. When ignorant wanting exists, there is grasping. When
+ignorant wanting does not exist, there is no grasping.'
+
+They discern grasping, the origin of grasping, the quenching of grasping, and
+the practice that fits and leads to the quenching of grasping. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of grasping.
+
+Then, inquiring further, they inquire: 'And this ignorant wanting: what is its
+source? What is its origin? What is it born from? What produces it? When what
+exists is there ignorant wanting? When what does not exist is there no ignorant
+wanting?'
+
+As they inquire, they discern: 'Feeling is the source of ignorant wanting, and
+feeling is its origin. It is born from feeling, and feeling produces it. When
+feeling exists, there is ignorant wanting. When feeling does not exist, there is
+no ignorant wanting.'
+
+They discern ignorant wanting, the origin of ignorant wanting, the quenching of
+ignorant wanting, and the practice that fits and leads to the quenching of
+ignorant wanting. They practice in that way and live in line with the Dhamma.
+This, bhikkhus, is called a bhikkhu who practices for the complete and right
+wearing away of dissatisfaction, for the quenching of ignorant wanting.
+
+Then, inquiring further, they inquire: 'And this feeling: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there feeling? When what does not exist is there no feeling?'
+
+As they inquire, they discern: 'Contact is the source of feeling, and contact is
+its origin. It is born from contact, and contact produces it. When contact
+exists, there is feeling. When contact does not exist, there is no feeling.'
+
+They discern feeling, the origin of feeling, the quenching of feeling, and the
+practice that fits and leads to the quenching of feeling. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of feeling.
+
+Then, inquiring further, they inquire: 'And this contact: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there contact? When what does not exist is there no contact?'
+
+As they inquire, they discern: 'The six sense gates are the source of contact,
+and the six sense gates are its origin. It is born from the six sense gates, and
+the six sense gates produce it. When the six sense gates exist, there is
+contact. When the six sense gates do not exist, there is no contact.'
+
+They discern contact, the origin of contact, the quenching of contact, and the
+practice that fits and leads to the quenching of contact. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of contact.
+
+Then, inquiring further, they inquire: 'And these six sense gates: what is their
+source? What is their origin? What are they born from? What produces them? When
+what exists are there six sense gates? When what does not exist are there no six
+sense gates?'
+
+As they inquire, they discern: 'Name-and-form is the source of the six sense
+gates, and name-and-form is their origin. They are born from name-and-form, and
+name-and-form produces them. When name-and-form exists, there are six sense
+gates. When name-and-form does not exist, there are no six sense gates.'
+
+They discern the six sense gates, the origin of the six sense gates, the
+quenching of the six sense gates, and the practice that fits and leads to the
+quenching of the six sense gates. They practice in that way and live in line
+with the Dhamma. This, bhikkhus, is called a bhikkhu who practices for the
+complete and right wearing away of dissatisfaction, for the quenching of the six
+sense gates.
+
+Then, inquiring further, they inquire: 'And this name-and-form: what is its
+source? What is its origin? What is it born from? What produces it? When what
+exists is there name-and-form? When what does not exist is there no
+name-and-form?'
+
+As they inquire, they discern: 'Knowing is the source of name-and-form, and
+knowing is its origin. It is born from knowing, and knowing produces it. When
+knowing exists, there is name-and-form. When knowing does not exist, there is no
+name-and-form.'
+
+They discern name-and-form, the origin of name-and-form, the quenching of
+name-and-form, and the practice that fits and leads to the quenching of
+name-and-form. They practice in that way and live in line with the Dhamma. This,
+bhikkhus, is called a bhikkhu who practices for the complete and right wearing
+away of dissatisfaction, for the quenching of name-and-form.
+
+Then, inquiring further, they inquire: 'And this knowing: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there knowing? When what does not exist is there no knowing?'
+
+As they inquire, they discern: 'Putting-together activities are the source of
+knowing, and putting-together activities are its origin. It is born from
+putting-together activities, and putting-together activities produce it. When
+putting-together activities exist, there is knowing. When putting-together
+activities do not exist, there is no knowing.'
+
+They discern knowing, the origin of knowing, the quenching of knowing, and the
+practice that fits and leads to the quenching of knowing. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of knowing.
+
+Then, inquiring further, they inquire: 'And these putting-together activities:
+what is their source? What is their origin? What are they born from? What
+produces them? When what exists are there putting-together activities? When what
+does not exist are there no putting-together activities?'
 
 As they inquire, they discern: 'Ignorance is the source of putting-together
 activities, and ignorance is their origin. They are born from ignorance, and
@@ -91,11 +211,11 @@ activities. When ignorance does not exist, there are no putting-together
 activities.'
 
 They discern putting-together activities, the origin of putting-together
-activities, the quenching of putting-together activities, and the practice
-that fits and leads to the quenching of putting-together activities. They
-practice in that way and live in line with the Dhamma. This, bhikkhus, is
-called a bhikkhu who practices for the complete and right wearing away of
-dissatisfaction, for the quenching of putting-together activities.
+activities, the quenching of putting-together activities, and the practice that
+fits and leads to the quenching of putting-together activities. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of putting-together activities.
 
 ### Beneficial, Harmful, and Imperturbable
 

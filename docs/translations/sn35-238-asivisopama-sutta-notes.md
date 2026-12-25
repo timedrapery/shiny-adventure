@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 35.238 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Saḷāyatanavaggapāḷi), read through
   `scripts/vri_source.py`. 519 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 35.238 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Saḷāyatanavaggapāḷi), read through
+  `scripts/vri_source.py`. 519 Pali words.
 - VRI gives no setting. The Pali abbreviates the senses (`…pe…`) in the
   empty village and the bandits, and the path factors; the English gives
   each in full.
@@ -51,13 +54,22 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The raft is the eightfold path, and the effort of crossing is the
   person's own. It pairs with MN 22, where the raft is also the teaching.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: the empty village is examined by way of each of the
+  six sense gates.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

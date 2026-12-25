@@ -62,36 +62,52 @@ restraint in the pātimokkha, of good conduct and proper resort, seeing danger
 in the slightest fault, and trains by undertaking the training rules, then the
 Tathāgata guides them further:
 
-"'Come, bhikkhu, be guarded at the faculty doors. On seeing a sight with the
-eye, do not grasp at the overall sign or at its details. Since living with the
-eye-faculty unguarded would let bad, unwholesome qualities of coveting and
-distress overwhelm you, practice restraint, guard the eye-faculty, and reach
-restraint of the eye-faculty.
+"'Come, bhikkhu, guard the doors of the faculties. When seeing a visible form
+with the eye, do not get caught up in its features and details. If the
+eye-faculty were left unguarded, harmful and unwholesome states of coveting and
+distress would flood in. So practice restraint, guard the eye-faculty, and keep
+the eye-faculty restrained.
 
-"'On hearing a sound with the ear, on smelling a smell with the nose, on
-tasting a flavor with the tongue, on touching a contact with the body, do not
-grasp at the overall sign or at its details.
+"'When hearing a sound with the ear, do not get caught up in its features and
+details. If the ear-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+ear-faculty, and keep the ear-faculty restrained.
 
-"'On knowing an idea with the mind, do not grasp at the overall sign or at its
-details. Since living with the mind-faculty unguarded would let bad,
-unwholesome qualities of coveting and distress overwhelm you, practice
-restraint, guard the mind-faculty, and reach restraint of the mind-faculty.'
+"'When smelling a smell with the nose, do not get caught up in its features and
+details. If the nose-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+nose-faculty, and keep the nose-faculty restrained.
+
+"'When tasting a taste with the tongue, do not get caught up in its features and
+details. If the tongue-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So practice restraint, guard the
+tongue-faculty, and keep the tongue-faculty restrained.
+
+"'When touching a tangible with the body, do not get caught up in its features
+and details. If the body-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So practice restraint, guard the
+body-faculty, and keep the body-faculty restrained.
+
+"'When knowing a thing with the mind, do not get caught up in its features and
+details. If the mind-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So practice restraint, guard the
+mind-faculty, and keep the mind-faculty restrained.'
 
 ### Measure in Eating
 
-"When, brahmin, the bhikkhu is guarded at the faculty doors, the Tathāgata
-guides them further:
+"When, brahmin, the bhikkhu is someone who guards the doors of the faculties,
+the Tathāgata guides them further:
 
-"'Come, bhikkhu, know measure in eating. Reflecting wisely, take food: not for
-fun, not for indulgence, not for adornment, not for decoration, but only to
-sustain this body, to keep it going, to prevent harm, and to support the holy
-life. Think: "In this way I will put an end to the old feeling and not give
-rise to a new one, and I will live in health, blamelessness, and ease."'
+"'Come, bhikkhu, know the right measure in eating. Reflecting wisely, take food:
+not for fun, not for indulgence, not for adornment, not for decoration, but only
+to sustain this body, to keep it going, to prevent harm, and to support the holy
+life. Think: "In this way I will put an end to the old feeling and not give rise
+to a new one, and I will live in health, blamelessness, and ease."'
 
 ### Wakefulness
 
-"When, brahmin, the bhikkhu knows measure in eating, the Tathāgata guides them
-further:
+"When, brahmin, the bhikkhu knows the right measure in eating, the Tathāgata
+guides them further:
 
 "'Come, bhikkhu, be devoted to wakefulness. During the day, by walking and
 sitting, purify the heart from obstructing qualities. In the first watch of
@@ -106,37 +122,46 @@ and sitting, purify the heart from obstructing qualities.'
 "When, brahmin, the bhikkhu is devoted to wakefulness, the Tathāgata guides
 them further:
 
-"'Come, bhikkhu, have remembering and clear knowing. Act with clear knowing
-when going out and coming back; when looking ahead and looking aside; when
-bending and extending; when bearing the outer robe, bowl, and robes; when
-eating, drinking, chewing, and tasting; when using the toilet; when walking,
-standing, sitting, lying down, waking, speaking, and keeping silent.'
+"'Come, bhikkhu, have remembering and clear knowing. Act with clear knowing when
+going forward and coming back. Act with clear knowing when looking ahead and
+looking away. Act with clear knowing when bending and stretching. Act with clear
+knowing when carrying outer robe, bowl, and robes. Act with clear knowing when
+eating, drinking, chewing, and tasting. Act with clear knowing when urinating
+and defecating. Act with clear knowing when walking, standing, sitting, falling
+asleep, waking, speaking, and keeping silent.'
 
 ### Seclusion and the Hindrances
 
 "When, brahmin, the bhikkhu has remembering and clear knowing, the Tathāgata
 guides them further:
 
-"'Come, bhikkhu, frequent a secluded lodging: a wilderness, the root of a
-tree, a hillside, a ravine, a mountain cave, a charnel ground, a forest, the
-open air, a heap of straw.'
+"'Come, bhikkhu, resort to a secluded lodging: the wilderness, the root of a
+tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest thicket,
+the open air, or a heap of straw.'
 
-"They frequent a secluded lodging: a wilderness, the root of a tree, a
-hillside, a ravine, a mountain cave, a charnel ground, a forest, the open air,
-a heap of straw. After returning from the alms round following the meal, they
-sit down, cross their legs, set their body upright, and establish remembering
-before them.
+"They resort to a secluded lodging: the wilderness, the root of a tree, a
+mountain, a ravine, a hillside cave, a charnel ground, a forest thicket, the
+open air, or a heap of straw. After the meal, when they have returned from the
+almsround, they sit down, fold their legs crosswise, set their body upright, and
+set remembering to the fore.
 
-"Giving up coveting for the world, they remain with a heart free of coveting,
-and purify the heart of coveting. Giving up angry thinking and malice, they
-remain with a heart free of angry thinking, full of care for all living
-beings, and purify the heart of angry thinking. Giving up depressive thinking,
-they remain with the heart free of depressive thinking, with recognition of
-light, with remembering and clear knowing, and purify the heart of depressive
-thinking. Giving up anxious thinking, they remain without agitation, the heart
-inwardly stilled, and purify the heart of anxious thinking. Giving up doubtful
-thinking, they have crossed over uncertainty. They do not waver over
-wholesome qualities, and they purify the heart of doubtful thinking.
+"Giving up coveting for the world, they stay with a heart free of coveting,
+cleansing the heart of coveting.
+
+"Giving up angry thinking and malice, they stay with a heart free of angry
+thinking, full of care for all living beings, cleansing the heart of angry
+thinking and malice.
+
+"Giving up depressive thinking, they stay free from depressive thinking,
+recognizing light, remembering and clearly knowing, cleansing the heart of
+depressive thinking.
+
+"Giving up anxious thinking, they stay unagitated, with the heart inwardly at
+peace, cleansing the heart of anxious thinking.
+
+"Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful
+thinking.
 
 ### The Four Mental Themes
 
@@ -162,11 +187,11 @@ remembering.
 
 "Brahmin, for bhikkhus who are trainees, who have not reached their heart's
 goal, and who live longing for the unsurpassed security from the yoke, this is
-my instruction. But for bhikkhus who are arahants, whose outflows are worn
-away, who have lived the holy life, done what had to be done, laid down the
-burden, reached the goal, worn away the fetters of becoming, and are rightly
-released through final knowledge, these qualities lead to a pleasant life here
-and now, and to remembering and clear knowing."
+my instruction. But for bhikkhus who are arahants, whose outflows are worn away,
+who have lived the holy life, done what had to be done, laid down the burden,
+reached the goal, worn away the fetters of becoming, and are rightly released
+through final knowledge, these qualities lead to living in satisfaction in this
+very life, and to remembering and clear knowing."
 
 ### Some Reach It and Some Do Not
 
@@ -228,26 +253,26 @@ shows the way."
 When this was said, the brahmin Moggallāna the accountant said to the Buddha:
 
 "Master Gotama, there are people without confidence who went forth from home
-into homelessness not out of confidence but to make a living. They are
-scheming, deceitful, treacherous, restless, vain, fickle, talkative, and loose
-in speech. They are unguarded at the faculty doors, know no measure in eating,
-and are not devoted to wakefulness. They do not care about the renunciant
-life, and they have no deep respect for the training. They live in luxury and
-are lax. They lead the way in backsliding and put aside the task of seclusion.
-They are lazy and low in energy, without remembering, without clear knowing,
-uncollected, with scattered hearts, lacking discernment, and dull. Master
-Gotama does not live with them.
+into homelessness not out of confidence but to make a living. They are scheming,
+deceitful, treacherous, restless, vain, fickle, talkative, and loose in speech.
+They are unguarded at the doors of the faculties, do not know the right measure
+in eating, and are not devoted to wakefulness. They do not care about the
+renunciant life, and they have no deep respect for the training. They live in
+luxury and are lax. They lead the way in backsliding and put aside the task of
+seclusion. They are lazy and low in energy, without remembering, without clear
+knowing, uncollected, with scattered hearts, lacking discernment, and dull.
+Master Gotama does not live with them.
 
-"But there are people of good family who went forth from home into
-homelessness out of confidence. They are not scheming, deceitful, treacherous,
-restless, vain, fickle, talkative, or loose in speech. They are guarded at the
-faculty doors, know measure in eating, and are devoted to wakefulness. They
-care about the renunciant life, and they have deep respect for the training.
-They do not live in luxury, and they are not lax. They put aside
-backsliding and lead the way in seclusion. They stir up energy and are
-resolute. They have remembering established, clear knowing, and collectedness,
-with directness of heart. They have discernment and are not dull. Master
-Gotama lives with them.
+"But there are people of good family who went forth from home into homelessness
+out of confidence. They are not scheming, deceitful, treacherous, restless,
+vain, fickle, talkative, or loose in speech. They guard the doors of the
+faculties, know the right measure in eating, and are devoted to wakefulness.
+They care about the renunciant life, and they have deep respect for the
+training. They do not live in luxury, and they are not lax. They put aside
+backsliding and lead the way in seclusion. They stir up energy and are resolute.
+They have remembering established, clear knowing, and collectedness, with
+directness of heart. They have discernment and are not dull. Master Gotama lives
+with them.
 
 "Master Gotama, of all fragrant roots, black orris is called the best. Of all
 fragrant heartwoods, red sandalwood is called the best. Of all fragrant

@@ -7,7 +7,7 @@
 
 *SN 3.22, the Ayyikā Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 380 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 405 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -38,12 +38,14 @@ years, at the end of her life, one hundred and twenty years old. My
 grandmother was dear to me, Bhante, and I loved her.
 
 "Bhante, if I could have kept my grandmother from dying by giving my finest
-elephant, I would have given my finest elephant to keep her from dying. If I
-could have kept her from dying by giving my finest horse, I would have given
-my finest horse. If I could have kept her from dying by giving my best
-village, I would have given my best village. If I could have kept her from
-dying by giving a part of my country, I would have given a part of my
-country."
+elephant, I would have given my finest elephant to keep my grandmother from
+dying. Bhante, if I could have kept my grandmother from dying by giving my
+finest horse, I would have given my finest horse to keep my grandmother from
+dying. Bhante, if I could have kept my grandmother from dying by giving my best
+village, I would have given my best village to keep my grandmother from dying.
+Bhante, if I could have kept my grandmother from dying by giving a part of my
+country, I would have given a part of my country to keep my grandmother from
+dying."
 
 ### All Beings Die
 
@@ -96,7 +98,7 @@ end in death. They do not get past death."
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-22-ayyika-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `fade28ec`
+- **Text last revised:** 2026-12-25 · body version `863544e0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.22) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 77 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 4,351 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 77 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 4,351 Pali words.
 - The Pali repeats long formulas many times. The English keeps every step and
   every simile, and shortens only word-for-word repeats:
   - Pūraṇa Kassapa's story is given in full; the Pali gives Nigaṇṭha
@@ -108,14 +111,36 @@ translation choices, source-audit calls, and edition notes that govern it.
 - It pairs with MN 26 and MN 36, the Buddha's own account of the path, and it
   is the only published surface that names the ten kasinas.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- This replaces the earlier decision to shorten word-for-word repeats. The words
+  said of each of the six teachers, the long refrain of honor, each of the five
+  qualities and its answer, each practice, and the second half of every simile
+  are now given in full.
+- The passages shared with DN 2 follow its wording: low talk, the debaters'
+  taunts, the four mental themes with their similes, and the higher knowledges.
+- `Paṭipadā` is `method of practice`. It had been `way of practice`.
+- `Upasamagāmī` is `leads to calming`. It had been `leads to peace`.
+- `Abhiññāya` in the second quality is `from higher knowing`, following the term
+  record. It had been `from direct knowledge`.
+- `Nānātitthiya` is `of various traditions` and `aññatitthiya` is `of other
+  traditions`. They had been `sects`.
+- The cloth `bārāṇaseyyaka` is `cloth from Bārāṇasī`, with the Pali name of the
+  city. It had been `Benares cloth`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered,
   with the repeats handled as recorded above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

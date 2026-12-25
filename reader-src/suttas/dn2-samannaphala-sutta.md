@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 92 min · 16,495 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 92 min · 16,496 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -1212,8 +1212,8 @@ satisfaction. In someone who feels satisfaction, the heart becomes collected.
 
 ### The First Mental Theme
 
-"Quite secluded from sensuality, secluded from unwholesome things, They enter
-and remain in the first mental theme, with thinking and pondering, and with joy
+"Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu enters and
+remains in the first mental theme, with thinking and pondering, and with joy
 and satisfaction born of seclusion.
 
 They drench, saturate, fill, and spread this very body with joy and satisfaction
@@ -1858,7 +1858,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `56a04019`
+- **Text last revised:** 2026-12-25 · body version `0db282ea`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

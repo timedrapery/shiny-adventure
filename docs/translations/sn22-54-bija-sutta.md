@@ -70,12 +70,21 @@ increase, and fullness.' That is not possible.
 
 ### Knowing Without a Footing
 
-Bhikkhus, when a bhikkhu has abandoned passion for the form element, then
-through the abandoning of passion the foothold is cut off, and knowing has no
-footing. When a bhikkhu has abandoned passion for the feeling element, for the
-recognition element, for the element of putting-together activities, and for
-the knowing element, then through the abandoning of passion the foothold is
-cut off, and knowing has no footing.
+Bhikkhus, when a bhikkhu has given up passion for the form element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the feeling element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the recognition element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the element of putting-together
+activities, then through the giving up of passion the foothold is cut off, and
+knowing has no footing.
+
+When a bhikkhu has given up passion for the knowing element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
 
 Without a footing, that knowing does not grow. It puts nothing together, and
 it is released. Being released, it is steady. Being steady, it is content.

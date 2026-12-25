@@ -7,7 +7,7 @@
 
 *SN 22.54, the Bīja Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 478 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 553 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -77,12 +77,20 @@ increase, and fullness.' That is not possible.
 
 ### Knowing Without a Footing
 
-Bhikkhus, when a bhikkhu has abandoned passion for the form element, then
-through the abandoning of passion the foothold is cut off, and knowing has no
-footing. When a bhikkhu has abandoned passion for the feeling element, for the
-recognition element, for the element of putting-together activities, and for
-the knowing element, then through the abandoning of passion the foothold is
-cut off, and knowing has no footing.
+Bhikkhus, when a bhikkhu has given up passion for the form element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the feeling element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the recognition element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the element of putting-together activities, then through the giving up of passion the foothold is cut off, and
+knowing has no footing.
+
+When a bhikkhu has given up passion for the knowing element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
 
 Without a footing, that knowing does not grow. It puts nothing together, and
 it is released. Being released, it is steady. Being steady, it is content.
@@ -129,7 +137,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-54-bija-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `fc2e6353`
+- **Text last revised:** 2026-12-25 · body version `19185be2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -7,7 +7,7 @@
 
 *SN 35.238, the Āsīvisopama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 911 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 987 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -93,9 +93,15 @@ for relishing and passion.
 
 'An empty village': bhikkhus, this is a name for the six internal sense gates.
 Bhikkhus, if a wise, competent, intelligent person examines it by way of the
-eye, it appears vacant, hollow, and empty. If they examine it by way of the
-ear, the nose, the tongue, the body, or the mind, it appears vacant, hollow,
-and empty.
+eye, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the ear, it appears vacant, hollow, and
+empty. Bhikkhus, if a wise, competent, intelligent person examines it by way of
+the nose, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the tongue, it appears vacant, hollow,
+and empty. Bhikkhus, if a wise, competent, intelligent person examines it by way
+of the body, it appears vacant, hollow, and empty. Bhikkhus, if a wise,
+competent, intelligent person examines it by way of the mind, it appears vacant,
+hollow, and empty.
 
 'Bandits who raid villages': bhikkhus, this is a name for the six external
 sense fields. Bhikkhus, the eye is struck by agreeable and disagreeable
@@ -189,7 +195,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-238-asivisopama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1c3fe218`
+- **Text last revised:** 2026-12-25 · body version `d04af8f8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.238) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

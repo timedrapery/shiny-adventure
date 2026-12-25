@@ -50,9 +50,47 @@ the rains in the collectedness of remembering while breathing in and out.'
 "Breathing in short, I know: 'I breathe in short.' Breathing out short, I
 know: 'I breathe out short.'
 
-"I know: 'Breathing in, I will experience the whole body.' ... I know:
-'Breathing in, I will observe relinquishment.' I know: 'Breathing out, I will
-observe relinquishment.'
+"I know: 'Breathing in, I will experience the whole body.' I know: 'Breathing
+out, I will experience the whole body.'
+
+"I know: 'Breathing in, I will calm what puts the body together.' I know:
+'Breathing out, I will calm what puts the body together.'
+
+"I know: 'Breathing in, I will experience joy.' I know: 'Breathing out, I will
+experience joy.'
+
+"I know: 'Breathing in, I will experience satisfaction.' I know: 'Breathing out,
+I will experience satisfaction.'
+
+"I know: 'Breathing in, I will experience what puts the heart together.' I know:
+'Breathing out, I will experience what puts the heart together.'
+
+"I know: 'Breathing in, I will calm what puts the heart together.' I know:
+'Breathing out, I will calm what puts the heart together.'
+
+"I know: 'Breathing in, I will experience the heart.' I know: 'Breathing out, I
+will experience the heart.'
+
+"I know: 'Breathing in, I will gladden the heart.' I know: 'Breathing out, I
+will gladden the heart.'
+
+"I know: 'Breathing in, I will bring the heart to collectedness.' I know:
+'Breathing out, I will bring the heart to collectedness.'
+
+"I know: 'Breathing in, I will release the heart.' I know: 'Breathing out, I
+will release the heart.'
+
+"I know: 'Breathing in, I will observe impermanence.' I know: 'Breathing out, I
+will observe impermanence.'
+
+"I know: 'Breathing in, I will observe fading.' I know: 'Breathing out, I will
+observe fading.'
+
+"I know: 'Breathing in, I will observe quenching.' I know: 'Breathing out, I
+will observe quenching.'
+
+"I know: 'Breathing in, I will observe relinquishment.' I know: 'Breathing out,
+I will observe relinquishment.'
 
 ### A Noble Abiding
 

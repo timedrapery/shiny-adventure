@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 41 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through `scripts/vri_source.py`.
   1,295 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 41 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,295 Pali words.
 - The edition abbreviates two runs of rebirths with `…pe…`: the well-to-do
   brahmins and householders, and the deva realms from the Thirty-Three to
   the base of neither-recognition-nor-non-recognition. The English keeps
@@ -69,14 +72,30 @@ source-audit calls, and edition notes that govern it.
   them to the ending of the outflows. The discourse does not set ethics and
   liberation apart.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each of the twenty-seven kinds of rebirth has its own
+  paragraph. This replaces the earlier decision to give them in lists.
+- `Khattiyamahāsāla` is `wealthy notables of the ruling nobles`, from the
+  records of `khattiya` and `mahāsāla`. It had been `well-to-do aristocrats`.
+- The formless spheres are `sphere of boundless space`, `sphere of boundless
+  knowing`, `sphere of nothingness`, and `sphere of
+  neither-recognition-nor-non-recognition`, as in the other texts.
+- The sentence on the realized world and the last wish follow the wording that
+  DN 2 and MN 27 use.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence of the
   discourse is rendered, keeping the edition's abbreviations.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-19.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

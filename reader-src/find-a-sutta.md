@@ -210,7 +210,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="the king loses his grandmother sn 3.22 ayyikā sutta king pasenadi grieves for his grandmother, and the buddha speaks about death and what we take with us. ethics and conduct">
 <h2><a href="../suttas/sn3-22-ayyika-sutta/">The King Loses His Grandmother</a></h2>
 <p class="sutta-card__reference">SN 3.22 · <span lang="pi">Ayyikā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 3 min · 380 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 3 min · 405 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>King Pasenadi grieves for his grandmother, and the Buddha speaks about death and what we take with us.</p>
 </article>
@@ -245,7 +245,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="mountains closing in sn 3.25 pabbatūpama sutta four mountains as high as the clouds roll in from every side. aging and dying close in the same way, and only living well is left to do. four truths and path">
 <h2><a href="../suttas/sn3-25-pabbatupama-sutta/">Mountains Closing In</a></h2>
 <p class="sutta-card__reference">SN 3.25 · <span lang="pi">Pabbatūpama Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 5 min · 832 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 6 min · 971 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Four mountains as high as the clouds roll in from every side. Aging and dying close in the same way, and only living well is left to do.</p>
 </article>
@@ -312,10 +312,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>The five precepts seen from the other side. Keeping them gives every being you might have harmed freedom from fear, and you come to share in that freedom.</p>
 </article>
-<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="ten ways of acting well mn 41 sāleyyaka sutta villagers ask why some people have a good rebirth and others a bad one. the buddha answers with ten ways of acting, by body, speech, and mind. ethics and conduct">
+<article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="ten ways of acting well mn 41 sāleyyaka sutta villagers ask why some people have a good rebirth and others a bad one. the buddha answers with ten ways of acting, by body, speech, and mind. ethics and conduct">
 <h2><a href="../suttas/mn41-saleyyaka-sutta/">Ten Ways of Acting Well</a></h2>
 <p class="sutta-card__reference">MN 41 · <span lang="pi">Sāleyyaka Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 14 min · 2,458 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Long · about 22 min · 3,920 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Villagers ask why some people have a good rebirth and others a bad one. The Buddha answers with ten ways of acting, by body, speech, and mind.</p>
 </article>
@@ -329,7 +329,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="heirs to our actions mn 135 cūḷakammavibhaṅga sutta a young brahmin asks why some people are healthy and others sick, some rich and others poor. the buddha answers that beings own their actions, and gives seven examples. ethics and conduct">
 <h2><a href="../suttas/mn135-culakammavibhanga-sutta/">Heirs to Our Actions</a></h2>
 <p class="sutta-card__reference">MN 135 · <span lang="pi">Cūḷakammavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 13 min · 2,312 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 16 min · 2,812 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A young brahmin asks why some people are healthy and others sick, some rich and others poor. The Buddha answers that beings own their actions, and gives seven examples.</p>
 </article>
@@ -609,7 +609,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="why his disciples honor him mn 77 mahāsakuludāyi sutta why the buddha&#x27;s disciples honor him. not for his austerity, but for what he has taught them to do: a full map of the practices. meditation">
 <h2><a href="../suttas/mn77-mahasakuludayi-sutta/">Why His Disciples Honor Him</a></h2>
 <p class="sutta-card__reference">MN 77 · <span lang="pi">Mahāsakuludāyi Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,096 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 59 min · 10,471 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Why the Buddha&#x27;s disciples honor him. Not for his austerity, but for what he has taught them to do: a full map of the practices.</p>
 </article>
@@ -721,7 +721,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="what does a renunciant gain? dn 2 sāmaññaphala sutta a king asks what a renunciant actually gets out of the life. a full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view. ethics and conduct · meditation">
 <h2><a href="../suttas/dn2-samannaphala-sutta/">What Does a Renunciant Gain?</a></h2>
 <p class="sutta-card__reference">DN 2 · <span lang="pi">Sāmaññaphala Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 92 min · 16,495 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 92 min · 16,496 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view.</p>
 </article>
@@ -735,7 +735,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="where enmity comes from dn 21 sakkapañha sutta sakka, king of the devas, asks why beings live with enmity. the buddha traces it back through envy and stinginess to thinking. ethics and conduct · mind and senses">
 <h2><a href="../suttas/dn21-sakkapanha-sutta/">Where Enmity Comes From</a></h2>
 <p class="sutta-card__reference">DN 21 · <span lang="pi">Sakkapañha Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 34 min · 6,021 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 37 min · 6,532 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Mind and senses</p>
 <p>Sakka, king of the devas, asks why beings live with enmity. The Buddha traces it back through envy and stinginess to thinking.</p>
 </article>
@@ -763,7 +763,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="one step at a time mn 107 gaṇakamoggallāna sutta the gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not. ethics and conduct · meditation">
 <h2><a href="../suttas/mn107-ganakamoggallana-sutta/">One Step at a Time</a></h2>
 <p class="sutta-card__reference">MN 107 · <span lang="pi">Gaṇakamoggallāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Medium · about 13 min · 2,173 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Medium · about 14 min · 2,354 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>The gradual training, step by step, told to an accountant, and why some who follow it reach the goal and some do not.</p>
 </article>
@@ -854,7 +854,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="the buddha&#x27;s three-month retreat sn 54.11 icchānaṅgala sutta the buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing. meditation">
 <h2><a href="../suttas/sn54-11-icchanangala-sutta/">The Buddha&#x27;s Three-Month Retreat</a></h2>
 <p class="sutta-card__reference">SN 54.11 · <span lang="pi">Icchānaṅgala Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 431 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 669 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.</p>
 </article>
@@ -889,7 +889,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="vipers, killers, and a raft sn 35.238 āsīvisopama sutta a man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself. each image has a meaning. four truths and path · mind and senses">
 <h2><a href="../suttas/sn35-238-asivisopama-sutta/">Vipers, Killers, and a Raft</a></h2>
 <p class="sutta-card__reference">SN 35.238 · <span lang="pi">Āsīvisopama Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 911 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 987 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>A man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself. Each image has a meaning.</p>
 </article>
@@ -966,7 +966,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="an old monk asks for a short teaching sn 35.95 mālukyaputta sutta the bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. read it after the bāhiya sutta. not-self · mind and senses">
 <h2><a href="../suttas/sn35-95-malukyaputta-sutta/">An Old Monk Asks for a Short Teaching</a></h2>
 <p class="sutta-card__reference">SN 35.95 · <span lang="pi">Mālukyaputta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 10 min · 1,625 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 13 min · 2,265 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. Read it after the Bāhiya Sutta.</p>
 </article>
@@ -1029,7 +1029,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="the ancient city sn 12.65 nagara sutta how the buddha found dependent arising, told in his own words. he compares the path to an old road that leads a man to a lost city. dependent arising">
 <h2><a href="../suttas/sn12-65-nagara-sutta/">The Ancient City</a></h2>
 <p class="sutta-card__reference">SN 12.65 · <span lang="pi">Nagara Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 6 min · 1,021 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 13 min · 2,195 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How the Buddha found dependent arising, told in his own words. He compares the path to an old road that leads a man to a lost city.</p>
 </article>
@@ -1064,7 +1064,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="five kinds of seed sn 22.54 bīja sutta a seed grows when it has earth and water. knowing grows when it has something to stand on and relishing to feed it. not-self">
 <h2><a href="../suttas/sn22-54-bija-sutta/">Five Kinds of Seed</a></h2>
 <p class="sutta-card__reference">SN 22.54 · <span lang="pi">Bīja Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 3 min · 478 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 553 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A seed grows when it has earth and water. Knowing grows when it has something to stand on and relishing to feed it.</p>
 </article>
@@ -1260,7 +1260,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="a full inquiry into dissatisfaction sn 12.51 parivīmaṃsana sutta how to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together. dependent arising">
 <h2><a href="../suttas/sn12-51-parivimamsana-sutta/">A Full Inquiry into Dissatisfaction</a></h2>
 <p class="sutta-card__reference">SN 12.51 · <span lang="pi">Parivīmaṃsana Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 8 min · 1,348 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,475 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.</p>
 </article>
@@ -1271,10 +1271,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.</p>
 </article>
-<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the wonders of the buddha&#x27;s birth mn 123 acchariyaabbhuta sutta ānanda tells the wonders around the buddha&#x27;s birth. the buddha adds one more, and it is about knowing feelings and thoughts. mind and senses">
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the wonders of the buddha&#x27;s birth mn 123 acchariyaabbhuta sutta ānanda tells the wonders around the buddha&#x27;s birth. the buddha adds one more, and it is about knowing feelings and thoughts. mind and senses">
 <h2><a href="../suttas/mn123-acchariyaabbhuta-sutta/">The Wonders of the Buddha&#x27;s Birth</a></h2>
 <p class="sutta-card__reference">MN 123 · <span lang="pi">Acchariyaabbhuta Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 12 min · 2,045 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 18 min · 3,124 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>Ānanda tells the wonders around the Buddha&#x27;s birth. The Buddha adds one more, and it is about knowing feelings and thoughts.</p>
 </article>

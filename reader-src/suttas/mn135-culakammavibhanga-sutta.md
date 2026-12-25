@@ -7,7 +7,7 @@
 
 *MN 135, the Cūḷakammavibhaṅga Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,312 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,812 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -73,7 +73,9 @@ after death, they are reborn in a woeful state, a bad destination, a downfall
 state, a hell realm. If, when the body breaks up, after death, they are not
 reborn in a woeful state, a bad destination, a downfall state, a hell realm, but
 come back to the human state, then wherever they are reborn, they are
-short-lived. This is the method of practice that leads to a short life, student.
+short-lived. This is the method of practice that leads to a short life, student:
+someone takes life. They are violent, with blood on their hands, given to
+killing and beating, without mercy for living beings.
 
 "But here, student, some woman or man gives up taking life and abstains from
 taking life. They set aside rod and sword and live scrupulously and kindly, full
@@ -82,7 +84,9 @@ undertaken, when the body breaks up, after death, they are reborn in a good
 destination, a heavenly world. If, when the body breaks up, after death, they
 are not reborn in a good destination, a heavenly world, but come back to the
 human state, then wherever they are reborn, they are long-lived. This is the
-method of practice that leads to a long life, student.
+method of practice that leads to a long life, student: someone gives up taking
+life and abstains from taking life. They set aside rod and sword and live
+scrupulously and kindly, full of care for all living beings.
 
 ### Sickness and Health
 
@@ -92,7 +96,8 @@ performed and so undertaken, when the body breaks up, after death, they are
 reborn in a woeful state, a bad destination, a downfall state, a hell realm. If,
 when the body breaks up, after death, they are not reborn in a woeful state, a
 bad destination, a downfall state, a hell realm, but come back to the human
-state, then wherever they are reborn, they are sickly. This is the method of practice that leads to much sickness, student.
+state, then wherever they are reborn, they are sickly. This is the method of practice that leads to much sickness, student: someone is given to harming
+beings with the hand, with a clod of earth, with a stick, or with a knife.
 
 "But here, student, some woman or man is not given to harming beings with the
 hand, with a clod of earth, with a stick, or with a knife. Because of that
@@ -100,7 +105,9 @@ action, so performed and so undertaken, when the body breaks up, after death,
 they are reborn in a good destination, a heavenly world. If, when the body
 breaks up, after death, they are not reborn in a good destination, a heavenly
 world, but come back to the human state, then wherever they are reborn, they are
-healthy. This is the method of practice that leads to good health, student.
+healthy. This is the method of practice that leads to good health, student:
+someone is not given to harming beings with the hand, with a clod of earth, with
+a stick, or with a knife.
 
 ### Ugliness and Beauty
 
@@ -112,7 +119,10 @@ death, they are reborn in a woeful state, a bad destination, a downfall state, a
 hell realm. If, when the body breaks up, after death, they are not reborn in a
 woeful state, a bad destination, a downfall state, a hell realm, but come back
 to the human state, then wherever they are reborn, they are ugly. This is the
-method of practice that leads to ugliness, student.
+method of practice that leads to ugliness, student: someone is angry and given
+to despair. Even when a little is said to them, they lose their temper, get
+angry, turn hostile, and become resistant, and they show anger, aversion, and
+displeasure.
 
 "But here, student, some woman or man is not angry and not given to despair.
 Even when much is said to them, they do not lose their temper, get angry, turn
@@ -122,7 +132,9 @@ body breaks up, after death, they are reborn in a good destination, a heavenly
 world. If, when the body breaks up, after death, they are not reborn in a good
 destination, a heavenly world, but come back to the human state, then wherever
 they are reborn, they are beautiful. This is the method of practice that leads
-to beauty, student.
+to beauty, student: someone is not angry and not given to despair. Even when
+much is said to them, they do not lose their temper, get angry, turn hostile, or
+become resistant, and they do not show anger, aversion, and displeasure.
 
 ### Little Influence and Great Influence
 
@@ -134,7 +146,8 @@ downfall state, a hell realm. If, when the body breaks up, after death, they are
 not reborn in a woeful state, a bad destination, a downfall state, a hell realm,
 but come back to the human state, then wherever they are reborn, they are of
 little influence. This is the method of practice that leads to little influence,
-student.
+student: someone is envious. They envy, resent, and hold on to envy about the
+gains, honor, respect, reverence, homage, and worship that others receive.
 
 "But here, student, some woman or man is not envious. They do not envy, resent,
 or hold on to envy about the gains, honor, respect, reverence, homage, and
@@ -143,7 +156,9 @@ undertaken, when the body breaks up, after death, they are reborn in a good
 destination, a heavenly world. If, when the body breaks up, after death, they
 are not reborn in a good destination, a heavenly world, but come back to the
 human state, then wherever they are reborn, they are of great influence. This is
-the method of practice that leads to great influence, student.
+the method of practice that leads to great influence, student: someone is not
+envious. They do not envy, resent, or hold on to envy about the gains, honor,
+respect, reverence, homage, and worship that others receive.
 
 ### Poverty and Wealth
 
@@ -154,7 +169,9 @@ breaks up, after death, they are reborn in a woeful state, a bad destination, a
 downfall state, a hell realm. If, when the body breaks up, after death, they are
 not reborn in a woeful state, a bad destination, a downfall state, a hell realm,
 but come back to the human state, then wherever they are reborn, they are poor.
-This is the method of practice that leads to poverty, student.
+This is the method of practice that leads to poverty, student: someone does not
+give food, drink, clothing, vehicles, garlands, scents, and ointments, beds,
+lodging, and lamps to renunciants or brahmins.
 
 "But here, student, some woman or man gives food, drink, clothing, vehicles,
 garlands, scents, and ointments, beds, lodging, and lamps to renunciants or
@@ -163,7 +180,8 @@ breaks up, after death, they are reborn in a good destination, a heavenly world.
 If, when the body breaks up, after death, they are not reborn in a good
 destination, a heavenly world, but come back to the human state, then wherever
 they are reborn, they are wealthy. This is the method of practice that leads to
-wealth, student.
+wealth, student: someone gives food, drink, clothing, vehicles, garlands,
+scents, and ointments, beds, lodging, and lamps to renunciants or brahmins.
 
 ### Low Family and High Family
 
@@ -177,7 +195,11 @@ state, a bad destination, a downfall state, a hell realm. If, when the body
 breaks up, after death, they are not reborn in a woeful state, a bad
 destination, a downfall state, a hell realm, but come back to the human state,
 then wherever they are reborn, they are born into a low family. This is the
-method of practice that leads to birth into a low family, student.
+method of practice that leads to birth into a low family, student: someone is
+stubborn and arrogant. They do not bow to those they should bow to, or rise for
+those they should rise for. They do not offer a seat to those who deserve a
+seat, or make way for those who deserve the way. They do not honor, respect,
+revere, or worship those they should honor, respect, revere, and worship.
 
 "But here, student, some woman or man is not stubborn and not arrogant. They bow
 to those they should bow to, and rise for those they should rise for. They offer
@@ -187,34 +209,46 @@ revere, and worship. Because of that action, so performed and so undertaken,
 when the body breaks up, after death, they are reborn in a good destination, a
 heavenly world. If, when the body breaks up, after death, they are not reborn in
 a good destination, a heavenly world, but come back to the human state, then
-wherever they are reborn, they are born into a high family. This is the method of practice that leads to birth into a high family, student.
+wherever they are reborn, they are born into a high family. This is the method of practice that leads to birth into a high family, student: someone is not
+stubborn and not arrogant. They bow to those they should bow to, and rise for
+those they should rise for. They offer a seat to those who deserve a seat, and
+make way for those who deserve the way. They honor, respect, revere, and worship
+those they should honor, respect, revere, and worship.
 
 ### Lack of Discernment and Great Discernment
 
 "Here, student, some woman or man goes to a renunciant or a brahmin and does not
-ask: 'Bhante, what is wholesome, and what is unwholesome? What is
-blameworthy, and what is blameless? What should be pursued, and what should not
-be pursued? What, when I do it, leads to my harm and dissatisfaction for a long
-time? Or what, when I do it, leads to my welfare and happiness for a long time?'
+ask: 'Bhante, what is wholesome, and what is unwholesome? What is blameworthy,
+and what is blameless? What should be pursued, and what should not be pursued?
+What, when I do it, leads to my harm and dissatisfaction for a long time? Or
+what, when I do it, leads to my welfare and satisfaction for a long time?'
 Because of that action, so performed and so undertaken, when the body breaks up,
 after death, they are reborn in a woeful state, a bad destination, a downfall
 state, a hell realm. If, when the body breaks up, after death, they are not
 reborn in a woeful state, a bad destination, a downfall state, a hell realm, but
 come back to the human state, then wherever they are reborn, they lack
 discernment. This is the method of practice that leads to a lack of discernment,
-student.
+student: someone goes to a renunciant or a brahmin and does not ask: 'Bhante,
+what is wholesome, and what is unwholesome? What is blameworthy, and what is
+blameless? What should be pursued, and what should not be pursued? What, when I
+do it, leads to my harm and dissatisfaction for a long time? Or what, when I do
+it, leads to my welfare and satisfaction for a long time?'
 
 "But here, student, some woman or man goes to a renunciant or a brahmin and
-asks: 'Bhante, what is wholesome, and what is unwholesome? What is
-blameworthy, and what is blameless? What should be pursued, and what should not
-be pursued? What, when I do it, leads to my harm and dissatisfaction for a long
-time? Or what, when I do it, leads to my welfare and happiness for a long
-time?' Because of that action, so performed and so undertaken, when the body
-breaks up, after death, they are reborn in a good destination, a heavenly world.
-If, when the body breaks up, after death, they are not reborn in a good
-destination, a heavenly world, but come back to the human state, then wherever
-they are reborn, they are of great discernment. This is the method of practice
-that leads to great discernment, student.
+asks: 'Bhante, what is wholesome, and what is unwholesome? What is blameworthy,
+and what is blameless? What should be pursued, and what should not be pursued?
+What, when I do it, leads to my harm and dissatisfaction for a long time? Or
+what, when I do it, leads to my welfare and satisfaction for a long time?'
+Because of that action, so performed and so undertaken, when the body breaks up,
+after death, they are reborn in a good destination, a heavenly world. If, when
+the body breaks up, after death, they are not reborn in a good destination, a
+heavenly world, but come back to the human state, then wherever they are reborn,
+they are of great discernment. This is the method of practice that leads to
+great discernment, student: someone goes to a renunciant or a brahmin and asks:
+'Bhante, what is wholesome, and what is unwholesome? What is blameworthy, and
+what is blameless? What should be pursued, and what should not be pursued? What,
+when I do it, leads to my harm and dissatisfaction for a long time? Or what,
+when I do it, leads to my welfare and satisfaction for a long time?'
 
 ### Action Divides Beings
 
@@ -253,7 +287,7 @@ refuge from this day for life."
 The fifth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (15)</summary>
+<summary>Words used in this translation (16)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
@@ -277,6 +311,8 @@ The fifth discourse is finished.
 <dd>Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
 <dt><dfn>unwholesome</dfn></dt>
@@ -293,7 +329,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn135-culakammavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `89fa9238`
+- **Text last revised:** 2026-12-25 · body version `a623a022`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20135) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -320,6 +356,7 @@ The fifth discourse is finished.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.

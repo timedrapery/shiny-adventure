@@ -88,9 +88,15 @@ for relishing and passion.
 
 'An empty village': bhikkhus, this is a name for the six internal sense gates.
 Bhikkhus, if a wise, competent, intelligent person examines it by way of the
-eye, it appears vacant, hollow, and empty. If they examine it by way of the
-ear, the nose, the tongue, the body, or the mind, it appears vacant, hollow,
-and empty.
+eye, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the ear, it appears vacant, hollow, and
+empty. Bhikkhus, if a wise, competent, intelligent person examines it by way of
+the nose, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the tongue, it appears vacant, hollow,
+and empty. Bhikkhus, if a wise, competent, intelligent person examines it by way
+of the body, it appears vacant, hollow, and empty. Bhikkhus, if a wise,
+competent, intelligent person examines it by way of the mind, it appears vacant,
+hollow, and empty.
 
 'Bandits who raid villages': bhikkhus, this is a name for the six external
 sense fields. Bhikkhus, the eye is struck by agreeable and disagreeable

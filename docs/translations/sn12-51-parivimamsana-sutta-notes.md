@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 12.51 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
   `scripts/vri_source.py`. 688 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 12.51 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 688 Pali words.
 - The Pali shortens the middle links, from becoming back to knowing, with
   `…pe…`. The English keeps them short and marks them with `…`, as SN 12.65
   does.
@@ -64,13 +67,22 @@ source-audit calls, and edition notes that govern it.
   feelings are pleasant and unpleasant at once. The reasons are in the
   [`adukkhamasukhavedanā` record](../../terms/minor/adukkhamasukha-vedana.json).
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each link from becoming back to putting-together
+  activities has its own question, answer, and practice.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-23.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

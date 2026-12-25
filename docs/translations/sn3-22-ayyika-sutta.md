@@ -29,12 +29,14 @@ years, at the end of her life, one hundred and twenty years old. My
 grandmother was dear to me, Bhante, and I loved her.
 
 "Bhante, if I could have kept my grandmother from dying by giving my finest
-elephant, I would have given my finest elephant to keep her from dying. If I
-could have kept her from dying by giving my finest horse, I would have given
-my finest horse. If I could have kept her from dying by giving my best
-village, I would have given my best village. If I could have kept her from
-dying by giving a part of my country, I would have given a part of my
-country."
+elephant, I would have given my finest elephant to keep my grandmother from
+dying. Bhante, if I could have kept my grandmother from dying by giving my
+finest horse, I would have given my finest horse to keep my grandmother from
+dying. Bhante, if I could have kept my grandmother from dying by giving my best
+village, I would have given my best village to keep my grandmother from dying.
+Bhante, if I could have kept my grandmother from dying by giving a part of my
+country, I would have given a part of my country to keep my grandmother from
+dying."
 
 ### All Beings Die
 
