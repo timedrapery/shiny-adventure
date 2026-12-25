@@ -67,10 +67,9 @@ and does not reappear: I do not say that end of the world can be known, seen,
 or reached by traveling. But, friend, I also do not say that one makes an end
 of dissatisfaction without reaching the end of the world.
 
-"For it is in this very fathom-long body, with its recognition and its
-thinking mind, that I describe the world, the origin of the world, the
-quenching of the world, and the method of practice that leads to the
-quenching of the world."
+"For it is in this very fathom-long body, with its recognition and its thinking
+mind, that I describe the world, the origin of the world, the quenching of the
+world, and the method of practice leading to the quenching of the world."
 
 > "The end of the world can never
 > be reached by traveling.

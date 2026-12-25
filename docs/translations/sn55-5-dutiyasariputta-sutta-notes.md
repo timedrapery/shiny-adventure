@@ -9,6 +9,9 @@ choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 55.5 as segmented in SuttaCentral's
   Bilara data (22 segments).
+- Source check, 2026-12-25: the Pali text of SN 55.5 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 138 Pali words.
 - Control surface: the repository's current term policy, especially
   `sotāpatti`, `sotāpanna`, `sappurisa`, `yoniso manasikāra`, and the eight
   path factors, together with the `…ti vuccati` frame governed in SN 12.15.
@@ -98,6 +101,13 @@ choices, source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The translation already gave the path in full both times. `Sāriputta` is back
+  wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -105,8 +115,11 @@ choices, source-audit calls, and edition notes that govern it.
 - Review result: the Buddha and Sāriputta exchange short, real questions and
   answers; the repeated definitions are preserved so the practical sequence
   can be heard and remembered.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

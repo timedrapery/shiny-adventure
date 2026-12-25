@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 51.13 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 51.13 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 251 Pali words.
 - Control surface: the repository's current term policy, especially `chanda`,
   `iddhipāda`, `vīmaṁsā`, `vīriya`, `citta`, `samādhi`, `ekaggatā`, `padhāna`,
   `sammappadhāna`, `kusala`, `akusala`, `pāpaka`, `bhāvanā`, and
@@ -67,11 +70,8 @@ The Pali writes the first round in full and abbreviates the other three with
 clause, the third from partway into the first clause, and the fourth after the
 first clause is complete.
 
-This edition marks the elisions with `...` at the points the source marks them
-rather than silently expanding all four rounds to full length. The alternative
-would produce a document four times longer than the discourse, in which the
-one thing the text does structurally -- state a formula once and then vary a
-single term -- becomes invisible.
+Since 2026-12-25 this edition writes all four rounds in full, as the other texts
+do.
 
 The peyyala does affect citation verification, but less than expected. The
 workflow plan records that a peyyala-bearing root text downgrades unmatched
@@ -153,14 +153,28 @@ whole.
 - `kāyasaṅkhāra`, `vacīsaṅkhāra`, and `cittasaṅkhāra` now read `what puts the body together`, `what puts speech together`, and `what puts the heart together`, in place of `body conditioner`, `verbal conditioner`, and `mind conditioner`. `padhānasaṅkhārā` in SN 51.13 now reads `the exertions that put it together`, and the DN 16 heading for `āyusaṅkhāra` now matches the body text, `force of vitality`. Earlier notes above keep the older wording as history.
 Wholesome `chanda` (right effort, the bases of power) now reads `wise wanting`, wanting something you can have right now, in place of `desire`. Unwholesome uses keep `desire`. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier decision recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The four right efforts use one wording in every text: `generates wise wanting
+  so that unarisen harmful, unwholesome qualities do not arise`, with the
+  effort, the energy, the heart, and the exertion repeated each time.
+- All four right efforts are written out for each of the four bases of power.
+  Three of the four rounds had been shortened with an ellipsis.
+- The closing line is translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Review result: each basis of power follows the same audible sequence, so the
   changed support stands out while the exertion refrain stays stable.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

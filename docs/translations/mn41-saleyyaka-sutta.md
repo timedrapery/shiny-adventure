@@ -29,23 +29,23 @@ brahmin village named Sālā.
 
 The brahmins and householders of Sālā heard: "Sirs, it seems the renunciant
 Gotama, a Sakyan son who went forth from a Sakyan clan, has arrived at Sālā
-while wandering in the land of the Kosalans with a large community of
-bhikkhus. He has this good reputation: 'That Blessed One is the arahant, the
-fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of
-the world, unsurpassed guide for those fit for training, teacher of gods and
-humans, awakened, blessed.' He has realized with his own higher knowing this
-world, with its devas, Māras, and Brahmās, this population with its
-renunciants and brahmins, its gods and humans, and he makes it known. He
-teaches a Dhamma that is good in the beginning, good in the middle, and good
-in the end, meaningful and well phrased. He proclaims a holy life that is
-entirely complete and pure. It is good to see such arahants."
+while wandering in the land of the Kosalans with a large community of bhikkhus.
+He has this good reputation: 'That Blessed One is the arahant, the fully
+awakened Buddha, accomplished in knowledge and conduct, holy, knower of the
+world, unsurpassed guide for those fit for training, teacher of gods and humans,
+awakened, blessed.' He has realized for himself with direct knowledge this world
+with its devas, Māras, and Brahmās, this generation with its renunciants and
+brahmins, its devas and humans, and he makes it known. He teaches a Dhamma that
+is good in the beginning, good in the middle, and good in the end, meaningful
+and well-phrased. He reveals a holy life that is completely full and pure. It is
+good to see such arahants."
 
-Then the brahmins and householders of Sālā went to the Buddha. Some bowed to
-the Buddha and sat down to one side. Some exchanged greetings with him and,
-when the friendly and polite conversation was over, sat down to one side. Some
+Then the brahmins and householders of Sālā went to the Buddha. Some bowed to the
+Buddha and sat down to one side. Some exchanged greetings with him. When the
+friendly and polite conversation was over, they sat down to one side. Some
 raised their joined palms toward the Buddha and sat down to one side. Some
-announced their name and clan in the Buddha's presence and sat down to one
-side. Some kept silent and sat down to one side.
+announced their name and clan in the Buddha's presence and sat down to one side.
+Some kept silent and sat down to one side.
 
 ### The Question
 
@@ -143,45 +143,45 @@ hell realm.
 by body, fourfold by speech, and threefold by mind.
 
 "And how, householders, is conduct in line with the Dhamma, balanced conduct,
-threefold by body? Here, householders, someone gives up taking life and
-abstains from taking life. They set aside rod and sword and live scrupulously
-and kindly, full of care for all living beings.
+threefold by body? Here, householders, someone gives up taking life and refrains
+from taking life. They set aside rod and sword and live scrupulously and kindly,
+full of care for all living beings.
 
-"They give up taking what is not given and abstain from taking what is not
-given. They do not take by theft the wealth and belongings of others, whether
-in the village or in the wilderness.
+"They give up taking what is not given and refrain from taking what is not
+given. They do not take by theft the wealth and belongings of others, whether in
+the village or in the wilderness.
 
-"They give up sexual misconduct and abstain from sexual misconduct. They do
-not have sex with women who are protected by their mother, father, mother and
-father, brother, sister, relatives, or clan, or who are protected by the
-Dhamma; with women who have a husband, or whose violation carries a penalty,
-or even with women garlanded as a sign of betrothal. That, householders, is
-how conduct in line with the Dhamma, balanced conduct, is threefold by body.
+"They give up sexual misconduct and refrain from sexual misconduct. They do not
+have sex with women who are protected by their mother, father, mother and
+father, brother, sister, relatives, or clan, or who are protected by the Dhamma;
+with women who have a husband, or whose violation carries a penalty, or even
+with women garlanded as a sign of betrothal. That, householders, is how conduct
+in line with the Dhamma, balanced conduct, is threefold by body.
 
 "And how, householders, is conduct in line with the Dhamma, balanced conduct,
 fourfold by speech? Here, householders, someone gives up false speech and
-abstains from false speech. They are summoned to a council, an assembly, a
-family meeting, a guild, or the royal court, and questioned as a witness:
-'Come, good man, say what you know.' Not knowing, they say, 'I do not know.'
-Knowing, they say, 'I know.' Not seeing, they say, 'I do not see.' Seeing,
-they say, 'I see.' So they do not knowingly speak falsely for their own sake,
-for the sake of another, or for some small gain.
+refrains from false speech. They are summoned to a council, an assembly, a
+family meeting, a guild, or the royal court, and questioned as a witness: 'Come,
+good man, say what you know.' Not knowing, they say, 'I do not know.' Knowing,
+they say, 'I know.' Not seeing, they say, 'I do not see.' Seeing, they say, 'I
+see.' So they do not knowingly speak falsely for their own sake, for the sake of
+another, or for some small gain.
 
-"They give up divisive speech and abstain from divisive speech. They do not
+"They give up divisive speech and refrain from divisive speech. They do not
 repeat in one place what they heard elsewhere to divide people here, or repeat
-here what they heard there to divide people there. So they reconcile the
-divided and support the united. They delight in harmony, love harmony, enjoy
-harmony, and speak words that make harmony.
+here what they heard there to divide people there. So they reconcile the divided
+and support the united. They delight in harmony, love harmony, enjoy harmony,
+and speak words that make harmony.
 
-"They give up harsh speech and abstain from harsh speech. They speak words
-that are gentle, pleasing to the ear, affectionate, going to the heart,
-courteous, agreeable, and liked by many.
+"They give up harsh speech and refrain from harsh speech. They speak words that
+are gentle, pleasing to the ear, affectionate, going to the heart, courteous,
+agreeable, and liked by many.
 
-"They give up idle chatter and abstain from idle chatter. They speak at the
+"They give up idle chatter and refrain from idle chatter. They speak at the
 proper time, speak what is true, speak what is beneficial, and speak in line
 with the Dhamma and the training. They speak words worth treasuring, at the
-proper time, with reasons, measured, and beneficial. That, householders, is
-how conduct in line with the Dhamma, balanced conduct, is fourfold by speech.
+proper time, with reasons, measured, and beneficial. That, householders, is how
+conduct in line with the Dhamma, balanced conduct, is fourfold by speech.
 
 "And how, householders, is conduct in line with the Dhamma, balanced conduct,
 threefold by mind? Here, householders, someone is not covetous. They do not
@@ -207,63 +207,195 @@ death, are reborn in a good destination, a heavenly world.
 ### Where It Can Lead
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of well-to-do aristocrats!' It is possible that, when the body
-breaks up, after death, they will be reborn in the company of well-to-do
-aristocrats. Why is that? Because their conduct is in line with the Dhamma and
-balanced.
-
-"Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of well-to-do brahmins … well-to-do householders!' It is possible
-that, when the body breaks up, after death, they will be reborn in the company
-of well-to-do householders. Why is that? Because their conduct is in line with
-the Dhamma and balanced.
-
-"Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of the devas of the Four Great Kings!' It is possible that, when
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the wealthy notables of the ruling nobles!' It is possible that, when
 the body breaks up, after death, they will be reborn in the company of the
-devas of the Four Great Kings. Why is that? Because their conduct is in line
-with the Dhamma and balanced.
+wealthy notables of the ruling nobles. Why is that? Because their conduct is in
+line with the Dhamma and balanced.
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of the devas of the Thirty-Three … the Yāma devas … the Contented
-devas … the devas Delighting in Creation … the devas who Control What Others
-Create … the devas of Brahmā's company!' It is possible that, when the body
-breaks up, after death, they will be reborn in the company of the devas of
-Brahmā's company. Why is that? Because their conduct is in line with the
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the wealthy notables of the brahmins!' It is possible that, when the
+body breaks up, after death, they will be reborn in the company of the wealthy
+notables of the brahmins. Why is that? Because their conduct is in line with the
 Dhamma and balanced.
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of the Radiant devas!' It is possible that, when the body breaks
-up, after death, they will be reborn in the company of the Radiant devas. Why
-is that? Because their conduct is in line with the Dhamma and balanced.
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the wealthy notables of the householders!' It is possible that, when
+the body breaks up, after death, they will be reborn in the company of the
+wealthy notables of the householders. Why is that? Because their conduct is in
+line with the Dhamma and balanced.
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, when the body breaks up, after death, I were reborn in
-the company of the devas of Limited Radiance … the devas of Limitless Radiance
-… the devas of Streaming Radiance … the devas of Limited Beauty … the devas of
-Limitless Beauty … the devas of Full Beauty … the devas of Abundant Fruit …
-the Aviha devas … the Atappa devas … the Sudassa devas … the Sudassī devas …
-the Akaniṭṭha devas … the devas who have reached the base of infinite space …
-the devas who have reached the base of infinite knowing … the devas who
-have reached the base of nothingness … the devas who have reached the base of
-neither-recognition-nor-non-recognition!' It is possible that, when the body
-breaks up, after death, they will be reborn in the company of the devas who
-have reached the base of neither-recognition-nor-non-recognition. Why is that?
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of the Four Great Kings!' It is possible that, when the
+body breaks up, after death, they will be reborn in the company of the devas of
+the Four Great Kings. Why is that? Because their conduct is in line with the
+Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of the Thirty-Three!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of the
+Thirty-Three. Why is that? Because their conduct is in line with the Dhamma and
+balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Yāma devas!' It is possible that, when the body breaks up, after
+death, they will be reborn in the company of the Yāma devas. Why is that?
 Because their conduct is in line with the Dhamma and balanced.
 
 "Householders, someone whose conduct is in line with the Dhamma and balanced
-might wish: 'If only, with the wearing away of the outflows, I might realize
-for myself with higher knowing release of heart and release through
-discernment, both free of outflows, and enter and live in them here and now!'
-It is possible that, with the wearing away of the outflows, they will realize
-for themselves with higher knowing release of heart and release through
-discernment, both free of outflows, and enter and live in them here and now.
-Why is that? Because their conduct is in line with the Dhamma and balanced."
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Contented devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Contented devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas Delighting in Creation!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas
+Delighting in Creation. Why is that? Because their conduct is in line with the
+Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas who Control What Others Create!' It is possible that, when
+the body breaks up, after death, they will be reborn in the company of the devas
+who Control What Others Create. Why is that? Because their conduct is in line
+with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Brahmā's company!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Brahmā's company. Why is that? Because their conduct is in line with the Dhamma
+and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Radiant devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Radiant devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Limited Radiance!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Limited Radiance. Why is that? Because their conduct is in line with the Dhamma
+and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Limitless Radiance!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Limitless Radiance. Why is that? Because their conduct is in line with the
+Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Streaming Radiance!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Streaming Radiance. Why is that? Because their conduct is in line with the
+Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Limited Beauty!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Limited Beauty. Why is that? Because their conduct is in line with the Dhamma
+and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Limitless Beauty!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Limitless Beauty. Why is that? Because their conduct is in line with the Dhamma
+and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Full Beauty!' It is possible that, when the body breaks
+up, after death, they will be reborn in the company of the devas of Full Beauty.
+Why is that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas of Abundant Fruit!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas of
+Abundant Fruit. Why is that? Because their conduct is in line with the Dhamma
+and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Aviha devas!' It is possible that, when the body breaks up, after
+death, they will be reborn in the company of the Aviha devas. Why is that?
+Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Atappa devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Atappa devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Sudassa devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Sudassa devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Sudassī devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Sudassī devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the Akaniṭṭha devas!' It is possible that, when the body breaks up,
+after death, they will be reborn in the company of the Akaniṭṭha devas. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas who have reached the sphere of boundless space!' It is
+possible that, when the body breaks up, after death, they will be reborn in the
+company of the devas who have reached the sphere of boundless space. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas who have reached the sphere of boundless knowing!' It is
+possible that, when the body breaks up, after death, they will be reborn in the
+company of the devas who have reached the sphere of boundless knowing. Why is
+that? Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas who have reached the sphere of nothingness!' It is possible
+that, when the body breaks up, after death, they will be reborn in the company
+of the devas who have reached the sphere of nothingness. Why is that? Because
+their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, when the body breaks up, after death, I were reborn in the
+company of the devas who have reached the sphere of
+neither-recognition-nor-non-recognition!' It is possible that, when the body
+breaks up, after death, they will be reborn in the company of the devas who have
+reached the sphere of neither-recognition-nor-non-recognition. Why is that?
+Because their conduct is in line with the Dhamma and balanced.
+
+"Householders, someone whose conduct is in line with the Dhamma and balanced
+might wish: 'If only, with the wearing away of the outflows, I might realize for
+myself with direct knowledge, in this very life, the release of heart and the
+release through discernment that are free of outflows, and enter them and live
+in them!' It is possible that, with the wearing away of the outflows, they will
+realize for themselves with direct knowledge, in this very life, the release of
+heart and the release through discernment that are free of outflows, and enter
+them and live in them. Why is that? Because their conduct is in line with the
+Dhamma and balanced."
 
 ### Going for Refuge
 

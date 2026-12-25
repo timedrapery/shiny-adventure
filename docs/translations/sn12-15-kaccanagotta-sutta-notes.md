@@ -9,6 +9,9 @@ choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 12.15 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 12.15 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 144 Pali words.
 - Control surface: the repository's current term policy, especially `diṭṭhi`,
   `upādāna`, `anusaya`, `avijjā`, `saṅkhārā`, `viññāṇa`, `vedanā`, `taṇhā`,
   `paññā`, and the standard dependent-arising chain.
@@ -139,6 +142,19 @@ choices, source-audit calls, and edition notes that govern it.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Yathābhūtaṃ sammappaññāya passato` is `for someone who sees with right
+  discernment as it has come to be`. The earlier version said `truly sees`.
+- `Dukkhameva uppajjamānaṃ uppajjati` is now what the person has no doubt about,
+  as in the Pali. It had been a separate statement.
+- `Atthitā` and `natthitā` are `the view of existence` and `the view of
+  non-existence` in the first sentence too.
+- The chain uses the shared house wording. `Kaccāna` is back wherever the Buddha
+  says it, and `eternalism` and other added labels stay out of the translation.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -149,8 +165,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Plain-English follow-up: the opening now names the two opposing views as
   `that things exist` and `that they do not`, preserving atthitā/natthitā
   while removing the abstract `duality of existence` phrase.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

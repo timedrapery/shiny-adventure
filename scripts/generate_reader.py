@@ -230,6 +230,30 @@ def glossary_abbreviations_for_page(
     return sorted(found, key=lambda item: item[0].casefold())
 
 
+def keep_phrases_on_one_line(
+    body: str,
+    abbreviations: list[tuple[str, str]],
+) -> str:
+    """Join a glossary phrase that a wrapped source line has split.
+
+    The abbreviation extension matches one line at a time, so `final` at the
+    end of a line and `nibbāna` at the start of the next got no definition.
+    Only a plain wrap is joined. A paragraph break, a quoted line, and a line
+    that ends with a hard break stay as they are.
+    """
+    for term, _gloss in abbreviations:
+        parts = term.split()
+        if len(parts) < 2:
+            continue
+        pattern = r"(?: |(?<! )\n[ \t]*)".join(re.escape(part) for part in parts)
+        body = re.sub(
+            rf"(?<!\w){pattern}(?!\w)",
+            lambda match: " ".join(match.group().split()),
+            body,
+        )
+    return body
+
+
 def select_glossary_matches(
     body: str,
     entries,
@@ -736,7 +760,10 @@ def render_sutta_page(
         lines.extend(render_guide(guide, glossary))
     else:
         lines.append(intro.strip() if intro else DEFAULT_INTRO)
-    lines.extend(["", "## Translation", "", present_verse(body), ""])
+    lines.extend([
+        "", "## Translation", "",
+        keep_phrases_on_one_line(present_verse(body), abbreviations), "",
+    ])
     lines.extend(render_terms_panel(entries))
     if feedback_enabled:
         manifest = feedback_manifest(

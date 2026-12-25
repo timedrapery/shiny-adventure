@@ -7,7 +7,7 @@
 
 *Snp 1.11, the Vijaya Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 323 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 332 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -37,7 +37,7 @@ anyone.
 > Joined together with bones and tendons,
 > plastered with skin and flesh,
 > covered over by the outer skin,
-> the body is not seen as it really is.
+> the body is not seen as it has come to be.
 
 ### What It Is Full Of
 
@@ -83,7 +83,7 @@ anyone.
 > Having heard the Buddha's words,
 > a discerning bhikkhu here
 > fully understands it,
-> for they see it as it really is.
+> for they see it as it has come to be.
 >
 > "As this is, so is that.
 > As that is, so is this."
@@ -106,6 +106,8 @@ anyone.
 > if someone thinks to praise themselves
 > or to look down on another,
 > what is that but not seeing?
+
+The eleventh discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (6)</summary>
@@ -130,7 +132,7 @@ anyone.
 
 - **Pali text:** Khuddakanikāya, Suttanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/snp1-11-vijaya-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `3c73d530`
+- **Text last revised:** 2026-12-25 · body version `ab743702`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Snp%201.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

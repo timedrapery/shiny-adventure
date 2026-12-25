@@ -63,6 +63,14 @@ source-audit calls, and edition notes that govern it.
   companion is the worst outcome there is.
 - It pairs with MN 21 on speech that is gentle and speech that is harsh.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `May the Buddha remember me as a lay follower gone for refuge` is now `Let the
+  Buddha remember me as a lay follower who has gone for refuge`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 18 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 18 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,441 Pali words.
 - Control surface: the repository's current term policy, especially
   `phassa`, `vedanā`, `saññā`, `sañjānāti`, `vitakka`, `papañca`,
   `papañcasaññāsaṅkhā`, `viññāṇa`, `anusaya`, `kāma`, `bhava`, and `nidāna`.
@@ -120,6 +123,30 @@ source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The passages that the earlier version reported in a few words are now said in
+  full: the Buddha tells the bhikkhus about Daṇḍapāṇi, the bhikkhus repeat the
+  summary to Mahākaccāna and to the Buddha, Mahākaccāna praises the Buddha, and
+  the bhikkhus answer him.
+- The six sense gates are each written out. The earlier version said `The same
+  pattern applies` for four of them.
+- `Paṭighānusaya` is `the underlying tendencies to resistance`. It had been
+  `aversion`, which is the word for `dosa`.
+- `Sugata` is `Sugata`. It had been `Fortunate One`. `Pāpakā akusalā` is
+  `harmful, unwholesome`.
+- `Paññatti` is `what is called`, and `paññāpessati` is `point out`. They had
+  been `designate`.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `alms round` is now `almsround`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -131,8 +158,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Governed wording left unchanged: `recognitions and notions of proliferation
   sweep over a person` and the repeated `possible to designate` sequence
   remain controlling phrase language rather than local paraphrase targets.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -28,7 +28,7 @@ this life and the good of the life to come?"
 "There is, great king, one quality that secures both kinds of good, the good
 of this life and the good of the life to come."
 
-"But what is that one quality, bhante?"
+"But what is that one quality, Bhante?"
 
 "Heedfulness, great king, is the one quality that secures both kinds of good,
 the good of this life and the good of the life to come.

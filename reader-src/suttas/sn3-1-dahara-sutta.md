@@ -7,7 +7,7 @@
 
 *SN 3.1, the Dahara Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 700 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 709 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -24,12 +24,12 @@ for refuge.
 
 ### Four Not to Look Down On
 
-So I have heard.
+So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's monastery. Then King Pasenadi of Kosala went to the Buddha
-and exchanged greetings and polite conversation with him, then sat to one
-side and said to the Buddha:
+Anāthapiṇḍika's monastery. Then King Pasenadi of Kosala went to the Buddha and
+exchanged greetings with him. When the friendly and polite conversation was
+over, he sat down to one side. Sitting there, he said to the Buddha:
 
 "Does Master Gotama also claim to have awoken to the unsurpassed full
 awakening?"
@@ -122,16 +122,16 @@ with contempt as young."
 
 When this was said, King Pasenadi of Kosala said to the Buddha:
 
-"Excellent, bhante! Excellent, bhante!
+"Excellent, Bhante! Excellent, Bhante!
 
 Just as if someone were to set upright what had been overturned, reveal what
 was hidden, point out the way to someone who was lost, or hold up an oil lamp
 in the dark so that those with eyes could see forms, so too the Buddha has made
 the Dhamma clear in many ways.
 
-I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus.
-May the Buddha remember me as a lay follower gone for refuge from this
-day for life."
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let
+the Buddha remember me as a lay follower who has gone for refuge from this day
+for life."
 
 The first discourse is finished.
 
@@ -140,7 +140,7 @@ The first discourse is finished.
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
-<dt><dfn>bhante</dfn></dt>
+<dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
@@ -170,7 +170,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-1-dahara-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `3fd99799`
+- **Text last revised:** 2026-12-25 · body version `640532f3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -187,7 +187,7 @@ The first discourse is finished.
 
 
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.

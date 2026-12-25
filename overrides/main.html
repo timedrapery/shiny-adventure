@@ -1,5 +1,20 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+{{ super() }}
+<script>
+  // The reader has one public home. The project address sends visitors to the
+  // same page there and keeps the passage they asked for.
+  if (location.hostname === "timedrapery.github.io") {
+    location.replace(
+      "https://readings.brickwallunlimited.com" +
+      location.pathname.replace(/^\/shiny-adventure/, "") +
+      location.search + location.hash
+    );
+  }
+</script>
+{% endblock %}
+
 {% block header %}
 <div class="brickwall-masthead">
   <div class="brickwall-masthead__inner">

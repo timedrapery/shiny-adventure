@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of Snp 1.8 as segmented in SuttaCentral's
   Bilara data (`snp1.8:0.1` to `snp1.8:10.5`), fetched from the upstream
   Bilara root.
+- Source check, 2026-12-25: the Pali text of Snp 1.8 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Khuddakanikāya, Suttanipātapāḷi), read through
+  `scripts/vri_source.py`. 140 Pali words.
 - Control surfaces: MN 7 for `mettā` as `friendliness` and for boundless
   pervasion; Dhp 21-32 for the verse register; the `mettā`, `sati`, `sīla`,
   `diṭṭhi`, and `kāma` records.
@@ -82,14 +85,24 @@ later Sutta Nipāta discourses unless their notes record a reason to differ.
 - The last verse turns the practice toward release: friendliness done with
   remembering, without clinging to views, leads beyond rebirth.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The last line is `they surely never again come to lie in a womb`. `Na hi jātu`
+  is stronger than the earlier `do not`.
+- The closing line uses the shared wording.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the segmented Pali; every verse from 1 to 10
   is rendered, and the close is kept.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

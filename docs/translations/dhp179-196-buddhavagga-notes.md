@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of Dhp 179-196 as segmented in SuttaCentral's
   Bilara data (`dhp179:0.1` to `dhp196:6`), fetched from the upstream Bilara
   root.
+- Source check, 2026-12-25: the Pali text of Dhp 179-196 in the Chaṭṭha
+  Saṅgāyana edition (VRI, Khuddakanikāya, Dhammapadapāḷi), read through
+  `scripts/vri_source.py`. 203 Pali words.
 - Control surfaces: Dhp 21-32 and Dhp 273-289 for the Dhammapada framing and
   verse register; SN 56.11 for the four noble truths; the `taṇhā`, `khanti`,
   `pāṭimokkha`, `adhicitta`, `saraṇa`, `kāma`, `papañca`, `nibbuta`, and
@@ -86,14 +89,25 @@ chapter, and is not translated.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `sīla` now reads `habits` where it fits best, often `good habits` where the text praises it, with `conduct` kept where it reads better. How you conduct yourself is often your habit. `adhisīla` is `higher habits` and `adhicitta` is `higher heart`. Other words rendered `conduct` (`caraṇa`, `samācāra`, `duccarita`) are unchanged. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every verse was compared with the Chaṭṭha Saṅgāyana text.
+- Verse 183 says `purifying your own heart`, for `sacitta`. It had been `mind`,
+  against the house term `heart` for `citta`.
+- The verse lines are not changed in any other place. House rule: verse is never
+  reworded only to make it easier.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the segmented Pali; every verse from 179 to
   196 is rendered, and the chapter close is kept.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

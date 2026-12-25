@@ -33,10 +33,10 @@ your body.
 At one time the Buddha was staying near Vesālī, in the Great Wood, at the Hall
 with the Peaked Roof.
 
-Then in the late afternoon the Buddha came out of seclusion and went to the
-sick room. The Buddha saw a certain bhikkhu who was weak and sick. When he had
-seen him, he sat down on the seat prepared for him. Then the Buddha said to
-the bhikkhus:
+Then in the late afternoon the Buddha came out of retreat and went to the sick
+room. The Buddha saw a certain bhikkhu who was weak and sick. When he had seen
+him, he sat down on the seat prepared for him. Then the Buddha said to the
+bhikkhus:
 
 ### What Not to Lose
 
@@ -56,14 +56,13 @@ What five? Here, bhikkhus:
 
 Bhikkhus, when these five things do not leave a bhikkhu who is weak and sick,
 this can be expected of him: 'Before long, with the wearing away of the
-outflows, he will realize for himself with direct knowledge the release of
-heart and release through discernment, both free of outflows, and will enter
+outflows, he will realize for himself with direct knowledge the release of heart and release through discernment, both free of outflows, and will enter
 and live in it in this very life.'"
 
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (11)</summary>
+<summary>Words used in this translation (10)</summary>
 <dl>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
@@ -81,8 +80,6 @@ The first discourse is finished.
 <dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
 <dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>wearing away</dfn></dt>
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>world</dfn></dt>
@@ -95,7 +92,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-121-gilana-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `ba1c2a6d`
+- **Text last revised:** 2026-12-25 · body version `210213ea`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -119,6 +116,5 @@ The first discourse is finished.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

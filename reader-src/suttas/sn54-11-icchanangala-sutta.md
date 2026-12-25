@@ -7,7 +7,7 @@
 
 *SN 54.11, the Icchānaṅgala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 431 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 674 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -38,11 +38,11 @@ the one who brought almsfood.
 
 ### What to Tell People Who Ask
 
-Then, when the three months had passed, the Buddha came out of seclusion and
-said to the bhikkhus:
+Then, when the three months had passed, the Buddha came out of retreat and said
+to the bhikkhus:
 
-"Bhikkhus, wanderers of other sects might ask you: 'Friends, in what abiding
-did the renunciant Gotama mostly spend the rains?' If they ask you this,
+"Bhikkhus, wanderers of other traditions might ask you: 'Friends, in what
+abiding did the renunciant Gotama mostly spend the rains?' If they ask you this,
 bhikkhus, you should answer those wanderers: 'Friends, the Buddha mostly spent
 the rains in the collectedness of remembering while breathing in and out.'
 
@@ -56,9 +56,47 @@ the rains in the collectedness of remembering while breathing in and out.'
 "Breathing in short, I know: 'I breathe in short.' Breathing out short, I
 know: 'I breathe out short.'
 
-"I know: 'Breathing in, I will experience the whole body.' ... I know:
-'Breathing in, I will observe relinquishment.' I know: 'Breathing out, I will
-observe relinquishment.'
+"I know: 'Breathing in, I will experience the whole body.' I know: 'Breathing
+out, I will experience the whole body.'
+
+"I know: 'Breathing in, I will calm what puts the body together.' I know:
+'Breathing out, I will calm what puts the body together.'
+
+"I know: 'Breathing in, I will experience joy.' I know: 'Breathing out, I will
+experience joy.'
+
+"I know: 'Breathing in, I will experience satisfaction.' I know: 'Breathing out,
+I will experience satisfaction.'
+
+"I know: 'Breathing in, I will experience what puts the heart together.' I know:
+'Breathing out, I will experience what puts the heart together.'
+
+"I know: 'Breathing in, I will calm what puts the heart together.' I know:
+'Breathing out, I will calm what puts the heart together.'
+
+"I know: 'Breathing in, I will experience the heart.' I know: 'Breathing out, I
+will experience the heart.'
+
+"I know: 'Breathing in, I will gladden the heart.' I know: 'Breathing out, I
+will gladden the heart.'
+
+"I know: 'Breathing in, I will bring the heart to collectedness.' I know:
+'Breathing out, I will bring the heart to collectedness.'
+
+"I know: 'Breathing in, I will release the heart.' I know: 'Breathing out, I
+will release the heart.'
+
+"I know: 'Breathing in, I will observe impermanence.' I know: 'Breathing out, I
+will observe impermanence.'
+
+"I know: 'Breathing in, I will observe fading.' I know: 'Breathing out, I will
+observe fading.'
+
+"I know: 'Breathing in, I will observe quenching.' I know: 'Breathing out, I
+will observe quenching.'
+
+"I know: 'Breathing in, I will observe relinquishment.' I know: 'Breathing out,
+I will observe relinquishment.'
 
 ### A Noble Abiding
 
@@ -72,20 +110,22 @@ goal and who are still aspiring to the unsurpassed security from the yoke. For
 them, when the collectedness of remembering while breathing in and out is
 developed and cultivated, it leads to the wearing away of the outflows.
 
-"And there are bhikkhus who are arahants, whose outflows are worn away, who
-have lived the holy life, done what had to be done, laid down the burden,
-reached the goal, worn away the fetters of becoming, and are rightly released
-through final knowledge. For them, when the collectedness of remembering while
-breathing in and out is developed and cultivated, it leads to living in
-satisfaction in this very life, and to remembering and clear knowing.
+"And there are bhikkhus who are arahants, whose outflows are worn away, who have
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and are released through
+right knowledge. For them, when the collectedness of remembering while breathing
+in and out is developed and cultivated, it leads to living in satisfaction in
+this very life, and to remembering and clear knowing.
 
 "Bhikkhus, if anything can rightly be called 'a noble abiding', 'a divine
 abiding', and 'the Tathāgata's abiding', it is the collectedness of
 remembering while breathing in and out that can rightly be called 'a noble
 abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 
+The first discourse is finished.
+
 <details class="reader-terms">
-<summary>Words used in this translation (18)</summary>
+<summary>Words used in this translation (22)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
@@ -101,14 +141,22 @@ abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 <dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>fading</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
+<dt><dfn>joy</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
+<dt><dfn>quenching</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>relinquishment</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vossagga&quot; — letting go, in the sense of releasing a hold rather than pushing something away.</dd>
 <dt><dfn>remembering</dfn></dt>
@@ -131,7 +179,7 @@ abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn54-11-icchanangala-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `e03a8d3b`
+- **Text last revised:** 2026-12-25 · body version `4010b9ec`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2054.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -154,10 +202,14 @@ abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
+*[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
+*[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[relinquishment]: This project's rendering of "vossagga" — letting go, in the sense of releasing a hold rather than pushing something away.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

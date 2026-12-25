@@ -27,11 +27,11 @@ of remembering: the body, feeling, the heart, and things, watched closely.
 
 ### The Quail and the Hawk
 
-"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and
-seized it. As the hawk carried it off, the quail lamented: 'It is just our bad
-luck, our lack of merit, that we wandered outside our own range, into someone
-else's territory. If today we had kept to our own range, the territory of our
-fathers, this hawk would have been no match for me in a fight.'
+"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and seized
+it. As the hawk carried it off, the quail lamented: 'It is just our bad luck,
+our lack of benefit, that we wandered outside our own range, into someone else's
+territory. If today we had kept to our own range, the territory of our fathers,
+this hawk would have been no match for me in a fight.'
 
 "'But, quail, what is your own range, the territory of your fathers?'
 
@@ -86,12 +86,10 @@ It is the four establishments of remembering. What four?
 ardent, with clear knowing, with remembering, and with coveting and distress
 about the world put aside.
 
-"They remain observing feeling in relation to feeling, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+"They remain observing feeling in relation to feeling, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
-"They remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+"They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
 "They remain observing things among things, ardent, with clear knowing, with
@@ -115,7 +113,7 @@ The sixth discourse is finished.
 <dt><dfn>establishments of remembering</dfn></dt>
 <dd>The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>remembering</dfn></dt>
@@ -130,7 +128,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn47-6-sakunagghi-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `ab05d478`
+- **Text last revised:** 2026-12-25 · body version `13a68c20`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2047.6) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -151,7 +149,7 @@ The sixth discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

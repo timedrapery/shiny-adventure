@@ -7,7 +7,7 @@
 
 *AN 1.49-52, the Pabhassara Suttas — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 1 min · 137 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 1 min · 141 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -41,19 +41,18 @@ The tenth discourse is finished.
 
 ### AN 1.51
 
-"Bhikkhus, this mind is luminous. And it is corrupted by visiting
-corruptions. The unlearned ordinary person does not understand this as it
-really is. That is why I say that for the unlearned ordinary person there is
-no development of the mind."
+"Bhikkhus, this mind is luminous. And it is corrupted by visiting corruptions.
+The unlearned ordinary person does not discern this as it has come to be. That
+is why I say that for the unlearned ordinary person there is no development of
+the mind."
 
 The first discourse is finished.
 
 ### AN 1.52
 
-"Bhikkhus, this mind is luminous. And it is freed from visiting
-corruptions. The learned noble disciple understands this as it really is.
-That is why I say that for the learned noble disciple there is development
-of the mind."
+"Bhikkhus, this mind is luminous. And it is freed from visiting corruptions. The
+learned noble disciple discerns this as it has come to be. That is why I say
+that for the learned noble disciple there is development of the mind."
 
 The second discourse is finished.
 
@@ -74,7 +73,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an1-49-52-pabhassara-suttas-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c698b614`
+- **Text last revised:** 2026-12-25 · body version `dfc68d42`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%201.49-52) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

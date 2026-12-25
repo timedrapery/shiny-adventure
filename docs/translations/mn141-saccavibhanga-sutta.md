@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 141 Translation Notes](mn141-saccavibhanga-sutta-notes.md)
 - Source basis: the Pali text of MN 141 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `ariyasacca` is rendered `noble
   truth`; `dukkha` is rendered `dissatisfaction`; `samudaya` is rendered
   `origin`; `nirodha` is rendered `quenching`; `magga` is rendered `path`;
@@ -37,35 +38,43 @@ The Buddha said this:
 
 ### The Buddha Points to Sāriputta and Moggallāna
 
-"Bhikkhus, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
-arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
-or
-Māra or Brahmā or anyone in the world. That is:
-the explaining, teaching, laying out, establishing, opening up, analyzing, and
-making clear of the four noble truths.
+"At Isipatana, in the Deer Park near Bārāṇasī, bhikkhus, the Tathāgata, the
+arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of Dhamma,
+which cannot be rolled back by any renunciant or brahmin or deva or Māra or
+Brahmā or anyone in the world. That is: the explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the four noble truths.
 
-And which four?
+What four?
 
 The explaining, teaching, laying out, establishing, opening up, analyzing, and
-making clear of the noble truth of dissatisfaction, the noble truth of the
-origin of dissatisfaction, the noble truth of the quenching of dissatisfaction,
-and the noble truth of how to quench dissatisfaction again.
+making clear of the noble truth of dissatisfaction. The explaining, teaching,
+laying out, establishing, opening up, analyzing, and making clear of the noble
+truth of the origin of dissatisfaction. The explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the noble truth of the
+quenching of dissatisfaction. The explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the noble truth of the
+method of practice leading to the quenching of dissatisfaction.
 
-Bhikkhus, stay close to Sāriputta and Moggallāna. Keep company with them.
-Those wise bhikkhus support their companions in the holy life.
+At Isipatana, in the Deer Park near Bārāṇasī, bhikkhus, the Tathāgata, the
+arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of Dhamma,
+which cannot be rolled back by any renunciant or brahmin or deva or Māra or
+Brahmā or anyone in the world. That is: the explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of these four noble
+truths.
 
-Sāriputta is like someone who brings a child into the world, and Moggallāna is
-like someone who raises that child.
+Stay close to Sāriputta and Moggallāna, bhikkhus. Keep company with Sāriputta
+and Moggallāna, bhikkhus. They are wise bhikkhus who support their companions in
+the holy life.
 
-Sāriputta trains people in the fruit of stream-entry, and Moggallāna in the
-highest aim.
+Sāriputta, bhikkhus, is like a mother who gives birth. Moggallāna is like
+someone who nurses the child that has been born. Sāriputta, bhikkhus, trains
+people in the fruit of stream-entry, and Moggallāna in the highest aim.
 
-Bhikkhus, Sāriputta is able to explain, teach, lay out, establish, open up,
+Sāriputta, bhikkhus, is able to explain, teach, lay out, establish, open up,
 analyze, and make clear the four noble truths in detail."
 
-That is what the Buddha said. After saying this, the Buddha rose from his seat
-and entered his dwelling.
+That is what the Buddha said. When the Sugata had said this, he rose from his
+seat and entered his dwelling.
 
 ### Sāriputta Begins the Analysis
 
@@ -78,85 +87,111 @@ bhikkhus:
 
 Venerable Sāriputta said this:
 
-"Friends, at Isipatana, in the Deer Park near Bārāṇasī, the Tathāgata, the
-arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of
-Dhamma. That wheel cannot be rolled back by any renunciant or brahmin or deva
-or
-Māra or Brahmā or anyone in the world. That is:
-the explaining, teaching, laying out, establishing, opening up, analyzing, and
-making clear of the four noble truths.
+"At Isipatana, in the Deer Park near Bārāṇasī, friends, the Tathāgata, the
+arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of Dhamma,
+which cannot be rolled back by any renunciant or brahmin or deva or Māra or
+Brahmā or anyone in the world. That is: the explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the four noble truths.
 
-And which four?
+What four?
+
+The explaining, teaching, laying out, establishing, opening up, analyzing, and
+making clear of the noble truth of dissatisfaction. The explaining, teaching,
+laying out, establishing, opening up, analyzing, and making clear of the noble
+truth of the origin of dissatisfaction. The explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the noble truth of the
+quenching of dissatisfaction. The explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of the noble truth of the
+method of practice leading to the quenching of dissatisfaction.
 
 ### The Noble Truth of Dissatisfaction
 
-And what is the noble truth of dissatisfaction, friends?
+And what, friends, is the noble truth of dissatisfaction?
 
 Birth is dissatisfaction. Aging is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction. Wanting
-something and not getting it is also dissatisfaction. In brief, the
-five grasped-at heaps are dissatisfaction.
+something and not getting it is also dissatisfaction. In brief, the five
+grasped-at heaps are dissatisfaction.
 
-And what is birth, friends?
+And what, friends, is birth?
 
-Whatever birth, being born, descent, appearance, manifestation of the heaps,
-and obtaining of the fields there is for the various beings in the various
-classes of beings: this is called birth.
+Whatever birth, being born, descent, appearance, manifestation of the heaps, and
+obtaining of the sense gates there is for the various beings in the various
+classes of beings: this, friends, is called birth.
 
-And what is aging, friends?
+And what, friends, is aging?
 
-Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
-of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called aging.
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling of
+skin, decline of life, and maturing of the faculties there is for the various
+beings in the various classes of beings: this, friends, is called aging.
 
-And what is death, friends?
+And what, friends, is death?
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
-time-ending, breakup of the heaps, laying down of the corpse, and cutting off
-of the life faculty there is for the various beings in the various classes of
-beings: this is called death.
+time-ending, breakup of the heaps, laying down of the corpse, and cutting off of
+the life faculty there is for the various beings from the various classes of
+beings: this, friends, is called death.
 
-And what is sorrow, friends?
+And what, friends, is sorrow?
 
-When someone is affected by some loss or struck by some dissatisfying thing,
-the sorrowing, grieving, inner sorrow, and inner grief that arise: this is
-called sorrow.
+Whatever sorrow, sorrowing, sorrowfulness, inner sorrow, and deep inner sorrow
+there is in someone who has met with one loss or another, who has been touched
+by one dissatisfying thing or another: this, friends, is called sorrow.
 
-And what is lamentation, friends?
+And what, friends, is lamentation?
 
-When someone is affected by some loss or struck by some dissatisfying thing,
-the crying out, lamenting, and wailing that arise: this is called lamentation.
+Whatever crying, lamenting, act of crying, act of lamenting, state of crying,
+and state of lamenting there is in someone who has met with one loss or another,
+who has been touched by one dissatisfying thing or another: this, friends, is
+called lamentation.
 
-And what is pain, friends?
+And what, friends, is pain?
 
-Whatever bodily pain, bodily unpleasantness, or painful unpleasant feeling born
-of body-contact there is: this is called pain.
+Whatever bodily pain, bodily unpleasantness, and painful, unpleasant feeling
+born of body-contact there is: this, friends, is called pain.
 
-And what is distress, friends?
+And what, friends, is distress?
 
-Whatever mental pain, mental unpleasantness, or painful unpleasant feeling born
-of mind-contact there is: this is called distress.
+Whatever mental pain, mental unpleasantness, and painful, unpleasant feeling
+born of mind-contact there is: this, friends, is called distress.
 
-And what is despair, friends?
+And what, friends, is despair?
 
-When someone is affected by some loss or struck by some dissatisfying thing,
-the exhaustion, despair, and desperate affliction that arise: this is called
-despair.
+Whatever anguish, despair, state of anguish, and state of despair there is in
+someone who has met with one loss or another, who has been touched by one
+dissatisfying thing or another: this, friends, is called despair.
 
-Friends, what is 'wanting something and not getting it is also
+And what, friends, is 'wanting something and not getting it is also
 dissatisfaction'?
 
-For beings subject to birth, this wish arises: 'Oh, if only we were not subject
-to birth, and birth would not come to us.' But that is not gained by wishing.
+In beings who are subject to birth, friends, this wish arises: 'Oh, if only we
+were not subject to birth, and birth would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to aging, friends, this wish arises: 'Oh, if only we
+were not subject to aging, and aging would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to illness, friends, this wish arises: 'Oh, if only we
+were not subject to illness, and illness would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to death, friends, this wish arises: 'Oh, if only we
+were not subject to death, and death would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to sorrow, lamentation, pain, distress, and despair,
+friends, this wish arises: 'Oh, if only we were not subject to sorrow,
+lamentation, pain, distress, and despair, and sorrow, lamentation, pain,
+distress, and despair would not come to us!' But that is not gained by wishing.
 This too is 'wanting something and not getting it is also dissatisfaction.'
 
-For beings subject to aging, to illness, to death, and to sorrow, lamentation,
-pain, distress, and despair, the same wish arises: 'Oh, if only this would not
-come to us.' But that is not gained by wishing. This too is 'wanting something
-and not getting it is also dissatisfaction.'
-
-And what are the five grasped-at heaps that in brief are dissatisfaction,
-friends?
+And what, friends, are the five grasped-at heaps that, in brief, are
+dissatisfaction?
 
 They are:
 
@@ -166,35 +201,37 @@ They are:
 - the grasped-at heap of putting-together activities
 - the grasped-at heap of knowing
 
-These are called the five grasped-at heaps that in brief are dissatisfaction.
+These, friends, are called the five grasped-at heaps that, in brief, are
+dissatisfaction.
 
-This is called the noble truth of dissatisfaction.
+This, friends, is called the noble truth of dissatisfaction.
 
 ### The Noble Truth of the Origin of Dissatisfaction
 
-And what is the noble truth of the origin of dissatisfaction, friends?
+And what, friends, is the noble truth of the origin of dissatisfaction?
 
 It is that ignorant wanting that leads to renewed becoming, accompanied by
 relishing and passion, delighting here and there. That is:
 
 - ignorant wanting for sensuality
 - ignorant wanting for becoming
-- ignorant wanting for unbecoming
+- ignorant wanting for non-becoming
 
-This is called the noble truth of the origin of dissatisfaction.
+This, friends, is called the noble truth of the origin of dissatisfaction.
 
 ### The Noble Truth of the Quenching of Dissatisfaction
 
-And what is the noble truth of the quenching of dissatisfaction, friends?
+And what, friends, is the noble truth of the quenching of dissatisfaction?
 
-It is the complete fading and quenching of that very ignorant wanting: giving
-it up, relinquishing it, freedom, non-attachment.
+It is the complete fading and quenching of that very ignorant wanting: giving it
+up, relinquishing it, freedom, non-attachment.
 
-This is called the noble truth of the quenching of dissatisfaction.
+This, friends, is called the noble truth of the quenching of dissatisfaction.
 
-### The Noble Truth of How to Quench It Again
+### The Noble Truth of the Method of Practice
 
-Friends, what is the noble truth of how to quench dissatisfaction again?
+And what, friends, is the noble truth of the method of practice leading to the
+quenching of dissatisfaction?
 
 It is just this noble eightfold path:
 
@@ -209,66 +246,82 @@ It is just this noble eightfold path:
 
 #### Right View
 
-And what is right view, friends?
+And what, friends, is right view?
 
 Knowledge of dissatisfaction, knowledge of the origin of dissatisfaction,
-knowledge of the quenching of dissatisfaction, and knowledge of how to quench
-dissatisfaction again. This is called right view.
+knowledge of the quenching of dissatisfaction, and knowledge of the method of
+practice leading to the quenching of dissatisfaction.
+
+This, friends, is called right view.
 
 #### Right Attitude
 
-And what is right attitude, friends?
+And what, friends, is right attitude?
 
 An attitude of renunciation, an attitude of non-ill-will, and an attitude of
-non-harming. This is called right attitude.
+non-harming.
+
+This, friends, is called right attitude.
 
 #### Right Speech
 
-And what is right speech, friends?
+And what, friends, is right speech?
 
 Abstaining from false speech, abstaining from divisive speech, abstaining from
-harsh speech, and abstaining from idle chatter. This is called right speech.
+harsh speech, and abstaining from idle chatter.
+
+This, friends, is called right speech.
 
 #### Right Action
 
-And what is right action, friends?
+And what, friends, is right action?
 
-Abstaining from killing living beings, abstaining from taking what is not
-given, and abstaining from sexual misconduct. This is called right action.
+Abstaining from taking life, abstaining from taking what is not given, and
+abstaining from sexual misconduct.
+
+This, friends, is called right action.
 
 #### Right Livelihood
 
-And what is right livelihood, friends?
+And what, friends, is right livelihood?
 
-A noble disciple gives up wrong livelihood and earns a living by right
-livelihood. This is called right livelihood.
+Here, friends, a noble disciple gives up wrong livelihood and makes a living by
+right livelihood.
+
+This, friends, is called right livelihood.
 
 #### Right Effort
 
-And what is right effort, friends?
+And what, friends, is right effort?
 
-A bhikkhu arouses wise wanting, makes effort, stirs up energy, steadies the
-heart, and strives:
+Here, friends, a bhikkhu generates wise wanting so that unarisen harmful,
+unwholesome qualities do not arise; they make an effort, arouse energy, take
+hold of the heart, and exert themselves.
 
-- so that unarisen harmful, unwholesome qualities do not arise
-- so that arisen harmful, unwholesome qualities are abandoned
-- so that unarisen wholesome qualities arise
-- so that arisen wholesome qualities remain, do not fade, grow, expand,
-  develop, and come to fulfillment
+They generate wise wanting so that arisen harmful, unwholesome qualities are
+given up; they make an effort, arouse energy, take hold of the heart, and exert
+themselves.
 
-This is called right effort.
+They generate wise wanting so that unarisen wholesome qualities arise; they make
+an effort, arouse energy, take hold of the heart, and exert themselves.
+
+They generate wise wanting so that arisen wholesome qualities remain, do not
+fade, grow, expand, develop, and come to fulfillment; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
+
+This, friends, is called right effort.
 
 #### Right Remembering
 
-And what is right remembering, friends?
+And what, friends, is right remembering?
 
-A bhikkhu remains observing the body in relation to the body, ardent, with
-clear knowing, with remembering, and with coveting and distress about the world
-put aside.
+Here, friends, a bhikkhu remains observing the body in relation to the body,
+ardent, with clear knowing, with remembering, and with coveting and distress
+about the world put aside.
 
-They remain observing feeling in relation to feeling, ardent,
-with clear knowing, with remembering, and with coveting and distress about the
-world put aside.
+They remain observing feeling in relation to feeling, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside.
 
 They remain observing the heart in relation to the heart, ardent, with clear
 knowing, with remembering, and with coveting and distress about the world put
@@ -277,33 +330,43 @@ aside.
 They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
-This is called right remembering.
+This, friends, is called right remembering.
 
 #### Right Collectedness
 
-And what is right collectedness, friends?
+And what, friends, is right collectedness?
 
-A bhikkhu, quite secluded from sensuality, secluded from unwholesome things,
-enters and remains in the first mental theme, with thinking and pondering, and
-with joy and satisfaction born of seclusion.
+Here, friends, a bhikkhu, quite secluded from sensuality, secluded from
+unwholesome things, enters and remains in the first mental theme, with thinking
+and pondering, and with joy and satisfaction born of seclusion.
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, they enter and remain in the second mental theme, without
-thinking and pondering, with joy and satisfaction born of collectedness.
+With the subsiding of thinking and pondering, with inner clarity and singleness
+of heart, they enter and remain in the second mental theme, without thinking and
+pondering, with joy and satisfaction born of collectedness.
 
-With the fading of joy, they remain in dynamic balance, remembering and
-clearly knowing, and experience satisfaction in the body. They enter and
-remain in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+With the fading of joy, they remain in dynamic balance, remembering and clearly
+knowing, and experience satisfaction in the body. They enter and remain in the
+third mental theme, of which the noble ones say: 'Someone with dynamic balance
+and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-This is called right collectedness.
+This, friends, is called right collectedness.
 
-This is called the noble truth of how to quench dissatisfaction again."
+This, friends, is called the noble truth of the method of practice leading to
+the quenching of dissatisfaction.
 
-That is what Venerable Sāriputta said. The bhikkhus were glad and welcomed
-what Venerable Sāriputta had said.
+At Isipatana, in the Deer Park near Bārāṇasī, friends, the Tathāgata, the
+arahant, the fully awakened Buddha, set rolling the unsurpassed wheel of Dhamma,
+which cannot be rolled back by any renunciant or brahmin or deva or Māra or
+Brahmā or anyone in the world. That is: the explaining, teaching, laying out,
+establishing, opening up, analyzing, and making clear of these four noble
+truths."
+
+That is what Venerable Sāriputta said. The bhikkhus were glad and welcomed what
+Venerable Sāriputta had said.
+
+The eleventh discourse is finished.

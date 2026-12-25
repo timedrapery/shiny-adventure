@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 12.11 Translation Notes](sn12-11-ahara-sutta-notes.md)
-- Source basis: the Pali text of SN 12.11 as segmented in SuttaCentral's Bilara
-  data.
+- Source basis: the Pali text of SN 12. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).11 as segmented in
+  SuttaCentral's Bilara data.
 - Not to be confused with [SN 46.51](sn46-51-ahara-sutta.md), which is also
   titled Āhāra Sutta but is a different discourse, about what feeds and starves
   the hindrances and the awakening factors. This surface is the first in the
@@ -37,6 +38,12 @@ So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
+
+There the Buddha addressed the bhikkhus: "Bhikkhus."
+
+"Bhante," they replied.
+
+The Buddha said this:
 
 ### The Four Nutriments
 
@@ -104,34 +111,54 @@ and ignorance produces it.
 
 ### The Chain
 
-"Bhikkhus, so ignorance is the condition for putting things together.
+So, bhikkhus, ignorance is the condition for putting things together.
+
 Putting things together is the condition for knowing.
+
 Knowing is the condition for name-and-form.
+
 Name-and-form is the condition for the six sense gates.
+
 The six sense gates are the condition for contact.
+
 Contact is the condition for feeling.
+
 Feeling is the condition for ignorant wanting.
+
 Ignorant wanting is the condition for grasping.
+
 Grasping is the condition for becoming.
+
 Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
 quenches.
+
 When putting things together quenches, knowing quenches.
+
 When knowing quenches, name-and-form quenches.
+
 When name-and-form quenches, the six sense gates quench.
+
 When the six sense gates quench, contact quenches.
+
 When contact quenches, feeling quenches.
+
 When feeling quenches, ignorant wanting quenches.
+
 When ignorant wanting quenches, grasping quenches.
+
 When grasping quenches, becoming quenches.
+
 When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 

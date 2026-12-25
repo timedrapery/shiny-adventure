@@ -3,7 +3,7 @@
      not this one. Newcomer guidance comes from includes/newcomer-guides;
      legacy reader introductions are preserved across regeneration. -->
 
-# Four Kinds of Happiness
+# Four Kinds of Satisfaction
 
 *AN 4.62, the Ānaṇya Sutta — set 1, Before Any Doctrine*
 
@@ -23,65 +23,65 @@ The verses say the first three are worth less than a sixteenth of the fourth.
 
 ## Translation
 
-### Four Kinds of Happiness
+### Four Kinds of Satisfaction
 
 Then the householder Anāthapiṇḍika went to the Buddha, bowed, and sat down to
 one side. The Buddha said to him:
 
-"Householder, there are these four kinds of happiness that a layperson who
+"Householder, there are these four kinds of satisfaction that a layperson who
 enjoys sensual pleasures can attain, from time to time and on occasion. What
-four? The happiness of owning, the happiness of enjoying, the happiness of
-being free of debt, and the happiness of blamelessness.
+four? The satisfaction of owning, the satisfaction of enjoying, the satisfaction
+of being free of debt, and the satisfaction of blamelessness.
 
-And what, householder, is the happiness of owning? Here, householder, a son of
-good family has wealth gained by initiative and effort, built up by the
+And what, householder, is the satisfaction of owning? Here, householder, a son
+of good family has wealth gained by initiative and effort, built up by the
 strength of his arms, earned by the sweat of his brow, lawful and lawfully
 gained. He thinks, 'I have wealth gained by initiative and effort, built up by
 the strength of my arms, earned by the sweat of my brow, lawful and lawfully
-gained,' and he finds happiness, he finds gladness. Householder, this is
-called the happiness of owning.
+gained,' and he finds satisfaction, he finds gladness. Householder, this is
+called the satisfaction of owning.
 
-And what, householder, is the happiness of enjoying? Here, householder, a son
-of good family uses his wealth, gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and lawfully
-gained, and he does what brings benefit with it. He thinks, 'With wealth
-gained by initiative and effort, built up by the strength of my arms, earned
-by the sweat of my brow, lawful and lawfully gained, I use what I have and do
-what brings benefit,' and he finds happiness, he finds gladness. Householder,
-this is called the happiness of enjoying.
+And what, householder, is the satisfaction of enjoying? Here, householder, a son
+of good family uses his wealth, gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, and he does what brings benefit with it. He thinks, 'With wealth gained
+by initiative and effort, built up by the strength of my arms, earned by the
+sweat of my brow, lawful and lawfully gained, I use what I have and do what
+brings benefit,' and he finds satisfaction, he finds gladness. Householder, this
+is called the satisfaction of enjoying.
 
-And what, householder, is the happiness of being free of debt? Here,
+And what, householder, is the satisfaction of being free of debt? Here,
 householder, a son of good family owes nothing to anyone, little or much. He
-thinks, 'I owe nothing to anyone, little or much,' and he finds happiness, he
-finds gladness. Householder, this is called the happiness of being free of
+thinks, 'I owe nothing to anyone, little or much,' and he finds satisfaction, he
+finds gladness. Householder, this is called the satisfaction of being free of
 debt.
 
-And what, householder, is the happiness of blamelessness? Here, householder,
-a noble disciple has blameless conduct of body, blameless conduct of speech,
-and blameless conduct of mind. He thinks, 'I have blameless conduct of body,
+And what, householder, is the satisfaction of blamelessness? Here, householder,
+a noble disciple has blameless conduct of body, blameless conduct of speech, and
+blameless conduct of mind. He thinks, 'I have blameless conduct of body,
 blameless conduct of speech, and blameless conduct of mind,' and he finds
-happiness, he finds gladness. Householder, this is called the happiness of
+satisfaction, he finds gladness. Householder, this is called the satisfaction of
 blamelessness.
 
-Householder, these are the four kinds of happiness that a layperson who
+Householder, these are the four kinds of satisfaction that a layperson who
 enjoys sensual pleasures can attain, from time to time and on occasion."
 
 ### Verses
 
-> "Knowing the happiness of being free of debt,
-> and then the happiness of owning,
-> a mortal who enjoys the happiness of using wealth
+> "Knowing the satisfaction of being free of debt,
+> and then the satisfaction of owning,
+> a mortal who enjoys the satisfaction of using wealth
 > then sees clearly with discernment.
 >
 > Seeing clearly, the wise one knows
-> both kinds of happiness.
+> both kinds of satisfaction.
 > They are not worth a sixteenth part
-> of the happiness of blamelessness."
+> of the satisfaction of blamelessness."
 
 The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (6)</summary>
+<summary>Words used in this translation (7)</summary>
 <dl>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
@@ -93,6 +93,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 </dl>
@@ -103,7 +105,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-62-ananya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `cf6ffabd`
+- **Text last revised:** 2026-12-25 · body version `a145cf18`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.62) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -123,4 +125,5 @@ The second discourse is finished.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.

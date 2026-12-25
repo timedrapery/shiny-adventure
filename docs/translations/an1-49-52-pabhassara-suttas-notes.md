@@ -50,6 +50,15 @@ translation choices, source-audit calls, and edition notes that govern it.
 - It pairs with MN 7, where a cloth stained by corruptions does not take the
   dye, and a clean one does.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `understand this as it really is` is now `discern this as it has come to be`.
+- `understands this as it really is` is now `discerns this as it has come to
+  be`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

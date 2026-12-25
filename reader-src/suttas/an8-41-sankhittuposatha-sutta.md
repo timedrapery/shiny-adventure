@@ -7,7 +7,7 @@
 
 *AN 8.41, the Saṅkhittūposatha Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 802 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 803 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -35,19 +35,19 @@ So I heard.
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
-"Bhadante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 ### The Eight Factors
 
 "Bhikkhus, when the observance day is kept with its eight factors, it bears
-great fruit and great benefit; it is glorious and far-reaching. And how is the
-observance day kept with its eight factors so that it bears great fruit and
-great benefit, and is glorious and far-reaching?
+great fruit and great benefit; it is glorious and far-reaching. And how,
+bhikkhus, is the observance day kept with its eight factors so that it bears
+great fruit and great benefit, and is glorious and far-reaching?
 
-Bhikkhus, a noble disciple reflects: 'For as long as they live, the arahants
-give up killing living beings and refrain from it. They have set aside rod and
-sword. They are scrupulous and kind, and live full of care for all living
-beings.
+Here, bhikkhus, a noble disciple reflects: 'For as long as they live, the
+arahants give up killing living beings and refrain from it. They have set aside
+rod and sword. They are scrupulous and kind, and live full of care for all
+living beings.
 
 'Today, for this night and day, I give up killing living beings and refrain
 from it. I set aside rod and sword. I am scrupulous and kind, and I live full
@@ -147,8 +147,10 @@ bears great fruit and great benefit; it is glorious and far-reaching."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (6)</summary>
+<summary>Words used in this translation (7)</summary>
 <dl>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>conduct</dfn></dt>
@@ -169,7 +171,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-41-sankhittuposatha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `ad2208cf`
+- **Text last revised:** 2026-12-25 · body version `d06e4695`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.41) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -185,6 +187,7 @@ The first discourse is finished.
 </nav>
 
 
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.

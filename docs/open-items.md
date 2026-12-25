@@ -8,12 +8,20 @@ change in `CHANGELOG.md`.
 
 - **House terms stay.** Plain-English work changes the sentences around the
   OSF glossary terms, not the terms. `ignorant wanting`, `grasping`,
-  `quenching`, `feeling`, `unification of mind`, `putting things
-  together`, `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
+  `quenching`, `feeling`, `collectedness`, `putting things together`,
+  `heap`, `bhikkhu`, `Bhante`, and `Tathāgata` remain in the
   translations.
-- **`mixed feeling` stays** for `adukkhamasukhā vedanā`. `neutral feeling` is
-  inaccurate: the third register is still something felt, not an absence of
-  feeling. Do not propose `neutral` again.
+- **`feeling that is neither unpleasant nor pleasant`** (2026-12-25) renders
+  `adukkhamasukhā vedanā`, replacing `mixed feeling`. The Pali says that, and
+  the fourth mental theme already did. In a short list, `pleasant, unpleasant,
+  or neither`. `neutral feeling` stays ruled out: the third kind is still
+  something felt, not an absence of feeling. Do not propose `neutral` again.
+- **The fourth noble truth says `the method of practice leading to the quenching
+  of dissatisfaction`** (2026-12-25), replacing `how to quench dissatisfaction
+  again` (2026-11-10). The same holds for its parallels, such as the quenching
+  of the outflows. The Pali has no word for `again`. Introductions and notes
+  explain that the practice is done again and again. Record:
+  `terms/major/patipada.json`.
 - **Taṇhā for newcomers** is explained as "wanting something you can't have
   right now". That phrase opens the `ignorant wanting` definition in
   [`includes/glossary.md`](../includes/glossary.md) and is a context rule on
@@ -38,9 +46,9 @@ change in `CHANGELOG.md`.
   wording.
 - **`feeling`** (2026-12-16) renders `vedanā`, replacing `felt experience`.
   The three kinds are `pleasant feeling`, `unpleasant feeling` (replacing
-  `painful feeling`), and `mixed feeling`: "I like it", "I don't like it",
-  and "I don't know if I like it or not". `asāta` stays `unpleasant`;
-  `painful` is kept for bodily pain.
+  `painful feeling`), and `feeling that is neither unpleasant nor pleasant`:
+  "I like it", "I don't like it", and "I don't know if I like it or not".
+  `asāta` stays `unpleasant`; `painful` is kept for bodily pain.
 - **Plain English in the translations** (2026-12-16). The support-text rules
   apply to the translations with care: never shorten repetition, never change
   verse, never change house terms, and split or reorder a sentence only when
@@ -79,11 +87,11 @@ None open.
 ## Human review
 
 All 176 surfaces are `provisional`. Against the published bodies the ledger
-(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 2 of 12
-read-aloud reviews (AN 2.9 and SN 56.17), and 0 of 12 source-fidelity sign-offs.
-The other ten texts of the First 12 were compared with the VRI text and repaired
-on 2026-12-24, so each needs a fresh full read and a review of the whole text
-against the Pali. The automated checks establish structure and consistency, not
+(`reviews/newcomer-review-ledger.json`) shows 0 of 60 newcomer sessions, 1 of 12
+read-aloud reviews (AN 2.9), and 0 of 12 source-fidelity sign-offs. Every
+text was compared with the VRI text and repaired by 2026-12-25, so each one of
+the First 12 needs a fresh full read and a review of the whole text against the
+Pali. The automated checks establish structure and consistency, not
 accuracy or comprehension.
 
 - Run the three-text newcomer pilot in [`reviews/README.md`](../reviews/README.md).
@@ -115,31 +123,16 @@ accuracy or comprehension.
    All eleven items are done, and nine new texts are published. The uncited
    count fell from 210 to 175, and 108 of those carry a source note.
    The next step is a Wave 26 audit.
-6. Ten of the First 12 were compared with the VRI text and repaired on
-   2026-12-24. The other texts that were drafted on the older edition still need
-   the same comparison. Start with the ones whose English is shortest for their
-   Pali. MN 10 is the clearest case: its VRI text has a long section on the four
-   truths that the English does not have.
-7. Give each stock phrase one wording. The repaired texts follow the recorded
-   rulings. These pages still differ from the records, or from each other:
-   - `anukampā` is `care` in its record. MN 8 and MN 128 say `out of kindness`,
-     and AN 5.73 says `out of compassion`.
-   - `sugata` stays `Sugata` in its record. MN 18 and MN 64 say `Fortunate One`,
-     and MN 26 says `Well-Departed One`.
-   - `sukha` as `happiness` is discouraged in its record. Sixteen texts still use
-     `happiness`, among them DN 16, MN 22, and AN 4.62. SN 22.86 and SN 22.100
-     still ask `is it dissatisfaction or happiness?`
-   - `ekodi` is `single` in its record. MN 20, MN 36, and AN 4.170 say `direct`.
-   - `pītimanassa kāyo passambhati`: the body `relaxes` in AN 10.2 and AN 11.12,
-     `grows calm` in MN 7, and `becomes calm` in DN 2.
-   - `sadevamanussa` is `rulers and people` in DN 2, MN 27, and SN 22.26. The
-     other texts say `gods and humans` or `devas and humans`.
-   - `So I heard.` opens AN 10.60, SN 12.2, and SN 12.65, but the VRI text has no
-     `Evaṃ me sutaṃ` there. MN 22, MN 26, MN 38, and SN 22.86 leave it out where
-     the VRI text has it.
-   - AN 8.6 and SN 36.6 share stanzas, and word them differently.
-   - The line about Sāvatthī and Jeta's Grove has seven wordings. Most texts say
-     `near Sāvatthī, in Jeta's Grove, Anāthapiṇḍika's monastery`.
+6. Every text was compared with the VRI text by 2026-12-25. Words that had been
+   added were removed, missing lines were put back, and every shortened passage
+   is now written out in full. MN 10 has the whole section on the four truths.
+   This comparison is not a source-fidelity sign-off. A person who reads Pali
+   still needs to check the First 12.
+7. Each stock phrase has one wording, set on 2026-12-25. The change is recorded
+   in the notes of each text under `Stock Wording`. Two differences are
+   deliberate: AN 8.6 and SN 36.6 share stanzas but keep their own verse
+   wording, because the prose of each one leads into its verse, and Dhp 183
+   keeps `evil` for the reason given in its notes.
 
 ### Tooling
 
@@ -150,7 +143,3 @@ accuracy or comprehension.
    or `Verses` (`VERSE_HEADING_RE` in `scripts/generate_reader.py`). The verses
    of AN 4.5 (`The Four in Verse`), AN 5.57 (`In Verse`), and SN 1.1
    (`The Deity's Verse`) print as running prose.
-3. A glossary phrase that breaks across a line in `reader-src/` gets no pop-up
-   definition, because the abbreviation extension matches one line at a time.
-   That was so in 478 places in 97 texts on 2026-12-25. The words-used panel
-   still lists the phrase.

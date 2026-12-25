@@ -38,8 +38,7 @@ friendliness.
 This was said by the Buddha, said by the arahant — so I heard:
 
 "Bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the release of
-heart through friendliness. The release of heart through friendliness
+with support, none of them is worth a sixteenth part of the release of heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, the light of all the stars is not worth a sixteenth part of the
@@ -53,8 +52,7 @@ Bhikkhus, in the last month of the rainy season, in autumn, when the sky is
 clear and free of clouds, the sun rises into the sky and drives away all the
 darkness in space, and it shines, glows, and blazes. In the same way,
 bhikkhus, whatever grounds there are for making benefit that are bound up
-with support, none of them is worth a sixteenth part of the release of
-heart through friendliness. The release of heart through friendliness
+with support, none of them is worth a sixteenth part of the release of heart through friendliness. The release of heart through friendliness
 outshines them, and it shines, glows, and blazes.
 
 Bhikkhus, at dawn, as the night ends, the morning star shines, glows, and

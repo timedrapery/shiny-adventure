@@ -7,7 +7,7 @@
 
 *Iti 44, the Nibbānadhātu Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 345 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 347 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -43,9 +43,9 @@ with remainder, and the nibbāna element without remainder.
 
 And what is the nibbāna element with remainder, bhikkhus?
 
-Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+Here, bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge.
 
 Their five sense faculties still stand, and because these are unimpaired they
@@ -60,9 +60,9 @@ remainder.
 
 And what is the nibbāna element without remainder, bhikkhus?
 
-Bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has lived
-the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+Here, bhikkhus, a bhikkhu is an arahant, whose outflows are worn away, who has
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge.
 
 Bhikkhus, for them, right here, everything felt — being not relished — will
@@ -145,7 +145,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Itivuttakapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/iti44-nibbanadhatu-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `fe78a794`
+- **Text last revised:** 2026-12-25 · body version `433f8a8c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Iti%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

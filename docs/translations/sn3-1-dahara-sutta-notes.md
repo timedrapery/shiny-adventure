@@ -55,6 +55,18 @@ source-audit calls, and edition notes that govern it.
   king going for refuge. It pairs with SN 3.25, where the Buddha speaks to
   the same king about old age and death.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `So I have heard.` is now `So I heard.`.
+- `bbhanteb` is now `Bhante`.
+- `May the Buddha remember me as a lay follower gone for refuge` is now `Let the
+  Buddha remember me as a lay follower who has gone for refuge`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -28,7 +28,7 @@
 > Joined together with bones and tendons,
 > plastered with skin and flesh,
 > covered over by the outer skin,
-> the body is not seen as it really is.
+> the body is not seen as it has come to be.
 
 ### What It Is Full Of
 
@@ -74,7 +74,7 @@
 > Having heard the Buddha's words,
 > a discerning bhikkhu here
 > fully understands it,
-> for they see it as it really is.
+> for they see it as it has come to be.
 >
 > "As this is, so is that.
 > As that is, so is this."
@@ -97,3 +97,5 @@
 > if someone thinks to praise themselves
 > or to look down on another,
 > what is that but not seeing?
+
+The eleventh discourse is finished.

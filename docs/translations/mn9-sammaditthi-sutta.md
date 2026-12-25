@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 9 Translation Notes](mn9-sammaditthi-sutta-notes.md)
 - Source basis: the Pali text of MN 9 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `sammā-diṭṭhi` is rendered `right
   view`; `ariyasāvaka` is rendered `noble disciple`; `pajānāti` is rendered
   `discerns`; `akusala` is rendered `unwholesome`; `kusala` is rendered
@@ -27,497 +28,680 @@
 
 So I heard.
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
-Anāthapiṇḍika's monastery.
-
-There Venerable Sāriputta addressed the bhikkhus:
-
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery. There Venerable Sāriputta addressed the bhikkhus:
 "Friends, bhikkhus."
 
-"Friend," those bhikkhus replied.
+"Friend," those bhikkhus replied to Venerable Sāriputta.
 
 Venerable Sāriputta said this:
 
 ### The Question About Right View
 
-"Friends, people say, 'right view, right view.'
+"'Right view, right view,' friends, is what is said. In what way, friends, is a
+noble disciple someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma?"
 
-Friends, in what way is a noble disciple someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma?"
+"We would come even from far away, friend, to learn the meaning of this saying
+from Venerable Sāriputta. It would be good if Venerable Sāriputta himself would
+make clear the meaning of this saying. When the bhikkhus have heard it from
+Venerable Sāriputta, they will remember it."
 
-"Friend, we would travel a long way to hear Venerable Sāriputta explain this.
-Please tell us what it means. We will listen and remember."
+"Then listen, friends, and pay close attention. I will speak."
 
-"Then, friends, listen carefully and attend well. I will speak."
-
-"Yes, friend," the bhikkhus replied.
+"Yes, friend," those bhikkhus replied to Venerable Sāriputta.
 
 Venerable Sāriputta said this:
 
 ### Wholesome and Unwholesome Roots
 
-"Friends, when a noble disciple discerns the unwholesome, discerns the root of
-the unwholesome, discerns the wholesome, and discerns the root of the
-wholesome, to that extent the noble disciple is someone with right view, whose
-view has become direct, who has verified confidence in the Dhamma, and who has
+"When, friends, a noble disciple discerns the unwholesome, discerns the root of
+the unwholesome, discerns the wholesome, and discerns the root of the wholesome,
+in this way, friends, a noble disciple is someone with right view, whose view
+has become direct, who has verified confidence in the Dhamma, and who has
 arrived at this true Dhamma.
 
-And what is the unwholesome? What is the root of the unwholesome? What is the
-wholesome? What is the root of the wholesome?
+And what, friends, is the unwholesome? What is the root of the unwholesome? What
+is the wholesome? What is the root of the wholesome?
 
-Taking life is unwholesome.
-Taking what is not given is unwholesome.
-Sexual misconduct is unwholesome.
-False speech is unwholesome.
-Divisive speech is unwholesome.
-Harsh speech is unwholesome.
-Idle chatter is unwholesome.
-Coveting is unwholesome.
-Ill will is unwholesome.
-Wrong view is unwholesome.
+Taking life, friends, is unwholesome. Taking what is not given is unwholesome.
+Sexual misconduct is unwholesome. False speech is unwholesome. Divisive speech
+is unwholesome. Harsh speech is unwholesome. Idle chatter is unwholesome.
+Coveting is unwholesome. Ill will is unwholesome. Wrong view is unwholesome.
+This, friends, is called the unwholesome.
 
-This is called the unwholesome.
+And what, friends, is the root of the unwholesome? Greed is a root of the
+unwholesome. Aversion is a root of the unwholesome. Delusion is a root of the
+unwholesome. This, friends, is called the root of the unwholesome.
 
-And what is the root of the unwholesome?
+And what, friends, is the wholesome? Refraining from taking life is wholesome.
+Refraining from taking what is not given is wholesome. Refraining from sexual
+misconduct is wholesome. Refraining from false speech is wholesome. Refraining
+from divisive speech is wholesome. Refraining from harsh speech is wholesome.
+Refraining from idle chatter is wholesome. Non-coveting is wholesome.
+Non-ill-will is wholesome. Right view is wholesome. This, friends, is called the
+wholesome.
 
-Greed is a root of the unwholesome.
-Aversion is a root of the unwholesome.
-Delusion is a root of the unwholesome.
+And what, friends, is the root of the wholesome? Non-greed is a root of the
+wholesome. Non-aversion is a root of the wholesome. Non-delusion is a root of
+the wholesome. This, friends, is called the root of the wholesome.
 
-This is called the root of the unwholesome.
+When, friends, a noble disciple discerns the unwholesome in this way, discerns
+the root of the unwholesome in this way, discerns the wholesome in this way, and
+discerns the root of the wholesome in this way, then they entirely give up the
+underlying tendency toward passion, dispel the underlying tendency toward
+resistance, uproot the underlying tendency toward the view and conceit 'I am,'
+give up ignorance, give rise to clear knowledge, and make an end of
+dissatisfaction in this very life. In this way too, friends, a noble disciple is
+someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma."
 
-And what is the wholesome?
-
-Abstaining from taking life is wholesome.
-Abstaining from taking what is not given is wholesome.
-Abstaining from sexual misconduct is wholesome.
-Abstaining from false speech is wholesome.
-Abstaining from divisive speech is wholesome.
-Abstaining from harsh speech is wholesome.
-Abstaining from idle chatter is wholesome.
-Non-coveting is wholesome.
-Non-ill-will is wholesome.
-Right view is wholesome.
-
-This is called the wholesome.
-
-And what is the root of the wholesome?
-
-Non-greed is a root of the wholesome.
-Non-aversion is a root of the wholesome.
-Clarity is a root of the wholesome.
-
-This is called the root of the wholesome.
-
-When a noble disciple discerns the unwholesome in this way, discerns the root
-of the unwholesome in this way, discerns the wholesome in this way, and
-discerns the root of the wholesome in this way, then he abandons the underlying
-tendency toward passion entirely, dispels the underlying tendency toward
-resistance, uproots the underlying tendency to the view and conceit 'I am,'
-abandons ignorance, gives rise to clear knowledge, and makes an end of
-dissatisfaction in this very life.
-
-To that extent, too, the noble disciple is someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma."
-
-### Another Way
-
-The bhikkhus were glad and approved of Venerable Sāriputta's words. Then they
-asked him a further question:
-
-"But, friend, is there another way in which a noble disciple is someone with
-right view, whose view has become direct, who has verified confidence in the
-Dhamma, and who has arrived at this true Dhamma?"
-
-"Yes, friends, there is.
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Nutriment
 
-When a noble disciple discerns nutriment, discerns the origin of nutriment,
-discerns the quenching of nutriment, and discerns how to quench nutriment
-again, to that extent the noble disciple is someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma.
+"There is, friends. When, friends, a noble disciple discerns nutriment, discerns
+the origin of nutriment, discerns the quenching of nutriment, and discerns the
+method of practice leading to the quenching of nutriment, in this way, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-And what is nutriment? What is the origin of nutriment? What is the quenching
-of nutriment? What is the way to quench nutriment again?
+And what, friends, is nutriment? What is the origin of nutriment? What is the
+quenching of nutriment? What is the method of practice leading to the quenching
+of nutriment?
 
-There are these four nutriments for the maintenance of beings who have come to
-be, and for the support of those seeking to come to be.
+There are these four nutriments, friends, for the maintenance of beings that
+have come to be, or for the support of those seeking to come to be. What four?
+Edible food, coarse or subtle, is the first, contact is the second, mental
+intention is the third, and knowing is the fourth.
 
-Which four?
+With the origin of ignorant wanting there is the origin of nutriment. With the
+quenching of ignorant wanting there is the quenching of nutriment. The method of
+practice leading to the quenching of nutriment is just this noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-- edible-food nutriment, whether coarse or subtle
-- contact as the second
-- mental intention as the third
-- knowing as the fourth
+When, friends, a noble disciple discerns nutriment in this way, discerns the
+origin of nutriment in this way, discerns the quenching of nutriment in this
+way, and discerns the method of practice leading to the quenching of nutriment
+in this way, then they entirely give up the underlying tendency toward passion,
+dispel the underlying tendency toward resistance, uproot the underlying tendency
+toward the view and conceit 'I am,' give up ignorance, give rise to clear
+knowledge, and make an end of dissatisfaction in this very life. In this way
+too, friends, a noble disciple is someone with right view, whose view has become
+direct, who has verified confidence in the Dhamma, and who has arrived at this
+true Dhamma."
 
-With the origin of ignorant wanting, the origin of nutriment comes to be. With
-the quenching of ignorant wanting, the quenching of nutriment comes to be.
-
-This same noble eightfold path is how to quench nutriment again:
-
-- right view
-- right attitude
-- right speech
-- right action
-- right livelihood
-- right effort
-- right remembering
-- right collectedness
-
-When a noble disciple discerns nutriment in this way, discerns the origin of
-nutriment in this way, discerns the quenching of nutriment in this way, and
-discerns how to quench nutriment again in this
-way, then he abandons the underlying tendency toward passion entirely, dispels
-the underlying tendency toward resistance, uproots the underlying tendency to
-the view and conceit 'I am,' abandons ignorance, gives rise to clear knowledge,
-and makes an end of dissatisfaction in this very life.
-
-To that extent, too, the noble disciple is someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma."
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### The Noble Truths
 
-Again the bhikkhus approved and asked whether there was another way. Sāriputta
-said:
+"There is, friends. When, friends, a noble disciple discerns dissatisfaction,
+discerns the origin of dissatisfaction, discerns the quenching of
+dissatisfaction, and discerns the method of practice leading to the quenching of
+dissatisfaction, in this way, friends, a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma.
 
-"Yes, friends, there is.
-
-When a noble disciple discerns dissatisfaction, discerns the origin of
-dissatisfaction, discerns the quenching of dissatisfaction, and discerns how to
-quench dissatisfaction again, to that extent the noble disciple is someone with
-right view.
-
-And what is dissatisfaction?
+And what, friends, is dissatisfaction? What is the origin of dissatisfaction?
+What is the quenching of dissatisfaction? What is the method of practice leading
+to the quenching of dissatisfaction?
 
 Birth is dissatisfaction. Aging is dissatisfaction. Death is dissatisfaction.
 Sorrow, lamentation, pain, distress, and despair are dissatisfaction.
 Association with what is disliked is dissatisfaction. Separation from what is
 liked is dissatisfaction. Wanting something and not getting it is
-dissatisfaction. In brief, the five grasped-at heaps are dissatisfaction.
+dissatisfaction. In brief, the five grasped-at heaps are dissatisfaction. This,
+friends, is called dissatisfaction.
 
-This is called dissatisfaction.
+And what, friends, is the origin of dissatisfaction? It is the ignorant wanting
+that leads to renewed becoming, accompanied by relishing and passion, delighting
+here and there. That is: ignorant wanting for sensuality, ignorant wanting for
+becoming, and ignorant wanting for non-becoming. This, friends, is called the
+origin of dissatisfaction.
 
-And what is the origin of dissatisfaction?
+And what, friends, is the quenching of dissatisfaction? It is the complete
+fading and quenching of that very ignorant wanting, giving it up, relinquishing
+it, freedom from it, non-attachment to it. This, friends, is called the
+quenching of dissatisfaction.
 
-That ignorant wanting that leads to renewed becoming, accompanied by relishing
-and passion, delighting here and there. That is:
+And what, friends, is the method of practice leading to the quenching of
+dissatisfaction? It is just this noble eightfold path, that is: right view,
+right attitude, right speech, right action, right livelihood, right effort,
+right remembering, and right collectedness. This, friends, is called the method
+of practice leading to the quenching of dissatisfaction.
 
-- ignorant wanting for sensuality
-- ignorant wanting for becoming
-- ignorant wanting for non-becoming
+When, friends, a noble disciple discerns dissatisfaction in this way, discerns
+the origin of dissatisfaction in this way, discerns the quenching of
+dissatisfaction in this way, and discerns the method of practice leading to the
+quenching of dissatisfaction in this way, then they entirely give up the
+underlying tendency toward passion, dispel the underlying tendency toward
+resistance, uproot the underlying tendency toward the view and conceit 'I am,'
+give up ignorance, give rise to clear knowledge, and make an end of
+dissatisfaction in this very life. In this way too, friends, a noble disciple is
+someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma."
 
-This is called the origin of dissatisfaction.
-
-And what is the quenching of dissatisfaction?
-
-The complete fading and quenching of that very ignorant wanting: giving it up,
-relinquishing it, freedom, non-attachment.
-
-This is called the quenching of dissatisfaction.
-
-And what is the way to quench dissatisfaction again?
-
-It is just this noble eightfold path:
-
-- right view
-- right attitude
-- right speech
-- right action
-- right livelihood
-- right effort
-- right remembering
-- right collectedness
-
-This is called how to quench dissatisfaction again.
-
-When a noble disciple discerns this in this way, then he abandons the
-underlying tendency toward passion entirely, dispels the underlying tendency
-toward resistance, uproots the underlying tendency to the view and conceit 'I
-am,' abandons ignorance, gives rise to clear knowledge, and makes an end of
-dissatisfaction in this very life.
-
-To that extent, too, the noble disciple is someone with right view."
-
-### The Dependent-Arising Analyses
-
-Again the bhikkhus approved and asked whether there was another way.
-
-For each analysis that follows, Sāriputta gives the same right-view frame: a
-noble disciple discerns the term, its origin, its quenching, and how to quench
-it again. Discerning in this way, the noble disciple abandons the underlying
-tendency toward passion, dispels the underlying tendency toward resistance,
-uproots the underlying tendency to the view and conceit "I am," abandons
-ignorance, gives rise to clear knowledge, and makes an end of dissatisfaction
-in this very life. To that extent, too, the noble disciple is someone with
-right view.
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Aging and Dying
 
-What is aging and dying?
+"There is, friends. When, friends, a noble disciple discerns aging and dying,
+discerns the origin of aging and dying, discerns the quenching of aging and
+dying, and discerns the method of practice leading to the quenching of aging and
+dying, in this way, friends, a noble disciple is someone with right view, whose
+view has become direct, who has verified confidence in the Dhamma, and who has
+arrived at this true Dhamma.
 
-Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
-of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called aging.
+And what, friends, is aging and dying? What is the origin of aging and dying?
+What is the quenching of aging and dying? What is the method of practice leading
+to the quenching of aging and dying?
 
-Whatever passing away, vanishing, breaking up, disappearance, dying, death,
-time-ending, breakup of the heaps, laying down of the corpse, and cutting off
-of the life faculty there is for the various beings in the various classes of
-beings: this is called death.
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling of
+skin, decline of life, and maturing of the faculties there is for the various
+beings in the various classes of beings: this, friends, is called aging.
 
-Such is aging, and such is death. This is called aging and dying.
+And what, friends, is death? Whatever passing away, vanishing, breaking up,
+disappearance, dying, death, time-ending, breakup of the heaps, laying down of
+the corpse, and cutting off of the life faculty there is for the various beings
+from the various classes of beings: this, friends, is called death. Such is
+aging, and such is death. This, friends, is called aging and dying.
 
-With the origin of birth, the origin of aging and dying comes to be. With the
-quenching of birth, the quenching of aging and dying comes to be. This same
-noble eightfold path is how to quench aging and dying again.
+With the origin of birth there is the origin of aging and dying. With the
+quenching of birth there is the quenching of aging and dying. The method of
+practice leading to the quenching of aging and dying is just this noble
+eightfold path, that is: right view, right attitude, right speech, right action,
+right livelihood, right effort, right remembering, and right collectedness.
+
+When, friends, a noble disciple discerns aging and dying in this way, discerns
+the origin of aging and dying in this way, discerns the quenching of aging and
+dying in this way, and discerns the method of practice leading to the quenching
+of aging and dying in this way, then they entirely give up the underlying
+tendency toward passion, dispel the underlying tendency toward resistance,
+uproot the underlying tendency toward the view and conceit 'I am,' give up
+ignorance, give rise to clear knowledge, and make an end of dissatisfaction in
+this very life. In this way too, friends, a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Birth
 
-What is birth?
+"There is, friends. When, friends, a noble disciple discerns birth, discerns the
+origin of birth, discerns the quenching of birth, and discerns the method of
+practice leading to the quenching of birth, in this way, friends, a noble
+disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-Whatever birth, being born, descent, appearance, manifestation of the heaps,
-and obtaining of the fields there is for the various beings in the various
-classes of beings: this is called birth.
+And what, friends, is birth? What is the origin of birth? What is the quenching
+of birth? What is the method of practice leading to the quenching of birth?
 
-With the origin of becoming, the origin of birth comes to be. With the
-quenching of becoming, the quenching of birth comes to be. This same noble
-eightfold path is how to quench birth again.
+Whatever birth, being born, descent, appearance, manifestation of the heaps, and
+obtaining of the sense gates there is for the various beings in the various
+classes of beings: this, friends, is called birth.
+
+With the origin of becoming there is the origin of birth. With the quenching of
+becoming there is the quenching of birth. The method of practice leading to the
+quenching of birth is just this noble eightfold path, that is: right view, right
+attitude, right speech, right action, right livelihood, right effort, right
+remembering, and right collectedness.
+
+When, friends, a noble disciple discerns birth in this way, discerns the origin
+of birth in this way, discerns the quenching of birth in this way, and discerns
+the method of practice leading to the quenching of birth in this way, then they
+entirely give up the underlying tendency toward passion, dispel the underlying
+tendency toward resistance, uproot the underlying tendency toward the view and
+conceit 'I am,' give up ignorance, give rise to clear knowledge, and make an end
+of dissatisfaction in this very life. In this way too, friends, a noble disciple
+is someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Becoming
 
-What is becoming?
+"There is, friends. When, friends, a noble disciple discerns becoming, discerns
+the origin of becoming, discerns the quenching of becoming, and discerns the
+method of practice leading to the quenching of becoming, in this way, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these three kinds of becoming:
+And what, friends, is becoming? What is the origin of becoming? What is the
+quenching of becoming? What is the method of practice leading to the quenching
+of becoming?
 
-- sensual becoming
-- form becoming
-- formless becoming
+There are these three kinds of becoming, friends: sensual becoming, form
+becoming, and formless becoming.
 
-This is called becoming.
+With the origin of grasping there is the origin of becoming. With the quenching
+of grasping there is the quenching of becoming. The method of practice leading
+to the quenching of becoming is just this noble eightfold path, that is: right
+view, right attitude, right speech, right action, right livelihood, right
+effort, right remembering, and right collectedness.
 
-With the origin of grasping, the origin of becoming comes to be. With
-the quenching of grasping, the quenching of becoming comes to be. This
-same noble eightfold path is how to quench becoming again.
+When, friends, a noble disciple discerns becoming in this way, discerns the
+origin of becoming in this way, discerns the quenching of becoming in this way,
+and discerns the method of practice leading to the quenching of becoming in this
+way, then they entirely give up the underlying tendency toward passion, dispel
+the underlying tendency toward resistance, uproot the underlying tendency toward
+the view and conceit 'I am,' give up ignorance, give rise to clear knowledge,
+and make an end of dissatisfaction in this very life. In this way too, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Grasping
 
-What is grasping?
+"There is, friends. When, friends, a noble disciple discerns grasping, discerns
+the origin of grasping, discerns the quenching of grasping, and discerns the
+method of practice leading to the quenching of grasping, in this way, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these four ways of grasping:
+And what, friends, is grasping? What is the origin of grasping? What is the
+quenching of grasping? What is the method of practice leading to the quenching
+of grasping?
 
-- grasping at sensuality
-- grasping at views
-- grasping at habits and observances
-- grasping at self-doctrine
+There are these four kinds of grasping, friends: grasping at sensuality,
+grasping at views, grasping at habits and observances, and grasping at
+self-doctrine.
 
-This is called grasping.
+With the origin of ignorant wanting there is the origin of grasping. With the
+quenching of ignorant wanting there is the quenching of grasping. The method of
+practice leading to the quenching of grasping is just this noble eightfold path,
+that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-With the origin of ignorant wanting, the origin of grasping comes to
-be. With the quenching of ignorant wanting, the quenching of grasping
-comes to be. This same noble eightfold path is how to quench grasping
-again.
+When, friends, a noble disciple discerns grasping in this way, discerns the
+origin of grasping in this way, discerns the quenching of grasping in this way,
+and discerns the method of practice leading to the quenching of grasping in this
+way, then they entirely give up the underlying tendency toward passion, dispel
+the underlying tendency toward resistance, uproot the underlying tendency toward
+the view and conceit 'I am,' give up ignorance, give rise to clear knowledge,
+and make an end of dissatisfaction in this very life. In this way too, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Ignorant Wanting
 
-What is ignorant wanting?
+"There is, friends. When, friends, a noble disciple discerns ignorant wanting,
+discerns the origin of ignorant wanting, discerns the quenching of ignorant
+wanting, and discerns the method of practice leading to the quenching of
+ignorant wanting, in this way, friends, a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma.
 
-There are these six classes of ignorant wanting:
+And what, friends, is ignorant wanting? What is the origin of ignorant wanting?
+What is the quenching of ignorant wanting? What is the method of practice
+leading to the quenching of ignorant wanting?
 
-- ignorant wanting for forms
-- ignorant wanting for sounds
-- ignorant wanting for smells
-- ignorant wanting for tastes
-- ignorant wanting for tangibles
-- ignorant wanting for things
+There are these six classes of ignorant wanting, friends: ignorant wanting for
+visible forms, ignorant wanting for sounds, ignorant wanting for smells,
+ignorant wanting for tastes, ignorant wanting for tangibles, and ignorant
+wanting for things.
 
-This is called ignorant wanting.
+With the origin of feeling there is the origin of ignorant wanting. With the
+quenching of feeling there is the quenching of ignorant wanting. The method of
+practice leading to the quenching of ignorant wanting is just this noble
+eightfold path, that is: right view, right attitude, right speech, right action,
+right livelihood, right effort, right remembering, and right collectedness.
 
-With the origin of feeling, the origin of ignorant wanting comes to be.
-With the quenching of feeling, the quenching of ignorant wanting comes
-to be. This same noble eightfold path is how to quench ignorant wanting again.
+When, friends, a noble disciple discerns ignorant wanting in this way, discerns
+the origin of ignorant wanting in this way, discerns the quenching of ignorant
+wanting in this way, and discerns the method of practice leading to the
+quenching of ignorant wanting in this way, then they entirely give up the
+underlying tendency toward passion, dispel the underlying tendency toward
+resistance, uproot the underlying tendency toward the view and conceit 'I am,'
+give up ignorance, give rise to clear knowledge, and make an end of
+dissatisfaction in this very life. In this way too, friends, a noble disciple is
+someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Feeling
 
-What is feeling?
+"There is, friends. When, friends, a noble disciple discerns feeling, discerns
+the origin of feeling, discerns the quenching of feeling, and discerns the
+method of practice leading to the quenching of feeling, in this way, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these six classes of feeling:
+And what, friends, is feeling? What is the origin of feeling? What is the
+quenching of feeling? What is the method of practice leading to the quenching of
+feeling?
 
-- feeling born of eye-contact
-- feeling born of ear-contact
-- feeling born of nose-contact
-- feeling born of tongue-contact
-- feeling born of body-contact
-- feeling born of mind-contact
+There are these six classes of feeling, friends: feeling born of eye-contact,
+feeling born of ear-contact, feeling born of nose-contact, feeling born of
+tongue-contact, feeling born of body-contact, and feeling born of mind-contact.
 
-This is called feeling.
+With the origin of contact there is the origin of feeling. With the quenching of
+contact there is the quenching of feeling. The method of practice leading to the
+quenching of feeling is just this noble eightfold path, that is: right view,
+right attitude, right speech, right action, right livelihood, right effort,
+right remembering, and right collectedness.
 
-With the origin of contact, the origin of feeling comes to be. With the
-quenching of contact, the quenching of feeling comes to be. This same
-noble eightfold path is how to quench feeling again.
+When, friends, a noble disciple discerns feeling in this way, discerns the
+origin of feeling in this way, discerns the quenching of feeling in this way,
+and discerns the method of practice leading to the quenching of feeling in this
+way, then they entirely give up the underlying tendency toward passion, dispel
+the underlying tendency toward resistance, uproot the underlying tendency toward
+the view and conceit 'I am,' give up ignorance, give rise to clear knowledge,
+and make an end of dissatisfaction in this very life. In this way too, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Contact
 
-What is contact?
+"There is, friends. When, friends, a noble disciple discerns contact, discerns
+the origin of contact, discerns the quenching of contact, and discerns the
+method of practice leading to the quenching of contact, in this way, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these six classes of contact:
+And what, friends, is contact? What is the origin of contact? What is the
+quenching of contact? What is the method of practice leading to the quenching of
+contact?
 
-- eye-contact
-- ear-contact
-- nose-contact
-- tongue-contact
-- body-contact
-- mind-contact
+There are these six classes of contact, friends: eye-contact, ear-contact,
+nose-contact, tongue-contact, body-contact, and mind-contact.
 
-This is called contact.
+With the origin of the six sense gates there is the origin of contact. With the
+quenching of the six sense gates there is the quenching of contact. The method
+of practice leading to the quenching of contact is just this noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-With the origin of the six sense gates, the origin of contact comes to
-be. With the quenching of the six sense gates, the quenching of
-contact comes to be. This same noble eightfold path is how to quench contact
-again.
+When, friends, a noble disciple discerns contact in this way, discerns the
+origin of contact in this way, discerns the quenching of contact in this way,
+and discerns the method of practice leading to the quenching of contact in this
+way, then they entirely give up the underlying tendency toward passion, dispel
+the underlying tendency toward resistance, uproot the underlying tendency toward
+the view and conceit 'I am,' give up ignorance, give rise to clear knowledge,
+and make an end of dissatisfaction in this very life. In this way too, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### The Six Sense Gates
 
-What are the six sense gates?
+"There is, friends. When, friends, a noble disciple discerns the six sense
+gates, discerns the origin of the six sense gates, discerns the quenching of the
+six sense gates, and discerns the method of practice leading to the quenching of
+the six sense gates, in this way, friends, a noble disciple is someone with
+right view, whose view has become direct, who has verified confidence in the
+Dhamma, and who has arrived at this true Dhamma.
 
-There are these six fields:
+And what, friends, are the six sense gates? What is the origin of the six sense
+gates? What is the quenching of the six sense gates? What is the method of
+practice leading to the quenching of the six sense gates?
 
-- the eye gate
-- the ear gate
-- the nose gate
-- the tongue gate
-- the body gate
-- the mind gate
+There are these six sense gates, friends: the eye gate, the ear gate, the nose
+gate, the tongue gate, the body gate, and the mind gate.
 
-These are called the six sense gates.
+With the origin of name-and-form there is the origin of the six sense gates.
+With the quenching of name-and-form there is the quenching of the six sense
+gates. The method of practice leading to the quenching of the six sense gates is
+just this noble eightfold path, that is: right view, right attitude, right
+speech, right action, right livelihood, right effort, right remembering, and
+right collectedness.
 
-With the origin of name-and-form, the origin of the six sense gates
-comes to be. With the quenching of name-and-form, the quenching of the six
-sense gates comes to be. This same noble eightfold path is how to
-quench the six sense gates again.
+When, friends, a noble disciple discerns the six sense gates in this way,
+discerns the origin of the six sense gates in this way, discerns the quenching
+of the six sense gates in this way, and discerns the method of practice leading
+to the quenching of the six sense gates in this way, then they entirely give up
+the underlying tendency toward passion, dispel the underlying tendency toward
+resistance, uproot the underlying tendency toward the view and conceit 'I am,'
+give up ignorance, give rise to clear knowledge, and make an end of
+dissatisfaction in this very life. In this way too, friends, a noble disciple is
+someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Name-And-Form
 
-What is name-and-form?
+"There is, friends. When, friends, a noble disciple discerns name-and-form,
+discerns the origin of name-and-form, discerns the quenching of name-and-form,
+and discerns the method of practice leading to the quenching of name-and-form,
+in this way, friends, a noble disciple is someone with right view, whose view
+has become direct, who has verified confidence in the Dhamma, and who has
+arrived at this true Dhamma.
 
-- feeling
-- recognition
-- intention
-- contact
-- attention
+And what, friends, is name-and-form? What is the origin of name-and-form? What
+is the quenching of name-and-form? What is the method of practice leading to the
+quenching of name-and-form?
 
-This is called name.
+Feeling, recognition, intention, contact, and attention: this, friends, is
+called name. The four great elements, and the form derived from the four great
+elements: this, friends, is called form. Such is name, and such is form. This,
+friends, is called name-and-form.
 
-The four great elements, and form derived from the four great elements: this is
-called form.
+With the origin of knowing there is the origin of name-and-form. With the
+quenching of knowing there is the quenching of name-and-form. The method of
+practice leading to the quenching of name-and-form is just this noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-Such is name, and such is form. This is called name-and-form.
+When, friends, a noble disciple discerns name-and-form in this way, discerns the
+origin of name-and-form in this way, discerns the quenching of name-and-form in
+this way, and discerns the method of practice leading to the quenching of
+name-and-form in this way, then they entirely give up the underlying tendency
+toward passion, dispel the underlying tendency toward resistance, uproot the
+underlying tendency toward the view and conceit 'I am,' give up ignorance, give
+rise to clear knowledge, and make an end of dissatisfaction in this very life.
+In this way too, friends, a noble disciple is someone with right view, whose
+view has become direct, who has verified confidence in the Dhamma, and who has
+arrived at this true Dhamma."
 
-With the origin of knowing, the origin of name-and-form comes to be. With the
-quenching of knowing, the quenching of name-and-form comes to be. This same
-noble eightfold path is how to quench name-and-form again.
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Knowing
 
-What is knowing?
+"There is, friends. When, friends, a noble disciple discerns knowing, discerns
+the origin of knowing, discerns the quenching of knowing, and discerns the
+method of practice leading to the quenching of knowing, in this way, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these six classes of knowing:
+And what, friends, is knowing? What is the origin of knowing? What is the
+quenching of knowing? What is the method of practice leading to the quenching of
+knowing?
 
-- eye-knowing
-- ear-knowing
-- nose-knowing
-- tongue-knowing
-- body-knowing
-- mind-knowing
+There are these six classes of knowing, friends: eye-knowing, ear-knowing,
+nose-knowing, tongue-knowing, body-knowing, and mind-knowing.
 
-This is called knowing.
+With the origin of putting things together there is the origin of knowing. With
+the quenching of putting things together there is the quenching of knowing. The
+method of practice leading to the quenching of knowing is just this noble
+eightfold path, that is: right view, right attitude, right speech, right action,
+right livelihood, right effort, right remembering, and right collectedness.
 
-With the origin of putting things together, the origin of knowing comes to be.
-With the quenching of putting things together, the quenching of knowing comes
-to be. This same noble eightfold path is how to quench knowing again.
+When, friends, a noble disciple discerns knowing in this way, discerns the
+origin of knowing in this way, discerns the quenching of knowing in this way,
+and discerns the method of practice leading to the quenching of knowing in this
+way, then they entirely give up the underlying tendency toward passion, dispel
+the underlying tendency toward resistance, uproot the underlying tendency toward
+the view and conceit 'I am,' give up ignorance, give rise to clear knowledge,
+and make an end of dissatisfaction in this very life. In this way too, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Putting Things Together
 
-What are putting things together?
+"There is, friends. When, friends, a noble disciple discerns putting things
+together, discerns the origin of putting things together, discerns the quenching
+of putting things together, and discerns the method of practice leading to the
+quenching of putting things together, in this way, friends, a noble disciple is
+someone with right view, whose view has become direct, who has verified
+confidence in the Dhamma, and who has arrived at this true Dhamma.
 
-There are these three kinds of putting things together:
+And what, friends, is putting things together? What is the origin of putting
+things together? What is the quenching of putting things together? What is the
+method of practice leading to the quenching of putting things together?
 
-- bodily putting things together
-- verbal putting things together
-- mental putting things together
+There are these three kinds of putting things together, friends: what puts the
+body together, what puts speech together, and what puts the heart together.
 
-These are called putting things together.
+With the origin of ignorance there is the origin of putting things together.
+With the quenching of ignorance there is the quenching of putting things
+together. The method of practice leading to the quenching of putting things
+together is just this noble eightfold path, that is: right view, right attitude,
+right speech, right action, right livelihood, right effort, right remembering,
+and right collectedness.
 
-With the origin of ignorance, the origin of putting things together comes to
-be. With the quenching of ignorance, the quenching of putting things together
-comes to be. This same noble eightfold path is how to quench putting things
-together again.
+When, friends, a noble disciple discerns putting things together in this way,
+discerns the origin of putting things together in this way, discerns the
+quenching of putting things together in this way, and discerns the method of
+practice leading to the quenching of putting things together in this way, then
+they entirely give up the underlying tendency toward passion, dispel the
+underlying tendency toward resistance, uproot the underlying tendency toward the
+view and conceit 'I am,' give up ignorance, give rise to clear knowledge, and
+make an end of dissatisfaction in this very life. In this way too, friends, a
+noble disciple is someone with right view, whose view has become direct, who has
+verified confidence in the Dhamma, and who has arrived at this true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Ignorance
 
-What is ignorance?
+"There is, friends. When, friends, a noble disciple discerns ignorance, discerns
+the origin of ignorance, discerns the quenching of ignorance, and discerns the
+method of practice leading to the quenching of ignorance, in this way, friends,
+a noble disciple is someone with right view, whose view has become direct, who
+has verified confidence in the Dhamma, and who has arrived at this true Dhamma.
+
+And what, friends, is ignorance? What is the origin of ignorance? What is the
+quenching of ignorance? What is the method of practice leading to the quenching
+of ignorance?
 
 Not knowing about dissatisfaction, not knowing about the origin of
 dissatisfaction, not knowing about the quenching of dissatisfaction, and not
-knowing about how to quench dissatisfaction again:
-this is called ignorance.
+knowing about the method of practice leading to the quenching of
+dissatisfaction: this, friends, is called ignorance.
 
-With the origin of outflows, the origin of ignorance comes to be. With the
-quenching of outflows, the quenching of ignorance comes to be. This same noble
-eightfold path is how to quench ignorance again.
+With the origin of the outflows there is the origin of ignorance. With the
+quenching of the outflows there is the quenching of ignorance. The method of
+practice leading to the quenching of ignorance is just this noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
+
+When, friends, a noble disciple discerns ignorance in this way, discerns the
+origin of ignorance in this way, discerns the quenching of ignorance in this
+way, and discerns the method of practice leading to the quenching of ignorance
+in this way, then they entirely give up the underlying tendency toward passion,
+dispel the underlying tendency toward resistance, uproot the underlying tendency
+toward the view and conceit 'I am,' give up ignorance, give rise to clear
+knowledge, and make an end of dissatisfaction in this very life. In this way
+too, friends, a noble disciple is someone with right view, whose view has become
+direct, who has verified confidence in the Dhamma, and who has arrived at this
+true Dhamma."
+
+"Good, friend," those bhikkhus said. They were glad and welcomed what Venerable
+Sāriputta had said, and they asked Venerable Sāriputta a further question: "But
+is there, friend, another way in which a noble disciple is someone with right
+view, whose view has become direct, who has verified confidence in the Dhamma,
+and who has arrived at this true Dhamma?"
 
 ### Outflows
 
-Again the bhikkhus approved and asked whether there was another way. Sāriputta
-said:
+"There is, friends. When, friends, a noble disciple discerns the outflows,
+discerns the origin of the outflows, discerns the quenching of the outflows, and
+discerns the method of practice leading to the quenching of the outflows, in
+this way, friends, a noble disciple is someone with right view, whose view has
+become direct, who has verified confidence in the Dhamma, and who has arrived at
+this true Dhamma.
 
-"Yes, friends, there is.
+And what, friends, are the outflows? What is the origin of the outflows? What is
+the quenching of the outflows? What is the method of practice leading to the
+quenching of the outflows?
 
-When a noble disciple discerns outflow, discerns the origin of outflow,
-discerns the quenching of outflow, and discerns how to quench outflow again, to
-that extent the noble disciple is someone with right view, whose view has
-become direct, who has verified confidence in the Dhamma, and who has arrived
-at this true Dhamma.
+There are these three outflows, friends: the sensual outflow, the outflow of
+becoming, and the outflow of ignorance.
 
-And what is outflow? What is the origin of outflow? What is the quenching of
-outflow? What is the way to quench outflow again?
+With the origin of ignorance there is the origin of the outflows. With the
+quenching of ignorance there is the quenching of the outflows. The method of
+practice leading to the quenching of the outflows is just this noble eightfold
+path, that is: right view, right attitude, right speech, right action, right
+livelihood, right effort, right remembering, and right collectedness.
 
-There are these three outflows:
+When, friends, a noble disciple discerns the outflows in this way, discerns the
+origin of the outflows in this way, discerns the quenching of the outflows in
+this way, and discerns the method of practice leading to the quenching of the
+outflows in this way, then they entirely give up the underlying tendency toward
+passion, dispel the underlying tendency toward resistance, uproot the underlying
+tendency toward the view and conceit 'I am,' give up ignorance, give rise to
+clear knowledge, and make an end of dissatisfaction in this very life. In this
+way too, friends, a noble disciple is someone with right view, whose view has
+become direct, who has verified confidence in the Dhamma, and who has arrived at
+this true Dhamma."
 
-- sensual outflow
-- outflow of becoming
-- outflow of ignorance
+That is what Venerable Sāriputta said. The bhikkhus were glad and welcomed what
+Venerable Sāriputta had said.
 
-With the origin of ignorance, the origin of outflows comes to be. With the
-quenching of ignorance, the quenching of outflows comes to be. This same noble
-eightfold path is how to quench outflows again:
-
-- right view
-- right attitude
-- right speech
-- right action
-- right livelihood
-- right effort
-- right remembering
-- right collectedness
-
-When a noble disciple discerns outflow in this way, discerns the origin of
-outflow in this way, discerns the quenching of outflow in this way, and
-discerns how to quench outflow again in this way,
-then he abandons the underlying tendency toward passion entirely, dispels the
-underlying tendency toward resistance, uproots the underlying tendency to the
-view and conceit 'I am,' abandons ignorance, gives rise to clear knowledge, and
-makes an end of dissatisfaction in this very life.
-
-To that extent, too, the noble disciple is someone with right view, whose view
-has become direct, who has verified confidence in the Dhamma, and who has
-arrived at this true Dhamma."
-
-That is what Venerable Sāriputta said.
-
-The bhikkhus were satisfied and welcomed what Venerable Sāriputta had said.
-
-The Sammādiṭṭhi Sutta, the ninth discourse, is finished.
+The ninth discourse is finished.

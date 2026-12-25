@@ -52,6 +52,14 @@ source-audit calls, and edition notes that govern it.
 - It pairs with AN 5.41, which tells a householder how to use ordinary wealth
   well. This text names the wealth that makes a life worth living.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

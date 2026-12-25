@@ -143,20 +143,17 @@ translation choices, source-audit calls, and edition notes that govern it.
   between the Buddha and the bhikkhus, and no `Bhagavā etadavoca`. It goes from
   `pañcavaggiye bhikkhū āmantesi` straight to the two extremes.
 - The first truth no longer names sorrow, lamentation, pain, distress, and
-  despair. The VRI text of this discourse does not have that line. MN 141,
-  which explains the same truth at more length, does, and its translation keeps
-  it.
+  despair. The VRI text of this discourse does not have that line. MN 141, which
+  explains the same truth at more length, does, and its translation keeps it.
 - Each truth is stated in full sentences, in the wording of MN 141.
 - `upasama` is `calming`, the governed rendering. It had been `peace`.
-- `sadevamanussāya` is `its devas and humans`. It had been
-  `its rulers and its people`. `Rulers` follows the commentaries, which explain
-  the devas in this word as kings (`sammutideva`). The discourse itself says
-  devas, and DN 16, MN 18, MN 38, MN 41, and MN 123 already translate it that
-  way.
-- `Bhikkhus` is back in each of the twelve steps of the turning, as in the
-  Pali.
-- The cry of the devas is given in full for each of the eight groups, so that
-  it can be heard rising from one heaven to the next. The Pali abbreviates the
+- `sadevamanussāya` is `its devas and humans`. It had been `its rulers and its
+  people`. `Rulers` follows the commentaries, which explain the devas in this
+  word as kings (`sammutideva`). The discourse itself says devas, and DN 16, MN
+  18, MN 38, MN 41, and MN 123 already translate it that way.
+- `Bhikkhus` is back in each of the twelve steps of the turning, as in the Pali.
+- The cry of the devas is given in full for each of the eight groups, so that it
+  can be heard rising from one heaven to the next. The Pali abbreviates the
   groups in the middle. The earlier version had given the cry twice and only
   named those groups.
 - `tena khaṇena tena muhuttena` is `in that moment, in that instant`, and
@@ -165,9 +162,25 @@ translation choices, source-audit calls, and edition notes that govern it.
   had been spelled `Kondañña`.
 - The closing line `The first discourse is finished.` gives the number the VRI
   text gives.
-- One wording was left alone on purpose. `how to quench dissatisfaction again`
-  in the fourth truth is an editorial ruling of 2026-11-10, recorded in the
-  [`paṭipadā` record](../../terms/major/patipada.json).
+- One wording was left alone on purpose: `how to quench dissatisfaction again`
+  in the fourth truth, an editorial ruling of 2026-11-10. It changed the next
+  day; see the next section.
+
+## Wording Revision: 2026-12-25
+
+- `dukkhanirodhagāminī paṭipadā` is `the method of practice leading to the
+  quenching of dissatisfaction`, in place of `how to quench dissatisfaction
+  again`. The Pali has no word for `again`. The practice is still something done
+  again and again; see the [`paṭipadā` record](../../terms/major/patipada.json).
+  The section heading is now `The Noble Truth of the Method of Practice`.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `as they really are` is now `as they have come to be`.
+- `Dhamma-eye` is now `Dhamma eye`.
 
 ## Readability Review
 

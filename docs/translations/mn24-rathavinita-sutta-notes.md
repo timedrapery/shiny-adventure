@@ -74,6 +74,15 @@ source-audit calls, and edition notes that govern it.
 - It pairs with MN 22, where the teaching is a raft for crossing over, not
   for holding on to.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `came out of seclusion` is now `came out of retreat`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

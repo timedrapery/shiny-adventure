@@ -200,6 +200,15 @@ source-audit calls, and edition notes that govern it.
   `May the Buddha remember us as lay followers`, the wording the other texts
   use. It had been `receive us`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `untroubled and happy` is now `untroubled, and satisfied`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

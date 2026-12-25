@@ -15,6 +15,11 @@ READER_DIR = REPO_ROOT / "reader-src"
 SUTTA_DIR = READER_DIR / "suttas"
 
 
+def unwrapped(text: str) -> str:
+    """One line for each paragraph, so only plain line wraps are ignored."""
+    return "\n\n".join(" ".join(block.split()) for block in text.split("\n\n"))
+
+
 class MetadataCoverageTests(unittest.TestCase):
     def test_every_surface_has_reader_metadata(self) -> None:
         keys = {s.key for s in registry.TRANSLATION_SURFACES}
@@ -122,8 +127,14 @@ class GeneratedStateTests(unittest.TestCase):
                 surface.main_path.read_text(encoding="utf-8")
             )
             page = (SUTTA_DIR / surface.main_name).read_text(encoding="utf-8")
-            # Verse presentation only adds stanza markers; the words are unchanged.
-            self.assertIn(reader.present_verse(want).strip(), page, surface.label)
+            # Verse presentation only adds stanza markers, and a glossary phrase
+            # split by a plain wrap is joined; the words are unchanged.
+            presented = reader.present_verse(want).strip()
+            self.assertIn(unwrapped(presented), unwrapped(page), surface.label)
+            published = page.split("\n## Translation\n", 1)[1]
+            for line in presented.splitlines():
+                if line.startswith(">") or line.endswith("  "):
+                    self.assertIn(line, published.splitlines(), surface.label)
 
     def test_hand_written_intros_survive_regeneration(self) -> None:
         page = SUTTA_DIR / "mn26-pasarasi-sutta.md"
@@ -369,6 +380,20 @@ class GlossaryTests(unittest.TestCase):
         }
         found = reader.glossary_for_page("The Dhamma explains each dhamma.", entries)
         self.assertEqual(dict(found), entries)
+
+    def test_wrapped_glossary_phrase_is_kept_on_one_line(self) -> None:
+        body = (
+            "They reach final\nnibbāna.\n\n- the third mental\n  theme\n\n"
+            "> a final\n> nibbāna in verse\n\nfinal\n\nnibbāna\n\nfinal  \nnibbāna"
+        )
+        joined = reader.keep_phrases_on_one_line(
+            body, [("final nibbāna", "x"), ("mental theme", "y")],
+        )
+        self.assertIn("They reach final nibbāna.", joined)
+        self.assertIn("- the third mental theme", joined)
+        self.assertIn("> a final\n> nibbāna in verse", joined)
+        self.assertIn("final\n\nnibbāna", joined)
+        self.assertIn("final  \nnibbāna", joined)
 
     def test_longer_glossary_phrase_blocks_nested_unrelated_term(self) -> None:
         entries = {

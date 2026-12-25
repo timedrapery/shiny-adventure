@@ -58,7 +58,7 @@ He had the finest carriages harnessed, mounted one himself, and drove out of
 Rājagaha with them toward the Vulture's Peak. He went by carriage as far as
 the ground allowed. Then he got down and approached the Buddha on foot.
 
-He exchanged greetings with the Buddha. When the polite and friendly talk was
+He exchanged greetings with him. When the friendly and polite conversation was
 over, he sat down to one side and said:
 
 "Master Gotama, King Ajātasattu of Magadha, son of the Videhan princess, bows
@@ -189,8 +189,8 @@ Then he went to the Buddha, bowed, stood to one side, and said:
 Then the Buddha got up from his seat and went to the assembly hall. He sat
 down on the seat prepared for him and said to the bhikkhus:
 
-"Bhikkhus, I will teach you seven conditions that prevent decline. Listen,
-and pay close attention. I will speak."
+"Bhikkhus, I will teach you seven conditions that prevent decline. Listen and
+pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -229,8 +229,8 @@ expect only growth, not decline.
 
 ### A Second Set of Seven
 
-Bhikkhus, I will teach you another seven conditions that prevent decline.
-Listen, and pay close attention. I will speak."
+Bhikkhus, I will teach you another seven conditions that prevent decline. Listen
+and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -265,8 +265,8 @@ expect only growth, not decline.
 
 ### A Third Set of Seven
 
-Bhikkhus, I will teach you another seven conditions that prevent decline.
-Listen, and pay close attention. I will speak."
+Bhikkhus, I will teach you another seven conditions that prevent decline. Listen
+and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -299,8 +299,8 @@ expect only growth, not decline.
 
 ### A Fourth Set of Seven
 
-Bhikkhus, I will teach you another seven conditions that prevent decline.
-Listen, and pay close attention. I will speak."
+Bhikkhus, I will teach you another seven conditions that prevent decline. Listen
+and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -333,8 +333,8 @@ expect only growth, not decline.
 
 ### A Fifth Set of Seven
 
-Bhikkhus, I will teach you another seven conditions that prevent decline.
-Listen, and pay close attention. I will speak."
+Bhikkhus, I will teach you another seven conditions that prevent decline. Listen
+and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -367,8 +367,8 @@ expect only growth, not decline.
 
 ### Six Conditions That Prevent Decline
 
-Bhikkhus, I will teach you six conditions that prevent decline. Listen, and
-pay close attention. I will speak."
+Bhikkhus, I will teach you six conditions that prevent decline. Listen and pay
+close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -510,20 +510,20 @@ In the same way, Bhante, I know how the Dhamma runs.
 All the arahants, the fully awakened Buddhas, of the past did the same. They
 abandoned the five hindrances, those corruptions of the heart that weaken
 discernment. Their minds were well established in the four establishments of
-remembering. They developed the seven awakening factors as they really are. And
-so they awoke to the unsurpassed full awakening.
+remembering. They developed the seven awakening factors as they have come to be.
+And so they awoke to the unsurpassed full awakening.
 
 All the arahants, the fully awakened Buddhas, of the future will do the same.
 They will abandon the five hindrances, those corruptions of the heart that
 weaken discernment. Their minds will be well established in the four
 establishments of remembering. They will develop the seven awakening factors as
-they really are. And so they will awaken to the unsurpassed full awakening.
+they have come to be. And so they will awaken to the unsurpassed full awakening.
 
 And the Buddha, the arahant, the fully awakened Buddha, now has done the same.
 He abandoned the five hindrances, those corruptions of the heart that weaken
 discernment. His mind is well established in the four establishments of
-remembering. He developed the seven awakening factors as they really are. And so
-he has awoken to the unsurpassed full awakening."
+remembering. He developed the seven awakening factors as they have come to be.
+And so he has awoken to the unsurpassed full awakening."
 
 ### The Talk at Nāḷandā
 
@@ -588,10 +588,10 @@ Next, a person of bad habits, whose habits have failed, gets a bad
 reputation. This is the second drawback for a person of bad habits, whose
 habits have failed.
 
-Next, a person of bad habits, whose habits have failed, enters any
-assembly without confidence and embarrassed. This is true whether it is an
-assembly of aristocrats, brahmins, householders, or renunciants. This is the
-third drawback for a person of bad habits, whose habits have failed.
+Next, a person of bad habits, whose habits have failed, enters any assembly
+without confidence and embarrassed. This is true whether it is an assembly of
+ruling nobles, brahmins, householders, or renunciants. This is the third
+drawback for a person of bad habits, whose habits have failed.
 
 Next, a person of bad habits, whose habits have failed, dies confused. This
 is the fourth drawback for a person of bad habits, whose habits have
@@ -620,10 +620,9 @@ reputation. This is the second benefit for a person of good habits, whose
 habits are accomplished.
 
 Next, a person of good habits, whose habits are accomplished, enters any
-assembly with confidence and without embarrassment. This is true whether it
-is an assembly of aristocrats, brahmins, householders, or renunciants. This is
-the third benefit for a person of good habits, whose habits are
-accomplished.
+assembly with confidence and without embarrassment. This is true whether it is
+an assembly of ruling nobles, brahmins, householders, or renunciants. This is
+the third benefit for a person of good habits, whose habits are accomplished.
 
 Next, a person of good habits, whose habits are accomplished, dies without
 confusion. This is the fourth benefit for a person of good habits, whose
@@ -691,9 +690,9 @@ fire, water, and the breaking of alliances."
 
 ### The Meal with the Ministers
 
-Then Sunidha and Vassakāra, the chief ministers of Magadha, went to the
-Buddha and exchanged greetings with him. When the polite and friendly talk
-was over, they stood to one side and said:
+Then Sunidha and Vassakāra, the chief ministers of Magadha, went to the Buddha
+and exchanged greetings with him. When the friendly and polite conversation was
+over, they stood to one side and said:
 
 "Would Master Gotama and the bhikkhu sangha please accept today's meal from
 us?"
@@ -789,22 +788,22 @@ Because we did not understand and penetrate the noble truth of the quenching
 of dissatisfaction, you and I have wandered and roamed for such a long time.
 
 Because we did not understand and penetrate the noble truth of the method of
-practice that leads to the quenching of dissatisfaction, you and I have
-wandered and roamed for such a long time.
+practice leading to the quenching of dissatisfaction, you and I have wandered
+and roamed for such a long time.
 
 But now, bhikkhus, the noble truth of dissatisfaction has been understood and
-penetrated. The noble truth of the origin of dissatisfaction has been
-understood and penetrated. The noble truth of the quenching of dissatisfaction
-has been understood and penetrated. The noble truth of the method of practice
-that leads to the quenching of dissatisfaction has been understood and
-penetrated. Ignorant wanting for becoming is cut off. The cord that leads to
-becoming is worn away. Now there is no more renewed becoming."
+penetrated. The noble truth of the origin of dissatisfaction has been understood
+and penetrated. The noble truth of the quenching of dissatisfaction has been
+understood and penetrated. The noble truth of the method of practice leading to
+the quenching of dissatisfaction has been understood and penetrated. Ignorant
+wanting for becoming is cut off. The cord that leads to becoming is worn away.
+Now there is no more renewed becoming."
 
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
 > "Because the four noble truths
-> were not seen as they really are,
+> were not seen as they have come to be,
 > we wandered for a long time
 > through one birth after another.
 >
@@ -874,9 +873,10 @@ his next life?
 Bhante, Subhadda the lay follower has died at Nātika. Where has he gone? What
 is his next life?"
 
-"Ānanda, Sāḷha the bhikkhu, with the wearing away of the outflows, realized
-for himself here and now release of heart and release through discernment, both
-free of outflows. He lived having entered them.
+"Ānanda, Sāḷha the bhikkhu, with the wearing away of the outflows, realized for
+himself with direct knowledge, in this very life, the release of heart and the
+release through discernment that are free of outflows. He lived having entered
+them.
 
 Nandā the bhikkhunī, with the complete wearing away of the five lower fetters,
 was spontaneously reborn. She will reach final nibbāna there, and is not
@@ -977,8 +977,8 @@ They have verified confidence in the Saṅgha:
 
 > 'The Buddha's Saṅgha of disciples practices well, directly, properly, and
 > rightly. It consists of the four pairs of persons, the eight kinds of
-> individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
-> reverential greeting. It is the unsurpassed field of merit for the world.'
+> individuals. This Saṅgha of the Buddha's disciples is worthy of offerings, hospitality, gifts, and
+> reverential greeting. It is the unsurpassed field of benefit for the world.'
 
 They have the good habits that the noble ones love. Those habits are unbroken,
 untorn, unspotted, and unblemished. They free a person. Wise people praise them.
@@ -1035,11 +1035,13 @@ remembering, and with coveting and distress about the world put aside.
 That is how a bhikkhu remembers.
 
 And how, bhikkhus, does a bhikkhu have clear knowing? Here a bhikkhu acts with
-clear knowing when going forward and coming back, when looking ahead and
-looking away, when bending and stretching, when carrying robe and bowl, when
-eating, drinking, chewing, and tasting, when urinating and defecating, when
-walking, standing, sitting, falling asleep, waking, speaking, and keeping
-silent.
+clear knowing when going forward and coming back. They act with clear knowing
+when looking ahead and looking away. They act with clear knowing when bending
+and stretching. They act with clear knowing when carrying outer robe, bowl, and
+robes. They act with clear knowing when eating, drinking, chewing, and tasting.
+They act with clear knowing when urinating and defecating. They act with clear
+knowing when walking, standing, sitting, falling asleep, waking, speaking, and
+keeping silent.
 
 That is how a bhikkhu has clear knowing.
 
@@ -1278,12 +1280,12 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon."
 
-Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
-did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
-on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!" It was as if his mind were
-possessed by Māra.
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda did
+not understand it. He did not beg the Buddha: "Bhante, let the Buddha live on
+for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!" It was as if his mind were possessed by
+Māra.
 
 A second time the Buddha said to Venerable Ānanda:
 
@@ -1300,12 +1302,12 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon."
 
-Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
-did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
-on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!" It was as if his mind were
-possessed by Māra.
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda did
+not understand it. He did not beg the Buddha: "Bhante, let the Buddha live on
+for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!" It was as if his mind were possessed by
+Māra.
 
 A third time the Buddha said to Venerable Ānanda:
 
@@ -1322,12 +1324,12 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon."
 
-Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda
-did not understand it. He did not beg the Buddha: "Bhante, let the Buddha live
-on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!" It was as if his mind were
-possessed by Māra.
+Even though the Buddha gave such an obvious sign, such a clear hint, Ānanda did
+not understand it. He did not beg the Buddha: "Bhante, let the Buddha live on
+for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!" It was as if his mind were possessed by
+Māra.
 
 Then the Buddha said to Venerable Ānanda: "Go, Ānanda, when you are ready."
 
@@ -1418,12 +1420,12 @@ refute them thoroughly with good reasons, and teach the Dhamma convincingly.
 Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
 nibbāna! Now is the time for the Buddha's final nibbāna.
 
-For the Buddha once said: 'Wicked One, I will not reach final nibbāna until
-this holy life of mine is successful, prosperous, extensive, popular,
-widespread, and well proclaimed among gods and humans.'
+For the Buddha once said: 'Wicked One, I will not reach final nibbāna until this
+holy life of mine is successful, prosperous, extensive, popular, widespread, and
+well proclaimed among devas and humans.'
 
-But now, Bhante, the Buddha's holy life is successful, prosperous,
-extensive, popular, widespread, and well proclaimed among gods and humans.
+But now, Bhante, the Buddha's holy life is successful, prosperous, extensive,
+popular, widespread, and well proclaimed among devas and humans.
 
 Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach final
 nibbāna! Now is the time for the Buddha's final nibbāna."
@@ -1450,14 +1452,14 @@ saying at that time:
 
 Then Venerable Ānanda thought:
 
-"How amazing, how incredible! That was a great earthquake, a really great
+"It is wonderful, it is amazing! That was a great earthquake, a really great
 earthquake, terrifying and hair-raising, and the thunder of the heavens burst
 out. What is the cause, what is the reason, for a great earthquake to happen?"
 
 Then Venerable Ānanda went to the Buddha, bowed, sat down to one side, and
 said:
 
-"How amazing, Bhante, how incredible! That was a great earthquake, Bhante, a
+"It is wonderful, Bhante, it is amazing! That was a great earthquake, Bhante, a
 really great earthquake, terrifying and hair-raising, and the thunder of the
 heavens burst out. What is the cause, Bhante, what is the reason, for a great
 earthquake to happen?"
@@ -1509,19 +1511,19 @@ to happen.
 ### Eight Assemblies
 
 Ānanda, there are these eight assemblies. What are the eight? The assembly of
-aristocrats, the assembly of brahmins, the assembly of householders, the
+ruling nobles, the assembly of brahmins, the assembly of householders, the
 assembly of renunciants, the assembly of the Four Great Kings, the assembly of
 the Thirty-Three, the assembly of Māras, and the assembly of Brahmās.
 
-I remember going to many hundreds of assemblies of aristocrats. There I used
-to sit with them, chat with them, and have discussions with them. Whatever
-their appearance was, my appearance became like theirs. Whatever their voice
-was, my voice became like theirs. I taught them with a Dhamma talk. I showed
-them the Dhamma, encouraged them, inspired them, and gladdened them. But while
-I was speaking, they did not know me. They wondered: 'Who is this speaking? Is
-it a deva or a human?' When I had taught them, I vanished. But when I had
-vanished, they did not know me. They wondered: 'Who was that who vanished? Was
-it a deva or a human?'
+I remember going to many hundreds of assemblies of ruling nobles. There I used
+to sit with them, chat with them, and have discussions with them. Whatever their
+appearance was, my appearance became like theirs. Whatever their voice was, my
+voice became like theirs. I taught them with a Dhamma talk. I showed them the
+Dhamma, encouraged them, inspired them, and gladdened them. But while I was
+speaking, they did not know me. They wondered: 'Who is this speaking? Is it a
+deva or a human?' When I had taught them, I vanished. But when I had vanished,
+they did not know me. They wondered: 'Who was that who vanished? Was it a deva
+or a human?'
 
 I remember going to many hundreds of assemblies of brahmins. There I used to
 sit with them, chat with them, and have discussions with them. Whatever their
@@ -1617,9 +1619,9 @@ the fourth dimension of mastery.
 
 Someone not recognizing form internally sees forms externally that are blue,
 blue in color, with a blue hue and a blue glow. They are like a flax flower,
-which is blue, blue in color, with a blue hue and a blue glow. Or they are
-like Benares cloth, smoothed on both sides, which is blue, blue in color, with
-a blue hue and a blue glow. In the same way, someone not recognizing form
+which is blue, blue in color, with a blue hue and a blue glow. Or they are like
+Bārāṇasī cloth, smoothed on both sides, which is blue, blue in color, with a
+blue hue and a blue glow. In the same way, someone not recognizing form
 internally sees forms externally that are blue, blue in color, with a blue hue
 and a blue glow. Mastering them, they recognize: 'I know, I see.' This is the
 fifth dimension of mastery.
@@ -1627,29 +1629,29 @@ fifth dimension of mastery.
 Someone not recognizing form internally sees forms externally that are yellow,
 yellow in color, with a yellow hue and a yellow glow. They are like a kaṇikāra
 flower, which is yellow, yellow in color, with a yellow hue and a yellow glow.
-Or they are like Benares cloth, smoothed on both sides, which is yellow,
-yellow in color, with a yellow hue and a yellow glow. In the same way, someone
-not recognizing form internally sees forms externally that are yellow, yellow
-in color, with a yellow hue and a yellow glow. Mastering them, they recognize:
-'I know, I see.' This is the sixth dimension of mastery.
+Or they are like Bārāṇasī cloth, smoothed on both sides, which is yellow, yellow
+in color, with a yellow hue and a yellow glow. In the same way, someone not
+recognizing form internally sees forms externally that are yellow, yellow in
+color, with a yellow hue and a yellow glow. Mastering them, they recognize: 'I
+know, I see.' This is the sixth dimension of mastery.
 
-Someone not recognizing form internally sees forms externally that are red,
-red in color, with a red hue and a red glow. They are like a scarlet mallow
-flower, which is red, red in color, with a red hue and a red glow. Or they are
-like Benares cloth, smoothed on both sides, which is red, red in color, with a
-red hue and a red glow. In the same way, someone not recognizing form
-internally sees forms externally that are red, red in color, with a red hue
-and a red glow. Mastering them, they recognize: 'I know, I see.' This is the
-seventh dimension of mastery.
+Someone not recognizing form internally sees forms externally that are red, red
+in color, with a red hue and a red glow. They are like a scarlet mallow flower,
+which is red, red in color, with a red hue and a red glow. Or they are like
+Bārāṇasī cloth, smoothed on both sides, which is red, red in color, with a red
+hue and a red glow. In the same way, someone not recognizing form internally
+sees forms externally that are red, red in color, with a red hue and a red glow.
+Mastering them, they recognize: 'I know, I see.' This is the seventh dimension
+of mastery.
 
 Someone not recognizing form internally sees forms externally that are white,
 white in color, with a white hue and a white glow. They are like the morning
-star, which is white, white in color, with a white hue and a white glow. Or
-they are like Benares cloth, smoothed on both sides, which is white, white in
-color, with a white hue and a white glow. In the same way, someone not
-recognizing form internally sees forms externally that are white, white in
-color, with a white hue and a white glow. Mastering them, they recognize: 'I
-know, I see.' This is the eighth dimension of mastery.
+star, which is white, white in color, with a white hue and a white glow. Or they
+are like Bārāṇasī cloth, smoothed on both sides, which is white, white in color,
+with a white hue and a white glow. In the same way, someone not recognizing form
+internally sees forms externally that are white, white in color, with a white
+hue and a white glow. Mastering them, they recognize: 'I know, I see.' This is
+the eighth dimension of mastery.
 
 These, Ānanda, are the eight dimensions of mastery.
 
@@ -1728,9 +1730,9 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this holy life of mine
-is successful, prosperous, extensive, popular, widespread, and well proclaimed
-among gods and humans.'
+Wicked One, I will not reach final nibbāna until this holy life of mine is
+successful, prosperous, extensive, popular, widespread, and well proclaimed
+among devas and humans.'
 
 And just now, Ānanda, today at the Cāpāla shrine, Māra the Wicked One came to
 me, stood to one side, and said:
@@ -1769,12 +1771,12 @@ it, teach it, set it out, establish it, open it up, analyze it, and make it
 clear. When other doctrines come up, they must be able to refute them
 thoroughly with good reasons, and teach the Dhamma convincingly.
 
-Wicked One, I will not reach final nibbāna until this holy life of mine
-is successful, prosperous, extensive, popular, widespread, and well proclaimed
-among gods and humans." But now, Bhante, the Buddha's holy life is
+Wicked One, I will not reach final nibbāna until this holy life of mine is
 successful, prosperous, extensive, popular, widespread, and well proclaimed
-among gods and humans. Bhante, let the Buddha reach final nibbāna now! Let the
-Sugata reach final nibbāna! Now is the time for the Buddha's final nibbāna.'
+among devas and humans." But now, Bhante, the Buddha's holy life is successful,
+prosperous, extensive, popular, widespread, and well proclaimed among devas and
+humans. Bhante, let the Buddha reach final nibbāna now! Let the Sugata reach
+final nibbāna! Now is the time for the Buddha's final nibbāna.'
 
 When he had said this, I said to Māra the Wicked One: 'Relax, Wicked One. The
 Tathāgata's final nibbāna will not be long. Three months from now, the
@@ -1785,25 +1787,25 @@ force of vitality."
 ### Ānanda's Request
 
 When he had said this, Venerable Ānanda said to the Buddha: "Bhante, let the
-Buddha live on for the eon! Let the Sugata live on for the eon, for the
-welfare and happiness of many people, out of care for the world, for the
-good, welfare, and happiness of gods and humans!"
+Buddha live on for the eon! Let the Sugata live on for the eon, for the welfare
+and satisfaction of many people, out of care for the world, for the good,
+welfare, and satisfaction of devas and humans!"
 
 "Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
 Tathāgata."
 
-A second time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!"
+A second time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!"
 
 "Enough now, Ānanda. Do not beg the Tathāgata. Now is not the time to beg the
 Tathāgata."
 
 A third time Venerable Ānanda said to the Buddha: "Bhante, let the Buddha live
 on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!"
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!"
 
 "Ānanda, do you have confidence in the Tathāgata's awakening?"
 
@@ -1826,12 +1828,12 @@ for an eon or for the rest of an eon.'"
 
 "Then, Ānanda, this is your own mistake, your own failure. Even though the
 Tathāgata gave such an obvious sign, such a clear hint, you did not understand
-it. You did not beg the Tathāgata: 'Bhante, let the Buddha live on for the
-eon! Let the Sugata live on for the eon, for the welfare and happiness of many
-people, out of care for the world, for the good, welfare, and happiness
-of gods and humans!' If you had begged the Tathāgata, he would have refused
-you twice, but agreed the third time. So, Ānanda, this is your own mistake,
-your own failure.
+it. You did not beg the Tathāgata: 'Bhante, let the Buddha live on for the eon!
+Let the Sugata live on for the eon, for the welfare and satisfaction of many
+people, out of care for the world, for the good, welfare, and satisfaction of
+devas and humans!' If you had begged the Tathāgata, he would have refused you
+twice, but agreed the third time. So, Ānanda, this is your own mistake, your own
+failure.
 
 Ānanda, at one time I was staying near Rājagaha, on the Vulture's Peak
 mountain. There too I said to you: 'Rājagaha is delightful, Ānanda. The
@@ -1844,13 +1846,13 @@ foundation, kept them up, consolidated them, and properly carried them out. If
 he wished, Ānanda, the Tathāgata could live on for an eon or for the rest of
 an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the Gotama banyan
 tree. There too I said to you: 'Rājagaha is delightful, Ānanda. The Gotama
@@ -1862,13 +1864,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the Robbers' Cliff.
 There too I said to you: 'Rājagaha is delightful, Ānanda. The Robbers' Cliff
@@ -1880,13 +1882,13 @@ bases of power, made them a vehicle and a foundation, kept them up,
 consolidated them, and properly carried them out. If he wished, Ānanda, the
 Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, in the Sattapaṇṇi cave
 on the slope of Mount Vebhāra. There too I said to you: 'Rājagaha is
@@ -1899,13 +1901,13 @@ of power, made them a vehicle and a foundation, kept them up, consolidated
 them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
 live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the Black Rock on
 the slope of Mount Isigili. There too I said to you: 'Rājagaha is delightful,
@@ -1918,13 +1920,13 @@ made them a vehicle and a foundation, kept them up, consolidated them, and
 properly carried them out. If he wished, Ānanda, the Tathāgata could live on
 for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the Snake's Hood
 Grotto in the Cool Wood. There too I said to you: 'Rājagaha is delightful,
@@ -1937,13 +1939,13 @@ vehicle and a foundation, kept them up, consolidated them, and properly
 carried them out. If he wished, Ānanda, the Tathāgata could live on for an eon
 or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the Tapoda park.
 There too I said to you: 'Rājagaha is delightful, Ānanda. The Tapoda park is
@@ -1955,13 +1957,13 @@ of power, made them a vehicle and a foundation, kept them up, consolidated
 them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
 live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, in the Bamboo Grove,
 the squirrels' feeding ground. There too I said to you: 'Rājagaha is
@@ -1974,13 +1976,13 @@ of power, made them a vehicle and a foundation, kept them up, consolidated
 them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
 live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, in Jīvaka's mango
 grove. There too I said to you: 'Rājagaha is delightful, Ānanda. Jīvaka's
@@ -1992,13 +1994,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying there near Rājagaha, at the deer park at
 Maddakucchi. There too I said to you: 'Rājagaha is delightful, Ānanda. The
@@ -2011,13 +2013,13 @@ foundation, kept them up, consolidated them, and properly carried them out. If
 he wished, Ānanda, the Tathāgata could live on for an eon or for the rest of
 an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying right here near Vesālī, at the Udena shrine.
 There too I said to you: 'Vesālī is delightful, Ānanda. The Udena shrine is
@@ -2029,13 +2031,13 @@ of power, made them a vehicle and a foundation, kept them up, consolidated
 them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
 live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying right here near Vesālī, at the Gotamaka
 shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Gotamaka
@@ -2047,13 +2049,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying right here near Vesālī, at the Sattamba
 shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Sattamba
@@ -2065,13 +2067,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying right here near Vesālī, at the Bahuputta
 shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Bahuputta
@@ -2083,13 +2085,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, at one time I was staying right here near Vesālī, at the Sārandada
 shrine. There too I said to you: 'Vesālī is delightful, Ānanda. The Sārandada
@@ -2101,13 +2103,13 @@ cultivated the four bases of power, made them a vehicle and a foundation, kept
 them up, consolidated them, and properly carried them out. If he wished,
 Ānanda, the Tathāgata could live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 And just now, today at the Cāpāla shrine, I said to you: 'Vesālī is
 delightful, Ānanda. The Udena shrine is delightful. The Gotamaka shrine is
@@ -2121,13 +2123,13 @@ of power, made them a vehicle and a foundation, kept them up, consolidated
 them, and properly carried them out. If he wished, Ānanda, the Tathāgata could
 live on for an eon or for the rest of an eon.'
 
-Even though the Tathāgata gave such an obvious sign, such a clear hint, you
-did not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha
-live on for the eon! Let the Sugata live on for the eon, for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans!' If you had begged the Tathāgata,
-he would have refused you twice, but agreed the third time. So, Ānanda, this
-is your own mistake, your own failure.
+Even though the Tathāgata gave such an obvious sign, such a clear hint, you did
+not understand it. You did not beg the Tathāgata: 'Bhante, let the Buddha live
+on for the eon! Let the Sugata live on for the eon, for the welfare and
+satisfaction of many people, out of care for the world, for the good, welfare,
+and satisfaction of devas and humans!' If you had begged the Tathāgata, he would
+have refused you twice, but agreed the third time. So, Ānanda, this is your own
+mistake, your own failure.
 
 Ānanda, didn't I explain this to you before? We must be parted and separated
 from all that is dear and loved, and it must become otherwise. How could it be
@@ -2161,27 +2163,27 @@ side, and said:
 Then the Buddha went to the assembly hall and sat down on the seat prepared
 for him. He said to the bhikkhus:
 
-"So, bhikkhus, I have taught you the teachings I directly know. You should
-learn them well, practice them, develop them, and cultivate them, so that this
-holy life may last long and endure. That will be for the welfare and
-happiness of many people, out of care for the world, for the good,
-welfare, and happiness of gods and humans.
+"So, bhikkhus, I have taught you the teachings I directly know. You should learn
+them well, practice them, develop them, and cultivate them, so that this holy
+life may last long and endure. That will be for the welfare and satisfaction of
+many people, out of care for the world, for the good, welfare, and satisfaction
+of devas and humans.
 
 And what are the teachings I have taught from my own direct knowing, which you
-should learn well, practice, develop, and cultivate, so
-that this holy life may last long and endure. That will be for the
-welfare and happiness of many people, out of care for the world, for the
-good, welfare, and happiness of gods and humans?
+should learn well, practice, develop, and cultivate, so that this holy life may
+last long and endure. That will be for the welfare and satisfaction of many
+people, out of care for the world, for the good, welfare, and satisfaction of
+devas and humans?
 
 They are the four establishments of remembering, the four right exertions, the
 four bases of power, the five faculties, the five strengths, the seven awakening
 factors, and the noble eightfold path.
 
 These, bhikkhus, are the teachings I have taught from my own direct knowing,
-which you should learn well, practice, develop, and cultivate, so that this
-holy life may last long and endure. That will be for
-the welfare and happiness of many people, out of care for the world, for
-the good, welfare, and happiness of gods and humans."
+which you should learn well, practice, develop, and cultivate, so that this holy
+life may last long and endure. That will be for the welfare and satisfaction of
+many people, out of care for the world, for the good, welfare, and satisfaction
+of devas and humans."
 
 Then the Buddha said to the bhikkhus:
 
@@ -2284,7 +2286,7 @@ to Bhoganagara."
 Then the Buddha went to Bhoganagara together with a large bhikkhu sangha.
 There he stayed at the Ānanda shrine. There the Buddha said to the bhikkhus:
 
-"Bhikkhus, I will teach you four great references. Listen, and pay close
+"Bhikkhus, I will teach you four great references. Listen and pay close
 attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
@@ -2422,9 +2424,9 @@ prepared, and served the bhikkhu sangha the other food, both hard and soft.
 
 Then the Buddha said to Cunda:
 
-"Cunda, bury the rest of the sūkaramaddava in a pit. Cunda, I see no one in
-this world, with its devas, Māras, and Brahmās, among this population with its
-renunciants and brahmins, its gods and humans, who could eat it and properly
+"Cunda, bury the rest of the sūkaramaddava in a pit. Cunda, I see no one in this
+world, with its devas, Māras, and Brahmās, among this population with its
+renunciants and brahmins, its devas and humans, who could eat it and properly
 digest it, except the Tathāgata."
 
 "Yes, Bhante," Cunda replied. He buried the rest of the sūkaramaddava in a
@@ -2496,17 +2498,16 @@ the stream was shallow, churned up by the wheels, and flowing stirred up and
 muddy, as Ānanda came near it flowed clear, bright, and unclouded. Ānanda
 thought:
 
-"How amazing, how incredible, are the Tathāgata's great power and might! This
-stream was shallow, churned up by the wheels, and flowing stirred up and
-muddy. But as I came near, it flowed clear, bright, and unclouded."
+"How wonderful, how amazing, are the Tathāgata's great power and might! This
+stream was shallow, churned up by the wheels, and flowing stirred up and muddy.
+But as I came near, it flowed clear, bright, and unclouded."
 
 He took water in the bowl, went to the Buddha, and said:
 
-"How amazing, Bhante, how incredible, are the Tathāgata's great power and
-might! Just now, Bhante, that stream was shallow, churned up by the wheels,
-and flowing stirred up and muddy. But as I came near, it flowed clear, bright,
-and unclouded. Let the Buddha drink the water! Let the Sugata drink the
-water!"
+"How wonderful, Bhante, how amazing, are the Tathāgata's great power and might!
+Just now, Bhante, that stream was shallow, churned up by the wheels, and flowing
+stirred up and muddy. But as I came near, it flowed clear, bright, and
+unclouded. Let the Buddha drink the water! Let the Sugata drink the water!"
 
 Then the Buddha drank the water.
 
@@ -2516,8 +2517,8 @@ At that time Pukkusa the Malla, a disciple of Āḷāra Kālāma, was traveling
 along the road from Kusinārā to Pāvā. He saw the Buddha sitting at the root of
 a tree. He went to him, bowed, sat down to one side, and said:
 
-"How amazing, Bhante, how incredible! Those who have gone forth live in such a
-peaceful way.
+"It is wonderful, Bhante, it is amazing! Those who have gone forth live in such
+a peaceful way.
 
 Once, Bhante, Āḷāra Kālāma was traveling along a road. He left the road and
 sat at the root of a tree not far away for the day's meditation. Then about
@@ -2546,7 +2547,7 @@ covered with dust?'
 
 'Yes, friend.'
 
-Then, Bhante, that man thought: 'How amazing, how incredible! Those who have
+Then, Bhante, that man thought: 'It is wonderful, it is amazing! Those who have
 gone forth live in such a peaceful way. For while awake and with recognition
 present, he neither saw nor heard about five hundred carts going by very close
 to him.' He declared his great confidence in Āḷāra Kālāma, and left."
@@ -2604,7 +2605,7 @@ struck?'
 
 'Yes, friend.'
 
-Then, Pukkusa, that man thought: 'How amazing, how incredible! Those who have
+Then, Pukkusa, that man thought: 'It is wonderful, it is amazing! Those who have
 gone forth live in such a peaceful way. For while awake and with recognition
 present, he neither saw nor heard anything while the sky rained and thundered,
 lightning flashed, and thunderbolts struck.' He declared his great confidence in
@@ -2620,9 +2621,9 @@ was hidden, point out the way to someone who was lost, or hold up an oil lamp
 in the dark so that those with eyes could see forms, so too the Buddha has
 made the Dhamma clear in many ways.
 
-I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus.
-May the Buddha remember me as a lay follower gone for refuge from this day for
-life."
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let
+the Buddha remember me as a lay follower who has gone for refuge from this day
+for life."
 
 ### The Golden Robes
 
@@ -2650,7 +2651,7 @@ cloth, polished and ready to wear, on the Buddha's body. When it was placed on
 the Buddha's body, the gold seemed to lose its shine. Then Venerable Ānanda
 said to the Buddha:
 
-"How amazing, Bhante, how incredible! The color of the Tathāgata's skin is so
+"It is wonderful, Bhante, it is amazing! The color of the Tathāgata's skin is so
 pure and bright. When this pair of robes of gold cloth, polished and ready to
 wear, is placed on the Buddha's body, it seems to lose its shine."
 
@@ -2898,9 +2899,9 @@ world."
 
 "Ānanda, do not busy yourselves with honoring the Tathāgata's body. Please,
 Ānanda, strive for your own true goal. Work at your own true goal, and live
-heedful, ardent, and resolute for your own true goal. There are wise
-aristocrats, wise brahmins, and wise householders who have great confidence in
-the Tathāgata. They will honor the Tathāgata's body."
+heedful, ardent, and resolute for your own true goal. There are wise ruling
+nobles, wise brahmins, and wise householders who have great confidence in the
+Tathāgata. They will honor the Tathāgata's body."
 
 "But Bhante, how should they treat the Tathāgata's body?"
 
@@ -2917,11 +2918,11 @@ of fragrant wood and cremate the body. They build a stupa for the
 wheel-turning monarch at a crossroads. That, Ānanda, is how people treat the body of
 a wheel-turning monarch.
 
-Ānanda, the Tathāgata's body should be treated the way people treat the body
-of a wheel-turning monarch. A stupa for the Tathāgata should be built at a
+Ānanda, the Tathāgata's body should be treated the way people treat the body of
+a wheel-turning monarch. A stupa for the Tathāgata should be built at a
 crossroads. Those who offer garlands, scents, or colored powder there, or bow
 there, or bring confidence to their minds there, will have welfare and
-happiness for a long time.
+satisfaction for a long time.
 
 ### Four People Worthy of a Stupa
 
@@ -2985,11 +2986,11 @@ it must become otherwise. How could it be that what is born, has come to be,
 is conditioned, and is liable to fall apart, even the Tathāgata's body, should
 not fall apart? That is not possible.
 
-Ānanda, for a long time you have attended to the Tathāgata with friendliness
-in what you do with the body, helpful and happy, wholehearted and without
+Ānanda, for a long time you have attended to the Tathāgata with friendliness in
+what you do with the body, helpful and satisfying, wholehearted and without
 limit. You have attended to him with friendliness in what you say, helpful and
-happy, wholehearted and without limit. You have attended to him with
-friendliness in what you think, helpful and happy, wholehearted and without
+satisfying, wholehearted and without limit. You have attended to him with
+friendliness in what you think, helpful and satisfying, wholehearted and without
 limit. Ānanda, you have done good. Keep up your effort, and soon you will be
 free of outflows."
 
@@ -3005,8 +3006,8 @@ the right time for bhikkhus to come and see the Tathāgata. This is the right
 time for bhikkhunīs, for lay men, for lay women, for kings and royal
 ministers, and for followers of other paths and their disciples.'
 
-Bhikkhus, there are these four amazing and incredible qualities in Ānanda.
-What are the four?
+Bhikkhus, there are these four wonderful and amazing qualities in Ānanda. What
+are the four?
 
 If an assembly of bhikkhus goes to see Ānanda, they are delighted by the sight
 of him. If Ānanda teaches the Dhamma there, they are delighted by what he
@@ -3028,14 +3029,14 @@ sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
 he says. And the assembly of lay women is still not satisfied when Ānanda
 falls silent.
 
-These, bhikkhus, are the four amazing and incredible qualities in Ānanda.
+These, bhikkhus, are the four wonderful and amazing qualities in Ānanda.
 
-Bhikkhus, there are these four amazing and incredible qualities in a
+Bhikkhus, there are these four wonderful and amazing qualities in a
 wheel-turning monarch. What are the four?
 
-If an assembly of aristocrats goes to see the wheel-turning monarch, they are
+If an assembly of ruling nobles goes to see the wheel-turning monarch, they are
 delighted by the sight of him. If the wheel-turning monarch speaks there, they
-are delighted by what he says. And the assembly of aristocrats is still not
+are delighted by what he says. And the assembly of ruling nobles is still not
 satisfied when the wheel-turning monarch falls silent.
 
 If an assembly of brahmins goes to see the wheel-turning monarch, they are
@@ -3053,8 +3054,8 @@ delighted by the sight of him. If the wheel-turning monarch speaks there, they
 are delighted by what he says. And the assembly of renunciants is still not
 satisfied when the wheel-turning monarch falls silent.
 
-In the same way, bhikkhus, there are these four amazing and incredible
-qualities in Ānanda.
+In the same way, bhikkhus, there are these four wonderful and amazing qualities
+in Ānanda.
 
 If an assembly of bhikkhus goes to see Ānanda, they are delighted by the sight
 of him. If Ānanda teaches the Dhamma there, they are delighted by what he
@@ -3076,7 +3077,7 @@ sight of him. If Ānanda teaches the Dhamma there, they are delighted by what
 he says. And the assembly of lay women is still not satisfied when Ānanda
 falls silent.
 
-These, bhikkhus, are the four amazing and incredible qualities in Ānanda."
+These, bhikkhus, are the four wonderful and amazing qualities in Ānanda."
 
 ### Kusāvatī, the Royal Capital
 
@@ -3084,10 +3085,10 @@ When he had said this, Venerable Ānanda said to the Buddha:
 
 "Bhante, please do not reach final nibbāna in this little town, this jungle
 town, this branch town. There are other great cities, Bhante, such as Campā,
-Rājagaha, Sāvatthī, Sāketa, Kosambī, and Benares. Let the Buddha reach final
-nibbāna there. There are many wealthy aristocrats, wealthy brahmins, and
-wealthy householders there who have great confidence in the Tathāgata. They
-will honor the Tathāgata's body."
+Rājagaha, Sāvatthī, Sāketa, Kosambī, and Bārāṇasī. Let the Buddha reach final
+nibbāna there. There are many wealthy notables of the ruling nobles, wealthy
+notables of the brahmins, and wealthy notables of the householders there who
+have great confidence in the Tathāgata. They will honor the Tathāgata's body."
 
 "Do not say that, Ānanda. Do not say that it is a little town, a jungle town,
 a branch town.
@@ -3221,7 +3222,7 @@ Then Venerable Ānanda said to Subhadda: "Go, friend Subhadda. The Buddha is
 giving you the chance."
 
 Then Subhadda went to the Buddha and exchanged greetings with him. When the
-polite and friendly talk was over, he sat down to one side and said:
+friendly and polite conversation was over, he sat down to one side and said:
 
 "Master Gotama, there are these renunciants and brahmins who lead orders and
 communities, who teach communities, who are well known and famous, founders of
@@ -3232,7 +3233,7 @@ of them understood? Or have some understood and some not?"
 
 "Enough, Subhadda. Let that be: whether they have all understood, as they each
 claim, or none of them has understood, or some have understood and some not.
-Subhadda, I will teach you the Dhamma. Listen, and pay close attention. I will
+Subhadda, I will teach you the Dhamma. Listen and pay close attention. I will
 speak."
 
 "Yes, Bhante," Subhadda replied. The Buddha said this:
@@ -3296,13 +3297,13 @@ good fortune, that you have been anointed here as pupils in the Teacher's
 presence."
 
 And Subhadda received the going forth and the full ordination in the Buddha's
-presence. Not long after his full ordination, Venerable Subhadda, living
-alone, withdrawn, heedful, ardent, and resolute, soon realized the goal for
-which people of good family rightly go forth from the home life into
-homelessness: the unsurpassed end of the holy life. He realized it for
-himself here and now with his own higher knowing, entered it, and lived in it.
-He knew: 'Birth is worn away. The holy life has been lived. What had to
-be done has been done. There is no more of this state of being.'
+presence. Not long after his full ordination, Venerable Subhadda, living alone,
+withdrawn, heedful, ardent, and committed, before long realized for himself with
+direct knowledge, in this very life, the unsurpassed end of the holy life, for
+which children of good families rightly go forth from home into homelessness,
+and he entered it and lived in it. He directly knew: 'Birth is worn away, the
+holy life has been lived, what had to be done has been done, there is no more of
+this state of being.'
 
 And Venerable Subhadda became one of the arahants. He was the last personal
 disciple of the Buddha.
@@ -3373,7 +3374,7 @@ When he had said this, the bhikkhus were silent.
 
 Then Venerable Ānanda said to the Buddha:
 
-"How amazing, Bhante, how incredible! I have such confidence in this bhikkhu
+"It is wonderful, Bhante, it is amazing! I have such confidence in this bhikkhu
 sangha. Not even one bhikkhu has doubt or uncertainty about the Buddha, the
 Dhamma, the Saṅgha, the path, or the practice."
 
@@ -3602,11 +3603,11 @@ kinds of fragrant wood and cremate the body. They build a stupa for the
 wheel-turning monarch at a crossroads. That, Vāseṭṭhas, is how people treat the body
 of a wheel-turning monarch.
 
-Vāseṭṭhas, the Tathāgata's body should be treated the way people treat the
-body of a wheel-turning monarch. A stupa for the Tathāgata should be built at
-a crossroads. Those who offer garlands, scents, or colored powder there, or
-bow there, or bring confidence to their minds there, will have welfare and
-happiness for a long time."
+Vāseṭṭhas, the Tathāgata's body should be treated the way people treat the body
+of a wheel-turning monarch. A stupa for the Tathāgata should be built at a
+crossroads. Those who offer garlands, scents, or colored powder there, or bow
+there, or bring confidence to their minds there, will have welfare and
+satisfaction for a long time."
 
 Then the Mallas of Kusinārā ordered their men: "Well then, my men, gather all
 the Mallas' teased cotton."
@@ -3624,9 +3625,9 @@ At that time Venerable Mahākassapa was traveling along the road from Pāvā to
 Kusinārā with a large bhikkhu sangha of about five hundred bhikkhus. He left
 the road and sat at the root of a tree.
 
-At that time a certain Ājīvaka ascetic was traveling along the road to Pāvā,
-carrying a coral-tree flower from Kusinārā. Venerable Mahākassapa saw him
-coming in the distance, and said to him:
+At that time a certain Ājīvaka was traveling along the road to Pāvā, carrying a
+coral-tree flower from Kusinārā. Venerable Mahākassapa saw him coming in the
+distance, and said to him:
 
 "Friend, do you know our Teacher?"
 
@@ -3710,15 +3711,14 @@ music, garlands, and scents.
 
 King Ajātasattu of Magadha, son of the Videhan princess, heard that the Buddha
 had reached final nibbāna at Kusinārā. He sent a messenger to the Mallas of
-Kusinārā: "The Buddha was an aristocrat, and I am an aristocrat. I too deserve
-a share of the Buddha's relics. I too will build a stupa for the Buddha's
-relics and hold a festival."
+Kusinārā: "The Buddha was a ruling noble, and I am a ruling noble. I too deserve
+a share of the Buddha's relics. I too will build a stupa for the Buddha's relics
+and hold a festival."
 
 The Licchavis of Vesālī heard that the Buddha had reached final nibbāna at
-Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
-relics. We too will build a stupa for the Buddha's relics and hold a
-festival."
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was a
+ruling noble, and we are ruling nobles. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a festival."
 
 The Sakyans of Kapilavatthu heard that the Buddha had reached final nibbāna at
 Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was our
@@ -3726,27 +3726,24 @@ most eminent relative. We too deserve a share of the Buddha's relics. We too
 will build a stupa for the Buddha's relics and hold a festival."
 
 The Bulis of Allakappa heard that the Buddha had reached final nibbāna at
-Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
-relics. We too will build a stupa for the Buddha's relics and hold a
-festival."
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was a
+ruling noble, and we are ruling nobles. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a festival."
 
 The Koḷiyas of Rāmagāma heard that the Buddha had reached final nibbāna at
-Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
-relics. We too will build a stupa for the Buddha's relics and hold a
-festival."
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was a
+ruling noble, and we are ruling nobles. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a festival."
 
 The brahmin of Veṭṭhadīpa heard that the Buddha had reached final nibbāna at
-Kusinārā. He sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and I am a brahmin. I too deserve a share of the Buddha's relics.
+Kusinārā. He sent a messenger to the Mallas of Kusinārā: "The Buddha was a
+ruling noble, and I am a brahmin. I too deserve a share of the Buddha's relics.
 I too will build a stupa for the Buddha's relics and hold a festival."
 
-The Mallas of Pāvā heard that the Buddha had reached final nibbāna at
-Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
-relics. We too will build a stupa for the Buddha's relics and hold a
-festival."
+The Mallas of Pāvā heard that the Buddha had reached final nibbāna at Kusinārā.
+They sent a messenger to the Mallas of Kusinārā: "The Buddha was a ruling noble,
+and we are ruling nobles. We too deserve a share of the Buddha's relics. We too
+will build a stupa for the Buddha's relics and hold a festival."
 
 When this was said, the Mallas of Kusinārā said to those groups and
 communities: "The Buddha reached final nibbāna in our own village district. We
@@ -3774,10 +3771,9 @@ measuring vessel and hold a festival." And they gave Doṇa the brahmin the
 measuring vessel.
 
 The Moriyas of Pipphalivana heard that the Buddha had reached final nibbāna at
-Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was an
-aristocrat, and we are aristocrats. We too deserve a share of the Buddha's
-relics. We too will build a stupa for the Buddha's relics and hold a
-festival."
+Kusinārā. They sent a messenger to the Mallas of Kusinārā: "The Buddha was a
+ruling noble, and we are ruling nobles. We too deserve a share of the Buddha's
+relics. We too will build a stupa for the Buddha's relics and hold a festival."
 
 "There is no share of the Buddha's relics left. The Buddha's relics have been
 divided. Take the embers from here." And they took the embers from there.
@@ -3816,12 +3812,12 @@ vessel, and a tenth for the embers. That is how it was in the past.
 > So the body of the one with vision
 > is well honored by those most honored.
 >
-> It is worshipped by the lords of gods, nāgas, and men,
+> It is worshipped by the lords of devas, nāgas, and humans,
 > and likewise by the best rulers of humans.
 > Pay homage to it with joined palms,
 > for a Buddha is hard to meet in a hundred eons.
 >
 > Forty teeth, all of them equal,
 > and the hair of the head and the body:
-> the gods took them away one by one
+> the devas took them away one by one
 > to the world systems beyond.

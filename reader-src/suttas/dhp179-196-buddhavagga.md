@@ -61,7 +61,7 @@ The numbers beside the verses are the Dhammapada's own verse numbers.
 
 <span class="verse-number">183</span><span class="verse-line">Not doing any evil,</span>
 <span class="verse-line">taking up the wholesome,</span>
-<span class="verse-line">purifying your own mind:</span>
+<span class="verse-line">purifying your own heart:</span>
 <span class="verse-line verse-line--last">this is the teaching of the Buddhas.</span>
 {: .verse }
 
@@ -196,7 +196,7 @@ The fourteenth chapter, on the Buddha, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp179-196-buddhavagga-notes.md)
-- **Text last revised:** 2026-12-20 · body version `26b92df8`
+- **Text last revised:** 2026-12-25 · body version `edf1d227`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%20179-196) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

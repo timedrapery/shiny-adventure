@@ -174,8 +174,7 @@ see.'"
 
 ### Not Promised, Not Agreed
 
-"Did I ever say this to you, Mālukyaputta: 'Come, Mālukyaputta, live the holy
-life under me, and I will declare to you that the world is eternal, or that the
+"Did I ever say this to you, Mālukyaputta: 'Come, Mālukyaputta, live the holy life under me, and I will declare to you that the world is eternal, or that the
 world is not eternal, or that the world is finite, or that the world is
 infinite, or that the soul and the body are the same, or that the soul is one
 thing and the body another, or that the Tathāgata exists after death, or that
@@ -272,8 +271,7 @@ one, one shaped like a calf's tooth, or one shaped like an oleander leaf.'
 "This would still be unknown to that man, Mālukyaputta, and meanwhile that man
 would die.
 
-"In the same way, Mālukyaputta, if anyone were to say, 'I will not live the holy
-life under the Buddha until the Buddha declares to me that the world is eternal,
+"In the same way, Mālukyaputta, if anyone were to say, 'I will not live the holy life under the Buddha until the Buddha declares to me that the world is eternal,
 or that the world is not eternal, or that the world is finite, or that the world
 is infinite, or that the soul and the body are the same, or that the soul is one
 thing and the body another, or that the Tathāgata exists after death, or that
@@ -340,14 +338,11 @@ undeclared. 'The Tathāgata neither exists nor does not exist after death': this
 I have left undeclared.
 
 "And why, Mālukyaputta, have I left this undeclared? Because it is not
-beneficial, Mālukyaputta, it is not relevant to the fundamentals of the holy
-life, and it does not lead to disenchantment, fading, quenching, calming, higher
-knowing, awakening, or nibbāna. That is why I have left it undeclared.
+beneficial, Mālukyaputta, it is not relevant to the fundamentals of the holy life, and it does not lead to disenchantment, fading, quenching, calming, higher knowing, awakening, or nibbāna. That is why I have left it undeclared.
 
 "And what, Mālukyaputta, have I declared? 'This is dissatisfaction': this I have
 declared. 'This is the origin of dissatisfaction': this I have declared. 'This
-is the quenching of dissatisfaction': this I have declared. 'This is the method
-of practice leading to the quenching of dissatisfaction': this I have declared.
+is the quenching of dissatisfaction': this I have declared. 'This is the method of practice leading to the quenching of dissatisfaction': this I have declared.
 
 "And why, Mālukyaputta, have I declared this? Because it is beneficial,
 Mālukyaputta, it is relevant to the fundamentals of the holy life, and it leads

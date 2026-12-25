@@ -7,7 +7,7 @@
 
 *AN 6.63, the Nibbedhika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,945 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,832 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -30,8 +30,8 @@ exactly where they differ.
 
 ### The Setting
 
-"Bhikkhus, I will teach you the penetrating exposition of the teaching. Listen
-carefully and pay close attention. I will speak."
+"I will teach you, bhikkhus, the penetrating exposition of the teaching. Listen
+and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
@@ -39,47 +39,66 @@ The Buddha said this:
 
 ### What the Exposition Covers
 
-"And what is the penetrating exposition of the teaching, bhikkhus?
+"And what, bhikkhus, is the penetrating exposition of the teaching?
 
-Sensuality should be understood; where sensuality comes from should be
-understood; the differences among kinds of sensuality should be understood;
-the result of sensuality should be understood; the quenching of sensuality
-should be understood; and how to quench sensuality again should be understood.
+Sensuality, bhikkhus, should be understood, where sensuality comes from should
+be understood, the differences among kinds of sensuality should be understood,
+the result of sensuality should be understood, the quenching of sensuality
+should be understood, and the method of practice leading to the quenching of
+sensuality should be understood.
 
-Feeling should be understood, and so on through to how to quench feeling
-again.
+Feeling, bhikkhus, should be understood, where feeling comes from should be
+understood, the differences among kinds of feeling should be understood, the
+result of feeling should be understood, the quenching of feeling should be
+understood, and the method of practice leading to the quenching of feeling
+should be understood.
 
-Recognition should be understood, and so on through to how to quench
-recognition again.
+Recognition, bhikkhus, should be understood, where recognition comes from should
+be understood, the differences among kinds of recognition should be understood,
+the result of recognition should be understood, the quenching of recognition
+should be understood, and the method of practice leading to the quenching of
+recognition should be understood.
 
-The outflows should be understood, and so on through to how to quench the
-outflows again.
+The outflows, bhikkhus, should be understood, where the outflows come from
+should be understood, the differences among the outflows should be understood,
+the result of the outflows should be understood, the quenching of the outflows
+should be understood, and the method of practice leading to the quenching of the
+outflows should be understood.
 
-Action should be understood, and so on through to how to quench action again.
+Action, bhikkhus, should be understood, where action comes from should be
+understood, the differences among kinds of action should be understood, the
+result of action should be understood, the quenching of action should be
+understood, and the method of practice leading to the quenching of action should
+be understood.
 
-Dissatisfaction should be understood, and so on through to how to quench
-dissatisfaction again.
+Dissatisfaction, bhikkhus, should be understood, where dissatisfaction comes
+from should be understood, the differences among kinds of dissatisfaction should
+be understood, the result of dissatisfaction should be understood, the quenching
+of dissatisfaction should be understood, and the method of practice leading to
+the quenching of dissatisfaction should be understood.
 
 ### Sensuality
 
-'Sensuality should be understood; where sensuality comes from should be
-understood; the differences among kinds of sensuality should be understood; the
-result of sensuality should be understood; the quenching of sensuality should
-be understood; and how to quench sensuality again should be understood.' That
-is what was said. Why was it said?
+'Sensuality, bhikkhus, should be understood, where sensuality comes from should
+be understood, the differences among kinds of sensuality should be understood,
+the result of sensuality should be understood, the quenching of sensuality
+should be understood, and the method of practice leading to the quenching of
+sensuality should be understood.' That is what was said. Why was it said?
 
 There are these five strands of sensuality, bhikkhus:
 
 - visible forms known by the eye that are wished for, loved, agreeable,
-  delightful, charming, and bound up with sensuality;
+  delightful, charming, and bound up with sensuality
 - sounds known by the ear that are wished for, loved, agreeable, delightful,
-  charming, and bound up with sensuality;
-- smells known by the nose, the same;
-- tastes known by the tongue, the same;
-- tangibles known by the body that are wished for, loved, agreeable,
-  delightful, charming, and bound up with sensuality.
+  charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
 
-But these are not sensuality, bhikkhus. In the noble discipline these are
+But these, bhikkhus, are not sensuality. In the noble discipline these are
 called the strands of sensuality:
 
 > The passion in a person's attitude is their sensuality.
@@ -88,252 +107,268 @@ called the strands of sensuality:
 > The pretty things stand just as they are in the world,
 > and the wise remove the desire for them.
 
-And where does sensuality come from?
+And where, bhikkhus, does sensuality come from? Contact, bhikkhus, is where
+sensuality comes from.
 
-Bhikkhus, contact is where sensuality comes from.
+And what, bhikkhus, are the differences among kinds of sensuality? Sensuality
+for visible forms, bhikkhus, is one thing, sensuality for sounds is another,
+sensuality for smells is another, sensuality for tastes is another, and
+sensuality for tangibles is another. These, bhikkhus, are called the differences
+among kinds of sensuality.
 
-And what are the differences among kinds of sensuality?
+And what, bhikkhus, is the result of sensuality? When someone wants something,
+bhikkhus, they bring into being a state of being that matches it, one that
+shares in benefit or one that shares in harm. This, bhikkhus, is called the
+result of sensuality.
 
-Sensuality for visible forms is one thing, sensuality for sounds another, for
-smells another, for tastes another, for tangibles another. This is called the
-differences among kinds of sensuality.
+And what, bhikkhus, is the quenching of sensuality? The quenching of contact,
+bhikkhus, is the quenching of sensuality. This noble eightfold path itself is
+the method of practice leading to the quenching of sensuality: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
 
-And what is the result of sensuality?
+When a noble disciple, bhikkhus, discerns sensuality in this way, discerns where
+sensuality comes from in this way, discerns the differences among kinds of
+sensuality in this way, discerns the result of sensuality in this way, discerns
+the quenching of sensuality in this way, and discerns the method of practice
+leading to the quenching of sensuality in this way, they discern this
+penetrating holy life as the quenching of sensuality.
 
-When someone wants something, they bring into being a state of being that
-matches it, one that shares in benefit or one that shares in harm. This is
-called the result of sensuality.
-
-And what is the quenching of sensuality?
-
-Bhikkhus, the quenching of contact is the quenching of sensuality. And this
-noble eightfold path is how to quench sensuality again: right view, right
-attitude, right speech, right action, right livelihood, right effort, right
-remembering, right collectedness.
-
-When a noble disciple understands sensuality this way, understands where it
-comes from this way, understands the differences among its kinds this way,
-understands its result this way, understands its quenching this way, and
-understands how to quench it again this way, then they
-understand this penetrating holy life as the quenching of sensuality.
-
-'Sensuality should be understood, and so on through to how to quench sensuality
-again.' That is what was said, and this is why it was said.
+'Sensuality, bhikkhus, should be understood, where sensuality comes from should
+be understood, the differences among kinds of sensuality should be understood,
+the result of sensuality should be understood, the quenching of sensuality
+should be understood, and the method of practice leading to the quenching of
+sensuality should be understood.' That is what was said, and this is why it was
+said.
 
 ### Feeling
 
-'Feeling should be understood, and so on through to how to quench feeling
-again.' That is what was said. Why was it said?
+'Feeling, bhikkhus, should be understood, where feeling comes from should be
+understood, the differences among kinds of feeling should be understood, the
+result of feeling should be understood, the quenching of feeling should be
+understood, and the method of practice leading to the quenching of feeling
+should be understood.' That is what was said. Why was it said?
 
-There are these three kinds of feeling, bhikkhus: pleasant feeling,
-unpleasant feeling, and mixed feeling.
+There are these three kinds of feeling, bhikkhus: pleasant feeling, unpleasant
+feeling, and feeling that is neither unpleasant nor pleasant.
 
-And where does feeling come from?
+And where, bhikkhus, does feeling come from? Contact, bhikkhus, is where feeling
+comes from.
 
-Bhikkhus, contact is where feeling comes from.
+And what, bhikkhus, are the differences among kinds of feeling? There is,
+bhikkhus, worldly pleasant feeling, there is unworldly pleasant feeling, there
+is worldly unpleasant feeling, there is unworldly unpleasant feeling, there is
+worldly feeling that is neither unpleasant nor pleasant, and there is unworldly
+feeling that is neither unpleasant nor pleasant. These, bhikkhus, are called the
+differences among kinds of feeling.
 
-And what are the differences among kinds of feeling?
+And what, bhikkhus, is the result of feeling? When someone feels something,
+bhikkhus, they bring into being a state of being that matches it, one that
+shares in benefit or one that shares in harm. This, bhikkhus, is called the
+result of feeling.
 
-There is worldly pleasant feeling and unworldly pleasant feeling; worldly
-unpleasant feeling and unworldly unpleasant feeling; worldly mixed feeling and
-unworldly mixed feeling. This is called the differences among kinds of
-feeling.
+And what, bhikkhus, is the quenching of feeling? The quenching of contact,
+bhikkhus, is the quenching of feeling. This noble eightfold path itself is the
+method of practice leading to the quenching of feeling: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
 
-And what is the result of feeling?
+When a noble disciple, bhikkhus, discerns feeling in this way, discerns where
+feeling comes from in this way, discerns the differences among kinds of feeling
+in this way, discerns the result of feeling in this way, discerns the quenching
+of feeling in this way, and discerns the method of practice leading to the
+quenching of feeling in this way, they discern this penetrating holy life as the
+quenching of feeling.
 
-When someone feels something, they bring into being a state of being that
-matches it, one that shares in benefit or one that shares in harm. This is
-called the result of feeling.
-
-And what is the quenching of feeling?
-
-Bhikkhus, the quenching of contact is the quenching of feeling. And
-this noble eightfold path is how to quench feeling again: right view,
-right attitude, right speech, right action, right livelihood, right effort,
-right remembering, right collectedness.
-
-When a noble disciple understands feeling this way, and so on through
-to how to quench it again, then they understand this
-penetrating holy life as the quenching of feeling.
-
-'Feeling should be understood, and so on through to how to quench feeling
-again.' That is what was said, and this is why it was said.
+'Feeling, bhikkhus, should be understood, where feeling comes from should be
+understood, the differences among kinds of feeling should be understood, the
+result of feeling should be understood, the quenching of feeling should be
+understood, and the method of practice leading to the quenching of feeling
+should be understood.' That is what was said, and this is why it was said.
 
 ### Recognition
 
-'Recognition should be understood, and so on through to how to quench
-recognition again.' That is what was said. Why was it said?
+'Recognition, bhikkhus, should be understood, where recognition comes from
+should be understood, the differences among kinds of recognition should be
+understood, the result of recognition should be understood, the quenching of
+recognition should be understood, and the method of practice leading to the
+quenching of recognition should be understood.' That is what was said. Why was
+it said?
 
 There are these six kinds of recognition, bhikkhus: recognition of visible
-forms, of sounds, of smells, of tastes, of tangibles, and of things.
+forms, recognition of sounds, recognition of smells, recognition of tastes,
+recognition of tangibles, and recognition of things.
 
-And where does recognition come from?
+And where, bhikkhus, does recognition come from? Contact, bhikkhus, is where
+recognition comes from.
 
-Bhikkhus, contact is where recognition comes from.
+And what, bhikkhus, are the differences among kinds of recognition? Recognition
+of visible forms, bhikkhus, is one thing, recognition of sounds is another,
+recognition of smells is another, recognition of tastes is another, recognition
+of tangibles is another, and recognition of things is another. These, bhikkhus,
+are called the differences among kinds of recognition.
 
-And what are the differences among kinds of recognition?
+And what, bhikkhus, is the result of recognition? Recognition, bhikkhus, results
+in how things are spoken of, I say. However someone recognizes a thing, that is
+how they speak of it: 'I recognized it in that way.' This, bhikkhus, is called
+the result of recognition.
 
-Recognition of visible forms is one thing, recognition of sounds another, of
-smells another, of tastes another, of tangibles another, of things another.
-This is called the differences among kinds of recognition.
-
-And what is the result of recognition?
-
-Recognition results in how things get spoken of, I say. However someone
-recognizes a thing, that is how they speak of it: 'I recognized it that way.'
-This is called the result of recognition.
-
-And what is the quenching of recognition?
-
-Bhikkhus, the quenching of contact is the quenching of recognition. And this
-noble eightfold path is how to quench recognition again: right view, right
-attitude, right speech, right action, right livelihood, right effort, right
-remembering, right collectedness.
-
-When a noble disciple understands recognition this way, and so on through to
-how to quench it again, then they understand this
-penetrating holy life as the quenching of recognition.
-
-'Recognition should be understood, and so on through to how to quench
-recognition again.' That is what was said, and this is why it was said.
-
-### The Outflows
-
-'The outflows should be understood, and so on through to how to quench the
-outflows again.' That is what was said. Why was it said?
-
-There are these three outflows, bhikkhus: the outflow of sensuality, the
-outflow of becoming, and the outflow of ignorance.
-
-And where do the outflows come from?
-
-Ignorance, bhikkhus, is where the outflows come from.
-
-And what are the differences among the outflows?
-
-There are outflows that lead to hell, outflows that lead to the animal realm,
-outflows that lead to the realm of ghosts, outflows that lead to the human
-world, and outflows that lead to the deva world. This is called the
-differences among the outflows.
-
-And what is the result of the outflows?
-
-When someone is caught in ignorance, they bring into being a state of being
-that matches it, one that shares in benefit or one that shares in harm. This
-is called the result of the outflows.
-
-And what is the quenching of the outflows?
-
-The quenching of ignorance, bhikkhus, is the quenching of the outflows. And
-this noble eightfold path is how to quench the outflows again: right view,
+And what, bhikkhus, is the quenching of recognition? The quenching of contact,
+bhikkhus, is the quenching of recognition. This noble eightfold path itself is
+the method of practice leading to the quenching of recognition: right view,
 right attitude, right speech, right action, right livelihood, right effort,
 right remembering, right collectedness.
 
-When a noble disciple understands the outflows this way, and so on through to
-how to quench them again, then they understand this
+When a noble disciple, bhikkhus, discerns recognition in this way, discerns
+where recognition comes from in this way, discerns the differences among kinds
+of recognition in this way, discerns the result of recognition in this way,
+discerns the quenching of recognition in this way, and discerns the method of practice leading to the quenching of recognition in this way, they discern this
+penetrating holy life as the quenching of recognition.
+
+'Recognition, bhikkhus, should be understood, where recognition comes from
+should be understood, the differences among kinds of recognition should be
+understood, the result of recognition should be understood, the quenching of
+recognition should be understood, and the method of practice leading to the
+quenching of recognition should be understood.' That is what was said, and this
+is why it was said.
+
+### The Outflows
+
+'The outflows, bhikkhus, should be understood, where the outflows come from
+should be understood, the differences among the outflows should be understood,
+the result of the outflows should be understood, the quenching of the outflows
+should be understood, and the method of practice leading to the quenching of the
+outflows should be understood.' That is what was said. Why was it said?
+
+There are these three outflows, bhikkhus: the sensual outflow, the outflow of
+becoming, and the outflow of ignorance.
+
+And where, bhikkhus, do the outflows come from? Ignorance, bhikkhus, is where
+the outflows come from.
+
+And what, bhikkhus, are the differences among the outflows? There are, bhikkhus,
+outflows that lead to hell, there are outflows that lead to the animal realm,
+there are outflows that lead to the realm of ghosts, there are outflows that
+lead to the human world, and there are outflows that lead to the deva world.
+These, bhikkhus, are called the differences among the outflows.
+
+And what, bhikkhus, is the result of the outflows? When someone is caught in
+ignorance, bhikkhus, they bring into being a state of being that matches it, one
+that shares in benefit or one that shares in harm. This, bhikkhus, is called the
+result of the outflows.
+
+And what, bhikkhus, is the quenching of the outflows? The quenching of
+ignorance, bhikkhus, is the quenching of the outflows. This noble eightfold path
+itself is the method of practice leading to the quenching of the outflows: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
+
+When a noble disciple, bhikkhus, discerns the outflows in this way, discerns
+where the outflows come from in this way, discerns the differences among the
+outflows in this way, discerns the result of the outflows in this way, discerns
+the quenching of the outflows in this way, and discerns the method of practice
+leading to the quenching of the outflows in this way, they discern this
 penetrating holy life as the quenching of the outflows.
 
-'The outflows should be understood, and so on through to how to quench the
-outflows again.' That is what was said, and this is why it was said.
+'The outflows, bhikkhus, should be understood, where the outflows come from
+should be understood, the differences among the outflows should be understood,
+the result of the outflows should be understood, the quenching of the outflows
+should be understood, and the method of practice leading to the quenching of the
+outflows should be understood.' That is what was said, and this is why it was
+said.
 
 ### Action
 
-'Action should be understood, and so on through to how to quench action again.'
-That is what was said. Why was it said?
+'Action, bhikkhus, should be understood, where action comes from should be
+understood, the differences among kinds of action should be understood, the
+result of action should be understood, the quenching of action should be
+understood, and the method of practice leading to the quenching of action should
+be understood.' That is what was said. Why was it said?
 
-Intention, bhikkhus, is what I call action. A person intends, and then acts —
-by body, by speech, by mind.
+Intention, bhikkhus, is what I call action. A person intends, and then acts, by
+body, by speech, and by mind.
 
-And where does action come from?
+And where, bhikkhus, does action come from? Contact, bhikkhus, is where action
+comes from.
 
-Bhikkhus, contact is where action comes from.
+And what, bhikkhus, are the differences among kinds of action? There is,
+bhikkhus, action to be experienced in hell, there is action to be experienced in
+the animal realm, there is action to be experienced in the realm of ghosts,
+there is action to be experienced in the human world, and there is action to be
+experienced in the deva world. These, bhikkhus, are called the differences among
+kinds of action.
 
-And what are the differences among kinds of action?
+And what, bhikkhus, is the result of action? I say, bhikkhus, that the result of
+action is of three kinds: in this very life, on being reborn, or on some later
+occasion. This, bhikkhus, is called the result of action.
 
-There is action to be experienced in hell, action to be experienced in the
-animal realm, action to be experienced in the realm of ghosts, action to be
-experienced in the human world, and action to be experienced in the deva
-world. This is called the differences among kinds of action.
+And what, bhikkhus, is the quenching of action? The quenching of contact,
+bhikkhus, is the quenching of action. This noble eightfold path itself is the
+method of practice leading to the quenching of action: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
 
-And what is the result of action?
+When a noble disciple, bhikkhus, discerns action in this way, discerns where
+action comes from in this way, discerns the differences among kinds of action in
+this way, discerns the result of action in this way, discerns the quenching of
+action in this way, and discerns the method of practice leading to the quenching
+of action in this way, they discern this penetrating holy life as the quenching
+of action.
 
-I say the result of action is of three kinds, bhikkhus: in this very life, on
-being reborn, or on some later occasion. This is called the result of action.
-
-And what is the quenching of action?
-
-Bhikkhus, the quenching of contact is the quenching of action. And this noble
-eightfold path is how to quench action again:
-right view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right collectedness.
-
-When a noble disciple understands action this way, and so on through to how to
-quench it again, then they understand this penetrating holy life as the
-quenching of action.
-
-'Action should be understood, and so on through to how to quench action again.'
-That is what was said, and this is why it was said.
+'Action, bhikkhus, should be understood, where action comes from should be
+understood, the differences among kinds of action should be understood, the
+result of action should be understood, the quenching of action should be
+understood, and the method of practice leading to the quenching of action should
+be understood.' That is what was said, and this is why it was said.
 
 ### Dissatisfaction
 
-'Dissatisfaction should be understood; where dissatisfaction comes from should
-be understood; the differences among kinds of dissatisfaction should be
-understood; the result of dissatisfaction should be understood; the quenching
-of dissatisfaction should be understood; and how to quench dissatisfaction
-again should be understood.' That is what was said. Why was it said?
+'Dissatisfaction, bhikkhus, should be understood, where dissatisfaction comes
+from should be understood, the differences among kinds of dissatisfaction should
+be understood, the result of dissatisfaction should be understood, the quenching
+of dissatisfaction should be understood, and the method of practice leading to
+the quenching of dissatisfaction should be understood.' That is what was said.
+Why was it said?
 
-Birth is dissatisfaction; aging is dissatisfaction; illness is
-dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain,
-distress, and despair are dissatisfaction; wanting something and not getting
-it is dissatisfaction; in brief, the five grasped-at heaps are dissatisfaction.
+Birth is dissatisfaction. Aging is dissatisfaction. Illness is dissatisfaction.
+Death is dissatisfaction. Sorrow, lamentation, pain, distress, and despair are
+dissatisfaction. Wanting something and not getting it is dissatisfaction. In
+brief, the five grasped-at heaps are dissatisfaction.
 
-And where does dissatisfaction come from?
+And where, bhikkhus, does dissatisfaction come from? Ignorant wanting, bhikkhus,
+is where dissatisfaction comes from.
 
-Ignorant wanting, bhikkhus, is where dissatisfaction comes from.
+And what, bhikkhus, are the differences among kinds of dissatisfaction? There
+is, bhikkhus, dissatisfaction that is severe, there is dissatisfaction that is
+slight, there is dissatisfaction that fades slowly, and there is dissatisfaction
+that fades quickly. These, bhikkhus, are called the differences among kinds of
+dissatisfaction.
 
-And what are the differences among kinds of dissatisfaction?
+And what, bhikkhus, is the result of dissatisfaction? Here, bhikkhus, a certain
+person, overcome by dissatisfaction, with the heart taken over by it, sorrows,
+wears themselves out, laments, beats their breast, weeps, and falls into
+confusion. Or, overcome by dissatisfaction, with the heart taken over by it,
+they go searching outside: 'Who knows one phrase, two phrases, for the quenching
+of this dissatisfaction?' Dissatisfaction, bhikkhus, results in confusion, I
+say, or it results in searching. This, bhikkhus, is called the result of
+dissatisfaction.
 
-There is dissatisfaction that is severe and dissatisfaction that is slight;
-there is dissatisfaction that fades slowly and dissatisfaction that fades
-quickly. This is called the differences among kinds of dissatisfaction.
+And what, bhikkhus, is the quenching of dissatisfaction? The quenching of
+ignorant wanting, bhikkhus, is the quenching of dissatisfaction. This noble eightfold path itself is the method of practice leading to the quenching of
+dissatisfaction: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
 
-And what is the result of dissatisfaction?
+When a noble disciple, bhikkhus, discerns dissatisfaction in this way, discerns
+where dissatisfaction comes from in this way, discerns the differences among
+kinds of dissatisfaction in this way, discerns the result of dissatisfaction in
+this way, discerns the quenching of dissatisfaction in this way, and discerns
+the method of practice leading to the quenching of dissatisfaction in this way,
+they discern this penetrating holy life as the quenching of dissatisfaction.
 
-Bhikkhus, someone overcome by dissatisfaction, their mind consumed by it,
-grieves, wears themselves out, wails, beats their chest and cries, and loses
-their bearings. Or else, overcome by dissatisfaction, their mind consumed by
-it, they go searching outside: 'Who knows one phrase, two phrases, for the
-quenching of this dissatisfaction?'
+'Dissatisfaction, bhikkhus, should be understood, where dissatisfaction comes
+from should be understood, the differences among kinds of dissatisfaction should
+be understood, the result of dissatisfaction should be understood, the quenching
+of dissatisfaction should be understood, and the method of practice leading to
+the quenching of dissatisfaction should be understood.' That is what was said,
+and this is why it was said.
 
-Dissatisfaction results in bewilderment, I say, or in searching. This is
-called the result of dissatisfaction.
-
-And what is the quenching of dissatisfaction?
-
-The quenching of ignorant wanting, bhikkhus, is the quenching of
-dissatisfaction. And this noble eightfold path is how to quench dissatisfaction
-again: right view, right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right collectedness.
-
-When a noble disciple understands dissatisfaction this way, understands where
-it comes from this way, understands the differences among its kinds this way,
-understands its result this way, understands its quenching this way, and
-understands how to quench it again this way, then they
-understand this penetrating holy life as the quenching of dissatisfaction.
-
-'Dissatisfaction should be understood; where dissatisfaction comes from should
-be understood; the differences among kinds of dissatisfaction should be
-understood; the result of dissatisfaction should be understood; the quenching
-of dissatisfaction should be understood; and how to quench dissatisfaction
-again should be understood.' That is what was said, and this is why it was
-said.
-
-Bhikkhus, this is the penetrating exposition of the teaching."
+This, bhikkhus, is the penetrating exposition of the teaching."
 
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (30)</summary>
+<summary>Words used in this translation (32)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
@@ -350,17 +385,21 @@ The ninth discourse is finished.
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
 <dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -403,7 +442,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-63-nibbedhika-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `134cf8f7`
+- **Text last revised:** 2026-12-25 · body version `41fcc557`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.63) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -425,12 +464,14 @@ The ninth discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.

@@ -63,6 +63,14 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 35.23, where the all is the six senses and what they
   meet.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `method of practice that leads to the` is now `method of practice leading to
+  the`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

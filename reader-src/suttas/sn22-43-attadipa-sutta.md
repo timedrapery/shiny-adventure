@@ -7,7 +7,7 @@
 
 *SN 22.43, the Attadīpa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 766 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 781 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -77,15 +77,14 @@ distress, and despair arise in them.
 ### How Sorrow Ends
 
 "But when a person has known the impermanence of form, its change, fading, and
-quenching, they see it as it really is with right discernment: 'In the past
+quenching, they see it as it has come to be with right discernment: 'In the past
 and also now, all form is impermanent, dissatisfying, and subject to change.'
 Then sorrow, lamentation, pain, distress, and despair are given up. With their
-giving up, the person is not agitated. Not agitated, they live in
-satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
-respect'.
+giving up, the person is not agitated. Not agitated, they live in satisfaction.
+A bhikkhu who lives in satisfaction is called 'quenched in that respect'.
 
 "But when a person has known the impermanence of feeling, its change, fading,
-and quenching, they see it as it really is with right discernment: 'In the
+and quenching, they see it as it has come to be with right discernment: 'In the
 past and also now, all feeling is impermanent, dissatisfying, and subject to
 change.' Then sorrow, lamentation, pain, distress, and despair are given up.
 With their giving up, the person is not agitated. Not agitated, they live in
@@ -93,28 +92,29 @@ satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
 respect'.
 
 "But when a person has known the impermanence of recognition, its change,
-fading, and quenching, they see it as it really is with right discernment: 'In
-the past and also now, all recognition is impermanent, dissatisfying, and
+fading, and quenching, they see it as it has come to be with right discernment:
+'In the past and also now, all recognition is impermanent, dissatisfying, and
 subject to change.' Then sorrow, lamentation, pain, distress, and despair are
 given up. With their giving up, the person is not agitated. Not agitated, they
-live in satisfaction. A bhikkhu who lives in satisfaction is called 'quenched
-in that respect'.
+live in satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in
+that respect'.
 
 "But when a person has known the impermanence of putting things together, its
-change, fading, and quenching, they see it as it really is with right
-discernment: 'In the past and also now, all putting things together is
+change, fading, and quenching, they see it as it has come to be with right discernment: 'In the past and also now, all putting things together is
 impermanent, dissatisfying, and subject to change.' Then sorrow, lamentation,
 pain, distress, and despair are given up. With their giving up, the person is
 not agitated. Not agitated, they live in satisfaction. A bhikkhu who lives in
 satisfaction is called 'quenched in that respect'.
 
 "But when a person has known the impermanence of knowing, its change, fading,
-and quenching, they see it as it really is with right discernment: 'In the
+and quenching, they see it as it has come to be with right discernment: 'In the
 past and also now, all knowing is impermanent, dissatisfying, and subject to
 change.' Then sorrow, lamentation, pain, distress, and despair are given up.
 With their giving up, the person is not agitated. Not agitated, they live in
 satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
 respect'."
+
+The first discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (17)</summary>
@@ -130,7 +130,7 @@ respect'."
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>impermanent</dfn></dt>
@@ -161,7 +161,7 @@ respect'."
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-43-attadipa-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `3d61fcb1`
+- **Text last revised:** 2026-12-25 · body version `df07bc8d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.43) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -182,7 +182,7 @@ respect'."
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.

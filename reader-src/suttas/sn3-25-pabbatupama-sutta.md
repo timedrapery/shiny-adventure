@@ -7,7 +7,7 @@
 
 *SN 3.25, the Pabbatūpama Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 832 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 971 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -83,9 +83,23 @@ having conquered a great sphere of the earth, have battles fought with
 elephants. But when aging and dying are closing in, Bhante, those elephant
 battles have no footing and no scope.
 
-"They have battles fought with horses, with chariots, and with foot soldiers.
-But when aging and dying are closing in, Bhante, those battles with foot
-soldiers have no footing and no scope.
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with horses.
+But when aging and dying are closing in, Bhante, those horse battles have no
+footing and no scope.
+
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with chariots.
+But when aging and dying are closing in, Bhante, those chariot battles have no
+footing and no scope.
+
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with foot
+soldiers. But when aging and dying are closing in, Bhante, those battles with
+foot soldiers have no footing and no scope.
 
 "In this royal court, Bhante, there are ministers and counselors who can divide
 enemies when they come, by counsel. But when aging and dying are closing in,
@@ -170,7 +184,7 @@ The third chapter is finished.
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-25-pabbatupama-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `57b8e079`
+- **Text last revised:** 2026-12-25 · body version `42ec597f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.25) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

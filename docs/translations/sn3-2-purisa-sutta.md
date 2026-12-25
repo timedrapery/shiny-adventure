@@ -43,5 +43,5 @@ further:
 
 > "Greed, aversion, and delusion,
 > arising from within,
-> harm a person with an evil heart,
+> harm a person with a harmful heart,
 > as its own fruit destroys a bamboo."

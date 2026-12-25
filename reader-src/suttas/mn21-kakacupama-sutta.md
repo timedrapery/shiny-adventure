@@ -300,8 +300,7 @@ changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
-like the earth: vast, expansive, measureless, without enmity and without ill
-will.' This is how you should train, bhikkhus.
+like the earth: vast, expansive, measureless, without enmity and without ill will.' This is how you should train, bhikkhus.
 
 ### Space
 
@@ -329,8 +328,7 @@ changed. We will not let out any bad words. We will live with care for
 their welfare, with a heart of friendliness, and with no aversion inside. We
 will keep pervading that person with a heart filled with friendliness. And,
 starting from them, we will keep pervading the entire world with a heart
-like space: vast, expansive, measureless, without enmity and without ill
-will.' This is how you should train, bhikkhus.
+like space: vast, expansive, measureless, without enmity and without ill will.' This is how you should train, bhikkhus.
 
 ### The Ganges
 

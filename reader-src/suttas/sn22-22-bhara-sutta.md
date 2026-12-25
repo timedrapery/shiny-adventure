@@ -42,8 +42,7 @@ up of the burden, and the putting down of the burden. Listen.
 
 ### The Burden
 
-"And what is the burden, bhikkhus? It should be said: the five grasped-at heaps.
-Which five?
+"And what, bhikkhus, is the burden? It should be said: the five grasped-at heaps. What five?
 
 - the form grasped-at heap
 - the feeling grasped-at heap
@@ -51,31 +50,31 @@ Which five?
 - the putting-together-activities grasped-at heap
 - the knowing grasped-at heap
 
-Bhikkhus, this is called the burden.
+This, bhikkhus, is called the burden.
 
 ### The Carrier of the Burden
 
-"And what is the carrier of the burden, bhikkhus? It should be said: the
-individual, this venerable one of such a name and such a clan. Bhikkhus, this
+"And what, bhikkhus, is the carrier of the burden? It should be said: the
+individual, this venerable one of such a name and such a clan. This, bhikkhus,
 is called the carrier of the burden.
 
 ### Taking Up the Burden
 
-"And what is the taking up of the burden, bhikkhus? It is that ignorant wanting
-that leads to renewed becoming, accompanied by relishing and passion,
-delighting here and there. That is:
+"And what, bhikkhus, is the taking up of the burden? It is that ignorant wanting
+that leads to renewed becoming, accompanied by relishing and passion, delighting
+here and there. That is:
 
 - ignorant wanting for sensuality
 - ignorant wanting for becoming
 - ignorant wanting for non-becoming
 
-Bhikkhus, this is called the taking up of the burden.
+This, bhikkhus, is called the taking up of the burden.
 
 ### Putting Down the Burden
 
-"And what is the putting down of the burden, bhikkhus? It is the complete
+"And what, bhikkhus, is the putting down of the burden? It is the complete
 fading and quenching of that very ignorant wanting: giving it up, relinquishing
-it, freedom, non-attachment. Bhikkhus, this is called the putting down of the
+it, freedom, non-attachment. This, bhikkhus, is called the putting down of the
 burden."
 
 That is what the Buddha said. After saying this, the Sugata, the Teacher, went
@@ -113,7 +112,7 @@ The first discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -142,7 +141,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-22-bhara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `3a5892dd`
+- **Text last revised:** 2026-12-25 · body version `b453eb50`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.22) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -164,7 +163,7 @@ The first discourse is finished.
 *[complete quenching]: The complete going out of greed, aversion, and delusion. In AN 3.69 and SN 1.1 it describes something a person reaches while alive, not death.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.

@@ -7,7 +7,7 @@
 
 *SN 46.51, the Āhāra Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,533 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,574 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -28,206 +28,195 @@ but "stop feeding this particular thing".
 
 ### The Setting
 
-At Savatthi.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, I will explain what feeds and what starves the five hindrances and
-the seven awakening factors. Listen carefully and pay close attention. I will
-speak."
-
-"Yes, Bhante," the bhikkhus replied.
-
-The Buddha said this:
+"I will teach you, bhikkhus, what feeds and what starves the five hindrances and
+the seven awakening factors. Listen.
 
 ### What Feeds The Hindrances
 
-"And what feeds the arising of wishful thinking—thinking about how you want
-things to be different from how they are right now—when it has not yet arisen,
-or, if it has arisen, its increase and expansion?
+And what, bhikkhus, feeds the arising of wishful thinking—thinking about how you
+want things to be different from how they are right now—when it has not yet
+arisen, or, if it has arisen, its increase and expansion?
 
-There is the attractive sign. Repeated unwise attention there feeds the arising
-of wishful thinking when it has not yet arisen, or, if it has arisen, its
-increase and expansion.
-
-"And what feeds the arising of angry thinking when it has not yet arisen,
-or, if it has arisen, its increase and expansion?
-
-There is the sign of resistance. Repeated unwise attention there feeds the
-arising of angry thinking when it has not yet arisen, or, if it has
+There is, bhikkhus, the attractive sign. Repeated unwise attention there feeds
+the arising of wishful thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what feeds the arising of depressive thinking when it has not yet arisen,
-or, if it has arisen, its increase and expansion?
+And what, bhikkhus, feeds the arising of angry thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion?
 
-There are discontent, sluggishness, yawning, after-meal drowsiness, and the
-sinking of the heart. Repeated unwise attention there feeds the arising
+There is, bhikkhus, the sign of resistance. Repeated unwise attention there
+feeds the arising of angry thinking when it has not yet arisen, or, if it has
+arisen, its increase and expansion.
+
+And what, bhikkhus, feeds the arising of depressive thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion?
+
+There are, bhikkhus, discontent, sluggishness, yawning, after-meal drowsiness,
+and the sinking of the heart. Repeated unwise attention there feeds the arising
 of depressive thinking when it has not yet arisen, or, if it has arisen, its
 increase and expansion.
 
-"And what feeds the arising of anxious thinking when it has not yet arisen,
-or, if it has arisen, its increase and expansion?
-
-There is the heart's unrest. Repeated unwise attention there feeds the
-arising of anxious thinking when it has not yet arisen, or, if it has
-arisen, its increase and expansion.
-
-"And what feeds the arising of doubtful thinking when it has not yet
+And what, bhikkhus, feeds the arising of anxious thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There are qualities that support uncertainty. Repeated unwise attention there
-feeds the arising of doubtful thinking when it has not yet arisen, or, if
-it has arisen, its increase and expansion.
+There is, bhikkhus, the heart's unrest. Repeated unwise attention there feeds
+the arising of anxious thinking when it has not yet arisen, or, if it has
+arisen, its increase and expansion.
+
+And what, bhikkhus, feeds the arising of doubtful thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion?
+
+There are, bhikkhus, qualities that support uncertainty. Repeated unwise attention there feeds the arising of doubtful thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion.
 
 ### What Feeds The Awakening Factors
 
-"And what feeds the arising of the remembering awakening factor when it has not
-yet arisen, or, if it has arisen, its development and fulfillment?
+And what, bhikkhus, feeds the arising of the remembering awakening factor when
+it has not yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are qualities that support the remembering awakening factor. Repeated
-wise attention there feeds the arising of the remembering awakening factor when
+There are, bhikkhus, qualities that support the remembering awakening factor.
+Repeated wise attention there feeds the arising of the remembering awakening factor when it has not yet arisen, or, if it has arisen, its development and
+fulfillment.
+
+And what, bhikkhus, feeds the arising of the discernment-of-qualities awakening factor when it has not yet arisen, or, if it has arisen, its development and
+fulfillment?
+
+There are, bhikkhus, qualities that are wholesome and unwholesome, blameworthy
+and blameless, low and refined, dark and bright counterparts. Repeated wise attention there feeds the arising of the discernment-of-qualities awakening factor when it has not yet arisen, or, if it has arisen, its development and
+fulfillment.
+
+And what, bhikkhus, feeds the arising of the energy awakening factor when it has
+not yet arisen, or, if it has arisen, its development and fulfillment?
+
+There are, bhikkhus, the energy of getting started, the energy of stepping
+forward, and the energy of pressing on. Repeated wise attention there feeds the
+arising of the energy awakening factor when it has not yet arisen, or, if it has
+arisen, its development and fulfillment.
+
+And what, bhikkhus, feeds the arising of the joy awakening factor when it has
+not yet arisen, or, if it has arisen, its development and fulfillment?
+
+There are, bhikkhus, qualities that support the joy awakening factor. Repeated
+wise attention there feeds the arising of the joy awakening factor when it has
+not yet arisen, or, if it has arisen, its development and fulfillment.
+
+And what, bhikkhus, feeds the arising of the relaxation awakening factor when it
+has not yet arisen, or, if it has arisen, its development and fulfillment?
+
+There are, bhikkhus, bodily relaxation and relaxation of the heart. Repeated
+wise attention there feeds the arising of the relaxation awakening factor when
 it has not yet arisen, or, if it has arisen, its development and fulfillment.
 
-"And what feeds the arising of the discernment-of-qualities awakening factor
+And what, bhikkhus, feeds the arising of the collectedness awakening factor when
+it has not yet arisen, or, if it has arisen, its development and fulfillment?
+
+There are, bhikkhus, the calm sign and the sign of non-scatter. Repeated wise attention there feeds the arising of the collectedness awakening factor when it
+has not yet arisen, or, if it has arisen, its development and fulfillment.
+
+And what, bhikkhus, feeds the arising of the dynamic balance awakening factor
 when it has not yet arisen, or, if it has arisen, its development and
 fulfillment?
 
-There are qualities that are wholesome and unwholesome, blameworthy and
-blameless, low and refined, dark and bright counterparts. Repeated wise
-attention there feeds the arising of the discernment-of-qualities awakening
-factor when it has not yet arisen, or, if it has arisen, its development and
-fulfillment.
-
-"And what feeds the arising of the energy awakening factor when it has not yet
-arisen, or, if it has arisen, its development and fulfillment?
-
-There are the energy of getting started, the energy of stepping forward, and
-the energy of pressing on. Repeated wise attention there feeds the arising of
-the energy awakening factor when it has not yet arisen, or, if it has arisen,
-its development and fulfillment.
-
-"And what feeds the arising of the joy awakening factor when it has not yet
-arisen, or, if it has arisen, its development and fulfillment?
-
-There are qualities that support the joy awakening factor. Repeated wise
-attention there feeds the arising of the joy awakening factor when it has
-not yet arisen, or, if it has arisen, its development and fulfillment.
-
-"And what feeds the arising of the relaxation awakening factor when it has not
-yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are bodily relaxation and relaxation of the heart. Repeated wise
-attention there feeds the arising of the relaxation awakening factor when it
-has not yet arisen, or, if it has arisen, its development and fulfillment.
-
-"And what feeds the arising of the collectedness awakening factor when it
-has not yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are the calm sign and the sign of non-scatter. Repeated wise attention
-there feeds the arising of the collectedness awakening factor when it has
-not yet arisen, or, if it has arisen, its development and fulfillment.
-
-"And what feeds the arising of the dynamic-balance awakening factor when it has
-not yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are qualities that support the dynamic-balance awakening factor. Repeated
-wise attention there feeds the arising of the dynamic-balance awakening factor
-when it has not yet arisen, or, if it has arisen, its development and
-fulfillment.
+There are, bhikkhus, qualities that support the dynamic balance awakening factor. Repeated wise attention there feeds the arising of the dynamic balance
+awakening factor when it has not yet arisen, or, if it has arisen, its
+development and fulfillment.
 
 ### What Starves The Hindrances
 
-"And what starves the arising of wishful thinking when it has not yet
+And what, bhikkhus, starves the arising of wishful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There is the unattractive sign. Repeated wise attention there starves the
-arising of wishful thinking when it has not yet arisen, or, if it has
+There is, bhikkhus, the unattractive sign. Repeated wise attention there starves
+the arising of wishful thinking when it has not yet arisen, or, if it has
 arisen, its increase and expansion.
 
-"And what starves the arising of angry thinking when it has not yet
+And what, bhikkhus, starves the arising of angry thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There is the release of heart through friendliness. Repeated wise attention
-there starves the arising of angry thinking when it has not yet arisen,
-or, if it has arisen, its increase and expansion.
+There is, bhikkhus, the release of heart through friendliness. Repeated wise attention there starves the arising of angry thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion.
 
-"And what starves the arising of depressive thinking when it has not yet arisen,
-or, if it has arisen, its increase and expansion?
+And what, bhikkhus, starves the arising of depressive thinking when it has not
+yet arisen, or, if it has arisen, its increase and expansion?
 
-There are the energy of getting started, the energy of stepping forward, and
-the energy of pressing on. Repeated wise attention there starves the arising of
-depressive thinking when it has not yet arisen, or, if it has arisen, its
-increase and expansion.
+There are, bhikkhus, the energy of getting started, the energy of stepping
+forward, and the energy of pressing on. Repeated wise attention there starves
+the arising of depressive thinking when it has not yet arisen, or, if it has
+arisen, its increase and expansion.
 
-"And what starves the arising of anxious thinking when it has not yet
+And what, bhikkhus, starves the arising of anxious thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There is the settling of the heart. Repeated wise attention there
-starves the arising of anxious thinking when it has not yet arisen, or, if
-it has arisen, its increase and expansion.
+There is, bhikkhus, the settling of the heart. Repeated wise attention there
+starves the arising of anxious thinking when it has not yet arisen, or, if it
+has arisen, its increase and expansion.
 
-"And what starves the arising of doubtful thinking when it has not yet
+And what, bhikkhus, starves the arising of doubtful thinking when it has not yet
 arisen, or, if it has arisen, its increase and expansion?
 
-There are qualities that are wholesome and unwholesome, blameworthy and
-blameless, low and refined, dark and bright counterparts. Repeated wise
-attention there starves the arising of doubtful thinking when it has not
-yet arisen, or, if it has arisen, its increase and expansion.
+There are, bhikkhus, qualities that are wholesome and unwholesome, blameworthy
+and blameless, low and refined, dark and bright counterparts. Repeated wise attention there starves the arising of doubtful thinking when it has not yet
+arisen, or, if it has arisen, its increase and expansion.
 
 ### What Starves The Awakening Factors
 
-"And what starves the arising of the remembering awakening factor when it has
-not yet arisen, or, if it has arisen, its development and fulfillment?
+And what, bhikkhus, starves the arising of the remembering awakening factor when
+it has not yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are qualities that support the remembering awakening factor. Repeated
-non-attention there starves the arising of the remembering awakening factor
-when it has not yet arisen, or, if it has arisen, its development and
+There are, bhikkhus, qualities that support the remembering awakening factor.
+Repeated non-attention there starves the arising of the remembering awakening factor when it has not yet arisen, or, if it has arisen, its development and
 fulfillment.
 
-"And what starves the arising of the discernment-of-qualities awakening factor
-when it has not yet arisen, or, if it has arisen, its development and
-fulfillment?
+And what, bhikkhus, starves the arising of the discernment-of-qualities
+awakening factor when it has not yet arisen, or, if it has arisen, its
+development and fulfillment?
 
-There are qualities that are wholesome and unwholesome, blameworthy and
-blameless, low and refined, dark and bright counterparts. Repeated
+There are, bhikkhus, qualities that are wholesome and unwholesome, blameworthy
+and blameless, low and refined, dark and bright counterparts. Repeated
 non-attention there starves the arising of the discernment-of-qualities
 awakening factor when it has not yet arisen, or, if it has arisen, its
 development and fulfillment.
 
-"And what starves the arising of the energy awakening factor when it has not
-yet arisen, or, if it has arisen, its development and fulfillment?
+And what, bhikkhus, starves the arising of the energy awakening factor when it
+has not yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are the energy of getting started, the energy of stepping forward, and
-the energy of pressing on. Repeated non-attention there starves the arising of
-the energy awakening factor when it has not yet arisen, or, if it has arisen,
-its development and fulfillment.
+There are, bhikkhus, the energy of getting started, the energy of stepping
+forward, and the energy of pressing on. Repeated non-attention there starves the
+arising of the energy awakening factor when it has not yet arisen, or, if it has
+arisen, its development and fulfillment.
 
-"And what starves the arising of the joy awakening factor when it has not
-yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are qualities that support the joy awakening factor. Repeated
-non-attention there starves the arising of the joy awakening factor when it
-has not yet arisen, or, if it has arisen, its development and fulfillment.
-
-"And what starves the arising of the relaxation awakening factor when it has
+And what, bhikkhus, starves the arising of the joy awakening factor when it has
 not yet arisen, or, if it has arisen, its development and fulfillment?
 
-There are bodily relaxation and relaxation of the heart. Repeated
+There are, bhikkhus, qualities that support the joy awakening factor. Repeated
+non-attention there starves the arising of the joy awakening factor when it has
+not yet arisen, or, if it has arisen, its development and fulfillment.
+
+And what, bhikkhus, starves the arising of the relaxation awakening factor when
+it has not yet arisen, or, if it has arisen, its development and fulfillment?
+
+There are, bhikkhus, bodily relaxation and relaxation of the heart. Repeated
 non-attention there starves the arising of the relaxation awakening factor when
 it has not yet arisen, or, if it has arisen, its development and fulfillment.
 
-"And what starves the arising of the collectedness awakening factor when it
-has not yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are the calm sign and the sign of non-scatter. Repeated non-attention
-there starves the arising of the collectedness awakening factor when it has
-not yet arisen, or, if it has arisen, its development and fulfillment.
-
-"And what starves the arising of the dynamic-balance awakening factor when it
-has not yet arisen, or, if it has arisen, its development and fulfillment?
-
-There are qualities that support the dynamic-balance awakening factor. Repeated
-non-attention there starves the arising of the dynamic-balance awakening factor
+And what, bhikkhus, starves the arising of the collectedness awakening factor
 when it has not yet arisen, or, if it has arisen, its development and
-fulfillment."
+fulfillment?
+
+There are, bhikkhus, the calm sign and the sign of non-scatter. Repeated
+non-attention there starves the arising of the collectedness awakening factor
+when it has not yet arisen, or, if it has arisen, its development and
+fulfillment.
+
+And what, bhikkhus, starves the arising of the dynamic balance awakening factor
+when it has not yet arisen, or, if it has arisen, its development and
+fulfillment?
+
+There are, bhikkhus, qualities that support the dynamic balance awakening factor. Repeated non-attention there starves the arising of the dynamic balance
+awakening factor when it has not yet arisen, or, if it has arisen, its
+development and fulfillment."
 
 The first discourse is finished.
 
@@ -242,8 +231,6 @@ The first discourse is finished.
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>awakening factor</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.</dd>
-<dt><dfn>Bhante</dfn></dt>
-<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>collectedness</dfn></dt>
@@ -254,6 +241,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
+<dt><dfn>dynamic balance</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>friendliness</dfn></dt>
@@ -288,7 +277,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn46-51-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `a465a576`
+- **Text last revised:** 2026-12-25 · body version `8bdeb6cb`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2046.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -308,12 +297,12 @@ The first discourse is finished.
 *[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
-*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
+*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[friendliness]: This project's rendering of "mettā" (often translated "loving-kindness"). It is not a technique. It is the natural outcome of correct practice: being friends with yourself, warts and all.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

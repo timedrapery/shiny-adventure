@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of AN 8.54 as segmented in SuttaCentral's
   Bilara data (`an8.54:1.1` to `an8.54:18.5`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of AN 8.54 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Aṭṭhakanipātapāḷi), read through
+  `scripts/vri_source.py`. 648 Pali words.
 - Control surfaces: SN 45.2 for `kalyāṇamittatā`; AN 3.65 for `hitāya
   sukhāya` in lay teaching; SN 48.10 and AN 5.14 for the confidence and
   discernment definitions; AN 8.39 for the five precepts; AN 11.12 for the
@@ -71,6 +74,23 @@ source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `sīla` now reads `habits` where it fits best, often `good habits` where the text praises it, with `conduct` kept where it reads better. How you conduct yourself is often your habit. `adhisīla` is `higher habits` and `adhicitta` is `higher heart`. Other words rendered `conduct` (`caraṇa`, `samācāra`, `duccarita`) are unchanged. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Refrains from` is repeated for each of the five precepts, and `Byagghapajja`
+  is back wherever the Buddha says it.
+- The epithets of the Buddha use the shared house wording.
+- `Udayatthagāminiyā paññāya` is `the discernment that sees arising and passing
+  away`, as in SN 48.10.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `happiness` is now `satisfaction`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -78,8 +98,11 @@ source-audit calls, and edition notes that govern it.
 - Source check: drafted against the pinned segmented Pali; every segment from
   `an8.54:1.1` to `an8.54:18.5` is rendered, with the abbreviated passages
   expanded.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

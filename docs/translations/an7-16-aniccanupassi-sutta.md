@@ -21,69 +21,74 @@
 
 ### Seven People Worthy of Gifts
 
-"Bhikkhus, there are these seven people who are worthy of offerings,
-hospitality, gifts, and reverential greeting, an unsurpassed field of merit for
-the world. What seven?
+"Bhikkhus, there are these seven people who are worthy of offerings, worthy of
+hospitality, worthy of gifts, worthy of reverential greeting, an unsurpassed
+field of benefit for the world. What seven?
 
 "Here, bhikkhus, someone lives contemplating impermanence in all that has been
 put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the wearing away of the outflows, they
-realize for themselves with higher knowing release of heart and release through
-discernment, both free of outflows. They enter and live in these releases here
-and now. This, bhikkhus, is the first person who is worthy of offerings,
-hospitality, gifts, and reverential greeting, an unsurpassed field of merit for
-the world.
+realize for themselves with direct knowledge, in this very life, the release of
+heart and the release through discernment that are free of outflows, and they
+enter them and live in them. This, bhikkhus, is the first person who is worthy
+of offerings, worthy of hospitality, worthy of gifts, worthy of reverential
+greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. For them, the ending of the outflows and the
 ending of life come together, neither earlier nor later. This, bhikkhus, is the
-second person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+second person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the complete wearing away of the five lower
 fetters, they reach final nibbāna between one life and the next. This, bhikkhus,
-is the third person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+is the third person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the complete wearing away of the five lower
 fetters, they reach final nibbāna soon after being reborn. This, bhikkhus, is
-the fourth person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+the fourth person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the complete wearing away of the five lower
 fetters, they reach final nibbāna without extra effort. This, bhikkhus, is the
-fifth person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+fifth person who is worthy of offerings, worthy of hospitality, worthy of gifts,
+worthy of reverential greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the complete wearing away of the five lower
 fetters, they reach final nibbāna with extra effort. This, bhikkhus, is the
-sixth person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+sixth person who is worthy of offerings, worthy of hospitality, worthy of gifts,
+worthy of reverential greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the complete wearing away of the five lower
 fetters, they head upstream to Akaniṭṭha, the Highest Realm. This, bhikkhus, is
-the seventh person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+the seventh person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
-"These, bhikkhus, are the seven people who are worthy of offerings, hospitality,
-gifts, and reverential greeting, an unsurpassed field of merit for the world."
+"These, bhikkhus, are the seven people who are worthy of offerings, worthy of
+hospitality, worthy of gifts, worthy of reverential greeting, an unsurpassed
+field of benefit for the world."
 
 The sixth discourse is finished.

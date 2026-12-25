@@ -1,26 +1,28 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
+  "body_sha256": "8f5e67956fa033651e3f10a94c9f674811ec6fd7721fe27e33aa1a236b146a7f",
   "next_id": 39,
   "passages": [
     {
       "id": "p001",
-      "fingerprint": "1a1a122f9dd49558",
+      "fingerprint": "b804eb48ffb3b766",
       "section": "The Difference",
       "preview": "\"Bhikkhus, an unlearned ordinary person feels pleasant feelings, feels…",
       "previous_fingerprints": [
         "63ed37e14c4e2c24",
-        "0223c49fa8bc556f"
+        "0223c49fa8bc556f",
+        "1a1a122f9dd49558"
       ]
     },
     {
       "id": "p002",
-      "fingerprint": "58381e4379100df0",
+      "fingerprint": "f5a649bd853c2a19",
       "section": "The Difference",
-      "preview": "\"A learned noble disciple, bhikkhus, feels pleasant feelings, feels unp…",
+      "preview": "\"A learned noble disciple, bhikkhus, also feels pleasant feelings, feel…",
       "previous_fingerprints": [
         "503d21adefec8eef",
-        "e83c7d67fb92a3c0"
+        "e83c7d67fb92a3c0",
+        "58381e4379100df0"
       ]
     },
     {
@@ -132,22 +134,24 @@
     },
     {
       "id": "p017",
-      "fingerprint": "88a88d14062d6489",
+      "fingerprint": "e6e0a12e05314358",
       "section": "Two Arrows",
       "preview": "\"They do not understand those feelings as they have come to be: how the…",
       "previous_fingerprints": [
-        "8bb0429c1189bd59"
+        "8bb0429c1189bd59",
+        "88a88d14062d6489"
       ]
     },
     {
       "id": "p018",
-      "fingerprint": "bab7410329072a94",
+      "fingerprint": "04c26d7667bc709a",
       "section": "Two Arrows",
       "preview": "\"If they feel a pleasant feeling, they feel it while bound. If they fee…",
       "previous_fingerprints": [
         "b497c082401c72e3",
         "f0f41eaa9a0e3169",
-        "432ae707c0cc2d98"
+        "432ae707c0cc2d98",
+        "bab7410329072a94"
       ]
     },
     {
@@ -230,22 +234,24 @@
     },
     {
       "id": "p029",
-      "fingerprint": "f634a895bfcd5e3a",
+      "fingerprint": "f5238b1ed244b5ab",
       "section": "One Arrow",
       "preview": "\"They understand those feelings as they have come to be: how they arise…",
       "previous_fingerprints": [
-        "0f11a5adfefd996a"
+        "0f11a5adfefd996a",
+        "f634a895bfcd5e3a"
       ]
     },
     {
       "id": "p030",
-      "fingerprint": "56784cd4f8deef57",
+      "fingerprint": "0e75c1c1625d4b2a",
       "section": "One Arrow",
       "preview": "\"If they feel a pleasant feeling, they feel it while unbound. If they f…",
       "previous_fingerprints": [
         "f16dde2f51b04d41",
         "246174f2ceea6dd2",
-        "a5955bf4cf5123dd"
+        "a5955bf4cf5123dd",
+        "56784cd4f8deef57"
       ]
     },
     {

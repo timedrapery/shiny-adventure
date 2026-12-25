@@ -104,8 +104,8 @@ hidden, point out the way to someone who was lost, or hold up an oil lamp in the
 dark so that those with eyes could see forms, so too the Buddha has made the
 Dhamma clear in many ways.
 
-I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. May
-the Buddha remember me as a lay follower gone for refuge from this day for
-life."
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let
+the Buddha remember me as a lay follower who has gone for refuge from this day
+for life."
 
 The first discourse is finished.

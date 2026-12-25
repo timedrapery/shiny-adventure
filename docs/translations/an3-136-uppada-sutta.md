@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 3.136 Translation Notes](an3-136-uppada-sutta-notes.md)
-- Source basis: the Pali text of AN 3.136 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of AN 3. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).136 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: the three lines keep their
   governed formula wording, `all that has been put together is impermanent`,
   `all that has been put together is dissatisfying`, and `all things are not-self`; and the frame around them is copied from SN 12.20, where the same
@@ -19,24 +20,25 @@
 
 ### Whether Tathāgatas Arise or Not
 
-"Bhikkhus, whether Tathāgatas arise or not, that element still stands: the
-stability of the pattern, the regularity of the pattern. All that has been put
-together is impermanent. A Tathāgata awakens to this and breaks through to it.
-Once he has, he tells it, teaches it, makes it known, sets it out, reveals it,
-breaks it down, and makes it plain: 'All that has been put together is
-impermanent.'
+"Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All that has been
+put together is impermanent. The Tathāgata awakens to it and breaks through to
+it. When he has awakened to it and broken through to it, he tells it, teaches
+it, makes it known, sets it out, reveals it, breaks it down, and makes it plain:
+'All that has been put together is impermanent.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All that has been put together is
-dissatisfying. A Tathāgata awakens to this and breaks through to it. Once he
-has, he tells it, teaches it, makes it known, sets it out, reveals it, breaks
-it down, and makes it plain: 'All that has been put together is
-dissatisfying.'
+Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All that has been
+put together is dissatisfying. The Tathāgata awakens to it and breaks through to
+it. When he has awakened to it and broken through to it, he tells it, teaches
+it, makes it known, sets it out, reveals it, breaks it down, and makes it plain:
+'All that has been put together is dissatisfying.'
 
-Whether Tathāgatas arise or not, that element still stands: the stability of
-the pattern, the regularity of the pattern. All things are not-self. A
-Tathāgata awakens to this and breaks through to it. Once he has, he tells it,
-teaches it, makes it known, sets it out, reveals it, breaks it down, and makes
-it plain: 'All things are not-self.'"
+Whether Tathāgatas arise or do not arise, bhikkhus, that element still stands:
+the stability of the pattern, the regularity of the pattern. All things are
+not-self. The Tathāgata awakens to it and breaks through to it. When he has
+awakened to it and broken through to it, he tells it, teaches it, makes it
+known, sets it out, reveals it, breaks it down, and makes it plain: 'All things
+are not-self.'"
 
 The fourth discourse is finished.

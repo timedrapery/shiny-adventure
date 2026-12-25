@@ -71,7 +71,8 @@ discernment strength is the faculty of discernment.
 
 "Bhikkhus, because the five faculties have been developed and cultivated, a
 bhikkhu, with the wearing away of the outflows, realizes for themselves with
-higher knowing release of heart and release through discernment, both free of
-outflows. They enter and live in these releases here and now."
+direct knowledge, in this very life, the release of heart and the release
+through discernment that are free of outflows, and they enter them and live in
+them."
 
 The third discourse is finished.

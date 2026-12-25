@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of DN 21 in the Chaṭṭha Saṅgāyana edition
   (VRI, Dīghanikāya, Mahāvaggapāḷi), read through `scripts/vri_source.py`.
   3,216 Pali words.
+- Source check, 2026-12-25: the Pali text of DN 21 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Dīghanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 3,216 Pali words.
 - Where the Pali abbreviates (`…pe…`) in the repeat of Pañcasikha's song and
   in Sakka's run through the six senses, the English uses an ellipsis and does
   not expand the repeat.
@@ -129,14 +132,39 @@ source-audit calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: Pañcasikha's song is repeated in full, and Sakka's
+  answer is given for each of the six senses. This replaces the earlier decision
+  to keep the ellipses.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `may Sakka, lord of devas, be happy, with his` is now `may Sakka, lord of
+  devas, live in satisfaction, with his`.
+- `kinds of beings want to be happy` is now `kinds of beings want satisfaction`.
+- `It is amazing and astonishing that` is now `It is wonderful, it is amazing,
+  that`.
+- `fully awakened ones, the hosts` is now `fully awakened Buddhas, the hosts`.
+- `fully awakened one` is now `fully awakened Buddha`.
+- `five kinds of sensual pleasure` is now `five strands of sensuality`.
+- `touches known by the body` is now `tangibles known by the body`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every paragraph and verse is
   rendered, with the source's own abbreviations kept as ellipses.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-18.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

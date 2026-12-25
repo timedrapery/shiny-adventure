@@ -38,6 +38,13 @@ translation choices, source-audit calls, and edition notes that govern it.
 - It pairs with SN 3.4, where the same reasoning shows who holds themselves
   dear.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `bbhanteb` is now `Bhante`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -11,7 +11,9 @@ The Brickwall Unlimited homepage remains in `timedrapery/cuddly-octo-waffle`.
 
 The owner confirmed that the reader domain is ready.
 The homepage link now uses the reader domain.
-GitHub Pages redirects the previous reader address after custom-domain activation.
+The previous address sends every visitor to the same page on the reader domain.
+The redirect is a short script in `../overrides/main.html`.
+To use the project address on its own again, remove that script.
 The execution network could not reach the domain for an independent live check.
 
 ## Shared appearance

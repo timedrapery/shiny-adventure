@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 64 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of MN 64 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,007 Pali words.
 - Control surface: the repository's current term policy, especially
   `saṃyojana`, `orambhāgiya-saṃyojana`, `anusaya`, `sakkāyadiṭṭhi`,
   `vicikicchā`, `sīlabbata-parāmāsa`, `kāmacchanda`, `kāma-rāga`, `byāpāda`,
@@ -156,6 +159,22 @@ source-audit calls, and edition notes that govern it.
 - `sakkāyadiṭṭhi` now reads `personality belief`, in place of `identity view`, and `sakkāya` reads `personality`, in place of `identity`. Believing you are your personality is living a limited life script. Earlier notes above keep the older wording as history.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The second, third, and fourth mental themes and the three formless spheres
+  each have the full reflection and the full result. The earlier version joined
+  the themes with `in each case` and shortened the spheres.
+- `Pariyuṭṭhitena cetasā` is `with the heart taken over by`, as in AN 3.69 and
+  AN 11.9.
+- `Tattha parinibbāyī` is `attain final nibbāna there`, as in MN 118 and AN 4.5.
+  `Sugata` is `Sugata`. It had been `Fortunate One`.
+- `Sabbasaṅkhārasamatha` is `the calming of all putting-things-together`, as in
+  MN 22 and MN 26. It had been `the calming of all constructions`.
+- `Salla` is `arrow`. It had been `dart`.
+- The closing line no longer repeats the title, as in the other texts.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -166,8 +185,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
   release formulas and their intentional repetition.
 - Governed wording left unchanged: `discerns its escape as it has come to be`
   remains source-facing pending any future policy-level revision.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

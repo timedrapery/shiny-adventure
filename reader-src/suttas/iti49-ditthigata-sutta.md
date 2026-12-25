@@ -7,7 +7,7 @@
 
 *Iti 49, the Diṭṭhigata Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 310 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 311 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,22 +29,22 @@ or to be wiped out.
 
 This was said by the Buddha, said by the arahant—so I heard:
 
-"Bhikkhus, gods and humans are taken over by two views. Some hold back, while
-others go too far. Those who see clearly recognize what is happening.
+"Gods and humans, bhikkhus, are taken over by two views. Some hold back, some go
+too far, and those with vision see.
 
 ### Holding Back
 
-"How do some hold back?
+"And how, bhikkhus, do some hold back?
 
-"Gods and humans delight in becoming. They enjoy it and celebrate it. So when
-the Dhamma for the quenching of becoming is taught, their hearts do not take
-to it, grow confident in it, settle on it, or commit to it.
+"Gods and humans, bhikkhus, delight in becoming. They enjoy it and celebrate it.
+So when the Dhamma for the quenching of becoming is taught, their hearts do not
+take to it, grow confident in it, settle on it, or commit to it.
 
-"This is how some hold back.
+"This, bhikkhus, is how some hold back.
 
 ### Going Too Far
 
-"And how do some go too far?
+"And how, bhikkhus, do some go too far?
 
 "Some are distressed, ashamed, and disgusted by becoming itself. They welcome
 non-becoming, thinking:
@@ -53,17 +53,17 @@ non-becoming, thinking:
 longer exists. This is peaceful. This is excellent. This is how things really
 are.'
 
-"This is how some go too far.
+"This, bhikkhus, is how some go too far.
 
 ### Seeing Clearly
 
-"And how do those who see clearly recognize what is happening?
+"And how, bhikkhus, do those with vision see?
 
-"A bhikkhu sees what has come to be simply as what has come to be. Seeing it
-this way, they practice for disenchantment with it, for its fading, and for its
+"Here, a bhikkhu sees what has come to be as what has come to be. Seeing it this
+way, they practice for disenchantment with it, for its fading, and for its
 quenching.
 
-"This is how those who see clearly recognize what is happening."
+"This, bhikkhus, is how those with vision see."
 
 This is what the Buddha said. And in reference to this, it was said:
 
@@ -84,7 +84,7 @@ This is what the Buddha said. And in reference to this, it was said:
 
 This too was said by the Buddha—so I heard.
 
-The twelfth discourse is finished.
+The twelfth discourse is finished. The second chapter is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (10)</summary>
@@ -117,7 +117,7 @@ The twelfth discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Itivuttakapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/iti49-ditthigata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d970c396`
+- **Text last revised:** 2026-12-25 · body version `c7ae542e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Iti%2049) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -136,6 +136,7 @@ The twelfth discourse is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[disenchantment]: This project's rendering of "nibbidā": no longer having passion for maintaining things.

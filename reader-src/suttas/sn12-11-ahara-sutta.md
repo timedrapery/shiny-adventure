@@ -7,7 +7,7 @@
 
 *SN 12.11, the Āhāra Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 620 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 634 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,6 +32,12 @@ So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
+
+There the Buddha addressed the bhikkhus: "Bhikkhus."
+
+"Bhante," they replied.
+
+The Buddha said this:
 
 ### The Four Nutriments
 
@@ -99,46 +105,68 @@ and ignorance produces it.
 
 ### The Chain
 
-"Bhikkhus, so ignorance is the condition for putting things together.
+So, bhikkhus, ignorance is the condition for putting things together.
+
 Putting things together is the condition for knowing.
+
 Knowing is the condition for name-and-form.
+
 Name-and-form is the condition for the six sense gates.
+
 The six sense gates are the condition for contact.
+
 Contact is the condition for feeling.
+
 Feeling is the condition for ignorant wanting.
+
 Ignorant wanting is the condition for grasping.
+
 Grasping is the condition for becoming.
+
 Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
 quenches.
+
 When putting things together quenches, knowing quenches.
+
 When knowing quenches, name-and-form quenches.
+
 When name-and-form quenches, the six sense gates quench.
+
 When the six sense gates quench, contact quenches.
+
 When contact quenches, feeling quenches.
+
 When feeling quenches, ignorant wanting quenches.
+
 When ignorant wanting quenches, grasping quenches.
+
 When grasping quenches, becoming quenches.
+
 When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (15)</summary>
+<summary>Words used in this translation (16)</summary>
 <dl>
 <dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
@@ -148,7 +176,7 @@ The first discourse is finished.
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorance</dfn></dt>
@@ -173,7 +201,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-11-ahara-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `356d1f54`
+- **Text last revised:** 2026-12-25 · body version `50d07e64`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -191,11 +219,12 @@ The first discourse is finished.
 
 *[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.

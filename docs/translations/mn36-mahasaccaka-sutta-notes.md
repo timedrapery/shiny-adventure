@@ -7,6 +7,9 @@ This document records the source and editorial decisions for
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `mn36:1.1`–`mn36:48.18`.
+- Source check, 2026-12-25: the Pali text of MN 36 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 3,990 Pali words.
 - Canonical reader source: <https://suttacentral.net/mn36/pli/ms>.
 - Source boundary: the whole discourse is translated. `mn36:48.18`
   (`Mahāsaccakasuttaṁ niṭṭhitaṁ chaṭṭhaṁ`) is rendered `The sixth discourse is
@@ -233,6 +236,27 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The lists of houses, dishes, and days, the past lives, the divine eye, and the
+  debates with the six other teachers are written out in full.
+- `Citta` is `heart` throughout, also in the development of the heart
+  (`cittabhāvanā`) and in `my heart with my heart`. Some places had `mind`.
+- The passages on going forth, Āḷāra Kālāma, Uddaka Rāmaputta, and Uruvelā have
+  the same words as in MN 26, because the Pali is the same.
+- `Āvuso` is `friend`. It had been `reverend`.
+- `Pahīna` is `given up`. It had been `abandoned`.
+- The greeting, the setting, and the palm-stump passage have the shared wording.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `the outflow of sensuality` is now `the sensual outflow`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -240,8 +264,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-09-11.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

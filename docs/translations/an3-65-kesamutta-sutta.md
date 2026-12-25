@@ -38,19 +38,19 @@ son who went forth from a Sakyan clan, has arrived at Kesamutta. He has this
 good reputation: 'That Blessed One is the arahant, the fully awakened Buddha,
 accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
 guide for those fit for training, teacher of gods and humans, awakened,
-blessed.' He has realized with his own higher knowing this world, with its
-devas, Māras, and Brahmās, this population with its renunciants and brahmins,
-its gods and humans, and he makes it known. He teaches a Dhamma that is good in
-the beginning, good in the middle, and good in the end, meaningful and well
-phrased. He proclaims a holy life that is entirely complete and pure. It is good
-to see such arahants."
+blessed.' He has realized for himself with direct knowledge this world with its
+devas, Māras, and Brahmās, this generation with its renunciants and brahmins,
+its devas and humans, and he makes it known. He teaches a Dhamma that is good in
+the beginning, good in the middle, and good in the end, meaningful and
+well-phrased. He reveals a holy life that is completely full and pure. It is
+good to see such arahants."
 
 Then the Kālāmas of Kesamutta went to the Buddha. Some bowed to the Buddha and
-sat down to one side. Some exchanged greetings with him and, when the friendly
-and polite conversation was over, sat down to one side. Some raised their joined
-palms toward the Buddha and sat down to one side. Some announced their name and
-clan and sat down to one side. Some kept silent and sat down to one side. Seated
-to one side, the Kālāmas of Kesamutta said to the Buddha:
+sat down to one side. Some exchanged greetings with him. When the friendly and
+polite conversation was over, they sat down to one side. Some raised their
+joined palms toward the Buddha and sat down to one side. Some announced their
+name and clan and sat down to one side. Some kept silent and sat down to one
+side. Seated to one side, the Kālāmas of Kesamutta said to the Buddha:
 
 ### The Kālāmas' Uncertainty
 
@@ -263,7 +263,7 @@ destination, a heavenly world.' This is the first consolation they have won.
 
 "'If there is no other world, and if good and bad actions do not bear fruit and
 result, then in this very life I keep myself free of enmity, free of ill will,
-untroubled and happy.' This is the second consolation they have won.
+untroubled, and satisfied.' This is the second consolation they have won.
 
 "'If bad things do come to those who do bad, I have no harmful intention toward
 anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
@@ -286,7 +286,7 @@ destination, a heavenly world.' This is the first consolation they have won.
 
 "'If there is no other world, and if good and bad actions do not bear fruit and
 result, then in this very life I keep myself free of enmity, free of ill will,
-untroubled and happy.' This is the second consolation they have won.
+untroubled, and satisfied.' This is the second consolation they have won.
 
 "'If bad things do come to those who do bad, I have no harmful intention toward
 anyone. Not doing any bad action, how could dissatisfaction reach me?' This is
@@ -305,7 +305,7 @@ life.
 what had been overturned, reveal what was hidden, point out the way to someone
 who was lost, or hold up an oil lamp in the dark so that those with eyes could
 see forms, so too the Buddha has made the Dhamma clear in many ways. We go for
-refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. May the
+refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let the
 Buddha remember us as lay followers who have gone for refuge from this day for
 life."
 

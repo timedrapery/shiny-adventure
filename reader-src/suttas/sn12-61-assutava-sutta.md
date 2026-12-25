@@ -7,7 +7,7 @@
 
 *SN 12.61, the Assutavā Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 694 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 748 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,95 +32,90 @@ they own.
 So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's monastery.
+Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
+
+"Bhante," they replied.
+
+The Buddha said this:
 
 ### The Body Is the Easier Thing to Let Go Of
 
-"Bhikkhus, an unlearned ordinary person might well grow disenchanted with this
+"An unlearned ordinary person, bhikkhus, might well grow disenchanted with this
 body made of the four great elements. Their passion for it might well fade, and
 they might well be released from it.
 
 Why is that?
 
-Because the building up and the wearing down of this body made of the four
-great elements can be seen, its being taken up and its being put down. So an
-unlearned ordinary person might well grow disenchanted with it. Their passion
+Because, bhikkhus, the building up and the wearing down of this body made of the
+four great elements can be seen, its being taken up and its being put down. So
+an unlearned ordinary person might well grow disenchanted with it. Their passion
 for it might well fade, and they might well be released from it.
 
-But as for what is called the heart, and the thinking mind, and knowing — an
-unlearned ordinary person is not able to grow disenchanted with that. Their
-passion for it cannot fade, and they cannot be released from it.
+But as for what is called, bhikkhus, the heart, and the thinking mind, and
+knowing, an unlearned ordinary person is not able to grow disenchanted with
+that. Their passion for it cannot fade, and they cannot be released from it.
 
 Why is that?
 
-Because for a long time an unlearned ordinary person has held to it, taken it
-as mine, and grasped it: 'This is mine, I am this, this is my self.' So an
-unlearned ordinary person is not able to grow disenchanted with it. Their
+Because for a long time, bhikkhus, an unlearned ordinary person has held to it,
+taken it as mine, and grasped it: 'This is mine, I am this, this is my self.' So
+an unlearned ordinary person is not able to grow disenchanted with it. Their
 passion for it cannot fade, and they cannot be released from it.
 
 ### The Monkey
 
-It would be better, bhikkhus, for an unlearned ordinary person to take this
-body made of the four great elements as self than to take the mind as self.
+It would be better, bhikkhus, for an unlearned ordinary person to take this body
+made of the four great elements as self than to take the heart as self.
 
 Why is that?
 
-Because this body made of the four great elements is seen to last one year, two
-years, three, four, five, ten, twenty, thirty, forty, fifty years, a hundred
-years, and longer.
+Because this body made of the four great elements is seen, bhikkhus, to last one
+year, to last two years, to last three years, to last four years, to last five
+years, to last ten years, to last twenty years, to last thirty years, to last
+forty years, to last fifty years, to last a hundred years, and to last longer.
 
-But as for what is called the heart, and the thinking mind, and knowing
-— by night and by day it arises as one thing and ceases as another.
+But as for what is called, bhikkhus, the heart, and the thinking mind, and
+knowing, by night and by day it arises as one thing and ceases as another.
 
-Suppose a monkey roaming the forest wilds takes hold of a branch, lets it go
-and takes hold of another, lets that go and takes hold of another. In the same
-way, bhikkhus, what is called the heart, and the thinking mind, and
-knowing — by night and by day it arises as one thing and ceases as another.
+Suppose, bhikkhus, a monkey roaming the forest wilds takes hold of a branch,
+lets it go and takes hold of another, lets that go and takes hold of another. In
+the same way, bhikkhus, what is called the heart, and the thinking mind, and
+knowing, by night and by day it arises as one thing and ceases as another.
 
 ### How the Learned Disciple Attends
 
-Bhikkhus, a learned noble disciple attends closely and wisely to dependent
-arising itself:
+There, bhikkhus, a learned noble disciple attends closely and wisely to
+dependent arising itself:
 
 'When this is, this comes to be; from the arising of this, this arises. When
 this is not, this does not come to be; with the quenching of this, this ceases.
 
-That is: Ignorance is the condition for putting things together.
-Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+That is: Ignorance is the condition for putting things together. Putting things
+together is the condition for knowing. Knowing is the condition for
+name-and-form. Name-and-form is the condition for the six sense gates. The six sense gates are the condition for contact. Contact is the condition for feeling.
+Feeling is the condition for ignorant wanting. Ignorant wanting is the condition
+for grasping. Grasping is the condition for becoming. Becoming is the condition
+for birth. Birth is the condition for aging and dying, and for sorrow,
+lamentation, pain, distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
-quenches.
-When putting things together quenches, knowing quenches.
-When knowing quenches, name-and-form quenches.
-When name-and-form quenches, the six sense gates quench.
-When the six sense gates quench, contact quenches.
-When contact quenches, feeling quenches.
-When feeling quenches, ignorant wanting quenches.
-When ignorant wanting quenches, grasping quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+quenches. When putting things together quenches, knowing quenches. When knowing
+quenches, name-and-form quenches. When name-and-form quenches, the six sense gates quench. When the six sense gates quench, contact quenches. When contact
+quenches, feeling quenches. When feeling quenches, ignorant wanting quenches.
+When ignorant wanting quenches, grasping quenches. When grasping quenches,
+becoming quenches. When becoming quenches, birth quenches. When birth quenches,
+aging and dying, sorrow, lamentation, pain, distress, and despair quench.
 
 That is how this whole heap of dissatisfaction quenches.'
 
 ### Disenchantment, Fading, and Release
 
-Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with form,
-disenchanted with feeling, disenchanted with recognition, disenchanted
-with putting things together, disenchanted with knowing.
+Seeing this, bhikkhus, a learned noble disciple grows disenchanted with form,
+grows disenchanted with feeling, grows disenchanted with recognition, grows
+disenchanted with putting-together activities, and grows disenchanted with
+knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released. When it is released, there is the knowledge: 'It is released.'
@@ -131,12 +126,14 @@ to be done has been done, there is no more of this state of being.'"
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (28)</summary>
+<summary>Words used in this translation (30)</summary>
 <dl>
 <dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
@@ -154,7 +151,7 @@ The first discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -179,6 +176,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenches</dfn></dt>
 <dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn></dt>
@@ -197,7 +196,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-61-assutava-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `d9c7392c`
+- **Text last revised:** 2026-12-25 · body version `540d1dc1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.61) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -215,6 +214,7 @@ The first discourse is finished.
 
 *[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
@@ -222,7 +222,7 @@ The first discourse is finished.
 *[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
@@ -235,6 +235,7 @@ The first discourse is finished.
 *[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.

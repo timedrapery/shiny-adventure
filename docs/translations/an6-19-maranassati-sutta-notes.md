@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of AN 6.19 as segmented in SuttaCentral's
   Bilara data (`an6.19:1.1` to `an6.19:16.4`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of AN 6.19 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Chakkanipātapāḷi), read through
+  `scripts/vri_source.py`. 512 Pali words.
 - Control surfaces: MN 118 for `bhāvitā bahulīkatā mahapphalā hoti
   mahānisaṁsā`; Dhp 21-32 for `pamatta` and `appamatta`; MN 2 for
   `āsavānaṁ khayāya`; MN 122 for `sāsana` as `instruction`; MN 11 for the
@@ -68,14 +71,28 @@ translation choices, source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of `power`; `maraṇassati` reads `remembering death` in place of `recollection of death`; `sukha` reads `satisfaction` in place of `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha` reads `not grasped at` in place of `not clung to`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The last practice is `breathe out after breathing in, or breathe in after
+  breathing out`, the order of the Pali. The earlier version had the two the
+  other way round.
+- The question is `And how, bhikkhu, do you develop remembering death?` each
+  time.
+- `Bhikkhus` is back wherever the Buddha says it, and `bhadante` is `Bhante`, as
+  in the other texts.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `an6.19:1.1` to `an6.19:16.4` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

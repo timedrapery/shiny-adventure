@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 22.26 as segmented in SuttaCentral's
   Bilara data (`sn22.26:0.1` to `sn22.26:2.6`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of SN 22.26 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 228 Pali words.
 - Control surfaces: MN 19 for the opening, SN 56.11 for the declaration and
   the closing knowledge, DN 15 and MN 11 for `assāda`, `ādīnava`, and
   `nissaraṇa`, MN 137 for `aniccaṁ dukkhaṁ vipariṇāmadhammaṁ`, and SN 22.48 for
@@ -73,6 +76,21 @@ source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Sadevamanussāya` is `its devas and humans`, as in SN 56.11. It had been `its
+  rulers and its people`.
+- `Bhikkhus` is back wherever the Buddha says it.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `as they really are` is now `as they have come to be`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -80,8 +98,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source check: drafted against the pinned segmented Pali; every segment from
   `sn22.26:1.1` to `sn22.26:2.6` is rendered, with the abbreviated recognition
   passage expanded.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

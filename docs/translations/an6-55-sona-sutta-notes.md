@@ -70,6 +70,17 @@ source-audit calls, and edition notes that govern it.
   to rules. Each is rooted instead in the end of passion, aversion, and
   delusion.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `strong touches knowable` is now `strong tangibles knowable`.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+- The description of the arahant has the wording of MN 1.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

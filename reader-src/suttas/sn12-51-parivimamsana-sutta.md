@@ -7,7 +7,7 @@
 
 *SN 12.51, the Parivīmaṃsana Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,338 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,474 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,7 +36,7 @@ cool it. It cools where it stands.
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha said to the bhikkhus: "Bhikkhus."
 
-"Bhante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, when a bhikkhu inquires, how should they inquire for the complete
 and right wearing away of dissatisfaction?"
@@ -88,32 +88,139 @@ practices for the complete and right wearing away of dissatisfaction, for the
 quenching of birth.
 
 Then, inquiring further, they inquire: 'And this becoming: what is its source?
-… And this grasping: what is its source? … And this ignorant wanting … this
-feeling … this contact … these six sense gates … this name-and-form … this
-knowing … And these putting-together activities: what is their source? What is
-their origin? What are they born from? What produces them? When what exists
-are there putting-together activities? When what does not exist are there no
-putting-together activities?'
+What is its origin? What is it born from? What produces it? When what exists is
+there becoming? When what does not exist is there no becoming?'
 
-As they inquire, they discern: 'Ignorance is the source of putting-together
-activities, and ignorance is their origin. They are born from ignorance, and
-ignorance produces them. When ignorance exists, there are putting-together
-activities. When ignorance does not exist, there are no putting-together
-activities.'
+As they inquire, they discern: 'Grasping is the source of becoming, and grasping
+is its origin. It is born from grasping, and grasping produces it. When grasping
+exists, there is becoming. When grasping does not exist, there is no becoming.'
 
-They discern putting-together activities, the origin of putting-together
-activities, the quenching of putting-together activities, and the practice
-that fits and leads to the quenching of putting-together activities. They
-practice in that way and live in line with the Dhamma. This, bhikkhus, is
-called a bhikkhu who practices for the complete and right wearing away of
-dissatisfaction, for the quenching of putting-together activities.
+They discern becoming, the origin of becoming, the quenching of becoming, and
+the practice that fits and leads to the quenching of becoming. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of becoming.
+
+Then, inquiring further, they inquire: 'And this grasping: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there grasping? When what does not exist is there no grasping?'
+
+As they inquire, they discern: 'Ignorant wanting is the source of grasping, and
+ignorant wanting is its origin. It is born from ignorant wanting, and ignorant wanting produces it. When ignorant wanting exists, there is grasping. When
+ignorant wanting does not exist, there is no grasping.'
+
+They discern grasping, the origin of grasping, the quenching of grasping, and
+the practice that fits and leads to the quenching of grasping. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of grasping.
+
+Then, inquiring further, they inquire: 'And this ignorant wanting: what is its
+source? What is its origin? What is it born from? What produces it? When what
+exists is there ignorant wanting? When what does not exist is there no ignorant wanting?'
+
+As they inquire, they discern: 'Feeling is the source of ignorant wanting, and
+feeling is its origin. It is born from feeling, and feeling produces it. When
+feeling exists, there is ignorant wanting. When feeling does not exist, there is
+no ignorant wanting.'
+
+They discern ignorant wanting, the origin of ignorant wanting, the quenching of
+ignorant wanting, and the practice that fits and leads to the quenching of
+ignorant wanting. They practice in that way and live in line with the Dhamma.
+This, bhikkhus, is called a bhikkhu who practices for the complete and right
+wearing away of dissatisfaction, for the quenching of ignorant wanting.
+
+Then, inquiring further, they inquire: 'And this feeling: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there feeling? When what does not exist is there no feeling?'
+
+As they inquire, they discern: 'Contact is the source of feeling, and contact is
+its origin. It is born from contact, and contact produces it. When contact
+exists, there is feeling. When contact does not exist, there is no feeling.'
+
+They discern feeling, the origin of feeling, the quenching of feeling, and the
+practice that fits and leads to the quenching of feeling. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of feeling.
+
+Then, inquiring further, they inquire: 'And this contact: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there contact? When what does not exist is there no contact?'
+
+As they inquire, they discern: 'The six sense gates are the source of contact,
+and the six sense gates are its origin. It is born from the six sense gates, and
+the six sense gates produce it. When the six sense gates exist, there is
+contact. When the six sense gates do not exist, there is no contact.'
+
+They discern contact, the origin of contact, the quenching of contact, and the
+practice that fits and leads to the quenching of contact. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of contact.
+
+Then, inquiring further, they inquire: 'And these six sense gates: what is their
+source? What is their origin? What are they born from? What produces them? When
+what exists are there six sense gates? When what does not exist are there no six sense gates?'
+
+As they inquire, they discern: 'Name-and-form is the source of the six sense gates, and name-and-form is their origin. They are born from name-and-form, and
+name-and-form produces them. When name-and-form exists, there are six sense gates. When name-and-form does not exist, there are no six sense gates.'
+
+They discern the six sense gates, the origin of the six sense gates, the
+quenching of the six sense gates, and the practice that fits and leads to the
+quenching of the six sense gates. They practice in that way and live in line
+with the Dhamma. This, bhikkhus, is called a bhikkhu who practices for the
+complete and right wearing away of dissatisfaction, for the quenching of the six sense gates.
+
+Then, inquiring further, they inquire: 'And this name-and-form: what is its
+source? What is its origin? What is it born from? What produces it? When what
+exists is there name-and-form? When what does not exist is there no
+name-and-form?'
+
+As they inquire, they discern: 'Knowing is the source of name-and-form, and
+knowing is its origin. It is born from knowing, and knowing produces it. When
+knowing exists, there is name-and-form. When knowing does not exist, there is no
+name-and-form.'
+
+They discern name-and-form, the origin of name-and-form, the quenching of
+name-and-form, and the practice that fits and leads to the quenching of
+name-and-form. They practice in that way and live in line with the Dhamma. This,
+bhikkhus, is called a bhikkhu who practices for the complete and right wearing away of dissatisfaction, for the quenching of name-and-form.
+
+Then, inquiring further, they inquire: 'And this knowing: what is its source?
+What is its origin? What is it born from? What produces it? When what exists is
+there knowing? When what does not exist is there no knowing?'
+
+As they inquire, they discern: 'Putting-together activities are the source of
+knowing, and putting-together activities are its origin. It is born from
+putting-together activities, and putting-together activities produce it. When
+putting-together activities exist, there is knowing. When putting-together activities do not exist, there is no knowing.'
+
+They discern knowing, the origin of knowing, the quenching of knowing, and the
+practice that fits and leads to the quenching of knowing. They practice in that
+way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu who
+practices for the complete and right wearing away of dissatisfaction, for the
+quenching of knowing.
+
+Then, inquiring further, they inquire: 'And these putting-together activities:
+what is their source? What is their origin? What are they born from? What
+produces them? When what exists are there putting-together activities? When what
+does not exist are there no putting-together activities?'
+
+As they inquire, they discern: 'Ignorance is the source of putting-together activities, and ignorance is their origin. They are born from ignorance, and
+ignorance produces them. When ignorance exists, there are putting-together activities. When ignorance does not exist, there are no putting-together activities.'
+
+They discern putting-together activities, the origin of putting-together activities, the quenching of putting-together activities, and the practice that
+fits and leads to the quenching of putting-together activities. They practice in
+that way and live in line with the Dhamma. This, bhikkhus, is called a bhikkhu
+who practices for the complete and right wearing away of dissatisfaction, for
+the quenching of putting-together activities.
 
 ### Beneficial, Harmful, and Imperturbable
 
 Bhikkhus, when a person who is caught in ignorance puts together something
 beneficial, their knowing goes toward the beneficial. When they put together
-something harmful, their knowing goes toward the harmful. When they put
-together something imperturbable, their knowing goes toward the imperturbable.
+something harmful, their knowing goes toward the harmful. When they put together something imperturbable, their knowing goes toward the imperturbable.
 
 But when a bhikkhu has abandoned ignorance and clear knowledge has arisen,
 then with the fading of ignorance and the arising of clear knowledge they do
@@ -122,22 +229,21 @@ imperturbable putting together.
 
 Not putting anything together, not intending anything, they do not grasp at
 anything in the world. Not grasping, they are not agitated. Not agitated, they
-personally reach final nibbāna. They discern: 'Birth is worn away, the holy
-life has been lived, what had to be done has been done, there is no more of
+personally reach final nibbāna. They discern: 'Birth is worn away, the holy life has been lived, what had to be done has been done, there is no more of
 this state of being.'
 
 ### How They Feel
 
 If they feel a pleasant feeling, they discern: 'It is impermanent.' They
-discern: 'It is not held on to.' They discern: 'It is not delighted in.' If
-they feel an unpleasant feeling, they discern: 'It is impermanent.' They
-discern: 'It is not held on to.' They discern: 'It is not delighted in.' If
-they feel a mixed feeling, they discern: 'It is impermanent.' They discern:
-'It is not held on to.' They discern: 'It is not delighted in.'
+discern: 'It is not held on to.' They discern: 'It is not delighted in.' If they
+feel an unpleasant feeling, they discern: 'It is impermanent.' They discern: 'It
+is not held on to.' They discern: 'It is not delighted in.' If they feel a
+feeling that is neither unpleasant nor pleasant, they discern: 'It is
+impermanent.' They discern: 'It is not held on to.' They discern: 'It is not
+delighted in.'
 
 If they feel a pleasant feeling, they feel it while unbound. If they feel an
-unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
-they feel it while unbound.
+unpleasant feeling, they feel it while unbound. If they feel a feeling that is neither unpleasant nor pleasant, they feel it while unbound.
 
 When they feel a feeling that ends with the body, they discern: 'I feel a
 feeling that ends with the body.' When they feel a feeling that ends with
@@ -181,8 +287,7 @@ would the six sense gates be found?"
 
 "No, Bhante."
 
-"If there were no six sense gates at all, with the quenching of the six sense
-gates, would contact be found?"
+"If there were no six sense gates at all, with the quenching of the six sense gates, would contact be found?"
 
 "No, Bhante."
 
@@ -196,8 +301,7 @@ ignorant wanting be found?"
 
 "No, Bhante."
 
-"If there were no ignorant wanting at all, with the quenching of ignorant
-wanting, would grasping be found?"
+"If there were no ignorant wanting at all, with the quenching of ignorant wanting, would grasping be found?"
 
 "No, Bhante."
 
@@ -211,8 +315,7 @@ be found?"
 
 "No, Bhante."
 
-"If there were no birth at all, with the quenching of birth, would aging and
-dying be found?"
+"If there were no birth at all, with the quenching of birth, would aging and dying be found?"
 
 "No, Bhante."
 
@@ -250,7 +353,9 @@ The first discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -265,8 +370,6 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
 <dt><dfn>outflows</dfn></dt>
@@ -295,7 +398,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-51-parivimamsana-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `f7a17712`
+- **Text last revised:** 2026-12-25 · body version `22888fed`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -323,15 +426,16 @@ The first discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.

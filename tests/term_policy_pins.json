@@ -223,8 +223,8 @@
    }},
   {"group": "experience_process", "rule": "vedana is not flattened into emotion or mood",
    "terms": {
-     "major/vedana": {"discouraged_translations includes": ["emotion", "mood"], "translation_policy.default_scope includes": ["feeling"], "definition includes": ["mixed"]},
-     "minor/adukkhamasukha-vedana": {"preferred_translation": "mixed feeling"}
+     "major/vedana": {"discouraged_translations includes": ["emotion", "mood"], "translation_policy.default_scope includes": ["feeling"], "definition includes": ["neither"]},
+     "minor/adukkhamasukha-vedana": {"preferred_translation": "feeling that is neither unpleasant nor pleasant"}
    }},
   {"group": "experience_process", "rule": "sanna is not flattened into thought or concept",
    "terms": {
@@ -433,7 +433,7 @@
    "terms": {
      "minor/mn148-pleasant-feeling-trained-response": {"preferred_translation": "when pleasant feeling touches them, they do not delight in it, do not affirm it, and do not keep grasping at it"},
      "minor/mn148-painful-feeling-untrained-response": {"preferred_translation": "when unpleasant feeling touches them, they grieve, they wear themselves out, they wail, they beat their chest and cry, and they lose their bearings"},
-     "minor/mn148-mixed-feeling-undiscerned-response": {"preferred_translation": "when mixed feeling touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be"}
+     "minor/mn148-third-feeling-undiscerned-response": {"preferred_translation": "when a feeling that is neither unpleasant nor pleasant touches them, they do not discern that feeling's arising and vanishing, gratification, danger, and escape as they have come to be"}
    }},
   {"group": "verbal_knowing", "rule": "janati and pajanati are distinct",
    "terms": {

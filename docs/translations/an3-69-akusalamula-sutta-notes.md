@@ -8,6 +8,9 @@ This document records the source and editorial decisions for
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an3.69:1.1`–`an3.69:16.6`, stored in
   `.bilara-cache/an3.69_root-pli-ms.json`.
+- Source check, 2026-12-25: the Pali text of AN 3.69 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
+  `scripts/vri_source.py`. 716 Pali words.
 - Canonical reader source: <https://suttacentral.net/an3.69/pli/ms>.
 - The source contains 713 Pali words, counting expanded source segments but
   not reconstructing material represented by `…pe…`.
@@ -60,6 +63,24 @@ This document records the source and editorial decisions for
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The results of aversion and delusion, and of being free of them, are written
+  out each time. The earlier version said `The same is true of` them.
+- `Parassa asatā dukkhaṃ uppādayati` is `causes someone else pain without just
+  cause`, and `vadhena` is `killing`. The earlier version said `suffer` and
+  `attack them`.
+- `Balavamhi balattho` is `I have power. I am powerful`. It had been `I want
+  power`.
+- The three trees and the creeper are named: `a sal tree, an axlewood tree, or a
+  flame tree` and `māluvā creepers`.
+- `Diṭṭheva dhamme` is `in this very life`, and `parinibbāyati` is `attain final
+  nibbāna`.
+- The last list of good names leaves out `speaks what is so`, because the VRI
+  text leaves out `bhūtavādī` there.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -67,8 +88,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; all 507 tests and the full repository
-  suite passed on 2026-08-24.
+  suite passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -7,7 +7,7 @@
 
 *SN 55.5, the Dutiyasāriputta Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 252 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 265 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,44 +27,44 @@ inward comes after that.
 ### The Setting
 
 Then Venerable Sāriputta went to the Buddha, bowed, and sat down to one side.
-The Buddha said to him:
+When he was sitting there, the Buddha said to him:
 
 ### The Factors of Stream-Entry
 
-"Sāriputta, they speak of 'a factor of stream-entry, a factor of
-stream-entry.' What is a factor of stream-entry?"
+"Sāriputta, they speak of 'a factor of stream-entry, a factor of stream-entry.'
+What, Sāriputta, is a factor of stream-entry?"
 
 "Bhante, keeping company with good persons is a factor of stream-entry.
 Hearing the true Dhamma is a factor of stream-entry. Wise attention is a factor
 of stream-entry. Practicing in line with the Dhamma is a factor of
 stream-entry."
 
-"Good, good, Sāriputta. Keeping company with good persons is a factor of
-stream-entry. Hearing the true Dhamma is a factor of stream-entry. Wise
-attention is a factor of stream-entry. Practicing in line with the Dhamma is a
-factor of stream-entry.
+"Good, good, Sāriputta! Keeping company with good persons, Sāriputta, is a
+factor of stream-entry. Hearing the true Dhamma is a factor of stream-entry.
+Wise attention is a factor of stream-entry. Practicing in line with the Dhamma
+is a factor of stream-entry.
 
 ### The Stream
 
-They speak of 'the stream, the stream.' What is the stream?"
+They speak, Sāriputta, of 'the stream, the stream.' What, Sāriputta, is the
+stream?"
 
-"Bhante, this noble eightfold path is itself the stream: right view, right
-attitude, right speech, right action, right livelihood, right effort, right
-remembering, right collectedness."
+"Bhante, this noble eightfold path is itself the stream: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness."
 
-"Good, good, Sāriputta. This noble eightfold path is itself the stream: right
-view, right attitude, right speech, right action, right livelihood, right
-effort, right remembering, right collectedness.
+"Good, good, Sāriputta! This noble eightfold path, Sāriputta, is itself the
+stream: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, right collectedness.
 
 ### The Stream-Enterer
 
-They speak of 'a stream-enterer, a stream-enterer.' What is a stream-enterer?"
+They speak, Sāriputta, of 'a stream-enterer, a stream-enterer.' What, Sāriputta,
+is a stream-enterer?"
 
 "Bhante, anyone who has this noble eightfold path is called a stream-enterer —
 this venerable one, with such a name, from such a family."
 
-"Good, good, Sāriputta. Anyone who has this noble eightfold path is called a
-stream-enterer — this venerable one, with such a name, from such a family."
+"Good, good, Sāriputta! Anyone, Sāriputta, who has this noble eightfold path is
+called a stream-enterer — this venerable one, with such a name, from such a
+family."
 
 The fifth discourse is finished.
 
@@ -103,7 +103,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn55-5-dutiyasariputta-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1d2ca258`
+- **Text last revised:** 2026-12-25 · body version `08537043`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2055.5) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

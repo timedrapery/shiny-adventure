@@ -186,8 +186,8 @@ arising of putting-together activities. Such are the vanishing of
 putting-together activities. Such is knowing. Such is the arising of knowing.
 Such is the vanishing of knowing.' So I say that the Tathāgata is released by
 not grasping, through the wearing away, fading, quenching, giving up, and
-letting go of all conceivings, all agitations, and all underlying tendencies to
-I-making, mine-making, and conceit."
+letting go of all conceivings, all agitations, and all underlying tendencies
+toward I-making, mine-making, and conceit."
 
 ### Where Does He Reappear?
 

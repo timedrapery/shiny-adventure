@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of Iti 44 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of Iti 44 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Khuddakanikāya, Itivuttakapāḷi), read through
+  `scripts/vri_source.py`. 141 Pali words.
 - Control surface: the repository's current term policy, especially
   `nibbāna-dhātu`, `sa-upādisesa-nibbāna-dhātu`, `anupādisesa-nibbāna-dhātu`,
   `parinibbāna-dhātu`, `āsava`, `khaya`, `rāga`, `dosa`, `moha`, `indriya`,
@@ -180,6 +183,12 @@ its own, so the reader meets the discourse the way the collection presents it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- `Anuppattasadattho` is `reached their own goal`, and `sammadaññā vimutto` is
+  `released through right knowledge`, as in MN 118.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -187,8 +196,11 @@ its own, so the reader meets the discourse the way the collection presents it.
 - Review result: the prose asks and answers what the two elements are before
   the verse restates the contrast; the remainder / no-remainder distinction
   and governed nibbāna vocabulary remain explicit.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -7,7 +7,7 @@
 
 *AN 3.88, the Tatiyasikkhā Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 366 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 563 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,65 +27,73 @@ the heart of the holy life must stay steady.
 
 ### Three Trainings Cover Everything
 
-"Bhikkhus, every two weeks more than 150 training rules are recited. Young men
-from respectable families who want what is good for themselves train in them.
-
-All of these rules are included in three trainings. Which three?
-
-- training in higher habits
-- training in higher heart
-- training in higher discernment
-
-These are the three trainings that include them all.
+"More than 150 training rules, bhikkhus, come up for recitation every two weeks,
+and young men from respectable families who want what is good for themselves
+train in them. There are these three trainings, bhikkhus, in which all of this
+is included. What three? The training in higher habits, the training in higher
+heart, and the training in higher discernment. These, bhikkhus, are the three
+trainings in which all of this is included.
 
 ### Firm in What Matters
 
-A bhikkhu completely fulfills good habits, collectedness, and discernment.
+Here, bhikkhus, a bhikkhu completely fulfills good habits, completely fulfills
+collectedness, and completely fulfills discernment. They fall into offenses
+against the lesser and minor training rules, and they rise from them.
 
-They may break some lesser and minor training rules, then make things right and
-return to good standing.
-
-Why is that? I do not say that a minor offense makes them incapable of
-success.
-
-But in the training rules that are fundamental and fitting to the holy
-life, their habits are constant and steady. They undertake those rules and
-train in them.
+Why is that? Because I have not said, bhikkhus, that this makes them incapable.
+But in the training rules that are fundamental to the holy life and fitting to
+the holy life, their habits are constant and their habits are steady. They
+undertake the training rules and train in them.
 
 ### How Far the Training Can Lead
 
-With the wearing away of the outflows, they realize for themselves release of
-heart and release through discernment, both free of outflows. They enter and
-live in these releases here and now.
+With the wearing away of the outflows, they realize for themselves with direct
+knowledge the release of heart and release through discernment, both free of
+outflows, and they enter and live in it in this very life.
 
-If they do not get that far, then with the complete wearing away of the five
-lower fetters, they may reach final nibbāna in one of five ways:
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of the five lower fetters, they attain final nibbāna between one
+life and the next.
 
-- between one life and the next
-- soon after being reborn
-- without extra effort
-- with extra effort
-- by heading upstream to Akaniṭṭha, the Highest Realm
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of the five lower fetters, they attain final nibbāna soon after
+being reborn.
 
-If they do not get that far, then with the complete wearing away of three
-fetters and the thinning of passion, aversion, and delusion, they are a
-once-returner. They return to this world just one more time and then make an
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of the five lower fetters, they attain final nibbāna without extra
+effort.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of the five lower fetters, they attain final nibbāna with extra
+effort.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of the five lower fetters, they head upstream, going to Akaniṭṭha,
+the Highest Realm.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of three fetters and the thinning of passion, aversion, and
+delusion, they are a once-returner. They come back to this world only once and
+then make an end of dissatisfaction.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of three fetters, they are a 'one-seeder.' They live just one more
+human life and then make an end of dissatisfaction.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of three fetters, they are a 'family-to-family' person. They move
+on and wander through two or three families and then make an end of
+dissatisfaction.
+
+If they do not reach that and do not penetrate it, then with the complete
+wearing away of three fetters, they are a 'seven-times-at-most' person. They
+move on and wander among devas and humans seven times at most and then make an
 end of dissatisfaction.
-
-If they do not get that far, then with the complete wearing away of three
-fetters, they may:
-
-- live one more human life and then make an end of dissatisfaction
-- be reborn in two or three families and then make an end of dissatisfaction
-- be reborn at most seven times among gods and humans and then make an end of
-  dissatisfaction
 
 ### None of the Training Is Wasted
 
-So someone who trains fully succeeds fully. Someone who trains partly succeeds
-partly.
-
-I tell you: none of these training rules is wasted."
+So, bhikkhus, someone who trains fully succeeds fully, and someone who trains
+partly succeeds partly. These training rules, bhikkhus, are not wasted, I say."
 
 The eighth discourse is finished.
 
@@ -138,7 +146,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-88-tatiyasikkha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `08103be0`
+- **Text last revised:** 2026-12-25 · body version `922e7c16`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.88) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -156,6 +164,7 @@ The eighth discourse is finished.
 
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.

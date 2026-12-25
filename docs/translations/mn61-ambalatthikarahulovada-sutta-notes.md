@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 61 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 61 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,504 Pali words.
 - Control surface: the repository's current term policy, especially `kamma`,
   `musāvāda`, `dukkha`, `kusala`, `akusala`, `sacca`, and `Rāhula`.
 - Working method: the discourse was governed as the repository's control
@@ -117,6 +120,25 @@ translation choices, source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The war elephant is described part by part each time, as in the Pali. The
+  earlier version joined the parts in pairs.
+- `Sāmañña` is `the renunciant life`, and `samaṇa` is `renunciant`. This text
+  had `contemplation` and `contemplative`.
+- `Paccavekkhitvā paccavekkhitvā` is `reflecting again and again`, repeated for
+  each kind of action.
+- The third question uses the present tense, as in the Pali: `does it lead to`.
+  It had been `did it lead to`.
+- In the passage on wanting to do a verbal action, the VRI text leaves out the
+  affliction of both in the wholesome case. The translation keeps it, as in the
+  matching passages on bodily and mental action.
+- The words `given up its life for the king` are now `has given up its life`. The
+  Pali does not say `for the king`.
+- `Hatthāroha` is `elephant rider`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -124,8 +146,11 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Review: improved the arrival, water-vessel action, and war-elephant pacing;
   preserved the direct Rāhula dialogue, all three action cycles, the
   before/during/after sequence, and intentional repetition.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 - Governed wording retained: `with dissatisfaction as its outcome,

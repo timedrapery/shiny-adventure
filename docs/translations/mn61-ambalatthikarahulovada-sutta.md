@@ -7,8 +7,9 @@
 - Companion translator notes:
   [MN 61 Translation Notes](mn61-ambalatthikarahulovada-sutta-notes.md)
 - Source basis: the Pali text of MN 61 as segmented in SuttaCentral's Bilara
-  data. The title names the setting (Ambalaṭṭhikā) and the addressee
-  (Rāhula, the Buddha's son) together: the advice given to Rāhula at
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI). The title names the setting (Ambalaṭṭhikā) and the
+  addressee (Rāhula, the Buddha's son) together: the advice given to Rāhula at
   Ambalaṭṭhikā.
 - House choices that most affect this sutta: `kamma` is rendered `action`
   (`kāyakamma` / `vacīkamma` / `manokamma` = `bodily action` / `verbal
@@ -25,236 +26,298 @@
 
 ### The Setting
 
-So I have heard. At one time the Buddha was staying near Rājagaha, in
-the Bamboo Grove, at the Squirrels' Feeding Ground. Now at that time
-Venerable Rāhula was staying at Ambalaṭṭhikā.
+So I heard.
 
-Then, when it was evening, the Buddha rose from seclusion and went to
-Ambalaṭṭhikā, where Venerable Rāhula was staying. Venerable Rāhula saw the
-Buddha coming in the distance and prepared a seat and water for washing the
-feet. The Buddha sat down on the seat prepared for him and washed his feet.
-Venerable Rāhula bowed to the Buddha and sat down to one side.
+At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, at the
+squirrels' feeding ground. At that time Venerable Rāhula was staying at
+Ambalaṭṭhikā.
+
+Then, in the late afternoon, the Buddha came out of retreat and went to
+Venerable Rāhula at Ambalaṭṭhikā. Venerable Rāhula saw the Buddha coming in the
+distance. When he had seen him, he set out a seat, and water for the feet. The
+Buddha sat down on the seat set out for him and washed his feet. Venerable
+Rāhula bowed to the Buddha and sat down to one side.
 
 ### The Water Vessel
 
-The Buddha left a little water in the vessel and said to Venerable Rāhula:
-"Rāhula, do you see this little water left in the water vessel?"
+Then the Buddha left a little water in the water vessel and said to Venerable
+Rāhula: "Do you see, Rāhula, this little water left in the water vessel?"
 
 "Yes, Bhante."
 
-"So little, Rāhula, is the contemplation of those who feel no shame in
-speaking a deliberate lie."
+"So little, Rāhula, is the renunciant life of those who feel no shame in telling
+a deliberate lie."
 
-Then the Buddha threw away that little water and said to Venerable
-Rāhula: "Rāhula, do you see this little water that has been thrown away?"
-
-"Yes, Bhante."
-
-"Rāhula, whoever feels no shame in speaking a deliberate lie throws away
-their contemplation just like that."
-
-Then the Buddha turned that water vessel upside down and said to
-Venerable Rāhula: "Rāhula, do you see this water vessel turned upside down?"
+Then the Buddha threw away that little water and said to Venerable Rāhula: "Do
+you see, Rāhula, that little water thrown away?"
 
 "Yes, Bhante."
 
-"Rāhula, whoever feels no shame in speaking a deliberate lie turns their
-contemplation upside down just like that."
+"Thrown away like that, Rāhula, is the renunciant life of those who feel no
+shame in telling a deliberate lie."
 
-Then the Buddha set that water vessel right side up and said to
-Venerable Rāhula: "Rāhula, do you see this water vessel, empty and void?"
+Then the Buddha turned that water vessel upside down and said to Venerable
+Rāhula: "Do you see, Rāhula, this water vessel turned upside down?"
 
 "Yes, Bhante."
 
-"Rāhula, whoever feels no shame in speaking a deliberate lie has a
-contemplation that is empty and void just like that.
+"Turned upside down like that, Rāhula, is the renunciant life of those who feel
+no shame in telling a deliberate lie."
+
+Then the Buddha turned that water vessel right side up and said to Venerable
+Rāhula: "Do you see, Rāhula, this water vessel, empty and hollow?"
+
+"Yes, Bhante."
+
+"Empty and hollow like that, Rāhula, is the renunciant life of those who feel no
+shame in telling a deliberate lie.
 
 ### The War Elephant
 
-Suppose, Rāhula, there were a royal war elephant with tusks like chariot-poles.
-It would be fully grown, of good breed, and accustomed to battle. In battle it
-would use its forefeet and hindfeet, forequarters and hindquarters, head, ears,
-tusks, and tail, but it would guard its trunk. The elephant trainer would
-think: 'This royal war elephant has not yet given up its life for the king.'
+Suppose, Rāhula, there were a royal elephant, with tusks like chariot poles,
+fully grown, of good breed, and used to battle. When it has gone into battle, it
+does its work with its front feet, does its work with its back feet, does its
+work with its front quarters, does its work with its hind quarters, does its
+work with its head, does its work with its ears, does its work with its tusks,
+and does its work with its tail, but it guards its trunk. Then the elephant
+rider thinks: 'This royal elephant, with tusks like chariot poles, fully grown,
+of good breed, and used to battle, has gone into battle and does its work with
+its front feet, does its work with its back feet, does its work with its front
+quarters, does its work with its hind quarters, does its work with its head,
+does its work with its ears, does its work with its tusks, and does its work
+with its tail, but it guards its trunk. The royal elephant has not given up its
+life.'
 
-But if it also used its trunk in battle, the elephant trainer would think:
-'This royal war elephant has now given up its life for the king. There is
-nothing it will not do.'
+But when, Rāhula, the royal elephant, with tusks like chariot poles, fully
+grown, of good breed, and used to battle, has gone into battle and does its work
+with its front feet, does its work with its back feet, does its work with its
+front quarters, does its work with its hind quarters, does its work with its
+head, does its work with its ears, does its work with its tusks, does its work
+with its tail, and does its work with its trunk, then the elephant rider thinks:
+'This royal elephant, with tusks like chariot poles, fully grown, of good breed,
+and used to battle, has gone into battle and does its work with its front feet,
+does its work with its back feet, does its work with its front quarters, does
+its work with its hind quarters, does its work with its head, does its work with
+its ears, does its work with its tusks, does its work with its tail, and does
+its work with its trunk. The royal elephant has given up its life. Now there is
+nothing that the royal elephant would not do.'
 
-In the same way, Rāhula, for whoever feels no shame in speaking a deliberate
-lie, there is no evil, I say, that they would not do. Therefore, Rāhula, you
-should train yourself: 'I will not speak a deliberate lie, even as a joke.'
+In the same way, Rāhula, I say of anyone who feels no shame in telling a
+deliberate lie that there is no harmful action they would not do. So, Rāhula,
+you should train like this: 'I will not tell a lie, not even as a joke.'
 
 ### The Mirror
 
-What do you think, Rāhula — what is a mirror for?"
+What do you think, Rāhula? What is a mirror for?"
 
-"For reflection, Bhante."
+"For reflecting, Bhante."
 
-"In the same way, Rāhula, a bodily action, a verbal action, or a mental
-action should be done only after repeated reflection.
+"In the same way, Rāhula, an action should be done with the body after
+reflecting again and again. An action should be done with speech after
+reflecting again and again. An action should be done with the mind after
+reflecting again and again.
 
 ### Reflecting On Bodily Action
 
-Whenever you want to do a bodily action, Rāhula, you should reflect on it:
-'This bodily action I want to do — would it lead to my own affliction, or to
-the affliction of others, or to the affliction of both? Is this an unwholesome
-bodily action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This bodily action I want to do would
-lead to my own affliction, or to the affliction of others, or to the affliction
-of both; it is an unwholesome bodily action, with dissatisfaction as its
-outcome, dissatisfaction as its result' — then you should certainly not do a
-bodily action like that.
+When you want to do an action with the body, Rāhula, you should reflect on that
+bodily action: 'This bodily action that I want to do: would it lead to my own
+affliction, would it lead to the affliction of others, or would it lead to the
+affliction of both? Is this an unwholesome bodily action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-But if, on reflection, you know: 'This bodily action I want to do would not
-lead to my own affliction, nor to the affliction of others, nor to the
-affliction of both; it is a wholesome bodily action, with ease as its outcome,
-ease as its result' — then a bodily action of this kind may be done.
+If, Rāhula, as you reflect, you know: 'This bodily action that I want to do
+would lead to my own affliction, would lead to the affliction of others, or
+would lead to the affliction of both. And this is an unwholesome bodily action,
+with dissatisfaction as its outcome and dissatisfaction as its result': an
+action like that, Rāhula, you should certainly not do with the body.
 
-While you are doing a bodily action, Rāhula, you should reflect on it: 'This
-bodily action I am doing — is it leading to my own affliction, or to the
-affliction of others, or to the affliction of both? Is this an unwholesome
-bodily action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This bodily action I am doing is leading
-to my own affliction, or to the affliction of others, or to the affliction of
-both; it is an unwholesome bodily action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — you should suspend that bodily action.
+But if, Rāhula, as you reflect, you know: 'This bodily action that I want to do
+would not lead to my own affliction, would not lead to the affliction of others,
+and would not lead to the affliction of both. And this is a wholesome bodily
+action, with ease as its outcome and ease as its result': an action like that,
+Rāhula, you may do with the body.
 
-But if, on reflection, you know: 'This bodily action I am doing is not leading
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it is a wholesome bodily action, with ease as its outcome, ease as its
-result' — you may continue with that bodily action.
+While you are doing an action with the body, Rāhula, you should reflect on that
+bodily action: 'This bodily action that I am doing: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome bodily action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-After you have done a bodily action, Rāhula, you should reflect on it: 'This
-bodily action I have done — did it lead to my own affliction, or to the
-affliction of others, or to the affliction of both? Was this an unwholesome
-bodily action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This bodily action I have done led to my
-own affliction, or to the affliction of others, or to the affliction of both;
-it was an unwholesome bodily action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — then you should confess it, reveal it, lay it
-open to the Teacher or to a wise companion in the holy life, and undertake
-restraint in the future.
+If, Rāhula, as you reflect, you know: 'This bodily action that I am doing leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome bodily action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should
+draw back, Rāhula, from a bodily action like that.
 
-But if, on reflection, you know: 'This bodily action I have done did not lead
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it was a wholesome bodily action, with ease as its outcome, ease as its
-result' — then you may live with joy and gladness, training day and night in
-wholesome qualities.
+But if, Rāhula, as you reflect, you know: 'This bodily action that I am doing
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome bodily
+action, with ease as its outcome and ease as its result': you may keep on,
+Rāhula, with a bodily action like that.
+
+After you have done an action with the body, Rāhula, you should reflect on that
+bodily action: 'This bodily action that I have done: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome bodily action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
+
+If, Rāhula, as you reflect, you know: 'This bodily action that I have done leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome bodily action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should
+confess, reveal, and lay open a bodily action like that, Rāhula, to the Teacher
+or to wise companions in the holy life. When you have confessed it, revealed it,
+and laid it open, you should practice restraint in the future.
+
+But if, Rāhula, as you reflect, you know: 'This bodily action that I have done
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome bodily
+action, with ease as its outcome and ease as its result': then, Rāhula, you may
+live in that joy and gladness, training day and night in wholesome qualities.
 
 ### Reflecting On Verbal Action
 
-Whenever you want to do a verbal action, Rāhula, you should reflect on it:
-'This verbal action I want to do — would it lead to my own affliction, or to
-the affliction of others, or to the affliction of both? Is this an unwholesome
-verbal action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This verbal action I want to do would
-lead to my own affliction, or to the affliction of others, or to the affliction
-of both; it is an unwholesome verbal action, with dissatisfaction as its
-outcome, dissatisfaction as its result' — then you should certainly not do a
-verbal action like that.
+When you want to do an action with speech, Rāhula, you should reflect on that
+verbal action: 'This verbal action that I want to do: would it lead to my own
+affliction, would it lead to the affliction of others, or would it lead to the
+affliction of both? Is this an unwholesome verbal action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-But if, on reflection, you know: 'This verbal action I want to do would not
-lead to my own affliction, nor to the affliction of others, nor to the
-affliction of both; it is a wholesome verbal action, with ease as its outcome,
-ease as its result' — then a verbal action of this kind may be done.
+If, Rāhula, as you reflect, you know: 'This verbal action that I want to do
+would lead to my own affliction, would lead to the affliction of others, or
+would lead to the affliction of both. And this is an unwholesome verbal action,
+with dissatisfaction as its outcome and dissatisfaction as its result': an
+action like that, Rāhula, you should certainly not do with speech.
 
-While you are doing a verbal action, Rāhula, you should reflect on it: 'This
-verbal action I am doing — is it leading to my own affliction, or to the
-affliction of others, or to the affliction of both? Is this an unwholesome
-verbal action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This verbal action I am doing is leading
-to my own affliction, or to the affliction of others, or to the affliction of
-both; it is an unwholesome verbal action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — you should suspend that verbal action.
+But if, Rāhula, as you reflect, you know: 'This verbal action that I want to do
+would not lead to my own affliction, would not lead to the affliction of others,
+and would not lead to the affliction of both. And this is a wholesome verbal
+action, with ease as its outcome and ease as its result': an action like that,
+Rāhula, you may do with speech.
 
-But if, on reflection, you know: 'This verbal action I am doing is not leading
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it is a wholesome verbal action, with ease as its outcome, ease as its
-result' — you may continue with that verbal action.
+While you are doing an action with speech, Rāhula, you should reflect on that
+verbal action: 'This verbal action that I am doing: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome verbal action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-After you have done a verbal action, Rāhula, you should reflect on it: 'This
-verbal action I have done — did it lead to my own affliction, or to the
-affliction of others, or to the affliction of both? Was this an unwholesome
-verbal action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This verbal action I have done led to my
-own affliction, or to the affliction of others, or to the affliction of both;
-it was an unwholesome verbal action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — then you should confess it, reveal it, lay it
-open to the Teacher or to a wise companion in the holy life, and undertake
-restraint in the future.
+If, Rāhula, as you reflect, you know: 'This verbal action that I am doing leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome verbal action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should
+draw back, Rāhula, from a verbal action like that.
 
-But if, on reflection, you know: 'This verbal action I have done did not lead
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it was a wholesome verbal action, with ease as its outcome, ease as its
-result' — then you may live with joy and gladness, training day and night in
-wholesome qualities.
+But if, Rāhula, as you reflect, you know: 'This verbal action that I am doing
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome verbal
+action, with ease as its outcome and ease as its result': you may keep on,
+Rāhula, with a verbal action like that.
+
+After you have done an action with speech, Rāhula, you should reflect on that
+verbal action: 'This verbal action that I have done: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome verbal action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
+
+If, Rāhula, as you reflect, you know: 'This verbal action that I have done leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome verbal action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should
+confess, reveal, and lay open a verbal action like that, Rāhula, to the Teacher
+or to wise companions in the holy life. When you have confessed it, revealed it,
+and laid it open, you should practice restraint in the future.
+
+But if, Rāhula, as you reflect, you know: 'This verbal action that I have done
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome verbal
+action, with ease as its outcome and ease as its result': then, Rāhula, you may
+live in that joy and gladness, training day and night in wholesome qualities.
 
 ### Reflecting On Mental Action
 
-Whenever you want to do a mental action, Rāhula, you should reflect on it:
-'This mental action I want to do — would it lead to my own affliction, or to
-the affliction of others, or to the affliction of both? Is this an unwholesome
-mental action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This mental action I want to do would
-lead to my own affliction, or to the affliction of others, or to the affliction
-of both; it is an unwholesome mental action, with dissatisfaction as its
-outcome, dissatisfaction as its result' — then you should certainly not do a
-mental action like that.
+When you want to do an action with the mind, Rāhula, you should reflect on that
+mental action: 'This mental action that I want to do: would it lead to my own
+affliction, would it lead to the affliction of others, or would it lead to the
+affliction of both? Is this an unwholesome mental action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-But if, on reflection, you know: 'This mental action I want to do would not
-lead to my own affliction, nor to the affliction of others, nor to the
-affliction of both; it is a wholesome mental action, with ease as its outcome,
-ease as its result' — then a mental action of this kind may be done.
+If, Rāhula, as you reflect, you know: 'This mental action that I want to do
+would lead to my own affliction, would lead to the affliction of others, or
+would lead to the affliction of both. And this is an unwholesome mental action,
+with dissatisfaction as its outcome and dissatisfaction as its result': an
+action like that, Rāhula, you should certainly not do with the mind.
 
-While you are doing a mental action, Rāhula, you should reflect on it: 'This
-mental action I am doing — is it leading to my own affliction, or to the
-affliction of others, or to the affliction of both? Is this an unwholesome
-mental action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This mental action I am doing is leading
-to my own affliction, or to the affliction of others, or to the affliction of
-both; it is an unwholesome mental action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — you should suspend that mental action.
+But if, Rāhula, as you reflect, you know: 'This mental action that I want to do
+would not lead to my own affliction, would not lead to the affliction of others,
+and would not lead to the affliction of both. And this is a wholesome mental
+action, with ease as its outcome and ease as its result': an action like that,
+Rāhula, you may do with the mind.
 
-But if, on reflection, you know: 'This mental action I am doing is not leading
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it is a wholesome mental action, with ease as its outcome, ease as its
-result' — you may continue with that mental action.
+While you are doing an action with the mind, Rāhula, you should reflect on that
+mental action: 'This mental action that I am doing: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome mental action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-After you have done a mental action, Rāhula, you should reflect on it: 'This
-mental action I have done — did it lead to my own affliction, or to the
-affliction of others, or to the affliction of both? Was this an unwholesome
-mental action, with dissatisfaction as its outcome, dissatisfaction as its
-result?' If, on reflection, you know: 'This mental action I have done led to my
-own affliction, or to the affliction of others, or to the affliction of both;
-it was an unwholesome mental action, with dissatisfaction as its outcome,
-dissatisfaction as its result' — then you should feel disturbed, ashamed, and
-disgusted by it, and you should guard against it in the future.
+If, Rāhula, as you reflect, you know: 'This mental action that I am doing leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome mental action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should
+draw back, Rāhula, from a mental action like that.
 
-But if, on reflection, you know: 'This mental action I have done did not lead
-to my own affliction, nor to the affliction of others, nor to the affliction of
-both; it was a wholesome mental action, with ease as its outcome, ease as its
-result' — then you may live with joy and gladness, training day and night in
-wholesome qualities.
+But if, Rāhula, as you reflect, you know: 'This mental action that I am doing
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome mental
+action, with ease as its outcome and ease as its result': you may keep on,
+Rāhula, with a mental action like that.
 
-### The Purification Of Every Contemplative And Brahmin
+After you have done an action with the mind, Rāhula, you should reflect on that
+mental action: 'This mental action that I have done: does it lead to my own
+affliction, does it lead to the affliction of others, or does it lead to the
+affliction of both? Is this an unwholesome mental action, with dissatisfaction
+as its outcome and dissatisfaction as its result?'
 
-Rāhula, whatever contemplatives or brahmins in the past purified their
-bodily action, their verbal action, and their mental action, all of them did
-so by repeatedly reflecting in just this way. Whatever contemplatives or
-brahmins in the future will purify their bodily action, their verbal action,
-and their mental action, all of them will do so by repeatedly reflecting in
-just this way. Whatever contemplatives or brahmins in the present are
-purifying their bodily action, their verbal action, and their mental action,
-all of them are doing so by repeatedly reflecting in just this way.
+If, Rāhula, as you reflect, you know: 'This mental action that I have done leads
+to my own affliction, leads to the affliction of others, or leads to the
+affliction of both. And this is an unwholesome mental action, with
+dissatisfaction as its outcome and dissatisfaction as its result': you should be
+distressed by a mental action like that, Rāhula, ashamed of it, and disgusted by
+it. When you have been distressed by it, ashamed of it, and disgusted by it, you
+should practice restraint in the future.
 
-Therefore, Rāhula, you should train yourself: 'I will purify my bodily
-action by repeatedly reflecting on it. I will purify my verbal action by
-repeatedly reflecting on it. I will purify my mental action by repeatedly
-reflecting on it.' It is in this way, Rāhula, that you should train
-yourself."
+But if, Rāhula, as you reflect, you know: 'This mental action that I have done
+does not lead to my own affliction, does not lead to the affliction of others,
+and does not lead to the affliction of both. And this is a wholesome mental
+action, with ease as its outcome and ease as its result': then, Rāhula, you may
+live in that joy and gladness, training day and night in wholesome qualities.
 
-That is what the Buddha said. Venerable Rāhula was satisfied and
-welcomed what the Buddha had said.
+### Everyone Who Purified Their Actions
+
+Whatever renunciants or brahmins, Rāhula, in the past purified their bodily
+action, purified their verbal action, and purified their mental action, all of
+them did so in just this way: reflecting again and again, they purified their
+bodily action, reflecting again and again, they purified their verbal action,
+and reflecting again and again, they purified their mental action.
+
+Whatever renunciants or brahmins, Rāhula, in the future will purify their bodily
+action, will purify their verbal action, and will purify their mental action,
+all of them will do so in just this way: reflecting again and again, they will
+purify their bodily action, reflecting again and again, they will purify their
+verbal action, and reflecting again and again, they will purify their mental
+action.
+
+Whatever renunciants or brahmins, Rāhula, at present purify their bodily action,
+purify their verbal action, and purify their mental action, all of them do so in
+just this way: reflecting again and again, they purify their bodily action,
+reflecting again and again, they purify their verbal action, and reflecting
+again and again, they purify their mental action.
+
+So, Rāhula, you should train like this: 'Reflecting again and again, I will
+purify my bodily action. Reflecting again and again, I will purify my verbal
+action. Reflecting again and again, I will purify my mental action.' This is how
+you should train, Rāhula."
+
+That is what the Buddha said. Venerable Rāhula was glad and welcomed what the
+Buddha had said.
 
 The first discourse is finished.

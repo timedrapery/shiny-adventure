@@ -53,6 +53,22 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The child with a stick in his mouth shows the motive. Hard words, when
   they are needed, come from care.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Nigaṇṭha Nātaputta, kept him on his right, and` is now `Nigaṇṭha Nātaputta,
+  walked around him with his right side toward him, and`.
+- `bowed to the Buddha, kept him on his right, and` is now `bowed to the Buddha,
+  walked around him with his right side toward him, and`.
+- `ascetic Gotama` is now `renunciant Gotama`.
+- `wise ascetics` is now `wise renunciants`.
+- `wise nobles` is now `wise ruling nobles`.
+- `Nātaputta` is now `Nāṭaputta`.
+- `May the Buddha remember me as a lay follower gone for refuge` is now `Let the
+  Buddha remember me as a lay follower who has gone for refuge`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -7,7 +7,7 @@
 
 *SN 56.11, the Dhammacakkappavattana Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,509 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,533 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -85,8 +85,7 @@ middle method of practice, which gives vision, gives knowledge, and leads to
 calming, higher knowing, awakening, and nibbāna.
 
 "And what, bhikkhus, is that middle method of practice awakened to by the
-Tathāgata, which gives vision, gives knowledge, and leads to calming, higher
-knowing, awakening, and nibbāna?
+Tathāgata, which gives vision, gives knowledge, and leads to calming, higher knowing, awakening, and nibbāna?
 
 "It is just this noble eightfold path:
 
@@ -131,9 +130,10 @@ relishing and passion, delighting here and there. That is:
 "It is the complete fading and quenching of that very ignorant wanting: giving
 it up, relinquishing it, freedom, non-attachment.
 
-### The Noble Truth of How to Quench It Again
+### The Noble Truth of the Method of Practice
 
-"Bhikkhus, this is the noble truth of how to quench dissatisfaction again.
+"Bhikkhus, this is the noble truth of the method of practice leading to the
+quenching of dissatisfaction.
 
 "It is just this noble eightfold path:
 
@@ -203,19 +203,22 @@ before.
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This is the noble truth of how to quench dissatisfaction again.'
+"'This is the noble truth of the method of practice leading to the quenching of
+dissatisfaction.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This noble truth of how to quench dissatisfaction again should be developed.'
+"'This noble truth of the method of practice leading to the quenching of
+dissatisfaction should be developed.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard
 before.
 
-"'This noble truth of how to quench dissatisfaction again has been developed.'
+"'This noble truth of the method of practice leading to the quenching of
+dissatisfaction has been developed.'
 
 "Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
 clear knowledge arose in me, and light arose in me regarding things not heard
@@ -224,14 +227,14 @@ before.
 ### The Buddha's Declaration
 
 "As long as this three-round, twelve-aspect knowledge and seeing regarding these
-four noble truths as they really are was not fully purified, bhikkhus, I did not
-claim unsurpassed full awakening in the world with its devas, Māras, and
+four noble truths as they have come to be was not fully purified, bhikkhus, I
+did not claim unsurpassed full awakening in the world with its devas, Māras, and
 Brahmās, in this generation with its renunciants and brahmins, its devas and
 humans.
 
 "But when this three-round, twelve-aspect knowledge and seeing regarding these
-four noble truths as they really are was fully purified, bhikkhus, then I did
-claim unsurpassed full awakening in the world with its devas, Māras, and
+four noble truths as they have come to be was fully purified, bhikkhus, then I
+did claim unsurpassed full awakening in the world with its devas, Māras, and
 Brahmās, in this generation with its renunciants and brahmins, its devas and
 humans.
 
@@ -243,7 +246,7 @@ birth. Now there is no more renewed becoming.'"
 That is what the Buddha said. The group of five bhikkhus were glad and welcomed
 what the Buddha had said.
 
-And while this explanation was being given, the dustless, stainless Dhamma-eye
+And while this explanation was being given, the dustless, stainless Dhamma eye
 arose in Venerable Koṇḍañña:
 
 "Whatever is subject to origin is all subject to quenching."
@@ -386,7 +389,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-11-dhammacakkappavattana-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `d469196e`
+- **Text last revised:** 2026-12-25 · body version `04136de0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

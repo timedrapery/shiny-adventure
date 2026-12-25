@@ -7,7 +7,7 @@
 
 *SN 22.48, the Khandha Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 356 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 387 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -28,77 +28,65 @@ which assume you already have this vocabulary.
 
 ### The Setting
 
-At Sāvatthī.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, I will teach the five heaps and the five grasped-at heaps.
-
-Listen to this.
+"I will teach you, bhikkhus, the five heaps and the five grasped-at heaps.
+Listen.
 
 ### The Five Heaps
 
-"And what are the five heaps, bhikkhus?
+And what, bhikkhus, are the five heaps?
 
-Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near:
+Any kind of form there is, bhikkhus, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: this is called
+the form heap.
 
-this is called the form heap.
+Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: this is called the feeling
+heap.
 
-Whatever feeling there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near:
+Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: this is called
+the recognition heap.
 
-this is called the feeling heap.
+Any kind of putting-together activities there are, past, future, or present,
+internal or external, coarse or subtle, inferior or superior, far or near: this
+is called the putting-together-activities heap.
 
-Whatever recognition there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near:
+Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: this is called the knowing
+heap.
 
-this is called the recognition heap.
-
-Whatever putting-together activities there are, past, future, or present,
-internal or external, coarse or subtle, inferior or superior, far or near:
-
-this is called the putting-together-activities heap.
-
-Whatever knowing there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near:
-
-this is called the knowing heap.
-
-These are called the five heaps.
+These, bhikkhus, are called the five heaps.
 
 ### The Five Grasped-at Heaps
 
-"And what are the five grasped-at heaps, bhikkhus?
+And what, bhikkhus, are the five grasped-at heaps?
 
-Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near, with outflows and fit to be grasped:
+Any kind of form there is, bhikkhus, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near, with outflows and
+fit to be grasped: this is called the form grasped-at heap.
 
-this is called the form grasped-at heap.
+Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near, with outflows and fit to be
+grasped: this is called the feeling grasped-at heap.
 
-Whatever feeling there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near, with outflows
-and fit to be grasped:
+Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near, with outflows and
+fit to be grasped: this is called the recognition grasped-at heap.
 
-this is called the feeling grasped-at heap.
-
-Whatever recognition there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be grasped:
-
-this is called the recognition grasped-at heap.
-
-Whatever putting-together activities there are, past, future, or present,
+Any kind of putting-together activities there are, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near, with
-outflows and fit to be grasped:
+outflows and fit to be grasped: this is called the putting-together-activities
+grasped-at heap.
 
-this is called the putting-together-activities grasped-at heap.
+Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near, with outflows and fit to be
+grasped: this is called the knowing grasped-at heap.
 
-Whatever knowing there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be grasped:
+These, bhikkhus, are called the five grasped-at heaps."
 
-this is called the knowing grasped-at heap.
-
-These are called the five grasped-at heaps."
+The sixth discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (9)</summary>
@@ -106,7 +94,7 @@ These are called the five grasped-at heaps."
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -129,7 +117,7 @@ These are called the five grasped-at heaps."
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-48-khandha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8b552929`
+- **Text last revised:** 2026-12-25 · body version `c2dc3598`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.48) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -146,7 +134,7 @@ These are called the five grasped-at heaps."
 
 
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.

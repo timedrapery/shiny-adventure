@@ -49,10 +49,8 @@ knows like this and sees like this, bhikkhus, that the outflows wear away.
 wish might arise in them: 'Oh, if only my heart were released from the outflows
 without grasping!' Yet their heart is not released from the outflows without
 grasping. Why is that? It should be said: because they have not developed. Not
-developed what? Because they have not developed the four establishments of
-remembering, the four right exertions, the four bases of power, the five
-faculties, the five strengths, the seven awakening factors, and the noble
-eightfold path.
+developed what? Because they have not developed the four establishments of remembering, the four right exertions, the four bases of power, the five
+faculties, the five strengths, the seven awakening factors, and the noble eightfold path.
 
 "Suppose, bhikkhus, a hen had eight, ten, or twelve eggs, and she had not sat on
 them properly, warmed them properly, or incubated them properly. Even if the hen
@@ -79,8 +77,7 @@ in them, 'Oh, if only my heart were released from the outflows without
 grasping!', still their heart is released from the outflows without grasping.
 Why is that? It should be said: because they have developed. Developed what?
 Because they have developed the four establishments of remembering, the four
-right exertions, the four bases of power, the five faculties, the five
-strengths, the seven awakening factors, and the noble eightfold path.
+right exertions, the four bases of power, the five faculties, the five strengths, the seven awakening factors, and the noble eightfold path.
 
 "Suppose, bhikkhus, a hen had eight, ten, or twelve eggs, and she had sat on
 them properly, warmed them properly, and incubated them properly. Even if the
@@ -96,8 +93,7 @@ no wish arises in them, 'Oh, if only my heart were released from the outflows
 without grasping!', still their heart is released from the outflows without
 grasping. Why is that? It should be said: because they have developed. Developed
 what? Because they have developed the four establishments of remembering, the
-four right exertions, the four bases of power, the five faculties, the five
-strengths, the seven awakening factors, and the noble eightfold path.
+four right exertions, the four bases of power, the five faculties, the five strengths, the seven awakening factors, and the noble eightfold path.
 
 ### The Adze Handle
 
@@ -139,7 +135,7 @@ The ninth discourse is finished.
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five strengths</dfn></dt>
@@ -193,7 +189,7 @@ The ninth discourse is finished.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five strengths]: This project's rendering of "pañca balāni" — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.

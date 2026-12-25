@@ -7,7 +7,7 @@
 
 *MN 137, the Saḷāyatanavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,425 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,499 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,10 +31,8 @@ students actually listen.
 
 So I heard.
 
-At one time the Buddha was staying at Sāvatthī, in Jeta's Grove, in
-Anāthapiṇḍika's monastery.
-
-There the Buddha addressed the bhikkhus: "Bhikkhus."
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 "Bhante," they replied.
 
@@ -42,358 +40,533 @@ The Buddha said this:
 
 ### Summary of the Analysis
 
-"Bhikkhus, I will teach you the analysis of the six fields. Listen carefully,
-attend well, and I will speak."
+"I will teach you, bhikkhus, the analysis of the six fields. Listen and pay
+close attention. I will speak."
 
-"Yes, bhante," the bhikkhus replied.
+"Yes, Bhante," the bhikkhus replied to the Buddha.
 
 The Buddha said this:
 
-"'The six internal sense gates are to be known, the six external sense fields
-are to be known, the six classes of knowing are to be known, the six classes of
-contact are to be known, the eighteen mental explorations are to be known, the
-thirty-six positions are to be known, and here, supported by this, you should
-give up that. And there are three establishments of remembering that a noble
-person cultivates, cultivating which a teacher is fit to instruct a group.'
-
-That is the summary of the analysis of the six fields.
+"The six internal sense gates are to be known. The six external sense fields are
+to be known. The six classes of knowing are to be known. The six classes of
+contact are to be known. The eighteen mental explorations are to be known. The
+thirty-six positions are to be known. Here, supported by this, give up that.
+There are three establishments of remembering that a noble one cultivates, and
+by cultivating them a teacher is fit to instruct a group. He is called the
+unsurpassed guide, among trainers, for those fit for training. This is the
+summary of the analysis of the six fields.
 
 ### The Six Internal Sense Gates
 
-"'The six internal sense gates should be known' was said. Why was that said?
+'The six internal sense gates are to be known': that is what was said. And why
+was it said?
 
-'The eye gate, ear gate, nose gate, tongue gate, body gate, and mind
-gate: these are the six internal sense gates to be known.'
+The eye gate, the ear gate, the nose gate, the tongue gate, the body gate, and
+the mind gate.
 
-That is why it was said.
+'The six internal sense gates are to be known': that is what was said, and this
+is why it was said.
 
 ### The Six External Sense Fields
 
-"'The six external sense fields should be known' was said. Why was that said?
+'The six external sense fields are to be known': that is what was said. And why
+was it said?
 
-'The form field, sound field, smell field, taste field, tangible field, and
-field of things: these are the six external sense fields to be known.'
+The sense field of visible forms, the sense field of sounds, the sense field of
+smells, the sense field of tastes, the sense field of tangibles, and the sense
+field of things.
 
-That is why it was said.
+'The six external sense fields are to be known': that is what was said, and this
+is why it was said.
 
 ### The Six Classes of Knowing
 
-"'The six classes of knowing should be known' was said. Why was that said?
+'The six classes of knowing are to be known': that is what was said. And why was
+it said?
 
-'Eye-knowing, ear-knowing, nose-knowing, tongue-knowing, body-knowing, and
-mind-knowing: these are the six classes of knowing to be known.'
+Eye-knowing, ear-knowing, nose-knowing, tongue-knowing, body-knowing, and
+mind-knowing.
 
-That is why it was said.
+'The six classes of knowing are to be known': that is what was said, and this is
+why it was said.
 
 ### The Six Classes of Contact
 
-"'The six classes of contact should be known' was said. Why was that said?
+'The six classes of contact are to be known': that is what was said. And why was
+it said?
 
-'Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and
-mind-contact: these are the six classes of contact to be known.'
+Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and
+mind-contact.
 
-That is why it was said.
+'The six classes of contact are to be known': that is what was said, and this is
+why it was said.
 
 ### The Eighteen Mental Explorations
 
-"'The eighteen mental explorations should be known' was said. Why was that
-said?
+'The eighteen mental explorations are to be known': that is what was said. And
+why was it said?
 
-When someone sees a form with the eye, they mentally explore a form that
-supports gladness, a form that supports distress, and a form that supports
+Seeing a visible form with the eye, they explore a visible form that supports
+gladness, they explore a visible form that supports distress, and they explore a
+visible form that supports dynamic balance.
+
+Hearing a sound with the ear, they explore a sound that supports gladness, they
+explore a sound that supports distress, and they explore a sound that supports
 dynamic balance.
 
-The same pattern applies for ear and sounds, nose and smells, tongue and
-tastes, and body and tangibles.
+Smelling a smell with the nose, they explore a smell that supports gladness,
+they explore a smell that supports distress, and they explore a smell that
+supports dynamic balance.
 
-When someone knows a thing with the mind, they mentally explore a thing that
-supports gladness, a thing that supports distress, and a thing that supports
+Tasting a taste with the tongue, they explore a taste that supports gladness,
+they explore a taste that supports distress, and they explore a taste that
+supports dynamic balance.
+
+Touching a tangible with the body, they explore a tangible that supports
+gladness, they explore a tangible that supports distress, and they explore a
+tangible that supports dynamic balance.
+
+Knowing a thing with the mind, they explore a thing that supports gladness, they
+explore a thing that supports distress, and they explore a thing that supports
 dynamic balance.
 
-So there are six explorations of gladness, six explorations of distress, and
-six explorations of dynamic balance. These are the eighteen mental
-explorations to be known.
+So there are six explorations of gladness, six explorations of distress, and six
+explorations of dynamic balance.
 
-That is why it was said.
+'The eighteen mental explorations are to be known': that is what was said, and
+this is why it was said.
 
 ### The Thirty-Six Positions
 
-"'The thirty-six positions should be known' was said. Why was that said?
+'The thirty-six positions are to be known': that is what was said. And why was
+it said?
 
 There are six gladnesses tied to the household life, six gladnesses tied to
-renunciation, six distresses tied to the household life, six distresses tied
-to renunciation, six dynamic balances tied to the household life, and six
-dynamic balances tied to renunciation.
+renunciation, six distresses tied to the household life, six distresses tied to
+renunciation, six dynamic balances tied to the household life, and six dynamic
+balances tied to renunciation.
 
 #### Household-Tied Gladness
 
-And what are the six gladnesses tied to the household life?
+What are the six gladnesses tied to the household life?
 
-For visible forms knowable by the eye that are wished for, loved, agreeable,
-delightful, charming, and bound up with worldly bait, gladness arises either
-when a person obtains them, when they reflect on having obtained them, or when
-they recall forms once obtained but now past, ended, and changed. That kind of
-gladness is called gladness tied to the household life.
+There are visible forms known by the eye that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+There are sounds known by the ear that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
 
-For things knowable by the mind that are wished for, loved, agreeable,
-delightful, charming, and bound up with worldly bait, gladness arises either
-when a person obtains them, when they reflect on having obtained them, or when
-they recall things once obtained but now past, ended, and changed. That kind
-of gladness is called gladness tied to the household life.
+There are smells known by the nose that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
+
+There are tastes known by the tongue that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
+
+There are tangibles known by the body that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
+
+There are things known by the mind that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Gladness arises in someone
+who regards getting them as something gained, or who recalls what they got
+before, which is past, ended, and changed. Gladness like this is called gladness
+tied to the household life.
 
 These are the six gladnesses tied to the household life.
 
 #### Renunciation-Tied Gladness
 
-And what are the six gladnesses tied to renunciation?
+What are the six gladnesses tied to renunciation?
 
-Knowing the impermanence, change, fading, and quenching of forms, someone sees
-with right discernment as they have come to be: 'Forms before and forms now,
-all of them are impermanent, dissatisfying, and subject to change.' Gladness
-arises from that. That kind of gladness is called gladness tied to
+Knowing the impermanence of visible forms, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Visible forms before
+and visible forms now, all of those visible forms are impermanent,
+dissatisfying, and subject to change.' As they see this, gladness arises.
+Gladness like this is called gladness tied to renunciation.
+
+Knowing the impermanence of sounds, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Sounds before and sounds now,
+all of those sounds are impermanent, dissatisfying, and subject to change.' As
+they see this, gladness arises. Gladness like this is called gladness tied to
 renunciation.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+Knowing the impermanence of smells, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Smells before and smells now,
+all of those smells are impermanent, dissatisfying, and subject to change.' As
+they see this, gladness arises. Gladness like this is called gladness tied to
+renunciation.
 
-Knowing the impermanence, change, fading, and quenching of things, someone sees
-with right discernment as they have come to be: 'Things before and things
-now, all of them are impermanent, dissatisfying, and subject to change.'
-Gladness arises from that. That kind of gladness is called gladness tied to
+Knowing the impermanence of tastes, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Tastes before and tastes now,
+all of those tastes are impermanent, dissatisfying, and subject to change.' As
+they see this, gladness arises. Gladness like this is called gladness tied to
+renunciation.
+
+Knowing the impermanence of tangibles, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Tangibles before and
+tangibles now, all of those tangibles are impermanent, dissatisfying, and
+subject to change.' As they see this, gladness arises. Gladness like this is
+called gladness tied to renunciation.
+
+Knowing the impermanence of things, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Things before and things now,
+all of those things are impermanent, dissatisfying, and subject to change.' As
+they see this, gladness arises. Gladness like this is called gladness tied to
 renunciation.
 
 These are the six gladnesses tied to renunciation.
 
 #### Household-Tied Distress
 
-And what are the six distresses tied to the household life?
+What are the six distresses tied to the household life?
 
-For visible forms knowable by the eye that are wished for, loved, agreeable,
-delightful, charming, and bound up with worldly bait, distress arises either
-when a person does not obtain them, when they reflect on not having obtained
-them, or when they recall forms once obtained but now past, ended, and changed.
-That kind of distress is called distress tied to the household life.
+There are visible forms known by the eye that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+There are sounds known by the ear that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
 
-For things knowable by the mind that are wished for, loved, agreeable,
-delightful, charming, and bound up with worldly bait, distress arises either
-when a person does not obtain them, when they reflect on not having obtained
-them, or when they recall things once obtained but now past, ended, and
-changed. That kind of distress is called distress tied to the household life.
+There are smells known by the nose that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
+
+There are tastes known by the tongue that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
+
+There are tangibles known by the body that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
+
+There are things known by the mind that are wished for, loved, agreeable,
+delightful, and bound up with the bait of the world. Distress arises in someone
+who regards not getting them as something not gained, or who recalls what they
+did not get before, which is past, ended, and changed. Distress like this is
+called distress tied to the household life.
 
 These are the six distresses tied to the household life.
 
 #### Renunciation-Tied Distress
 
-And what are the six distresses tied to renunciation?
+What are the six distresses tied to renunciation?
 
-Knowing the impermanence, change, fading, and quenching of forms, someone sees
-with right discernment as they have come to be: 'Forms before and forms now,
-all of them are impermanent, dissatisfying, and subject to change.' Then they
-arouse longing for the unsurpassed releases: 'When will I enter and remain in
-that field where the noble ones now enter and remain?'
+Knowing the impermanence of visible forms, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Visible forms before
+and visible forms now, all of those visible forms are impermanent,
+dissatisfying, and subject to change.' Once they have seen this, they set up
+longing for the unsurpassed releases: 'When will I enter and remain in that
+field which the noble ones now enter and remain in?' As they set up longing for
+the unsurpassed releases in this way, distress arises with longing as condition.
+Distress like this is called distress tied to renunciation.
 
-While they are arousing longing for the unsurpassed releases, distress arises
-because of that longing. That kind of distress is called distress tied to
+Knowing the impermanence of sounds, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Sounds before and sounds now,
+all of those sounds are impermanent, dissatisfying, and subject to change.' Once
+they have seen this, they set up longing for the unsurpassed releases: 'When
+will I enter and remain in that field which the noble ones now enter and remain
+in?' As they set up longing for the unsurpassed releases in this way, distress
+arises with longing as condition. Distress like this is called distress tied to
 renunciation.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+Knowing the impermanence of smells, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Smells before and smells now,
+all of those smells are impermanent, dissatisfying, and subject to change.' Once
+they have seen this, they set up longing for the unsurpassed releases: 'When
+will I enter and remain in that field which the noble ones now enter and remain
+in?' As they set up longing for the unsurpassed releases in this way, distress
+arises with longing as condition. Distress like this is called distress tied to
+renunciation.
 
-Knowing the impermanence, change, fading, and quenching of things, someone sees
-with right discernment as they have come to be: 'Things before and things
-now, all of them are impermanent, dissatisfying, and subject to change.' Then
-they arouse longing for the unsurpassed releases: 'When will I enter and remain
-in that field where the noble ones now enter and remain?'
+Knowing the impermanence of tastes, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Tastes before and tastes now,
+all of those tastes are impermanent, dissatisfying, and subject to change.' Once
+they have seen this, they set up longing for the unsurpassed releases: 'When
+will I enter and remain in that field which the noble ones now enter and remain
+in?' As they set up longing for the unsurpassed releases in this way, distress
+arises with longing as condition. Distress like this is called distress tied to
+renunciation.
 
-While they are arousing longing for the unsurpassed releases, distress arises
-because of that longing. That kind of distress is called distress tied to
+Knowing the impermanence of tangibles, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Tangibles before and
+tangibles now, all of those tangibles are impermanent, dissatisfying, and
+subject to change.' Once they have seen this, they set up longing for the
+unsurpassed releases: 'When will I enter and remain in that field which the
+noble ones now enter and remain in?' As they set up longing for the unsurpassed
+releases in this way, distress arises with longing as condition. Distress like
+this is called distress tied to renunciation.
+
+Knowing the impermanence of things, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Things before and things now,
+all of those things are impermanent, dissatisfying, and subject to change.' Once
+they have seen this, they set up longing for the unsurpassed releases: 'When
+will I enter and remain in that field which the noble ones now enter and remain
+in?' As they set up longing for the unsurpassed releases in this way, distress
+arises with longing as condition. Distress like this is called distress tied to
 renunciation.
 
 These are the six distresses tied to renunciation.
 
 #### Household-Tied Dynamic Balance
 
-And what are the six dynamic balances tied to the household life?
+What are the six dynamic balances tied to the household life?
 
-Seeing a form with the eye, dynamic balance arises in a foolish, confused,
-ordinary, unlearned person who has not conquered the bounds or the results and
-does not see the danger. That dynamic balance does not go beyond the form. So
-it is called dynamic balance tied to the household life.
+Seeing a visible form with the eye, dynamic balance arises in a foolish,
+confused ordinary person, who has not overcome their limits, who has not
+overcome the results, who does not see the danger, an unlearned ordinary person.
+Dynamic balance like this does not go beyond the visible form. That is why it is
+called dynamic balance tied to the household life.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+Hearing a sound with the ear, dynamic balance arises in a foolish, confused
+ordinary person, who has not overcome their limits, who has not overcome the
+results, who does not see the danger, an unlearned ordinary person. Dynamic
+balance like this does not go beyond the sound. That is why it is called dynamic balance tied to the household life.
 
-Knowing a thing with the mind, dynamic balance arises in a foolish,
-confused, ordinary, unlearned person who has not conquered the bounds or the
-results and does not see the danger. That dynamic balance does not go beyond
-the thing. So it is called dynamic balance tied to the household life.
+Smelling a smell with the nose, dynamic balance arises in a foolish, confused
+ordinary person, who has not overcome their limits, who has not overcome the
+results, who does not see the danger, an unlearned ordinary person. Dynamic
+balance like this does not go beyond the smell. That is why it is called dynamic balance tied to the household life.
+
+Tasting a taste with the tongue, dynamic balance arises in a foolish, confused
+ordinary person, who has not overcome their limits, who has not overcome the
+results, who does not see the danger, an unlearned ordinary person. Dynamic
+balance like this does not go beyond the taste. That is why it is called dynamic balance tied to the household life.
+
+Touching a tangible with the body, dynamic balance arises in a foolish, confused
+ordinary person, who has not overcome their limits, who has not overcome the
+results, who does not see the danger, an unlearned ordinary person. Dynamic
+balance like this does not go beyond the tangible. That is why it is called
+dynamic balance tied to the household life.
+
+Knowing a thing with the mind, dynamic balance arises in a foolish, confused
+ordinary person, who has not overcome their limits, who has not overcome the
+results, who does not see the danger, an unlearned ordinary person. Dynamic
+balance like this does not go beyond the thing. That is why it is called dynamic balance tied to the household life.
 
 These are the six dynamic balances tied to the household life.
 
 #### Renunciation-Tied Dynamic Balance
 
-And what are the six dynamic balances tied to renunciation?
+What are the six dynamic balances tied to renunciation?
 
-Knowing the impermanence, change, fading, and quenching of forms, someone sees
-with right discernment as they have come to be: 'Forms before and forms now,
-all of them are impermanent, dissatisfying, and subject to change.' Dynamic
-balance arises from that. That dynamic balance goes beyond the form. So it is
-called dynamic balance tied to renunciation.
+Knowing the impermanence of visible forms, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Visible forms before
+and visible forms now, all of those visible forms are impermanent,
+dissatisfying, and subject to change.' As they see this, dynamic balance arises.
+Dynamic balance like this goes beyond the visible form. That is why it is called
+dynamic balance tied to renunciation.
 
-The same pattern applies for sounds, smells, tastes, and tangibles.
+Knowing the impermanence of sounds, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Sounds before and sounds now,
+all of those sounds are impermanent, dissatisfying, and subject to change.' As
+they see this, dynamic balance arises. Dynamic balance like this goes beyond the
+sound. That is why it is called dynamic balance tied to renunciation.
 
-Knowing the impermanence, change, fading, and quenching of things, someone sees
-with right discernment as they have come to be: 'Things before and things
-now, all of them are impermanent, dissatisfying, and subject to change.'
-Dynamic balance arises from that. That dynamic balance goes beyond the thing.
-So it is called dynamic balance tied to renunciation.
+Knowing the impermanence of smells, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Smells before and smells now,
+all of those smells are impermanent, dissatisfying, and subject to change.' As
+they see this, dynamic balance arises. Dynamic balance like this goes beyond the
+smell. That is why it is called dynamic balance tied to renunciation.
+
+Knowing the impermanence of tastes, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Tastes before and tastes now,
+all of those tastes are impermanent, dissatisfying, and subject to change.' As
+they see this, dynamic balance arises. Dynamic balance like this goes beyond the
+taste. That is why it is called dynamic balance tied to renunciation.
+
+Knowing the impermanence of tangibles, their change, fading, and quenching,
+someone sees with right discernment as it has come to be: 'Tangibles before and
+tangibles now, all of those tangibles are impermanent, dissatisfying, and
+subject to change.' As they see this, dynamic balance arises. Dynamic balance
+like this goes beyond the tangible. That is why it is called dynamic balance
+tied to renunciation.
+
+Knowing the impermanence of things, their change, fading, and quenching, someone
+sees with right discernment as it has come to be: 'Things before and things now,
+all of those things are impermanent, dissatisfying, and subject to change.' As
+they see this, dynamic balance arises. Dynamic balance like this goes beyond the
+thing. That is why it is called dynamic balance tied to renunciation.
 
 These are the six dynamic balances tied to renunciation.
 
-That is why it was said.
+'The thirty-six positions are to be known': that is what was said, and this is
+why it was said.
 
 ### Supported by This, Give Up That
 
-"'Here, supported by this, give up that' was said. Why was that said?
+'Here, supported by this, give up that': that is what was said. And why was it
+said?
 
-Bhikkhus, supported by the six gladnesses tied to renunciation, give up and go
-beyond the six gladnesses tied to the household life. That is how they are
-given up. That is how they are gone beyond.
+Here, bhikkhus, supported by the six gladnesses tied to renunciation, and
+relying on them, give up the six gladnesses tied to the household life and go
+beyond them. That is how they are given up. That is how they are gone beyond.
 
-Supported by the six distresses tied to renunciation, give up and go beyond
-the six distresses tied to the household life. That is how they are given up.
-That is how they are gone beyond.
+Here, bhikkhus, supported by the six distresses tied to renunciation, and
+relying on them, give up the six distresses tied to the household life and go
+beyond them. That is how they are given up. That is how they are gone beyond.
 
-Supported by the six dynamic balances tied to renunciation, give up and go
-beyond the six dynamic balances tied to the household life. That is how they
-are given up. That is how they are gone beyond.
+Here, bhikkhus, supported by the six dynamic balances tied to renunciation, and
+relying on them, give up the six dynamic balances tied to the household life and
+go beyond them. That is how they are given up. That is how they are gone beyond.
 
-Supported by the six gladnesses tied to renunciation, give up and go beyond
-the six distresses tied to renunciation. That is how they are given up. That
-is how they are gone beyond.
+Here, bhikkhus, supported by the six gladnesses tied to renunciation, and
+relying on them, give up the six distresses tied to renunciation and go beyond
+them. That is how they are given up. That is how they are gone beyond.
 
-Supported by the six dynamic balances tied to renunciation, give up and go
-beyond the six gladnesses tied to renunciation. That is how they are given up.
-That is how they are gone beyond.
+Here, bhikkhus, supported by the six dynamic balances tied to renunciation, and
+relying on them, give up the six gladnesses tied to renunciation and go beyond
+them. That is how they are given up. That is how they are gone beyond.
 
-There is a dynamic balance that is tied to diversity, and there is a dynamic
-balance that is tied to oneness.
+There is, bhikkhus, dynamic balance that is diverse and tied to diversity, and
+there is dynamic balance that is one and tied to oneness.
 
-And what is the dynamic balance tied to diversity?
+And what, bhikkhus, is the dynamic balance that is diverse and tied to
+diversity? There is, bhikkhus, dynamic balance toward visible forms, there is
+dynamic balance toward sounds, there is dynamic balance toward smells, there is
+dynamic balance toward tastes, and there is dynamic balance toward tangibles.
+This, bhikkhus, is the dynamic balance that is diverse and tied to diversity.
 
-There is dynamic balance for forms, sounds, smells, tastes, and
-tangibles. This is called dynamic balance tied to diversity.
+And what, bhikkhus, is the dynamic balance that is one and tied to oneness?
+There is, bhikkhus, dynamic balance supported by the sphere of boundless space,
+there is dynamic balance supported by the sphere of boundless knowing, there is
+dynamic balance supported by the sphere of nothingness, and there is dynamic balance supported by the sphere of neither-recognition-nor-non-recognition.
+This, bhikkhus, is the dynamic balance that is one and tied to oneness.
 
-And what is the dynamic balance tied to oneness?
+Here, bhikkhus, supported by the dynamic balance that is one and tied to
+oneness, and relying on it, give up the dynamic balance that is diverse and tied
+to diversity and go beyond it. That is how it is given up. That is how it is
+gone beyond.
 
-There is dynamic balance supported by the sphere of boundless space, dynamic
-balance supported by the sphere of boundless knowing, dynamic balance supported
-by the sphere of nothingness, and dynamic balance supported by the sphere of
-neither-recognition-nor-non-recognition. This is called dynamic balance tied
-to oneness.
+Supported by non-identification, bhikkhus, and relying on non-identification,
+give up the dynamic balance that is one and tied to oneness and go beyond it.
+That is how it is given up. That is how it is gone beyond.
 
-Supported by the dynamic balance tied to oneness, give up and go beyond the
-dynamic balance tied to diversity. That is how it is given up. That is how it
-is gone beyond.
-
-Supported by non-identification, grounded in non-identification, give up and
-go beyond the dynamic balance tied to oneness. That is how it is given up.
-That is how it is gone beyond.
-
-That is why it was said.
+'Here, supported by this, give up that': that is what was said, and this is why
+it was said.
 
 ### Three Establishments of Remembering
 
-"'There are three establishments of remembering that a noble person cultivates,
-cultivating which a teacher is fit to instruct a group' was said. Why was that
-said?
+'There are three establishments of remembering that a noble one cultivates, and
+by cultivating them a teacher is fit to instruct a group': that is what was
+said. And why was it said?
 
-Bhikkhus, out of care and seeking their welfare, a teacher teaches
-the Dhamma to disciples:
-'This is for your benefit; this is for your happiness.'
+Here, bhikkhus, a teacher who cares and seeks their welfare teaches the Dhamma
+to disciples out of care: 'This is for your welfare. This is for your
+satisfaction.' His disciples do not want to listen, do not lend an ear, do not
+set up their hearts to understand, and turn away from the teacher's instruction.
+Here, bhikkhus, the Tathāgata is not displeased, and he does not feel
+displeasure. He stays free of outflowing, remembering and clearly knowing. This,
+bhikkhus, is called the first establishment of remembering that a noble one
+cultivates, and by cultivating it a teacher is fit to instruct a group.
 
-But the disciples do not listen, do not lend an ear, do not apply their minds
-to knowing, and they practice turning away from the teacher's instruction.
+Again, bhikkhus, a teacher who cares and seeks their welfare teaches the Dhamma
+to disciples out of care: 'This is for your welfare. This is for your
+satisfaction.' Some of his disciples do not want to listen, do not lend an ear,
+do not set up their hearts to understand, and turn away from the teacher's
+instruction. Some disciples want to listen, lend an ear, set up their hearts to
+understand, and do not turn away from the teacher's instruction. Here, bhikkhus,
+the Tathāgata is not displeased, and he does not feel displeasure. He is not
+pleased, and he does not feel pleasure. He sets aside both displeasure and
+pleasure, and he stays in dynamic balance, remembering and clearly knowing.
+This, bhikkhus, is called the second establishment of remembering that a noble
+one cultivates, and by cultivating it a teacher is fit to instruct a group.
 
-Then the Tathāgata is neither upset nor does he experience upset. He stays
-untroubled, remembering, with clear knowing.
+Again, bhikkhus, a teacher who cares and seeks their welfare teaches the Dhamma
+to disciples out of care: 'This is for your welfare. This is for your
+satisfaction.' His disciples want to listen, lend an ear, set up their hearts to
+understand, and do not turn away from the teacher's instruction. Here, bhikkhus,
+the Tathāgata is pleased, and he feels pleasure. He stays free of outflowing,
+remembering and clearly knowing. This, bhikkhus, is called the third
+establishment of remembering that a noble one cultivates, and by cultivating it
+a teacher is fit to instruct a group.
 
-This is called the first establishment of remembering that a noble person
-cultivates, cultivating which a teacher is fit to instruct a group.
-
-Again, out of care and seeking their welfare, a teacher teaches the
-Dhamma to disciples:
-'This is for your benefit; this is for your happiness.'
-
-Some disciples do not listen, do not lend an ear, do not apply their minds to
-knowing, and they practice turning away from the teacher's instruction. But
-some disciples do listen, do lend an ear, do apply their minds to knowing, and
-they do not practice turning away from the teacher's instruction.
-
-Then the Tathāgata is neither upset nor does he experience upset. But neither
-is he pleased nor does he experience pleasure. Leaving both displeasure and
-pleasure aside, he stays in dynamic balance, remembering, with clear knowing.
-
-This is called the second establishment of remembering that a noble person
-cultivates, cultivating which a teacher is fit to instruct a group.
-
-Again, out of care and seeking their welfare, a teacher teaches the
-Dhamma to disciples:
-'This is for your benefit; this is for your happiness.'
-
-And the disciples do listen, do lend an ear, do apply their minds to knowing,
-and they do not practice turning away from the teacher's instruction.
-
-Then the Tathāgata is pleased and experiences pleasure, yet he stays
-untroubled, remembering, with clear knowing.
-
-This is called the third establishment of remembering that a noble person
-cultivates, cultivating which a teacher is fit to instruct a group.
-
-That is why it was said.
+'There are three establishments of remembering that a noble one cultivates, and
+by cultivating them a teacher is fit to instruct a group': that is what was
+said, and this is why it was said.
 
 ### The Unsurpassed Trainer
 
-"'They are called the unsurpassed trainer of trainable people' was said. Why
-was that said?
+'He is called the unsurpassed guide, among trainers, for those fit for
+training': that is what was said. And why was it said?
 
-Bhikkhus, when an elephant is trained by an elephant trainer, it runs only in
-one direction: east, west, north, or south.
+When an elephant fit for training is guided by an elephant trainer, bhikkhus, it
+runs in just one direction: east, west, north, or south.
 
-When a horse is trained by a horse trainer, it runs only in one direction:
-east, west, north, or south.
+When a horse fit for training is guided by a horse trainer, bhikkhus, it runs in
+just one direction: east, west, north, or south.
 
-When an ox is trained by an ox trainer, it runs only in one direction: east,
-west, north, or south.
+When an ox fit for training is guided by an ox trainer, bhikkhus, it runs in
+just one direction: east, west, north, or south.
 
-But when a person is trained by the Tathāgata, the arahant, the fully awakened
-Buddha, that person runs in eight directions:
+But when a person fit for training is guided by the Tathāgata, bhikkhus, the
+arahant, the fully awakened Buddha, they run in eight directions.
 
-- recognizing form internally, they see external forms
-- not recognizing form internally, they see external forms
-- they are intent only on the beautiful
-- going beyond all form-recognition, with the ending of resistance-recognition
-  and without attending to diversity-recognition, they enter and remain in the
-  sphere of boundless space
-- going beyond the sphere of boundless space, they enter and remain in the
-  sphere of boundless knowing
-- going beyond the sphere of boundless knowing, they enter and remain in the
-  sphere of nothingness
-- going beyond the sphere of nothingness, they enter and remain in the sphere
-  of neither-recognition-nor-non-recognition
-- going beyond the sphere of neither-recognition-nor-non-recognition, they
-  enter and remain in the quenching of recognition and feeling
+Having form, they see forms: this is the first direction.
 
-That is how a person trained by the Tathāgata runs in these eight directions.
+Not recognizing form within, they see forms outside: this is the second
+direction.
 
-So they are called the unsurpassed trainer of trainable people.
+They are intent only on the beautiful: this is the third direction.
+
+By completely going beyond recognitions of form, with the ending of recognitions
+of resistance, and not attending to recognitions of diversity, they enter and
+remain in the sphere of boundless space, aware that space is boundless: this is
+the fourth direction.
+
+By completely going beyond the sphere of boundless space, they enter and remain
+in the sphere of boundless knowing, aware that knowing is boundless: this is the
+fifth direction.
+
+By completely going beyond the sphere of boundless knowing, they enter and
+remain in the sphere of nothingness, aware that there is nothing: this is the
+sixth direction.
+
+By completely going beyond the sphere of nothingness, they enter and remain in
+the sphere of neither-recognition-nor-non-recognition: this is the seventh
+direction.
+
+By completely going beyond the sphere of
+neither-recognition-nor-non-recognition, they enter and remain in the quenching
+of recognition and feeling: this is the eighth direction.
+
+When a person fit for training is guided by the Tathāgata, bhikkhus, the
+arahant, the fully awakened Buddha, they run in these eight directions.
+
+'He is called the unsurpassed guide, among trainers, for those fit for
+training': that is what was said, and this is why it was said."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
+The seventh discourse is finished.
+
 <details class="reader-terms">
-<summary>Words used in this translation (28)</summary>
+<summary>Words used in this translation (31)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -403,8 +576,8 @@ Buddha had said.
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
-<dt><dfn>clear knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
+<dt><dfn>clearly knowing</dfn></dt>
+<dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -420,7 +593,7 @@ Buddha had said.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -433,6 +606,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>oneness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ekatta&quot; in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.</dd>
+<dt><dfn>ordinary person</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;puthujjana&quot; — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -443,6 +618,8 @@ Buddha had said.
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -451,6 +628,8 @@ Buddha had said.
 <dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
+<dt><dfn>world</dfn></dt>
+<dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
 </details>
 
@@ -459,7 +638,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn137-salayatanavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `439b6fb9`
+- **Text last revised:** 2026-12-25 · body version `3b56e1f3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20137) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -477,10 +656,9 @@ Buddha had said.
 
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
-*[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
+*[clearly knowing]: Acting while plainly aware of what you are doing.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
@@ -488,19 +666,22 @@ Buddha had said.
 *[establishment of remembering]: This project's rendering of "satipaṭṭhāna": the foundations for establishing remembering the Dhamma. Often translated "foundation of mindfulness".
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
+*[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
+*[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

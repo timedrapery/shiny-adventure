@@ -7,6 +7,9 @@ This document records the source and editorial decisions for
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn12.20:1.1`–`sn12.20:5.9`.
+- Source check, 2026-12-25: the Pali text of SN 12.20 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 346 Pali words.
 - Canonical reader source: <https://suttacentral.net/sn12.20/pli/ms>.
 - Source boundary: the discourse ends at `sn12.20:5.9`. The segments after it
   are collection apparatus, not discourse content: `5.10` (`Dasamaṁ`) marks
@@ -146,6 +149,21 @@ that the governed term occurs. Read the segment.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The full statement about Tathāgatas and conditionality is written out for each
+  of the eleven links. The earlier version gave it twice and listed the other
+  links.
+- Each of the twelve things that arise dependently has its own sentence. They
+  had been a list.
+- `Tathatā avitathatā anaññathatā` is `what is real in it, what is not unreal in
+  it, what is not otherwise in it`. The word `suchness` is gone, because a
+  newcomer cannot use it.
+- The closing lines are translated. The summary verse for the chapter is not
+  translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -153,8 +171,11 @@ that the governed term occurs. Read the segment.
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-27.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

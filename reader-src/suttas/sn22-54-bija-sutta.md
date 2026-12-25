@@ -7,7 +7,7 @@
 
 *SN 22.54, the Bīja Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 478 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 553 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -66,8 +66,7 @@ Or when knowing stays, bhikkhus, it stays by approaching recognition. With
 recognition as its foothold, with recognition as its footing, sprinkled with
 relishing, it would grow, increase, and reach fullness.
 
-Or when knowing stays, bhikkhus, it stays by approaching putting-together
-activities. With putting-together activities as its foothold, with
+Or when knowing stays, bhikkhus, it stays by approaching putting-together activities. With putting-together activities as its foothold, with
 putting-together activities as its footing, sprinkled with relishing, it would
 grow, increase, and reach fullness.
 
@@ -78,12 +77,20 @@ increase, and fullness.' That is not possible.
 
 ### Knowing Without a Footing
 
-Bhikkhus, when a bhikkhu has abandoned passion for the form element, then
-through the abandoning of passion the foothold is cut off, and knowing has no
-footing. When a bhikkhu has abandoned passion for the feeling element, for the
-recognition element, for the element of putting-together activities, and for
-the knowing element, then through the abandoning of passion the foothold is
-cut off, and knowing has no footing.
+Bhikkhus, when a bhikkhu has given up passion for the form element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the feeling element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the recognition element, then through
+the giving up of passion the foothold is cut off, and knowing has no footing.
+
+When a bhikkhu has given up passion for the element of putting-together activities, then through the giving up of passion the foothold is cut off, and
+knowing has no footing.
+
+When a bhikkhu has given up passion for the knowing element, then through the
+giving up of passion the foothold is cut off, and knowing has no footing.
 
 Without a footing, that knowing does not grow. It puts nothing together, and
 it is released. Being released, it is steady. Being steady, it is content.
@@ -107,7 +114,7 @@ The second discourse is finished.
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>final nibbāna</dfn></dt>
 <dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>form</dfn></dt>
@@ -130,7 +137,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-54-bija-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `fc2e6353`
+- **Text last revised:** 2026-12-25 · body version `19185be2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -149,7 +156,7 @@ The second discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.

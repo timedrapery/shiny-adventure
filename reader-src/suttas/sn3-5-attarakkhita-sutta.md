@@ -27,12 +27,12 @@ At Sāvatthī. King Pasenadi of Kosala sat down to one side and said to the
 Buddha:
 
 "Bhante, while I was alone in seclusion, this thought came to my mind: 'Who
-protects themselves, and who leaves themselves unprotected?' Then, bhante, it
-occurred to me: 'Those who engage in bad conduct by body, bad conduct by
-speech, and bad conduct by mind leave themselves unprotected. Even if a troop
-of elephants, a troop of cavalry, a troop of chariots, or a troop of infantry
-were to protect them, they leave themselves unprotected. Why is that? Because
-that protection is outside, not inside. So they leave themselves unprotected.
+protects themselves, and who leaves themselves unprotected?' Then, Bhante, it
+occurred to me: 'Those who engage in bad conduct by body, bad conduct by speech,
+and bad conduct by mind leave themselves unprotected. Even if a troop of
+elephants, a troop of cavalry, a troop of chariots, or a troop of infantry were
+to protect them, they leave themselves unprotected. Why is that? Because that
+protection is outside, not inside. So they leave themselves unprotected.
 
 Those who engage in good conduct by body, good conduct by speech, and good
 conduct by mind protect themselves. Even if no troop of elephants, no troop of
@@ -87,7 +87,7 @@ protection is inside, not outside. So they protect themselves."
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-5-attarakkhita-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `85369e3c`
+- **Text last revised:** 2026-12-25 · body version `861a6c29`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.5) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -104,7 +104,6 @@ protection is inside, not outside. So they protect themselves."
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[conscience]: This project's rendering of "hiri": self-respect. It does not mean guilt or toxic shame.

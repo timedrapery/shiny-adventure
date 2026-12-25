@@ -47,6 +47,13 @@ source-audit calls, and edition notes that govern it.
 - It pairs with AN 4.62, which also teaches the householder Anāthapiṇḍika
   about the good things of a lay life.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `happiness` is now `satisfaction`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

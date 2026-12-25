@@ -7,7 +7,7 @@
 
 *MN 122, the Mahāsuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,243 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 20 min · 3,485 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -44,64 +44,68 @@ So I heard.
 At one time the Buddha was staying among the Sakyans at Kapilavatthu, in the
 Nigrodha grove.
 
-Then, in the morning, the Buddha robed up and, taking bowl and robe, went
-into Kapilavatthu for alms. After walking for alms in Kapilavatthu, he
-returned from his meal and went to the dwelling of Kāḷakhemaka the Sakyan to
-spend the day. At that time many lodgings had been set out in Kāḷakhemaka's
-dwelling. The Buddha saw them, and thought: "Many lodgings have been set out
-in Kāḷakhemaka's dwelling. Are many bhikkhus staying here?"
+Then, in the morning, the Buddha dressed, took his bowl and robe, and went into
+Kapilavatthu for alms. After walking for alms in Kapilavatthu, he returned from
+the almsround after his meal and went to the dwelling of Kāḷakhemaka the Sakyan
+to spend the day.
 
-At that time Venerable Ānanda, together with many bhikkhus, was making robes
-at the dwelling of Ghaṭāya the Sakyan. In the late afternoon the Buddha came
-out of retreat and went to Ghaṭāya's dwelling, where he sat on the seat set
-out for him and said to Venerable Ānanda:
+At that time many lodgings had been set out in the dwelling of Kāḷakhemaka the
+Sakyan. The Buddha saw the many lodgings that had been set out in the dwelling
+of Kāḷakhemaka the Sakyan, and he thought: "Many lodgings have been set out in
+the dwelling of Kāḷakhemaka the Sakyan. Are many bhikkhus staying here?"
 
-"Ānanda, many lodgings have been set out in Kāḷakhemaka's dwelling. Are many
-bhikkhus staying there?"
+At that time Venerable Ānanda, together with many bhikkhus, was making robes at
+the dwelling of Ghaṭāya the Sakyan. Then, in the late afternoon, the Buddha came
+out of retreat, went to the dwelling of Ghaṭāya the Sakyan, and sat down on the
+seat set out for him. Sitting there, the Buddha said to Venerable Ānanda:
 
-"Yes, Bhante, many lodgings have been set out there, and many bhikkhus are
-staying there. It is our time for making robes."
+"Many lodgings, Ānanda, have been set out in the dwelling of Kāḷakhemaka the
+Sakyan. Are many bhikkhus staying there?"
+
+"Many lodgings, Bhante, have been set out in the dwelling of Kāḷakhemaka the
+Sakyan. Many bhikkhus are staying there. It is our time for making robes,
+Bhante."
 
 ### Delight in Company
 
-"Ānanda, a bhikkhu does not shine who delights in company, loves company, and
+"A bhikkhu, Ānanda, does not shine who delights in company, loves company, and
 is given to delighting in company, who delights in a group, loves a group, and
 is pleased with a group.
 
-That a bhikkhu who delights in company, loves company, and is given to
+That a bhikkhu, Ānanda, who delights in company, loves company, and is given to
 delighting in company, who delights in a group, loves a group, and is pleased
-with a group, will gain at will, without trouble or difficulty, the
-satisfaction of renunciation, the satisfaction of deep seclusion, the
-satisfaction of calming, the satisfaction of awakening: that is not possible.
-But a bhikkhu who lives alone, withdrawn from the group, can expect to gain at
-will, without trouble or difficulty, the satisfaction of renunciation, the
-satisfaction of deep seclusion, the satisfaction of calming, the satisfaction
-of awakening: that is possible.
+with a group, will gain at will, without trouble or difficulty, the satisfaction
+of renunciation, the satisfaction of deep seclusion, the satisfaction of
+calming, the satisfaction of awakening: that is not possible. But a bhikkhu,
+Ānanda, who lives alone, withdrawn from the group, can expect to gain at will,
+without trouble or difficulty, the satisfaction of renunciation, the
+satisfaction of deep seclusion, the satisfaction of calming, the satisfaction of
+awakening: that is possible.
 
-That a bhikkhu who delights in company, loves company, and is given to
+That a bhikkhu, Ānanda, who delights in company, loves company, and is given to
 delighting in company, who delights in a group, loves a group, and is pleased
 with a group, will enter and remain in a release of heart that is temporary and
 delightful, or in one that is not temporary and is unshakable: that is not
-possible. But a bhikkhu who lives alone, withdrawn from the group, can expect
-to enter and remain in a release of heart that is temporary and delightful, or
-in one that is not temporary and is unshakable: that is possible.
+possible. But a bhikkhu, Ānanda, who lives alone, withdrawn from the group, can
+expect to enter and remain in a release of heart that is temporary and
+delightful, or in one that is not temporary and is unshakable: that is possible.
 
-Ānanda, I do not see even a single form from whose change and alteration
-sorrow, lamentation, pain, distress, and despair would not arise for someone
-who is passionate about it and delights in it.
+I do not see even a single form, Ānanda, from whose change and alteration
+sorrow, lamentation, pain, distress, and despair would not arise for someone who
+is passionate about it and delights in it.
 
 ### The Tathāgata's Way of Dwelling
 
-But, Ānanda, the Tathāgata has fully awakened to this way of dwelling: by not
+But the Tathāgata, Ānanda, has fully awakened to this way of dwelling: by not
 attending to any signs, he enters and remains in emptiness internally.
 
-If, while the Tathāgata is dwelling in this way, bhikkhus, bhikkhunīs, male
-and female lay followers, rulers and royal ministers, and the teachers of
+If, Ānanda, while the Tathāgata is dwelling in this way, bhikkhus, bhikkhunīs,
+male and female lay followers, rulers and royal ministers, and the teachers of
 other schools and their disciples come to see him, then, with a heart that
 slants, slopes, and inclines toward seclusion, withdrawn, delighting in
-renunciation, entirely done with the things that are a basis for the
-outflows, the Tathāgata always speaks to them in a way that is concerned with
-sending them on their way.
+renunciation, entirely done with the things that are a basis for the outflows,
+the Tathāgata always speaks to them in a way that is concerned with sending them
+on their way.
 
 ### Steadying the Heart Within
 
@@ -109,193 +113,184 @@ So, Ānanda, if a bhikkhu should wish, 'May I enter and remain in emptiness
 internally,' they should steady their heart within, settle it, make it single,
 and collect it.
 
-And how does a bhikkhu steady the heart within, settle it, make it single, and
-collect it?
+And how, Ānanda, does a bhikkhu steady the heart within, settle it, make it
+single, and collect it?
 
-Ānanda, quite secluded from sensuality, secluded from unwholesome things, a
-bhikkhu enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+Here, Ānanda, quite secluded from sensuality, secluded from unwholesome things,
+a bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, they enter and remain in the second mental theme, without
-thinking and pondering, with joy and satisfaction born of collectedness.
+With the subsiding of thinking and pondering, with inner clarity and singleness of heart, they enter and remain in the second mental theme, without thinking and pondering, with joy and satisfaction born of collectedness.
 
-With the fading of joy, they remain in dynamic balance, remembering and
-clearly knowing, and they experience satisfaction in the body. They enter and
-remain in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+With the fading of joy, they remain in dynamic balance, remembering and clearly knowing, and experience satisfaction in the body. They enter and remain in the
+third mental theme, of which the noble ones say: 'Someone with dynamic balance
+and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-Ānanda, this is how a bhikkhu steadies the heart within, settles it, makes it
+That, Ānanda, is how a bhikkhu steadies the heart within, settles it, makes it
 single, and collects it.
 
 ### Attending to Emptiness
 
 They attend to emptiness internally. As they attend to emptiness internally,
 their heart does not leap forward into emptiness internally, does not become
-clear, does not settle, and is not released. Ānanda, when that is so, the
+clear, does not settle, and is not released. When that is so, Ānanda, the
 bhikkhu discerns: 'As I attend to emptiness internally, my heart does not leap
 forward into emptiness internally, does not become clear, does not settle, and
 is not released.' In this way they clearly know it.
 
 They attend to emptiness externally. As they attend to emptiness externally,
 their heart does not leap forward into emptiness externally, does not become
-clear, does not settle, and is not released. When that is so, the bhikkhu
-discerns: 'As I attend to emptiness externally, my heart does not leap forward
-into emptiness externally, does not become clear, does not settle, and is not
-released.' In this way they clearly know it.
+clear, does not settle, and is not released. When that is so, Ānanda, the
+bhikkhu discerns: 'As I attend to emptiness externally, my heart does not leap
+forward into emptiness externally, does not become clear, does not settle, and
+is not released.' In this way they clearly know it.
 
-They attend to emptiness internally and externally. As they attend to
-emptiness internally and externally, their heart does not leap forward into
-emptiness internally and externally, does not become clear, does not settle,
-and is not released. When that is so, the bhikkhu discerns: 'As I attend to
+They attend to emptiness internally and externally. As they attend to emptiness
+internally and externally, their heart does not leap forward into emptiness
+internally and externally, does not become clear, does not settle, and is not
+released. When that is so, Ānanda, the bhikkhu discerns: 'As I attend to
 emptiness internally and externally, my heart does not leap forward into
-emptiness internally and externally, does not become clear, does not settle,
-and is not released.' In this way they clearly know it.
+emptiness internally and externally, does not become clear, does not settle, and
+is not released.' In this way they clearly know it.
 
 They attend to the imperturbable. As they attend to the imperturbable, their
 heart does not leap forward into the imperturbable, does not become clear, does
-not settle, and is not released. Ānanda, when that is so, the bhikkhu discerns:
-'As I attend to the imperturbable, my heart does not leap forward into the
-imperturbable, does not become clear, does not settle, and is not released.' In
+not settle, and is not released. When that is so, Ānanda, the bhikkhu discerns:
+'As I attend to the imperturbable, my heart does not leap forward into the imperturbable, does not become clear, does not settle, and is not released.' In
 this way they clearly know it.
 
-Then, Ānanda, that bhikkhu should steady their heart within, settle it, make
-it single, and collect it in that same earlier sign of collectedness.
+Then, Ānanda, that bhikkhu should steady their heart within, settle it, make it
+single, and collect it in that same earlier sign of collectedness.
 
 They attend to emptiness internally. As they attend to emptiness internally,
-their heart leaps forward into emptiness internally, becomes clear, settles,
-and is released. Ānanda, when that is so, the bhikkhu discerns: 'As I attend to
+their heart leaps forward into emptiness internally, becomes clear, settles, and
+is released. When that is so, Ānanda, the bhikkhu discerns: 'As I attend to
 emptiness internally, my heart leaps forward into emptiness internally, becomes
 clear, settles, and is released.' In this way they clearly know it.
 
 They attend to emptiness externally. As they attend to emptiness externally,
-their heart leaps forward into emptiness externally, becomes clear, settles,
-and is released. When that is so, the bhikkhu discerns: 'As I attend to
-emptiness externally, my heart leaps forward into emptiness externally,
-becomes clear, settles, and is released.' In this way they clearly know it.
+their heart leaps forward into emptiness externally, becomes clear, settles, and
+is released. When that is so, Ānanda, the bhikkhu discerns: 'As I attend to
+emptiness externally, my heart leaps forward into emptiness externally, becomes
+clear, settles, and is released.' In this way they clearly know it.
 
-They attend to emptiness internally and externally. As they attend to
-emptiness internally and externally, their heart leaps forward into emptiness
-internally and externally, becomes clear, settles, and is released. When that
-is so, the bhikkhu discerns: 'As I attend to emptiness internally and
+They attend to emptiness internally and externally. As they attend to emptiness
+internally and externally, their heart leaps forward into emptiness internally
+and externally, becomes clear, settles, and is released. When that is so,
+Ānanda, the bhikkhu discerns: 'As I attend to emptiness internally and
 externally, my heart leaps forward into emptiness internally and externally,
 becomes clear, settles, and is released.' In this way they clearly know it.
 
 They attend to the imperturbable. As they attend to the imperturbable, their
 heart leaps forward into the imperturbable, becomes clear, settles, and is
-released. Ānanda, when that is so, the bhikkhu discerns: 'As I attend to the
-imperturbable, my heart leaps forward into the imperturbable, becomes clear,
+released. When that is so, Ānanda, the bhikkhu discerns: 'As I attend to the imperturbable, my heart leaps forward into the imperturbable, becomes clear,
 settles, and is released.' In this way they clearly know it.
 
 ### Walking, Standing, Sitting, and Lying Down
 
-Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
-walking, they walk, knowing: 'While I walk like this, bad, unwholesome things
-of coveting and distress will not flood in on me.' In this way they clearly
-know it.
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
+walking, they walk, knowing: 'While I walk like this, harmful, unwholesome
+things of coveting and distress will not flood in on me.' In this way they
+clearly know it.
 
-If, while they are dwelling in this way, their heart inclines to standing,
-they stand, knowing: 'While I stand like this, bad, unwholesome things of
-coveting and distress will not flood in on me.' In this way they clearly know
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
+standing, they stand, knowing: 'While I stand like this, harmful, unwholesome
+things of coveting and distress will not flood in on me.' In this way they
+clearly know it.
+
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
+sitting, they sit, knowing: 'While I sit like this, harmful, unwholesome things
+of coveting and distress will not flood in on me.' In this way they clearly know
 it.
 
-If, while they are dwelling in this way, their heart inclines to sitting, they
-sit, knowing: 'While I sit like this, bad, unwholesome things of coveting and
-distress will not flood in on me.' In this way they clearly know it.
-
-If, while they are dwelling in this way, their heart inclines to lying down,
-they lie down, knowing: 'While I lie down like this, bad, unwholesome things
-of coveting and distress will not flood in on me.' In this way they clearly
-know it.
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
+lying down, they lie down, knowing: 'While I lie down like this, harmful,
+unwholesome things of coveting and distress will not flood in on me.' In this
+way they clearly know it.
 
 ### Talk
 
-Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
-talking, they resolve: 'I will not engage in talk that is low, vulgar,
-ordinary, not noble, and unbeneficial, that does not lead to disenchantment,
-fading, quenching, calming, higher knowing, awakening, or nibbāna: talk about
-kings, robbers, and ministers; armies, dangers, and battles; food, drink,
-clothes, and beds; garlands and scents; relatives, vehicles, villages, towns,
-cities, and countries; women and heroes; the street and the well; the dead;
-trivia; tales of the world and of the sea; and about being this way or that.'
-In this way they clearly know it.
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
+talking, they resolve: 'I will not engage in talk that is low, vulgar, ordinary,
+not noble, and unbeneficial, and that does not lead to disenchantment, to
+fading, to quenching, to calming, to higher knowing, to awakening, or to
+nibbāna: talk about kings, talk about robbers, talk about ministers, talk about
+armies, talk about dangers, talk about battles, talk about food, talk about
+drink, talk about clothes, talk about beds, talk about garlands, talk about
+scents, talk about relatives, talk about vehicles, talk about villages, talk
+about towns, talk about cities, talk about countries, talk about women, talk
+about liquor, talk about the street, talk about the well, talk about the dead,
+talk about this and that, talk about the world, talk about the sea, and talk
+about becoming this or that.' In this way they clearly know it.
 
-'But there is talk, Ānanda, that is wholly self-effacing, that helps the
-heart come free of hindrances, and that leads only to disenchantment, fading,
-quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
-wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on good habits, on collectedness, on discernment, on release, and on the
-knowing and seeing of release. I will engage in talk like that.' In this way
+'But the talk, Ānanda, that is self-effacing, that helps the heart come free of
+hindrances, and that leads only to disenchantment, to fading, to quenching, to
+calming, to higher knowing, to awakening, and to nibbāna: talk about fewness of wishes, talk about contentment, talk about deep seclusion, talk about
+non-entanglement, talk about arousing energy, talk about habits, talk about
+collectedness, talk about discernment, talk about release, and talk about the
+knowing and seeing of release: I will engage in talk like that.' In this way
 they clearly know it.
 
 ### Thinking
 
-Ānanda, if while a bhikkhu is dwelling in this way, their heart inclines to
+If, Ānanda, while that bhikkhu is dwelling in this way, their heart inclines to
 thinking, they resolve: 'I will not think the kinds of thinking that are low,
 vulgar, ordinary, not noble, and unbeneficial, that do not lead to
 disenchantment, fading, quenching, calming, higher knowing, awakening, or
-nibbāna: thinking of sensuality, thinking of ill will, and thinking of
-harming.' In this way they clearly know it.
+nibbāna: thinking of sensuality, thinking of ill will, and thinking of harming.'
+In this way they clearly know it.
 
-'But there are kinds of thinking, Ānanda, that are noble and lead out, and
-that lead whoever acts on them to the complete ending of dissatisfaction:
-thinking of renunciation, thinking of non-ill-will, and thinking of
-non-harming. I will think thinking like that.' In this way they clearly know
-it.
+'But there are kinds of thinking, Ānanda, that are noble and lead out, and that
+lead whoever acts on them to the complete ending of dissatisfaction: thinking of
+renunciation, thinking of non-ill-will, and thinking of non-harming. I will
+think thinking like that.' In this way they clearly know it.
 
-### The Five Kinds of Sensual Stimulation
+### The Five Strands of Sensuality
 
-Ānanda, there are these five kinds of sensual stimulation. What five?
-Visible forms knowable by the eye, sounds knowable by the ear, smells knowable
-by the nose, tastes knowable by the tongue, and tangibles knowable by the body
-that are likable, attractive, agreeable, pleasing, tied to sensuality, and
-passion stirring. These are the five kinds of sensual stimulation.
+There are these five strands of sensuality, Ānanda. What five?
 
-A bhikkhu should keep checking their own heart: 'Does my mind become involved
-with one or another field among these five kinds of sensual stimulation?'
+- visible forms known by the eye that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
 
-If, on checking, the bhikkhu discerns, 'My mind does become involved with one
-or another field among these five kinds of sensual stimulation,' then, when
+These, Ānanda, are the five strands of sensuality.
+
+Here a bhikkhu should keep checking their own heart: 'Does my heart become
+involved with one or another field among these five strands of sensuality?'
+
+If, Ānanda, on checking, the bhikkhu discerns, 'My heart does become involved
+with one or another field among these five strands of sensuality,' then, when
 that is so, Ānanda, the bhikkhu discerns: 'Desire and passion for these five
-kinds of sensual stimulation have not been abandoned in me.' In this way they
-clearly know it.
-
-But if, on checking, the bhikkhu discerns, 'My mind does not become involved
-with any field among these five kinds of sensual stimulation,' then, when that
-is so, Ānanda, the bhikkhu discerns: 'Desire and passion for these five kinds
-of sensual stimulation have been abandoned in me.' In this way they clearly
+strands of sensuality have not been abandoned in me.' In this way they clearly
 know it.
+
+But if, Ānanda, on checking, the bhikkhu discerns, 'My heart does not become
+involved with any field among these five strands of sensuality,' then, when that
+is so, Ānanda, the bhikkhu discerns: 'Desire and passion for these five strands
+of sensuality have been abandoned in me.' In this way they clearly know it.
 
 ### The Five Grasped-at Heaps
 
-Ānanda, there are these five grasped-at heaps, in which a bhikkhu should remain
+There are these five grasped-at heaps, Ānanda, in which a bhikkhu should remain
 observing arising and passing away:
 
-'Such is form. Such is the arising of form. Such is the vanishing of form.
+'Such is form. Such is the arising of form. Such is the vanishing of form. Such
+is feeling. Such is the arising of feeling. Such is the vanishing of feeling.
+Such is recognition. Such is the arising of recognition. Such is the vanishing
+of recognition. Such are putting-together activities. Such is the arising of
+putting-together activities. Such is the vanishing of putting-together activities. Such is knowing. Such is the arising of knowing. Such is the
+vanishing of knowing.'
 
-Such is feeling. Such is the arising of feeling. Such is the
-vanishing of feeling.
+As they remain observing arising and passing away in these five grasped-at heaps, the conceit 'I am' in the five grasped-at heaps is given up. When that is
+so, Ānanda, the bhikkhu discerns: 'The conceit "I am" in these five grasped-at heaps has been abandoned in me.' In this way they clearly know it.
 
-Such is recognition. Such is the arising of recognition. Such is the
-vanishing of recognition.
-
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
-
-Such is knowing. Such is the arising of knowing. Such is the vanishing of
-knowing.'
-
-As they remain observing arising and passing away in these five grasped-at
-heaps, the conceit 'I am' in the five grasped-at heaps is abandoned. Ānanda,
-when that is so, the bhikkhu discerns: 'The conceit "I am" in these five
-grasped-at heaps has been abandoned in me.' In this way they clearly know it.
-
-Ānanda, these things are entirely wholesome, with wholesome outcomes, noble,
+These things, Ānanda, are entirely wholesome, with wholesome outcomes, noble,
 beyond the world, and out of the Wicked One's reach.
 
 ### Why a Disciple Follows the Teacher
@@ -303,106 +298,108 @@ beyond the world, and out of the Wicked One's reach.
 What do you think, Ānanda? For what reason is a disciple worthy to follow the
 teacher, even when told to go away?"
 
-"Bhante, our teachings are rooted in the Buddha, guided by him, and have him
-as their refuge. It would be good if the Buddha himself would explain the
-meaning of what he has said. The bhikkhus will remember it after hearing it
-from him."
+"Our teachings, Bhante, are rooted in the Buddha, guided by the Buddha, and have
+the Buddha as their refuge. It would be good, Bhante, if the Buddha himself
+would make clear the meaning of what he has said. When the bhikkhus have heard
+it from the Buddha, they will remember it."
 
-"Ānanda, it is not for the sake of discourses, songs, and explanations that a
-disciple is worthy to follow the teacher. Why is that? Ānanda, for a long time,
+"It is not, Ānanda, for the sake of discourses, songs, and explanations that a
+disciple is worthy to follow the teacher. Why is that? For a long time, Ānanda,
 you have heard those teachings, remembered them, recited them, examined them
 with the mind, and penetrated them well by view.
 
-But there is talk, Ānanda, that is wholly self-effacing, that helps the heart
-come free of hindrances, and that leads only to disenchantment, fading,
-quenching, calming, higher knowing, awakening, and nibbāna: talk on fewness of
-wishes, on contentment, on deep seclusion, on non-entanglement, on arousing
-energy, on good habits, on collectedness, on discernment, on release, and on the
-knowing and seeing of release. It is for the sake of talk like that, Ānanda,
+But the talk, Ānanda, that is self-effacing, that helps the heart come free of
+hindrances, and that leads only to disenchantment, to fading, to quenching, to
+calming, to higher knowing, to awakening, and to nibbāna: talk about fewness of wishes, talk about contentment, talk about deep seclusion, talk about
+non-entanglement, talk about arousing energy, talk about habits, talk about
+collectedness, talk about discernment, talk about release, and talk about the
+knowing and seeing of release: it is for the sake of talk like that, Ānanda,
 that a disciple is worthy to follow the teacher, even when told to go away.
 
 ### Three Kinds of Ruin
 
-That being so, Ānanda, there can be the ruin of a teacher, the ruin of a
-pupil, and the ruin of someone who lives the holy life.
+That being so, Ānanda, there is the ruin of a teacher. That being so, there is
+the ruin of a pupil. That being so, there is the ruin of someone who lives the
+holy life.
 
-And how does a teacher come to ruin, Ānanda? Ānanda, some teacher resorts to a
-secluded lodging: a forest, the root of a tree, a mountain, a ravine, a
-hillside cave, a charnel ground, a jungle thicket, the open air, a heap of
-straw. While he lives withdrawn like this, brahmins and householders from town
-and country come flocking to him. When they come flocking to him, he becomes
-infatuated, falls into greed, and turns back to luxury. This is called a
-teacher ruined by the teacher's ruin. Bad, unwholesome things strike him down:
-defiling, leading to renewed becoming, troubling, ripening in dissatisfaction,
-and leading to future birth, aging, and death. This is how a teacher comes to
-ruin.
+And how, Ānanda, is there the ruin of a teacher? Here, Ānanda, a certain teacher
+resorts to a secluded lodging: the wilderness, the root of a tree, a mountain, a
+ravine, a hillside cave, a charnel ground, a jungle thicket, the open air, a
+heap of straw. While they live withdrawn like this, brahmins and householders
+from town and country come flocking to them. When brahmins and householders from
+town and country come flocking to them, they become infatuated, fall into greed,
+and turn back to luxury. This, Ānanda, is called a teacher ruined by the
+teacher's ruin. Harmful, unwholesome things strike them down: defiling, leading
+to renewed becoming, troubling, ripening in dissatisfaction, and leading to
+future birth, aging, and dying. That, Ānanda, is how there is the ruin of a
+teacher.
 
-And how does a pupil come to ruin, Ānanda? A disciple of that same teacher,
-following the teacher's example of seclusion, resorts to a secluded lodging: a
-forest, the root of a tree, a mountain, a ravine, a hillside cave, a charnel
-ground, a jungle thicket, the open air, a heap of straw. While he lives
-withdrawn like this, brahmins and householders from town and country come
-flocking to him. When they come flocking to him, he becomes infatuated, falls
-into greed, and turns back to luxury. This is called a pupil ruined by the
-pupil's ruin. Bad, unwholesome things strike him down: defiling, leading to
-renewed becoming, troubling, ripening in dissatisfaction, and leading to future
-birth, aging, and death. This is how a pupil comes to ruin.
+And how, Ānanda, is there the ruin of a pupil? A disciple of that same teacher,
+Ānanda, following the teacher's example of seclusion, resorts to a secluded
+lodging: the wilderness, the root of a tree, a mountain, a ravine, a hillside
+cave, a charnel ground, a jungle thicket, the open air, a heap of straw. While
+they live withdrawn like this, brahmins and householders from town and country
+come flocking to them. When brahmins and householders from town and country come
+flocking to them, they become infatuated, fall into greed, and turn back to
+luxury. This, Ānanda, is called a pupil ruined by the pupil's ruin. Harmful,
+unwholesome things strike them down: defiling, leading to renewed becoming,
+troubling, ripening in dissatisfaction, and leading to future birth, aging, and
+dying. That, Ānanda, is how there is the ruin of a pupil.
 
-And how does someone who lives the holy life come to ruin, Ānanda? Ānanda,
-a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
+And how, Ānanda, is there the ruin of someone who lives the holy life? Here,
+Ānanda, a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
 accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
-guide for those fit for training, teacher of gods and humans, awakened,
-blessed. He resorts to a secluded lodging: a forest, the root of a tree, a
+guide for those fit for training, teacher of gods and humans, awakened, blessed.
+He resorts to a secluded lodging: the wilderness, the root of a tree, a
 mountain, a ravine, a hillside cave, a charnel ground, a jungle thicket, the
 open air, a heap of straw. While he lives withdrawn like this, brahmins and
-householders from town and country come flocking to him. When they come
-flocking to him, he does not become infatuated, does not fall into greed, and
-does not turn back to luxury.
+householders from town and country come flocking to him. When brahmins and
+householders from town and country come flocking to him, he does not become
+infatuated, does not fall into greed, and does not turn back to luxury.
 
-But a disciple of that same teacher, following the teacher's example of
-seclusion, resorts to a secluded lodging: a forest, the root of a tree, a
+But a disciple of that same teacher, Ānanda, following the teacher's example of
+seclusion, resorts to a secluded lodging: the wilderness, the root of a tree, a
 mountain, a ravine, a hillside cave, a charnel ground, a jungle thicket, the
-open air, a heap of straw. While he lives withdrawn like this, brahmins and
-householders from town and country come flocking to him. When they come
-flocking to him, he becomes infatuated, falls into greed, and turns back to
-luxury. This is called someone who lives the holy life ruined by the ruin
-of the holy life. Bad, unwholesome things strike him down: defiling,
-leading to renewed becoming, troubling, ripening in dissatisfaction, and
-leading to future birth, aging, and death. This is how someone who lives the
-holy life comes to ruin.
+open air, a heap of straw. While they live withdrawn like this, brahmins and
+householders from town and country come flocking to them. When brahmins and
+householders from town and country come flocking to them, they become
+infatuated, fall into greed, and turn back to luxury. This, Ānanda, is called
+someone who lives the holy life ruined by the ruin of the holy life. Harmful,
+unwholesome things strike them down: defiling, leading to renewed becoming,
+troubling, ripening in dissatisfaction, and leading to future birth, aging, and
+dying. That, Ānanda, is how there is the ruin of someone who lives the holy life.
 
-And here, Ānanda, the ruin of someone who lives the holy life has a more
-painful and more bitter result than the ruin of a teacher or the ruin of a
-pupil. It even leads to a downfall state.
+And here, Ānanda, the ruin of someone who lives the holy life has a more painful
+and more bitter result than the ruin of a teacher or the ruin of a pupil. It
+even leads to downfall.
 
 ### As a Friend, Not an Enemy
 
-So, Ānanda, treat me as a friend, not as an enemy. That will be for your
-welfare and satisfaction for a long time.
+So, Ānanda, treat me as a friend, not as an enemy. That will be for your welfare
+and satisfaction for a long time.
 
-Ānanda, how do disciples treat the teacher as an enemy and not as a friend?
-Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by care: 'This is for your welfare. This is for your
+And how, Ānanda, do disciples treat the teacher as an enemy and not as a friend?
+Here, Ānanda, the teacher, caring and seeking their welfare, teaches the
+disciples the Dhamma out of care: 'This is for your welfare. This is for your
 satisfaction.' His disciples do not want to listen. They do not lend an ear,
 they do not apply their hearts to understanding, and they turn away from the
-teacher's instruction. This is how disciples treat the teacher as an enemy and
-not as a friend.
+teacher's instruction. That, Ānanda, is how disciples treat the teacher as an
+enemy and not as a friend.
 
-Ānanda, how do disciples treat the teacher as a friend and not as an enemy?
-Ānanda, out of care, the teacher teaches the disciples the Dhamma, seeking
-their welfare, moved by care: 'This is for your welfare. This is for your
+And how, Ānanda, do disciples treat the teacher as a friend and not as an enemy?
+Here, Ānanda, the teacher, caring and seeking their welfare, teaches the
+disciples the Dhamma out of care: 'This is for your welfare. This is for your
 satisfaction.' His disciples want to listen. They lend an ear, they apply their
 hearts to understanding, and they do not turn away from the teacher's
-instruction. This is how disciples treat the teacher as a friend and not as an
-enemy.
+instruction. That, Ānanda, is how disciples treat the teacher as a friend and
+not as an enemy.
 
-So, Ānanda, treat me as a friend, not as an enemy. That will be for your
-welfare and satisfaction for a long time.
+So, Ānanda, treat me as a friend, not as an enemy. That will be for your welfare
+and satisfaction for a long time.
 
 I will not deal with you, Ānanda, the way a potter deals with clay that is raw
 and still damp. I will speak to you, Ānanda, correcting you again and again. I
-will speak to you, pressing you again and again. Whatever is sound will
-stand."
+will speak to you, pressing you again and again. Whatever is sound will stand."
 
 That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
 Buddha had said.
@@ -453,7 +450,7 @@ The second discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fewness of wishes</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;appicchatā&quot; — wanting little for oneself.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -462,12 +459,12 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
-<dt><dfn>good habits</dfn></dt>
-<dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
 <dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
 <dt><dfn>greed</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;lobha&quot;: I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.</dd>
+<dt><dfn>habits</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>higher knowing</dfn></dt>
@@ -532,7 +529,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `e5fc7652`
+- **Text last revised:** 2026-12-25 · body version `3666e776`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -568,14 +565,14 @@ The second discourse is finished.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fewness of wishes]: This project's rendering of "appicchatā" — wanting little for oneself.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
-*[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[greed]: This project's rendering of "lobha": I want to get it. One of the three roots behind unwholesome action, alongside aversion and delusion.
+*[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.

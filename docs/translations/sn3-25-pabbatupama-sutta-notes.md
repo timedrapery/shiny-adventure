@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 3.25 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṃyuttanikāya, Sagāthāvagga), read through
   `scripts/vri_source.py`. 393 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 3.25 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Sagāthāvaggapāḷi), read through
+  `scripts/vri_source.py`. 393 Pali words.
 - The setting is the abbreviated `Sāvatthinidānaṃ`, rendered `At
   Sāvatthī.`
 - The Pali abbreviates the second and third messengers, the battles with
@@ -68,14 +71,23 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The king's list of armies, counselors, and treasure is the point: every
   kind of power he has is useless against aging and dying.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: the battles with horses, chariots, and foot soldiers
+  each have their own paragraph.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered,
   and the abbreviations are filled in as described above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

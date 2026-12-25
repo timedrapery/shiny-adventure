@@ -66,6 +66,18 @@ source-audit calls, and edition notes that govern it.
 - It pairs with AN 4.62, where the same householder hears of the happiness
   of owning, enjoying, being free of debt, and blamelessness.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `makes himself happy and content and keeps himself happy as he should` is now
+  `makes himself satisfied and content and keeps himself satisfied as he
+  should`.
+- `happy and content and keeps them happy as he should` is now `satisfied and
+  content and keeps them satisfied as he should`.
+- `ripens in happiness` is now `ripens in satisfaction`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

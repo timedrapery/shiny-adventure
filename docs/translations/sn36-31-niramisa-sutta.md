@@ -35,15 +35,19 @@ more unworldly than the unworldly.
 
 ### Joy
 
-And what, bhikkhus, is worldly joy? There are these five kinds of sensual
-stimulation, bhikkhus. What five? Visible forms knowable by the eye, sounds
-knowable by the ear, smells knowable by the nose, tastes knowable by the
-tongue, and tangibles knowable by the body that are likable, attractive,
-agreeable, pleasing, tied to sensuality, and passion stirring. These are the
-five kinds of sensual stimulation.
+And what, bhikkhus, is worldly joy? There are these five strands of sensuality,
+bhikkhus. What five?
 
-The joy that arises because of these five kinds of sensual stimulation: this,
-bhikkhus, is called worldly joy.
+- visible forms known by the eye that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+
+These are the five strands of sensuality.
+
+The joy that arises because of these five strands of sensuality: this, bhikkhus,
+is called worldly joy.
 
 And what, bhikkhus, is unworldly joy? Here, bhikkhus, quite secluded from
 sensuality, secluded from unwholesome things, a bhikkhu enters and remains in
@@ -64,15 +68,19 @@ unworldly than the unworldly.
 
 ### Satisfaction
 
-And what, bhikkhus, is worldly satisfaction? There are these five kinds of
-sensual stimulation, bhikkhus. What five? Visible forms knowable by the eye,
-sounds knowable by the ear, smells knowable by the nose, tastes knowable by
-the tongue, and tangibles knowable by the body that are likable, attractive,
-agreeable, pleasing, tied to sensuality, and passion stirring. These are the
-five kinds of sensual stimulation.
+And what, bhikkhus, is worldly satisfaction? There are these five strands of
+sensuality, bhikkhus. What five?
 
-The satisfaction and gladness that arise because of these five kinds of
-sensual stimulation: this, bhikkhus, is called worldly satisfaction.
+- visible forms known by the eye that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+
+These are the five strands of sensuality.
+
+The satisfaction and gladness that arise because of these five strands of
+sensuality: this, bhikkhus, is called worldly satisfaction.
 
 And what, bhikkhus, is unworldly satisfaction? Here, bhikkhus, quite secluded
 from sensuality, secluded from unwholesome things, a bhikkhu enters and
@@ -98,19 +106,23 @@ is called satisfaction more unworldly than the unworldly.
 
 ### Dynamic Balance
 
-And what, bhikkhus, is worldly dynamic balance? There are these five kinds of
-sensual stimulation, bhikkhus. What five? Visible forms knowable by the eye,
-sounds knowable by the ear, smells knowable by the nose, tastes knowable by
-the tongue, and tangibles knowable by the body that are likable, attractive,
-agreeable, pleasing, tied to sensuality, and passion stirring. These are the
-five kinds of sensual stimulation.
+And what, bhikkhus, is worldly dynamic balance? There are these five strands of
+sensuality, bhikkhus. What five?
 
-The dynamic balance that arises because of these five kinds of sensual
-stimulation: this, bhikkhus, is called worldly dynamic balance.
+- visible forms known by the eye that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful, charming, and bound up with sensuality
+
+These are the five strands of sensuality.
+
+The dynamic balance that arises because of these five strands of sensuality:
+this, bhikkhus, is called worldly dynamic balance.
 
 And what, bhikkhus, is unworldly dynamic balance? Here, bhikkhus, with the
-abandoning of satisfaction and dissatisfaction, and with the earlier ending of
-gladness and distress, a bhikkhu enters and remains in the fourth mental
+giving up of satisfaction and dissatisfaction, and with the earlier passing away
+of gladness and distress, a bhikkhu enters and remains in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 

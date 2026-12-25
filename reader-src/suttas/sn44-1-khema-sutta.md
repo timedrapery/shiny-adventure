@@ -7,7 +7,7 @@
 
 *SN 44.1, the Khemā Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,206 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,211 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -48,9 +48,9 @@ he had seen her, he went to King Pasenadi of Kosala and said:
 
 "Sire, there is no renunciant or brahmin in Toraṇavatthu whom you could visit.
 But there is a bhikkhuni named Khemā, sire, a disciple of the Buddha, the
-arahant, the fully awakened one. A good report about this lady has spread:
-'She is wise, capable, and intelligent. She is learned, she speaks
-brilliantly, and she answers well.' Please visit her, sire."
+arahant, the fully awakened Buddha. A good report about this lady has spread:
+'She is wise, capable, and intelligent. She is learned, she speaks brilliantly,
+and she answers well.' Please visit her, sire."
 
 ### Four Questions
 
@@ -139,8 +139,7 @@ does not exist after death' does not apply.
 "Great king, the Tathāgata has given up the putting-together activities by
 which someone describing the Tathāgata might describe him. They are cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
-future. The Tathāgata is released from reckoning in terms of putting-together
-activities, great king. He is deep, measureless, hard to fathom, like the
+future. The Tathāgata is released from reckoning in terms of putting-together activities, great king. He is deep, measureless, hard to fathom, like the
 great ocean. 'Exists after death' does not apply, 'does not exist after death'
 does not apply, 'both exists and does not exist after death' does not apply,
 'neither exists nor does not exist after death' does not apply.
@@ -242,8 +241,7 @@ does not exist after death' does not apply.
 "Great king, the Tathāgata has given up the putting-together activities by
 which someone describing the Tathāgata might describe him. They are cut off at
 the root, made like a palm stump, done away with, and unable to arise in the
-future. The Tathāgata is released from reckoning in terms of putting-together
-activities, great king. He is deep, measureless, hard to fathom, like the
+future. The Tathāgata is released from reckoning in terms of putting-together activities, great king. He is deep, measureless, hard to fathom, like the
 great ocean. 'Exists after death' does not apply, 'does not exist after death'
 does not apply, 'both exists and does not exist after death' does not apply,
 'neither exists nor does not exist after death' does not apply.
@@ -275,6 +273,8 @@ Then King Pasenadi of Kosala was glad and welcomed what the Buddha had said.
 He got up from his seat, bowed to the Buddha, walked around him with his right
 side toward him, and left.
 
+The first discourse is finished.
+
 <details class="reader-terms">
 <summary>Words used in this translation (10)</summary>
 <dl>
@@ -285,7 +285,7 @@ side toward him, and left.
 <dt><dfn>brahmin</dfn></dt>
 <dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -306,7 +306,7 @@ side toward him, and left.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn44-1-khema-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `519fe654`
+- **Text last revised:** 2026-12-25 · body version `f294e69b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2044.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -325,7 +325,7 @@ side toward him, and left.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.

@@ -20,7 +20,7 @@
 ### The King and the Queen
 
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
 At that time King Pasenadi of Kosala was upstairs in his fine palace with
 Queen Mallikā. Then King Pasenadi said to Queen Mallikā:

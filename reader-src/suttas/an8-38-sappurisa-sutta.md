@@ -25,18 +25,18 @@ fullness.
 ### Like a Great Rain Cloud
 
 "Bhikkhus, when a good person is born into a family, it is for the good,
-welfare, and happiness of many people: for the good, welfare, and happiness of
-his mother and father, of his partner and children, of his slaves, workers,
-and servants, of his friends and colleagues, of the departed ancestors, of the
-king, of the devas, and of renunciants and brahmins.
+welfare, and satisfaction of many people: for the good, welfare, and
+satisfaction of his mother and father, of his partner and children, of his
+slaves, workers, and servants, of his friends and colleagues, of the departed
+ancestors, of the king, of the devas, and of renunciants and brahmins.
 
-Bhikkhus, just as a great rain cloud, bringing all the crops to fullness, is
-for the good, welfare, and happiness of many people, in the same way,
-bhikkhus, when a good person is born into a family, it is for the good,
-welfare, and happiness of many people: for the good, welfare, and happiness of
-his mother and father, of his partner and children, of his slaves, workers,
-and servants, of his friends and colleagues, of the departed ancestors, of the
-king, of the devas, and of renunciants and brahmins."
+Bhikkhus, just as a great rain cloud, bringing all the crops to fullness, is for
+the good, welfare, and satisfaction of many people, in the same way, bhikkhus,
+when a good person is born into a family, it is for the good, welfare, and
+satisfaction of many people: for the good, welfare, and satisfaction of his
+mother and father, of his partner and children, of his slaves, workers, and
+servants, of his friends and colleagues, of the departed ancestors, of the king,
+of the devas, and of renunciants and brahmins."
 
 ### Verses
 
@@ -63,7 +63,7 @@ king, of the devas, and of renunciants and brahmins."
 The eighth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (8)</summary>
+<summary>Words used in this translation (9)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
@@ -79,6 +79,8 @@ The eighth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -89,7 +91,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-38-sappurisa-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `da9157bf`
+- **Text last revised:** 2026-12-25 · body version `ac47f875`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.38) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -112,4 +114,5 @@ The eighth discourse is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

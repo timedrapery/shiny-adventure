@@ -7,7 +7,7 @@
 
 *AN 6.19, the Maraṇassati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 748 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 761 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,7 +36,7 @@ be time later, and to do the work now.
 At one time the Buddha was staying at Nātika, in the brick house. There the
 Buddha addressed the bhikkhus: "Bhikkhus."
 
-"Bhadante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, when remembering death is developed and cultivated, it bears
 great fruit and great benefit. It plunges into the deathless and ends in the
@@ -47,7 +47,7 @@ deathless. Do you develop remembering death?"
 When this was said, one bhikkhu said to the Buddha: "Bhante, I develop
 remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
 "Bhante, I think: 'If only I might live for a night and a day, I would attend
 to the Buddha's instruction. I would have done a great deal.' That is how I
@@ -55,7 +55,7 @@ develop remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
 "Bhante, I think: 'If only I might live for a day, I would attend to the
 Buddha's instruction. I would have done a great deal.' That is how I develop
@@ -63,7 +63,7 @@ remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to eat one meal
 of almsfood, I would attend to the Buddha's instruction. I would have done a
@@ -71,7 +71,7 @@ great deal.' That is how I develop remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to chew and
 swallow four or five mouthfuls, I would attend to the Buddha's instruction. I
@@ -79,7 +79,7 @@ would have done a great deal.' That is how I develop remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
 "Bhante, I think: 'If only I might live for as long as it takes to chew and
 swallow one mouthful, I would attend to the Buddha's instruction. I would have
@@ -87,51 +87,52 @@ done a great deal.' That is how I develop remembering death."
 
 Another bhikkhu said to the Buddha: "Bhante, I too develop remembering death."
 
-"And how do you develop it, bhikkhu?"
+"And how, bhikkhu, do you develop remembering death?"
 
-"Bhante, I think: 'If only I might live for as long as it takes to breathe in
-after breathing out, or to breathe out after breathing in, I would attend to
-the Buddha's instruction. I would have done a great deal.' That is how I
-develop remembering death."
+"Bhante, I think: 'If only I might live for as long as it takes to breathe out
+after breathing in, or to breathe in after breathing out, I would attend to the
+Buddha's instruction. I would have done a great deal.' That is how I develop
+remembering death."
 
 ### Heedless and Heedful
 
 When this was said, the Buddha said to the bhikkhus:
 
-"Bhikkhus, there is the bhikkhu who develops remembering death like this:
-'If only I might live for a night and a day, I would attend to the Buddha's
+"There is, bhikkhus, the bhikkhu who develops remembering death like this: 'If
+only I might live for a night and a day, I would attend to the Buddha's
 instruction. I would have done a great deal.'
 
-There is the bhikkhu who develops remembering death like this: 'If only I
-might live for a day, I would attend to the Buddha's instruction. I would have
-done a great deal.'
+There is, bhikkhus, the bhikkhu who develops remembering death like this: 'If
+only I might live for a day, I would attend to the Buddha's instruction. I would
+have done a great deal.'
 
-There is the bhikkhu who develops remembering death like this: 'If only I
-might live for as long as it takes to eat one meal of almsfood, I would attend
-to the Buddha's instruction. I would have done a great deal.'
-
-There is the bhikkhu who develops remembering death like this: 'If only I
-might live for as long as it takes to chew and swallow four or five mouthfuls,
-I would attend to the Buddha's instruction. I would have done a great deal.'
-
-These bhikkhus, it is said, live heedlessly. They develop remembering death
-slowly for the wearing away of the outflows.
-
-But there is the bhikkhu who develops remembering death like this: 'If only
-I might live for as long as it takes to chew and swallow one mouthful, I would
+There is, bhikkhus, the bhikkhu who develops remembering death like this: 'If
+only I might live for as long as it takes to eat one meal of almsfood, I would
 attend to the Buddha's instruction. I would have done a great deal.'
 
-There is the bhikkhu who develops remembering death like this: 'If only I
-might live for as long as it takes to breathe in after breathing out, or to
-breathe out after breathing in, I would attend to the Buddha's instruction. I
+There is, bhikkhus, the bhikkhu who develops remembering death like this: 'If
+only I might live for as long as it takes to chew and swallow four or five
+mouthfuls, I would attend to the Buddha's instruction. I would have done a great
+deal.'
+
+These, bhikkhus, are called bhikkhus who live heedlessly. They develop
+remembering death slowly for the wearing away of the outflows.
+
+But there is, bhikkhus, the bhikkhu who develops remembering death like this:
+'If only I might live for as long as it takes to chew and swallow one mouthful,
+I would attend to the Buddha's instruction. I would have done a great deal.'
+
+There is, bhikkhus, the bhikkhu who develops remembering death like this: 'If
+only I might live for as long as it takes to breathe out after breathing in, or
+to breathe in after breathing out, I would attend to the Buddha's instruction. I
 would have done a great deal.'
 
-These bhikkhus, it is said, live heedfully. They develop remembering death
-keenly for the wearing away of the outflows.
+These, bhikkhus, are called bhikkhus who live heedfully. They develop
+remembering death keenly for the wearing away of the outflows.
 
 So, bhikkhus, you should train like this: 'We will live heedfully. We will
-develop remembering death keenly for the wearing away of the outflows.'
-That is how you should train."
+develop remembering death keenly for the wearing away of the outflows.' That,
+bhikkhus, is how you should train."
 
 The ninth discourse is finished.
 
@@ -162,7 +163,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-19-maranassati-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `6faee6eb`
+- **Text last revised:** 2026-12-25 · body version `8c9b29bc`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.19) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

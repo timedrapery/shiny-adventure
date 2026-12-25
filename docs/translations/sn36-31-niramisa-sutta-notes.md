@@ -50,6 +50,13 @@ source-audit calls, and edition notes that govern it.
 - It pairs with AN 6.63, which sorts feeling into worldly and unworldly, and
   with MN 118, where unworldly joy is an awakening factor.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `five kinds of sensual stimulation` is now `five strands of sensuality`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

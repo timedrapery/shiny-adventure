@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 12.51 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
   `scripts/vri_source.py`. 688 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 12.51 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 688 Pali words.
 - The Pali shortens the middle links, from becoming back to knowing, with
   `…pe…`. The English keeps them short and marks them with `…`, as SN 12.65
   does.
@@ -57,13 +60,37 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 12.65, where the Buddha searches back through the same
   links before his awakening.
 
+## Wording Revision: 2026-12-25
+
+- `adukkhamasukhā vedanā` is `feeling that is neither unpleasant nor pleasant`,
+  in place of `mixed feeling`. The Pali says that, and in everyday English mixed
+  feelings are pleasant and unpleasant at once. The reasons are in the
+  [`adukkhamasukhavedanā` record](../../terms/minor/adukkhamasukha-vedana.json).
+
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each link from becoming back to putting-together
+  activities has its own question, answer, and practice.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `"Bhante," the bhikkhus replied. The Buddha said this:` is now `"Bhante," they
+  replied. The Buddha said this:`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-23.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

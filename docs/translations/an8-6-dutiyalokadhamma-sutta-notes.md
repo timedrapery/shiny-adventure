@@ -60,6 +60,13 @@ This document records the source and editorial decisions for
 - The words of the verses did not change. Their heading is now `Verses`, as in
   SN 36.6, so the reader sets them as verse.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `understand it as it really is` is now `discern it as it has come to be`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

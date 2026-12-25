@@ -52,7 +52,7 @@ The text is not describing the creation or destruction of a planet. Here, world 
 <dt><dfn>contact</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -79,152 +79,98 @@ The Buddha said this:
 "And how, bhikkhus, does the world arise?
 
 "Dependent on the eye and visible forms, eye-knowing arises. The meeting of the
-three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+three is contact. Contact is the condition for feeling. Feeling is the condition
+for ignorant wanting. Ignorant wanting is the condition for grasping. Grasping
+is the condition for becoming. Becoming is the condition for birth. Birth is the
+condition for aging and dying, and for sorrow, lamentation, pain, distress, and
+despair. This, bhikkhus, is how the world arises.
 
 "Dependent on the ear and sounds, ear-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. Ignorant wanting is the condition for grasping. Grasping is
+the condition for becoming. Becoming is the condition for birth. Birth is the
+condition for aging and dying, and for sorrow, lamentation, pain, distress, and
+despair. This, bhikkhus, is how the world arises.
 
 "Dependent on the nose and smells, nose-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. Ignorant wanting is the condition for grasping. Grasping is
+the condition for becoming. Becoming is the condition for birth. Birth is the
+condition for aging and dying, and for sorrow, lamentation, pain, distress, and
+despair. This, bhikkhus, is how the world arises.
 
 "Dependent on the tongue and tastes, tongue-knowing arises. The meeting of the
-three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+three is contact. Contact is the condition for feeling. Feeling is the condition
+for ignorant wanting. Ignorant wanting is the condition for grasping. Grasping
+is the condition for becoming. Becoming is the condition for birth. Birth is the
+condition for aging and dying, and for sorrow, lamentation, pain, distress, and
+despair. This, bhikkhus, is how the world arises.
 
 "Dependent on the body and touchable things, body-knowing arises. The meeting of
-the three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+the three is contact. Contact is the condition for feeling. Feeling is the
+condition for ignorant wanting. Ignorant wanting is the condition for grasping.
+Grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. This, bhikkhus, is how the world arises.
 
 "Dependent on the mind and ideas, mind-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
-This, bhikkhus, is how the world arises.
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. Ignorant wanting is the condition for grasping. Grasping is
+the condition for becoming. Becoming is the condition for birth. Birth is the
+condition for aging and dying, and for sorrow, lamentation, pain, distress, and
+despair. This, bhikkhus, is how the world arises.
 
 ### How the World Ends
 
 "And how, bhikkhus, does the world end?
 
 "Dependent on the eye and visible forms, eye-knowing arises. The meeting of the
-three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends.
+three is contact. Contact is the condition for feeling. Feeling is the condition
+for ignorant wanting. When that very ignorant wanting completely fades and
+quenches, grasping quenches. When grasping quenches, becoming quenches. When
+becoming quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends.
 
 "Dependent on the ear and sounds, ear-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends.
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. When that very ignorant wanting completely fades and quenches,
+grasping quenches. When grasping quenches, becoming quenches. When becoming
+quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends.
 
 "Dependent on the nose and smells, nose-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends.
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. When that very ignorant wanting completely fades and quenches,
+grasping quenches. When grasping quenches, becoming quenches. When becoming
+quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends.
 
 "Dependent on the tongue and tastes, tongue-knowing arises. The meeting of the
-three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends.
+three is contact. Contact is the condition for feeling. Feeling is the condition
+for ignorant wanting. When that very ignorant wanting completely fades and
+quenches, grasping quenches. When grasping quenches, becoming quenches. When
+becoming quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends.
 
 "Dependent on the body and touchable things, body-knowing arises. The meeting of
-the three is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends.
+the three is contact. Contact is the condition for feeling. Feeling is the
+condition for ignorant wanting. When that very ignorant wanting completely fades
+and quenches, grasping quenches. When grasping quenches, becoming quenches. When
+becoming quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends.
 
 "Dependent on the mind and ideas, mind-knowing arises. The meeting of the three
-is contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-When that very ignorant wanting completely fades and quenches, grasping
-quenches.
-When grasping quenches, becoming quenches.
-When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
-That is how this whole heap of dissatisfaction quenches.
-This, bhikkhus, is how the world ends."
+is contact. Contact is the condition for feeling. Feeling is the condition for
+ignorant wanting. When that very ignorant wanting completely fades and quenches,
+grasping quenches. When grasping quenches, becoming quenches. When becoming
+quenches, birth quenches. When birth quenches, aging and dying, sorrow,
+lamentation, pain, distress, and despair quench. That is how this whole heap of
+dissatisfaction quenches. This, bhikkhus, is how the world ends."
 
 The fourth discourse is finished.
 
@@ -248,7 +194,7 @@ The fourth discourse is finished.
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -267,7 +213,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-44-loka-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `1392470f`
+- **Text last revised:** 2026-12-25 · body version `ecd9a0b5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.44) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -291,7 +237,7 @@ The fourth discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.

@@ -22,7 +22,7 @@
 So I heard. At one time the Buddha was staying among the Sakyans, near their
 town of Nagaraka.
 
-Then Venerable Ānanda went to the Buddha, bowed, sat to one side, and said:
+Then Venerable Ānanda went to the Buddha, bowed, sat down to one side, and said:
 
 "Bhante, good friendship, good companionship, and good fellowship are half of
 the holy life."

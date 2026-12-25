@@ -7,7 +7,7 @@
 
 *AN 7.16, the Aniccānupassī Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 630 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 680 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,75 +29,74 @@ point: one steady practice can carry a person all the way.
 
 ### Seven People Worthy of Gifts
 
-"Bhikkhus, there are these seven people who are worthy of offerings,
-hospitality, gifts, and reverential greeting, an unsurpassed field of merit for
-the world. What seven?
+"Bhikkhus, there are these seven people who are worthy of offerings, worthy of
+hospitality, worthy of gifts, worthy of reverential greeting, an unsurpassed
+field of benefit for the world. What seven?
 
 "Here, bhikkhus, someone lives contemplating impermanence in all that has been
 put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. With the wearing away of the outflows, they
-realize for themselves with higher knowing release of heart and release through
-discernment, both free of outflows. They enter and live in these releases here
-and now. This, bhikkhus, is the first person who is worthy of offerings,
-hospitality, gifts, and reverential greeting, an unsurpassed field of merit for
-the world.
+realize for themselves with direct knowledge, in this very life, the release of heart and the release through discernment that are free of outflows, and they
+enter them and live in them. This, bhikkhus, is the first person who is worthy
+of offerings, worthy of hospitality, worthy of gifts, worthy of reverential
+greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
 and fathom it with discernment. For them, the ending of the outflows and the
 ending of life come together, neither earlier nor later. This, bhikkhus, is the
-second person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+second person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna between one life and the next. This, bhikkhus,
-is the third person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna between one life and the next. This, bhikkhus,
+is the third person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna soon after being reborn. This, bhikkhus, is
-the fourth person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna soon after being reborn. This, bhikkhus, is
+the fourth person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna without extra effort. This, bhikkhus, is the
-fifth person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna without extra effort. This, bhikkhus, is the
+fifth person who is worthy of offerings, worthy of hospitality, worthy of gifts,
+worthy of reverential greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they reach final nibbāna with extra effort. This, bhikkhus, is the
-sixth person who is worthy of offerings, hospitality, gifts, and reverential
-greeting, an unsurpassed field of merit for the world.
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they reach final nibbāna with extra effort. This, bhikkhus, is the
+sixth person who is worthy of offerings, worthy of hospitality, worthy of gifts,
+worthy of reverential greeting, an unsurpassed field of benefit for the world.
 
 "Furthermore, bhikkhus, someone lives contemplating impermanence in all that has
 been put together. They recognize impermanence and experience impermanence,
 continuously, steadily, and without a break. They commit to it with the heart
-and fathom it with discernment. With the complete wearing away of the five lower
-fetters, they head upstream to Akaniṭṭha, the Highest Realm. This, bhikkhus, is
-the seventh person who is worthy of offerings, hospitality, gifts, and
-reverential greeting, an unsurpassed field of merit for the world.
+and fathom it with discernment. With the complete wearing away of the five lower fetters, they head upstream to Akaniṭṭha, the Highest Realm. This, bhikkhus, is
+the seventh person who is worthy of offerings, worthy of hospitality, worthy of
+gifts, worthy of reverential greeting, an unsurpassed field of benefit for the
+world.
 
-"These, bhikkhus, are the seven people who are worthy of offerings, hospitality,
-gifts, and reverential greeting, an unsurpassed field of merit for the world."
+"These, bhikkhus, are the seven people who are worthy of offerings, worthy of
+hospitality, worthy of gifts, worthy of reverential greeting, an unsurpassed
+field of benefit for the world."
 
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (11)</summary>
+<summary>Words used in this translation (10)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
@@ -107,8 +106,6 @@ The sixth discourse is finished.
 <dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>put together</dfn></dt>
@@ -129,7 +126,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Sattakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an7-16-aniccanupassi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c71ae665`
+- **Text last revised:** 2026-12-25 · body version `8fc80a59`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%207.16) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -149,7 +146,6 @@ The sixth discourse is finished.
 *[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.

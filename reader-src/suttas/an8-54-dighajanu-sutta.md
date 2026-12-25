@@ -7,7 +7,7 @@
 
 *AN 8.54, the Dīghajāṇu Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,155 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,204 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -33,115 +33,121 @@ collection for anyone living an ordinary life.
 
 ### The Setting
 
-At one time the Buddha was staying among the Koliyans, at a Koliyan town
-named Kakkarapatta. Then Dīghajāṇu the Koliyan went to the Buddha, bowed, and
-sat down to one side. Seated there, he said to the Buddha:
+At one time the Buddha was staying among the Koliyans, at a Koliyan town named
+Kakkarapatta. Then Dīghajāṇu the Koliyan went to the Buddha, bowed, and sat down
+to one side. Sitting to one side, Dīghajāṇu the Koliyan said to the Buddha:
 
 "Bhante, we are householders who enjoy sensual pleasures. We live at home
-crowded with children. We enjoy sandalwood from Kāsi, we wear garlands,
-scents, and makeup, and we accept gold and silver. Bhante, please teach us
-the Dhamma in a way that will lead to our welfare and happiness in this life,
-and to our welfare and happiness in the life to come."
+crowded with children. We enjoy sandalwood from Kāsi, we wear garlands, scents,
+and makeup, and we accept gold and silver. Bhante, please teach us the Dhamma in
+a way that will lead to our welfare and satisfaction in this life, and to our
+welfare and satisfaction in the life to come."
 
 ### Four Things for Welfare in This Life
 
-"Byagghapajja, four things lead to the welfare and happiness in this life of a
-son of good family. What four? Accomplishment in initiative, accomplishment in
-protection, good friendship, and balanced living.
+"These four things, Byagghapajja, lead to the welfare and satisfaction in this
+life of a son of good family. What four? Accomplishment in initiative,
+accomplishment in protection, good friendship, and balanced living.
 
-And what is accomplishment in initiative? Here, Byagghapajja, whatever work a
-son of good family earns his living by, whether farming, trade, raising
-cattle, archery, government service, or some other craft, he is skilled and
-tireless in it. He has the judgment to see how to go about it, and he is able
-to do it and to organize it. This is called accomplishment in initiative.
+And what, Byagghapajja, is accomplishment in initiative? Here, Byagghapajja,
+whatever work a son of good family earns his living by, whether farming, trade,
+raising cattle, archery, government service, or some other craft, he is skilled
+and tireless in it. He has the judgment to see how to go about it, and he is
+able to do it and to organize it. This, Byagghapajja, is called accomplishment
+in initiative.
 
-And what is accomplishment in protection? Byagghapajja, a son of good family
-has wealth gained by initiative and effort, built up by the strength of his
-arms, earned by the sweat of his brow, lawful and lawfully gained. He keeps it
-guarded and protected, thinking: 'How can I keep rulers and thieves from taking
-this wealth, fire from burning it, floods from sweeping it away, and unloved
-heirs from taking it?' This is called accomplishment in protection.
+And what, Byagghapajja, is accomplishment in protection? Here, Byagghapajja, a
+son of good family has wealth gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained. He keeps it guarded and protected, thinking: 'How can I keep rulers and
+thieves from taking this wealth, fire from burning it, floods from sweeping it
+away, and unloved heirs from taking it?' This, Byagghapajja, is called
+accomplishment in protection.
 
-And what is good friendship? Here, Byagghapajja, in whatever village or town
-a son of good family lives, he spends time with the householders or their
-children there, young or old, who are mature in good habits and accomplished
-in confidence, good habits, generosity, and discernment. He talks and discusses
-things with them. He learns from the confidence of those accomplished in
-confidence, from the good habits of those accomplished in good habits, from the
-generosity of those accomplished in generosity, and from the discernment of
-those accomplished in discernment. This is called good friendship.
+And what, Byagghapajja, is good friendship? Here, Byagghapajja, in whatever
+village or town a son of good family lives, he spends time with the householders
+or their children there, young or old, who are mature in good habits and
+accomplished in confidence, good habits, generosity, and discernment. He talks
+and discusses things with them. He learns from the confidence of those
+accomplished in confidence, from the good habits of those accomplished in good habits, from the generosity of those accomplished in generosity, and from the
+discernment of those accomplished in discernment. This, Byagghapajja, is called
+good friendship.
 
-And what is balanced living? Byagghapajja, a son of good family knows what
-comes in and what goes out, and lives in balance, neither extravagantly nor too
-frugally, thinking: 'In this way what comes in will exceed what goes out, and
-what goes out will not exceed what comes in.' Just as someone who weighs
-things, or their apprentice, holds up a scale and knows, 'It has dipped by this
-much, or risen by this much,' in the same way a son of good family knows what
-comes in and what goes out, and lives in balance, neither extravagantly nor too
-frugally, thinking: 'In this way what comes in will exceed what goes out, and
-what goes out will not exceed what comes in.'
-
-If a son of good family with a small income lives lavishly, people will say:
-'This son of good family eats up his wealth like someone eating figs.' If a
-son of good family with a large income lives meanly, people will say: 'This
-son of good family will die like a starving man.' But when a son of good
+And what, Byagghapajja, is balanced living? Here, Byagghapajja, a son of good
 family knows what comes in and what goes out, and lives in balance, neither
-extravagantly nor too frugally, thinking: 'In this way what comes in will
-exceed what goes out, and what goes out will not exceed what comes in,' this
-is called balanced living.
+extravagantly nor too frugally, thinking: 'In this way what comes in will exceed
+what goes out, and what goes out will not exceed what comes in.' Just as,
+Byagghapajja, someone who weighs things, or their apprentice, holds up a scale
+and knows, 'It has dipped by this much, or risen by this much,' in the same way,
+Byagghapajja, a son of good family knows what comes in and what goes out, and
+lives in balance, neither extravagantly nor too frugally, thinking: 'In this way
+what comes in will exceed what goes out, and what goes out will not exceed what
+comes in.'
+
+If, Byagghapajja, a son of good family with a small income lives lavishly,
+people will say: 'This son of good family eats up his wealth like someone eating
+figs.' And if, Byagghapajja, a son of good family with a large income lives
+meanly, people will say: 'This son of good family will die like a starving man.'
+But when, Byagghapajja, a son of good family knows what comes in and what goes
+out, and lives in balance, neither extravagantly nor too frugally, thinking: 'In
+this way what comes in will exceed what goes out, and what goes out will not
+exceed what comes in,' this, Byagghapajja, is called balanced living.
 
 ### Four Drains and Four Inlets
 
-Wealth gathered in this way has four drains: chasing women, drinking, gambling,
-and having bad friends, bad companions, and bad associates. Suppose there were
-a great reservoir with four inlets and four drains. If someone closed the
-inlets and opened the drains, and the rain did not fall properly, the
-reservoir could be expected to shrink, not grow. In the same way, wealth
-gathered in this way has four drains: chasing women, drinking, gambling, and
-having bad friends, bad companions, and bad associates.
+Wealth gathered in this way, Byagghapajja, has four drains: chasing women,
+drinking, gambling, and having bad friends, bad companions, and bad associates.
+Suppose, Byagghapajja, there were a great reservoir with four inlets and four
+drains. If someone closed the inlets and opened the drains, and the rain did not
+fall properly, that great reservoir, Byagghapajja, could be expected to shrink,
+not grow. In the same way, Byagghapajja, wealth gathered in this way has four
+drains: chasing women, drinking, gambling, and having bad friends, bad
+companions, and bad associates.
 
-Wealth gathered in this way has four inlets: not chasing women, not drinking,
-not gambling, and having good friends, good companions, and good associates.
-Suppose there were a great reservoir with four inlets and four drains. If
-someone opened the inlets and closed the drains, and the rain fell properly,
-the reservoir could be expected to grow, not shrink. In the same way, wealth
-gathered in this way has four inlets: not chasing women, not drinking, not
-gambling, and having good friends, good companions, and good associates.
+Wealth gathered in this way, Byagghapajja, has four inlets: not chasing women,
+not drinking, not gambling, and having good friends, good companions, and good
+associates. Suppose, Byagghapajja, there were a great reservoir with four inlets
+and four drains. If someone opened the inlets and closed the drains, and the
+rain fell properly, that great reservoir, Byagghapajja, could be expected to
+grow, not shrink. In the same way, Byagghapajja, wealth gathered in this way has
+four inlets: not chasing women, not drinking, not gambling, and having good
+friends, good companions, and good associates.
 
-Byagghapajja, these are the four things that lead to the welfare and happiness
-in this life of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in this life of a son of good family.
 
 ### Four Things for Welfare in the Life to Come
 
-Byagghapajja, four things lead to the welfare and happiness in the life to come
-of a son of good family. What four? Accomplishment in confidence,
-accomplishment in good habits, accomplishment in generosity, and accomplishment in
-discernment.
+These four things, Byagghapajja, lead to the welfare and satisfaction in the
+life to come of a son of good family. What four? Accomplishment in confidence,
+accomplishment in good habits, accomplishment in generosity, and accomplishment
+in discernment.
 
-And what is accomplishment in confidence? Byagghapajja, a son of good family
-has confidence. He places confidence in the awakening of the Tathāgata: 'So
-indeed is the Buddha — an arahant, perfectly and fully awakened, accomplished
-in knowledge and conduct, well-departed, knower of the world, unsurpassed guide
-for those to be tamed, teacher of gods and humans, awakened, blessed.' This is
-called accomplishment in confidence.
+And what, Byagghapajja, is accomplishment in confidence? Here, Byagghapajja, a
+son of good family has confidence. He places confidence in the awakening of the
+Tathāgata: 'So indeed is the Buddha: the arahant, the fully awakened Buddha,
+accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
+guide for those fit for training, teacher of gods and humans, awakened,
+blessed.' This, Byagghapajja, is called accomplishment in confidence.
 
-And what is accomplishment in good habits? Byagghapajja, a son of good family
-refrains from taking life, from taking what is not given, from sexual
-misconduct, from false speech, and from intoxicants that lead to heedlessness.
-This is called accomplishment in good habits.
+And what, Byagghapajja, is accomplishment in good habits? Here, Byagghapajja, a
+son of good family refrains from taking life, refrains from taking what is not
+given, refrains from sexual misconduct, refrains from false speech, and refrains
+from intoxicants that lead to heedlessness. This, Byagghapajja, is called
+accomplishment in good habits.
 
-And what is accomplishment in generosity? Byagghapajja, a son of good family
-lives at home with a heart free from the stain of stinginess. He is openhanded,
-glad to let go, responsive when asked, and glad to give and share. This is
-called accomplishment in generosity.
+And what, Byagghapajja, is accomplishment in generosity? Here, Byagghapajja, a
+son of good family lives at home with a heart free from the stain of stinginess.
+He is openhanded, glad to let go, responsive when asked, and glad to give and
+share. This, Byagghapajja, is called accomplishment in generosity.
 
-And what is accomplishment in discernment? Byagghapajja, a son of good family
-discerns. He has the discernment that leads to arising and passing away —
-noble, penetrating, rightly leading to the wearing away of dissatisfaction.
-This is called accomplishment in discernment.
+And what, Byagghapajja, is accomplishment in discernment? Here, Byagghapajja, a
+son of good family has discernment. He has the discernment that sees arising and
+passing away, noble and penetrating, rightly leading to the wearing away of
+dissatisfaction. This, Byagghapajja, is called accomplishment in discernment.
 
-Byagghapajja, these are the four things that lead to the welfare and happiness
-in the life to come of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in the life to come of a son of good family.
 
 ### Verses
 
@@ -160,11 +166,11 @@ in the life to come of a son of good family.
 <span class="verse-line">These eight things</span>
 <span class="verse-line">of a householder with confidence</span>
 <span class="verse-line">were proclaimed by the one truly named</span>
-<span class="verse-line verse-line--last">as bringing happiness in both worlds:</span>
+<span class="verse-line verse-line--last">as bringing satisfaction in both worlds:</span>
 {: .verse }
 
 <span class="verse-line">welfare in this life</span>
-<span class="verse-line">and happiness in the life to come.</span>
+<span class="verse-line">and satisfaction in the life to come.</span>
 <span class="verse-line">This is how, for householders,</span>
 <span class="verse-line verse-line--last">generosity and benefit grow."</span>
 {: .verse }
@@ -172,7 +178,7 @@ in the life to come of a son of good family.
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (16)</summary>
+<summary>Words used in this translation (17)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -198,6 +204,8 @@ The fourth discourse is finished.
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -214,7 +222,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-54-dighajanu-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `153d70e9`
+- **Text last revised:** 2026-12-25 · body version `c902a808`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -242,6 +250,7 @@ The fourth discourse is finished.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

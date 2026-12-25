@@ -44,6 +44,15 @@ source-audit calls, and edition notes that govern it.
 - It pairs with Ud 5.1, where the same king learns that everyone holds
   themselves dear, so no one should harm another.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `yoke oneself to evil` is now `yoke oneself to harm`.
+- `Happiness is not easy` is now `Satisfaction is not easy`.
+- `bbhanteb` is now `Bhante`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

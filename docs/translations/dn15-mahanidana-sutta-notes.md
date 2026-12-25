@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of DN 15 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of DN 15 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Dīghanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 2,841 Pali words.
 - Control surface: the repository's current term policy, especially
   `paṭiccasamuppāda`, `idappaccayatā`, `paccaya`, `jarāmaraṇa`, `jāti`,
   `bhava`, `upādāna`, `kāmupādāna`, `diṭṭhupādāna`, `sīlabbatupādāna`,
@@ -149,6 +152,26 @@ source-audit calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Ime dve dhammā dvayena vedanāya ekasamosaraṇā bhavanti` is `these two things,
+  as a pair, come together as one in feeling`. It had been `these two things
+  meet at the two aspects of feeling`, but the Pali says that the two kinds of
+  ignorant wanting meet in feeling.
+- The question whether it is fitting to delight in it is asked for all nine
+  places. It had been summed up as `the same pattern applies`.
+- The sentence `this is the way to understand how ...` is given at every step.
+- `Nibbāna` in `paccattaññeva parinibbāyati` is `personally reach final
+  nibbāna`.
+- The third feeling is `feeling that is neither unpleasant nor pleasant`. One
+  place still had `mixed feeling`, and the earlier notes above still name it.
+- `Pajā` is `generation`, `pāpaka` is `harmful`, and `deva` is `deva`. They had
+  been `population`, `bad`, and `god`.
+- `Ābhassarā` is `Streaming Radiance`, `Subhakiṇhā` is `Full Beauty`, as in MN
+  1.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -160,8 +183,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Governed wording left unchanged: `Not agitated, one personally reaches final
   nibbāna` and the final two-sided-release formula still switch generic
   pronouns; changing them safely requires a coordinated formula-family review.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

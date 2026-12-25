@@ -7,7 +7,7 @@
 
 *AN 4.67, the Ahirāja Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 364 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 363 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -28,7 +28,7 @@ Wish it well before you wish it away.
 
 ### A Bhikkhu Dies of a Snakebite
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. At that time in Sāvatthī a certain bhikkhu had been
 bitten by a snake and had died.
 
@@ -115,7 +115,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-67-ahiraja-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `762c605d`
+- **Text last revised:** 2026-12-25 · body version `c48761bd`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.67) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 9 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of MN 9 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 2,190 Pali words.
 - Control surface: the repository's current term policy, especially
   `samma-ditthi`, `ditthi`, `ariyasavaka`, `aveccappasada`, `pajanati`,
   `akusala`, `akusala-mula`, `kusala`, `kusala-mula`, `lobha`, `dosa`,
@@ -131,6 +134,19 @@ source-audit calls, and edition notes that govern it.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Each of the sixteen ways to right view now has the full question and the full
+  answer. The earlier version gave the frame once for twelve links and added
+  `The same right-view frame applies` in its own words.
+- `Amoha` is `non-delusion`. It had been `clarity`.
+- `Kāyasaṅkhāra`, `vacīsaṅkhāra`, and `cittasaṅkhāra` are `what puts the body
+  together`, `what puts speech together`, and `what puts the heart together`, as
+  in SN 12.2. This text had `mental putting things together` for the heart.
+- `Veramaṇī` is `refraining from`. A noble disciple is `they`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -142,8 +158,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Governed wording left unchanged: `whose view has become direct` and the
   repeated liberation refrain remain controlled formula language and were not
   paraphrased for local smoothness.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

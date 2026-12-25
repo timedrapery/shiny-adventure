@@ -24,15 +24,15 @@ As he sat there, he said to the Buddha:
 
 "Bhante, there are these three kinds of scent whose scent goes only with the
 wind, not against the wind. What three? The scent of roots, the scent of
-heartwood, and the scent of flowers. These, bhante, are the three kinds of
-scent whose scent goes only with the wind, not against the wind. Bhante, is
-there any kind of scent whose scent goes with the wind, goes against the wind,
-and goes both with and against the wind?"
+heartwood, and the scent of flowers. These, Bhante, are the three kinds of scent
+whose scent goes only with the wind, not against the wind. Bhante, is there any
+kind of scent whose scent goes with the wind, goes against the wind, and goes
+both with and against the wind?"
 
 "There is, Ānanda, a kind of scent whose scent goes with the wind, goes
 against the wind, and goes both with and against the wind."
 
-"But bhante, what kind of scent is it whose scent goes with the wind, goes
+"But Bhante, what kind of scent is it whose scent goes with the wind, goes
 against the wind, and goes both with and against the wind?"
 
 "Here, Ānanda, in a village or a town, a woman or a man has gone for refuge to

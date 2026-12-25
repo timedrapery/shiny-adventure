@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of SN 54.11 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through `scripts/vri_source.py`.
   204 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 54.11 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 204 Pali words.
 - The Pali gives the first five steps and the last one, and marks the rest
   with `…pe…`. The English keeps the gap. MN 118 has all sixteen steps.
 - Control surfaces: MN 118 for the breathing steps; MN 1 for the trainee and
@@ -43,13 +46,33 @@ source-audit calls, and edition notes that govern it.
   the outflows. For a person who has finished, it is a good way to live.
 - It pairs with MN 118, which gives the whole practice step by step.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: all sixteen steps are given, with the wording of MN
+  118.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `wanderers of other sects` is now `wanderers of other traditions`.
+- `came out of seclusion` is now `came out of retreat`.
+- The description of the arahant has the wording of MN 1.
+- The closing line of the VRI text, `The first discourse is finished.`, is
+  added.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-23.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

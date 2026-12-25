@@ -7,7 +7,7 @@
 
 *SN 22.26, the Assāda Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 551 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 556 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,7 +36,7 @@ had seen all three sides of all five heaps as they really are.
 
 At Sāvatthī, the Buddha said:
 
-"Bhikkhus, before my awakening, while I was still unawakened but intent on
+"Before my awakening, bhikkhus, while I was still unawakened but intent on
 awakening, this thought arose in me:
 
 ### The Question
@@ -51,7 +51,7 @@ is the danger in it, and what is the escape from it?'
 
 ### The Answer
 
-"Then this thought arose in me:
+"Then, bhikkhus, this thought arose in me:
 
 'The satisfaction and gladness that arise dependent on form: this is the
 gratification in form. That form is impermanent, dissatisfying, and subject
@@ -72,8 +72,7 @@ dissatisfying, and subject to change: this is the danger in recognition.
 The removal of desire and passion for recognition, the abandoning of desire
 and passion for recognition: this is the escape from recognition.
 
-The satisfaction and gladness that arise dependent on putting-together
-activities: this is the gratification in putting-together activities. That
+The satisfaction and gladness that arise dependent on putting-together activities: this is the gratification in putting-together activities. That
 putting-together activities are impermanent, dissatisfying, and subject to
 change: this is the danger in putting-together activities. The removal of
 desire and passion for putting-together activities, the abandoning of desire
@@ -88,18 +87,17 @@ the escape from knowing.'
 
 ### The Buddha's Declaration
 
-"As long as I did not directly know, as they really are, the gratification in
-these five grasped-at heaps as gratification, the danger in them as danger, and
-the escape from them as escape, I did not claim unsurpassed full awakening in
-the world with its devas, Māras, and Brahmās, in this generation with its
-renunciants and brahmins, its rulers and its people.
+"As long as I did not directly know, bhikkhus, as they have come to be, the
+gratification in these five grasped-at heaps as gratification, the danger in
+them as danger, and the escape from them as escape, I did not claim unsurpassed
+full awakening in the world with its devas, Māras, and Brahmās, in this
+generation with its renunciants and brahmins, its devas and humans.
 
-But when I directly knew, as they really are, the gratification in these five
-grasped-at heaps as gratification, the danger in them as danger, and the escape
-from them as escape, then I did claim unsurpassed full awakening in the world
-with its devas, Māras, and Brahmās, in this generation with its renunciants
-and
-brahmins, its rulers and its people.
+But when I directly knew, bhikkhus, as they have come to be, the gratification
+in these five grasped-at heaps as gratification, the danger in them as danger,
+and the escape from them as escape, then I did claim unsurpassed full awakening
+in the world with its devas, Māras, and Brahmās, in this generation with its
+renunciants and brahmins, its devas and humans.
 
 Knowledge and seeing arose in me:
 
@@ -125,7 +123,7 @@ The fifth discourse is finished.
 <dt><dfn>escape</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
@@ -158,7 +156,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-26-assada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `bc0f5f5c`
+- **Text last revised:** 2026-12-25 · body version `bb9c3c08`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.26) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -176,10 +174,11 @@ The fifth discourse is finished.
 
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
+*[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.

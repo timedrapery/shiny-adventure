@@ -9,6 +9,9 @@ calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 7 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of MN 7 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,051 Pali words.
 - Control surface: the repository's current term policy, especially `citta`,
   `kilesa`, `upakkilesa`, `aveccappasada`, `saddha`, `pasada`, `buddha`,
   `dhamma`, `sangha`, `sila`, `metta`, `karuna`, `mudita`, `upekkha`, and
@@ -117,6 +120,26 @@ calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The sixteen corruptions are written out in full three times. The earlier
+  version shortened the third list.
+- `Kālakā` are the dark grains that are picked out of the rice. The earlier
+  version said that they were left in.
+- `Pītimanassa kāyo passambhati` is `the body relaxes`, and `atthaveda` is
+  `inspiration in the meaning`, as in AN 11.12.
+- `Puñña` is `benefit`. It had been `merit`.
+- The river is `Bāhukā` in the prose. The verses are unchanged.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -128,8 +151,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Governed wording left unchanged: the divine-abiding cadence and `There is an
   escape beyond this field reached by recognition` remain family-level review
   points rather than local opportunities for paraphrase.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

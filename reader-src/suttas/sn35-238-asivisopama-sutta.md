@@ -7,7 +7,7 @@
 
 *SN 35.238, the Āsīvisopama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 911 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 987 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,14 +27,14 @@ and the far shore is nibbāna.
 
 ### The Man Who Fled
 
-"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom.
-Then a man would come along who wants to live and does not want to die, who
-wants happiness and recoils from pain. People would say to him: 'Mister, these
-four vipers of fierce heat and deadly venom must be lifted up from time to
-time, bathed from time to time, fed from time to time, and put to rest from
-time to time. Mister, whenever any one of these four vipers of fierce heat and
-deadly venom becomes angry, you will meet with death or with deadly pain.
-Mister, do what you have to do.'
+"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom. Then
+a man would come along who wants to live and does not want to die, who wants
+satisfaction and recoils from pain. People would say to him: 'Mister, these four
+vipers of fierce heat and deadly venom must be lifted up from time to time,
+bathed from time to time, fed from time to time, and put to rest from time to
+time. Mister, whenever any one of these four vipers of fierce heat and deadly
+venom becomes angry, you will meet with death or with deadly pain. Mister, do
+what you have to do.'
 
 Then, bhikkhus, that man, afraid of the four vipers of fierce heat and deadly
 venom, would flee this way or that. People would say to him: 'Mister, these
@@ -61,8 +61,7 @@ venom, afraid of the five murderous enemies, afraid of the sixth killer, the
 intimate with a raised sword, afraid of the bandits who raid villages, would
 flee this way or that. He would see a great stretch of water. The near shore
 is dangerous and frightening, and the far shore is safe and free of fear. But
-there is no ferryboat and no bridge for going from the near shore to the far
-shore.
+there is no ferryboat and no bridge for going from the near shore to the far shore.
 
 Then, bhikkhus, it would occur to that man: 'This is a great stretch of water.
 The near shore is dangerous and frightening, and the far shore is safe and
@@ -85,8 +84,7 @@ meaning here.
 the four great elements, the earth element, the water element, the fire
 element, and the air element.
 
-'Five murderous enemies': bhikkhus, this is a name for the five grasped-at
-heaps, that is, the form grasped-at heap, the feeling grasped-at heap, the
+'Five murderous enemies': bhikkhus, this is a name for the five grasped-at heaps, that is, the form grasped-at heap, the feeling grasped-at heap, the
 recognition grasped-at heap, the putting-together-activities grasped-at heap,
 and the knowing grasped-at heap.
 
@@ -95,9 +93,15 @@ for relishing and passion.
 
 'An empty village': bhikkhus, this is a name for the six internal sense gates.
 Bhikkhus, if a wise, competent, intelligent person examines it by way of the
-eye, it appears vacant, hollow, and empty. If they examine it by way of the
-ear, the nose, the tongue, the body, or the mind, it appears vacant, hollow,
-and empty.
+eye, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the ear, it appears vacant, hollow, and
+empty. Bhikkhus, if a wise, competent, intelligent person examines it by way of
+the nose, it appears vacant, hollow, and empty. Bhikkhus, if a wise, competent,
+intelligent person examines it by way of the tongue, it appears vacant, hollow,
+and empty. Bhikkhus, if a wise, competent, intelligent person examines it by way
+of the body, it appears vacant, hollow, and empty. Bhikkhus, if a wise,
+competent, intelligent person examines it by way of the mind, it appears vacant,
+hollow, and empty.
 
 'Bandits who raid villages': bhikkhus, this is a name for the six external
 sense fields. Bhikkhus, the eye is struck by agreeable and disagreeable
@@ -129,7 +133,7 @@ a name for the arahant."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (27)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -146,7 +150,7 @@ The first discourse is finished.
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>flood</dfn></dt>
 <dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
 <dt><dfn>form</dfn></dt>
@@ -183,6 +187,8 @@ The first discourse is finished.
 <dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 </dl>
 </details>
 
@@ -191,7 +197,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-238-asivisopama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `1c3fe218`
+- **Text last revised:** 2026-12-25 · body version `1c3aaa3a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.238) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -213,7 +219,7 @@ The first discourse is finished.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
@@ -232,3 +238,4 @@ The first discourse is finished.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

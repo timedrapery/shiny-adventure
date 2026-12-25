@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of AN 3.136 as segmented in SuttaCentral's
   Bilara data (`an3.136:1.1` to `an3.136:1.16`), fetched from the upstream
   Bilara root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of AN 3.136 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
+  `scripts/vri_source.py`. 97 Pali words.
 - Control surfaces: SN 12.20 for the frame (`uppādā vā ... tathāgatānaṁ
   anuppādā vā tathāgatānaṁ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā`
   and the seven verbs of teaching), and the formula records `aniccā
@@ -65,14 +68,24 @@ source-audit calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The frame uses the same words as SN 12.20: `When he has awakened to it and
+  broken through to it`. The earlier version said `Once he has`.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `an3.136:1.1` to `an3.136:1.16` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

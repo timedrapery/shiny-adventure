@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 99 Translation Notes](mn99-subha-sutta-notes.md)
 - Source basis: the Pali text of MN 99 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `gahaṭṭha` is rendered
   `householder`; `pabbajita` is rendered `renunciant`; `nīvaraṇa` is rendered
   `hindrance`; `jhāna` is rendered `mental theme`; `mettā` is rendered
@@ -20,552 +21,610 @@
 
 ### The Setting
 
-So I heard.
-
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-At that time the student Subha, Todeyya's son, was staying in Sāvatthī in the
-house of a certain householder on some business.
+At that time Subha the student, Todeyya's son, was staying in Sāvatthī, at the
+home of a certain householder, on some business. Then Subha the student,
+Todeyya's son, said to the householder at whose home he was staying:
 
-Then Subha said to that householder:
-
-"Householder, I have heard that Sāvatthī is not without arahants. Which
+"I have heard, householder, that Sāvatthī is not without arahants. Which
 renunciant or brahmin should we visit today?"
 
-"Sir, the Buddha is staying near Sāvatthī, in Jeta's Grove, in
-Anāthapiṇḍika's monastery. Visit the Buddha."
+"Sir, the Buddha is staying near Sāvatthī, in Jeta's Grove, Anāthapiṇḍika's
+monastery. Visit the Buddha, sir."
 
-Agreeing with that householder, Subha went to the Buddha. When he arrived, he
-exchanged greetings with the Buddha. When the polite and courteous talk was
-finished, he sat down to one side and said to the Buddha:
+Subha the student, Todeyya's son, agreed with that householder. He went to the
+Buddha and exchanged greetings with him. When the friendly and polite
+conversation was over, he sat down to one side. Sitting to one side, Subha the
+student, Todeyya's son, said to the Buddha:
 
-### Householders and Renunciates
+### Householders and Renunciants
 
-"Master Gotama, the brahmins say:
+"Master Gotama, the brahmins say: 'A householder succeeds in what is right,
+good, and wholesome. A renunciant does not succeed in what is right, good, and
+wholesome.' What does Master Gotama say about this?"
 
-'A householder succeeds in this wholesome Dhamma. A renunciate does not
-succeed in this wholesome Dhamma.'
+"On this point, student, I speak by analyzing. I do not speak one-sidedly. I do
+not praise wrong practice, student, in a householder or in a renunciant. For
+when a householder or a renunciant practices wrongly, student, then because of
+their wrong practice they do not succeed in what is right, good, and wholesome.
+I praise right practice, student, in a householder or in a renunciant. For when
+a householder or a renunciant practices rightly, student, then because of their
+right practice they succeed in what is right, good, and wholesome."
 
-What does Master Gotama say about this?"
+### Work With Many or Few Responsibilities
 
-"On this point, student, I analyze. I do not speak one-sidedly.
+"Master Gotama, the brahmins say: 'The work of household life, with its many
+responsibilities, many duties, many claims, and many undertakings, bears great
+fruit. The work of the renunciant life, with its few responsibilities, few
+duties, few claims, and few undertakings, bears little fruit.' What does Master
+Gotama say about this?"
 
-I do not praise wrong practice in either householders or renunciates. Because
-of wrong practice, neither householders nor renunciates succeed in this
-wholesome Dhamma.
+"On this point too, student, I speak by analyzing. I do not speak one-sidedly.
 
-I praise right practice in both householders and renunciates. Because of right
-practice, both householders and renunciates succeed in this wholesome Dhamma."
+There is work, student, with many responsibilities, many duties, many claims,
+and many undertakings, that bears little fruit when it fails.
 
-### Work With Many Or Few Responsibilities
+There is work, student, with many responsibilities, many duties, many claims,
+and many undertakings, that bears great fruit when it succeeds.
 
-"Master Gotama, the brahmins say:
+There is work, student, with few responsibilities, few duties, few claims, and
+few undertakings, that bears little fruit when it fails.
 
-'The work of household life has many responsibilities, many duties, many
-claims, and many undertakings, so it bears great fruit. The work of the
-renunciate has few responsibilities, few duties, few claims, and few
-undertakings, so it does not bear great fruit.'
+There is work, student, with few responsibilities, few duties, few claims, and
+few undertakings, that bears great fruit when it succeeds.
 
-What does Master Gotama say about this?"
+And what work, student, with many responsibilities, many duties, many claims,
+and many undertakings, bears little fruit when it fails? Farming is work,
+student, with many responsibilities, many duties, many claims, and many
+undertakings, that bears little fruit when it fails.
 
-"On this point too, student, I analyze. I do not speak one-sidedly.
+And what work, student, with many responsibilities, many duties, many claims,
+and many undertakings, bears great fruit when it succeeds? Farming, again, is
+work, student, with many responsibilities, many duties, many claims, and many
+undertakings, that bears great fruit when it succeeds.
 
-Some work has many responsibilities, many duties, many claims, and many
-undertakings, and when it fails it bears little fruit.
+And what work, student, with few responsibilities, few duties, few claims, and
+few undertakings, bears little fruit when it fails? Trade is work, student, with
+few responsibilities, few duties, few claims, and few undertakings, that bears
+little fruit when it fails.
 
-Some work has many responsibilities, many duties, many claims, and many
-undertakings, and when it succeeds it bears great fruit.
+And what work, student, with few responsibilities, few duties, few claims, and
+few undertakings, bears great fruit when it succeeds? Trade, again, is work,
+student, with few responsibilities, few duties, few claims, and few
+undertakings, that bears great fruit when it succeeds.
 
-Some work has few responsibilities, few duties, few claims, and few
-undertakings, and when it fails it bears little fruit.
+Just as farming is work with many responsibilities, many duties, many claims,
+and many undertakings, that bears little fruit when it fails, in the same way,
+student, the work of household life is work with many responsibilities, many
+duties, many claims, and many undertakings, that bears little fruit when it
+fails.
 
-Some work has few responsibilities, few duties, few claims, and few
-undertakings, and when it succeeds it bears great fruit.
+Just as farming is work with many responsibilities, many duties, many claims,
+and many undertakings, that bears great fruit when it succeeds, in the same way,
+student, the work of household life is work with many responsibilities, many
+duties, many claims, and many undertakings, that bears great fruit when it
+succeeds.
 
-And what is work with many responsibilities, many duties, many claims, and
-many undertakings that, when it fails, bears little fruit? Farming.
+Just as trade is work with few responsibilities, few duties, few claims, and few
+undertakings, that bears little fruit when it fails, in the same way, student,
+the work of the renunciant life is work with few responsibilities, few duties,
+few claims, and few undertakings, that bears little fruit when it fails.
 
-And what is work with many responsibilities, many duties, many claims, and
-many undertakings that, when it succeeds, bears great fruit? Farming.
+Just as trade is work with few responsibilities, few duties, few claims, and few
+undertakings, that bears great fruit when it succeeds, in the same way, student,
+the work of the renunciant life is work with few responsibilities, few duties,
+few claims, and few undertakings, that bears great fruit when it succeeds."
 
-And what is work with few responsibilities, few duties, few claims, and few
-undertakings that, when it fails, bears little fruit? Trade.
+### The Brahmins' Five Things
 
-And what is work with few responsibilities, few duties, few claims, and few
-undertakings that, when it succeeds, bears great fruit? Trade.
-
-Student, household life is like farming: it carries many responsibilities, and
-when it fails it bears little fruit, but when it succeeds it bears great
-fruit.
-
-The renunciate life is like trade: it carries few responsibilities, and when
-it fails it bears little fruit, but when it succeeds it bears great fruit."
-
-### The Brahmins' Five Grounds
-
-"Master Gotama, the brahmins lay down five things for making merit and for
+"Master Gotama, the brahmins lay down five things for making benefit and for
 succeeding in what is wholesome."
 
-"If you do not mind, tell this assembly about them."
+"If it is no trouble for you, student, please tell this assembly the five things
+that the brahmins lay down for making benefit and for succeeding in what is
+wholesome."
 
-"Not at all, Master Gotama, when you or someone like you is sitting here."
+"It is no trouble for me, Master Gotama, when you, or someone like you, is
+sitting here."
 
-"Master Gotama, the brahmins lay down truth as the first thing for making
-merit and for succeeding in what is wholesome. They lay down austerity as the
-second. They lay down chaste conduct as the third. They lay down recitation as
-the fourth. They lay down generosity as the fifth. These are the five things
-that the brahmins lay down for making merit and for succeeding in what is
-wholesome. What does Master Gotama say about this?"
+"Then speak, student."
 
-"Student, is there even one brahmin who says:
+"Truth, Master Gotama, is the first thing that the brahmins lay down for making
+benefit and for succeeding in what is wholesome.
 
-'I declare the result of these five things after realizing it for myself by
-direct knowing'?"
+Austerity, Master Gotama, is the second thing that the brahmins lay down for
+making benefit and for succeeding in what is wholesome.
 
-"No, Master Gotama."
+The holy life, Master Gotama, is the third thing that the brahmins lay down for
+making benefit and for succeeding in what is wholesome.
 
-"Is there even one teacher of the brahmins, or a teacher's teacher, or anyone
-back through seven generations of teachers, who says:
+Recitation, Master Gotama, is the fourth thing that the brahmins lay down for
+making benefit and for succeeding in what is wholesome.
 
-'I declare the result of these five things after realizing it for myself by
-direct knowing'?"
+Generosity, Master Gotama, is the fifth thing that the brahmins lay down for
+making benefit and for succeeding in what is wholesome.
 
-"No, Master Gotama."
+These, Master Gotama, are the five things that the brahmins lay down for making
+benefit and for succeeding in what is wholesome. What does Master Gotama say
+about this?"
 
-"What about the ancient brahmin seers, namely Aṭṭhaka, Vāmaka, Vāmadeva,
-Vessāmitta, Yamadaggi, Aṅgīrasa, Bhāradvāja, Vāseṭṭha, Kassapa, and Bhagu, the
-authors and transmitters of the hymns that were composed, recited, and handed
-down in ancient times, and that the brahmins today still recite and teach?
-Did even they say:
-
-'We declare the result of these five things after realizing it for ourselves
-by direct knowing'?"
+"But is there, student, among the brahmins even one brahmin who says: 'I declare
+the result of these five things, and I have realized it for myself with direct
+knowledge'?"
 
 "No, Master Gotama."
 
-"So, student, it turns out that there is not even one brahmin, nor anyone back
-through seven generations of teachers, nor even the ancient brahmin seers,
-who says:
+"But is there, student, among the brahmins even one teacher, or one teacher's
+teacher, back to the seventh generation of teachers, who says: 'I declare the
+result of these five things, and I have realized it for myself with direct
+knowledge'?"
 
-'We declare the result of these five things after realizing it for ourselves
-by direct knowing.'
+"No, Master Gotama."
 
-Suppose there were a line of blind men, each holding on to the one in front.
-The first does not see, the middle does not see, and the last does not see.
-In the same way, student, the statement of the brahmins seems to me like a
-line of blind men. The first does not see, the middle does not see, and the
-last does not see."
+"But what about the ancient seers of the brahmins, the makers of the hymns and
+the teachers of the hymns, whose ancient hymns, once sung, taught, and
+collected, the brahmins of today still sing and still speak, speaking what was
+spoken and reciting what was recited, namely Aṭṭhaka, Vāmaka, Vāmadeva,
+Vessāmitta, Yamataggi, Aṅgīrasa, Bhāradvāja, Vāseṭṭha, Kassapa, and Bhagu? Did
+even they say, student: 'We declare the result of these five things, and we have
+realized it for ourselves with direct knowledge'?"
 
-### The Blind-From-Birth Simile
+"No, Master Gotama."
 
-When this was said, Subha, Todeyya's son, became angry and displeased because
-the Buddha had compared the brahmins to a line of blind men. Criticizing and
-taunting the Buddha, he said:
+"So it turns out, student, that among the brahmins there is not even one brahmin
+who says: 'I declare the result of these five things, and I have realized it for
+myself with direct knowledge.' Among the brahmins there is not even one teacher,
+or one teacher's teacher, back to the seventh generation of teachers, who says:
+'I declare the result of these five things, and I have realized it for myself
+with direct knowledge.' And the ancient seers of the brahmins, the makers of the
+hymns and the teachers of the hymns, whose ancient hymns, once sung, taught, and
+collected, the brahmins of today still sing and still speak, speaking what was
+spoken and reciting what was recited, namely Aṭṭhaka, Vāmaka, Vāmadeva,
+Vessāmitta, Yamataggi, Aṅgīrasa, Bhāradvāja, Vāseṭṭha, Kassapa, and Bhagu: even
+they did not say: 'We declare the result of these five things, and we have
+realized it for ourselves with direct knowledge.'
 
-"The renunciant Gotama will be shown up!
+Suppose, student, there were a line of blind men, each holding on to the next.
+The first one does not see, the middle one does not see, and the last one does
+not see. In the same way, student, what the brahmins say turns out, I think, to
+be like a line of blind men. The first one does not see, the middle one does not
+see, and the last one does not see."
 
-Master Gotama, the brahmin Pokkharasāti Opamañña of the Subhaga grove says:
+### The Person Blind From Birth
 
-'This is exactly how it is with some renunciants and brahmins who claim a
-distinction in knowledge and vision beyond the human, worthy of the noble
-ones. Their statement turns out to be only laughable, only a name, empty and
-hollow. For how could a human being know, see, or directly realize a
-distinction in knowledge and vision beyond the human, worthy of the noble
-ones? That is not possible.'"
+When this was said, Subha the student, Todeyya's son, was angry and displeased
+at the Buddha's comparison with a line of blind men. He scolded the Buddha, he
+disparaged the Buddha, and he spoke of the Buddha himself, thinking: 'The
+renunciant Gotama will be shown up.' He said to the Buddha:
 
-"Student, does the brahmin Pokkharasāti Opamañña of the Subhaga grove know the
-minds of all those renunciants and brahmins by encompassing them with his own
-mind?"
+"Master Gotama, the brahmin Pokkharasāti, of the Opamañña clan, from the Subhaga
+grove, says: 'In just this way some renunciants and brahmins here claim a
+distinction in knowledge and vision that is worthy of the noble ones and beyond
+the human. What they say turns out to be only laughable, turns out to be only a
+name, turns out to be only empty, turns out to be only hollow. For how could
+someone who is human know, see, or realize a distinction in knowledge and vision
+that is worthy of the noble ones and beyond the human? That is not possible.'"
 
-"Master Gotama, Pokkharasāti does not even know the mind of his own servant
-girl Puṇṇikā by encompassing it with his mind. How then could he know the
-minds of all those renunciants and brahmins?"
+"But does the brahmin Pokkharasāti, of the Opamañña clan, from the Subhaga
+grove, student, discern the hearts of all renunciants and brahmins by
+encompassing them with his own heart?"
 
-"Suppose, student, a man blind from birth could not see dark and bright
-forms, nor blue forms, nor yellow forms, nor red forms, nor crimson forms. He
-could not see level ground and uneven ground. He could not see the stars, the
-moon, or the sun. He might say:
+"Master Gotama, the brahmin Pokkharasāti, of the Opamañña clan, from the Subhaga
+grove, does not discern by encompassing it with his own heart even the heart of
+Puṇṇikā, his own slave woman. How then could he discern the hearts of all
+renunciants and brahmins by encompassing them with his own heart?"
 
-'There are no dark and bright forms, and nobody sees them. There are no blue
-forms, no yellow forms, no red forms, or crimson forms. There is no level
-ground and no uneven ground. There are no stars, no moon, and no sun. I do not
-know these things. I do not see these things.
-Therefore they do not exist.'
+"Suppose, student, there were a person blind from birth. They would not see dark
+and bright forms. They would not see blue forms. They would not see yellow
+forms. They would not see red forms. They would not see crimson forms. They
+would not see level and uneven ground. They would not see the stars. They would
+not see the moon and the sun. And they said: 'There are no dark and bright
+forms, and there is no one who sees them. There are no blue forms, and there is
+no one who sees them. There are no yellow forms, and there is no one who sees
+them. There are no red forms, and there is no one who sees them. There are no
+crimson forms, and there is no one who sees them. There is no level and uneven
+ground, and there is no one who sees it. There are no stars, and there is no one
+who sees them. There is no moon and no sun, and there is no one who sees them.
+I do not know this. I do not see this. Therefore it does not exist.' Speaking
+like this, student, would they be speaking rightly?"
 
-Would he be speaking rightly?"
+"No, Master Gotama. There are dark and bright forms, and there are those who see
+them. There are blue forms, and there are those who see them. There are yellow
+forms, and there are those who see them. There are red forms, and there are
+those who see them. There are crimson forms, and there are those who see them.
+There is level and uneven ground, and there are those who see it. There are the
+stars, and there are those who see them. There are the moon and the sun, and
+there are those who see them. 'I do not know this. I do not see this. Therefore
+it does not exist': speaking like this, Master Gotama, they would not be
+speaking rightly."
 
-"No, Master Gotama. There are dark and bright forms, and someone who sees
-them. There are blue forms, yellow forms, red forms, crimson forms, level
-ground and uneven ground, stars, moon, and sun, and someone who sees them. So
-it would not be right to say: 'I do not know them. I do not see them.
-Therefore they do not exist.'"
+"In the same way, student, the brahmin Pokkharasāti, of the Opamañña clan, from
+the Subhaga grove, is blind and without eyes. That he could know, see, or
+realize a distinction in knowledge and vision that is worthy of the noble ones
+and beyond the human: that is not possible.
 
-"In the same way, student, Pokkharasāti Opamañña of the Subhaga grove is blind
-and without sight. It is impossible for him to know, see, or directly realize
-a distinction in knowledge and vision beyond the human, worthy of the noble
-ones.
+What do you think, student? There are the wealthy notables among the brahmins of
+Kosala, namely the brahmin Caṅkī, the brahmin Tārukkha, the brahmin
+Pokkharasāti, the brahmin Jāṇussoṇi, and your father Todeyya. Which is better
+for them: to speak in agreement with what is generally accepted, or not in
+agreement with it?"
 
-What do you think, student? Among those wealthy Kosalan brahmins, namely
-Caṅkī, Tārukkha, Pokkharasāti, Jānussoṇi, and your father Todeyya, which is
-better: speech that is in agreement or speech that is not in agreement?"
+"In agreement with it, Master Gotama."
 
-"Speech that agrees, Master Gotama."
+"Which is better for them: to speak after thinking it over, or without thinking
+it over?"
 
-"Which is better: speech that is considered or speech that is inconsiderate?"
+"After thinking it over, Master Gotama."
 
-"Speech that is considered, Master Gotama."
+"Which is better for them: to speak after reflecting, or without reflecting?"
 
-"Which is better: speech spoken after reflection or speech spoken without
-reflection?"
+"After reflecting, Master Gotama."
 
-"Speech spoken after reflection, Master Gotama."
+"Which is better for them: to speak what is beneficial, or what is not
+beneficial?"
 
-"Which is better: beneficial speech or useless speech?"
+"What is beneficial, Master Gotama."
 
-"Beneficial speech, Master Gotama."
+"What do you think, student? If that is so, did the brahmin Pokkharasāti, of the
+Opamañña clan, from the Subhaga grove, speak in agreement with what is generally
+accepted, or not in agreement with it?"
 
-"What do you think, student? If that is so, did Pokkharasāti Opamañña of the
-Subhaga grove speak in agreement or not in agreement?"
+"Not in agreement with it, Master Gotama."
 
-"Not in agreement, Master Gotama."
+"Did he speak after thinking it over, or without thinking it over?"
 
-"Did he speak in a considered way or an inconsiderate way?"
+"Without thinking it over, Master Gotama."
 
-"In an inconsiderate way, Master Gotama."
+"Did he speak after reflecting, or without reflecting?"
 
-"Did he speak after reflection or without reflection?"
+"Without reflecting, Master Gotama."
 
-"Without reflection, Master Gotama."
+"Did he speak what is beneficial, or what is not beneficial?"
 
-"Did he speak beneficially or uselessly?"
-
-"Uselessly, Master Gotama."
+"What is not beneficial, Master Gotama."
 
 ### The Five Hindrances
 
-"Student, there are these five hindrances. What five? Wishful thinking, which
-is thinking about how you want things to be different from how they are right
-now; angry thinking; depressive thinking; anxious thinking; and doubtful
-thinking. These are the five hindrances.
+"There are these five hindrances, student. What five? The hindrance of wishful
+thinking, the hindrance of angry thinking, the hindrance of depressive thinking,
+the hindrance of anxious thinking, and the hindrance of doubtful thinking.
+These, student, are the five hindrances.
 
-Pokkharasāti Opamañña of the Subhaga grove is wrapped up, shut in, flooded
-over, and covered by these five hindrances. It is impossible for him to
-know, see, or directly realize a distinction in knowledge and vision beyond
-the human, worthy of the noble ones.
+By these five hindrances, student, the brahmin Pokkharasāti, of the Opamañña
+clan, from the Subhaga grove, is hemmed in, shut in, covered over, and wrapped
+up. That he could know, see, or realize a distinction in knowledge and vision
+that is worthy of the noble ones and beyond the human: that is not possible.
 
-There are these five kinds of sensual stimulation. What five? Visible forms
-knowable by the eye, sounds knowable by the ear, smells knowable by the nose,
-tastes knowable by the tongue, and tangibles knowable by the body that are
-likable, attractive, agreeable, pleasing, tied to sensuality, and passion
-stirring. These are the five kinds of sensual stimulation.
+There are these five strands of sensuality, student. What five?
 
-Pokkharasāti Opamañña of the Subhaga grove enjoys these five kinds of sensual
-stimulation while tied to them, infatuated with them, sunk into them, blind to
-the danger in them, and not understanding the escape from them. It is
-impossible for him to know, see, or directly realize a distinction in
-knowledge and vision beyond the human, worthy of the noble ones."
+- visible forms known by the eye that are wished for, loved, agreeable,
+  delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
 
-### Delight Apart From Sensuality
+These, student, are the five strands of sensuality.
 
-"What do you think, student? Which fire would have the better flame, color,
-and radiance: one burning dependent on grass and wood as fuel, or one burning
-without depending on grass and wood as fuel?"
+Tied to these five strands of sensuality, student, infatuated with them, and
+absorbed in them, the brahmin Pokkharasāti, of the Opamañña clan, from the
+Subhaga grove, enjoys them without seeing the danger in them and without
+discerning the escape from them. That he could know, see, or realize a
+distinction in knowledge and vision that is worthy of the noble ones and beyond
+the human: that is not possible.
 
-"Master Gotama, if it were possible for a fire to burn without depending on
-grass and wood as fuel, that fire would have the better flame, color, and
-radiance."
+### Joy Apart From Sensuality
 
-"But, student, apart from one with psychic power, that is impossible.
+"What do you think, student? A fire might burn depending on a fuel of grass and
+wood, or a fire might burn without any fuel of grass and wood. Which fire would
+have flame, color, and radiance?"
 
-Just as a fire burns dependent on grass and wood as fuel, in the same way I
-speak of the delight that depends on the five kinds of sensual stimulation.
+"If it were possible, Master Gotama, for a fire to burn without any fuel of
+grass and wood, that fire would have flame, color, and radiance."
 
-And just as a fire burns without depending on grass and wood as fuel, in the
-same way I speak of the delight that is apart from sensuality and apart from
-unwholesome things.
+"It is impossible, student, it cannot happen, that a fire would burn without any
+fuel of grass and wood, except through someone with psychic power.
 
-And what is the delight that is apart from sensuality and apart from
-unwholesome things?
+Just as a fire burns depending on a fuel of grass and wood, student, so, I say,
+is the joy that depends on the five strands of sensuality. Just as a fire burns
+without any fuel of grass and wood, student, so, I say, is the joy that is apart
+from sensuality and apart from unwholesome things.
 
-Student, a bhikkhu, quite secluded from sensuality, secluded from unwholesome
-things, enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion. This too is
-delight apart from sensuality and apart from unwholesome things.
+And what, student, is the joy that is apart from sensuality and apart from
+unwholesome things? Here, student, quite secluded from sensuality, secluded from
+unwholesome things, a bhikkhu enters and remains in the first mental theme, with
+thinking and pondering, and with joy and satisfaction born of seclusion. This
+too, student, is a joy that is apart from sensuality and apart from unwholesome
+things.
 
-Again, with the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with joy and satisfaction born of
-collectedness. This too is delight apart from sensuality and apart from
-unwholesome things."
+Again, student, with the subsiding of thinking and pondering, with inner clarity
+and singleness of heart, a bhikkhu enters and remains in the second mental
+theme, without thinking and pondering, with joy and satisfaction born of
+collectedness. This too, student, is a joy that is apart from sensuality and
+apart from unwholesome things.
 
-### A Sixth Ground For Merit
+### A Sixth Ground for Making Benefit
 
-"Of those five things that the brahmins lay down for making merit and for
-succeeding in what is wholesome, which do they say bears the greatest fruit?"
+"Of the five things, student, that the brahmins lay down for making benefit and
+for succeeding in what is wholesome, which one do the brahmins lay down as
+bearing the greatest fruit for making benefit and for succeeding in what is
+wholesome?"
 
-"Generosity, Master Gotama."
+"Of the five things, Master Gotama, that the brahmins lay down for making
+benefit and for succeeding in what is wholesome, generosity is the one that the
+brahmins lay down as bearing the greatest fruit for making benefit and for
+succeeding in what is wholesome."
 
-"What do you think, student? Suppose a brahmin were preparing a great
-sacrifice. Then two brahmins came wanting to take part in it. One of them
-might think:
+"What do you think, student? Suppose a certain brahmin here had a great
+sacrifice prepared. Then two brahmins came along, thinking: 'We will take part
+in the great sacrifice of the brahmin so-and-so.' One of these brahmins thinks:
+'Oh, if only I alone would get the best seat, the best water, and the best food
+in the dining hall. If only no other brahmin would get the best seat, the best
+water, and the best food in the dining hall.' But it is possible, student, that
+the other brahmin gets the best seat, the best water, and the best food in the
+dining hall, and that this brahmin does not get the best seat, the best water,
+and the best food in the dining hall. Thinking, 'The other brahmin gets the best
+seat, the best water, and the best food in the dining hall. I do not get the
+best seat, the best water, and the best food in the dining hall,' he is angry
+and displeased. What result, student, do the brahmins lay down for this?"
 
-'If only I myself would get the best seat, the best water, and the best
-serving of food in the dining hall, and no other brahmin would get them.'
+"Master Gotama, the brahmins do not give a gift in this way, thinking: 'Let
+someone else be angry and displeased because of this.' The brahmins give a gift
+only out of care."
 
-But it may happen that another brahmin gets the best seat, the best water, and
-the best serving of food in the dining hall. Then he thinks:
+"If that is so, student, then this is a sixth ground for making benefit for the
+brahmins: what is done out of care."
 
-'Another brahmin gets the best seat, the best water, and the best serving of
-food, while I do not.'
+"If that is so, Master Gotama, then this is a sixth ground for making benefit
+for the brahmins: what is done out of care."
 
-So he becomes angry and displeased.
+### Found More Among Renunciants
 
-What result do the brahmins lay down for that?"
+"The five things, student, that the brahmins lay down for making benefit and for
+succeeding in what is wholesome: where do you see these five things more, among
+householders or among renunciants?"
 
-"Master Gotama, brahmins do not give gifts thinking:
+"The five things, Master Gotama, that the brahmins lay down for making benefit
+and for succeeding in what is wholesome: I see these five things much among
+renunciants and little among householders.
 
-'Let another become angry and displeased because of this.'
+For a householder, Master Gotama, has many responsibilities, many duties, many
+claims, and many undertakings, and is not someone who constantly and steadily
+speaks the truth. But a renunciant, Master Gotama, has few responsibilities, few
+duties, few claims, and few undertakings, and is someone who constantly and
+steadily speaks the truth.
 
-Rather, they give only out of care."
+For a householder, Master Gotama, has many responsibilities, many duties, many
+claims, and many undertakings, and is not someone who constantly and steadily
+lives austerely. But a renunciant, Master Gotama, has few responsibilities, few
+duties, few claims, and few undertakings, and is someone who constantly and
+steadily lives austerely.
 
-"If that is so, student, then this becomes a sixth ground for making merit for
-the brahmins: what is of the nature of care."
+For a householder, Master Gotama, has many responsibilities, many duties, many
+claims, and many undertakings, and is not someone who constantly and steadily
+lives the holy life. But a renunciant, Master Gotama, has few responsibilities,
+few duties, few claims, and few undertakings, and is someone who constantly and
+steadily lives the holy life.
 
-"If that is so, Master Gotama, then this becomes a sixth ground for making
-merit for the brahmins: what is of the nature of care."
+For a householder, Master Gotama, has many responsibilities, many duties, many
+claims, and many undertakings, and is not someone who constantly and steadily
+recites much. But a renunciant, Master Gotama, has few responsibilities, few
+duties, few claims, and few undertakings, and is someone who constantly and
+steadily recites much.
 
-### Found More Among Renunciates
+For a householder, Master Gotama, has many responsibilities, many duties, many
+claims, and many undertakings, and is not someone who constantly and steadily
+gives much. But a renunciant, Master Gotama, has few responsibilities, few
+duties, few claims, and few undertakings, and is someone who constantly and
+steadily gives much.
 
-"Of those five things that the brahmins lay down for making merit and for
-succeeding in what is wholesome, where do you see them more often, among
-householders or among renunciates?"
+The five things, Master Gotama, that the brahmins lay down for making benefit
+and for succeeding in what is wholesome: I see these five things much among
+renunciants and little among householders."
 
-"Master Gotama, of those five things that the brahmins lay down for making
-merit and for succeeding in what is wholesome, I see them more often among
-renunciates and only a little among householders.
+### Requisites of the Heart
 
-For a householder has many responsibilities, many duties, many claims, and
-many undertakings, and is not constantly and consistently truthful. But a
-renunciate has few responsibilities, few duties, few claims, and few
-undertakings, and is constantly and consistently truthful.
+"The five things, student, that the brahmins lay down for making benefit and for
+succeeding in what is wholesome, I call the requisites of the heart, that is,
+for developing a heart that is without enmity and without ill will.
 
-A householder is not constantly and consistently austere, living by chaste
-conduct, devoted to recitation, and abundant in generosity. But a renunciate
-is constantly and consistently austere, living by chaste conduct, devoted to
-recitation, and abundant in generosity.
+Here, student, a bhikkhu is someone who speaks the truth. Thinking, 'I am
+someone who speaks the truth,' they find inspiration in the meaning, find
+inspiration in the Dhamma, and find an actively happy state connected with the
+Dhamma. That actively happy state connected with what is wholesome I call a
+requisite of the heart, that is, for developing a heart that is without enmity
+and without ill will.
 
-So of those five things that the brahmins lay down for making merit and for
-succeeding in what is wholesome, I see them more often among renunciates and
-only a little among householders."
+Again, student, a bhikkhu is someone who lives austerely. Thinking, 'I am
+someone who lives austerely,' they find inspiration in the meaning, find
+inspiration in the Dhamma, and find an actively happy state connected with the
+Dhamma. That actively happy state connected with what is wholesome I call a
+requisite of the heart, that is, for developing a heart that is without enmity
+and without ill will.
 
-### Supports For A Free Mind
+Again, student, a bhikkhu is someone who lives the holy life. Thinking, 'I am
+someone who lives the holy life,' they find inspiration in the meaning, find
+inspiration in the Dhamma, and find an actively happy state connected with the
+Dhamma. That actively happy state connected with what is wholesome I call a
+requisite of the heart, that is, for developing a heart that is without enmity
+and without ill will.
 
-"Student, I call those five things that the brahmins lay down for making merit
-and for succeeding in what is wholesome supports of the mind for
-developing a mind free of enmity and ill will.
+Again, student, a bhikkhu is someone who recites much. Thinking, 'I am someone
+who recites much,' they find inspiration in the meaning, find inspiration in the
+Dhamma, and find an actively happy state connected with the Dhamma. That
+actively happy state connected with what is wholesome I call a requisite of the
+heart, that is, for developing a heart that is without enmity and without ill
+will.
 
-Student, a bhikkhu is truthful. Thinking, 'I am truthful,' he gains a sense of
-the meaning, a sense of the Dhamma, and gladness connected with the Dhamma.
-That gladness connected with what is wholesome, I call a support of the mind for
-developing a mind free of enmity and ill will.
+Again, student, a bhikkhu is someone who gives much. Thinking, 'I am someone who
+gives much,' they find inspiration in the meaning, find inspiration in the
+Dhamma, and find an actively happy state connected with the Dhamma. That
+actively happy state connected with what is wholesome I call a requisite of the
+heart, that is, for developing a heart that is without enmity and without ill
+will.
 
-Again, a bhikkhu is austere. Thinking, 'I am austere,' he gains a sense of the
-meaning, a sense of the Dhamma, and gladness connected with the Dhamma. That
-gladness connected with what is wholesome, I call a support of the mind for
-developing a mind free of enmity and ill will.
+The five things, student, that the brahmins lay down for making benefit and for
+succeeding in what is wholesome, I call the requisites of the heart, that is,
+for developing a heart that is without enmity and without ill will."
 
-Again, a bhikkhu lives by chaste conduct. Thinking, 'I live by chaste
-conduct,' he gains a sense of the meaning, a sense of the Dhamma, and gladness
-connected with the Dhamma. That gladness connected with what is wholesome, I
-call a support of the mind for developing a mind free of enmity and ill will.
+### The Path to Company With Brahmā
 
-Again, a bhikkhu is devoted to recitation. Thinking, 'I am devoted to
-recitation,' he gains a sense of the meaning, a sense of the Dhamma, and
-gladness connected with the Dhamma. That gladness connected with what is
-wholesome, I call a support of the mind for developing a mind free of enmity
-and ill will.
+When this was said, Subha the student, Todeyya's son, said to the Buddha:
 
-Again, a bhikkhu is abundant in generosity. Thinking, 'I am abundant in
-generosity,' he gains a sense of the meaning, a sense of the Dhamma, and
-gladness connected with the Dhamma. That gladness connected with what is
-wholesome, I call a support of the mind for developing a mind free of enmity
-and ill will.
+"I have heard, Master Gotama: 'The renunciant Gotama knows the path to company
+with Brahmā.'"
 
-So, student, I call those five things that the brahmins lay down for making
-merit and for succeeding in what is wholesome supports of the mind for
-developing a mind free of enmity and ill will."
+"What do you think, student? Is the village of Naḷakāra near here? Is the
+village of Naḷakāra not far from here?"
 
-### The Path To Company With Divinity
+"Yes, sir. The village of Naḷakāra is near here. The village of Naḷakāra is not
+far from here."
 
-When this was said, Subha said to the Buddha:
+"What do you think, student? Suppose there were a person here who was born and
+raised in the village of Naḷakāra. As soon as they had left the village of
+Naḷakāra, people asked them the path to the village of Naḷakāra. Would that
+person, who was born and raised in the village of Naḷakāra, be slow to answer or
+be confused when asked the path to the village of Naḷakāra?"
 
-"Master Gotama, I have heard:
+"No, Master Gotama. Why is that? Because that person, Master Gotama, was born
+and raised in the village of Naḷakāra. They know well all the paths to the
+village of Naḷakāra."
 
-'The renunciant Gotama knows the path to company with divinity.'"
+"That person, student, who was born and raised in the village of Naḷakāra, might
+be slow to answer or be confused when asked the path to the village of Naḷakāra.
+But the Tathāgata would never be slow to answer or be confused when asked about
+the Brahmā world or about the method of practice leading to the Brahmā world. I
+discern Brahmā, student, and the Brahmā world, and the method of practice
+leading to the Brahmā world. And I discern how someone has practiced who is
+reborn in the Brahmā world."
 
-"What do you think, student? Is the village of Naḷakāra near here, not far
-from here?"
+"I have heard, Master Gotama: 'The renunciant Gotama teaches the path to company
+with Brahmā.' It would be good if Master Gotama taught me the path to company
+with Brahmā."
 
-"Yes, Master Gotama, the village of Naḷakāra is near here, not far from here."
+"Then listen, student, and pay close attention. I will speak."
 
-"What do you think, student? Suppose someone was born and raised in Naḷakāra.
-If people asked them the road to Naḷakāra as soon as they had left the village,
-would they hesitate or be confused?"
-
-"No, Master Gotama."
-
-"Why is that?"
-
-"Because they were born and raised in Naḷakāra. They know all the roads to
-Naḷakāra well."
-
-"Student, although there might be hesitation or confusion in that person when
-asked the road to Naḷakāra, there is no hesitation or confusion in the Tathāgata
-when asked about the realm of divinity or the method of practice leading to the
-realm of divinity.
-
-Student, I know divinity, I know the realm of divinity, and I know the method of
-practice that leads to the realm of divinity. And I know who is reborn in the
-realm of divinity by practicing in that way."
-
-"Master Gotama, I have heard:
-
-'The renunciant Gotama teaches the path to company with divinity.'
-
-May Master Gotama teach me that path to company with divinity."
-
-"Then listen, student, and attend carefully. I will speak."
-
-"Yes, Master Gotama," Subha replied.
+"Yes, sir," Subha the student, Todeyya's son, replied.
 
 The Buddha said this:
 
-### The Four Divine Abidings
+### The Four Immeasurable Abidings
 
-"And what, student, is the path to company with divinity?
+"And what, student, is the path to company with Brahmā?
 
-Student, a bhikkhu pervades one direction with a heart filled with
-friendliness, then the second, then the third, then the fourth. In the same
-way above, below, across, everywhere, for all as for themselves, they keep
-pervading the entire world with a heart filled with friendliness: vast,
-expansive, measureless, without enmity and without ill will.
+Here, student, a bhikkhu pervades one direction with a heart filled with
+friendliness, then the second, then the third, then the fourth. In the same way
+above, below, across, everywhere, for all as for themselves, they keep pervading
+the entire world with a heart filled with friendliness: vast, expansive,
+measureless, without enmity and without ill will. When the release of heart
+through friendliness has been developed in this way, student, no limited action
+is left over there, no limited action stays there.
 
-When the release of heart through friendliness has been developed in this
-way, any action measured out in a limited way does not remain there and does not
-persist there.
+Just as a strong conch-blower, student, could easily make themselves heard in
+the four directions, in the same way, student, when the release of heart through
+friendliness has been developed in this way, no limited action is left over
+there, no limited action stays there. This too, student, is the path to company
+with Brahmā.
 
-Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through friendliness has been developed in this way, any action measured
-out in a limited way does not remain there and does not persist there.
-
-This too is a path to company with divinity.
-
-Again, a bhikkhu pervades one direction with a heart filled with kindness
-toward others, then the second, then the third, then the fourth. In the same
-way above, below, across, everywhere, for all as for themselves, they keep
+Again, student, a bhikkhu pervades one direction with a heart filled with
+kindness toward others, then the second, then the third, then the fourth. In the
+same way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with kindness toward others:
-vast, expansive, measureless, without enmity and without ill will.
+vast, expansive, measureless, without enmity and without ill will. When the
+release of heart through kindness toward others has been developed in this way,
+student, no limited action is left over there, no limited action stays there.
 
-When the release of heart through kindness toward others has been developed
-in this way, any action measured out in a limited way does not remain there and
-does not persist there.
+Just as a strong conch-blower, student, could easily make themselves heard in
+the four directions, in the same way, student, when the release of heart through
+kindness toward others has been developed in this way, no limited action is left
+over there, no limited action stays there. This too, student, is the path to
+company with Brahmā.
 
-Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of
-heart through kindness toward others has been developed in this way, any action
-measured out in a limited way does not remain there and does not persist
-there.
+Again, student, a bhikkhu pervades one direction with a heart filled with
+gladness for others, then the second, then the third, then the fourth. In the
+same way above, below, across, everywhere, for all as for themselves, they keep
+pervading the entire world with a heart filled with gladness for others: vast,
+expansive, measureless, without enmity and without ill will. When the release of
+heart through gladness for others has been developed in this way, student, no
+limited action is left over there, no limited action stays there.
 
-This too is a path to company with divinity.
+Just as a strong conch-blower, student, could easily make themselves heard in
+the four directions, in the same way, student, when the release of heart through
+gladness for others has been developed in this way, no limited action is left
+over there, no limited action stays there. This too, student, is the path to
+company with Brahmā.
 
-Again, a bhikkhu pervades one direction with a heart filled with gladness for
-others, then the second, then the third, then the fourth. In the same way above,
-below, across, everywhere, for all as for themselves, they keep pervading the
-entire world with a heart filled with gladness for others: vast, expansive,
-measureless, without enmity and without ill will.
-
-When the release of heart through gladness for others has been developed in this
-way, any action measured out in a limited way does not remain there and does not
-persist there.
-
-Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of heart
-through gladness for others has been developed in this way, any action measured
-out in a limited way does not remain there and does not persist there.
-
-This too is a path to company with divinity.
-
-Again, a bhikkhu pervades one direction with a heart filled with dynamic
-balance, then the second, then the third, then the fourth. In the same way
-above, below, across, everywhere, for all as for themselves, they keep
+Again, student, a bhikkhu pervades one direction with a heart filled with
+dynamic balance, then the second, then the third, then the fourth. In the same
+way above, below, across, everywhere, for all as for themselves, they keep
 pervading the entire world with a heart filled with dynamic balance: vast,
-expansive, measureless, without enmity and without ill will.
+expansive, measureless, without enmity and without ill will. When the release of
+heart through dynamic balance has been developed in this way, student, no
+limited action is left over there, no limited action stays there.
 
-When the release of heart through dynamic balance has been developed in this
-way, any action measured out in a limited way does not remain there and does not
-persist there.
-
-Suppose there were a strong conch-blower who could make himself heard in the
-four directions without difficulty. In the same way, when the release of heart
-through dynamic balance has been developed in this way, any action measured out
-in a limited way does not remain there and does not persist there.
-
-This too is a path to company with divinity."
+Just as a strong conch-blower, student, could easily make themselves heard in
+the four directions, in the same way, student, when the release of heart through
+dynamic balance has been developed in this way, no limited action is left over
+there, no limited action stays there. This too, student, is the path to company
+with Brahmā."
 
 ### Refuge
 
-When this was said, Subha said to the Buddha:
+When this was said, Subha the student, Todeyya's son, said to the Buddha:
 
-"Excellent, Master Gotama! Excellent, Master Gotama!
-
-Just as if someone were to set upright what had been overturned, reveal what
-was hidden, point out the way to someone who was lost, or hold up an oil lamp
-in the dark so that those with eyes could see forms, so too Master Gotama has
-made the Dhamma clear in many ways.
-
-I go for refuge to Master Gotama, to the Dhamma, and to the Saṅgha of
+"Excellent, Master Gotama! Excellent, Master Gotama! Just as if someone were to
+set upright what had been overturned, reveal what was hidden, point out the way
+to someone who was lost, or hold up an oil lamp in the dark so that those with
+eyes could see forms, so too Master Gotama has made the Dhamma clear in many
+ways. I go for refuge to Master Gotama, to the Dhamma, and to the Saṅgha of
 bhikkhus. Let Master Gotama remember me as a lay follower who has gone for
 refuge from this day for life.
 
-Now, Master Gotama, we will go. We have many duties and much to do."
+Well now, Master Gotama, we must go. We have many duties and much to do."
 
-"Then go, student, when you think it is time."
+"Please go, student, when you are ready."
 
-Then Subha, Todeyya's son, delighted in and approved of what the Buddha had
-said, got up from his seat, bowed to the Buddha, kept him on his right, and
-left.
+Then Subha the student, Todeyya's son, was glad and welcomed what the Buddha had
+said. He got up from his seat, bowed to the Buddha, walked around him with his
+right side toward him, and left.
 
-### Jānussoṇi's Praise
+### Jāṇussoṇi's Praise
 
-At that time the brahmin Jānussoṇi was driving out of Sāvatthī in the middle
-of the day in an all-white chariot drawn by white mares. He saw Subha,
-Todeyya's son, coming in the distance and said:
+At that time the brahmin Jāṇussoṇi was driving out of Sāvatthī in the middle of
+the day, in an all-white chariot drawn by mares. The brahmin Jāṇussoṇi saw Subha
+the student, Todeyya's son, coming in the distance and said to him:
 
-"Well then, where is Master Bhāradvāja coming from in the middle of the day?"
+"Well now, where is Master Bhāradvāja coming from in the middle of the day?"
 
-"Good man, I have just come from the presence of the renunciant Gotama."
+"I am coming, sir, from the renunciant Gotama."
 
-"What do you think, Master Bhāradvāja? Do you consider the renunciant Gotama
-wise in his clarity of understanding?"
+"What do you think, Master Bhāradvāja, of the renunciant Gotama's clarity of
+discernment? Is he wise, do you think?"
 
-"Good man, who am I to know the clarity of the renunciant Gotama's
-understanding? Anyone who knew it would have to be like him."
+"Who am I, sir, to know the renunciant Gotama's clarity of discernment? Surely
+only someone like him could know the renunciant Gotama's clarity of
+discernment."
 
 "Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
-"Good man, who am I to praise the renunciant Gotama? He is praised by those who
-are praised as the best among gods and humans.
+"Who am I, sir, to praise the renunciant Gotama? Praised by the praised is
+Master Gotama, the best among devas and humans. And the five things, sir, that
+the brahmins lay down for making benefit and for succeeding in what is
+wholesome, the renunciant Gotama calls the requisites of the heart, that is, for
+developing a heart that is without enmity and without ill will."
 
-And those five things that the brahmins lay down for making merit and for
-succeeding in what is wholesome, the renunciant Gotama says are supports of the
-mind for developing a mind free of enmity and ill will."
+When this was said, the brahmin Jāṇussoṇi got down from his all-white chariot
+drawn by mares, arranged his upper robe over one shoulder, raised his joined
+hands toward the Buddha, and spoke this inspired saying:
 
-When this was said, Jānussoṇi got down from his all-white chariot, arranged
-his upper robe over one shoulder, extended his joined palms toward the Buddha,
-and exclaimed:
+"It is a gain for King Pasenadi of Kosala, a great gain for King Pasenadi of
+Kosala, that the Tathāgata, the arahant, the fully awakened Buddha, lives in his
+realm."
 
-"Lucky is King Pasenadi of Kosala, very lucky is King Pasenadi of Kosala, in
-whose realm the Tathāgata lives, the arahant, the rightly self-awakened
-Buddha!"
+The ninth discourse is finished.

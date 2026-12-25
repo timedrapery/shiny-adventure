@@ -77,6 +77,17 @@ source-audit calls, and edition notes that govern it.
   and too little. The quail similes show the balance: grip too hard and the
   bird dies; too loosely and it flies away.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Satisfied, Venerable Anuruddha was delighted with what the Buddha` is now
+  `Venerable Anuruddha was glad and welcomed what the Buddha`.
+- `alms round` is now `almsround`.
+- `Please, Bhante, out of kindness, would the Buddha` is now `Please, Bhante,
+  out of care, would the Buddha`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

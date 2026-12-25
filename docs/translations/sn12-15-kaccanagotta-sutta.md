@@ -6,8 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 12.15 Translation Notes](sn12-15-kaccanagotta-sutta-notes.md)
-- Source basis: the Pali text of SN 12.15 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 12. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).15 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `sammādiṭṭhi` is rendered `right
   view`; `atthitā` is rendered `the view of existence`; `natthitā` is rendered
   `the view of non-existence`; `upādāna` is rendered `grasping`;
@@ -27,57 +28,85 @@
 
 At Sāvatthī.
 
-Then Venerable Kaccānagotta went to the Buddha, bowed, sat to one side,
-and said: "Bhante, they speak of 'right view, right view.' How far does right
-view extend?"
+Then Venerable Kaccānagotta went to the Buddha, bowed, and sat down to one side.
+Sitting to one side, Venerable Kaccānagotta said to the Buddha: "Bhante, they
+speak of 'right view, right view.' In what way, Bhante, is there right view?"
 
 ### Right View
 
-"Kaccāna, this world mostly relies on two opposing views: that things exist and
-that they do not. But for someone who truly sees the arising of the world with
-right discernment, the view of non-existence regarding the world does not occur.
-And for someone who truly sees the quenching of the world with right
-discernment, the view of existence regarding the world does not occur.
+"This world, Kaccāna, for the most part depends on two things: on the view of
+existence and on the view of non-existence.
 
-This world is for the most part bound by approach, grasping, and insistence. But
-someone who — with regard to all that approach, grasping, fixation of the heart,
-insistence, and underlying tendency — does not approach, does not grasp, does
-not fixate on 'my self': they have no doubt or uncertainty. What arises is just
-dissatisfaction arising; what ceases is just dissatisfaction ceasing. Their
-knowledge of this is independent of others.
+But for someone who sees the arising of the world, Kaccāna, with right
+discernment as it has come to be, the view of non-existence regarding the world
+does not occur. And for someone who sees the quenching of the world, Kaccāna,
+with right discernment as it has come to be, the view of existence regarding the
+world does not occur.
 
-This far, Kaccāna, is right view.
+This world, Kaccāna, is for the most part bound by approaching, grasping, and
+insisting. But this person does not approach that approaching and grasping, that
+fixing of the heart, that insisting and underlying tendency. They do not grasp
+it, and they do not fix on it: 'This is my self.' They have no doubt and no
+uncertainty that what arises is just dissatisfaction arising, and what ceases is
+just dissatisfaction ceasing. Their knowledge of this does not depend on others.
+
+In this way, Kaccāna, there is right view.
 
 ### The Two Extremes and the Middle
 
-'All exists' — this is one extreme. 'All does not exist' — this is the second
-extreme. Without approaching either of these two extremes, the Tathāgata
-teaches the Dhamma by the middle:
+'Everything exists': this, Kaccāna, is one extreme. 'Everything does not exist':
+this is the second extreme. Without approaching either of these two extremes,
+Kaccāna, the Tathāgata teaches the Dhamma by the middle:
 
 Ignorance is the condition for putting things together.
-Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, sorrow, lamentation, pain,
-distress, and despair to arise.
-This is how this entire mass of dissatisfaction originates.
 
-With the remainderless fading and quenching of ignorance, putting things
-together ceases. With the quenching of putting things together, knowing ceases.
-With the quenching of knowing, name-and-form ceases. With the quenching of
-name-and-form, the six sense gates cease. With the quenching of the six sense
-gates, contact ceases. With the quenching of contact, feeling ceases.
-With the quenching of feeling, ignorant wanting ceases. With the
-quenching of ignorant wanting, grasping ceases. With the quenching of
-grasping, becoming ceases. With the quenching of becoming, birth
-ceases. With the quenching of birth, aging and dying, sorrow, lamentation,
-pain, distress, and despair cease.
-This is how this entire mass of dissatisfaction ceases.
+Putting things together is the condition for knowing.
+
+Knowing is the condition for name-and-form.
+
+Name-and-form is the condition for the six sense gates.
+
+The six sense gates are the condition for contact.
+
+Contact is the condition for feeling.
+
+Feeling is the condition for ignorant wanting.
+
+Ignorant wanting is the condition for grasping.
+
+Grasping is the condition for becoming.
+
+Becoming is the condition for birth.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
+
+That is how this whole heap of dissatisfaction comes to arise.
+
+But when ignorance completely fades and quenches, putting things together
+quenches.
+
+When putting things together quenches, knowing quenches.
+
+When knowing quenches, name-and-form quenches.
+
+When name-and-form quenches, the six sense gates quench.
+
+When the six sense gates quench, contact quenches.
+
+When contact quenches, feeling quenches.
+
+When feeling quenches, ignorant wanting quenches.
+
+When ignorant wanting quenches, grasping quenches.
+
+When grasping quenches, becoming quenches.
+
+When becoming quenches, birth quenches.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
+
+That is how this whole heap of dissatisfaction quenches."
 
 The fifth discourse is finished.

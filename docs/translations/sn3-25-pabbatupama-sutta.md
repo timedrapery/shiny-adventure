@@ -77,9 +77,23 @@ having conquered a great sphere of the earth, have battles fought with
 elephants. But when aging and dying are closing in, Bhante, those elephant
 battles have no footing and no scope.
 
-"They have battles fought with horses, with chariots, and with foot soldiers.
-But when aging and dying are closing in, Bhante, those battles with foot
-soldiers have no footing and no scope.
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with horses.
+But when aging and dying are closing in, Bhante, those horse battles have no
+footing and no scope.
+
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with chariots.
+But when aging and dying are closing in, Bhante, those chariot battles have no
+footing and no scope.
+
+"Bhante, kings, ruling nobles anointed on the head, drunk with the pride of
+power, consumed by greed for sensuality, secure in their country, who live
+having conquered a great sphere of the earth, have battles fought with foot
+soldiers. But when aging and dying are closing in, Bhante, those battles with
+foot soldiers have no footing and no scope.
 
 "In this royal court, Bhante, there are ministers and counselors who can divide
 enemies when they come, by counsel. But when aging and dying are closing in,

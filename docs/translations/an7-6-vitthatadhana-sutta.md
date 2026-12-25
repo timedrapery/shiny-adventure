@@ -27,10 +27,10 @@ wealth of discernment.
 
 And what, bhikkhus, is the wealth of confidence? Here, bhikkhus, a noble
 disciple has confidence. They place confidence in the awakening of the
-Tathāgata: 'So indeed is the Buddha — an arahant, perfectly and fully
-awakened, accomplished in knowledge and conduct, well-departed, knower of the
-world, unsurpassed guide for those to be tamed, teacher of gods and humans,
-awakened, blessed.' This, bhikkhus, is called the wealth of confidence.
+Tathāgata: 'That Blessed One is the arahant, the fully awakened Buddha,
+accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
+guide for those fit for training, teacher of gods and humans, awakened,
+blessed.' This, bhikkhus, is called the wealth of confidence.
 
 And what, bhikkhus, is the wealth of good habits? Here, bhikkhus, a noble
 disciple refrains from taking life, from taking what is not given, from sexual

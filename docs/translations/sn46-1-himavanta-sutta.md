@@ -4,7 +4,9 @@
 
 - Companion translator notes:
   [SN 46.1 Translation Notes](sn46-1-himavanta-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
+- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
+  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
+  (VRI).
 - `sīla` is `good habits`, and the English repeats `relying on`
   for `nissāya` on both sides of the simile, as the Pali does.
 - `mahantatta vepulatta` is `greatness and fullness` in both halves. The pair
@@ -21,43 +23,47 @@
 
 ### Growing Big Enough for the Ocean
 
-At Sāvatthī.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, relying on the Himalaya, the king of mountains, nāgas grow in body
-and gather strength. Once they have grown in body and gathered strength
-there, they go down into the little pools. From the little pools they go down
-into the big pools. From the big pools they go down into the small rivers.
-From the small rivers they go down into the great rivers. From the great
-rivers they go down into the sea, the great ocean. And there they come to
-greatness and fullness in body.
+"Relying on the Himalaya, bhikkhus, the king of mountains, nāgas grow in body
+and gather strength. When they have grown in body and gathered strength there,
+they go down into the little pools. From the little pools they go down into the
+big pools. From the big pools they go down into the small rivers. From the small
+rivers they go down into the great rivers. From the great rivers they go down
+into the sea, the great ocean. There they come to greatness and fullness in
+body.
 
-Bhikkhus, in just the same way, a bhikkhu who relies on good habits and
-is established in good habits, developing the seven awakening factors and cultivating
-them, reaches greatness and fullness in qualities.
+In the same way, bhikkhus, a bhikkhu, relying on good habits, established in
+good habits, develops the seven awakening factors, cultivates the seven
+awakening factors, and reaches greatness and fullness in qualities.
 
-And how does a bhikkhu who relies on good habits and is established in good habits,
-developing the seven awakening factors and cultivating them, reach greatness
-and fullness in qualities?
+And how, bhikkhus, does a bhikkhu, relying on good habits, established in good
+habits, develop the seven awakening factors, cultivate the seven awakening
+factors, and reach greatness and fullness in qualities?
 
-Bhikkhus, a bhikkhu develops:
+Here, bhikkhus, a bhikkhu develops the remembering awakening factor, based on
+seclusion, based on fading, based on quenching, culminating in relinquishment.
 
-- the remembering awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the discernment-of-qualities awakening factor, based on seclusion, based on
-  fading, based on quenching, culminating in relinquishment;
-- the energy awakening factor, based on seclusion, based on fading, based on
-  quenching, culminating in relinquishment;
-- the joy awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the relaxation awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the collectedness awakening factor, based on seclusion, based on fading, based
-  on quenching, culminating in relinquishment;
-- the dynamic-balance awakening factor, based on seclusion, based on fading,
-  based on quenching, culminating in relinquishment.
+They develop the discernment-of-qualities awakening factor, based on seclusion,
+based on fading, based on quenching, culminating in relinquishment.
 
-Bhikkhus, that is how a bhikkhu who relies on good habits and is established
-in good habits, developing the seven awakening factors and cultivating them, reaches
-greatness and fullness in qualities."
+They develop the energy awakening factor, based on seclusion, based on fading,
+based on quenching, culminating in relinquishment.
+
+They develop the joy awakening factor, based on seclusion, based on fading,
+based on quenching, culminating in relinquishment.
+
+They develop the relaxation awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+They develop the collectedness awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+They develop the dynamic balance awakening factor, based on seclusion, based on
+fading, based on quenching, culminating in relinquishment.
+
+That is how, bhikkhus, a bhikkhu, relying on good habits, established in good
+habits, develops the seven awakening factors, cultivates the seven awakening
+factors, and reaches greatness and fullness in qualities."
 
 The first discourse is finished.

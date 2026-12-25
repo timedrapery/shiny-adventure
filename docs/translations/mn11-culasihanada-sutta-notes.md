@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 11 as segmented in SuttaCentral's Bilara
   data (132 segments).
+- Source check, 2026-12-25: the Pali text of MN 11 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,043 Pali words.
 - Control surface: the repository's current term policy, especially `upādāna`
   and its four compounds, `samaṇa`, `paribbājaka`, `papañca`, `pariññā`,
   `pasāda`, `rāga`, `dosa`, `moha`, `taṇhā`, `vijjā`, and `avijjā`, together
@@ -115,6 +118,26 @@ source-audit calls, and edition notes that govern it.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The three groups of teachers who describe only a part of grasping each have
+  the full sentence twice, as in the Pali.
+- `Sīlesu paripūrakāritā` is `fulfill the habits`, from the house term for
+  `sīla`. It had been `precepts`.
+- `Bhadante` is `Bhante`, and the closing line no longer repeats the title.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `what is it produced from?` is now `what produces it?`.
+- `what are they produced from?` is now `what produces them?`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -126,8 +149,11 @@ source-audit calls, and edition notes that govern it.
 - Governed wording left unchanged: the fourfold `source / origin / born from /
   produces` question and the four `grasping at ...` compounds must stay
   synchronized with their controlling records.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

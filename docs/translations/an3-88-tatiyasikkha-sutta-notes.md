@@ -8,6 +8,9 @@ This document records the source and editorial decisions for
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an3.88:1.1`–`an3.88:3.3`, stored locally in
   `.bilara-cache/an3.88_root-pli-ms.json`.
+- Source check, 2026-12-25: the Pali text of AN 3.88 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
+  `scripts/vri_source.py`. 230 Pali words.
 - Canonical reader source: <https://suttacentral.net/an3.88/pli/ms>.
 - Cross-check: Bhikkhu Sujato's published English segmentation in
   SuttaCentral's Bilara data was used to confirm the source boundary and the
@@ -118,6 +121,27 @@ closing point, not a list they must memorize.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Each attainment has its own sentence, and `If they do not reach that and do
+  not penetrate it` is repeated each time. The five ways and the three kinds of
+  stream-enterer had been two lists.
+- The names `ekabījī`, `kolaṃkola`, and `sattakkhattuparama` are now translated:
+  `one-seeder`, `family-to-family`, and `seven-times-at-most`.
+- `Diṭṭheva dhamme` is `in this very life`. It had been `here and now`.
+- `Na hi mettha abhabbatā vuttā` is `I have not said that this makes them
+  incapable`. The words `of success` had been added.
+- `Bhikkhus` is back wherever the Buddha says it.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `among gods and humans seven` is now `among devas and humans seven`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -125,8 +149,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; all 513 tests and the full repository
-  suite passed on 2026-08-25.
+  suite passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

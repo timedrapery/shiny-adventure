@@ -24,7 +24,7 @@
 
 So I heard.
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
 There the Buddha addressed the bhikkhus: "Bhikkhus."
@@ -205,74 +205,87 @@ knowing, and I experienced satisfaction in the body. I entered and remained in
 the third mental theme, of which the noble ones say: 'Someone with dynamic
 balance and remembering lives in satisfaction.'
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, I entered and remained in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-"With the heart well collected, purified, bright, stainless, free from
-corruption, pliable, workable, steady, and unshakable, I inclined it toward
-recollecting past lives. I recollected many kinds of past lives: one birth, two
-births, three births, four, five, ten, twenty, thirty, forty, fifty, a hundred,
-a thousand, a hundred thousand; many eons of world-contraction, many eons of
-world-expansion, many eons of world-contraction and expansion. 'There I was
-named this, of such a clan, with such an appearance; that was my food, that was
-how I experienced pleasure and pain, that was the span of my life. Passing away
-from there, I was reborn elsewhere. There too I was named this, of such a clan,
-with such an appearance; that was my food, that was how I experienced pleasure
-and pain, that was the span of my life. Passing away from there, I was reborn
-here.' That is how I recollected many kinds of past lives, with their aspects
-and particulars.
+"When my heart was collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I turned it toward the
+knowledge of recollecting past lives.
 
-"This was the first clear knowledge I attained in the first watch of the night.
-Ignorance was dispelled, clear knowledge arose; darkness was dispelled, light
-arose, as happens for someone heedful, ardent, and resolved.
+"I recollected many kinds of past lives: one birth, two births, three births,
+four births, five births, ten births, twenty births, thirty births, forty
+births, fifty births, a hundred births, a thousand births, a hundred thousand
+births; many eons of world-contraction, many eons of world-expansion, many eons
+of world-contraction and expansion.
 
-"With the heart well collected, purified, bright, stainless, free from
-corruption, pliable, workable, steady, and unshakable, I inclined it toward the
-knowledge of the passing away and reappearance of beings. With the purified
-divine eye, surpassing the human, I saw beings passing away and reappearing, low
-and high, beautiful and ugly, in good destinations and bad destinations. I
-understood beings as moving on according to their actions: 'These beings did bad
-things by body, speech, and mind. They criticized the noble ones, held wrong
-view, and acted from wrong view. When the body broke up, after death, they were
-reborn in a plane of loss, a bad destination, the underworld, hell. But these
-beings did good things by body, speech, and mind. They did not criticize the
-noble ones, held right view, and acted from right view. When the body broke up,
-after death, they were reborn in a good destination, a heavenly world.' So, with
-the purified divine eye, surpassing the human, I saw beings passing away and
+"'There I had such a name, such a clan, such an appearance, such food, such an
+experience of pleasure and pain, and such an end of life. Passing away from
+there, I reappeared elsewhere. There too I had such a name, such a clan, such an
+appearance, such food, such an experience of pleasure and pain, and such an end
+of life. Passing away from there, I reappeared here.'
+
+"That is how I recollected many kinds of past lives, with aspects and
+particulars.
+
+"This was the first clear knowledge I reached, bhikkhus, in the first watch of
+the night. Ignorance was dispelled and clear knowledge arose; darkness was
+dispelled and light arose, as happens for someone who lives heedful, ardent, and
+committed.
+
+"When my heart was collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I turned it toward the
+knowledge of the passing away and reappearance of beings.
+
+"With the purified divine eye, beyond the human, I saw beings passing away and
 reappearing, low and high, beautiful and ugly, in good destinations and bad
-destinations, and I understood them as moving on according to their actions.
+destinations, and I understood beings as moving on according to their actions:
+'These beings, sirs, had misconduct in body, misconduct in speech, and
+misconduct in mind. They criticized the noble ones, held wrong view, and
+undertook actions out of wrong view. When the body broke up, after death, they
+were reborn in a woeful state, a bad destination, a downfall state, a hell
+realm. But these beings, sirs, had good conduct in body, good conduct in speech,
+and good conduct in mind. They did not criticize the noble ones, held right
+view, and undertook actions out of right view. When the body broke up, after
+death, they were reborn in a good destination, a heavenly world.'
 
-"This was the second clear knowledge I attained in the middle watch of the
-night. Ignorance was dispelled, clear knowledge arose; darkness was dispelled,
-light arose, as happens for someone heedful, ardent, and resolved.
+"In this way, with the purified divine eye, beyond the human, I saw beings
+passing away and reappearing, low and high, beautiful and ugly, in good
+destinations and bad destinations, and I understood beings as moving on
+according to their actions.
 
-"With the heart well collected, purified, bright, stainless, free from
-corruption, pliable, workable, steady, and unshakable, I inclined it toward the
+"This was the second clear knowledge I reached, bhikkhus, in the middle watch of
+the night. Ignorance was dispelled and clear knowledge arose; darkness was
+dispelled and light arose, as happens for someone who lives heedful, ardent, and
+committed.
+
+"When my heart was collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, I turned it toward the
 knowledge of the wearing away of the outflows.
 
-"I directly understood as it really is: 'This is dissatisfaction.' I directly
-understood as it really is: 'This is the origin of dissatisfaction.' I directly
-understood as it really is: 'This is the quenching of dissatisfaction.' I
-directly understood as it really is: 'This is the method of practice leading to
+"I directly knew as it has come to be: 'This is dissatisfaction.' I directly
+knew as it has come to be: 'This is the origin of dissatisfaction.' I directly
+knew as it has come to be: 'This is the quenching of dissatisfaction.' I
+directly knew as it has come to be: 'This is the method of practice leading to
 the quenching of dissatisfaction.'
 
-"I directly understood as it really is: 'These are the outflows.' I directly
-understood as it really is: 'This is the origin of the outflows.' I directly
-understood as it really is: 'This is the quenching of the outflows.' I directly
-understood as it really is: 'This is the method of practice leading to the
-quenching of the outflows.'
+"I directly knew as it has come to be: 'These are the outflows.' I directly knew
+as it has come to be: 'This is the origin of the outflows.' I directly knew as
+it has come to be: 'This is the quenching of the outflows.' I directly knew as
+it has come to be: 'This is the method of practice leading to the quenching of
+the outflows.'
 
-"Knowing and seeing in this way, the heart was released from the outflow of
-sensuality, from the outflow of becoming, and from the outflow of ignorance.
-When it was released, there came the knowledge: 'It is released.' I directly
-understood: 'Birth is worn away, the holy life has been lived, what had to be
+"Knowing like this and seeing like this, my heart was released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it was released, there was the knowledge: 'It is released.' I
+directly knew: 'Birth is worn away, the holy life has been lived, what had to be
 done has been done, there is no more of this state of being.'
 
-"This was the third clear knowledge I attained in the last watch of the night.
-Ignorance was dispelled, clear knowledge arose; darkness was dispelled, light
-arose, as happens for someone heedful, ardent, and resolved.
+"This was the third clear knowledge I reached, bhikkhus, in the last watch of
+the night. Ignorance was dispelled and clear knowledge arose; darkness was
+dispelled and light arose, as happens for someone who lives heedful, ardent, and
+committed.
 
 ### The Deer Simile
 

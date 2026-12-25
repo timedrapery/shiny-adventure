@@ -7,7 +7,7 @@
 
 *AN 11.12, the Dutiyamahānāma Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,478 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,483 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -151,8 +151,9 @@ you.
 "Again, Mahānāma, remember the Saṅgha: 'The Buddha's Saṅgha of disciples is
 practicing well, practicing straight, practicing the proper way, and practicing
 rightly; that is, the four pairs of persons, the eight kinds of individuals.
-This Saṅgha of the Buddha's disciples is worthy of offerings, hospitality,
-gifts, and reverential greeting, the unsurpassed field of merit for the world.'
+This Saṅgha of the Buddha's disciples is worthy of offerings, worthy of
+hospitality, worthy of gifts, worthy of reverential greeting, the unsurpassed
+field of benefit for the world.'
 
 "When a noble disciple remembers the Saṅgha, Mahānāma, at that time their heart
 is not taken over by passion, not taken over by aversion, and not taken over by
@@ -224,8 +225,7 @@ from here, they were reborn there. Such generosity is found in me too. Those
 devas had such discernment that, passing away from here, they were reborn there.
 Such discernment is found in me too.'
 
-"When a noble disciple remembers their own and those devas' confidence, good
-habits, learning, generosity, and discernment, Mahānāma, at that time their
+"When a noble disciple remembers their own and those devas' confidence, good habits, learning, generosity, and discernment, Mahānāma, at that time their
 heart is not taken over by passion, not taken over by aversion, and not taken
 over by delusion. At that time their heart is pointed straight, based on the
 devas. With the heart pointed straight, Mahānāma, the noble disciple finds
@@ -296,7 +296,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-12-dutiyamahanama-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `d8a5bf6b`
+- **Text last revised:** 2026-12-25 · body version `495b3b65`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.12) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 141 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 141 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 886 Pali words.
 - Control surface: the repository's current term policy, especially
   `ariyasacca`, `sacca`, `dukkha`, `samudaya`, `nirodha`, `magga`, `taṇhā`,
   `nandi`, `mutti`, `jāti`, `jarāmaraṇa`, `soka`, `parideva`, `domanassa`,
@@ -32,8 +35,8 @@ translation choices, source-audit calls, and edition notes that govern it.
   instead of being left as document-only wording.
 - The third-truth tail around `cāgo paṭinissaggo mutti anālayo` is also now
   governed by an explicit phrase record.
-- `sammā-sati` remains `right remembering`, and `sammā-samādhi` is now
-  `right unification of mind`.
+- `sammā-sati` remains `right remembering`, and `sammā-samādhi` is now `right
+  collectedness`.
 - `jhāna` remains `mental theme`, in line with the live jhāna-family policy.
 
 ## Re-audit Calls
@@ -47,14 +50,14 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The first-truth summary keeps `sorrow, lamentation, pain, distress, and
   despair` aligned with the current repo distinction between bodily pain,
   mental distress, and despair.
-- `yaṁpicchaṁ na labhati tampi dukkhaṁ` is kept plain: `not getting what one
-  wants is also dissatisfaction`.
+- `yaṁpicchaṁ na labhati tampi dukkhaṁ` is kept plain: `wanting something and
+  not getting it is also dissatisfaction`.
 - The second-truth line stays aligned with the existing taṇhā family:
   `ignorant wanting`, `relishing and passion`, and `delighting here and there`.
 - The third-truth tail stays coordinated as `giving it up, relinquishing it,
   freedom, non-attachment` rather than collapsing into one release-word.
 - The right-remembering section reuses the current MN 10 house wording.
-- The right-unification-of-mind section reuses the current jhāna-language already
+- The right-collectedness section reuses the current jhāna-language already
   stabilized in the live corpus.
 
 ## Practice Clarifications
@@ -64,7 +67,7 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The discourse matters because it spreads the first truth out into named,
   workable components rather than leaving it as a slogan.
 - The path section matters because it anchors the four truths back into
-  trainable conduct, attitude, remembering, and unification of mind.
+  trainable conduct, attitude, remembering, and collectedness.
 - The truth-analysis opening is not ornamental. It tells the reader what kind
   of discourse this is: one that explains, lays out, and makes clear.
 - Sāriputta's role matters. The Buddha points to him as the one able to carry
@@ -103,6 +106,25 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Sāriputta's opening again answers its own question `What four?`, and
+  Sāriputta's closing statement about the wheel of Dhamma is back. Both had been
+  left out.
+- The wishes about aging, illness, death, and sorrow are written out one by one.
+  They had been one sentence.
+- The definitions of sorrow, lamentation, and despair give each Pali word, and
+  right effort repeats `makes an effort, arouses energy, takes hold of the
+  heart, and exerts themselves` for each of the four. The wording is shared with
+  MN 10.
+- `Āyatanānaṃ paṭilābho` is `obtaining of the sense gates`. It had been
+  `obtaining of the fields`.
+- `Vibhavataṇhā` is `ignorant wanting for non-becoming`, the house term.
+- `Friends` and `bhikkhus` are back wherever the speaker says them, and the
+  closing line is translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -115,8 +137,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   teaching ...` sequence remains source-facing pending any policy-level revision. The
   third-theme saying now reads `Someone with dynamic balance and remembering
   lives in satisfaction.` under the 2026-12-16 mental-theme ruling.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

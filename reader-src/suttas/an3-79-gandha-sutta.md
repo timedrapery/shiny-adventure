@@ -28,15 +28,15 @@ As he sat there, he said to the Buddha:
 
 "Bhante, there are these three kinds of scent whose scent goes only with the
 wind, not against the wind. What three? The scent of roots, the scent of
-heartwood, and the scent of flowers. These, bhante, are the three kinds of
-scent whose scent goes only with the wind, not against the wind. Bhante, is
-there any kind of scent whose scent goes with the wind, goes against the wind,
-and goes both with and against the wind?"
+heartwood, and the scent of flowers. These, Bhante, are the three kinds of scent
+whose scent goes only with the wind, not against the wind. Bhante, is there any
+kind of scent whose scent goes with the wind, goes against the wind, and goes
+both with and against the wind?"
 
 "There is, Ānanda, a kind of scent whose scent goes with the wind, goes
 against the wind, and goes both with and against the wind."
 
-"But bhante, what kind of scent is it whose scent goes with the wind, goes
+"But Bhante, what kind of scent is it whose scent goes with the wind, goes
 against the wind, and goes both with and against the wind?"
 
 "Here, Ānanda, in a village or a town, a woman or a man has gone for refuge to
@@ -103,7 +103,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-79-gandha-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `1696fb28`
+- **Text last revised:** 2026-12-25 · body version `a1fdd1a1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.79) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -120,7 +120,6 @@ The ninth discourse is finished.
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.

@@ -9,6 +9,9 @@ readability status that govern the
 - Primary source: the Pali text of SN 35.95 in the Chaṭṭha Saṅgāyana edition
   (VRI, Saṁyuttanikāya, Saḷāyatanavagga), read through
   `scripts/vri_source.py`. 807 Pali words.
+- Source check, 2026-12-25: the Pali text of SN 35.95 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Saḷāyatanavaggapāḷi), read through
+  `scripts/vri_source.py`. 807 Pali words.
 - The opening is abbreviated (`yena bhagavā tenupasaṅkami…pe… ekamantaṁ
   nisinno`). The translation writes it out as `went up to the Buddha, bowed,
   and sat down to one side`, the corpus's usual wording.
@@ -89,14 +92,33 @@ readability status that govern the
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: the Buddha repeats all of the verses. This replaces
+  the earlier decision to keep the ellipsis.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Venerable Mālukyaputta, was glad` is now `Venerable Mālukyaputta was glad`.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence and stanza is
   rendered, with the abbreviations handled as recorded above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-17.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 10.60 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of AN 10.60 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Dasakanipātapāḷi), read through
+  `scripts/vri_source.py`. 651 Pali words.
 - Control surface: the repository's current term policy, especially `sanna`,
   `anicca`, `viraga`, `nirodha`, `sankhara`, `tanha`, `sati`, `piti`,
   `citta`, `mano`, `panna`, and `vedana`.
@@ -165,6 +168,22 @@ have sufficient lexicon coverage:
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The VRI text does not open with `Evaṃ me sutaṃ`, so `So I have heard` is gone.
+- The breathing steps use the wording of MN 118: `what puts the body together`,
+  `what puts the heart together`, `relinquishment`. The parts of the body use
+  the wording of MN 10.
+- The list of illnesses follows the VRI list one by one, with `diseases of the`
+  repeated and `burning` and `bile disease` restored.
+- `Sabbūpadhi` is `all supports`, and `taṇhākkhaya` is `the wearing away of
+  ignorant wanting`, the house terms.
+- The ten recognitions have headings in place of bold numbers. `Ānanda` is back
+  wherever the Buddha says it.
+- The summary verse for the chapter is not translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -172,8 +191,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the numbered sequence gives each recognition one spoken move
   at a time; the body and illness lists, breath training, and controlled
   recognition labels remain complete rather than being summarized away.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

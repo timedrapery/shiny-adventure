@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 22.86 as segmented in SuttaCentral's
   Bilara data (`sn22.86_root-pli-ms.json`).
+- Source check, 2026-12-25: the Pali text of SN 22.86 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 616 Pali words.
 - Control surfaces: the repository's current term policy, especially
   `tathāgata`, `rūpa`, `vedanā`, `saññā`, `saṅkhārā`, `viññāṇa`, `anicca`,
   `dukkha`, `attā`, and `nirodha`; the five-heaps argument and release sequence
@@ -133,6 +136,21 @@ source-audit calls, and edition notes that govern it.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Venerable Anurādha tells the Buddha the whole conversation in his own words,
+  as in the Pali. The earlier version said only that he `told him what had
+  happened`.
+- The last sentence is `Both before, Anurādha, and now, I make known just
+  dissatisfaction and the quenching of dissatisfaction`. The earlier version was
+  a loose paraphrase with `how it ends`.
+- `Diṭṭheva dhamme` is `in this very life`. `Dukkhaṃ vā sukhaṃ vā` is
+  `dissatisfying or satisfying`.
+- `Āyasmā` is `Venerable` each time, and the setting begins with `So I heard`,
+  as in the VRI text.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -141,8 +159,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   expansion uses short repeated questions and answers, and the pivotal
   `cannot pin down` sentence states the failure of description without
   introducing a fifth metaphysical claim.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-24.
+  2026-12-25.
 - Source-fidelity check: made while drafting, against the segmented Pali root
   on 2026-08-24. This was not an independent sign-off, and none is recorded
   in `reviews/newcomer-review-ledger.json`.

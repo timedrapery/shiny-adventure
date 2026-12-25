@@ -7,7 +7,7 @@
 
 *SN 12.2, the Paṭiccasamuppāda-vibhaṅga Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 843 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 844 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -28,94 +28,96 @@ feel for how tightly the sequence is bolted together.
 
 ### The Setting
 
-So I heard.
-
-At one time the Buddha was staying at Sāvatthī.
-
-There the Buddha addressed the bhikkhus: "Bhikkhus."
-
-"Bhante," they replied.
-
-The Buddha said this:
+At Sāvatthī, the Buddha said:
 
 ### The Dependent-Arising Sequence
 
-"Bhikkhus, I will teach and analyze dependent arising for you. Listen
-carefully and pay close attention. I will speak."
+"Bhikkhus, I will teach you dependent arising and explain it. Listen and pay
+close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"And what is dependent arising, bhikkhus?
+"And what, bhikkhus, is dependent arising?
 
-Ignorance is the condition for putting things together.
+Ignorance, bhikkhus, is the condition for putting things together.
+
 Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
 
-That is how this whole heap of dissatisfaction comes to arise."
+Knowing is the condition for name-and-form.
+
+Name-and-form is the condition for the six sense gates.
+
+The six sense gates are the condition for contact.
+
+Contact is the condition for feeling.
+
+Feeling is the condition for ignorant wanting.
+
+Ignorant wanting is the condition for grasping.
+
+Grasping is the condition for becoming.
+
+Becoming is the condition for birth.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
+
+That is how this whole heap of dissatisfaction comes to arise.
 
 ### Aging And Dying
 
-"And what is aging and dying, bhikkhus?
+And what, bhikkhus, is aging and dying?
 
-Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling
-of skin, decline of life, and maturing of the faculties there is for the
-various beings in the various classes of beings: this is called aging.
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling of
+skin, decline of life, and maturing of the faculties there is for the various
+beings in the various classes of beings: this is called aging.
 
 Whatever passing away, vanishing, breaking up, disappearance, dying, death,
 time-ending, breakup of the heaps, and laying down of the corpse there is for
-the various beings in the various classes of beings: this is called death.
+the various beings from the various classes of beings: this is called death.
 
-Such is aging, and such is death. This is called aging and dying."
+Such is this aging, and such is this death. This, bhikkhus, is called aging and dying.
 
 ### Birth
 
-"And what is birth, bhikkhus?
+And what, bhikkhus, is birth?
 
-Whatever birth, being born, descent, appearance, manifestation of the heaps,
-and obtaining of the fields there is for the various beings in the various
-classes of beings: this is called birth."
+Whatever birth, being born, descent, coming to be, appearance, manifestation of
+the heaps, and obtaining of the sense gates there is for the various beings in
+the various classes of beings: this, bhikkhus, is called birth.
 
 ### Becoming
 
-"And what is becoming, bhikkhus?
+And what, bhikkhus, is becoming?
 
-There are these three kinds of becoming:
+There are these three kinds of becoming, bhikkhus:
 
 - sensual becoming
 - form becoming
 - formless becoming
 
-This is called becoming."
+This, bhikkhus, is called becoming.
 
 ### Grasping
 
-"And what is grasping, bhikkhus?
+And what, bhikkhus, is grasping?
 
-There are these four ways of grasping:
+There are these four kinds of grasping, bhikkhus:
 
 - grasping at sensuality
 - grasping at views
 - grasping at habits and observances
 - grasping at self-doctrine
 
-This is called grasping."
+This, bhikkhus, is called grasping.
 
 ### Ignorant Wanting
 
-"And what is ignorant wanting, bhikkhus?
+And what, bhikkhus, is ignorant wanting?
 
-There are these six classes of ignorant wanting:
+There are these six classes of ignorant wanting, bhikkhus:
 
 - ignorant wanting for forms
 - ignorant wanting for sounds
@@ -124,13 +126,13 @@ There are these six classes of ignorant wanting:
 - ignorant wanting for tangibles
 - ignorant wanting for things
 
-This is called ignorant wanting."
+This, bhikkhus, is called ignorant wanting.
 
 ### Feeling
 
-"And what is feeling, bhikkhus?
+And what, bhikkhus, is feeling?
 
-There are these six classes of feeling:
+There are these six classes of feeling, bhikkhus:
 
 - feeling born of eye-contact
 - feeling born of ear-contact
@@ -139,13 +141,13 @@ There are these six classes of feeling:
 - feeling born of body-contact
 - feeling born of mind-contact
 
-This is called feeling."
+This, bhikkhus, is called feeling.
 
 ### Contact
 
-"And what is contact, bhikkhus?
+And what, bhikkhus, is contact?
 
-There are these six classes of contact:
+There are these six classes of contact, bhikkhus:
 
 - eye-contact
 - ear-contact
@@ -154,11 +156,11 @@ There are these six classes of contact:
 - body-contact
 - mind-contact
 
-This is called contact."
+This, bhikkhus, is called contact.
 
 ### The Six Sense Gates
 
-"And what are the six sense gates, bhikkhus?
+And what, bhikkhus, are the six sense gates?
 
 - the eye gate
 - the ear gate
@@ -167,11 +169,11 @@ This is called contact."
 - the body gate
 - the mind gate
 
-These are called the six sense gates."
+These, bhikkhus, are called the six sense gates.
 
 ### Name-And-Form
 
-"And what is name-and-form, bhikkhus?
+And what, bhikkhus, is name-and-form?
 
 - feeling
 - recognition
@@ -181,16 +183,17 @@ These are called the six sense gates."
 
 This is called name.
 
-The four great elements, and form derived from the four great elements: this
-is called form.
+The four great elements, and form derived from the four great elements: this is
+called form.
 
-Such is name, and such is form. This is called name-and-form."
+Such is this name, and such is this form. This, bhikkhus, is called
+name-and-form.
 
 ### Knowing
 
-"And what is knowing, bhikkhus?
+And what, bhikkhus, is knowing?
 
-There are these six classes of knowing:
+There are these six classes of knowing, bhikkhus:
 
 - eye-knowing
 - ear-knowing
@@ -199,68 +202,87 @@ There are these six classes of knowing:
 - body-knowing
 - mind-knowing
 
-This is called knowing."
+This, bhikkhus, is called knowing.
 
 ### Putting Things Together
 
-"And what is putting things together, bhikkhus?
+And what, bhikkhus, is putting things together?
 
-There are these three kinds of putting things together:
+There are these three kinds of putting things together, bhikkhus:
 
-- bodily putting things together
-- verbal putting things together
-- mental putting things together
+- what puts the body together
+- what puts speech together
+- what puts the heart together
 
-These are called putting things together."
+These, bhikkhus, are called putting things together.
 
 ### Ignorance
 
-"And what is ignorance, bhikkhus?
+And what, bhikkhus, is ignorance?
 
-Not knowing about dissatisfaction, the origin of dissatisfaction, the quenching
-of dissatisfaction, and the method of practice leading to the quenching of
-dissatisfaction.
+Not knowing dissatisfaction, not knowing the origin of dissatisfaction, not
+knowing the quenching of dissatisfaction, and not knowing the method of practice
+leading to the quenching of dissatisfaction.
 
-This is called ignorance."
+This, bhikkhus, is called ignorance.
 
 ### The Forward And Reverse Summary
 
-"Bhikkhus, so ignorance is the condition for putting things together.
+So, bhikkhus, ignorance is the condition for putting things together.
+
 Putting things together is the condition for knowing.
+
 Knowing is the condition for name-and-form.
+
 Name-and-form is the condition for the six sense gates.
+
 The six sense gates are the condition for contact.
+
 Contact is the condition for feeling.
+
 Feeling is the condition for ignorant wanting.
+
 Ignorant wanting is the condition for grasping.
+
 Grasping is the condition for becoming.
+
 Becoming is the condition for birth.
-Birth is the condition for aging and dying, and for sorrow, lamentation,
-dissatisfaction, distress, and despair.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
 
 That is how this whole heap of dissatisfaction comes to arise.
 
 But when ignorance completely fades and quenches, putting things together
 quenches.
+
 When putting things together quenches, knowing quenches.
+
 When knowing quenches, name-and-form quenches.
+
 When name-and-form quenches, the six sense gates quench.
+
 When the six sense gates quench, contact quenches.
+
 When contact quenches, feeling quenches.
+
 When feeling quenches, ignorant wanting quenches.
+
 When ignorant wanting quenches, grasping quenches.
+
 When grasping quenches, becoming quenches.
+
 When becoming quenches, birth quenches.
-When birth quenches, aging and dying, sorrow, lamentation, dissatisfaction,
-distress, and despair quench.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
 That is how this whole heap of dissatisfaction quenches."
 
-That is what the Buddha said. The bhikkhus were glad and welcomed what the
-Buddha had said.
+The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (25)</summary>
+<summary>Words used in this translation (26)</summary>
 <dl>
 <dt><dfn>aging and dying</dfn></dt>
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
@@ -283,7 +305,7 @@ Buddha had said.
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasping</dfn></dt>
@@ -292,6 +314,8 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heaps</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>ignorance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;avijjā&quot;: not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -320,7 +344,7 @@ Buddha had said.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `62af4a04`
+- **Text last revised:** 2026-12-25 · body version `b3e7da82`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -346,11 +370,12 @@ Buddha had said.
 *[dependent arising]: The teaching that experience — and the dissatisfaction in it — comes from conditions rather than from any fixed self or essence. Each link depends on the one before it, which is why removing a condition stops what follows.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[ignorance]: This project's rendering of "avijjā": not practicing correctly right now. Its opposite is practicing the four noble truths now. Wake up and look, make a worthwhile change, experience the ending of dissatisfaction, and do it again.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.

@@ -7,7 +7,7 @@
 
 *MN 2, the Sabbāsava Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,184 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,571 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,10 +32,8 @@ tie you in knots.
 
 So I heard.
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
-Anāthapiṇḍika's monastery.
-
-There the Buddha addressed the bhikkhus: "Bhikkhus."
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 "Bhante," they replied.
 
@@ -43,353 +41,334 @@ The Buddha said this:
 
 ### The Method for All Outflows
 
-"Bhikkhus, I will teach you the method for restraining all outflows. Listen
-carefully and attend well. I will speak."
+"I will teach you, bhikkhus, the method for restraining all outflows. Listen and
+pay close attention. I will speak."
 
-"Yes, bhante," the bhikkhus replied.
+"Yes, Bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"Bhikkhus, I say there is the wearing away of the outflows for someone who
-knows and sees, not for someone who does not know and does not see.
+"I say, bhikkhus, that there is the wearing away of the outflows for someone who
+knows and sees, not for someone who does not know and does not see. And what,
+bhikkhus, does someone know and see for there to be the wearing away of the
+outflows? Wise attention and unwise attention.
 
-And what does someone know and see, so that I say there is the wearing away of
-the outflows?
+For someone who attends unwisely, bhikkhus, unarisen outflows arise and arisen
+outflows grow. For someone who attends wisely, bhikkhus, unarisen outflows do
+not arise and arisen outflows are given up.
 
-Wise attention and unwise attention.
+There are outflows, bhikkhus, to be given up by seeing. There are outflows to be
+given up by restraint. There are outflows to be given up by using. There are
+outflows to be given up by enduring. There are outflows to be given up by
+avoiding. There are outflows to be given up by dispelling. There are outflows to
+be given up by developing.
 
-For someone who attends unwisely, unarisen outflows arise and arisen outflows
-grow.
+### Outflows to Be Given Up by Seeing
 
-For someone who attends wisely, unarisen outflows do not arise and arisen
-outflows are abandoned.
+And what, bhikkhus, are the outflows to be given up by seeing?
 
-There are outflows to be abandoned by seeing.
-There are outflows to be abandoned by restraint.
-There are outflows to be abandoned by using.
-There are outflows to be abandoned by enduring.
-There are outflows to be abandoned by avoiding.
-There are outflows to be abandoned by dispelling.
-There are outflows to be abandoned by developing.
+Here, bhikkhus, an unlearned ordinary person, who has not seen the noble ones,
+who is unskilled and untrained in the noble Dhamma, who has not seen good
+people, who is unskilled and untrained in the good person's Dhamma, does not
+discern the things that are fit for attention, and does not discern the things
+that are not fit for attention. Not discerning the things that are fit for
+attention, and not discerning the things that are not fit for attention, they
+attend to the things that are not fit for attention, and do not attend to the
+things that are fit for attention.
 
-### Outflows to Be Abandoned by Seeing
-
-And what are the outflows to be abandoned by seeing, bhikkhus?
-
-Bhikkhus, an unlearned ordinary person has not seen the noble ones, is
-unskilled in the noble Dhamma, and is untrained in the noble Dhamma. He has not
-seen good persons, is unskilled in the good person's Dhamma, and is untrained
-in the good person's Dhamma.
-
-He does not discern which qualities should be attended to, and he does not
-discern which qualities should not be attended to.
-
-Not discerning which qualities should be attended to and which should not be
-attended to, he attends to qualities that should not be attended to, and does
-not attend to qualities that should be attended to.
-
-And what are the qualities that should not be attended to, which he attends to?
-
-They are qualities such that, when he attends to them:
+And what, bhikkhus, are the things not fit for attention, which they attend to?
+They are things, bhikkhus, such that when they attend to them:
 
 - an unarisen sensual outflow arises, or an arisen sensual outflow grows
 - an unarisen outflow of becoming arises, or an arisen outflow of becoming grows
-- an unarisen outflow of ignorance arises, or an arisen outflow of ignorance grows
+- an unarisen outflow of ignorance arises, or an arisen outflow of ignorance
+  grows
 
-These are the qualities that should not be attended to, which he attends to.
+These are the things not fit for attention, which they attend to.
 
-And what are the qualities that should be attended to, which he does not attend
-to?
-
-They are qualities such that, when he attends to them:
+And what, bhikkhus, are the things fit for attention, which they do not attend
+to? They are things, bhikkhus, such that when they attend to them:
 
 - an unarisen sensual outflow does not arise, or an arisen sensual outflow is
-  abandoned
+  given up
 - an unarisen outflow of becoming does not arise, or an arisen outflow of
-  becoming is abandoned
+  becoming is given up
 - an unarisen outflow of ignorance does not arise, or an arisen outflow of
-  ignorance is abandoned
+  ignorance is given up
 
-These are the qualities that should be attended to, which he does not attend
-to.
+These are the things fit for attention, which they do not attend to.
 
-Because he attends to what should not be attended to, and does not attend to
-what should be attended to, unarisen outflows arise and arisen outflows grow.
+Because they attend to things that are not fit for attention, and do not attend
+to things that are fit for attention, unarisen outflows arise in them and arisen
+outflows grow.
 
 ### Unwise Questions
 
-He attends unwisely in this way:
+They attend unwisely in this way:
 
-"Was I in the past? Was I not in the past? What was I in the past? How was I in
-the past? After being what, what was I in the past?
+'Was I in the past? Was I not in the past? What was I in the past? How was I in
+the past? After being what, what was I in the past? Will I be in the future?
+Will I not be in the future? What will I be in the future? How will I be in the
+future? After being what, what will I be in the future?'
 
-Will I be in the future? Will I not be in the future? What will I be in the
-future? How will I be in the future? After being what, what will I be in the
-future?"
+Or else, now in the present, they are inwardly uncertain:
 
-Or else, in the present, he is inwardly uncertain:
-
-"Am I?
-Am I not?
-What am I?
-How am I?
-Where has this being come from?
-Where will it go?"
+'Am I? Am I not? What am I? How am I? Where has this being come from? Where will
+it go?'
 
 ### The Thicket of Views
 
-When he attends unwisely in this way, one of six views arises in him.
+When they attend unwisely in this way, one of six views arises in them.
 
-The view "I have a self" arises in him as true and established.
+The view 'I have a self' arises in them as true and established.
 
-Or the view "I have no self" arises in him as true and established.
+Or the view 'I have no self' arises in them as true and established.
 
-Or the view "I recognize self by self" arises in him as true and established.
+Or the view 'I recognize self by self' arises in them as true and established.
 
-Or the view "I recognize not-self by self" arises in him as true and
+Or the view 'I recognize not-self by self' arises in them as true and
 established.
 
-Or the view "I recognize self by not-self" arises in him as true and
+Or the view 'I recognize self by not-self' arises in them as true and
 established.
 
-Or else he has this view:
+Or else they have this view: 'This self of mine, which speaks and feels, and
+which experiences the result of good and bad actions here and there, is
+permanent, lasting, eternal, not subject to change, and will stand just like
+that forever.'
 
-"This self of mine, which speaks and feels and experiences the result of good
-and bad actions here and there, is permanent, lasting, eternal, not subject to
-change, and will stand forever."
-
-Bhikkhus, this is called a view-position, a view-thicket, a view-wilderness, a
-view-distortion, a view-wriggling, and a fetter of views.
-
-Bound by the fetter of views, bhikkhus, the unlearned ordinary person is not
-freed from birth, aging, death, sorrow, lamentation, pain, distress, and
-despair.
-
-I say he is not freed from dissatisfaction.
+This, bhikkhus, is called a view-position, a view-thicket, a view-wilderness, a
+view-distortion, a view-wriggling, and a fetter of views. Bound by the fetter of
+views, bhikkhus, the unlearned ordinary person is not freed from birth, aging,
+and death, from sorrow, lamentation, pain, distress, and despair. They are not
+freed from dissatisfaction, I say.
 
 ### Wise Attention
 
-But, bhikkhus, a learned noble disciple has seen the noble ones, is skilled in
-the noble Dhamma, and is well trained in the noble Dhamma. He has seen good
-persons, is skilled in the good person's Dhamma, and is well trained in the
-good person's Dhamma.
+But, bhikkhus, a learned noble disciple, who has seen the noble ones, who is
+skilled and trained in the noble Dhamma, who has seen good people, who is
+skilled and trained in the good person's Dhamma, discerns the things that are
+fit for attention, and discerns the things that are not fit for attention.
+Discerning the things that are fit for attention, and discerning the things that
+are not fit for attention, they do not attend to the things that are not fit for
+attention, and attend to the things that are fit for attention.
 
-He discerns which qualities should be attended to, and he discerns which
-qualities should not be attended to.
-
-Discerning which qualities should be attended to and which should not be
-attended to, he does not attend to qualities that should not be attended to, and
-he attends to qualities that should be attended to.
-
-And what are the qualities that should not be attended to, which he does not
-attend to?
-
-They are qualities such that, when he attends to them:
+And what, bhikkhus, are the things not fit for attention, which they do not
+attend to? They are things, bhikkhus, such that when they attend to them:
 
 - an unarisen sensual outflow arises, or an arisen sensual outflow grows
 - an unarisen outflow of becoming arises, or an arisen outflow of becoming grows
-- an unarisen outflow of ignorance arises, or an arisen outflow of ignorance grows
+- an unarisen outflow of ignorance arises, or an arisen outflow of ignorance
+  grows
 
-These are the qualities that should not be attended to, which he does not
-attend to.
+These are the things not fit for attention, which they do not attend to.
 
-And what are the qualities that should be attended to, which he attends to?
-
-They are qualities such that, when he attends to them:
+And what, bhikkhus, are the things fit for attention, which they attend to? They
+are things, bhikkhus, such that when they attend to them:
 
 - an unarisen sensual outflow does not arise, or an arisen sensual outflow is
-  abandoned
+  given up
 - an unarisen outflow of becoming does not arise, or an arisen outflow of
-  becoming is abandoned
+  becoming is given up
 - an unarisen outflow of ignorance does not arise, or an arisen outflow of
-  ignorance is abandoned
+  ignorance is given up
 
-These are the qualities that should be attended to, which he attends to.
+These are the things fit for attention, which they attend to.
 
-Because he does not attend to what should not be attended to, and attends to
-what should be attended to, unarisen outflows do not arise and arisen outflows
-are abandoned.
+Because they do not attend to things that are not fit for attention, and attend
+to things that are fit for attention, unarisen outflows do not arise in them and
+arisen outflows are given up.
 
-He wisely attends:
+They attend wisely: 'This is dissatisfaction.' They attend wisely: 'This is the
+origin of dissatisfaction.' They attend wisely: 'This is the quenching of
+dissatisfaction.' They attend wisely: 'This is the method of practice leading to
+the quenching of dissatisfaction.'
 
-"This is dissatisfaction."
-"This is the origin of dissatisfaction."
-"This is the quenching of dissatisfaction."
-"This is how to quench dissatisfaction again."
+When they attend wisely in this way, three fetters are given up: personality belief, doubt, and grasping at habits and observances.
 
-When he attends wisely in this way, three fetters are abandoned:
+These, bhikkhus, are called the outflows to be given up by seeing.
 
-- personality belief
-- doubt
-- grasping at habits and observances
+### Outflows to Be Given Up by Restraint
 
-These are called the outflows to be abandoned by seeing.
+And what, bhikkhus, are the outflows to be given up by restraint?
 
-### Outflows to Be Abandoned by Restraint
-
-And what are the outflows to be abandoned by restraint, bhikkhus?
-
-Bhikkhus, reflecting wisely, a bhikkhu lives restrained by restraint of the eye
+Here, bhikkhus, reflecting wisely, a bhikkhu lives restrained with the restraint
+of the eye faculty. The outflows, distress, and fever, bhikkhus, that might
+arise in someone who lives unrestrained in the eye faculty: those outflows,
+distress, and fever do not arise in someone who lives restrained in the eye
 faculty.
 
-If he lived unrestrained in the eye faculty, outflows, distress, and fever
-might arise. When he lives restrained in the eye faculty, those outflows,
-distress, and fever do not arise.
+Reflecting wisely, they live restrained with the restraint of the ear faculty.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+lives unrestrained in the ear faculty: those outflows, distress, and fever do
+not arise in someone who lives restrained in the ear faculty.
 
-Reflecting wisely, he lives restrained by restraint of the ear faculty.
+Reflecting wisely, they live restrained with the restraint of the nose faculty.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+lives unrestrained in the nose faculty: those outflows, distress, and fever do
+not arise in someone who lives restrained in the nose faculty.
 
-Reflecting wisely, he lives restrained by restraint of the nose faculty.
+Reflecting wisely, they live restrained with the restraint of the tongue
+faculty. The outflows, distress, and fever, bhikkhus, that might arise in
+someone who lives unrestrained in the tongue faculty: those outflows, distress,
+and fever do not arise in someone who lives restrained in the tongue faculty.
 
-Reflecting wisely, he lives restrained by restraint of the tongue faculty.
+Reflecting wisely, they live restrained with the restraint of the body faculty.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+lives unrestrained in the body faculty: those outflows, distress, and fever do
+not arise in someone who lives restrained in the body faculty.
 
-Reflecting wisely, he lives restrained by restraint of the body faculty.
+Reflecting wisely, they live restrained with the restraint of the thinking-mind
+faculty. The outflows, distress, and fever, bhikkhus, that might arise in
+someone who lives unrestrained in the thinking-mind faculty: those outflows,
+distress, and fever do not arise in someone who lives restrained in the
+thinking-mind faculty.
 
-Reflecting wisely, he lives restrained by restraint of the thinking-mind
-faculty.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+lives without restraint: those outflows, distress, and fever do not arise in
+someone who lives with restraint.
 
-If he lived unrestrained in the thinking-mind faculty, outflows, distress, and
-fever might arise. When he lives restrained in the thinking-mind faculty, those
-outflows, distress, and fever do not arise.
+These, bhikkhus, are called the outflows to be given up by restraint.
 
-If he lived unrestrained in restraint, outflows, distress, and fever might
-arise. When he lives restrained in restraint, those outflows, distress, and
-fever do not arise.
+### Outflows to Be Given Up by Using
 
-These are called the outflows to be abandoned by restraint.
+And what, bhikkhus, are the outflows to be given up by using?
 
-### Outflows to Be Abandoned by Using
+Here, bhikkhus, reflecting wisely, a bhikkhu uses a robe only to ward off cold,
+to ward off heat, to ward off the touch of flies, mosquitoes, wind, sun, and
+creeping things, and only to cover the private parts.
 
-And what are the outflows to be abandoned by using, bhikkhus?
+Reflecting wisely, they use almsfood not for amusement, not for intoxication,
+not for good looks, and not for adornment, but only to keep this body standing
+and going, to end harm, and to support the holy life, thinking: 'In this way I
+will put down old feeling and not give rise to new feeling, and I will get by,
+blameless and living at ease.'
 
-Bhikkhus, reflecting wisely, a bhikkhu uses a robe only for warding off cold,
-warding off heat, warding off the contact of flies, mosquitoes, wind, sun, and
-reptiles, and only for covering the private parts.
+Reflecting wisely, they use a lodging only to ward off cold, to ward off heat,
+to ward off the touch of flies, mosquitoes, wind, sun, and creeping things, and
+only to dispel the dangers of the weather and to enjoy retreat.
 
-Reflecting wisely, he uses almsfood not for amusement, not for intoxication,
-not for adornment, and not for beautification, but only for the maintenance and
-continuance of this body, for ending harm, and for supporting the holy
-life, thinking:
+Reflecting wisely, they use medicines and supplies for the sick only to ward off
+feelings of illness that have arisen, and for the greatest freedom from
+affliction.
 
-"In this way I will put down old feeling and not give rise to new feeling. I
-will have maintenance, blamelessness, and easeful living."
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+does not use these things: those outflows, distress, and fever do not arise in
+someone who uses them.
 
-Reflecting wisely, he uses lodging only for warding off cold, warding off heat,
-warding off the contact of flies, mosquitoes, wind, sun, and reptiles, and only
-for dispelling weather dangers and enjoying retreat.
+These, bhikkhus, are called the outflows to be given up by using.
 
-Reflecting wisely, he uses medicines and supplies for the sick only for
-countering arisen painful illness-related feelings, and for the highest
-freedom from affliction.
+### Outflows to Be Given Up by Enduring
 
-If he did not use these things, outflows, distress, and fever might arise. When
-he uses them, those outflows, distress, and fever do not arise.
+And what, bhikkhus, are the outflows to be given up by enduring?
 
-These are called the outflows to be abandoned by using.
+Here, bhikkhus, reflecting wisely, a bhikkhu patiently endures cold and heat,
+hunger and thirst, and the touch of flies, mosquitoes, wind, sun, and creeping
+things. They are the kind of person who endures rude and unwelcome ways of
+speaking, and arisen bodily feelings that are painful, sharp, severe, bitter,
+unpleasant, disagreeable, and life-threatening.
 
-### Outflows to Be Abandoned by Enduring
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+does not endure these things: those outflows, distress, and fever do not arise
+in someone who endures them.
 
-And what are the outflows to be abandoned by enduring, bhikkhus?
+These, bhikkhus, are called the outflows to be given up by enduring.
 
-Bhikkhus, reflecting wisely, a bhikkhu endures cold and heat, hunger and
-thirst, and the contact of flies, mosquitoes, wind, sun, and reptiles. He
-endures rude and unwelcome speech. He is the kind of person who endures arisen
-bodily feelings that are painful, sharp, severe, bitter, unpleasant,
-disagreeable, and life-threatening.
+### Outflows to Be Given Up by Avoiding
 
-If he did not endure them, outflows, distress, and fever might arise. When he
-endures them, those outflows, distress, and fever do not arise.
+And what, bhikkhus, are the outflows to be given up by avoiding?
 
-These are called the outflows to be abandoned by enduring.
+Here, bhikkhus, reflecting wisely, a bhikkhu avoids a wild elephant, avoids a
+wild horse, avoids a wild ox, avoids a wild dog, and avoids a snake, a stump, a
+thorny place, a pit, a cliff, a cesspit, and a sewer.
 
-### Outflows to Be Abandoned by Avoiding
+There are unsuitable seats, unsuitable places to go, and harmful friends such
+that, if someone sat there, went there, or kept company with them, wise
+companions in the holy life would suspect them of harmful conduct. Reflecting
+wisely, they avoid that unsuitable seat, that unsuitable place to go, and those
+harmful friends.
 
-And what are the outflows to be abandoned by avoiding, bhikkhus?
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+does not avoid these things: those outflows, distress, and fever do not arise in
+someone who avoids them.
 
-Bhikkhus, reflecting wisely, a bhikkhu avoids a dangerous elephant, a dangerous
-horse, a dangerous ox, a dangerous dog, a snake, a stump, a thorny place, a
-pit, a cliff, a cesspit, and a sewer.
+These, bhikkhus, are called the outflows to be given up by avoiding.
 
-Reflecting wisely, he avoids an unsuitable seat, an unsuitable resort, and bad
-friends. Such situations could make knowledgeable companions in the holy
-life suspect him of wrongdoing.
+### Outflows to Be Given Up by Dispelling
 
-If he did not avoid these things, outflows, distress, and fever might arise.
-When he avoids them, those outflows, distress, and fever do not arise.
+And what, bhikkhus, are the outflows to be given up by dispelling?
 
-These are called the outflows to be abandoned by avoiding.
+Here, bhikkhus, reflecting wisely, a bhikkhu does not tolerate sensual thinking
+that has arisen. They give it up, dispel it, bring it to an end, and put it out
+of existence.
 
-### Outflows to Be Abandoned by Dispelling
+They do not tolerate thinking of ill will that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
-And what are the outflows to be abandoned by dispelling, bhikkhus?
+They do not tolerate thinking of harming that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
-Bhikkhus, reflecting wisely, a bhikkhu does not endure an arisen thinking of
-sensuality. He abandons it, dispels it, ends it, and brings it to non-being.
+They do not tolerate any harmful, unwholesome qualities that arise. They give
+them up, dispel them, bring them to an end, and put them out of existence.
 
-He does not endure an arisen thinking of ill will. He abandons it, dispels it,
-ends it, and brings it to non-being.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+does not dispel these things: those outflows, distress, and fever do not arise
+in someone who dispels them.
 
-He does not endure an arisen thinking of harming. He abandons it, dispels it,
-ends it, and brings it to non-being.
+These, bhikkhus, are called the outflows to be given up by dispelling.
 
-He does not endure any evil, unwholesome qualities as they arise. He abandons
-them, dispels them, ends them, and brings them to non-being.
+### Outflows to Be Given Up by Developing
 
-If he did not dispel them, outflows, distress, and fever might arise. When he
-dispels them, those outflows, distress, and fever do not arise.
+And what, bhikkhus, are the outflows to be given up by developing?
 
-These are called the outflows to be abandoned by dispelling.
-
-### Outflows to Be Abandoned by Developing
-
-And what are the outflows to be abandoned by developing, bhikkhus?
-
-Bhikkhus, reflecting wisely, a bhikkhu develops the remembering awakening
-factor, based on seclusion, based on fading, based on quenching, maturing in
+Here, bhikkhus, reflecting wisely, a bhikkhu develops the remembering awakening factor, based on seclusion, based on fading, based on quenching, culminating in
 relinquishment.
 
-Reflecting wisely, he develops the discernment-of-qualities awakening factor,
-based on seclusion, based on fading, based on quenching, maturing in
+Reflecting wisely, they develop the discernment-of-qualities awakening factor,
+based on seclusion, based on fading, based on quenching, culminating in
 relinquishment.
 
-Reflecting wisely, he develops the energy awakening factor.
+Reflecting wisely, they develop the energy awakening factor, based on seclusion,
+based on fading, based on quenching, culminating in relinquishment.
 
-Reflecting wisely, he develops the joy awakening factor.
+Reflecting wisely, they develop the joy awakening factor, based on seclusion,
+based on fading, based on quenching, culminating in relinquishment.
 
-Reflecting wisely, he develops the relaxation awakening factor.
+Reflecting wisely, they develop the relaxation awakening factor, based on
+seclusion, based on fading, based on quenching, culminating in relinquishment.
 
-Reflecting wisely, he develops the collectedness awakening factor.
+Reflecting wisely, they develop the collectedness awakening factor, based on
+seclusion, based on fading, based on quenching, culminating in relinquishment.
 
-Reflecting wisely, he develops the dynamic-balance awakening factor, based on
-seclusion, based on fading, based on quenching, maturing in relinquishment.
+Reflecting wisely, they develop the dynamic balance awakening factor, based on
+seclusion, based on fading, based on quenching, culminating in relinquishment.
 
-If he did not develop them, outflows, distress, and fever might arise. When he
-develops them, those outflows, distress, and fever do not arise.
+The outflows, distress, and fever, bhikkhus, that might arise in someone who
+does not develop these things: those outflows, distress, and fever do not arise
+in someone who develops them.
 
-These are called the outflows to be abandoned by developing.
+These, bhikkhus, are called the outflows to be given up by developing.
 
 ### Fully Restrained
 
-Bhikkhus, when for a bhikkhu the outflows to be abandoned by seeing have been
-abandoned by seeing; the outflows to be abandoned by restraint have been
-abandoned by restraint; the outflows to be abandoned by using have been
-abandoned by using; the outflows to be abandoned by enduring have been
-abandoned by enduring; the outflows to be abandoned by avoiding have been
-abandoned by avoiding; the outflows to be abandoned by dispelling have been
-abandoned by dispelling; and the outflows to be abandoned by developing have
-been abandoned by developing, this is called a bhikkhu who lives restrained by
-the restraint of all outflows.
+When, bhikkhus, for a bhikkhu, the outflows to be given up by seeing have been
+given up by seeing, the outflows to be given up by restraint have been given up
+by restraint, the outflows to be given up by using have been given up by using,
+the outflows to be given up by enduring have been given up by enduring, the
+outflows to be given up by avoiding have been given up by avoiding, the outflows
+to be given up by dispelling have been given up by dispelling, and the outflows
+to be given up by developing have been given up by developing, this is called,
+bhikkhus, a bhikkhu who lives restrained with the restraint of all outflows.
+They have cut off ignorant wanting, undone the fetter, and by rightly
+comprehending conceit have made an end of dissatisfaction."
 
-He has cut off ignorant wanting, undone the fetter, and by rightly
-comprehending conceit has made an end of dissatisfaction."
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
 
-That is what the Buddha said.
-
-The bhikkhus were satisfied and welcomed what the Buddha had said.
-
-The Sabbāsava Sutta, the second discourse, is finished.
+The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (40)</summary>
+<summary>Words used in this translation (42)</summary>
 <dl>
 <dt><dfn>awakening factor</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.</dd>
@@ -407,8 +386,8 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
-<dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
+<dt><dfn>conduct</dfn></dt>
+<dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>discernment-of-qualities</dfn></dt>
@@ -417,10 +396,12 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>dynamic balance</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>fetters</dfn></dt>
@@ -439,6 +420,8 @@ The Sabbāsava Sutta, the second discourse, is finished.
 <dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
+<dt><dfn>method of practice</dfn></dt>
+<dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
 <dt><dfn>noble disciple</dfn></dt>
@@ -479,7 +462,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn2-sabbasava-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `871267f9`
+- **Text last revised:** 2026-12-25 · body version `8f3d452e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -498,19 +481,19 @@ The Sabbāsava Sutta, the second discourse, is finished.
 *[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
-*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
+*[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[discernment-of-qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
+*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
@@ -520,6 +503,7 @@ The Sabbāsava Sutta, the second discourse, is finished.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
+*[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.

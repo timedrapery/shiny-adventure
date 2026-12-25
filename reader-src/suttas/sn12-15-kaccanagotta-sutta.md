@@ -7,7 +7,7 @@
 
 *SN 12.15, the Kaccānagotta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 421 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 446 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,58 +29,85 @@ A single page, and the cleanest doorway into dependent arising on this site.
 
 At Sāvatthī.
 
-Then Venerable Kaccānagotta went to the Buddha, bowed, sat to one side,
-and said: "Bhante, they speak of 'right view, right view.' How far does right
-view extend?"
+Then Venerable Kaccānagotta went to the Buddha, bowed, and sat down to one side.
+Sitting to one side, Venerable Kaccānagotta said to the Buddha: "Bhante, they
+speak of 'right view, right view.' In what way, Bhante, is there right view?"
 
 ### Right View
 
-"Kaccāna, this world mostly relies on two opposing views: that things exist and
-that they do not. But for someone who truly sees the arising of the world with
-right discernment, the view of non-existence regarding the world does not occur.
-And for someone who truly sees the quenching of the world with right
-discernment, the view of existence regarding the world does not occur.
+"This world, Kaccāna, for the most part depends on two things: on the view of
+existence and on the view of non-existence.
 
-This world is for the most part bound by approach, grasping, and insistence. But
-someone who — with regard to all that approach, grasping, fixation of the heart,
-insistence, and underlying tendency — does not approach, does not grasp, does
-not fixate on 'my self': they have no doubt or uncertainty. What arises is just
-dissatisfaction arising; what ceases is just dissatisfaction ceasing. Their
-knowledge of this is independent of others.
+But for someone who sees the arising of the world, Kaccāna, with right discernment as it has come to be, the view of non-existence regarding the world
+does not occur. And for someone who sees the quenching of the world, Kaccāna,
+with right discernment as it has come to be, the view of existence regarding the
+world does not occur.
 
-This far, Kaccāna, is right view.
+This world, Kaccāna, is for the most part bound by approaching, grasping, and
+insisting. But this person does not approach that approaching and grasping, that
+fixing of the heart, that insisting and underlying tendency. They do not grasp
+it, and they do not fix on it: 'This is my self.' They have no doubt and no
+uncertainty that what arises is just dissatisfaction arising, and what ceases is
+just dissatisfaction ceasing. Their knowledge of this does not depend on others.
+
+In this way, Kaccāna, there is right view.
 
 ### The Two Extremes and the Middle
 
-'All exists' — this is one extreme. 'All does not exist' — this is the second
-extreme. Without approaching either of these two extremes, the Tathāgata
-teaches the Dhamma by the middle:
+'Everything exists': this, Kaccāna, is one extreme. 'Everything does not exist':
+this is the second extreme. Without approaching either of these two extremes,
+Kaccāna, the Tathāgata teaches the Dhamma by the middle:
 
 Ignorance is the condition for putting things together.
-Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, sorrow, lamentation, pain,
-distress, and despair to arise.
-This is how this entire mass of dissatisfaction originates.
 
-With the remainderless fading and quenching of ignorance, putting things
-together ceases. With the quenching of putting things together, knowing ceases.
-With the quenching of knowing, name-and-form ceases. With the quenching of
-name-and-form, the six sense gates cease. With the quenching of the six sense
-gates, contact ceases. With the quenching of contact, feeling ceases.
-With the quenching of feeling, ignorant wanting ceases. With the
-quenching of ignorant wanting, grasping ceases. With the quenching of
-grasping, becoming ceases. With the quenching of becoming, birth
-ceases. With the quenching of birth, aging and dying, sorrow, lamentation,
-pain, distress, and despair cease.
-This is how this entire mass of dissatisfaction ceases.
+Putting things together is the condition for knowing.
+
+Knowing is the condition for name-and-form.
+
+Name-and-form is the condition for the six sense gates.
+
+The six sense gates are the condition for contact.
+
+Contact is the condition for feeling.
+
+Feeling is the condition for ignorant wanting.
+
+Ignorant wanting is the condition for grasping.
+
+Grasping is the condition for becoming.
+
+Becoming is the condition for birth.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
+
+That is how this whole heap of dissatisfaction comes to arise.
+
+But when ignorance completely fades and quenches, putting things together
+quenches.
+
+When putting things together quenches, knowing quenches.
+
+When knowing quenches, name-and-form quenches.
+
+When name-and-form quenches, the six sense gates quench.
+
+When the six sense gates quench, contact quenches.
+
+When contact quenches, feeling quenches.
+
+When feeling quenches, ignorant wanting quenches.
+
+When ignorant wanting quenches, grasping quenches.
+
+When grasping quenches, becoming quenches.
+
+When becoming quenches, birth quenches.
+
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
+
+That is how this whole heap of dissatisfaction quenches."
 
 The fifth discourse is finished.
 
@@ -103,10 +130,8 @@ The fifth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
-<dt><dfn>fading</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>heart</dfn></dt>
@@ -121,6 +146,8 @@ The fifth discourse is finished.
 <dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
 <dt><dfn>putting things together</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
+<dt><dfn>quenches</dfn></dt>
+<dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>right discernment</dfn></dt>
@@ -143,7 +170,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-15-kaccanagotta-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `fb34ba4a`
+- **Text last revised:** 2026-12-25 · body version `78d0756c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.15) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -167,8 +194,7 @@ The fifth discourse is finished.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
-*[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
@@ -177,6 +203,7 @@ The fifth discourse is finished.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
 *[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
+*[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.

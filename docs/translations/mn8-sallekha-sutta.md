@@ -25,9 +25,9 @@
 ### Getting Rid of Views
 
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
-Then in the late afternoon Venerable Mahācunda came out of seclusion and went to
+Then in the late afternoon Venerable Mahācunda came out of retreat and went to
 the Buddha. He bowed and sat down to one side, and said to the Buddha:
 
 "Bhante, many kinds of views arise in the world, connected with doctrines of the
@@ -70,41 +70,41 @@ in satisfaction'.
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the abandoning of
-satisfaction and dissatisfaction, and with the earlier ending of gladness and
-distress, might enter and remain in the fourth mental theme, neither unpleasant
-nor pleasant, purified by dynamic balance and remembering.
+"It is possible, Cunda, that some bhikkhu here, with the giving up of
+satisfaction and dissatisfaction, and with the earlier passing away of gladness
+and distress, might enter and remain in the fourth mental theme, neither
+unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the complete transcending
-of recognitions of form, with the passing away of recognitions of resistance,
-with non-attention to recognitions of diversity, aware that 'space is
-boundless,' might enter and remain in the sphere of boundless space.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond
+recognitions of form, with the ending of recognitions of resistance, and not
+attending to recognitions of diversity, might enter and remain in the sphere of
+boundless space, aware that space is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless space, aware that 'knowing is boundless,' might enter and
-remain in the sphere of boundless knowing.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless space, might enter and remain in the sphere of boundless
+knowing, aware that knowing is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless knowing, aware that 'there is nothing at all,' might enter
-and remain in the sphere of nothingness.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless knowing, might enter and remain in the sphere of
+nothingness, aware that there is nothing.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
 sphere of nothingness, might enter and remain in the sphere of
 neither-recognition-nor-non-recognition.
 
@@ -311,17 +311,17 @@ go around it. Or suppose there were an uneven ford, and another, even ford by
 which to go around it. In the same way, Cunda:
 
 - For a person who is harmful, non-harming is the way around.
-- For a person who takes life, refraining from taking life is the way around.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life is the way around.
+- For a person who takes what is not given, abstaining from taking what is not
   given is the way around.
-- For a person who is unchaste, refraining from unchastity is the way around.
-- For a person who speaks falsely, refraining from false speech is the way
+- For a person who is unchaste, abstaining from unchastity is the way around.
+- For a person who speaks falsely, abstaining from false speech is the way
   around.
-- For a person who speaks divisively, refraining from divisive speech is the way
+- For a person who speaks divisively, abstaining from divisive speech is the way
   around.
-- For a person who speaks harshly, refraining from harsh speech is the way
+- For a person who speaks harshly, abstaining from harsh speech is the way
   around.
-- For a person who chatters idly, refraining from idle chatter is the way
+- For a person who chatters idly, abstaining from idle chatter is the way
   around.
 - For a person who is covetous, non-coveting is the way around.
 - For a person who has a heart full of ill will, non-ill-will is the way around.
@@ -374,15 +374,15 @@ which to go around it. In the same way, Cunda:
 upward. In the same way, Cunda:
 
 - For a person who is harmful, non-harming leads upward.
-- For a person who takes life, refraining from taking life leads upward.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life leads upward.
+- For a person who takes what is not given, abstaining from taking what is not
   given leads upward.
-- For a person who is unchaste, refraining from unchastity leads upward.
-- For a person who speaks falsely, refraining from false speech leads upward.
-- For a person who speaks divisively, refraining from divisive speech leads
+- For a person who is unchaste, abstaining from unchastity leads upward.
+- For a person who speaks falsely, abstaining from false speech leads upward.
+- For a person who speaks divisively, abstaining from divisive speech leads
   upward.
-- For a person who speaks harshly, refraining from harsh speech leads upward.
-- For a person who chatters idly, refraining from idle chatter leads upward.
+- For a person who speaks harshly, abstaining from harsh speech leads upward.
+- For a person who chatters idly, abstaining from idle chatter leads upward.
 - For a person who is covetous, non-coveting leads upward.
 - For a person who has a heart full of ill will, non-ill-will leads upward.
 - For a person who has wrong view, right view leads upward.
@@ -438,19 +438,19 @@ train, and completely quench someone else: that is possible. In the same way,
 Cunda:
 
 - For a person who is harmful, non-harming leads to final nibbāna.
-- For a person who takes life, refraining from taking life leads to final
+- For a person who takes life, abstaining from taking life leads to final
   nibbāna.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes what is not given, abstaining from taking what is not
   given leads to final nibbāna.
-- For a person who is unchaste, refraining from unchastity leads to final
+- For a person who is unchaste, abstaining from unchastity leads to final
   nibbāna.
-- For a person who speaks falsely, refraining from false speech leads to final
+- For a person who speaks falsely, abstaining from false speech leads to final
   nibbāna.
-- For a person who speaks divisively, refraining from divisive speech leads to
+- For a person who speaks divisively, abstaining from divisive speech leads to
   final nibbāna.
-- For a person who speaks harshly, refraining from harsh speech leads to final
+- For a person who speaks harshly, abstaining from harsh speech leads to final
   nibbāna.
-- For a person who chatters idly, refraining from idle chatter leads to final
+- For a person who chatters idly, abstaining from idle chatter leads to final
   nibbāna.
 - For a person who is covetous, non-coveting leads to final nibbāna.
 - For a person who has a heart full of ill will, non-ill-will leads to final
@@ -512,14 +512,14 @@ turning the heart, the exposition on the way around, the exposition on going
 upward, and the exposition on final nibbāna.
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness toward them, has been done for you by me.
+care for them, has been done for you by me.
 
 "Here are these roots of trees, Cunda; here are these empty huts. Think like
 this, Cunda; do not be heedless; do not later become regretful. This is our
 instruction to you."
 
-That is what the Buddha said. Venerable Mahācunda was delighted and welcomed
-what the Buddha had said.
+That is what the Buddha said. Venerable Mahācunda was glad and welcomed what the
+Buddha had said.
 
 Forty-four items are spoken,
 and five sections taught.

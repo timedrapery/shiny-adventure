@@ -65,8 +65,9 @@ within. In this way, bhikkhu, a bhikkhu is one who lives by the Dhamma.
 explaining, the one given to reciting, the one given to thinking, and the one
 who lives by the Dhamma.
 
-"Bhikkhu, what a teacher should do for his disciples out of compassion,
-wanting their good and caring for them, I have done for you. Here are these
-roots of trees, bhikkhu; here are these empty huts. Practice jhāna, bhikkhu;
-do not be heedless; do not later become regretful. This is our instruction to
-you."
+"Bhikkhu, what a teacher should do for his disciples out of care, wanting their
+good and caring for them, I have done for you. Here are these roots of trees,
+bhikkhu; here are these empty huts. Practice jhāna, bhikkhu; do not be heedless;
+do not later become regretful. This is our instruction to you."
+
+The third discourse is finished.

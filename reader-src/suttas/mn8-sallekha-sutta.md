@@ -7,7 +7,7 @@
 
 *MN 8, the Sallekha Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,554 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,556 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,9 +32,9 @@ bog cannot pull another out.
 ### Getting Rid of Views
 
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
-Then in the late afternoon Venerable Mahācunda came out of seclusion and went to
+Then in the late afternoon Venerable Mahācunda came out of retreat and went to
 the Buddha. He bowed and sat down to one side, and said to the Buddha:
 
 "Bhante, many kinds of views arise in the world, connected with doctrines of the
@@ -43,23 +43,19 @@ relinquish these views, just by paying attention to them at the outset?"
 
 "Cunda, many kinds of views arise in the world, connected with doctrines of the
 self or with doctrines of the world. Where these views arise, where they lie
-underneath, and where they come into play, someone sees it as it is with right
-discernment: 'This is not mine, I am not this, this is not my self.' In that way
+underneath, and where they come into play, someone sees it as it is with right discernment: 'This is not mine, I am not this, this is not my self.' In that way
 these views are abandoned, and in that way they are relinquished.
 
 ### The Mental Themes Are Not Self-Effacement
 
 "It is possible, Cunda, that some bhikkhu here, quite secluded from sensuality,
-secluded from unwholesome things, might enter and remain in the first mental
-theme, with thinking and pondering, and with joy and satisfaction born of
-seclusion.
+secluded from unwholesome things, might enter and remain in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the subsiding of thinking
-and pondering, with inner clarity and singleness of heart, might enter and
+"It is possible, Cunda, that some bhikkhu here, with the subsiding of thinking and pondering, with inner clarity and singleness of heart, might enter and
 remain in the second mental theme, without thinking and pondering, with joy and
 satisfaction born of collectedness.
 
@@ -77,41 +73,38 @@ in satisfaction'.
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the abandoning of
-satisfaction and dissatisfaction, and with the earlier ending of gladness and
-distress, might enter and remain in the fourth mental theme, neither unpleasant
-nor pleasant, purified by dynamic balance and remembering.
+"It is possible, Cunda, that some bhikkhu here, with the giving up of
+satisfaction and dissatisfaction, and with the earlier passing away of gladness
+and distress, might enter and remain in the fourth mental theme, neither
+unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the complete transcending
-of recognitions of form, with the passing away of recognitions of resistance,
-with non-attention to recognitions of diversity, aware that 'space is
-boundless,' might enter and remain in the sphere of boundless space.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond
+recognitions of form, with the ending of recognitions of resistance, and not
+attending to recognitions of diversity, might enter and remain in the sphere of boundless space, aware that space is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless space, aware that 'knowing is boundless,' might enter and
-remain in the sphere of boundless knowing.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless space, might enter and remain in the sphere of boundless knowing, aware that knowing is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless knowing, aware that 'there is nothing at all,' might enter
-and remain in the sphere of nothingness.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless knowing, might enter and remain in the sphere of nothingness, aware that there is nothing.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
 sphere of nothingness, might enter and remain in the sphere of
 neither-recognition-nor-non-recognition.
 
@@ -141,8 +134,7 @@ they are called peaceful abidings.
   Self-effacement should be done in this way.
 - 'Others will be covetous. We will not be covetous here.' Self-effacement
   should be done in this way.
-- 'Others will have hearts full of ill will. We will have hearts free of ill
-  will here.' Self-effacement should be done in this way.
+- 'Others will have hearts full of ill will. We will have hearts free of ill will here.' Self-effacement should be done in this way.
 - 'Others will have wrong view. We will have right view here.' Self-effacement
   should be done in this way.
 - 'Others will have wrong attitude. We will have right attitude here.'
@@ -238,8 +230,7 @@ be turned in this way:
   should be turned in this way.
 - 'Others will be covetous. We will not be covetous here.' The heart should be
   turned in this way.
-- 'Others will have hearts full of ill will. We will have hearts free of ill
-  will here.' The heart should be turned in this way.
+- 'Others will have hearts full of ill will. We will have hearts free of ill will here.' The heart should be turned in this way.
 - 'Others will have wrong view. We will have right view here.' The heart should
   be turned in this way.
 - 'Others will have wrong attitude. We will have right attitude here.' The heart
@@ -318,17 +309,17 @@ go around it. Or suppose there were an uneven ford, and another, even ford by
 which to go around it. In the same way, Cunda:
 
 - For a person who is harmful, non-harming is the way around.
-- For a person who takes life, refraining from taking life is the way around.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life is the way around.
+- For a person who takes what is not given, abstaining from taking what is not
   given is the way around.
-- For a person who is unchaste, refraining from unchastity is the way around.
-- For a person who speaks falsely, refraining from false speech is the way
+- For a person who is unchaste, abstaining from unchastity is the way around.
+- For a person who speaks falsely, abstaining from false speech is the way
   around.
-- For a person who speaks divisively, refraining from divisive speech is the way
+- For a person who speaks divisively, abstaining from divisive speech is the way
   around.
-- For a person who speaks harshly, refraining from harsh speech is the way
+- For a person who speaks harshly, abstaining from harsh speech is the way
   around.
-- For a person who chatters idly, refraining from idle chatter is the way
+- For a person who chatters idly, abstaining from idle chatter is the way
   around.
 - For a person who is covetous, non-coveting is the way around.
 - For a person who has a heart full of ill will, non-ill-will is the way around.
@@ -381,15 +372,15 @@ which to go around it. In the same way, Cunda:
 upward. In the same way, Cunda:
 
 - For a person who is harmful, non-harming leads upward.
-- For a person who takes life, refraining from taking life leads upward.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life leads upward.
+- For a person who takes what is not given, abstaining from taking what is not
   given leads upward.
-- For a person who is unchaste, refraining from unchastity leads upward.
-- For a person who speaks falsely, refraining from false speech leads upward.
-- For a person who speaks divisively, refraining from divisive speech leads
+- For a person who is unchaste, abstaining from unchastity leads upward.
+- For a person who speaks falsely, abstaining from false speech leads upward.
+- For a person who speaks divisively, abstaining from divisive speech leads
   upward.
-- For a person who speaks harshly, refraining from harsh speech leads upward.
-- For a person who chatters idly, refraining from idle chatter leads upward.
+- For a person who speaks harshly, abstaining from harsh speech leads upward.
+- For a person who chatters idly, abstaining from idle chatter leads upward.
 - For a person who is covetous, non-coveting leads upward.
 - For a person who has a heart full of ill will, non-ill-will leads upward.
 - For a person who has wrong view, right view leads upward.
@@ -445,63 +436,48 @@ train, and completely quench someone else: that is possible. In the same way,
 Cunda:
 
 - For a person who is harmful, non-harming leads to final nibbāna.
-- For a person who takes life, refraining from taking life leads to final
-  nibbāna.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life leads to final nibbāna.
+- For a person who takes what is not given, abstaining from taking what is not
   given leads to final nibbāna.
-- For a person who is unchaste, refraining from unchastity leads to final
-  nibbāna.
-- For a person who speaks falsely, refraining from false speech leads to final
-  nibbāna.
-- For a person who speaks divisively, refraining from divisive speech leads to
+- For a person who is unchaste, abstaining from unchastity leads to final nibbāna.
+- For a person who speaks falsely, abstaining from false speech leads to final nibbāna.
+- For a person who speaks divisively, abstaining from divisive speech leads to
   final nibbāna.
-- For a person who speaks harshly, refraining from harsh speech leads to final
-  nibbāna.
-- For a person who chatters idly, refraining from idle chatter leads to final
-  nibbāna.
+- For a person who speaks harshly, abstaining from harsh speech leads to final nibbāna.
+- For a person who chatters idly, abstaining from idle chatter leads to final nibbāna.
 - For a person who is covetous, non-coveting leads to final nibbāna.
-- For a person who has a heart full of ill will, non-ill-will leads to final
-  nibbāna.
+- For a person who has a heart full of ill will, non-ill-will leads to final nibbāna.
 - For a person who has wrong view, right view leads to final nibbāna.
 - For a person who has wrong attitude, right attitude leads to final nibbāna.
 - For a person who has wrong speech, right speech leads to final nibbāna.
 - For a person who has wrong action, right action leads to final nibbāna.
-- For a person who has wrong livelihood, right livelihood leads to final
-  nibbāna.
+- For a person who has wrong livelihood, right livelihood leads to final nibbāna.
 - For a person who has wrong effort, right effort leads to final nibbāna.
-- For a person who has wrong remembering, right remembering leads to final
-  nibbāna.
-- For a person who has wrong collectedness, right collectedness leads to final
-  nibbāna.
+- For a person who has wrong remembering, right remembering leads to final nibbāna.
+- For a person who has wrong collectedness, right collectedness leads to final nibbāna.
 - For a person who has wrong knowledge, right knowledge leads to final nibbāna.
 - For a person who has wrong release, right release leads to final nibbāna.
 - For a person who is overcome by sloth and torpor, freedom from sloth and
   torpor leads to final nibbāna.
-- For a person who is restless, freedom from restlessness leads to final
-  nibbāna.
+- For a person who is restless, freedom from restlessness leads to final nibbāna.
 - For a person who is full of doubt, going beyond doubt leads to final nibbāna.
 - For a person who is angry, freedom from anger leads to final nibbāna.
 - For a person who is resentful, freedom from resentment leads to final nibbāna.
-- For a person who is contemptuous, freedom from contempt leads to final
-  nibbāna.
+- For a person who is contemptuous, freedom from contempt leads to final nibbāna.
 - For a person who is rivalrous, freedom from rivalry leads to final nibbāna.
 - For a person who is envious, freedom from envy leads to final nibbāna.
 - For a person who is stingy, freedom from stinginess leads to final nibbāna.
-- For a person who is fraudulent, freedom from fraudulence leads to final
-  nibbāna.
+- For a person who is fraudulent, freedom from fraudulence leads to final nibbāna.
 - For a person who is deceitful, freedom from deceit leads to final nibbāna.
-- For a person who is stubborn, freedom from stubbornness leads to final
-  nibbāna.
+- For a person who is stubborn, freedom from stubbornness leads to final nibbāna.
 - For a person who is full of inflated conceit, freedom from inflated conceit
   leads to final nibbāna.
-- For a person who is hard to speak to, being easy to speak to leads to final
-  nibbāna.
+- For a person who is hard to speak to, being easy to speak to leads to final nibbāna.
 - For a person who has bad friends, good friendship leads to final nibbāna.
 - For a person who is heedless, heedfulness leads to final nibbāna.
 - For a person who is without confidence, confidence leads to final nibbāna.
 - For a person who is without conscience, conscience leads to final nibbāna.
-- For a person who is without moral caution, moral caution leads to final
-  nibbāna.
+- For a person who is without moral caution, moral caution leads to final nibbāna.
 - For a person who is of little learning, great learning leads to final nibbāna.
 - For a person who is lazy, arousing energy leads to final nibbāna.
 - For a person who has lapsed remembering, established remembering leads to
@@ -519,14 +495,14 @@ turning the heart, the exposition on the way around, the exposition on going
 upward, and the exposition on final nibbāna.
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness toward them, has been done for you by me.
+care for them, has been done for you by me.
 
 "Here are these roots of trees, Cunda; here are these empty huts. Think like
 this, Cunda; do not be heedless; do not later become regretful. This is our
 instruction to you."
 
-That is what the Buddha said. Venerable Mahācunda was delighted and welcomed
-what the Buddha had said.
+That is what the Buddha said. Venerable Mahācunda was glad and welcomed what the
+Buddha had said.
 
 Forty-four items are spoken,
 and five sections taught.
@@ -536,7 +512,7 @@ is deep, like the ocean.
 The eighth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (49)</summary>
+<summary>Words used in this translation (48)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -614,8 +590,6 @@ The eighth discourse is finished.
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
@@ -644,7 +618,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn8-sallekha-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `ca6ec68c`
+- **Text last revised:** 2026-12-25 · body version `607fc1ff`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%208) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -698,7 +672,6 @@ The eighth discourse is finished.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.

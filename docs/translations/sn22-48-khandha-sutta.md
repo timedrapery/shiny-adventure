@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.48 Translation Notes](sn22-48-khandha-sutta-notes.md)
-- Source basis: the Pali text of SN 22.48 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 22. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).48 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `khandha` is rendered `heap`;
   `pañcakkhandhā` is rendered `five heaps`; `pañcupādānakkhandhā` is rendered
   `five grasped-at heaps`; `rūpa` is rendered `form`; `vedanā` is rendered
@@ -24,74 +25,62 @@
 
 ### The Setting
 
-At Sāvatthī.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, I will teach the five heaps and the five grasped-at heaps.
-
-Listen to this.
+"I will teach you, bhikkhus, the five heaps and the five grasped-at heaps.
+Listen.
 
 ### The Five Heaps
 
-"And what are the five heaps, bhikkhus?
+And what, bhikkhus, are the five heaps?
 
-Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near:
+Any kind of form there is, bhikkhus, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: this is called
+the form heap.
 
-this is called the form heap.
+Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: this is called the feeling
+heap.
 
-Whatever feeling there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near:
+Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: this is called
+the recognition heap.
 
-this is called the feeling heap.
+Any kind of putting-together activities there are, past, future, or present,
+internal or external, coarse or subtle, inferior or superior, far or near: this
+is called the putting-together-activities heap.
 
-Whatever recognition there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near:
+Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: this is called the knowing
+heap.
 
-this is called the recognition heap.
-
-Whatever putting-together activities there are, past, future, or present,
-internal or external, coarse or subtle, inferior or superior, far or near:
-
-this is called the putting-together-activities heap.
-
-Whatever knowing there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near:
-
-this is called the knowing heap.
-
-These are called the five heaps.
+These, bhikkhus, are called the five heaps.
 
 ### The Five Grasped-at Heaps
 
-"And what are the five grasped-at heaps, bhikkhus?
+And what, bhikkhus, are the five grasped-at heaps?
 
-Whatever form there is, past, future, or present, internal or external, coarse
-or subtle, inferior or superior, far or near, with outflows and fit to be grasped:
+Any kind of form there is, bhikkhus, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near, with outflows and
+fit to be grasped: this is called the form grasped-at heap.
 
-this is called the form grasped-at heap.
+Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near, with outflows and fit to be
+grasped: this is called the feeling grasped-at heap.
 
-Whatever feeling there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near, with outflows
-and fit to be grasped:
+Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near, with outflows and
+fit to be grasped: this is called the recognition grasped-at heap.
 
-this is called the feeling grasped-at heap.
-
-Whatever recognition there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be grasped:
-
-this is called the recognition grasped-at heap.
-
-Whatever putting-together activities there are, past, future, or present,
+Any kind of putting-together activities there are, past, future, or present,
 internal or external, coarse or subtle, inferior or superior, far or near, with
-outflows and fit to be grasped:
+outflows and fit to be grasped: this is called the putting-together-activities
+grasped-at heap.
 
-this is called the putting-together-activities grasped-at heap.
+Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near, with outflows and fit to be
+grasped: this is called the knowing grasped-at heap.
 
-Whatever knowing there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near, with outflows and fit to
-be grasped:
+These, bhikkhus, are called the five grasped-at heaps."
 
-this is called the knowing grasped-at heap.
-
-These are called the five grasped-at heaps."
+The sixth discourse is finished.

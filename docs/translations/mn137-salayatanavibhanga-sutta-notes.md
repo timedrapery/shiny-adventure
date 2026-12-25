@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 137 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 137 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,409 Pali words.
 - Control surface: the repository's current term policy, especially `āyatana`,
   `saḷāyatana`, `phassa`, `vedanā`-adjacent feeling families, `manopavicāra`,
   `somanassa`, `domanassa`, `upekkhā`, `nekkhamma`, `satipaṭṭhāna`,
@@ -107,6 +110,21 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The thirty-six positions are now all written out. The earlier version used
+  `the same pattern applies` for four of the six sense gates in seven places.
+- The summary now contains its last line, about the unsurpassed guide. The
+  earlier version left it out.
+- The word `charming`, which this passage does not have, is removed.
+- `Rūpī rūpāni passati` is `Having form, they see forms`. The earlier version
+  had `recognizing form internally`, which the Pali does not say here.
+- `Idaṃ vo sukhāya` is `for your satisfaction`. `Anuttaro purisadammasārathi`
+  has the wording of the Buddha formula.
+- `Anavassuta` is `free of outflowing`. It had been `untroubled`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -120,8 +138,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   easily misread generic `one`; the
   source-facing `has not conquered the bounds or the results` line also remains
   unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

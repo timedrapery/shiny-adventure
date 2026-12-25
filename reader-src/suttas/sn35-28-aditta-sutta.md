@@ -7,7 +7,7 @@
 
 *SN 35.28, the Āditta Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 677 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 745 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,102 +29,104 @@ you. Short, and the most vivid thing in this set.
 
 ### The Setting
 
-At one time the Buddha was staying near Gayā, at Gayā Head, together
-with a thousand bhikkhus.
-
-There the Buddha addressed the bhikkhus:
+At one time the Buddha was staying near Gayā, at Gayā Head, together with a
+thousand bhikkhus. There the Buddha addressed the bhikkhus:
 
 ### All Is Burning
 
-"Bhikkhus, all is burning. And what is the all that is burning, bhikkhus?
+"All is burning, bhikkhus. And what, bhikkhus, is the all that is burning?
 
-The eye is burning. Sights are burning. Eye-knowing is burning. Eye-contact
-is burning. And whatever feeling arises conditioned by eye-contact —
-whether pleasant, unpleasant, or mixed — that too is burning.
+The eye, bhikkhus, is burning. Sights are burning. Eye-knowing is burning.
+Eye-contact is burning. And whatever feeling arises conditioned by eye-contact,
+whether pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
-The ear is burning. Sounds are burning. Ear-knowing is burning. Ear-contact
-is burning. And whatever feeling arises conditioned by ear-contact —
-whether pleasant, unpleasant, or mixed — that too is burning.
+The ear is burning. Sounds are burning. Ear-knowing is burning. Ear-contact is
+burning. And whatever feeling arises conditioned by ear-contact, whether
+pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
 The nose is burning. Smells are burning. Nose-knowing is burning. Nose-contact
-is burning. And whatever feeling arises conditioned by nose-contact —
-whether pleasant, unpleasant, or mixed — that too is burning.
+is burning. And whatever feeling arises conditioned by nose-contact, whether
+pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
 The tongue is burning. Tastes are burning. Tongue-knowing is burning.
 Tongue-contact is burning. And whatever feeling arises conditioned by
-tongue-contact — whether pleasant, unpleasant, or mixed — that too is burning.
+tongue-contact, whether pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
-The body is burning. Touches are burning. Body-knowing is burning.
+The body is burning. Tangibles are burning. Body-knowing is burning.
 Body-contact is burning. And whatever feeling arises conditioned by
-body-contact — whether pleasant, unpleasant, or mixed — that too is burning.
+body-contact, whether pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
 The thinking mind is burning. Ideas are burning. Mind-knowing is burning.
 Mind-contact is burning. And whatever feeling arises conditioned by
-mind-contact — whether pleasant, unpleasant, or mixed — that too is burning.
+mind-contact, whether pleasant, unpleasant, or neither, that too is burning.
 
-With what fires? Burning with the fire of passion, the fire of aversion, and
-the fire of delusion — burning with birth, aging, death, sorrow, lamentation,
-pain, distress, and despair — so I say.
+Burning with what? Burning with the fire of passion, the fire of aversion, and
+the fire of delusion. Burning with birth, aging, and death, with sorrow,
+lamentation, pain, distress, and despair, I say.
 
 ### Disenchantment and Release
 
-Bhikkhus, seeing this, a learned noble disciple grows disenchanted with the
-eye, grows disenchanted with sights, grows disenchanted with eye-knowing, grows
-disenchanted with eye-contact. And with whatever feeling arises
-conditioned by eye-contact — whether pleasant, unpleasant, or mixed — with
-that
-too they grow disenchanted.
-
-They grow disenchanted with the ear, with sounds, with ear-knowing, with
-ear-contact, and with whatever feeling arises conditioned by
-ear-contact — whether pleasant, unpleasant, or mixed.
-
-They grow disenchanted with the nose, with smells, with nose-knowing, with
-nose-contact, and with whatever feeling arises conditioned by
-nose-contact — whether pleasant, unpleasant, or mixed.
-
-They grow disenchanted with the tongue, with tastes, with tongue-knowing,
-with tongue-contact, and with whatever feeling arises conditioned by
-tongue-contact — whether pleasant, unpleasant, or mixed.
-
-They grow disenchanted with the body, with touches, with body-knowing, with
-body-contact, and with whatever feeling arises conditioned by
-body-contact — whether pleasant, unpleasant, or mixed.
-
-They grow disenchanted with the thinking mind, with ideas, with mind-knowing,
-with mind-contact. And with whatever feeling arises conditioned by
-mind-contact — whether pleasant, unpleasant, or mixed — with that too they
-grow
+Seeing this, bhikkhus, a learned noble disciple grows disenchanted with the eye,
+grows disenchanted with sights, grows disenchanted with eye-knowing, and grows
+disenchanted with eye-contact. And whatever feeling arises conditioned by
+eye-contact, whether pleasant, unpleasant, or neither, with that too they grow
 disenchanted.
+
+They grow disenchanted with the ear, grow disenchanted with sounds, grow
+disenchanted with ear-knowing, and grow disenchanted with ear-contact. And
+whatever feeling arises conditioned by ear-contact, whether pleasant,
+unpleasant, or neither, with that too they grow disenchanted.
+
+They grow disenchanted with the nose, grow disenchanted with smells, grow
+disenchanted with nose-knowing, and grow disenchanted with nose-contact. And
+whatever feeling arises conditioned by nose-contact, whether pleasant,
+unpleasant, or neither, with that too they grow disenchanted.
+
+They grow disenchanted with the tongue, grow disenchanted with tastes, grow
+disenchanted with tongue-knowing, and grow disenchanted with tongue-contact. And
+whatever feeling arises conditioned by tongue-contact, whether pleasant,
+unpleasant, or neither, with that too they grow disenchanted.
+
+They grow disenchanted with the body, grow disenchanted with tangibles, grow
+disenchanted with body-knowing, and grow disenchanted with body-contact. And
+whatever feeling arises conditioned by body-contact, whether pleasant,
+unpleasant, or neither, with that too they grow disenchanted.
+
+They grow disenchanted with the thinking mind, grow disenchanted with ideas,
+grow disenchanted with mind-knowing, and grow disenchanted with mind-contact.
+And whatever feeling arises conditioned by mind-contact, whether pleasant,
+unpleasant, or neither, with that too they grow disenchanted.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released. When it is released, there is the knowledge: 'It is released.' They
-discern: 'Birth is worn away, the holy life has been lived, what had to be
-done has been done, there is no more of this state of being.'"
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'"
 
-That is what the Buddha said. Satisfied, those bhikkhus approved of the
-Buddha's words. And while this discourse was being spoken, the hearts of those
-thousand bhikkhus were released from outflows without grasping.
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
+
+And while this explanation was being given, the hearts of those thousand
+bhikkhus were released from the outflows through not grasping at anything.
 
 The sixth discourse is finished.
 
@@ -150,7 +152,7 @@ The sixth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>holy life</dfn></dt>
@@ -173,7 +175,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-28-aditta-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `0bec8e91`
+- **Text last revised:** 2026-12-25 · body version `65df20e9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.28) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -197,7 +199,7 @@ The sixth discourse is finished.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.

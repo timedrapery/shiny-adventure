@@ -18,17 +18,17 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- **`sukha` is `happiness`.** As in AN 8.54, the householder is asking about a
+- **`sukha` is `satisfaction`.** As in AN 8.54, the householder is asking about a
   good life, and `satisfaction` would narrow it. This is document-local.
-- **The four kinds.** `atthisukha` is `the happiness of owning`,
-  `bhogasukha` `the happiness of enjoying`, `ānaṇyasukha` `the happiness of
-  being free of debt`, and `anavajjasukha` `the happiness of blamelessness`.
-  In the verses, `bhogasukha` is `the happiness of using wealth`, since
+- **The four kinds.** `atthisukha` is `the satisfaction of owning`,
+  `bhogasukha` `the satisfaction of enjoying`, `ānaṇyasukha` `the satisfaction of
+  being free of debt`, and `anavajjasukha` `the satisfaction of blamelessness`.
+  In the verses, `bhogasukha` is `the satisfaction of using wealth`, since
   `bhuñjaṃ` names the act.
 - **Honest wealth keeps AN 8.54's words:** `gained by initiative and effort,
   built up by the strength of his arms, earned by the sweat of his brow,
   lawful and lawfully gained`.
-- **`adhigacchati sukhaṃ, adhigacchati somanassaṃ` is `he finds happiness, he
+- **`adhigacchati sukhaṃ, adhigacchati somanassaṃ` is `he finds satisfaction, he
   finds gladness`.** `somanassa` is `gladness`, its record's choice.
 - **`gihinā kāmabhoginā` is `a layperson who enjoys sensual pleasures`;**
   `kālena kālaṃ samayena samayaṃ upādāya` is `from time to time and on
@@ -40,11 +40,18 @@ source-audit calls, and edition notes that govern it.
 ## Practice Clarifications
 
 - The sutta does not scorn wealth. Honest earning, using it well, and owing
-  nothing are each named as real happiness.
+  nothing are each named as real satisfaction.
 - The verses then rank them. Once a person sees clearly, the first three are
   small beside a life with nothing to be ashamed of.
 - It pairs with AN 8.54, which gives the same householder setting and the
   same honest wealth.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `happiness` is now `satisfaction`.
 
 ## Readability Review
 

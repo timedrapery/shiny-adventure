@@ -7,7 +7,7 @@
 
 *AN 5.73, the Paṭhamadhammavihārī Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 462 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 467 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -73,11 +73,12 @@ within. In this way, bhikkhu, a bhikkhu is one who lives by the Dhamma.
 explaining, the one given to reciting, the one given to thinking, and the one
 who lives by the Dhamma.
 
-"Bhikkhu, what a teacher should do for his disciples out of compassion,
-wanting their good and caring for them, I have done for you. Here are these
-roots of trees, bhikkhu; here are these empty huts. Practice jhāna, bhikkhu;
-do not be heedless; do not later become regretful. This is our instruction to
-you."
+"Bhikkhu, what a teacher should do for his disciples out of care, wanting their
+good and caring for them, I have done for you. Here are these roots of trees,
+bhikkhu; here are these empty huts. Practice jhāna, bhikkhu; do not be heedless;
+do not later become regretful. This is our instruction to you."
+
+The third discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (6)</summary>
@@ -102,7 +103,7 @@ you."
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-73-pathamadhammavihari-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `5a110713`
+- **Text last revised:** 2026-12-25 · body version `eecdd36a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.73) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

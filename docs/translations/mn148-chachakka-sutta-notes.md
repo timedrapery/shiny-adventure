@@ -9,12 +9,15 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 148 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 148 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,753 Pali words.
 - Control surface: the repository's current term policy, especially
   `āyatana`, `saḷāyatana`, `dhamma`, `viññāṇa`, `phassa`, `vedanā`, `taṇhā`,
   `sakkāya`, `attā`, `anattā`, `anusaya`, `pajānāti`, `nibbidā`, `virāga`,
   and `vimutti`.
 - Working method: the sixfold list, the not-self analysis, the identity
-  formulas, and the pleasant / painful / mixed feeling sequences are governed
+  formulas, and the pleasant / unpleasant / neither sequences are governed
   together so the discourse reads as one practical pattern rather than as a
   loose doctrinal catalog.
 
@@ -29,10 +32,10 @@ source-audit calls, and edition notes that govern it.
   `mind-knowing`.
 - `phassa` remains `contact`.
 - `vedanā` is `feeling` in the main contact chain and in the explicit
-  three-register lines: `pleasant feeling`, `unpleasant feeling`, and `mixed
-  feeling`.
-- `mixed` is deliberate. This edition uses `mixed feeling` for the third
-  register in MN 148.
+  three-register lines: `pleasant feeling`, `unpleasant feeling`, and `feeling
+  that is neither unpleasant nor pleasant`.
+- The third register follows the Pali word for word. It was `mixed feeling`
+  until 2026-12-25.
 - `taṇhā` remains `ignorant wanting`, including in the sixfold list and the
   not-self / identity sections.
 - `sakkāya` remains `identity`, so `sakkāyasamudayagāminī paṭipadā` becomes
@@ -64,7 +67,7 @@ source-audit calls, and edition notes that govern it.
 - `tassā vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca
   yathābhūtaṁ pajānāti` is now governed by a dedicated MN 148 phrase record
   rather than remaining translation-local.
-- The mixed-feeling non-discernment line is now governed alongside the
+- The non-discernment line for the third feeling is now governed alongside the
   discernment line so the trained / untrained contrast stays explicit.
 - `netaṁ mama, nesohamasmi, na me so attā` is not treated here as a bare
   metaphysical formula. It is a practical de-appropriation pattern.
@@ -83,7 +86,7 @@ source-audit calls, and edition notes that govern it.
 - The identity section matters because the discourse does not leave
   appropriation abstract. It shows identity arising as taking each part of the
   process as mine, I am this, this is my self.
-- The mixed-feeling line is structurally crucial. The point is not passive
+- The line on the third feeling is structurally crucial. The point is not passive
   neutrality. The point is that ignorance remains when that register is not
   discerned through its arising, vanishing, gratification, danger, and escape.
 - The final sequence from disenchantment to fading to release is therefore the
@@ -124,6 +127,17 @@ source-audit calls, and edition notes that govern it.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- All six sense gates are written out in every section. The earlier version used
+  `the same pattern applies` for four of them in six places.
+- `Cittāni vimucciṃsu` is `the hearts … were released`. It had been `the minds`.
+- `Paṭivinodetvā` is `dispelling`. It had been `driven out`.
+- The repeated question and answer about why each set of six was named is now in
+  one wording.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -136,8 +150,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Governed wording left unchanged: `are to be known`, `the meeting of the three
   is contact`, and the pleasant / painful / mixed response formulas remain
   source-facing pending any policy-level revision.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

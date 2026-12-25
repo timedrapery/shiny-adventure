@@ -7,7 +7,7 @@
 
 *MN 22, the Alagaddūpama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 24 min · 4,182 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 37 min · 6,566 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,497 +31,700 @@ with. The similes are strong enough to carry it.
 
 ### The Setting
 
-At one time the Buddha was staying near Sāvatthī in Jeta's Grove,
+So I heard.
+
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-### Ariṭṭha's Wrong View
+### Ariṭṭha's Harmful View
 
-Now at that time a bhikkhu called Ariṭṭha, formerly a vulture-trapper, had
-developed the following pernicious view: "As I understand the Buddha's
-teaching, the obstructing qualities named by the Buddha do not obstruct anyone
-who engages in them."
+At that time this harmful view had arisen in a bhikkhu named Ariṭṭha, who used
+to be a vulture-trapper: "As I understand the Dhamma taught by the Buddha, those
+obstructing things that the Buddha has spoken of are not enough to obstruct
+someone who engages in them."
 
-Several bhikkhus heard this rumor. They went to the bhikkhu Ariṭṭha and said:
-"Is it really true, Reverend Ariṭṭha, that you hold this pernicious view: 'As I
-understand the Buddha's teaching, the obstructing qualities named by the Buddha
-do not obstruct anyone who engages in them'?"
+Several bhikkhus heard: "This harmful view has arisen, it is said, in the
+bhikkhu named Ariṭṭha, who used to be a vulture-trapper: 'As I understand the
+Dhamma taught by the Buddha, those obstructing things that the Buddha has spoken
+of are not enough to obstruct someone who engages in them.'"
 
-"It is exactly so, reverends. As I understand the Buddha's teaching, the
-obstructing qualities named by the Buddha do not obstruct anyone who engages
-in them."
+Then those bhikkhus went to the bhikkhu Ariṭṭha, who used to be a
+vulture-trapper, and said to him:
 
-Then, wishing to dissuade the bhikkhu Ariṭṭha from this pernicious view, those
-bhikkhus pressed him, challenged him, and argued with him: "Do not say that,
-Reverend Ariṭṭha. Do not misrepresent the Buddha — misrepresenting the Buddha is
-not good, and the Buddha would not say that. In many ways, Reverend Ariṭṭha, the
-Buddha has named the obstructing qualities as obstructing, and they do obstruct
-anyone who engages in them. The Buddha has said that sensual pleasures offer
-little gratification and much dissatisfaction and distress, and the danger in
-them is even greater — comparing them to: a skeleton of bones; a scrap of meat;
-a grass torch held against the wind; a pit of glowing coals; a dream; borrowed
-goods; fruit on a tree; a butcher's knife and chopping board; swords and spears;
-and a snake's head."
+"Is it true, friend Ariṭṭha, that this harmful view has arisen in you: 'As I
+understand the Dhamma taught by the Buddha, those obstructing things that the
+Buddha has spoken of are not enough to obstruct someone who engages in them'?"
 
-But even when pressed in this way, the bhikkhu Ariṭṭha held to that pernicious
-view stubbornly, insisting on it. When those bhikkhus were unable to dissuade
-him, they went to the Buddha, bowed, sat to one side, and told him what
-had happened.
+"Exactly so, friends. As I understand the Dhamma taught by the Buddha, those
+obstructing things that the Buddha has spoken of are not enough to obstruct
+someone who engages in them."
 
-Then the Buddha addressed a certain bhikkhu: "Come, bhikkhu. In my name,
-tell the bhikkhu Ariṭṭha that the teacher summons him."
+Then those bhikkhus, wanting to turn the bhikkhu Ariṭṭha, who used to be a
+vulture-trapper, away from this harmful view, pressed him, pushed him, and
+questioned him:
 
-"Yes, Bhante," that bhikkhu replied. He went to Ariṭṭha and said: "Reverend
-Ariṭṭha, the teacher summons you."
+"Do not say that, friend Ariṭṭha. Do not misrepresent the Buddha. It is not good
+to misrepresent the Buddha. The Buddha would not say that. In many ways, friend
+Ariṭṭha, the Buddha has said that obstructing things are obstructing, and that
+they are enough to obstruct someone who engages in them. The Buddha has said
+that sensual pleasures have little gratification, with much dissatisfaction,
+much despair, and still more danger in them. The Buddha has said that sensual pleasures are like a skeleton. The Buddha has said that sensual pleasures are
+like a piece of meat. The Buddha has said that sensual pleasures are like a
+grass torch. The Buddha has said that sensual pleasures are like a pit of
+glowing coals. The Buddha has said that sensual pleasures are like a dream. The
+Buddha has said that sensual pleasures are like borrowed goods. The Buddha has
+said that sensual pleasures are like fruit on a tree. The Buddha has said that
+sensual pleasures are like a butcher's knife and block. The Buddha has said that
+sensual pleasures are like swords and spears. The Buddha has said that sensual pleasures are like a snake's head, with much dissatisfaction, much despair, and
+still more danger in them."
 
-"Yes, reverend," Ariṭṭha replied. He went to the Buddha, bowed, and sat to one
-side. The Buddha said to him: "Is it really true, Ariṭṭha, that you hold this
-pernicious view: 'As I understand the Buddha's teaching, the obstructing
-qualities named by the Buddha do not obstruct anyone who engages in them'?"
+But the bhikkhu Ariṭṭha, who used to be a vulture-trapper, even when those
+bhikkhus pressed him, pushed him, and questioned him like this, held firmly to
+that same harmful view, clung to it, insisted on it, and said:
 
-"It is exactly so, Bhante."
+"Exactly so, friends. As I understand the Dhamma taught by the Buddha, those
+obstructing things that the Buddha has spoken of are not enough to obstruct
+someone who engages in them."
 
-"Stupid man, who on earth have you ever known me to teach in that way? Stupid
-man, have I not said in many ways that obstructing qualities obstruct and do
-obstruct anyone who engages in them? I have said that sensual pleasures offer
-little gratification and much dissatisfaction and distress, and the danger in
-them is even greater — comparing them to a skeleton of bones; a scrap of meat; a
-grass torch held against the wind; a pit of glowing coals; a dream; borrowed
-goods; fruit on a tree; a butcher's knife and chopping board; swords and spears;
-and a snake's head. But you, stupid man, by your wrong grasp, misrepresent me,
-harm yourself, and accumulate much demerit. That will be for your long-lasting
-harm and dissatisfaction."
+### The Bhikkhus Tell the Buddha
 
-Then the Buddha said to the bhikkhus: "What do you think, bhikkhus? Has
-this bhikkhu Ariṭṭha kindled even a spark of warmth in this teaching and
-training?"
+When those bhikkhus could not turn the bhikkhu Ariṭṭha, who used to be a
+vulture-trapper, away from this harmful view, they went to the Buddha, bowed,
+and sat down to one side. Sitting to one side, those bhikkhus said to the
+Buddha:
 
-"How could he, Bhante? He has not."
+"This harmful view, Bhante, has arisen in a bhikkhu named Ariṭṭha, who used to
+be a vulture-trapper: 'As I understand the Dhamma taught by the Buddha, those
+obstructing things that the Buddha has spoken of are not enough to obstruct
+someone who engages in them.' We heard, Bhante: 'This harmful view has arisen,
+it is said, in the bhikkhu named Ariṭṭha, who used to be a vulture-trapper: "As
+I understand the Dhamma taught by the Buddha, those obstructing things that the
+Buddha has spoken of are not enough to obstruct someone who engages in them."'
 
-When this was said, the bhikkhu Ariṭṭha sat silent, abashed, shoulders
-drooping, downcast, dejected, unable to respond.
+Then, Bhante, we went to the bhikkhu Ariṭṭha, who used to be a vulture-trapper,
+and said to him: 'Is it true, friend Ariṭṭha, that this harmful view has arisen
+in you: "As I understand the Dhamma taught by the Buddha, those obstructing
+things that the Buddha has spoken of are not enough to obstruct someone who
+engages in them"?' When this was said, Bhante, the bhikkhu Ariṭṭha, who used to
+be a vulture-trapper, said to us: 'Exactly so, friends. As I understand the
+Dhamma taught by the Buddha, those obstructing things that the Buddha has spoken
+of are not enough to obstruct someone who engages in them.'
 
-Knowing this, the Buddha said: "Stupid man, you will be known by your own
-pernicious view. I will now question the bhikkhus about this."
+Then, Bhante, wanting to turn the bhikkhu Ariṭṭha, who used to be a
+vulture-trapper, away from this harmful view, we pressed him, pushed him, and
+questioned him: 'Do not say that, friend Ariṭṭha. Do not misrepresent the
+Buddha. It is not good to misrepresent the Buddha. The Buddha would not say
+that. In many ways, friend Ariṭṭha, the Buddha has said that obstructing things
+are obstructing, and that they are enough to obstruct someone who engages in
+them. The Buddha has said that sensual pleasures have little gratification, with
+much dissatisfaction, much despair, and still more danger in them. The Buddha
+has said that sensual pleasures are like a skeleton. The Buddha has said that
+sensual pleasures are like a piece of meat. The Buddha has said that sensual pleasures are like a grass torch. The Buddha has said that sensual pleasures are
+like a pit of glowing coals. The Buddha has said that sensual pleasures are like
+a dream. The Buddha has said that sensual pleasures are like borrowed goods. The
+Buddha has said that sensual pleasures are like fruit on a tree. The Buddha has
+said that sensual pleasures are like a butcher's knife and block. The Buddha has
+said that sensual pleasures are like swords and spears. The Buddha has said that
+sensual pleasures are like a snake's head, with much dissatisfaction, much
+despair, and still more danger in them.'
 
-Then the Buddha said to the bhikkhus: "Do you understand my teaching as
-the bhikkhu Ariṭṭha does, when he misrepresents me by his wrong grasp, harms
-himself, and accumulates much demerit?"
+But the bhikkhu Ariṭṭha, who used to be a vulture-trapper, Bhante, even when we
+pressed him, pushed him, and questioned him like this, held firmly to that same
+harmful view, clung to it, insisted on it, and said: 'Exactly so, friends. As I
+understand the Dhamma taught by the Buddha, those obstructing things that the
+Buddha has spoken of are not enough to obstruct someone who engages in them.'
 
-"No, Bhante. In many ways the Buddha has named the obstructing qualities as
-obstructing, and they do obstruct anyone who engages in them. The Buddha has
-said that sensual pleasures offer little gratification and much dissatisfaction
-and distress, and the danger in them is even greater — comparing them to a
-skeleton of bones; a scrap of meat; a grass torch; a pit of glowing coals; a
-dream; borrowed goods; fruit on a tree; a butcher's knife and chopping board;
-swords and spears; and a snake's head."
+We could not turn the bhikkhu Ariṭṭha, who used to be a vulture-trapper, away
+from this harmful view, Bhante, and so we are telling the Buddha about this
+matter."
 
-"Good, good, bhikkhus! It is good that you understand my teaching in this way.
-For in many ways I have named the obstructing qualities as obstructing, and they
-do obstruct anyone who engages in them. I have said that sensual pleasures offer
-little gratification and much dissatisfaction and distress, and the danger in
-them is even greater — comparing them to a skeleton of bones; a scrap of meat; a
-grass torch; a pit of glowing coals; a dream; borrowed goods; fruit on a tree; a
-butcher's knife and chopping board; swords and spears; and a snake's head. But
-still this bhikkhu Ariṭṭha misrepresents me by his wrong grasp, harms himself,
-and accumulates much demerit. That will be for his long-lasting harm and
-dissatisfaction.
+### The Buddha Questions Ariṭṭha
 
-Bhikkhus, it is quite impossible to engage in sensual pleasures without
-sensual desire, sensual recognition, and sensual thinking.
+Then the Buddha addressed one bhikkhu: "Come, bhikkhu, and in my name tell the
+bhikkhu Ariṭṭha, who used to be a vulture-trapper: 'The Teacher calls you,
+friend Ariṭṭha.'"
+
+"Yes, Bhante," that bhikkhu replied to the Buddha. He went to the bhikkhu
+Ariṭṭha, who used to be a vulture-trapper, and said to him: "The Teacher calls
+you, friend Ariṭṭha."
+
+"Yes, friend," the bhikkhu Ariṭṭha, who used to be a vulture-trapper, replied to
+that bhikkhu. He went to the Buddha, bowed, and sat down to one side. When he
+was sitting to one side, the Buddha said to the bhikkhu Ariṭṭha, who used to be
+a vulture-trapper:
+
+"Is it true, Ariṭṭha, that this harmful view has arisen in you: 'As I understand
+the Dhamma taught by the Buddha, those obstructing things that the Buddha has
+spoken of are not enough to obstruct someone who engages in them'?"
+
+"Exactly so, Bhante. As I understand the Dhamma taught by the Buddha, those
+obstructing things that the Buddha has spoken of are not enough to obstruct
+someone who engages in them."
+
+"To whom, stupid man, do you understand me to have taught the Dhamma like that?
+Have I not said in many ways, stupid man, that obstructing things are
+obstructing, and that they are enough to obstruct someone who engages in them? I
+have said that sensual pleasures have little gratification, with much
+dissatisfaction, much despair, and still more danger in them. I have said that
+sensual pleasures are like a skeleton. I have said that sensual pleasures are
+like a piece of meat. I have said that sensual pleasures are like a grass torch.
+I have said that sensual pleasures are like a pit of glowing coals. I have said
+that sensual pleasures are like a dream. I have said that sensual pleasures are
+like borrowed goods. I have said that sensual pleasures are like fruit on a
+tree. I have said that sensual pleasures are like a butcher's knife and block. I
+have said that sensual pleasures are like swords and spears. I have said that
+sensual pleasures are like a snake's head, with much dissatisfaction, much
+despair, and still more danger in them. But you, stupid man, by your own wrong
+grasp, misrepresent us, dig yourself up, and make much harm for yourself. That
+will lead to your harm and dissatisfaction for a long time, stupid man."
+
+Then the Buddha addressed the bhikkhus: "What do you think, bhikkhus? Has the
+bhikkhu Ariṭṭha, who used to be a vulture-trapper, made even a little warmth in
+this Dhamma and discipline?"
+
+"How could he, Bhante? No, Bhante."
+
+When this was said, the bhikkhu Ariṭṭha, who used to be a vulture-trapper, sat
+silent and ashamed, with drooping shoulders and bowed head, brooding, with
+nothing to say.
+
+Then the Buddha, knowing that the bhikkhu Ariṭṭha, who used to be a
+vulture-trapper, was silent and ashamed, with drooping shoulders and bowed head,
+brooding, with nothing to say, said to him: "You will be known, stupid man, by
+this harmful view of your own. Now I will question the bhikkhus."
+
+Then the Buddha addressed the bhikkhus: "Do you too, bhikkhus, understand the
+Dhamma I have taught like the bhikkhu Ariṭṭha, who used to be a vulture-trapper,
+who by his own wrong grasp misrepresents us, digs himself up, and makes much
+harm for himself?"
+
+"No, Bhante. In many ways, Bhante, the Buddha has said that obstructing things
+are obstructing, and that they are enough to obstruct someone who engages in
+them. The Buddha has said that sensual pleasures have little gratification, with
+much dissatisfaction, much despair, and still more danger in them. The Buddha
+has said that sensual pleasures are like a skeleton. The Buddha has said that
+sensual pleasures are like a piece of meat. The Buddha has said that sensual pleasures are like a grass torch. The Buddha has said that sensual pleasures are
+like a pit of glowing coals. The Buddha has said that sensual pleasures are like
+a dream. The Buddha has said that sensual pleasures are like borrowed goods. The
+Buddha has said that sensual pleasures are like fruit on a tree. The Buddha has
+said that sensual pleasures are like a butcher's knife and block. The Buddha has
+said that sensual pleasures are like swords and spears. The Buddha has said that
+sensual pleasures are like a snake's head, with much dissatisfaction, much
+despair, and still more danger in them."
+
+"Good, good, bhikkhus! It is good, bhikkhus, that you understand the Dhamma I
+have taught in this way. For in many ways, bhikkhus, I have said that
+obstructing things are obstructing, and that they are enough to obstruct someone
+who engages in them. I have said that sensual pleasures have little
+gratification, with much dissatisfaction, much despair, and still more danger in
+them. I have said that sensual pleasures are like a skeleton. I have said that
+sensual pleasures are like a piece of meat. I have said that sensual pleasures
+are like a grass torch. I have said that sensual pleasures are like a pit of
+glowing coals. I have said that sensual pleasures are like a dream. I have said
+that sensual pleasures are like borrowed goods. I have said that sensual pleasures are like fruit on a tree. I have said that sensual pleasures are like
+a butcher's knife and block. I have said that sensual pleasures are like swords
+and spears. I have said that sensual pleasures are like a snake's head, with
+much dissatisfaction, much despair, and still more danger in them. But the
+bhikkhu Ariṭṭha, who used to be a vulture-trapper, by his own wrong grasp,
+misrepresents us, digs himself up, and makes much harm for himself. That will
+lead to the harm and dissatisfaction of that stupid man for a long time.
+
+That someone, bhikkhus, will engage in sensual pleasures apart from sensuality,
+apart from sensual recognition, and apart from sensual thinking: that is not
+possible.
 
 ### Wrong Grasp and Right Grasp
 
-Some stupid persons learn the teaching — suttas, mixed texts, analyses, verses,
-inspired utterances, 'thus it was said' texts, birth stories, remarkable
-accounts, and question-and-answer texts. Once they have learned it, they do not
-examine the meaning of those teachings with discernment. Because they do not
-examine the meaning with discernment, they do not arrive at a considered
-acceptance of those teachings. They learn the teaching for the sake of finding
-fault and winning arguments. They do not experience the goal for which they
-learned. Those teachings, being wrongly grasped, lead to their long-lasting
-harm and dissatisfaction. Why is that? Because of wrong grasp.
+Here, bhikkhus, some stupid persons learn the Dhamma: discourses, mixed prose
+and verse, explanations, verses, inspired utterances, sayings, birth stories,
+accounts of wonders, and question-and-answer texts. Once they have learned that
+Dhamma, they do not examine with discernment the meaning of those teachings.
+When they do not examine their meaning with discernment, those teachings do not
+make sense to them. They learn the Dhamma for the benefit of finding fault, and
+for the benefit of winning arguments. The good for which people learn the
+Dhamma, that good they do not reach. Those teachings, wrongly grasped, lead to
+their harm and dissatisfaction for a long time. Why is that? Because the
+teachings are wrongly grasped, bhikkhus.
 
-Suppose, bhikkhus, a person wants a cobra and goes searching for one. They find
-a large cobra and grasp it by the coil or the tail. That cobra twists back and
-bites them on the hand, the arm, or some other limb, resulting in death or
-death-level pain. Why is that? Because of wrong grasp of the cobra.
+Suppose, bhikkhus, a person in need of a snake, looking for a snake, wandering
+in search of a snake, were to see a large snake. They would grab it by the coils
+or by the tail. That snake would turn back on them and bite them on the hand, on
+the arm, or on some other part of the body. Because of that, they would come to
+death, or pain like death. Why is that? Because the snake was wrongly grasped,
+bhikkhus.
 
-In the same way, those stupid persons learn the teaching — suttas, mixed texts,
-analyses, and the rest. Once they have learned it, they do not examine the
-meaning with discernment and do not arrive at a considered acceptance. They
-learn for the sake of finding fault and winning arguments. Those teachings,
-being wrongly grasped, lead to their long-lasting harm and dissatisfaction. Why
-is that? Because of wrong grasp.
+In the same way, bhikkhus, some stupid persons here learn the Dhamma:
+discourses, mixed prose and verse, explanations, verses, inspired utterances,
+sayings, birth stories, accounts of wonders, and question-and-answer texts. Once
+they have learned that Dhamma, they do not examine with discernment the meaning
+of those teachings. When they do not examine their meaning with discernment,
+those teachings do not make sense to them. They learn the Dhamma for the benefit
+of finding fault, and for the benefit of winning arguments. The good for which
+people learn the Dhamma, that good they do not reach. Those teachings, wrongly
+grasped, lead to their harm and dissatisfaction for a long time. Why is that?
+Because the teachings are wrongly grasped, bhikkhus.
 
-But here, some gentlemen learn the teaching — suttas, mixed texts, analyses,
-verses, inspired utterances, 'thus it was said' texts, birth stories,
-remarkable accounts, and question-and-answer texts. Once they have learned it,
-they examine the meaning of those teachings with discernment. Because they
-examine the meaning with discernment, they arrive at a considered acceptance.
-They do not learn for the sake of finding fault and winning arguments. They
-experience the goal for which they learned. Those teachings, being correctly
-grasped, lead to their long-lasting welfare and happiness. Why is that?
-Because of correct grasp.
+But here, bhikkhus, some sons of good family learn the Dhamma: discourses, mixed
+prose and verse, explanations, verses, inspired utterances, sayings, birth
+stories, accounts of wonders, and question-and-answer texts. Once they have
+learned that Dhamma, they examine with discernment the meaning of those
+teachings. When they examine their meaning with discernment, those teachings
+make sense to them. They do not learn the Dhamma for the benefit of finding
+fault, or for the benefit of winning arguments. The good for which people learn
+the Dhamma, that good they reach. Those teachings, well grasped, lead to their
+welfare and satisfaction for a long time. Why is that? Because the teachings are
+well grasped, bhikkhus.
 
-Suppose, bhikkhus, a person wants a cobra and goes searching for one. They find
-a large cobra and carefully pin it down with a forked stick. Once they have
-pinned it down, they grasp it firmly by the neck. Though the cobra wraps its
-coils around the person's hand, arm, or other limbs, it does not cause death or
-death-level pain. Why is that? Because of correct grasp of the cobra.
+Suppose, bhikkhus, a person in need of a snake, looking for a snake, wandering
+in search of a snake, were to see a large snake. They would hold it down firmly
+with a forked stick. Once they had held it down firmly with a forked stick, they
+would grasp it firmly by the neck. Although that snake, bhikkhus, might wrap its
+coils around that person's hand, around their arm, or around some other part of
+the body, they would not, because of that, come to death, or pain like death.
+Why is that? Because the snake was well grasped, bhikkhus.
 
-In the same way, those gentlemen learn the teaching — suttas, mixed texts,
-analyses, and the rest. Once they have learned it, they examine the meaning
-with discernment and arrive at a considered acceptance. Those teachings, being
-correctly grasped, lead to their long-lasting welfare and happiness. Why is
-that? Because of correct grasp.
+In the same way, bhikkhus, some sons of good family here learn the Dhamma:
+discourses, mixed prose and verse, explanations, verses, inspired utterances,
+sayings, birth stories, accounts of wonders, and question-and-answer texts. Once
+they have learned that Dhamma, they examine with discernment the meaning of
+those teachings. When they examine their meaning with discernment, those
+teachings make sense to them. They do not learn the Dhamma for the benefit of
+finding fault, or for the benefit of winning arguments. The good for which
+people learn the Dhamma, that good they reach. Those teachings, well grasped,
+lead to their good, their welfare, and their satisfaction for a long time. Why
+is that? Because the teachings are well grasped, bhikkhus.
 
-Therefore, bhikkhus, when you understand what I have said, remember it in that
-way. But if there is anything I have said that you do not understand, ask me
-about it, or ask competent bhikkhus.
+So, bhikkhus, when you understand the meaning of what I have said, remember it
+like that. And when you do not understand the meaning of what I have said, you
+should ask me about it, or else those bhikkhus who are able.
 
-### The Teaching as a Raft
+### The Dhamma as a Raft
 
-Bhikkhus, I will teach you the teaching as like a raft — for crossing over, not
-for holding on. Listen carefully, apply your mind well, and I will speak."
+I will teach you, bhikkhus, the Dhamma as like a raft, for crossing over, not
+for holding on. Listen and pay close attention. I will speak."
 
-"Yes, Bhante," they replied.
+"Yes, Bhante," those bhikkhus replied to the Buddha.
 
-"Suppose, bhikkhus, a person traveling along a road came to a large flood.
-The near shore was dubious and dangerous; the far shore was safe and free of
-danger. There was no ferryboat or bridge for crossing from this shore to that.
-They thought: 'This flood is vast. The near shore is dubious and dangerous;
-the far shore is safe and free of danger. There is no ferryboat or bridge.
-What if I gathered grass, sticks, branches, and leaves, bound them into a raft,
-and riding on that raft, paddling with my hands and feet, made it safely across
-to the far shore?'
+The Buddha said this:
 
-And so they did exactly that, and made it safely across to the far shore. Once
-they had crossed and arrived at the far shore, they thought: 'This raft has
-been very helpful to me. Riding on it and paddling with my hands and feet, I
-made it safely across. What if I were now to hoist it on my head or take it on
-my shoulder and go wherever I wish?'
+"Suppose, bhikkhus, a person traveling on a long road were to see a great flood
+of water. The near shore is dangerous and frightening, the far shore is safe and
+without fear, and there is no boat or bridge for going from this shore to the
+other shore. They would think: 'This is a great flood of water: the near shore
+is dangerous and frightening, the far shore is safe and without fear, and there
+is no boat or bridge for going from this shore to the other shore. What if I
+gathered grass, sticks, branches, and leaves, tied together a raft, and, relying
+on that raft and working with my hands and feet, crossed safely to the other
+shore?' Then that person, bhikkhus, would gather grass, sticks, branches, and
+leaves, tie together a raft, and, relying on that raft and working with their
+hands and feet, cross safely to the other shore.
 
-What do you think, bhikkhus — would that person be doing what should be done
-with that raft?"
+When that person had crossed over and reached the other shore, they would think:
+'This raft has done much for me. Relying on this raft and working with my hands
+and feet, I have crossed safely to the other shore. What if I put this raft on
+my head or lifted it onto my shoulder and went wherever I like?' What do you
+think, bhikkhus? If that person did this, would they be doing what should be
+done with that raft?"
 
 "No, Bhante."
 
-"And what should that person do with the raft? Once they had crossed and
-arrived at the far shore, they should think: 'This raft has been very helpful
-to me. What if I were to beach it on dry land, or set it adrift on the water,
-and then go wherever I wish?' That is what that person should do with the raft.
+"And what, bhikkhus, would that person do to be doing what should be done with
+that raft? Here, bhikkhus, when that person had crossed over and reached the
+other shore, they would think: 'This raft has done much for me. Relying on this
+raft and working with my hands and feet, I have crossed safely to the other
+shore. What if I pulled this raft up onto dry land or let it float on the water
+and went wherever I like?' If that person did this, bhikkhus, they would be
+doing what should be done with that raft.
 
-In the same way, bhikkhus, I have taught the teaching as like a raft — for
-crossing over, not for holding on. Understanding the teaching's likeness to a
-raft, you should let go even of teachings — let alone what is not the teaching.
+In the same way, bhikkhus, I have taught the Dhamma as like a raft, for crossing
+over, not for holding on. When you understand, bhikkhus, how the Dhamma is like
+a raft, you should give up even the teachings, and all the more those that are
+not the Dhamma.
 
 ### Six Grounds for Views
 
-Bhikkhus, there are these six grounds for views. What six?
+There are, bhikkhus, these six grounds for views. What six?
 
-An unlearned ordinary person who has not seen the noble ones, who is unskilled
-and untrained in the teaching of the noble ones, who has not seen true persons
-and is unskilled and untrained in their teaching — regards form as: 'This is
-mine, I am this, this is my self.' They regard feeling as: 'This is
-mine, I am this, this is my self.' They regard recognition as: 'This is mine, I
-am this, this is my self.' They regard what is put together as: 'This is mine,
-I am this, this is my self.' They regard whatever is seen, heard, sensed,
-known, reached, sought, and explored by the heart as: 'This is mine, I am this,
-this is my self.' And as for this ground for views — 'The world and self are
-one and the same. After death I will be that: permanent, stable, eternal, not
-subject to change, lasting as long as eternity itself' — they regard this too
-as: 'This is mine, I am this, this is my self.'
+Here, bhikkhus, an unlearned ordinary person, who has not seen the noble ones,
+who is unskilled and untrained in the noble Dhamma, who has not seen good
+people, who is unskilled and untrained in the good person's Dhamma, regards
+form: 'This is mine, I am this, this is my self.' They regard feeling: 'This is
+mine, I am this, this is my self.' They regard recognition: 'This is mine, I am
+this, this is my self.' They regard putting-together activities: 'This is mine,
+I am this, this is my self.' They regard whatever is seen, heard, sensed, known,
+reached, looked for, and explored by the mind: 'This is mine, I am this, this is
+my self.' And as for this ground for views, 'The world is the self. After death
+I will be that, permanent, lasting, eternal, not subject to change, and I will
+stand just like that forever,' they regard this too: 'This is mine, I am this,
+this is my self.'
 
-But a learned noble disciple who has seen the noble ones, who is skilled and
-trained in their teaching, who has seen true persons and is skilled and trained
-in their teaching — regards form as: 'Not mine, I am not this, this is not my
-self.' They regard feeling as: 'Not mine, I am not this, this is not
-my self.' They regard recognition as: 'Not mine, I am not this, this is not my
-self.' They regard what is put together as: 'Not mine, I am not this, this is
-not my self.' They regard whatever is seen, heard, sensed, known, reached,
-sought, and explored by the heart as: 'Not mine, I am not this, this is
-not my self.' And as for this ground for views — 'The world and self are one
-and the same. After death I will be that: permanent, stable, eternal, not
-subject to change, lasting as long as eternity itself' — they regard this too
-as: 'Not mine, I am not this, this is not my self.'
+But, bhikkhus, a learned noble disciple, who has seen the noble ones, who is
+skilled and trained in the noble Dhamma, who has seen good people, who is
+skilled and trained in the good person's Dhamma, regards form: 'This is not mine, I am not this, this is not my self.' They regard feeling: 'This is not mine, I am not this, this is not my self.' They regard recognition: 'This is not mine, I am not this, this is not my self.' They regard putting-together activities: 'This is not mine, I am not this, this is not my self.' They regard
+whatever is seen, heard, sensed, known, reached, looked for, and explored by the
+mind: 'This is not mine, I am not this, this is not my self.' And as for this
+ground for views, 'The world is the self. After death I will be that, permanent,
+lasting, eternal, not subject to change, and I will stand just like that
+forever,' they regard this too: 'This is not mine, I am not this, this is not my self.'
 
-Seeing in this way, they are not anxious about what does not exist."
+Because they regard things in this way, they are not agitated about what is not
+there."
 
-### Anxiety About What Doesn't Exist
+### Agitation About What Is Not There
 
-When this was said, a certain bhikkhu asked: "But, Bhante, can there be anxiety
-about what does not exist externally?"
+When this was said, one bhikkhu said to the Buddha:
 
-"There can, bhikkhu," the Buddha said. "Someone thinks: 'I once had it, but no
-longer have it. I could have it, but I am not getting it.' They sorrow, wail,
-and lament, beating their breast and falling into confusion. That is how there
-is anxiety about what does not exist externally."
+"Could there be, Bhante, agitation about what is not there outside?"
 
-"But can there be no anxiety about what does not exist externally?"
+"There could, bhikkhu," the Buddha said. "Here, bhikkhu, someone thinks: 'I used
+to have it. Now I do not have it. I could have it. But I do not get it.' They
+sorrow, grow weary, lament, beat their breast and weep, and fall into confusion.
+That, bhikkhu, is how there is agitation about what is not there outside."
 
-"There can, bhikkhu. Someone does not think: 'I once had it, but no longer have
-it. I could have it, but I am not getting it.' They do not sorrow, wail, or
-lament, beating their breast and falling into confusion. That is how there is
-no anxiety about what does not exist externally."
+"But could there be, Bhante, no agitation about what is not there outside?"
 
-"But, Bhante, can there be anxiety about what does not exist internally?"
+"There could, bhikkhu," the Buddha said. "Here, bhikkhu, someone does not think:
+'I used to have it. Now I do not have it. I could have it. But I do not get it.'
+They do not sorrow, do not grow weary, do not lament, do not beat their breast
+and weep, and do not fall into confusion. That, bhikkhu, is how there is no
+agitation about what is not there outside."
 
-"There can, bhikkhu. Someone holds this view: 'The world and self are one and
-the same. After death I will be that: permanent, stable, eternal, not subject
-to change, lasting as long as eternity itself.' They hear the Tathāgata or a
-disciple of the Tathāgata teaching the Dhamma for the uprooting of all grounds
-for views, fixations, obsessions, insistences, and underlying tendencies; for
-the calming of all putting-things-together; for the relinquishing of all
-supports; for the ending of ignorant wanting; for fading, quenching, nibbāna.
-They think: 'I will be cut off! I will be destroyed! I will not exist at all!'
-They sorrow, wail, and lament, beating their breast and falling into confusion.
-That is how there is anxiety about what does not exist internally."
+"Could there be, Bhante, agitation about what is not there within?"
 
-"But can there be no anxiety about what does not exist internally?"
+"There could, bhikkhu," the Buddha said. "Here, bhikkhu, someone has this view:
+'The world is the self. After death I will be that, permanent, lasting, eternal,
+not subject to change, and I will stand just like that forever.' They hear the
+Tathāgata or a disciple of the Tathāgata teaching the Dhamma for the uprooting
+of all grounds for views, fixed positions, obsessions, insistences, and
+underlying tendencies, for the calming of all putting-things-together, for the
+relinquishing of all supports, for the wearing away of ignorant wanting, for
+fading, for quenching, for nibbāna. They think: 'So I will be cut off! So I will
+be destroyed! So I will not exist!' They sorrow, grow weary, lament, beat their
+breast and weep, and fall into confusion. That, bhikkhu, is how there is
+agitation about what is not there within."
 
-"There can, bhikkhu. Someone does not hold this view: 'The world and self are
-one and the same. After death I will be that: permanent, stable, eternal, not
-subject to change, lasting as long as eternity itself.' They hear the Tathāgata
-or a disciple of the Tathāgata teaching the Dhamma for the uprooting of all
-grounds for views, fixations, obsessions, insistences, and underlying
-tendencies; for the calming of all putting-things-together; for the
-relinquishing of all supports; for the ending of ignorant wanting; for fading,
-quenching, nibbāna. They do not think: 'I will be cut off! I will be destroyed!
-I will not exist at all!' They do not sorrow, wail, or lament, beating their
-breast and falling into confusion. That is how there is no anxiety about what
-does not exist internally.
+"But could there be, Bhante, no agitation about what is not there within?"
+
+"There could, bhikkhu," the Buddha said. "Here, bhikkhu, someone does not have
+this view: 'The world is the self. After death I will be that, permanent,
+lasting, eternal, not subject to change, and I will stand just like that
+forever.' They hear the Tathāgata or a disciple of the Tathāgata teaching the
+Dhamma for the uprooting of all grounds for views, fixed positions, obsessions,
+insistences, and underlying tendencies, for the calming of all
+putting-things-together, for the relinquishing of all supports, for the wearing away of ignorant wanting, for fading, for quenching, for nibbāna. They do not
+think: 'So I will be cut off! So I will be destroyed! So I will not exist!' They
+do not sorrow, do not grow weary, do not lament, do not beat their breast and
+weep, and do not fall into confusion. That, bhikkhu, is how there is no
+agitation about what is not there within.
 
 ### No Permanent Possession, No Safe Self-View
 
-Bhikkhus, take hold of whatever possession is permanent, stable, eternal, not
-subject to change, lasting as long as eternity itself. Do you see any such
-possession?"
+You could take hold, bhikkhus, of a possession that is permanent, lasting,
+eternal, not subject to change, and that would stand just like that forever. Do
+you see, bhikkhus, a possession that is permanent, lasting, eternal, not subject
+to change, and that would stand just like that forever?"
 
 "No, Bhante."
 
-"Good, bhikkhus! I also do not see any such possession.
+"Good, bhikkhus. I too, bhikkhus, do not see a possession that is permanent,
+lasting, eternal, not subject to change, and that would stand just like that
+forever.
 
-Bhikkhus, grasp a theory of self such that grasping it would not give rise to
-sorrow, lamentation, pain, distress, and despair. Do you see any such theory
-of self?"
-
-"No, Bhante."
-
-"Good, bhikkhus! I also do not see any such theory of self.
-
-Bhikkhus, rely on a view such that relying on it would not give rise to sorrow,
-lamentation, pain, distress, and despair. Do you see any such view?"
+You could grasp, bhikkhus, at a self-doctrine such that sorrow, lamentation,
+pain, distress, and despair would not arise in someone who grasps at it. Do you
+see, bhikkhus, a self-doctrine such that sorrow, lamentation, pain, distress,
+and despair would not arise in someone who grasps at it?"
 
 "No, Bhante."
 
-"Good, bhikkhus! I also do not see any such view.
+"Good, bhikkhus. I too, bhikkhus, do not see a self-doctrine such that sorrow,
+lamentation, pain, distress, and despair would not arise in someone who grasps
+at it.
 
-Bhikkhus, if a self existed, would there be the thought 'belonging to my
-self'?"
+You could rely, bhikkhus, on a view such that sorrow, lamentation, pain,
+distress, and despair would not arise in someone who relies on it. Do you see,
+bhikkhus, a view such that sorrow, lamentation, pain, distress, and despair
+would not arise in someone who relies on it?"
+
+"No, Bhante."
+
+"Good, bhikkhus. I too, bhikkhus, do not see a view such that sorrow,
+lamentation, pain, distress, and despair would not arise in someone who relies
+on it.
+
+If there were a self, bhikkhus, would there be: 'What belongs to my self'?"
 
 "Yes, Bhante."
 
-"And if what belongs to a self existed, would there be the thought 'my self'?"
+"Or if there were what belongs to a self, bhikkhus, would there be: 'My self'?"
 
 "Yes, Bhante."
 
-"But since a self and what belongs to a self are not found as a genuine fact,
-bhikkhus, is not the following an utterly foolish teaching: 'The world and self
-are one and the same. After death I will be that: permanent, stable, eternal,
-not subject to change, lasting as long as eternity itself'?"
+"Since a self and what belongs to a self, bhikkhus, are not found as true and
+established, this ground for views, 'The world is the self. After death I will
+be that, permanent, lasting, eternal, not subject to change, and I will stand
+just like that forever': is it not, bhikkhus, an entirely and completely foolish
+teaching?"
 
-"It could not be otherwise, Bhante — it is an utterly foolish teaching."
+"What else could it be, Bhante? It is, Bhante, an entirely and completely
+foolish teaching."
 
 ### Impermanent, Dissatisfying, Not Self
 
-What do you think, bhikkhus — is form permanent or impermanent?"
+"What do you think, bhikkhus? Is form permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"And what is impermanent — is it dissatisfying or satisfying?"
+"And what is impermanent, is it dissatisfying or satisfying?"
 
 "Dissatisfying, Bhante."
 
-"And what is impermanent, dissatisfying, and subject to change — is it fitting
-to regard it as: 'This is mine, I am this, this is my self'?"
+"And what is impermanent, dissatisfying, and subject to change, is it fit to
+regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
-"What do you think — is feeling permanent or impermanent?... Is
-recognition permanent or impermanent?... Is what is put together permanent
-or impermanent?... Is knowing permanent or impermanent?"
+"What do you think, bhikkhus? Is feeling permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"And what is impermanent — is it dissatisfying or satisfying?"
+"And what is impermanent, is it dissatisfying or satisfying?"
 
 "Dissatisfying, Bhante."
 
-"And what is impermanent, dissatisfying, and subject to change — is it fitting
-to regard it as: 'This is mine, I am this, this is my self'?"
+"And what is impermanent, dissatisfying, and subject to change, is it fit to
+regard it like this: 'This is mine, I am this, this is my self'?"
+
+"No, Bhante."
+
+"What do you think, bhikkhus? Is recognition permanent or impermanent?"
+
+"Impermanent, Bhante."
+
+"And what is impermanent, is it dissatisfying or satisfying?"
+
+"Dissatisfying, Bhante."
+
+"And what is impermanent, dissatisfying, and subject to change, is it fit to
+regard it like this: 'This is mine, I am this, this is my self'?"
+
+"No, Bhante."
+
+"What do you think, bhikkhus? Are putting-together activities permanent or
+impermanent?"
+
+"Impermanent, Bhante."
+
+"And what is impermanent, is it dissatisfying or satisfying?"
+
+"Dissatisfying, Bhante."
+
+"And what is impermanent, dissatisfying, and subject to change, is it fit to
+regard it like this: 'This is mine, I am this, this is my self'?"
+
+"No, Bhante."
+
+"What do you think, bhikkhus? Is knowing permanent or impermanent?"
+
+"Impermanent, Bhante."
+
+"And what is impermanent, is it dissatisfying or satisfying?"
+
+"Dissatisfying, Bhante."
+
+"And what is impermanent, dissatisfying, and subject to change, is it fit to
+regard it like this: 'This is mine, I am this, this is my self'?"
 
 "No, Bhante."
 
 ### The Full Sweep
 
-Therefore, bhikkhus, whatever form there is — past, future, or present;
-internal or external; coarse or subtle; inferior or superior; far or near —
-all form is to be seen as it really is with right discernment: 'Not mine, I
-am not this, this is not my self.'
+"So, bhikkhus, any kind of form there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all form should
+be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
-Whatever feeling there is — past, future, or present; internal or
-external; coarse or subtle; inferior or superior; far or near — all feeling is
-to be seen as it really is with right discernment: 'Not mine, I
-am not this, this is not my self.'
+Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: all feeling should be seen
+with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
-Whatever recognition there is... all recognition is to be seen: 'Not mine, I
-am not this, this is not my self.'
+Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all recognition
+should be seen with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
-Whatever is put together... all of what is put together is to be seen: 'Not
-mine, I am not this, this is not my self.'
+Any kind of putting-together activities there are, past, future, or present,
+internal or external, coarse or subtle, inferior or superior, far or near: all
+putting-together activities should be seen with right discernment as they have
+come to be: 'This is not mine, I am not this, this is not my self.'
 
-Whatever knowing there is — past, future, or present; internal or external;
-coarse or subtle; inferior or superior; far or near — all knowing is to be
-seen as it really is with right discernment: 'Not mine, I am not this, this is
-not my self.'
+Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: all knowing should be seen
+with right discernment as it has come to be: 'This is not mine, I am not this, this is not my self.'
 
-Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
-grows disenchanted with feeling, grows disenchanted with recognition,
-grows disenchanted with what is put together, grows disenchanted with knowing.
-As they grow disenchanted, their passion fades. Through its fading, they are
-released. When it is released, there is the knowledge: 'It is released.' They
-discern: 'Birth is worn away, the holy life has been lived, what had to be
-done has been done, there is no more of this state of being.'
+Seeing this, bhikkhus, a learned noble disciple grows disenchanted with form,
+grows disenchanted with feeling, grows disenchanted with recognition, grows
+disenchanted with putting-together activities, and grows disenchanted with
+knowing. As they grow disenchanted, their passion fades. Through its fading,
+they are released. When it is released, there is the knowledge: 'It is
+released.' They discern: 'Birth is worn away, the holy life has been lived, what
+had to be done has been done, there is no more of this state of being.'
 
-### The Five Epithets of Release
+### The Five Names of the Released One
 
-Such a bhikkhu is called: someone who has lifted the crossbar; someone who has
-filled in the moat; someone who has pulled up the stake; someone who is
-unlatched; and a noble one with banner lowered, burden dropped, and fully
-detached.
+This bhikkhu, bhikkhus, is called someone who has lifted the crossbar, is called
+someone who has filled in the moat, is called someone who has pulled up the
+pillar, is called someone who has no bolt, and is called a noble one with banner
+lowered, burden laid down, and yoke undone.
 
-And how has a bhikkhu lifted the crossbar? A bhikkhu has abandoned ignorance,
-cut it off at the root, made it like a palm stump, done away with it, so that
-it is not liable to arise in the future. That is how a bhikkhu has lifted the
+And how, bhikkhus, is a bhikkhu someone who has lifted the crossbar? Here,
+bhikkhus, a bhikkhu has given up ignorance, cut it off at the root, made it like
+a palm stump, and put it out of existence, so that it is not subject to arising
+in the future. That, bhikkhus, is how a bhikkhu is someone who has lifted the
 crossbar.
 
-And how has a bhikkhu filled in the moat? A bhikkhu has abandoned the
-transmigration through births in future becoming, cut it off at the root, made
-it like a palm stump, done away with it, so that it is not liable to arise in
-the future. That is how a bhikkhu has filled in the moat.
+And how, bhikkhus, is a bhikkhu someone who has filled in the moat? Here,
+bhikkhus, a bhikkhu has given up the wandering on through births that leads to
+renewed becoming, cut it off at the root, made it like a palm stump, and put it
+out of existence, so that it is not subject to arising in the future. That,
+bhikkhus, is how a bhikkhu is someone who has filled in the moat.
 
-And how has a bhikkhu pulled up the stake? A bhikkhu has abandoned ignorant
-wanting, cut it off at the root, made it like a palm stump, done away with it,
-so that it is not liable to arise in the future. That is how a bhikkhu has
-pulled up the stake.
+And how, bhikkhus, is a bhikkhu someone who has pulled up the pillar? Here,
+bhikkhus, a bhikkhu has given up ignorant wanting, cut it off at the root, made
+it like a palm stump, and put it out of existence, so that it is not subject to
+arising in the future. That, bhikkhus, is how a bhikkhu is someone who has
+pulled up the pillar.
 
-And how is a bhikkhu unlatched? A bhikkhu has abandoned the five lower fetters,
-cut them off at the root, made them like a palm stump, done away with them, so
-that they are not liable to arise in the future. That is how a bhikkhu is
-unlatched.
+And how, bhikkhus, is a bhikkhu someone who has no bolt? Here, bhikkhus, a
+bhikkhu has given up the five lower fetters, cut them off at the root, made them
+like a palm stump, and put them out of existence, so that they are not subject
+to arising in the future. That, bhikkhus, is how a bhikkhu is someone who has no
+bolt.
 
-And how is a bhikkhu a noble one with banner lowered, burden dropped, and fully
-detached? A bhikkhu has abandoned the conceit 'I am', cut it off at the root,
-made it like a palm stump, done away with it, so that it is not liable to arise
-in the future. That is how a bhikkhu is a noble one with banner lowered, burden
-dropped, and fully detached.
+And how, bhikkhus, is a bhikkhu a noble one with banner lowered, burden laid
+down, and yoke undone? Here, bhikkhus, a bhikkhu has given up the conceit 'I
+am', cut it off at the root, made it like a palm stump, and put it out of
+existence, so that it is not subject to arising in the future. That, bhikkhus,
+is how a bhikkhu is a noble one with banner lowered, burden laid down, and yoke
+undone.
 
 ### The Released One Is Not Found
 
-When a bhikkhu's heart is released in this way, bhikkhus, gods together
-with Indra, with the Brahmā, and with Pajāpati, searching, cannot find it:
-'This is what the Tathāgata's knowing rests upon.' Why is that? Even in this
-very life, bhikkhus, I say the Tathāgata is not to be traced.
+When a bhikkhu's heart is released in this way, bhikkhus, the devas with Inda,
+with Brahmā, and with Pajāpati, when they search, do not find: 'The Tathāgata's
+knowing rests on this.' Why is that? Even in this very life, bhikkhus, a
+Tathāgata cannot be found, I say.
 
-### What I Describe Is Dissatisfaction and Its Quenching
+### What the Buddha Makes Known
 
-Although I state and assert this, some renunciants and brahmins misrepresent me
-with a false and untrue claim: 'The renunciant Gotama is an annihilationist — he
-describes the cutting off, destruction, and non-existence of an existing being.'
-That is not what I am, and not what I say — yet those venerable renunciants and
-brahmins misrepresent me in this way. In the past, as today, bhikkhus, what I
-describe is dissatisfaction and the quenching of dissatisfaction.
+When I say this, bhikkhus, when I declare this, some renunciants and brahmins
+misrepresent me with what is baseless, empty, false, and not so: 'The renunciant
+Gotama is someone who leads people to ruin. He describes the cutting off, the
+destruction, and the non-existence of a being that exists.' What I am not,
+bhikkhus, and what I do not say, with that these good renunciants and brahmins
+misrepresent me, with what is baseless, empty, false, and not so: 'The
+renunciant Gotama is someone who leads people to ruin. He describes the cutting
+off, the destruction, and the non-existence of a being that exists.'
 
-If others abuse, attack, harass, and trouble the Tathāgata because of this,
-the Tathāgata feels no resentment, no irritation, no bitterness of heart
-about it. And if others honor, respect, revere, and venerate the Tathāgata
-because of this, the Tathāgata feels no delight, no gladness, no elation of
-heart. If they show honor, the Tathāgata simply thinks: 'Such things are
-done for me with regard to what was already fully understood in the past.'
+Both before, bhikkhus, and now, I make known just dissatisfaction and the
+quenching of dissatisfaction.
 
-Therefore, bhikkhus, if others abuse, attack, harass, and trouble you, do not
-make yourselves resentful, irritated, or bitter of heart. And if others
-honor, respect, revere, and venerate you, do not make yourselves delighted,
-glad, or elated. If they show honor, simply think: 'Such things are done for
-us with regard to what was already fully understood in the past.'
+If others, bhikkhus, insult, abuse, anger, and trouble the Tathāgata over this,
+the Tathāgata has no resentment over that, bhikkhus, no bitterness, and no
+displeasure of heart. If others, bhikkhus, honor, respect, revere, and venerate
+the Tathāgata over this, the Tathāgata has no delight over that, bhikkhus, no
+gladness, and no elation of heart. If others, bhikkhus, honor, respect, revere,
+and venerate the Tathāgata over this, the Tathāgata thinks over that, bhikkhus:
+'Services like these are done for me in regard to what was fully understood
+before.'
 
-### Give Up What Isn't Yours
+So, bhikkhus, if others insult, abuse, anger, and trouble you too, you should
+have no resentment over that, no bitterness, and no displeasure of heart. So,
+bhikkhus, if others honor, respect, revere, and venerate you too, you should
+have no delight over that, no gladness, and no elation of heart. So, bhikkhus,
+if others honor, respect, revere, and venerate you too, you should think over
+that: 'Services like these are done for us in regard to what was fully
+understood before.'
 
-Therefore, bhikkhus, give up what is not yours. Giving it up will be for your
-long-lasting welfare and happiness.
+### Give Up What Is Not Yours
 
-And what is not yours? Form, bhikkhus, is not yours — give it up. Giving it up
-will be for your long-lasting welfare and happiness. Feeling is not
-yours — give it up. Giving it up will be for your long-lasting welfare and
-happiness. Recognition is not yours — give it up. Giving it up will be for your
-long-lasting welfare and happiness. What is put together is not yours — give it
-up. Giving it up will be for your long-lasting welfare and happiness. Knowing
-is not yours — give it up. Giving it up will be for your long-lasting welfare
-and happiness.
+So, bhikkhus, give up what is not yours. When you have given it up, that will be
+for your welfare and satisfaction for a long time. And what, bhikkhus, is not
+yours? Form, bhikkhus, is not yours. Give it up. When you have given it up, that
+will be for your welfare and satisfaction for a long time. Feeling, bhikkhus, is
+not yours. Give it up. When you have given it up, that will be for your welfare
+and satisfaction for a long time. Recognition, bhikkhus, is not yours. Give it
+up. When you have given it up, that will be for your welfare and satisfaction
+for a long time. Putting-together activities, bhikkhus, are not yours. Give them
+up. When you have given them up, that will be for your welfare and satisfaction
+for a long time. Knowing, bhikkhus, is not yours. Give it up. When you have
+given it up, that will be for your welfare and satisfaction for a long time.
 
-What do you think, bhikkhus? If a person were to carry off the grass, sticks,
-branches, and leaves of this Jeta's Grove — or burn them or do with them as
-they wished — would you think: 'This person is carrying us off, burning us, or
-doing with us as they wish'?"
+What do you think, bhikkhus? If people were to carry off the grass, sticks,
+branches, and leaves in this Jeta's Grove, or burn them, or do with them as they
+like, would you think: 'People are carrying us off, or burning us, or doing with
+us as they like'?"
 
-"No, Bhante."
+"No, Bhante. Why is that? Because that, Bhante, is not our self, and it does not
+belong to our self."
 
-"Why not?"
+"In the same way, bhikkhus, give up what is not yours. When you have given it
+up, that will be for your welfare and satisfaction for a long time. And what,
+bhikkhus, is not yours? Form, bhikkhus, is not yours. Give it up. When you have
+given it up, that will be for your welfare and satisfaction for a long time.
+Feeling, bhikkhus, is not yours. Give it up. When you have given it up, that
+will be for your welfare and satisfaction for a long time. Recognition,
+bhikkhus, is not yours. Give it up. When you have given it up, that will be for
+your welfare and satisfaction for a long time. Putting-together activities,
+bhikkhus, are not yours. Give them up. When you have given them up, that will be
+for your welfare and satisfaction for a long time. Knowing, bhikkhus, is not
+yours. Give it up. When you have given it up, that will be for your welfare and
+satisfaction for a long time.
 
-"Because that is neither self nor belonging to self, Bhante."
+### The Dhamma Well Explained
 
-"In the same way, bhikkhus, give up what is not yours. Giving it up will be
-for your long-lasting welfare and happiness. What is not yours? Form is not
-yours — give it up. Feeling is not yours — give it up. Recognition is
-not yours — give it up. What is put together is not yours — give it up.
-Knowing is not yours — give it up. Giving it up will be for your long-lasting
-welfare and happiness.
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those bhikkhus who are
+arahants, whose outflows are worn away, who have lived the holy life, done what
+had to be done, laid down the burden, reached their own goal, worn away the
+fetters of becoming, and are released through right knowledge: for them there is
+no round that could be pointed out.
 
-### The Teaching Well Explained
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those bhikkhus who have
+given up the five lower fetters are all spontaneously reborn, attain final nibbāna there, and are not subject to return from that world.
 
-The teaching I have explained so well is open, laid bare, illuminated, and
-without patchwork. In this well-explained teaching, those bhikkhus who are
-arahants — with outflows exhausted, who have lived the holy life, done
-what had to be done, laid down the burden, reached the highest goal, with the
-fetter of becoming fully exhausted, and fully released through right
-understanding — for them there is no further cycle to be found.
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those bhikkhus who have
+given up three fetters, and whose passion, aversion, and delusion have thinned
+out, are all once-returners, who will come back to this world only once and then
+make an end of dissatisfaction.
 
-In this well-explained teaching, those bhikkhus who have abandoned the five
-lower fetters are all spontaneously reborn — they are fully cooled there, not
-liable to return from that world.
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those bhikkhus who have
+given up three fetters are all stream-enterers, no longer headed for downfall,
+certain, bound for full awakening.
 
-In this well-explained teaching, those bhikkhus who have abandoned three
-fetters and whose passion, aversion, and delusion are weakened — all of them
-are once-returners, who will return to this world one more time and then make
-an end of dissatisfaction.
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those bhikkhus who are
+followers of the Dhamma and followers by confidence are all bound for full
+awakening.
 
-In this well-explained teaching, those bhikkhus who have abandoned three
-fetters — all of them are stream-enterers, not liable to fall into the lower
-realms, assured, and heading for awakening.
+So well explained by me, bhikkhus, is the Dhamma: made plain, opened up, made
+known, and stripped of rags. In this Dhamma, bhikkhus, so well explained by me,
+made plain, opened up, made known, and stripped of rags, those who have just
+confidence in me and just affection for me are all bound for heaven."
 
-In this well-explained teaching, those bhikkhus who are followers of the
-teaching and followers of confidence — all of them are heading for awakening.
-
-In this well-explained teaching, those who have even a measure of confidence
-and affection for me — all of them are heading for the higher realms."
-
-That is what the Buddha said. Satisfied, those bhikkhus approved of the
-Buddha's words.
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
 
 The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (49)</summary>
+<summary>Words used in this translation (50)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
@@ -537,14 +740,16 @@ The second discourse is finished.
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
+<dt><dfn>body</dfn></dt>
+<dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>burden</dfn></dt>
 <dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
 <dt><dfn>confidence</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saddhā&quot; (often translated &quot;faith&quot;): confidence that you can change, and in your ability to do so.</dd>
-<dt><dfn>cooled</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;nibbuta&quot;: cooled, as everything is cool when the thirst ends.</dd>
+<dt><dfn>crossed over</dfn></dt>
+<dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;moha&quot;: I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -558,11 +763,11 @@ The second discourse is finished.
 <dt><dfn>far shore</dfn></dt>
 <dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
-<dt><dfn>fetter</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetters</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
+<dt><dfn>final nibbāna</dfn></dt>
+<dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>flood</dfn></dt>
@@ -571,8 +776,6 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
-<dt><dfn>grasping</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>gratification</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;assāda&quot;: the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing&#x27;s danger and the escape from it, so you see all three together.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -599,8 +802,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
-<dt><dfn>put together</dfn></dt>
-<dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -609,18 +812,20 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
 <dt><dfn>right discernment</dfn></dt>
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
-<dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>spontaneously reborn</dfn></dt>
 <dd>Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
+<dt><dfn>This is not mine, I am not this, this is not my self</dfn></dt>
+<dd>A three-part formula these texts use to work through attachment to any piece of experience. It means: not owned by me, not identical with me, and not a fixed self underlying me.</dd>
+<dt><dfn>wearing away</dfn></dt>
+<dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
-<dt><dfn>wrong view</dfn></dt>
-<dd>Seeing things in a way that misses how they actually work; the opposite of right view.</dd>
 </dl>
 </details>
 
@@ -629,7 +834,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn22-alagaddupama-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `05a3bbb3`
+- **Text last revised:** 2026-12-25 · body version `0429ec0f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2022) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -652,24 +857,24 @@ The second discourse is finished.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
+*[body]: The physical body, as distinct from speech and the mental side of experience.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[calming]: A settling and quieting of the mind on the way toward full release.
 *[confidence]: This project's rendering of "saddhā" (often translated "faith"): confidence that you can change, and in your ability to do so.
-*[cooled]: This project's rendering of "nibbuta": cooled, as everything is cool when the thirst ends.
+*[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
-*[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetters]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
+*[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
-*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[gratification]: This project's rendering of "assāda": the real satisfaction something offers, which is why people hold on to it. The texts pair it with that thing's danger and the escape from it, so you see all three together.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
@@ -683,13 +888,15 @@ The second discourse is finished.
 *[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
-*[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
-*[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[spontaneously reborn]: Reborn fully formed rather than through a womb, egg, or moisture. AN 4.5 uses this traditional cosmological description for a non-returner.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
+*[This is not mine, I am not this, this is not my self]: A three-part formula these texts use to work through attachment to any piece of experience. It means: not owned by me, not identical with me, and not a fixed self underlying me.
+*[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

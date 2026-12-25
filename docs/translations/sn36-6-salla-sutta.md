@@ -9,12 +9,12 @@
 - Source basis: the Pali text of SN 36.6 as segmented in SuttaCentral's Bilara
   data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
   Saṅgāyana edition (VRI).
-- House choices that most affect this sutta: `vedanā` is rendered `feeling`;
-  the three feeling registers are rendered `pleasant feeling`,
-  `unpleasant feeling`, and `mixed feeling`; `puthujjana` is rendered
-  `ordinary person`; `ariyasāvaka` is rendered `noble disciple`; `paṭigha` is
-  rendered `resistance`; `anusaya` is rendered `underlying tendency`; `rāga` is
-  rendered `passion`; and `nissaraṇa` is rendered `escape`.
+- House choices that most affect this sutta: `vedanā` is rendered `feeling`; the
+  three feeling registers are rendered `pleasant feeling`, `unpleasant feeling`,
+  and `feeling that is neither unpleasant nor pleasant`; `puthujjana` is
+  rendered `ordinary person`; `ariyasāvaka` is rendered `noble disciple`;
+  `paṭigha` is rendered `resistance`; `anusaya` is rendered `underlying
+  tendency`; `rāga` is rendered `passion`; and `nissaraṇa` is rendered `escape`.
 - This surface follows
   [../PLAIN_ENGLISH_STANDARD.md](../PLAIN_ENGLISH_STANDARD.md). The 2026-08-22
   neutral readability pass revised sentence shape, dialogue, and four local SN 36.6
@@ -31,10 +31,12 @@
 ### The Difference
 
 "Bhikkhus, an unlearned ordinary person feels pleasant feelings, feels
-unpleasant feelings, and feels mixed feelings.
+unpleasant feelings, and feels feelings that are neither unpleasant nor
+pleasant.
 
-"A learned noble disciple, bhikkhus, feels pleasant feelings, feels unpleasant
-feelings, and feels mixed feelings too.
+"A learned noble disciple, bhikkhus, also feels pleasant feelings, feels
+unpleasant feelings, and feels feelings that are neither unpleasant nor
+pleasant.
 
 "So what is the distinction here, bhikkhus? What is the difference? What sets a
 learned noble disciple apart from an unlearned ordinary person?"
@@ -79,11 +81,11 @@ and vanish, what is gratifying about them, what danger they hold, and what
 escape there is from them. Because they do not understand those feelings as they
 have come to be, how they arise and vanish, what is gratifying about them, what
 danger they hold, and what escape there is from them, the underlying tendency
-toward ignorance in mixed feeling remains.
+toward ignorance in feeling that is neither unpleasant nor pleasant remains.
 
 "If they feel a pleasant feeling, they feel it while bound. If they feel an
-unpleasant feeling, they feel it while bound. If they feel a mixed feeling, they
-feel it while bound.
+unpleasant feeling, they feel it while bound. If they feel a feeling that is
+neither unpleasant nor pleasant, they feel it while bound.
 
 "Bhikkhus, this is what it means to call someone an unlearned ordinary person.
 They are bound to birth, aging, and death. They are bound to sorrow,
@@ -121,11 +123,11 @@ vanish, what is gratifying about them, what danger they hold, and what escape
 there is from them. Because they understand those feelings as they have come to
 be, how they arise and vanish, what is gratifying about them, what danger they
 hold, and what escape there is from them, no underlying tendency toward
-ignorance in mixed feeling remains.
+ignorance in feeling that is neither unpleasant nor pleasant remains.
 
 "If they feel a pleasant feeling, they feel it while unbound. If they feel an
-unpleasant feeling, they feel it while unbound. If they feel a mixed feeling,
-they feel it while unbound.
+unpleasant feeling, they feel it while unbound. If they feel a feeling that is
+neither unpleasant nor pleasant, they feel it while unbound.
 
 "Bhikkhus, this is what it means to call someone a learned noble disciple. They
 are unbound from birth, aging, and death. They are unbound from sorrow,

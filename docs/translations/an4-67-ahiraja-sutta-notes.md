@@ -42,6 +42,14 @@ readability status that govern the
 - The verses move from named snake families to all beings, then to the three
   refuges. The fear is answered with friendliness first and refuge second.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `in Jeta's Grove, in Anāthapiṇḍika's monastery` is now `in Jeta's Grove,
+  Anāthapiṇḍika's monastery`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

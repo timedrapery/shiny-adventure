@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 26 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 26 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 3,345 Pali words.
 - Control surface: the repository's current term policy, especially
   `pariyesanā`, `upadhi`, `yogakkhema`, `abhiññā`, `nibbidā`, `virāga`,
   `upasama`, `saddhā`, `viriya`, `sati`, `sampajañña`, `samādhi`, `paññā`,
@@ -228,6 +231,37 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- All six dangers (birth, aging, sickness, death, sorrow, and corruption) are
+  now given one by one in every passage. The earlier version joined some of them
+  in one sentence.
+- The passages on Āḷāra Kālāma and Uddaka Rāmaputta include the sentence about
+  reciting with the lips, which had been left out, and name the five faculties
+  one by one. MN 36 has the same passages in the same words.
+- The second exchange with the five bhikkhus is given in full. It had been `A
+  second time I replied in the same way`.
+- `Sayaṃ abhiññā sacchikatvā` is `realized for himself with direct knowledge`.
+  In the list of seven aims `abhiññā` stays `higher knowing`.
+- `Āvuso` is `friend`. It had been `reverend`.
+- `Citta` is `heart` where it inclines toward remaining at ease. It had been
+  `mind`.
+- `Sugata` stays `Sugata`. It had been `Well-Departed One`.
+- `Kāruññatā` is `kindness`, following `karuṇā`.
+- `Puttabhariya` is `wives and children`. It had been `partners and children`.
+- `Kāmaguṇa` is `strand of sensuality`.
+- `Bārāṇasī` has the Pali spelling.
+- The verses have not been changed.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `In the world with its gods` is now `In the world with its devas`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -235,8 +269,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review: improved the bathing sequence, Brahmā verse pacing, and the audible
   contrast between caught and uncaught deer; preserved the two searches,
   teacher-attainment repetitions, mental-theme sequence, and Māra refrain.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 - Governed wording retained: the repeated `enter it and live in it`

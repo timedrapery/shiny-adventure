@@ -1380,9 +1380,9 @@ READER_METADATA: dict[str, ReaderMeta] = {
     ),
     "an4_62": ReaderMeta(
         "Ānaṇya Sutta", 1, 11,
-        "Four kinds of happiness for a householder: owning, enjoying, "
+        "Four kinds of satisfaction for a householder: owning, enjoying, "
         "owing nothing, and a blameless life, the best of the four.",
-        reader_title="Four Kinds of Happiness",
+        reader_title="Four Kinds of Satisfaction",
     ),
     "sn3_4": ReaderMeta(
         "Piya Sutta", 1, 12,
@@ -1475,7 +1475,7 @@ READER_METADATA: dict[str, ReaderMeta] = {
         "Avijjā Sutta", 2, 2,
         "A bhikkhu asks what ignorance means. The answer is precise: not "
         "seeing dissatisfaction, where it comes from, when it ends, "
-        "and how to end it again.",
+        "and how to end it.",
         reader_title="What Ignorance Means",
     ),
     "sn56_31": ReaderMeta(

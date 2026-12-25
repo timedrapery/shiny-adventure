@@ -8,6 +8,9 @@ This document records the source and editorial decisions for
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `iti49:1.1`–`iti49:8.2`, stored locally in
   `.bilara-cache/iti49_root-pli-ms.json`.
+- Source check, 2026-12-25: the Pali text of Iti 49 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Khuddakanikāya, Itivuttakapāḷi), read through
+  `scripts/vri_source.py`. 178 Pali words.
 - Canonical reader source: <https://suttacentral.net/iti49/pli/ms>.
 - The source has about 173 Pali words after collection and chapter headings
   are excluded. The chapter summary after `iti49:8.2` is not part of the
@@ -90,6 +93,14 @@ it into a permanent self.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- `Cakkhumanto passanti` is `those with vision see`. It had been `those who see
+  clearly recognize what is happening`, which added words.
+- `Bhikkhus` is back wherever the Buddha says it, and the line that closes the
+  chapter is translated. The summary verse for the chapter is not translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -97,9 +108,12 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; all 513 tests, the strict site build,
   all 68 rendered browser accessibility tests, and EPUB validation passed on
-  2026-08-25.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

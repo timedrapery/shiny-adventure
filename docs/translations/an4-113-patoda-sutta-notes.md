@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 4.113 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of AN 4.113 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Catukkanipātapāḷi), read through
+  `scripts/vri_source.py`. 580 Pali words.
 - Control surface: the repository's current term policy, especially `samvega`,
   `yoniso`, `panna`, `kaya`, and `vedana`.
 - Working method: the discourse was governed as the first Aṅguttara Nikāya
@@ -106,6 +109,19 @@ have sufficient lexicon coverage:
   `kāyena sacchikaroti` formula if the witness-contact rendering is revisited
   across the surface library.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Each horse and each person is again compared with every one before it: `It is
+  not stirred and does not come to urgency on seeing the shadow of the goad.`
+  The earlier version shortened these lines.
+- `Dukkhito` is `in pain`. It had been `has come to suffering`, and `suffering`
+  is not a house word.
+- `Pahitatto` is `committed`, and `paramasaccaṃ sacchikaroti` is `realize the
+  ultimate truth`, as in the other texts.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -113,8 +129,11 @@ have sufficient lexicon coverage:
 - Review result: the four horse cases were recast as short actions—what the
   horse sees, when the goad reaches it, and how it responds—while all four
   levels and the urgency / striving comparison remain intact.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

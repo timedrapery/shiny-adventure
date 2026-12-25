@@ -6,8 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 12.23 Translation Notes](sn12-23-upanisa-sutta-notes.md)
-- Source basis: the Pali text of SN 12.23 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 12. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).23 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `upanisā` is rendered `vital
   condition`; the positive sequence uses `confidence`, `actively happy state`,
   `joy`, `relaxation`, `satisfaction`, and `collectedness`; the negative
@@ -26,208 +27,272 @@
 
 ### The Setting
 
-At Sāvatthī.
+At Sāvatthī, the Buddha said:
 
-"Bhikkhus, I say the destruction of outflows is for someone who knows and sees
-— not for someone who does not know or see.
+"I say, bhikkhus, that the wearing away of the outflows is for someone who knows
+and sees, not for someone who does not know and does not see.
 
 ### Knowing and Seeing What?
 
-And for someone who knows and sees what?
+And for someone who knows what and sees what, bhikkhus, is there the wearing
+away of the outflows?
 
-This is form. This is how form arises. This is how form ends.
+'Such is form. Such is the arising of form. Such is the vanishing of form.'
 
-This is feeling. This is how feeling arises. This is how feeling ends.
+'Such is feeling. Such is the arising of feeling. Such is the vanishing of
+feeling.'
 
-This is recognition. This is how recognition arises. This is how recognition
-ends.
+'Such is recognition. Such is the arising of recognition. Such is the vanishing
+of recognition.'
 
-This is what is put together. This is how it arises. This is how it ends.
+'Such are putting-together activities. Such is the arising of putting-together
+activities. Such is the vanishing of putting-together activities.'
 
-This is knowing. This is how knowing arises. This is how knowing ends.
+'Such is knowing. Such is the arising of knowing. Such is the vanishing of
+knowing.'
 
-It is for someone who knows and sees in this way that the destruction of
-outflows occurs.
+For someone who knows in this way and sees in this way, bhikkhus, there is the
+wearing away of the outflows.
 
 ### Each Link Has Its Condition
 
-Bhikkhus, I say that the knowledge of the destruction of outflows has a vital
-condition — it does not lack a vital condition. And what is the vital condition
-for the knowledge of the destruction of outflows, bhikkhus?
+When the outflows have worn away, bhikkhus, there is the knowledge of their
+wearing away. I say that this knowledge has a vital condition. It does not lack
+a vital condition.
 
-You should say: 'Release.'
+And what, bhikkhus, is the vital condition for the knowledge of the wearing away
+of the outflows? It should be said: 'Release.'
 
-Bhikkhus, I say that release has a vital condition — it does not lack a vital
-condition. And what is the vital condition for release, bhikkhus?
+I say, bhikkhus, that release also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Fading.'
+And what, bhikkhus, is the vital condition for release? It should be said:
+'Fading.'
 
-Bhikkhus, I say that fading has a vital condition — it does not lack a vital
-condition. And what is the vital condition for fading, bhikkhus?
+I say, bhikkhus, that fading also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Disenchantment.'
+And what, bhikkhus, is the vital condition for fading? It should be said:
+'Disenchantment.'
 
-Bhikkhus, I say that disenchantment has a vital condition — it does not lack a
-vital condition. And what is the vital condition for disenchantment, bhikkhus?
+I say, bhikkhus, that disenchantment also has a vital condition. It does not
+lack a vital condition.
 
-You should say: 'Seeing things as they are.'
+And what, bhikkhus, is the vital condition for disenchantment? It should be
+said: 'Seeing things as they are.'
 
-Bhikkhus, I say that seeing things as they are has a vital condition — it does
-not lack a vital condition. And what is the vital condition for seeing things
-as they are, bhikkhus?
+I say, bhikkhus, that seeing things as they are also has a vital condition. It
+does not lack a vital condition.
 
-You should say: 'Collectedness.'
+And what, bhikkhus, is the vital condition for seeing things as they are? It
+should be said: 'Collectedness.'
 
-Bhikkhus, I say that collectedness has a vital condition — it does not lack a
-vital condition. And what is the vital condition for collectedness, bhikkhus?
+I say, bhikkhus, that collectedness also has a vital condition. It does not lack
+a vital condition.
 
-You should say: 'Satisfaction.'
+And what, bhikkhus, is the vital condition for collectedness? It should be said:
+'Satisfaction.'
 
-Bhikkhus, I say that satisfaction has a vital condition — it does not lack a
-vital condition. And what is the vital condition for satisfaction, bhikkhus?
+I say, bhikkhus, that satisfaction also has a vital condition. It does not lack
+a vital condition.
 
-You should say: 'Relaxation.'
+And what, bhikkhus, is the vital condition for satisfaction? It should be said:
+'Relaxation.'
 
-Bhikkhus, I say that relaxation has a vital condition — it does not lack a
-vital condition. And what is the vital condition for relaxation, bhikkhus?
+I say, bhikkhus, that relaxation also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Joy.'
+And what, bhikkhus, is the vital condition for relaxation? It should be said:
+'Joy.'
 
-Bhikkhus, I say that joy has a vital condition — it does not lack a vital
-condition. And what is the vital condition for joy, bhikkhus?
+I say, bhikkhus, that joy also has a vital condition. It does not lack a vital
+condition.
 
-You should say: 'An actively happy state.'
+And what, bhikkhus, is the vital condition for joy? It should be said: 'An
+actively happy state.'
 
-Bhikkhus, I say that an actively happy state has a vital condition — it does
-not lack a vital condition. And what is the vital condition for an actively
-happy state, bhikkhus?
+I say, bhikkhus, that an actively happy state also has a vital condition. It
+does not lack a vital condition.
 
-You should say: 'Confidence.'
+And what, bhikkhus, is the vital condition for an actively happy state? It
+should be said: 'Confidence.'
 
-Bhikkhus, I say that confidence has a vital condition — it does not lack a
-vital condition. And what is the vital condition for confidence, bhikkhus?
+I say, bhikkhus, that confidence also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Dissatisfaction.'
+And what, bhikkhus, is the vital condition for confidence? It should be said:
+'Dissatisfaction.'
 
-Bhikkhus, I say that dissatisfaction has a vital condition — it does not lack a
-vital condition. And what is the vital condition for dissatisfaction, bhikkhus?
+I say, bhikkhus, that dissatisfaction also has a vital condition. It does not
+lack a vital condition.
 
-You should say: 'Birth.'
+And what, bhikkhus, is the vital condition for dissatisfaction? It should be
+said: 'Birth.'
 
-Bhikkhus, I say that birth has a vital condition — it does not lack a vital
-condition. And what is the vital condition for birth, bhikkhus?
+I say, bhikkhus, that birth also has a vital condition. It does not lack a vital
+condition.
 
-You should say: 'Becoming.'
+And what, bhikkhus, is the vital condition for birth? It should be said:
+'Becoming.'
 
-Bhikkhus, I say that becoming has a vital condition — it does not lack a vital
-condition. And what is the vital condition for becoming, bhikkhus?
+I say, bhikkhus, that becoming also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Appropriation.'
+And what, bhikkhus, is the vital condition for becoming? It should be said:
+'Grasping.'
 
-Bhikkhus, I say that appropriation has a vital condition — it does not lack a
-vital condition. And what is the vital condition for appropriation, bhikkhus?
+I say, bhikkhus, that grasping also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Ignorant wanting.'
+And what, bhikkhus, is the vital condition for grasping? It should be said:
+'Ignorant wanting.'
 
-Bhikkhus, I say that ignorant wanting has a vital condition — it does not lack
-a vital condition. And what is the vital condition for ignorant wanting,
-bhikkhus?
+I say, bhikkhus, that ignorant wanting also has a vital condition. It does not
+lack a vital condition.
 
-You should say: 'Feeling.'
+And what, bhikkhus, is the vital condition for ignorant wanting? It should be
+said: 'Feeling.'
 
-Bhikkhus, I say that feeling has a vital condition — it does not lack a
-vital condition. And what is the vital condition for feeling, bhikkhus?
+I say, bhikkhus, that feeling also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Contact.'
+And what, bhikkhus, is the vital condition for feeling? It should be said:
+'Contact.'
 
-Bhikkhus, I say that contact has a vital condition — it does not lack a vital
-condition. And what is the vital condition for contact, bhikkhus?
+I say, bhikkhus, that contact also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'The six sense gates.'
+And what, bhikkhus, is the vital condition for contact? It should be said: 'The
+six sense gates.'
 
-Bhikkhus, I say that the six sense gates have a vital condition — they do not
-lack a vital condition. And what is the vital condition for the six sense
-gates, bhikkhus?
+I say, bhikkhus, that the six sense gates also have a vital condition. They do
+not lack a vital condition.
 
-You should say: 'Name-and-form.'
+And what, bhikkhus, is the vital condition for the six sense gates? It should be
+said: 'Name-and-form.'
 
-Bhikkhus, I say that name-and-form has a vital condition — it does not lack a
-vital condition. And what is the vital condition for name-and-form, bhikkhus?
+I say, bhikkhus, that name-and-form also has a vital condition. It does not lack
+a vital condition.
 
-You should say: 'Knowing.'
+And what, bhikkhus, is the vital condition for name-and-form? It should be said:
+'Knowing.'
 
-Bhikkhus, I say that knowing has a vital condition — it does not lack a vital
-condition. And what is the vital condition for knowing, bhikkhus?
+I say, bhikkhus, that knowing also has a vital condition. It does not lack a
+vital condition.
 
-You should say: 'Putting things together.'
+And what, bhikkhus, is the vital condition for knowing? It should be said:
+'Putting things together.'
 
-Bhikkhus, I say that putting things together has a vital condition — it does
-not lack a vital condition. And what is the vital condition for putting things
-together, bhikkhus?
+I say, bhikkhus, that putting things together also has a vital condition. It
+does not lack a vital condition.
 
-You should say: 'Ignorance.'
+And what, bhikkhus, is the vital condition for putting things together? It
+should be said: 'Ignorance.'
 
 ### The Full Sequence
 
 So, bhikkhus:
 
 Ignorance is the vital condition for putting things together.
+
 Putting things together is the vital condition for knowing.
+
 Knowing is the vital condition for name-and-form.
+
 Name-and-form is the vital condition for the six sense gates.
+
 The six sense gates are the vital condition for contact.
+
 Contact is the vital condition for feeling.
+
 Feeling is the vital condition for ignorant wanting.
-Ignorant wanting is the vital condition for appropriation.
-Appropriation is the vital condition for becoming.
+
+Ignorant wanting is the vital condition for grasping.
+
+Grasping is the vital condition for becoming.
+
 Becoming is the vital condition for birth.
+
 Birth is the vital condition for dissatisfaction.
+
 Dissatisfaction is the vital condition for confidence.
+
 Confidence is the vital condition for an actively happy state.
+
 An actively happy state is the vital condition for joy.
+
 Joy is the vital condition for relaxation.
+
 Relaxation is the vital condition for satisfaction.
+
 Satisfaction is the vital condition for collectedness.
+
 Collectedness is the vital condition for seeing things as they are.
+
 Seeing things as they are is the vital condition for disenchantment.
+
 Disenchantment is the vital condition for fading.
+
 Fading is the vital condition for release.
-Release is the vital condition for the knowledge of the destruction of
+
+Release is the vital condition for the knowledge of the wearing away of the
 outflows.
 
 ### The Rain Simile
 
-Suppose, bhikkhus, heavy rains were to fall on a mountain top. Flowing
-downhill, that water would fill the mountain ravines, clefts, and gullies.
-Filled, these would fill the small pools. Filled small pools would fill the
-large pools. Filled large pools would fill the small streams. Filled small
-streams would fill the great rivers. Filled great rivers would fill the great
-ocean.
+Suppose, bhikkhus, heavy rain were falling on a mountain top in great drops.
+Flowing downhill, that water would fill the mountain ravines, clefts, and
+gullies. When the mountain ravines, clefts, and gullies were full, they would
+fill the small pools. When the small pools were full, they would fill the large
+pools. When the large pools were full, they would fill the small rivers. When
+the small rivers were full, they would fill the great rivers. When the great
+rivers were full, they would fill the great ocean.
 
 In the same way, bhikkhus:
 
 Ignorance is the vital condition for putting things together.
+
 Putting things together is the vital condition for knowing.
+
 Knowing is the vital condition for name-and-form.
+
 Name-and-form is the vital condition for the six sense gates.
+
 The six sense gates are the vital condition for contact.
+
 Contact is the vital condition for feeling.
+
 Feeling is the vital condition for ignorant wanting.
-Ignorant wanting is the vital condition for appropriation.
-Appropriation is the vital condition for becoming.
+
+Ignorant wanting is the vital condition for grasping.
+
+Grasping is the vital condition for becoming.
+
 Becoming is the vital condition for birth.
+
 Birth is the vital condition for dissatisfaction.
+
 Dissatisfaction is the vital condition for confidence.
+
 Confidence is the vital condition for an actively happy state.
+
 An actively happy state is the vital condition for joy.
+
 Joy is the vital condition for relaxation.
+
 Relaxation is the vital condition for satisfaction.
+
 Satisfaction is the vital condition for collectedness.
+
 Collectedness is the vital condition for seeing things as they are.
+
 Seeing things as they are is the vital condition for disenchantment.
+
 Disenchantment is the vital condition for fading.
+
 Fading is the vital condition for release.
-Release is the vital condition for the knowledge of the destruction of
+
+Release is the vital condition for the knowledge of the wearing away of the
 outflows."
 
 The third discourse is finished.

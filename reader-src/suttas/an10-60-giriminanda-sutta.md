@@ -7,7 +7,7 @@
 
 *AN 10.60, the Girimānanda Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,458 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,441 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,244 +29,222 @@ built entirely around someone too sick to practice as usual.
 
 ### The Setting
 
-So I have heard.
-
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-At that time Venerable Girimānanda was sick, in pain, gravely ill.
+At that time Venerable Girimānanda was sick, in pain, gravely ill. Then
+Venerable Ānanda went to the Buddha, bowed, and sat down to one side. Sitting to
+one side, Venerable Ānanda said to the Buddha:
 
-Then Venerable Ānanda went to the Buddha, bowed, and sat to one side.
-Sitting to one side, Venerable Ānanda said this to the Buddha:
+"Venerable Girimānanda, Bhante, is sick, in pain, gravely ill. It would be good,
+Bhante, if the Buddha would go to Venerable Girimānanda out of care."
 
-"Bhante, Venerable Girimānanda is sick, in pain, gravely ill. It would be
-good, Bhante, if the Buddha would go to Venerable Girimānanda out of
-care."
-
-"Ānanda, if you were to recite to the bhikkhu Girimānanda these ten
-recognitions, it is possible that after hearing the ten recognitions his
-illness would subside on the spot.
+"If you, Ānanda, were to recite ten recognitions to the bhikkhu Girimānanda, it
+is possible that on hearing the ten recognitions, his illness would subside on
+the spot.
 
 ### The Ten Recognitions
 
-What ten?
-
-The recognition of impermanence, the recognition of not-self, the recognition
-of unattractiveness, the recognition of drawbacks, the recognition through
-abandoning, the recognition of fading, the recognition of quenching, the
+What ten? The recognition of impermanence, the recognition of not-self,
+recognizing what is unattractive, the recognition of drawbacks, the recognition
+through abandoning, the recognition of fading, the recognition of quenching, the
 recognition of no delight in the whole world, the recognition of no desire for
-all that is put together, and the remembering of in-and-out breathing.
+all that is put together, and ānāpānasati.
 
-**1. Recognition of Impermanence**
+### Recognition of Impermanence
 
-And what is the recognition of impermanence, Ānanda?
+And what, Ānanda, is the recognition of impermanence?
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, and reflects like this:
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this: 'Form is impermanent, feeling is impermanent,
+recognition is impermanent, putting-together activities are impermanent, knowing
+is impermanent.' They remain observing impermanence in these five grasped-at heaps.
 
-'Form is impermanent, feeling is impermanent, recognition is
-impermanent, what is put together is impermanent, knowing is impermanent.'
+This, Ānanda, is called the recognition of impermanence.
 
-They remain observing impermanence in the five grasped-at heaps.
+### Recognition of Not-Self
 
-Ānanda, this is called the recognition of impermanence.
+And what, Ānanda, is the recognition of not-self?
 
-**2. Recognition of Not-Self**
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this: 'The eye is not-self, visible forms are
+not-self, the ear is not-self, sounds are not-self, the nose is not-self, smells
+are not-self, the tongue is not-self, tastes are not-self, the body is not-self,
+tangibles are not-self, the thinking mind is not-self, things are not-self.'
+They remain observing not-self in these six inner and outer sense fields.
 
-And what is the recognition of not-self, Ānanda?
+This, Ānanda, is called the recognition of not-self.
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, and reflects like this:
+### Recognizing What Is Unattractive
 
-'The eye is not-self, sights are not-self, the ear is not-self, sounds are
-not-self, the nose is not-self, smells are not-self, the tongue is not-self,
-tastes are not-self, the body is not-self, touches are not-self, the thinking
-mind is not-self, ideas are not-self.'
+And what, Ānanda, is recognizing what is unattractive?
 
-They remain observing not-self in the six inner sense gates and outer sense
-fields.
+Here, Ānanda, a bhikkhu examines this very body, up from the soles of the feet,
+down from the tips of the hair, bounded by skin and full of many kinds of
+impurity: 'In this body there are head hairs, body hairs, nails, teeth, skin,
+flesh, tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen,
+lungs, intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood,
+sweat, fat, tears, grease, saliva, mucus, joint-fluid, and urine.' They remain
+observing what is unattractive in this body.
 
-Ānanda, this is called the recognition of not-self.
+This, Ānanda, is called recognizing what is unattractive.
 
-**3. Recognizing What Is Unattractive**
+### Recognition of Drawbacks
 
-And what does it mean to recognize what is unattractive, Ānanda?
+And what, Ānanda, is the recognition of drawbacks?
 
-Ānanda, a bhikkhu examines this very body upward from the soles of the feet and
-downward from the tips of the hair, enclosed by skin, full of many kinds of
-impurity:
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this: 'This body has much pain and many drawbacks.
+In this body many kinds of affliction arise: diseases of the eye, diseases of
+the ear, diseases of the nose, diseases of the tongue, diseases of the body,
+diseases of the head, diseases of the outer ear, diseases of the mouth, diseases
+of the teeth, diseases of the lips, cough, asthma, runny nose, burning, fever,
+stomach disease, fainting, dysentery, gripes, cholera, leprosy, boils, eczema,
+wasting, epilepsy, ringworm, itch, scabs, scratches, scabies, blood disease,
+bile disease, diabetes, piles, pimples, fistula, afflictions that arise from
+bile, afflictions that arise from phlegm, afflictions that arise from wind,
+afflictions that arise from their combination, afflictions born from the change
+of seasons, afflictions born from careless living, afflictions born from
+exertion, afflictions born from the results of action, cold, heat, hunger,
+thirst, feces, and urine.' They remain observing drawbacks in this body.
 
-'In this body there are head hair, body hair, nails, teeth, skin; flesh,
-sinews, bones, bone marrow, kidneys; heart, liver, pleura, spleen, lungs;
-intestines, mesentery, undigested food, feces; bile, phlegm, pus, blood,
-sweat, fat; tears, grease, saliva, snot, fluid of the joints, urine.'
+This, Ānanda, is called the recognition of drawbacks.
 
-They remain observing unattractiveness in this body.
+### Recognition Through Abandoning
 
-Ānanda, this is what it means to recognize what is unattractive.
+And what, Ānanda, is the recognition through abandoning?
 
-**4. Recognition of Drawbacks**
+Here, Ānanda, a bhikkhu does not tolerate sensual thinking that has arisen. They
+give it up, dispel it, bring it to an end, and put it out of existence.
 
-And what is the recognition of drawbacks, Ānanda?
+They do not tolerate thinking of ill will that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, and reflects like this:
+They do not tolerate thinking of harming that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
-'This body has much hardship and many drawbacks. For from this body many kinds
-of illness arise, namely: diseases of the eye, ear, nose, tongue, body, head,
-outer ear, mouth, teeth, and lips; cough, asthma, catarrh, fever, stomach ache,
-fainting, dysentery, colic, cholera; leprosy, boils, eczema, tuberculosis,
-epilepsy, ringworm, itch, scabs, smallpox, scabies; hemorrhage, diabetes,
-piles, sores, and ulcers; afflictions arising from bile, from phlegm, from
-wind, and from their combination; afflictions caused by changes in the weather,
-by self-neglect, by exertion, and by the ripening of past actions; cold, heat,
-hunger, thirst, defecation, and urination.'
+They do not tolerate any harmful, unwholesome qualities that arise. They give
+them up, dispel them, bring them to an end, and put them out of existence.
 
-They remain observing drawbacks in this body.
+This, Ānanda, is called the recognition through abandoning.
 
-Ānanda, this is called the recognition of drawbacks.
+### Recognition of Fading
 
-**5. Recognition Through Abandoning**
+And what, Ānanda, is the recognition of fading?
 
-And what is the recognition through abandoning, Ānanda?
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this: 'This is peaceful, this is sublime: the
+calming of all putting-things-together, the relinquishing of all supports, the
+wearing away of ignorant wanting, fading, nibbāna.'
 
-Ānanda, a bhikkhu does not tolerate a sensual thought that has arisen — they
-abandon it, expel it, bring it to an end, and bring it to non-existence. They
-do not tolerate an aversive thought that has arisen — they abandon it, expel
-it, bring it to an end, and bring it to non-existence. They do not tolerate a
-cruel thought that has arisen — they abandon it, expel it, bring it to an end,
-and bring it to non-existence. They do not tolerate any bad, unwholesome quality
-that has arisen — they abandon it, expel it, bring it to an end, and bring it
-to non-existence.
+This, Ānanda, is called the recognition of fading.
 
-Ānanda, this is called the recognition through abandoning.
+### Recognition of Quenching
 
-**6. Recognition of Fading**
+And what, Ānanda, is the recognition of quenching?
 
-And what is the recognition of fading, Ānanda?
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this: 'This is peaceful, this is sublime: the
+calming of all putting-things-together, the relinquishing of all supports, the
+wearing away of ignorant wanting, quenching, nibbāna.'
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, and reflects like this:
+This, Ānanda, is called the recognition of quenching.
 
-'This is peaceful, this is sublime — namely, the stilling of all that is put
-together, the relinquishing of all acquisitions, the destruction of ignorant
-wanting, fading, nibbāna.'
+### Recognition of No Delight in the Whole World
 
-Ānanda, this is called the recognition of fading.
+And what, Ānanda, is the recognition of no delight in the whole world?
 
-**7. Recognition of Quenching**
+Here, Ānanda, whatever approaching and grasping there is in the world, whatever
+fixing of the heart, insisting, and underlying tendencies, a bhikkhu lives
+giving them up and not grasping.
 
-And what is the recognition of quenching, Ānanda?
+This, Ānanda, is called the recognition of no delight in the whole world.
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, and reflects like this:
+### Recognition of No Desire for All That Is Put Together
 
-'This is peaceful, this is sublime — namely, the stilling of all that is put
-together, the relinquishing of all acquisitions, the destruction of ignorant
-wanting, quenching, nibbāna.'
+And what, Ānanda, is the recognition of no desire for all that is put together?
 
-Ānanda, this is called the recognition of quenching.
+Here, Ānanda, a bhikkhu is distressed, ashamed, and disgusted by all that is put together.
 
-**8. Recognition of No Delight in the Whole World**
+This, Ānanda, is called the recognition of no desire for all that is put together.
 
-And what is the recognition of no delight in the whole world, Ānanda?
+### Ānāpānasati
 
-Ānanda, a bhikkhu lives giving up and not grasping whatever approach, grasping,
-mental fixation, insistence, and underlying tendencies there are in the world.
+And what, Ānanda, is ānāpānasati?
 
-Ānanda, this is called the recognition of no delight in the whole world.
+Here, Ānanda, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut. They sit down, fold their legs crosswise, set their body upright, and
+set remembering to the fore. They breathe in remembering the Dhamma; they
+breathe out remembering the Dhamma.
 
-**9. Recognition of No Desire for All That Is Put Together**
+Breathing in long, they know: 'I breathe in long.' Breathing out long, they
+know: 'I breathe out long.'
 
-And what is the recognition of no desire for all that is put together, Ānanda?
+Breathing in short, they know: 'I breathe in short.' Breathing out short, they
+know: 'I breathe out short.'
 
-Ānanda, a bhikkhu is horrified, repelled, and disgusted by all that is put
-together.
+They train: 'Breathing in, I will experience the whole body.' They train:
+'Breathing out, I will experience the whole body.'
 
-Ānanda, this is called the recognition of no desire for all that is put
-together.
+They train: 'Breathing in, I will calm what puts the body together.' They train:
+'Breathing out, I will calm what puts the body together.'
 
-**10. Remembering of In-and-Out Breathing**
+They train: 'Breathing in, I will experience joy.' They train: 'Breathing out, I
+will experience joy.'
 
-And what is the remembering of in-and-out breathing, Ānanda?
+They train: 'Breathing in, I will experience satisfaction.' They train:
+'Breathing out, I will experience satisfaction.'
 
-Ānanda, a bhikkhu has gone to a wilderness, to the root of a tree, or to an
-empty dwelling, sits down cross-legged, sets their body upright, and
-establishes remembering before them.
+They train: 'Breathing in, I will experience what puts the heart together.' They
+train: 'Breathing out, I will experience what puts the heart together.'
 
-With remembering alone they breathe in; with remembering alone they breathe
-out.
+They train: 'Breathing in, I will calm what puts the heart together.' They
+train: 'Breathing out, I will calm what puts the heart together.'
 
-Breathing in long, they know: 'I am breathing in long.' Breathing out long,
-they know: 'I am breathing out long.'
+They train: 'Breathing in, I will experience the heart.' They train: 'Breathing
+out, I will experience the heart.'
 
-Breathing in short, they know: 'I am breathing in short.' Breathing out
-short, they know: 'I am breathing out short.'
+They train: 'Breathing in, I will gladden the heart.' They train: 'Breathing
+out, I will gladden the heart.'
 
-They train like this: 'I will breathe in experiencing the whole body.' They
-train like this: 'I will breathe out experiencing the whole body.'
+They train: 'Breathing in, I will bring the heart to collectedness.' They train:
+'Breathing out, I will bring the heart to collectedness.'
 
-They train like this: 'I will breathe in stilling the bodily putting-together.'
-They train like this: 'I will breathe out stilling the bodily
-putting-together.'
+They train: 'Breathing in, I will release the heart.' They train: 'Breathing
+out, I will release the heart.'
 
-They train like this: 'I will breathe in experiencing joy.' They train
-like this: 'I will breathe out experiencing joy.'
+They train: 'Breathing in, I will observe impermanence.' They train: 'Breathing
+out, I will observe impermanence.'
 
-They train like this: 'I will breathe in experiencing satisfaction.' They train
-like this: 'I will breathe out experiencing satisfaction.'
+They train: 'Breathing in, I will observe fading.' They train: 'Breathing out, I
+will observe fading.'
 
-They train like this: 'I will breathe in experiencing the mental
-putting-together.' They train like this: 'I will breathe out experiencing the
-mental putting-together.'
+They train: 'Breathing in, I will observe quenching.' They train: 'Breathing
+out, I will observe quenching.'
 
-They train like this: 'I will breathe in stilling the mental putting-together.'
-They train like this: 'I will breathe out stilling the mental
-putting-together.'
+They train: 'Breathing in, I will observe relinquishment.' They train:
+'Breathing out, I will observe relinquishment.'
 
-They train like this: 'I will breathe in experiencing the heart.' They
-train like this: 'I will breathe out experiencing the heart.'
-
-They train like this: 'I will breathe in gladdening the heart.' They
-train like this: 'I will breathe out gladdening the heart.'
-
-They train like this: 'I will breathe in collecting the heart.' They
-train like this: 'I will breathe out collecting the heart.'
-
-They train like this: 'I will breathe in releasing the heart.' They
-train like this: 'I will breathe out releasing the heart.'
-
-They train like this: 'I will breathe in observing impermanence.' They train
-like this: 'I will breathe out observing impermanence.'
-
-They train like this: 'I will breathe in observing fading.' They train like
-this: 'I will breathe out observing fading.'
-
-They train like this: 'I will breathe in observing quenching.' They train
-like this: 'I will breathe out observing quenching.'
-
-They train like this: 'I will breathe in observing letting go.' They train
-like this: 'I will breathe out observing letting go.'
-
-Ānanda, this is called the remembering of in-and-out breathing.
+This, Ānanda, is called ānāpānasati.
 
 ### The Outcome
 
-If you were to recite to the bhikkhu Girimānanda these ten recognitions, it
-is possible that after hearing the ten recognitions his illness would subside
-on the spot."
+If you, Ānanda, were to recite these ten recognitions to the bhikkhu
+Girimānanda, it is possible that on hearing these ten recognitions, his illness
+would subside on the spot."
 
-Then Venerable Ānanda learned these ten recognitions from the Buddha, went to
-Venerable Girimānanda, and recited them.
+Then Venerable Ānanda learned these ten recognitions in the presence of the
+Buddha, went to Venerable Girimānanda, and recited these ten recognitions to
+him.
 
-After Venerable Girimānanda heard the ten recognitions, his illness subsided
-on the spot. Venerable Girimānanda rose from that illness, and that illness
-was abandoned just so.
+And when Venerable Girimānanda heard the ten recognitions, his illness subsided
+on the spot. Venerable Girimānanda rose from that illness. That was how
+Venerable Girimānanda's illness was given up.
 
 The tenth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (23)</summary>
+<summary>Words used in this translation (30)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -274,10 +252,16 @@ The tenth discourse is finished.
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
+<dt><dfn>calming</dfn></dt>
+<dd>A settling and quieting of the mind on the way toward full release.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>Dhamma</dfn></dt>
+<dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
@@ -288,6 +272,8 @@ The tenth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
 <dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
+<dt><dfn>ill will</dfn></dt>
+<dd>Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.</dd>
 <dt><dfn>impermanent</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>joy</dfn></dt>
@@ -300,10 +286,14 @@ The tenth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;anattā&quot;: no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don&#x27;t exist.</dd>
 <dt><dfn>put together</dfn></dt>
 <dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>relinquishment</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vossagga&quot; — letting go, in the sense of releasing a hold rather than pushing something away.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>satisfaction</dfn></dt>
@@ -312,6 +302,8 @@ The tenth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wearing away</dfn></dt>
+<dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -322,7 +314,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `6a20012b`
+- **Text last revised:** 2026-12-25 · body version `0cb24fa3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -341,22 +333,29 @@ The tenth discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
+*[calming]: A settling and quieting of the mind on the way toward full release.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
+*[ill will]: Hostility toward others or situations: pushing things away and wishing them harm. As one of the five hindrances, it pulls the mind off track.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[relinquishment]: This project's rendering of "vossagga" — letting go, in the sense of releasing a hold rather than pushing something away.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

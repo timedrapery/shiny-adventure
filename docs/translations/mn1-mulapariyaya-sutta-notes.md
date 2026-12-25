@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 1 in the SuttaCentral / Bilara
   tradition.
+- Source check, 2026-12-25: the Pali text of MN 1 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,306 Pali words.
 - Control surface: the repository's current term policy, especially
   `puthujjana`, `sekha`, `arahant`, `tathāgata`, `nibbāna`, `sañjānāti`,
   `jānāti`, `pajānāti`, `yathābhūta-ñāṇadassana`, `pariññā`, `aññā`,
@@ -115,6 +118,21 @@ source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- All eight sections now go through all twenty-four things. The earlier version
+  wrote out two sections and used `the same pattern applies` for the other six.
+- The lines that end each section in the VRI text are translated.
+- `Bhava` … `bhūtassa jarāmaraṇaṃ` is `for whoever has come to be there is aging
+  and dying`.
+- `Rāga` is `passion`. It had been `lust`. `Viññāta` is `the known`. It had been
+  `the cognized`.
+- `Ābhassara`, `Subhakiṇha`, and `Vehapphala` are `the devas of Streaming
+  Radiance`, `the devas of Full Beauty`, and `the devas of Abundant Fruit`, as
+  in MN 41.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -125,8 +143,11 @@ source-audit calls, and edition notes that govern it.
 - Governed wording left unchanged: `sphere of
   neither-recognition-nor-non-recognition` and the full-understanding refrains
   must be revised through their controlling records, not on MN 1 alone.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

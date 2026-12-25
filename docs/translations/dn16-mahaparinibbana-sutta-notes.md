@@ -259,6 +259,49 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of `power`; `maraṇassati` reads `remembering death` in place of `recollection of death`; `sukha` reads `satisfaction` in place of `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha` reads `not grasped at` in place of `not clung to`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `When the polite and friendly talk was over,` is now `When the friendly and
+  polite conversation was over,`.
+- `as they really are` is now `as they have come to be`.
+- `field of merit` is now `field of benefit`.
+- `a certain Ājīvaka ascetic` is now `a certain Ājīvaka`.
+- `lords of gods, nāgas, and men` is now `lords of devas, nāgas, and humans`.
+- `the gods took them` is now `the devas took them`.
+- `welfare and happiness` is now `welfare and satisfaction`.
+- `good, welfare, and happiness` is now `good, welfare, and satisfaction`.
+- `helpful and happy` is now `helpful and satisfying`.
+- `assembly of aristocrats` is now `assembly of ruling nobles`.
+- `assemblies of aristocrats` is now `assemblies of ruling nobles`.
+- `wise aristocrats` is now `wise ruling nobles`.
+- `The Buddha was an aristocrat, and I am an aristocrat` is now `The Buddha was
+  a ruling noble, and I am a ruling noble`.
+- `The Buddha was an aristocrat, and we are aristocrats` is now `The Buddha was
+  a ruling noble, and we are ruling nobles`.
+- `The Buddha was an aristocrat` is now `The Buddha was a ruling noble`.
+- `Listen, and pay close attention.` is now `Listen and pay close attention.`.
+- `Benares` is now `Bārāṇasī`.
+- `How amazing, Bhante, how incredible!` is now `It is wonderful, Bhante, it is
+  amazing!`.
+- `How amazing, how incredible!` is now `It is wonderful, it is amazing!`.
+- `How amazing, Bhante, how incredible, are` is now `How wonderful, Bhante, how
+  amazing, are`.
+- `How amazing, how incredible, are` is now `How wonderful, how amazing, are`.
+- `amazing and incredible qualities` is now `wonderful and amazing qualities`.
+- `method of practice that leads to the` is now `method of practice leading to
+  the`.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+- The Saṅgha is `worthy of offerings, worthy of hospitality, worthy of gifts,
+  worthy of reverential greeting`, as in MN 7.
+- `May the Buddha remember me as a lay follower gone for refuge` is now `Let the
+  Buddha remember me as a lay follower who has gone for refuge`.
+- Clear knowing is named in each of its seven kinds of activity, as in MN 10.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

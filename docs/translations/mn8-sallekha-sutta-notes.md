@@ -86,6 +86,24 @@ source-audit calls, and edition notes that govern it.
 - It pairs with MN 2 and MN 19 on working with the mind: MN 2 sorts the
   methods, MN 19 sorts the thoughts, and MN 8 lists the qualities.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Jeta's Grove, Anāthapiṇḍika's park` is now `Jeta's Grove, Anāthapiṇḍika's
+  monastery`.
+- `Venerable Mahācunda was delighted and welcomed what` is now `Venerable
+  Mahācunda was glad and welcomed what`.
+- `came out of seclusion` is now `came out of retreat`.
+- `here, going completely beyond the sphere of nothingness` is now `here, by
+  completely going beyond the sphere of nothingness`.
+- `out of kindness toward them` is now `out of care for them`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+- `veramaṇī` is `abstaining`, the recorded choice for that word, in place of
+  `refraining`. `paṭivirata` stays `refrains`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

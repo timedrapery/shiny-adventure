@@ -79,16 +79,17 @@ they say, and is staying in Jeta's Grove, Anāthapiṇḍika's monastery." He pu
 lodging in order, took his bowl and robes, and set out walking toward Sāvatthī.
 Walking in stages, he went to Jeta's Grove and to the Buddha, bowed, and sat
 down to one side. The Buddha instructed, encouraged, inspired, and delighted him
-with a talk on the Dhamma. Delighted and glad at what the Buddha had said, the
-venerable Puṇṇa Mantāṇiputta got up from his seat, bowed, kept the Buddha on his
-right, and went to the Blind Men's Grove for the day's rest.
+with a talk on the Dhamma. The venerable Puṇṇa Mantāṇiputta was glad and
+welcomed what the Buddha had said. He got up from his seat, bowed to the Buddha,
+walked around him with his right side toward him, and went to the Blind Men's
+Grove for the day's rest.
 
 Then a certain bhikkhu went to the venerable Sāriputta and said: "Friend
 Sāriputta, that bhikkhu Puṇṇa Mantāṇiputta, whom you have so often praised: the
 Buddha has instructed, encouraged, inspired, and delighted him with a talk on
-the Dhamma. Delighted and glad at what the Buddha said, he got up from his seat,
-bowed, kept the Buddha on his right, and has gone to the Blind Men's Grove for
-the day's rest."
+the Dhamma. He was glad and welcomed what the Buddha had said. He got up from
+his seat, bowed to the Buddha, walked around him with his right side toward him,
+and has gone to the Blind Men's Grove for the day's rest."
 
 The venerable Sāriputta quickly picked up his sitting cloth and followed close
 behind the venerable Puṇṇa Mantāṇiputta, keeping his head in view. The venerable
@@ -96,8 +97,8 @@ Puṇṇa Mantāṇiputta went into the Blind Men's Grove and sat down at the ro
 tree for the day's rest. The venerable Sāriputta also went into the Blind Men's
 Grove and sat down at the root of a tree for the day's rest.
 
-Then in the late afternoon the venerable Sāriputta came out of seclusion, went
-to the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
+Then in the late afternoon the venerable Sāriputta came out of retreat, went to
+the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
 friendly and polite conversation was over, he sat down to one side and said:
 
 ### What Is the Holy Life For?

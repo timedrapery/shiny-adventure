@@ -89,8 +89,10 @@ hollow, and without core. What core could there be in knowing?"
 
 ### Disenchantment, Fading, and Release
 
-"Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with
-form, feeling, recognition, putting-together activities, and knowing.
+"Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
+grows disenchanted with feeling, grows disenchanted with recognition, grows
+disenchanted with putting-together activities, and grows disenchanted with
+knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.

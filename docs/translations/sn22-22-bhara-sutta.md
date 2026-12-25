@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.22 Translation Notes](sn22-22-bhara-sutta-notes.md)
-- Source basis: the Pali text of SN 22.22 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 22. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).22 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `bhāra` is rendered `burden`;
   `pañcupādānakkhandhā` is rendered `five grasped-at heaps`; `puggala` is
   rendered `individual`; `taṇhā` is rendered `ignorant wanting`; the origin
@@ -28,8 +29,8 @@ up of the burden, and the putting down of the burden. Listen.
 
 ### The Burden
 
-"And what is the burden, bhikkhus? It should be said: the five grasped-at heaps.
-Which five?
+"And what, bhikkhus, is the burden? It should be said: the five grasped-at
+heaps. What five?
 
 - the form grasped-at heap
 - the feeling grasped-at heap
@@ -37,31 +38,31 @@ Which five?
 - the putting-together-activities grasped-at heap
 - the knowing grasped-at heap
 
-Bhikkhus, this is called the burden.
+This, bhikkhus, is called the burden.
 
 ### The Carrier of the Burden
 
-"And what is the carrier of the burden, bhikkhus? It should be said: the
-individual, this venerable one of such a name and such a clan. Bhikkhus, this
+"And what, bhikkhus, is the carrier of the burden? It should be said: the
+individual, this venerable one of such a name and such a clan. This, bhikkhus,
 is called the carrier of the burden.
 
 ### Taking Up the Burden
 
-"And what is the taking up of the burden, bhikkhus? It is that ignorant wanting
-that leads to renewed becoming, accompanied by relishing and passion,
-delighting here and there. That is:
+"And what, bhikkhus, is the taking up of the burden? It is that ignorant wanting
+that leads to renewed becoming, accompanied by relishing and passion, delighting
+here and there. That is:
 
 - ignorant wanting for sensuality
 - ignorant wanting for becoming
 - ignorant wanting for non-becoming
 
-Bhikkhus, this is called the taking up of the burden.
+This, bhikkhus, is called the taking up of the burden.
 
 ### Putting Down the Burden
 
-"And what is the putting down of the burden, bhikkhus? It is the complete
+"And what, bhikkhus, is the putting down of the burden? It is the complete
 fading and quenching of that very ignorant wanting: giving it up, relinquishing
-it, freedom, non-attachment. Bhikkhus, this is called the putting down of the
+it, freedom, non-attachment. This, bhikkhus, is called the putting down of the
 burden."
 
 That is what the Buddha said. After saying this, the Sugata, the Teacher, went

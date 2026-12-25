@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 131 as segmented in SuttaCentral's
   Bilara data (`mn131_root-pli-ms.json`).
+- Source check, 2026-12-25: the Pali text of MN 131 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 429 Pali words.
 - Control surfaces: the repository's current term policy, especially
   `bhaddekaratta`, `nandī`, `rūpa`, `vedanā`, `saññā`, `saṅkhārā`,
   `viññāṇa`, and `attā`; the existing self-view formula in MN 44; and the
@@ -113,6 +116,16 @@ translation choices, source-audit calls, and edition notes that govern it.
   formula decisions, or demonstrated readability improvements, not routine
   synonym rotation.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The ordinary person and the noble disciple are described with the same words
+  as in SN 22.1: `good people` and `the good person's Dhamma`. This text had
+  said `true persons`.
+- `Saṅkhārā` in the list of heaps is `putting-together activities`.
+- `Bhikkhus` is back wherever the Buddha says it, and the verses are unchanged.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -121,8 +134,11 @@ translation choices, source-audit calls, and edition notes that govern it.
   pairs preserve parallel question-and-answer shapes. The fivefold and
   twentyfold expansions were read as repeated units rather than compressed
   into technical summaries.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-24.
+  2026-12-25.
 - Source-fidelity check: made while drafting, against the segmented Pali root
   on 2026-08-24. This was not an independent sign-off, and none is recorded
   in `reviews/newcomer-review-ledger.json`.

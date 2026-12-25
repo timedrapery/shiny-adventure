@@ -14,7 +14,7 @@
   ],
   "untranslated_preferred": false,
   "definition": "Aging and dying as the culminating suffering conditioned by birth in the dependent-arising sequence.",
-  "notes": "The project uses aging and dying as the house default because it reads naturally in English while preserving the compound movement of the term. Old age and death remains the literal anchor, and aging-and-death remains available where the tighter doctrinal compound is preferred. In the dependent-arising family the term should be heard as the afflicted culmination that follows birth, together with the standard expansion into sorrow, lamentation, dissatisfaction, distress, and despair. Translators should keep the terminal formula stable and should not detach jarāmaraṇa from its standard downstream expansion when the full line is in view. The OSF glossary's plain-language treatment of aging/death supports this readable default while keeping the doctrinal compound explicit, and the Buddhadasa usage profile supports keeping the terminal link tied to the practical dependent-arising movement from birth into suffering.",
+  "notes": "The project uses aging and dying as the house default because it reads naturally in English while preserving the compound movement of the term. Old age and death remains the literal anchor, and aging-and-death remains available where the tighter doctrinal compound is preferred. In the dependent-arising family the term should be heard as the afflicted culmination that follows birth, together with the standard expansion into sorrow, lamentation, pain, distress, and despair. Translators should keep the terminal formula stable and should not detach jarāmaraṇa from its standard downstream expansion when the full line is in view. The OSF glossary's plain-language treatment of aging/death supports this readable default while keeping the doctrinal compound explicit, and the Buddhadasa usage profile supports keeping the terminal link tied to the practical dependent-arising movement from birth into suffering.",
   "context_rules": [
     {
       "context": "In most dependent-arising contexts",
@@ -57,7 +57,7 @@
     },
     {
       "pali": "sokaparidevadukkhadomanassupāyāsā sambhavanti",
-      "translation": "sorrow, lamentation, dissatisfaction, distress, and despair come to be",
+      "translation": "sorrow, lamentation, pain, distress, and despair come to be",
       "notes": "Standard expansion following aging and dying in the formula.",
       "source": "SN 12.2"
     }

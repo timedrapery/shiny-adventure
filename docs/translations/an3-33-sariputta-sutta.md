@@ -27,28 +27,27 @@ The Buddha said to him:
 detail. I might teach the Dhamma both in brief and in detail. But those who
 understand are hard to find."
 
-"Now is the time, Buddha! Now is the time, Sugata, for the Buddha to teach
-the Dhamma in brief, in detail, and both in brief and in detail. There will be
-those who understand the Dhamma."
+"Now is the time, Buddha! Now is the time, Sugata, for the Buddha to teach the
+Dhamma in brief, in detail, and both in brief and in detail. There will be those
+who understand the Dhamma."
 
 ### The Training
 
-"So, Sāriputta, you should train like this: 'In this conscious body there
-will be no I-making, mine-making, or underlying tendency to conceit. In all
-outer signs there will be no I-making, mine-making, or underlying tendency to
-conceit. And we will enter and live in that release of heart and release
-through discernment in which, for one who enters and lives in it, there is no
-I-making, mine-making, or underlying tendency to conceit.' That is how you
-should train, Sāriputta.
+"So, Sāriputta, you should train like this: 'In this conscious body there will
+be no I-making, mine-making, or underlying tendency toward conceit. In all outer
+signs there will be no I-making, mine-making, or underlying tendency toward
+conceit. And we will enter and live in that release of heart and release through
+discernment in which, for one who enters and lives in it, there is no I-making,
+mine-making, or underlying tendency toward conceit.' That is how you should
+train, Sāriputta.
 
-"Sāriputta, a bhikkhu may have no I-making, mine-making, or underlying
-tendency to conceit in this conscious body. They may have none in all outer
-signs. And they may enter and live in that release of heart and release
-through discernment in which, for one who enters and lives in it, there is no
-I-making, mine-making, or underlying tendency to conceit. Then, Sāriputta,
-that bhikkhu is called one who has cut off ignorant wanting, undone the
-fetter, and by rightly comprehending conceit has made an end of
-dissatisfaction.
+"Sāriputta, a bhikkhu may have no I-making, mine-making, or underlying tendency
+toward conceit in this conscious body. They may have none in all outer signs.
+And they may enter and live in that release of heart and release through
+discernment in which, for one who enters and lives in it, there is no I-making,
+mine-making, or underlying tendency toward conceit. Then, Sāriputta, that
+bhikkhu is called one who has cut off ignorant wanting, undone the fetter, and
+by rightly comprehending conceit has made an end of dissatisfaction.
 
 ### Udaya's Question
 

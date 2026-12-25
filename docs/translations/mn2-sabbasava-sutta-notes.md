@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 2 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of MN 2 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,203 Pali words.
 - Control surface: the repository's current term policy, especially `asava`,
   `asavanam-khaya`, `asavakkhaya`, `manasikara`, `yoniso-manasikara`,
   `ayoniso-manasikara`, `pahana`, `samvara`, `patisevana`, `adhivasana`,
@@ -64,7 +67,8 @@ source-audit calls, and edition notes that govern it.
   view-thicket, view-wilderness, view-distortion, view-wriggling, and fetter of
   views.
 - The four-truth attention line stays aligned with the existing truth surfaces:
-  dissatisfaction, origin, quenching, and how to quench it again.
+  dissatisfaction, origin, quenching, and the method of practice leading to the
+  quenching of dissatisfaction.
 - The three fetters use existing governed labels: identity view,
   doubt, and grasping at habits and observances.
 - The sense-faculty restraint passage keeps the repeated distress-and-fever
@@ -143,6 +147,21 @@ source-audit calls, and edition notes that govern it.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 - `sakkāyadiṭṭhi` now reads `personality belief`, in place of `identity view`, and `sakkāya` reads `personality`, in place of `identity`. Believing you are your personality is living a limited life script. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The six sense faculties and the seven awakening factors each have the full
+  sentence.
+- A bhikkhu is `they`, as in the other texts. The sentence about harmful friends
+  follows the Pali order: other people would suspect someone who keeps such
+  company.
+- `Pahātabba` is `to be given up`. `Nādhivāseti pajahati vinodeti …` is `do not
+  tolerate, give up, dispel, bring to an end, and put out of existence`, also in
+  AN 10.60.
+- `Pāpaka` is `harmful`. It had been `evil` or `bad`.
+- The closing line no longer repeats the title.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -154,8 +173,11 @@ source-audit calls, and edition notes that govern it.
 - Governed wording left unchanged: `lives restrained by restraint of the eye
   faculty` and the requisites line beginning `put down old feeling`
   belong to shared formula families and should not be naturalized here alone.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -7,8 +7,10 @@
   document.
 - Companion translator notes:
   [Dhp 21-32 Translation Notes](dhp21-32-appamadavagga-notes.md)
-- Source basis: the Pali text of Dhp 21-32 as segmented in SuttaCentral's
-  Bilara data. The verse titles from the later commentary are not translated.
+- Source basis: the Pali text of Dhp 21-32 as segmented in SuttaCentral's Bilara
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI). The verse titles from the later commentary are not
+  translated.
 - House choices that most affect this chapter: `appamāda` is rendered
   `heedfulness` and `pamāda` `heedlessness`; `amatapada` is `the path to the
   deathless`; `jhāyin` is `those who practice the mental themes`, following

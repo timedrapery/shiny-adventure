@@ -4,7 +4,9 @@
 
 - Companion translator notes:
   [SN 45.8 Translation Notes](sn45-8-vibhanga-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
+- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
+  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
+  (VRI).
 - The eight factors follow the repository's governed renderings: `right view`,
   `right attitude`, `right speech`, `right action`, `right livelihood`, `right
   effort`, `right remembering`, and `right collectedness`.
@@ -30,7 +32,7 @@ pay close attention. I will speak."
 
 The Buddha said this:
 
-"And what is the noble eightfold path?
+"And what, bhikkhus, is the noble eightfold path?
 
 It is:
 
@@ -45,103 +47,114 @@ It is:
 
 ### Right View
 
-And what is right view?
+And what, bhikkhus, is right view?
 
-Knowledge of dissatisfaction, knowledge of its origin, knowledge of its
-quenching, and knowledge of how to quench it again.
+Knowledge of dissatisfaction, knowledge of the origin of dissatisfaction,
+knowledge of the quenching of dissatisfaction, and knowledge of the method of
+practice leading to the quenching of dissatisfaction.
 
-This is called right view.
+This, bhikkhus, is called right view.
 
 ### Right Attitude
 
-And what is right attitude?
+And what, bhikkhus, is right attitude?
 
 An attitude of renunciation, an attitude of non-ill-will, and an attitude of
 non-harming.
 
-This is called right attitude.
+This, bhikkhus, is called right attitude.
 
 ### Right Speech
 
-And what is right speech?
+And what, bhikkhus, is right speech?
 
-Abstaining from false speech, divisive speech, harsh speech, and idle chatter.
+Abstaining from false speech, abstaining from divisive speech, abstaining from
+harsh speech, and abstaining from idle chatter.
 
-This is called right speech.
+This, bhikkhus, is called right speech.
 
 ### Right Action
 
-And what is right action?
+And what, bhikkhus, is right action?
 
-Abstaining from taking life, taking what is not given, and sexual activity.
+Abstaining from taking life, abstaining from taking what is not given, and
+abstaining from sexual activity.
 
-This is called right action.
+This, bhikkhus, is called right action.
 
 ### Right Livelihood
 
-And what is right livelihood?
+And what, bhikkhus, is right livelihood?
 
-A noble disciple gives up wrong livelihood and makes a living by right
-livelihood.
+Here, bhikkhus, a noble disciple gives up wrong livelihood and makes a living by
+right livelihood.
 
-This is called right livelihood.
+This, bhikkhus, is called right livelihood.
 
 ### Right Effort
 
-And what is right effort?
+And what, bhikkhus, is right effort?
 
-A bhikkhu generates desire, makes an effort, arouses energy, takes hold of the
-heart, and exerts themselves:
+Here, bhikkhus, a bhikkhu generates wise wanting so that unarisen harmful,
+unwholesome qualities do not arise; they make an effort, arouse energy, take
+hold of the heart, and exert themselves.
 
-- so that unarisen harmful, unwholesome qualities do not arise
-- so that arisen harmful, unwholesome qualities are abandoned
-- so that unarisen wholesome qualities arise
-- so that arisen wholesome qualities remain, do not fade, grow, expand,
-  develop, and come to fulfillment
+They generate wise wanting so that arisen harmful, unwholesome qualities are
+given up; they make an effort, arouse energy, take hold of the heart, and exert
+themselves.
 
-This is called right effort.
+They generate wise wanting so that unarisen wholesome qualities arise; they make
+an effort, arouse energy, take hold of the heart, and exert themselves.
+
+They generate wise wanting so that arisen wholesome qualities remain, do not
+fade, grow, expand, develop, and come to fulfillment; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
+
+This, bhikkhus, is called right effort.
 
 ### Right Remembering
 
-And what is right remembering?
+And what, bhikkhus, is right remembering?
 
-A bhikkhu remains observing the body in relation to the body—ardent, clearly
-knowing, remembering, and with coveting and distress about the world put aside.
+Here, bhikkhus, a bhikkhu remains observing the body in relation to the body,
+ardent, with clear knowing, with remembering, and with coveting and distress
+about the world put aside.
 
-They remain observing feeling in relation to feeling—ardent,
-clearly knowing, remembering, and with coveting and distress about the world
-put aside.
+They remain observing feeling in relation to feeling, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside.
 
-They remain observing the heart in relation to the heart—ardent, clearly
-knowing, remembering, and with coveting and distress about the world put aside.
+They remain observing the heart in relation to the heart, ardent, with clear
+knowing, with remembering, and with coveting and distress about the world put
+aside.
 
-They remain observing things among things—ardent, clearly knowing,
+They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside.
 
-This is called right remembering.
+This, bhikkhus, is called right remembering.
 
 ### Right Collectedness
 
-And what is right collectedness?
+And what, bhikkhus, is right collectedness?
 
-A bhikkhu, quite secluded from sensuality, secluded from unwholesome things,
-enters and remains in the first mental theme, with thinking and pondering, and
-with joy and satisfaction born of seclusion.
+Here, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded from
+unwholesome things, enters and remains in the first mental theme, with thinking
+and pondering, and with joy and satisfaction born of seclusion.
 
-With thinking and pondering subsiding, the heart settles within and becomes
-single. They enter and remain in the second mental theme. It is without
-thinking and pondering, with joy and satisfaction born of collectedness.
+With the subsiding of thinking and pondering, with inner clarity and singleness
+of heart, they enter and remain in the second mental theme, without thinking and
+pondering, with joy and satisfaction born of collectedness.
 
-With the fading of joy, they remain in dynamic balance, remembering and
-clearly knowing, and experience satisfaction in the body. They enter and
-remain in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+With the fading of joy, they remain in dynamic balance, remembering and clearly
+knowing, and experience satisfaction in the body. They enter and remain in the
+third mental theme, of which the noble ones say: 'Someone with dynamic balance
+and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-This is called right collectedness."
+This, bhikkhus, is called right collectedness."
 
 The eighth discourse is finished.

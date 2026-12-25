@@ -88,6 +88,16 @@ readability status that govern the
 - `samādhi` is `collectedness` (`right collectedness`, `born of collectedness`, `the collectedness awakening factor`), and `samāhita` is `collected`, in place of `unification of mind` and `unified`. The earlier wording notes above record the previous choice.
 - `cetovimutti` now reads `release of heart` everywhere, in place of `release of mind` and `liberation of mind`; `vimutta` / `vimuccati` read `released`, in place of `freed`, `freedom`, or `liberation`; `cetaso ekodibhāva` now reads `singleness of heart`; and `citta` leaks that read `mind` now read `heart`. Earlier notes above keep the older wording as history.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `bad, unwholesome thinking` is now `harmful, unwholesome thinking`.
+- `becomes direct, and comes into collectedness` is now `becomes single, and
+  comes into collectedness`.
+- `"Bhadante," the bhikkhus replied` is now `"Bhante," they replied`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

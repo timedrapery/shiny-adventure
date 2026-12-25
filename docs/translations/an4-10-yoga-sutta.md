@@ -61,7 +61,7 @@ ignorance.
 
 "Someone yoked like this is yoked to harmful, unwholesome qualities that are
 defiling, lead to renewed becoming, are troubling, ripen in dissatisfaction, and
-lead to future birth, aging, and death. That is why they are called not secure
+lead to future birth, aging, and dying. That is why they are called not secure
 from the yoke. These, bhikkhus, are the four yokes.
 
 ### The Four Unyokings
@@ -108,7 +108,7 @@ unyoking from the yoke of views, and unyoking from the yoke of ignorance.
 
 "Someone unyoked like this is unyoked from harmful, unwholesome qualities that
 are defiling, lead to renewed becoming, are troubling, ripen in dissatisfaction,
-and lead to future birth, aging, and death. That is why they are called secure
+and lead to future birth, aging, and dying. That is why they are called secure
 from the yoke. These, bhikkhus, are the four unyokings."
 
 ### Verses

@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 11.9 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of AN 11.9 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Ekādasakanipātapāḷi), read through
+  `scripts/vri_source.py`. 561 Pali words.
 - Control surface: the repository's current term policy, especially
   `jhayati`, `jhana`, `nivarana`, `citta`, `mano`, and `sanna`.
 - Working method: the discourse was governed as the second Aṅguttara Nikāya
@@ -149,6 +152,26 @@ have sufficient lexicon coverage:
 - The five hindrances are now named as five kinds of thinking inside the hindrance lists: `kāmacchanda` is `wishful thinking` (the first list in a text gives the full phrase, `thinking about how you want things to be different from how they are right now`), `byāpāda` is `angry thinking`, `thīna-middha` is `depressive thinking`, `uddhacca-kukkucca` is `anxious thinking`, and `vicikicchā` is `doubtful thinking`. Stand-alone `ill will` and `doubt` outside the lists stay. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Hold … as theme` is repeated for each thing. The five hindrances are written
+  out in full both times, also `overcome by` for the middle three.
+- `Yathābhūtaṃ pajānāti` is `discern, as it has come to be`. It had been `truly
+  understand`.
+- `Ākāsānañcāyatana` and the next three are `the sphere of boundless space` and
+  so on, the house terms. They had been `the base of infinite space` and so on.
+- `Viññāta` is `known`. It had been `cognized`.
+- `Saddha` is back wherever the Buddha says it.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `the gods together with Indra` is now `the devas together with Indra`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -156,8 +179,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the wild-colt / thoroughbred contrast, repeated `Why is
   that?` turns, and Saddha's question keep the long comparison grounded in a
   concrete scene; governed recognition and mental-theme language is retained.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

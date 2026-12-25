@@ -49,6 +49,15 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 22.1, where Sāriputta says how a person can be sick in body
   and not sick in heart.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `as it really is` is now `as it has come to be`.
+- The closing line of the VRI text, `The first discourse is finished.`, is
+  added.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.89 Translation Notes](sn22-89-khemaka-sutta-notes.md)
-- Source basis: the Pali text of SN 22.89 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 22. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).89 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `pañcupādānakkhandhā` is rendered `five grasped-at heaps`; `rūpa` is rendered
   `form`; `vedanā` is rendered `feeling`; `saññā` is rendered
@@ -29,344 +30,251 @@
 ### The Setting
 
 At one time several senior bhikkhus were staying near Kosambī, in Ghosita's
-monastery.
+monastery. At that time Venerable Khemaka was staying in the Jujube Grove, sick,
+in pain, gravely ill.
 
-At that time Venerable Khemaka was staying in the Jujube Grove, sick,
-suffering, and gravely ill.
+Then, in the late afternoon, the senior bhikkhus came out of retreat and
+addressed Venerable Dāsaka:
 
-Then, in the evening, the senior bhikkhus emerged from retreat and addressed
-Venerable Dāsaka:
+"Come, friend Dāsaka, go to the bhikkhu Khemaka and say to him: 'Friend Khemaka,
+the senior bhikkhus say this: "We hope it is bearable for you, friend. We hope
+you are getting by. We hope your unpleasant feelings are receding, not
+increasing, and that their receding is evident, not their increasing."'"
 
-"Come, friend Dāsaka, go to the bhikkhu Khemaka. After you have gone to him,
-say this:
+"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus. He went to
+Venerable Khemaka and said to him:
 
-'Friend Khemaka, the senior bhikkhus say this:
+"Friend Khemaka, the senior bhikkhus say this: 'We hope it is bearable for you,
+friend. We hope you are getting by. We hope your unpleasant feelings are
+receding, not increasing, and that their receding is evident, not their
+increasing.'"
 
-"We hope it is bearable for you, friend. We hope you are getting by. We hope
-your unpleasant feelings are receding, not increasing, and that their
-receding is evident, not their increasing."'"
+"It is not bearable for me, friend. I am not getting by. My unpleasant feelings
+are increasing, not receding, and their increasing is evident, not their
+receding."
 
-"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
+Then Venerable Dāsaka went to the senior bhikkhus and said to them:
 
-He went to Venerable Khemaka and said this:
-
-"Friend Khemaka, the senior bhikkhus say this:
-
-'We hope it is bearable for you. We hope you are getting by. We hope your
-unpleasant feelings are receding, not increasing, and that their receding
-is evident, not their increasing.'"
-
-"Friend, it is not bearable for me. I am not getting by. My unpleasant
-feelings are increasing, not receding, and their increasing is evident, not
-their receding."
+"Friends, the bhikkhu Khemaka says this: 'It is not bearable for me, friend. I
+am not getting by. My unpleasant feelings are increasing, not receding, and
+their increasing is evident, not their receding.'"
 
 ### The Question About Self
 
-Then Venerable Dāsaka went to the senior bhikkhus and said this:
+"Come, friend Dāsaka, go to the bhikkhu Khemaka and say to him: 'Friend Khemaka,
+the senior bhikkhus say this: "Friend, the Buddha has taught these five
+grasped-at heaps: the form grasped-at heap, the feeling grasped-at heap, the
+recognition grasped-at heap, the putting-together-activities grasped-at heap,
+and the knowing grasped-at heap. Does Venerable Khemaka regard anything among
+these five grasped-at heaps as self or as belonging to self?"'"
 
-"Friends, the bhikkhu Khemaka says this:
+"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus. He went to
+Venerable Khemaka and said to him:
 
-'It is not bearable for me. I am not getting by. My unpleasant feelings
-are increasing, not receding, and their increasing is evident, not their
-receding.'"
+"Friend Khemaka, the senior bhikkhus say this: 'Friend, the Buddha has taught
+these five grasped-at heaps: the form grasped-at heap, the feeling grasped-at
+heap, the recognition grasped-at heap, the putting-together-activities
+grasped-at heap, and the knowing grasped-at heap. Does Venerable Khemaka regard
+anything among these five grasped-at heaps as self or as belonging to self?'"
 
-"Come, friend Dāsaka, go to the bhikkhu Khemaka. After you have gone to him,
-say this:
+"Friend, the Buddha has taught these five grasped-at heaps: the form grasped-at
+heap, the feeling grasped-at heap, the recognition grasped-at heap, the
+putting-together-activities grasped-at heap, and the knowing grasped-at heap. I
+do not regard anything among these five grasped-at heaps as self or as belonging
+to self, friend."
 
-'Friend Khemaka, the senior bhikkhus say this:
+Then Venerable Dāsaka went to the senior bhikkhus and said to them:
 
-"Friend, the Buddha has taught these five grasped-at heaps:
-
-- the form grasped-at heap
-- the feeling grasped-at heap
-- the recognition grasped-at heap
-- the putting-together-activities grasped-at heap
-- the knowing grasped-at heap
-
-Does Venerable Khemaka regard anything among these five grasped-at heaps as self
-or as belonging to self?"'"
-
-"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
-
-He went to Venerable Khemaka and relayed the message.
-
-Venerable Khemaka replied:
-
-"Friend, the Buddha has taught these five grasped-at heaps:
-
-- the form grasped-at heap
-- the feeling grasped-at heap
-- the recognition grasped-at heap
-- the putting-together-activities grasped-at heap
-- the knowing grasped-at heap
-
-I do not regard anything among these five grasped-at heaps as self or as
-belonging to self."
-
-Then Venerable Dāsaka went to the senior bhikkhus and said this:
-
-"Friends, the bhikkhu Khemaka says this:
-
-'The Buddha has taught these five grasped-at heaps: the form grasped-at heap, the
-feeling grasped-at heap, the recognition grasped-at heap, the
-putting-together-activities grasped-at heap, and the knowing grasped-at heap.
-
-I do not regard anything among these five grasped-at heaps as self or as
-belonging to self.'"
+"Friends, the bhikkhu Khemaka says this: 'Friend, the Buddha has taught these
+five grasped-at heaps: the form grasped-at heap, the feeling grasped-at heap,
+the recognition grasped-at heap, the putting-together-activities grasped-at
+heap, and the knowing grasped-at heap. I do not regard anything among these five
+grasped-at heaps as self or as belonging to self, friend.'"
 
 ### Not Yet an Arahant
 
-"Come, friend Dāsaka, go to the bhikkhu Khemaka. After you have gone to him,
-say this:
+"Come, friend Dāsaka, go to the bhikkhu Khemaka and say to him: 'Friend Khemaka,
+the senior bhikkhus say this: "Friend, the Buddha has taught these five
+grasped-at heaps: the form grasped-at heap, the feeling grasped-at heap, the
+recognition grasped-at heap, the putting-together-activities grasped-at heap,
+and the knowing grasped-at heap. If Venerable Khemaka does not regard anything
+among these five grasped-at heaps as self or as belonging to self, then
+Venerable Khemaka is an arahant whose outflows are worn away."'"
 
-'Friend Khemaka, the senior bhikkhus say this:
+"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus. He went to
+Venerable Khemaka and said to him:
+
+"Friend Khemaka, the senior bhikkhus say this: 'Friend, the Buddha has taught
+these five grasped-at heaps: the form grasped-at heap, the feeling grasped-at
+heap, the recognition grasped-at heap, the putting-together-activities
+grasped-at heap, and the knowing grasped-at heap. If Venerable Khemaka does not
+regard anything among these five grasped-at heaps as self or as belonging to
+self, then Venerable Khemaka is an arahant whose outflows are worn away.'"
 
 "Friend, the Buddha has taught these five grasped-at heaps: the form grasped-at
 heap, the feeling grasped-at heap, the recognition grasped-at heap, the
-putting-together-activities grasped-at heap, and the knowing grasped-at heap.
-
-If Venerable Khemaka does not regard anything among these five grasped-at heaps
-as self or as belonging to self, then Venerable Khemaka is an arahant whose
-outflows are worn away."'"
-
-"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
-
-He went to Venerable Khemaka and relayed the message.
-
-Venerable Khemaka replied:
-
-"Friend, the Buddha has taught these five grasped-at heaps: the form grasped-at
-heap, the feeling grasped-at heap, the recognition grasped-at heap, the
-putting-together-activities grasped-at heap, and the knowing grasped-at heap.
-
-I do not regard anything among these five grasped-at heaps as self or as
-belonging to self, but I am not an arahant whose outflows are worn away.
-
-Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
+putting-together-activities grasped-at heap, and the knowing grasped-at heap. I
+do not regard anything among these five grasped-at heaps as self or as belonging
+to self, friend, but I am not an arahant whose outflows are worn away. Still,
+friend, among these five grasped-at heaps, 'I am' is found in me, but I do not
 regard anything as 'I am this.'"
 
-Then Venerable Dāsaka went to the senior bhikkhus and said this:
+Then Venerable Dāsaka went to the senior bhikkhus and said to them:
 
-"Friends, the bhikkhu Khemaka says this:
-
-'The Buddha has taught these five grasped-at heaps: the form grasped-at heap, the
-feeling grasped-at heap, the recognition grasped-at heap, the
-putting-together-activities grasped-at heap, and the knowing grasped-at heap.
-
-I do not regard anything among these five grasped-at heaps as self or as
-belonging to self, but I am not an arahant whose outflows are worn away.
-
-Still, among these five grasped-at heaps, "I am" is found in me, but I do not
-regard anything as "I am this."'"
+"Friends, the bhikkhu Khemaka says this: 'Friend, the Buddha has taught these
+five grasped-at heaps: the form grasped-at heap, the feeling grasped-at heap,
+the recognition grasped-at heap, the putting-together-activities grasped-at
+heap, and the knowing grasped-at heap. I do not regard anything among these five
+grasped-at heaps as self or as belonging to self, friend, but I am not an
+arahant whose outflows are worn away. Still, friend, among these five grasped-at
+heaps, "I am" is found in me, but I do not regard anything as "I am this."'"
 
 ### Enough Running Back and Forth
 
-"Come, friend Dāsaka, go to the bhikkhu Khemaka. After you have gone to him,
-say this:
+"Come, friend Dāsaka, go to the bhikkhu Khemaka and say to him: 'Friend Khemaka,
+the senior bhikkhus say this: "Friend Khemaka, when you say this, 'I am,' what
+do you say is 'I am'? Do you say form is 'I am,' or do you say something apart
+from form is 'I am'? Do you say feeling is 'I am,' or do you say something apart
+from feeling is 'I am'? Do you say recognition is 'I am,' or do you say
+something apart from recognition is 'I am'? Do you say putting-together
+activities are 'I am,' or do you say something apart from putting-together
+activities is 'I am'? Do you say knowing is 'I am,' or do you say something
+apart from knowing is 'I am'? Friend Khemaka, when you say this, 'I am,' what do
+you say is 'I am'?"'"
 
-'Friend Khemaka, the senior bhikkhus say this:
+"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus. He went to
+Venerable Khemaka and said to him:
 
-"Friend Khemaka, when you say this, 'I am,' what do you say is 'I am'?
+"Friend Khemaka, the senior bhikkhus say this: 'Friend Khemaka, when you say
+this, "I am," what do you say is "I am"? Do you say form is "I am," or do you
+say something apart from form is "I am"? Do you say feeling is "I am," or do you
+say something apart from feeling is "I am"? Do you say recognition is "I am," or
+do you say something apart from recognition is "I am"? Do you say
+putting-together activities are "I am," or do you say something apart from
+putting-together activities is "I am"? Do you say knowing is "I am," or do you
+say something apart from knowing is "I am"? Friend Khemaka, when you say this,
+"I am," what do you say is "I am"?'"
 
-Do you say form is 'I am,' or apart from form is 'I am'?
-
-Do you say feeling is 'I am,' or apart from feeling is 'I am'?
-
-Do you say recognition is 'I am,' or apart from recognition is 'I am'?
-
-Do you say putting-together activities are 'I am,' or apart from
-putting-together activities is 'I am'?
-
-Do you say knowing is 'I am,' or apart from knowing is 'I am'?
-
-When you say this, 'I am,' what do you say is 'I am'?"'"
-
-"Yes, friends," Venerable Dāsaka replied to the senior bhikkhus.
-
-He went to Venerable Khemaka and said:
-
-"Friend Khemaka, the senior bhikkhus say this:
-
-'Friend Khemaka, when you say this, "I am," what do you say is "I am"?
-
-Do you say form is "I am," or apart from form is "I am"?
-
-Do you say feeling is "I am," or apart from feeling is
-"I am"?
-
-Do you say recognition is "I am," or apart from recognition is "I am"?
-
-Do you say putting-together activities are "I am," or apart from
-putting-together activities is "I am"?
-
-Do you say knowing is "I am," or apart from knowing is "I am"?
-
-When you say this, "I am," what do you say is "I am"?'"
-
-"Enough, friend Dāsaka. What is the point of this running back and forth?
-
-Bring me my staff, friend. I will go to the senior bhikkhus myself."
+"Enough, friend Dāsaka! What is the point of this running back and forth? Bring
+me my staff, friend. I will go to the senior bhikkhus myself."
 
 ### Khemaka Comes to the Senior Bhikkhus
 
-Then Venerable Khemaka, leaning on a staff, went to the senior bhikkhus. After
-he had gone to them, he exchanged greetings with them.
+Then Venerable Khemaka, leaning on a staff, went to the senior bhikkhus and
+exchanged greetings with them. When the friendly and polite conversation was
+over, he sat down to one side. When he was sitting to one side, the senior
+bhikkhus said to Venerable Khemaka:
 
-When the greetings and polite conversation were complete, he sat to one side.
-Sitting to one side, the senior bhikkhus said this to Venerable Khemaka:
+"Friend Khemaka, when you say this, 'I am,' what do you say is 'I am'? Do you
+say form is 'I am,' or do you say something apart from form is 'I am'? Do you
+say feeling is 'I am,' or do you say something apart from feeling is 'I am'? Do
+you say recognition is 'I am,' or do you say something apart from recognition is
+'I am'? Do you say putting-together activities are 'I am,' or do you say
+something apart from putting-together activities is 'I am'? Do you say knowing
+is 'I am,' or do you say something apart from knowing is 'I am'? Friend Khemaka,
+when you say this, 'I am,' what do you say is 'I am'?"
 
-"Friend Khemaka, when you say this, 'I am,' what do you say is 'I am'?
-
-Do you say form is 'I am,' or apart from form is 'I am'?
-
-Do you say feeling is 'I am,' or apart from feeling is 'I am'?
-
-Do you say recognition is 'I am,' or apart from recognition is 'I am'?
-
-Do you say putting-together activities are 'I am,' or apart from
-putting-together activities is 'I am'?
-
-Do you say knowing is 'I am,' or apart from knowing is 'I am'?
-
-When you say this, 'I am,' what do you say is 'I am'?"
-
-"Friends, I do not say form is 'I am,' nor do I say apart from form is 'I am.'
-
-I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
-
-I do not say recognition is 'I am,' nor do I say apart from recognition is
-'I am.'
-
-I do not say putting-together activities are 'I am,' nor do I say apart from
-putting-together activities is 'I am.'
-
-I do not say knowing is 'I am,' nor do I say apart from knowing is 'I am.'
-
-Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
-regard anything as 'I am this.'
+"Friends, I do not say form is 'I am,' and I do not say something apart from
+form is 'I am.' I do not say feeling is 'I am,' and I do not say something apart
+from feeling is 'I am.' I do not say recognition is 'I am,' and I do not say
+something apart from recognition is 'I am.' I do not say putting-together
+activities are 'I am,' and I do not say something apart from putting-together
+activities is 'I am.' I do not say knowing is 'I am,' and I do not say something
+apart from knowing is 'I am.' Still, friends, among these five grasped-at heaps,
+'I am' is found in me, but I do not regard anything as 'I am this.'
 
 ### The Flower Scent Simile
 
-"Suppose, friends, there were the scent of a blue water lily, a lotus, or a
-white lotus.
-
-If someone were to say, 'It is the scent of the petal,' or 'It is the scent of
-the color,' or 'It is the scent of the pollen,' would they be speaking
+Suppose, friends, there were the scent of a blue water lily, a lotus, or a white
+lotus. If someone were to say, 'It is the scent of the petal,' or 'It is the
+scent of the color,' or 'It is the scent of the pollen,' would they be speaking
 correctly?"
 
 "No, friend."
 
-"Then, friends, what would the correct answer be?"
+"Then how, friends, would someone answer if they answered correctly?"
 
-"Friend, they would answer correctly by saying, 'It is the scent of the
+"If they answered correctly, friend, they would answer: 'It is the scent of the
 flower.'"
 
-"In the same way, friends, I do not say form is 'I am,' nor do I say apart from
-form is 'I am.'
-
-I do not say feeling is 'I am,' nor do I say apart from feeling is 'I am.'
-
-I do not say recognition is 'I am,' nor do I say apart from recognition is
-'I am.'
-
-I do not say putting-together activities are 'I am,' nor do I say apart from
-putting-together activities is 'I am.'
-
-I do not say knowing is 'I am,' nor do I say apart from knowing is 'I am.'
-
-Still, among these five grasped-at heaps, 'I am' is found in me, but I do not
-regard anything as 'I am this.'
+"In the same way, friends, I do not say form is 'I am,' and I do not say
+something apart from form is 'I am.' I do not say feeling is 'I am,' and I do
+not say something apart from feeling is 'I am.' I do not say recognition is 'I
+am,' and I do not say something apart from recognition is 'I am.' I do not say
+putting-together activities are 'I am,' and I do not say something apart from
+putting-together activities is 'I am.' I do not say knowing is 'I am,' and I do
+not say something apart from knowing is 'I am.' Still, friends, among these five
+grasped-at heaps, 'I am' is found in me, but I do not regard anything as 'I am
+this.'
 
 ### The Lingering Residue
 
-"Friends, although a noble disciple has abandoned the five lower fetters, still
-there remains, following along among the five grasped-at heaps, a conceit
-'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
-uprooted.
-
-At a later time, they remain observing arising and passing away in the five
-grasped-at heaps:
-
-'Such is form. Such is the arising of form. Such is the vanishing of form.
-
-Such is feeling. Such is the arising of feeling. Such is the
-vanishing of feeling.
-
-Such is recognition. Such is the arising of recognition. Such is the
-vanishing of recognition.
-
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
-
-Such is knowing. Such is the arising of knowing. Such is the vanishing of
-knowing.'
-
-As they remain observing arising and passing away in these five grasped-at heaps,
-whatever remains, following along among the five grasped-at heaps, as a conceit
-'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
-uprooted — that too goes to uprooting.
-
-### The Cloth Scent Simile
-
-"Suppose, friends, there were a cloth that was stained and soiled. Its owners
-would hand it over to a washer.
-
-The washer would knead it with salt, lye, or cow dung, and rinse it in clear
-water.
-
-Although the cloth would be clean and bright, still the smell of salt, lye, or
-cow dung would remain, following along with it, not yet uprooted.
-
-The washer would give it back to its owners. The owners would put it in a
-fragrant chest.
-
-Whatever smell of salt, lye, or cow dung had remained, following along with it,
-not yet uprooted — that too would go to uprooting.
-
-"In the same way, friends, although a noble disciple has abandoned the five
-lower fetters, still there remains, following along among the five grasped-at
-heaps, a conceit 'I am,' a desire 'I am,' and an underlying tendency 'I am'
+Although, friends, a noble disciple has given up the five lower fetters, still
+there is in them, in relation to the five grasped-at heaps, a subtle remainder
+of the conceit 'I am,' the desire 'I am,' and the underlying tendency 'I am'
 that has not been uprooted.
 
 At a later time, they remain observing arising and passing away in the five
-grasped-at heaps:
+grasped-at heaps: 'Such is form. Such is the arising of form. Such is the
+vanishing of form. Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling. Such is recognition. Such is the arising of recognition.
+Such is the vanishing of recognition. Such are putting-together activities. Such
+is the arising of putting-together activities. Such is the vanishing of
+putting-together activities. Such is knowing. Such is the arising of knowing.
+Such is the vanishing of knowing.'
 
-'Such is form. Such is the arising of form. Such is the vanishing of form.
+As they remain observing arising and passing away in these five grasped-at
+heaps, that subtle remainder of the conceit 'I am,' the desire 'I am,' and the
+underlying tendency 'I am' that had not been uprooted, in relation to the five
+grasped-at heaps, is also uprooted.
 
-Such is feeling. Such is the arising of feeling. Such is the
-vanishing of feeling.
+### The Cloth Scent Simile
 
-Such is recognition. Such is the arising of recognition. Such is the
-vanishing of recognition.
+Suppose, friends, there were a cloth that was stained and soiled. Its owners
+would hand it over to a washer. The washer would knead it with salt earth, lye,
+or cow dung, and rinse it in clear water. Although that cloth would be clean and
+bright, still there would be in it a subtle remainder of the smell of salt
+earth, the smell of lye, or the smell of cow dung that had not been removed.
 
-Such are putting-together activities. Such is the arising of putting-together
-activities. Such is the vanishing of putting-together activities.
+The washer would give it back to its owners. The owners would put it in a
+fragrant chest. Then that subtle remainder of the smell of salt earth, the smell
+of lye, or the smell of cow dung that had not been removed would also be
+removed.
 
-Such is knowing. Such is the arising of knowing. Such is the vanishing of
-knowing.'
+In the same way, friends, although a noble disciple has given up the five lower
+fetters, still there is in them, in relation to the five grasped-at heaps, a
+subtle remainder of the conceit 'I am,' the desire 'I am,' and the underlying
+tendency 'I am' that has not been uprooted.
 
-As they remain observing arising and passing away in these five grasped-at heaps,
-whatever remains, following along among the five grasped-at heaps, as a conceit
-'I am,' a desire 'I am,' and an underlying tendency 'I am' that has not been
-uprooted — that too goes to uprooting."
+At a later time, they remain observing arising and passing away in the five
+grasped-at heaps: 'Such is form. Such is the arising of form. Such is the
+vanishing of form. Such is feeling. Such is the arising of feeling. Such is the
+vanishing of feeling. Such is recognition. Such is the arising of recognition.
+Such is the vanishing of recognition. Such are putting-together activities. Such
+is the arising of putting-together activities. Such is the vanishing of
+putting-together activities. Such is knowing. Such is the arising of knowing.
+Such is the vanishing of knowing.'
+
+As they remain observing arising and passing away in these five grasped-at
+heaps, that subtle remainder of the conceit 'I am,' the desire 'I am,' and the
+underlying tendency 'I am' that had not been uprooted, in relation to the five
+grasped-at heaps, is also uprooted."
 
 ### The Result
 
-When this had been said, the senior bhikkhus said this to Venerable Khemaka:
+When this was said, the senior bhikkhus said to Venerable Khemaka:
 
-"We weren't questioning Venerable Khemaka to trouble him.
+"We did not ask Venerable Khemaka in order to trouble him. But Venerable Khemaka
+is able to explain, teach, make known, set out, reveal, break down, and make
+plain the Buddha's teaching in detail. And now Venerable Khemaka has explained,
+taught, made known, set out, revealed, broken down, and made plain the Buddha's
+teaching in detail."
 
-But Venerable Khemaka is able to explain, teach, designate, establish, open,
-analyze, and make clear the Buddha's instruction in detail.
+That is what Venerable Khemaka said. The senior bhikkhus were glad and welcomed
+what Venerable Khemaka had said.
 
-And now Venerable Khemaka has explained, taught, designated, established,
-opened, analyzed, and made clear the Buddha's instruction in detail."
+And while this explanation was being given, the hearts of about sixty senior
+bhikkhus were released from the outflows through not grasping at anything, and
+so was the heart of Venerable Khemaka.
 
-That is what Venerable Khemaka said.
-
-The senior bhikkhus were satisfied and welcomed what Venerable Khemaka had
-said.
-
-And while this exposition was being spoken, the hearts of about sixty senior
-bhikkhus, and the heart of Venerable Khemaka, were released from the outflows
-through not grasping at anything.
+The seventh discourse is finished.

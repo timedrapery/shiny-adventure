@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 43 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of MN 43 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,516 Pali words.
 - Control surface: the repository's current term policy, especially `paññā`,
   `viññāṇa`, `vedanā`, `saññā`, `manoviññāṇa`, `indriya`, `mano`,
   `cetovimutti`, `paññāvimutti`, `sammādiṭṭhi`, `yoniso-manasikāra`, `avijjā`,
@@ -198,6 +201,18 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the VRI text, and the abbreviated passage on
+  kindness toward others and gladness for others is written out.
+- An explanation of wishful thinking that is not in the Pali is removed. Its
+  place is the notes and the word list.
+- The three feelings are `pleasant`, `unpleasant`, and `neither unpleasant nor
+  pleasant`, as decided on 2026-12-25. The release of heart has the same words.
+- `Pahāna` is `giving up`. `Khīṇa` is `worn away`.
+- The greeting, the setting, and the closing have the shared wording, and the
+  closing line is added.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -205,8 +220,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review: improved the opening exchange, future-becoming contrast, and
   body-left-behind question; preserved the catechism frame, faculty lists,
   cessation analysis, release sequence, and deliberate repetition.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 - Governed wording retained: the reciprocal `vitality remains depending on

@@ -7,7 +7,7 @@
 
 *MN 26, the Pāsarāsi Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,435 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 40 min · 7,070 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,301 +31,365 @@ insufficient, and kept going.
 
 ### The Setting
 
-At one time the Buddha was staying near Sāvatthī in Jeta's Grove,
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-Then the Buddha robed up in the morning and, taking bowl and robe, set
-out for Sāvatthī on alms-round. Several bhikkhus went to Venerable Ānanda and
-said: "Reverend Ānanda, it has been a long time since we heard a teaching-talk
-face to face with the Buddha. It would be good if we could hear one."
+In the morning the Buddha dressed, took his bowl and robe, and entered Sāvatthī
+for alms. Then several bhikkhus went to Venerable Ānanda and said to him:
 
-"Then, reverends, go to the brahmin Rammaka's hermitage. Perhaps you will get
-to hear a teaching-talk face to face with the Buddha."
+"It has been a long time, friend Ānanda, since we heard a talk on the Dhamma
+face to face with the Buddha. It would be good, friend Ānanda, if we could get
+to hear a talk on the Dhamma face to face with the Buddha."
 
-"Yes, reverend," they replied.
+"Then, venerable ones, go to the hermitage of the brahmin Rammaka. Perhaps you
+will get to hear a talk on the Dhamma face to face with the Buddha."
 
-Then, after the meal, returning from alms-round, the Buddha addressed
-Venerable Ānanda: "Come, Ānanda, let us go to the Eastern Monastery, the
-stilt-longhouse of Migāra's mother, for the day's dwelling."
+"Yes, friend," those bhikkhus replied to Venerable Ānanda.
 
-"Yes, Bhante," Ānanda replied.
+Then, when the Buddha had walked for alms in Sāvatthī, after the meal, back from
+the almsround, he addressed Venerable Ānanda: "Come, Ānanda, let us go to the
+Eastern Monastery, to the stilt house of Migāra's mother, for the day's rest."
 
-So the Buddha went with Ānanda to the stilt-longhouse of Migāra's mother
-for the day's dwelling. In the late afternoon, the Buddha came out of
-seclusion and addressed Ānanda: "Come, Ānanda, let us go to the eastern gate
-to bathe."
+"Yes, Bhante," Venerable Ānanda replied to the Buddha.
 
-"Yes, Bhante," Ānanda replied.
+Then the Buddha went with Venerable Ānanda to the Eastern Monastery, to the
+stilt house of Migāra's mother, for the day's rest. In the late afternoon, the
+Buddha came out of retreat and addressed Venerable Ānanda: "Come, Ānanda, let us
+go to the Eastern Gatehouse to bathe."
 
-So the Buddha went with Ānanda to the eastern gate to bathe. After bathing, he
-came out of the water and stood in a single robe, drying his limbs. Then
-Venerable Ānanda said: "Bhante, the brahmin Rammaka's hermitage is nearby. It
-is delightful, beautiful. Bhante, may the Buddha visit it out of care."
+"Yes, Bhante," Venerable Ānanda replied to the Buddha.
 
-The Buddha consented with silence.
+Then the Buddha went with Venerable Ānanda to the Eastern Gatehouse to bathe.
+When he had bathed at the Eastern Gatehouse and come out of the water, he stood
+in a single robe, drying his limbs. Then Venerable Ānanda said to the Buddha:
+
+"Bhante, the hermitage of the brahmin Rammaka is not far away. The hermitage of
+the brahmin Rammaka is delightful, Bhante. The hermitage of the brahmin Rammaka
+is lovely, Bhante. It would be good, Bhante, if the Buddha went to the hermitage
+of the brahmin Rammaka, out of care."
+
+The Buddha consented by keeping silent.
+
+### At Rammaka's Hermitage
+
+Then the Buddha went to the hermitage of the brahmin Rammaka. At that time
+several bhikkhus were sitting together in the hermitage of the brahmin Rammaka,
+talking about the Dhamma. The Buddha stood outside the door, waiting for the
+talk to end. When he knew that the talk had ended, he cleared his throat and
+knocked on the door. Those bhikkhus opened the door for the Buddha. Then the
+Buddha entered the hermitage of the brahmin Rammaka and sat down on the seat
+that had been prepared. When he had sat down, the Buddha addressed the bhikkhus:
+
+"What talk were you sitting together for just now, bhikkhus? And what
+conversation of yours was left unfinished?"
+
+"Bhante, our unfinished talk on the Dhamma was about the Buddha himself, and
+then the Buddha arrived."
+
+"Good, bhikkhus! It is fitting for you, children of good families who have gone
+forth out of confidence from home into homelessness, that you sit together for a
+talk on the Dhamma. When you come together, bhikkhus, you should do one of two
+things: talk about the Dhamma or keep noble silence.
 
 ### The Two Searches
 
-He went to the brahmin Rammaka's hermitage. At that time several bhikkhus were
-sitting together there talking about the Dhamma. The Buddha stood outside the
-door waiting for the talk to end. When he knew it had ended, he cleared his
-throat and knocked on the door-panel. The bhikkhus opened the door. The Buddha
-entered, sat down on the seat spread out, and addressed the bhikkhus: "Bhikkhus,
-what were you sitting talking about just now? What conversation was left
-unfinished?"
+"There are these two searches, bhikkhus: the noble search and the search that is
+not noble.
 
-"Bhante, a teaching-talk about the Buddha himself was left unfinished when
-the Buddha arrived."
+And what, bhikkhus, is the search that is not noble? Here, bhikkhus, someone who
+is themselves subject to birth seeks only what is subject to birth. Being
+themselves subject to aging, they seek only what is subject to aging. Being
+themselves subject to sickness, they seek only what is subject to sickness.
+Being themselves subject to death, they seek only what is subject to death.
+Being themselves subject to sorrow, they seek only what is subject to sorrow.
+Being themselves subject to corruption, they seek only what is subject to
+corruption.
 
-"Good, bhikkhus! This is fitting for gentlemen who have gone forth from home
-into homelessness out of confidence — that you would sit together talking about
-the Dhamma. Bhikkhus, when gathered together, you should do one of two things:
-talk about the Dhamma, or keep noble silence.
+And what, bhikkhus, do you call subject to birth? Wives and children, bhikkhus,
+are subject to birth. Female and male slaves are subject to birth. Goats and
+sheep are subject to birth. Chickens and pigs are subject to birth. Elephants,
+cattle, horses, and mares are subject to birth. Gold and silver are subject to
+birth. These supports, bhikkhus, are subject to birth. Someone who is tied to
+them, infatuated with them, and immersed in them, being themselves subject to
+birth, seeks only what is subject to birth.
 
-Bhikkhus, there are two searches: the noble search and the search that is not
-noble.
+And what, bhikkhus, do you call subject to aging? Wives and children, bhikkhus,
+are subject to aging. Female and male slaves are subject to aging. Goats and
+sheep are subject to aging. Chickens and pigs are subject to aging. Elephants,
+cattle, horses, and mares are subject to aging. Gold and silver are subject to
+aging. These supports, bhikkhus, are subject to aging. Someone who is tied to
+them, infatuated with them, and immersed in them, being themselves subject to
+aging, seeks only what is subject to aging.
 
-And what is the search that is not noble? Someone who is themselves subject to
-birth seeks only what is subject to birth. Being themselves subject to aging,
-they seek only what is subject to aging. Being themselves subject to sickness,
-they seek only what is subject to sickness. Being themselves subject to death,
-they seek only what is subject to death. Being themselves subject to sorrow,
-they seek only what is subject to sorrow. Being themselves subject to
-corruption, they seek only what is subject to corruption.
+And what, bhikkhus, do you call subject to sickness? Wives and children,
+bhikkhus, are subject to sickness. Female and male slaves are subject to
+sickness. Goats and sheep are subject to sickness. Chickens and pigs are subject
+to sickness. Elephants, cattle, horses, and mares are subject to sickness. These
+supports, bhikkhus, are subject to sickness. Someone who is tied to them,
+infatuated with them, and immersed in them, being themselves subject to
+sickness, seeks only what is subject to sickness.
 
-And what should be described as subject to birth? Bhikkhus, partners and
-children are subject to birth; male and female servants are subject to birth;
-goats and sheep are subject to birth; chickens and pigs are subject to birth;
-elephants, cattle, horses, and mares are subject to birth; gold and silver are
-subject to birth. These are supports subject to birth. Someone who is tied,
-infatuated, and immersed in these — being themselves subject to birth — seeks
-only what is subject to birth.
+And what, bhikkhus, do you call subject to death? Wives and children, bhikkhus,
+are subject to death. Female and male slaves are subject to death. Goats and
+sheep are subject to death. Chickens and pigs are subject to death. Elephants,
+cattle, horses, and mares are subject to death. These supports, bhikkhus, are
+subject to death. Someone who is tied to them, infatuated with them, and
+immersed in them, being themselves subject to death, seeks only what is subject
+to death.
 
-And what should be described as subject to aging? Bhikkhus, partners and
-children are subject to aging; male and female servants are subject to aging;
-goats and sheep are subject to aging; chickens and pigs are subject to aging;
-elephants, cattle, horses, and mares are subject to aging; gold and silver are
-subject to aging. These are supports subject to aging. Someone who is tied,
-infatuated, and immersed in these — being themselves subject to aging — seeks
-only what is subject to aging.
+And what, bhikkhus, do you call subject to sorrow? Wives and children, bhikkhus,
+are subject to sorrow. Female and male slaves are subject to sorrow. Goats and
+sheep are subject to sorrow. Chickens and pigs are subject to sorrow. Elephants,
+cattle, horses, and mares are subject to sorrow. These supports, bhikkhus, are
+subject to sorrow. Someone who is tied to them, infatuated with them, and
+immersed in them, being themselves subject to sorrow, seeks only what is subject
+to sorrow.
 
-And what should be described as subject to sickness? Bhikkhus, partners and
-children are subject to sickness; male and female servants are subject to
-sickness; goats and sheep are subject to sickness; chickens and pigs are
-subject to sickness; elephants, cattle, horses, and mares are subject to
-sickness. These are supports subject to sickness. Someone who is tied,
-infatuated, and immersed in these — being themselves subject to sickness —
-seeks only what is subject to sickness.
+And what, bhikkhus, do you call subject to corruption? Wives and children,
+bhikkhus, are subject to corruption. Female and male slaves are subject to
+corruption. Goats and sheep are subject to corruption. Chickens and pigs are
+subject to corruption. Elephants, cattle, horses, and mares are subject to
+corruption. Gold and silver are subject to corruption. These supports, bhikkhus,
+are subject to corruption. Someone who is tied to them, infatuated with them,
+and immersed in them, being themselves subject to corruption, seeks only what is
+subject to corruption. This, bhikkhus, is the search that is not noble.
 
-And what should be described as subject to death? Bhikkhus, partners and
-children are subject to death; male and female servants are subject to death;
-goats and sheep are subject to death; chickens and pigs are subject to death;
-elephants, cattle, horses, and mares are subject to death. These are supports
-subject to death. Someone who is tied, infatuated, and immersed in these —
-being themselves subject to death — seeks only what is subject to death.
+And what, bhikkhus, is the noble search? Here, bhikkhus, someone who is
+themselves subject to birth knows the danger in what is subject to birth, and
+seeks what is free from birth, the unsurpassed security from the yoke, nibbāna.
+Being themselves subject to aging, they know the danger in what is subject to
+aging, and they seek what is free from aging, the unsurpassed security from the yoke, nibbāna. Being themselves subject to sickness, they know the danger in
+what is subject to sickness, and they seek what is free from sickness, the
+unsurpassed security from the yoke, nibbāna. Being themselves subject to death,
+they know the danger in what is subject to death, and they seek the deathless,
+the unsurpassed security from the yoke, nibbāna. Being themselves subject to
+sorrow, they know the danger in what is subject to sorrow, and they seek what is
+free from sorrow, the unsurpassed security from the yoke, nibbāna. Being
+themselves subject to corruption, they know the danger in what is subject to
+corruption, and they seek what is free from corruption, the unsurpassed security from the yoke, nibbāna. This, bhikkhus, is the noble search.
 
-And what should be described as subject to sorrow? Bhikkhus, partners and
-children are subject to sorrow; male and female servants are subject to sorrow;
-goats and sheep are subject to sorrow; chickens and pigs are subject to sorrow;
-elephants, cattle, horses, and mares are subject to sorrow. These are supports
-subject to sorrow. Someone who is tied, infatuated, and immersed in these —
-being themselves subject to sorrow — seeks only what is subject to sorrow.
+### The Search Before Awakening
 
-And what should be described as subject to corruption? Bhikkhus, partners and
-children are subject to corruption; male and female servants are subject to
-corruption; goats and sheep are subject to corruption; chickens and pigs are
-subject to corruption; elephants, cattle, horses, and mares are subject to
-corruption; gold and silver are subject to corruption. These are supports
-subject to corruption. Someone who is tied, infatuated, and immersed in these —
-being themselves subject to corruption — seeks only what is subject to
-corruption. This is the search that is not noble.
+"I too, bhikkhus, before my awakening, when I was not yet awakened and was still
+only the one intent on awakening, did the same. Being myself subject to birth, I
+sought only what is subject to birth. Being myself subject to aging, I sought
+only what is subject to aging. Being myself subject to sickness, I sought only
+what is subject to sickness. Being myself subject to death, I sought only what
+is subject to death. Being myself subject to sorrow, I sought only what is
+subject to sorrow. Being myself subject to corruption, I sought only what is
+subject to corruption.
 
-And what is the noble search? Someone who is themselves subject to birth sees
-the danger in what is subject to birth and seeks nibbāna — the supreme security
-from the yoke, free from birth. They are themselves subject to aging. Seeing
-the danger in what is subject to aging, they seek nibbāna — the supreme
-security from the yoke, free from aging. They are themselves subject to
-sickness. Seeing the danger in what is subject to sickness, they seek nibbāna —
-the supreme security from the yoke, free from sickness. They are themselves
-subject to death. Seeing the danger in what is subject to death, they seek
-nibbāna — the supreme security from the yoke, free from death. They are
-themselves subject to sorrow. Seeing the danger in what is subject to sorrow,
-they seek nibbāna — the supreme security from the yoke, free from sorrow. They
-are themselves subject to corruption. Seeing the danger in what is subject to
-corruption, they seek nibbāna — the supreme security from the yoke, free from
-corruption. This is the noble search.
-
-### The Search of the One Intent on Awakening
-
-Bhikkhus, before my awakening — when I was still unawakened but intent on
-awakening — I too, being myself subject to birth, sought only what was subject
-to birth. Being myself subject to aging, sickness, death, sorrow, and
-corruption, I sought only what was subject to those things.
-
-Then it occurred to me: 'Why do I, being myself subject to birth, seek only
-what is subject to birth? Being myself subject to aging, sickness, death,
-sorrow, and corruption, why do I seek only what is subject to those things?
-What if I were to see the danger in what is subject to birth, aging, sickness,
-death, sorrow, and corruption, and seek nibbāna — the supreme security from
-the yoke, free from birth, aging, sickness, death, sorrow, and corruption?'
+Then I thought, bhikkhus: 'Why, being myself subject to birth, do I seek only
+what is subject to birth? Why, being myself subject to aging, do I seek only
+what is subject to aging? Why, being myself subject to sickness, do I seek only
+what is subject to sickness? Why, being myself subject to death, do I seek only
+what is subject to death? Why, being myself subject to sorrow, do I seek only
+what is subject to sorrow? Why, being myself subject to corruption, do I seek
+only what is subject to corruption? What if, being myself subject to birth, I
+were to know the danger in what is subject to birth, and seek what is free from
+birth, the unsurpassed security from the yoke, nibbāna? What if, being myself
+subject to aging, I were to know the danger in what is subject to aging, and
+seek what is free from aging, the unsurpassed security from the yoke, nibbāna?
+What if, being myself subject to sickness, I were to know the danger in what is
+subject to sickness, and seek what is free from sickness, the unsurpassed
+security from the yoke, nibbāna? What if, being myself subject to death, I were
+to know the danger in what is subject to death, and seek the deathless, the
+unsurpassed security from the yoke, nibbāna? What if, being myself subject to
+sorrow, I were to know the danger in what is subject to sorrow, and seek what is
+free from sorrow, the unsurpassed security from the yoke, nibbāna? What if,
+being myself subject to corruption, I were to know the danger in what is subject
+to corruption, and seek what is free from corruption, the unsurpassed security from the yoke, nibbāna?'
 
 ### Going Forth
 
-Some time later, while I was still young, with pristine black hair, endowed
-with the blessing of youth, in the prime of life — though my mother and father
-wished otherwise, weeping with tear-streaked faces — I shaved off hair and
-beard, put on ochre robes, and went forth from home into homelessness.
+"After some time, bhikkhus, while I was still young, with jet-black hair,
+blessed with youth, in the first stage of life, though my mother and father did
+not want it and were weeping, with tears on their faces, I shaved off my hair
+and beard, put on ochre robes, and went forth from home into homelessness.
 
 ### Āḷāra Kālāma
 
-Once I had gone forth in search of the good, seeking the supreme resting-place
-of peace, I went to Āḷāra Kālāma and said: "Reverend Kālāma, I wish to live
-the holy life in this teaching and training."
+"When I had gone forth like this, bhikkhus, I was searching for what is
+wholesome, seeking the unsurpassed state of peace. I went to Āḷāra Kālāma and
+said to him: 'Friend Kālāma, I want to live the holy life in this teaching and
+training.'
 
-Āḷāra Kālāma replied: "Stay, venerable. This teaching is such that a sensible
-person can soon realize their own teacher's tradition with their own higher
-knowing, enter it and live in it, and make it known."
+When this was said, bhikkhus, Āḷāra Kālāma said to me: 'Stay, venerable. This
+teaching is such that a sensible person can soon realize for themselves with
+direct knowledge what their own teacher knows, enter it, and live in it.'
 
-I quickly mastered that teaching. Then it occurred to me: 'Āḷāra Kālāma does
-not proclaim "I have realized this teaching with my own higher knowing, and I
-live in it" by mere confidence alone — surely he lives knowing and seeing this
-teaching.' So I approached Āḷāra Kālāma and asked: "Reverend Kālāma, up to what
-point do you proclaim that you have realized this teaching with your own higher
-knowing and entered into it?"
+I learned that teaching quickly, bhikkhus, in a short time. Just by moving my
+lips, just by reciting and repeating, I spoke the words of knowledge and the
+words of the elders, and I claimed: 'I know, I see.' I did this, and others did
+too.
 
-When I said this, he declared the sphere of nothingness.
+Then I thought, bhikkhus: 'It is not out of mere confidence alone that Āḷāra
+Kālāma declares: "I have realized this teaching for myself with direct
+knowledge, I have entered it, and I live in it." Surely Āḷāra Kālāma lives
+knowing and seeing this teaching.'
 
-Then it occurred to me: 'It is not only Āḷāra Kālāma who has confidence — I
-too have confidence. It is not only Āḷāra Kālāma who has energy, remembering,
-collectedness, and discernment — I too have these. What if I were to make
-the effort to realize the teaching that Āḷāra Kālāma proclaims he has realized
-with his own higher knowing?'
+Then, bhikkhus, I went to Āḷāra Kālāma and said to him: 'Friend Kālāma, how far
+do you declare that you have realized this teaching for yourself with direct
+knowledge, have entered it, and live in it?' When this was said, bhikkhus, Āḷāra
+Kālāma declared the sphere of nothingness.
 
-Soon enough, I too realized that teaching with my own higher knowing and
-entered into it. I went to Āḷāra Kālāma and said: "Reverend Kālāma, is it up
-to this point that you have realized this teaching with your own higher knowing
-and entered into it?"
+Then I thought, bhikkhus: 'It is not only Āḷāra Kālāma who has confidence. I too
+have confidence. It is not only Āḷāra Kālāma who has energy. I too have energy.
+It is not only Āḷāra Kālāma who has remembering. I too have remembering. It is
+not only Āḷāra Kālāma who has collectedness. I too have collectedness. It is not
+only Āḷāra Kālāma who has discernment. I too have discernment. What if I were to
+exert myself to realize the teaching of which Āḷāra Kālāma declares: "I have
+realized it for myself with direct knowledge, I have entered it, and I live in
+it"?'
 
-"It is up to this point, reverend."
+Quickly, bhikkhus, in a short time, I realized that teaching for myself with
+direct knowledge, entered it, and lived in it. Then, bhikkhus, I went to Āḷāra
+Kālāma and said to him: 'Friend Kālāma, is this how far you declare that you
+have realized this teaching for yourself with direct knowledge and have entered
+it?'
 
-"I too, reverend, have realized this teaching with my own higher knowing up to
-this point and enter it and live in it."
+'This is how far, friend, I declare that I have realized this teaching for
+myself with direct knowledge and have entered it.'
 
-"We are fortunate, reverend — how very fortunate — to see such a venerable as
-yourself as a fellow practitioner! The teaching that I have realized with my
-own higher knowing and entered into — that you have realized with your own
-higher knowing and live in. The teaching that you have realized with your own
-higher knowing and live in — that I have realized and made known. What I know,
-you know; what you know, I know. As I am, so are you; as you are, so am I. Come
-now, reverend — let us both lead this community together."
+'This is how far, friend, I too have realized this teaching for myself with
+direct knowledge, have entered it, and live in it.'
 
-And so Āḷāra Kālāma, my teacher, placed me his student on equal footing with
-himself and honored me with high honor.
+'It is a gain for us, friend, it is a great gain for us, friend, that we see
+such a venerable one as our companion in the holy life. So the teaching I
+declare I have realized for myself with direct knowledge and have entered is the
+teaching you have realized for yourself with direct knowledge, have entered, and
+live in. And the teaching you have realized for yourself with direct knowledge,
+have entered, and live in is the teaching I declare I have realized for myself
+with direct knowledge and have entered. So the teaching I know is the teaching
+you know, and the teaching you know is the teaching I know. As I am, so are you,
+and as you are, so am I. Come now, friend, let the two of us lead this community
+together.'
 
-Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-quenching, calming, higher knowing, awakening, or nibbāna — only as far as
-rebirth in the sphere of nothingness.'
+In this way, bhikkhus, Āḷāra Kālāma, my teacher, placed me, his student, on an
+equal footing with himself, and honored me with high honor.
 
-Not finding this teaching satisfying, I turned away from it and left.
+Then I thought, bhikkhus: 'This teaching does not lead to disenchantment, to
+fading, to quenching, to calming, to higher knowing, to awakening, or to
+nibbāna, but only to rebirth in the sphere of nothingness.' So, bhikkhus, I was
+not satisfied with that teaching. I grew disenchanted with that teaching and
+left.
 
 ### Uddaka Rāmaputta
 
-Still in search of the good, seeking the supreme resting-place of peace, I
-went to Uddaka, son of Rāma, and said: "Reverend, I wish to live the holy
-life in this teaching and training."
+"Still searching for what is wholesome, bhikkhus, and seeking the unsurpassed
+state of peace, I went to Uddaka Rāmaputta and said to him: 'Friend, I want to
+live the holy life in this teaching and training.'
 
-Uddaka, son of Rāma, replied: "Stay, venerable. This teaching is such that a
-sensible person can soon realize their own teacher's tradition with their own
-higher knowing, enter it and live in it, and make it known."
+When this was said, bhikkhus, Uddaka Rāmaputta said to me: 'Stay, venerable.
+This teaching is such that a sensible person can soon realize for themselves
+with direct knowledge what their own teacher knows, enter it, and live in it.'
 
-I quickly mastered that teaching. Then it occurred to me: 'Rāma did not proclaim
-"I have realized this teaching with my own higher knowing, and I live in it" by
-mere confidence alone — surely he lived knowing and seeing this teaching.' So I
-approached Uddaka, son of Rāma, and asked: "Reverend, up to what point did Rāma
-proclaim that he had realized this teaching with his own higher knowing and
-entered into it?"
+I learned that teaching quickly, bhikkhus, in a short time. Just by moving my
+lips, just by reciting and repeating, I spoke the words of knowledge and the
+words of the elders, and I claimed: 'I know, I see.' I did this, and others did
+too.
 
-When I said this, he declared the sphere of
-neither-recognition-nor-non-recognition.
+Then I thought, bhikkhus: 'It was not out of mere confidence alone that Rāma
+declared: "I have realized this teaching for myself with direct knowledge, I
+have entered it, and I live in it." Surely Rāma lived knowing and seeing this
+teaching.'
 
-Then it occurred to me: 'It was not only Rāma who had confidence — I too have
-confidence. It was not only Rāma who had energy, remembering, collectedness,
-and discernment — I too have these. What if I were to make the effort to
-realize the teaching that Rāma proclaims he had realized with his own higher
-knowing?'
+Then, bhikkhus, I went to Uddaka Rāmaputta and said to him: 'Friend, how far did
+Rāma declare that he had realized this teaching for himself with direct
+knowledge, had entered it, and lived in it?' When this was said, bhikkhus,
+Uddaka Rāmaputta declared the sphere of neither-recognition-nor-non-recognition.
 
-Soon enough, I too realized that teaching with my own higher knowing and
-entered into it. I went to Uddaka, son of Rāma, and said: "Reverend, did Rāma
-realize this teaching with his own higher knowing up to this point and enter
-into it?"
+Then I thought, bhikkhus: 'It was not only Rāma who had confidence. I too have
+confidence. It was not only Rāma who had energy. I too have energy. It was not
+only Rāma who had remembering. I too have remembering. It was not only Rāma who
+had collectedness. I too have collectedness. It was not only Rāma who had
+discernment. I too have discernment. What if I were to exert myself to realize
+the teaching of which Rāma declared: "I have realized it for myself with direct
+knowledge, I have entered it, and I live in it"?'
 
-"He did, reverend."
+Quickly, bhikkhus, in a short time, I realized that teaching for myself with
+direct knowledge, entered it, and lived in it. Then, bhikkhus, I went to Uddaka
+Rāmaputta and said to him: 'Friend, is this how far Rāma declared that he had
+realized this teaching for himself with direct knowledge and had entered it?'
 
-"I too, reverend, have realized this teaching with my own higher knowing up to
-this point and enter it and live in it."
+'This is how far, friend, Rāma declared that he had realized this teaching for
+himself with direct knowledge and had entered it.'
 
-"We are fortunate, reverend — how very fortunate — to see such a venerable as
-yourself as a fellow practitioner! The teaching that Rāma realized with his own
-higher knowing and entered into — that you have realized with your own higher
-knowing and live in. The teaching that you have realized with your own higher
-knowing and live in — that Rāma realized and made known. What Rāma knew, you
-know; what you know, Rāma knew. As Rāma was, so are you; as you are, so was
-Rāma. Come now, reverend — you should lead this community."
+'This is how far, friend, I too have realized this teaching for myself with
+direct knowledge, have entered it, and live in it.'
 
-And so Uddaka, son of Rāma — my fellow practitioner — placed me in the
-position of teacher and honored me with high honor.
+'It is a gain for us, friend, it is a great gain for us, friend, that we see
+such a venerable one as our companion in the holy life. So the teaching Rāma
+declared he had realized for himself with direct knowledge and had entered is
+the teaching you have realized for yourself with direct knowledge, have entered,
+and live in. And the teaching you have realized for yourself with direct
+knowledge, have entered, and live in is the teaching Rāma declared he had
+realized for himself with direct knowledge and had entered. So the teaching Rāma
+knew is the teaching you know, and the teaching you know is the teaching Rāma
+knew. As Rāma was, so are you, and as you are, so was Rāma. Come now, friend,
+you lead this community.'
 
-Then it occurred to me: 'This teaching does not lead to disenchantment, fading,
-quenching, calming, higher knowing, awakening, or nibbāna — only as far as
-rebirth in the sphere of neither-recognition-nor-non-recognition.'
+In this way, bhikkhus, Uddaka Rāmaputta, my companion in the holy life, placed
+me in the position of teacher, and honored me with high honor.
 
-Not finding this teaching satisfying, I turned away from it and left.
+Then I thought, bhikkhus: 'This teaching does not lead to disenchantment, to
+fading, to quenching, to calming, to higher knowing, to awakening, or to
+nibbāna, but only to rebirth in the sphere of
+neither-recognition-nor-non-recognition.' So, bhikkhus, I was not satisfied with
+that teaching. I grew disenchanted with that teaching and left.
 
-### Arrival at Uruvelā and Awakening
+### Uruvelā and Awakening
 
-Still in search of the good, seeking the supreme resting-place of peace, I
-traveled stage by stage through the Magadhan lands until I arrived at the town
-of Senā in Uruvelā. There I saw a delightful stretch of ground, a beautiful
-grove with a flowing river, clean and charming, with smooth and pleasant banks,
-and nearby a village to go to for alms.
+"Still searching for what is wholesome, bhikkhus, and seeking the unsurpassed
+state of peace, I traveled stage by stage through the Magadhan country until I
+came to Senānigama near Uruvelā. There I saw a delightful piece of land, a
+lovely grove, a flowing river with clear water and pleasant, smooth banks, and a
+village nearby for alms.
 
-Then it occurred to me: 'This is truly a delightful stretch of ground — a
-beautiful grove with a flowing river, clean and charming, with smooth and
-pleasant banks, and nearby a village to go to for alms. This is good enough
-for striving, for a person of good family intent on striving.' And so I sat
-down right there, thinking: 'This is good enough for striving.'
+Then I thought, bhikkhus: 'How delightful is this piece of land, how lovely is
+the grove! The river flows with clear water and pleasant, smooth banks, and
+there is a village nearby for alms. This is good enough for the exertion of a
+son of good family who wants to exert himself.' So, bhikkhus, I sat down right
+there, thinking: 'This is good enough for exertion.'
 
-I was myself subject to birth. Seeing the danger in what is subject to birth, I
-sought nibbāna — the supreme security from the yoke, free from birth — and I
-found it. I was myself subject to aging. Seeing the danger in what is subject
-to aging, I sought nibbāna — the supreme security from the yoke, free from
-aging — and I found it. I was myself subject to sickness. Seeing the danger in
-what is subject to sickness, I sought nibbāna — the supreme security from the
-yoke, free from sickness — and I found it. I was myself subject to death.
-Seeing the danger in what is subject to death, I sought nibbāna — the supreme
-security from the yoke, free from death — and I found it. I was myself subject
-to sorrow. Seeing the danger in what is subject to sorrow, I sought nibbāna —
-the supreme security from the yoke, free from sorrow — and I found it. I was
-myself subject to corruption. Seeing the danger in what is subject to
-corruption, I sought nibbāna — the supreme security from the yoke, free from
-corruption — and I found it.
+Then, bhikkhus, being myself subject to birth, knowing the danger in what is
+subject to birth, and seeking what is free from birth, the unsurpassed security from the yoke, nibbāna, I reached what is free from birth, the unsurpassed
+security from the yoke, nibbāna. Being myself subject to aging, knowing the
+danger in what is subject to aging, and seeking what is free from aging, the
+unsurpassed security from the yoke, nibbāna, I reached what is free from aging,
+the unsurpassed security from the yoke, nibbāna. Being myself subject to
+sickness, knowing the danger in what is subject to sickness, and seeking what is
+free from sickness, the unsurpassed security from the yoke, nibbāna, I reached
+what is free from sickness, the unsurpassed security from the yoke, nibbāna.
+Being myself subject to death, knowing the danger in what is subject to death,
+and seeking the deathless, the unsurpassed security from the yoke, nibbāna, I
+reached the deathless, the unsurpassed security from the yoke, nibbāna. Being
+myself subject to sorrow, knowing the danger in what is subject to sorrow, and
+seeking what is free from sorrow, the unsurpassed security from the yoke,
+nibbāna, I reached what is free from sorrow, the unsurpassed security from the yoke, nibbāna. Being myself subject to corruption, knowing the danger in what is
+subject to corruption, and seeking what is free from corruption, the unsurpassed
+security from the yoke, nibbāna, I reached what is free from corruption, the
+unsurpassed security from the yoke, nibbāna.
 
-Knowledge and vision arose in me: 'My release is unshakable. This is my last
-birth. There is no more further becoming.'
+And knowledge and vision arose in me: 'My release is unshakable. This is my last
+birth. Now there is no renewed becoming.'
 
 ### Hesitation
 
-Then it occurred to me: 'This teaching I have reached is deep, hard to see,
-hard to realize, peaceful, refined, beyond the scope of thought, subtle, to be
-experienced by the wise. But this generation delights in its resting-place,
-is pleased with its resting-place, rejoices in its resting-place. It is hard
-for this generation to see this truth: conditionality, dependent arising. And
-this too is hard to see: the calming of all putting-things-together, the
-relinquishing of all supports, the ending of ignorant wanting, fading,
-quenching, nibbāna. If I were to teach this Dhamma and others did not
-understand me, that would be wearisome and troublesome for me.'
+"Then I thought, bhikkhus: 'This Dhamma I have reached is deep, hard to see,
+hard to understand, peaceful, sublime, beyond the reach of reasoning, subtle, to
+be known by the wise. But this generation delights in its resting-place, is
+devoted to its resting-place, and rejoices in its resting-place. For a
+generation that delights in its resting-place, is devoted to its resting-place,
+and rejoices in its resting-place, this is hard to see: conditionality,
+dependent arising. And this too is hard to see: the calming of all
+putting-things-together, the relinquishing of all supports, the wearing away of
+ignorant wanting, fading, quenching, nibbāna. If I were to teach the Dhamma and
+others did not understand me, that would be wearying for me, that would be
+troublesome for me.'
 
-And then these verses, unheard before, arose in me spontaneously:
+And then, bhikkhus, these verses occurred to me, spontaneous, never heard
+before:
 
 > Struggled hard have I for this attainment —  
 > enough, now, to make it known.  
@@ -336,25 +400,26 @@ And then these verses, unheard before, arose in me spontaneously:
 > those inflamed by passion will not see it,  
 > veiled as they are in a mass of darkness.
 
-As I reflected in this way, my mind inclined toward remaining at ease, not
-toward teaching the Dhamma.
+As I reflected like this, bhikkhus, my heart inclined toward remaining at ease,
+not toward teaching the Dhamma.
 
 ### Brahmā Sahampati's Request
 
-Then Brahmā Sahampati, knowing my train of thought, thought: 'The world will
-be lost! The world will perish! For the mind of the Tathāgata, the arahant,
-the perfectly and fully awakened one, inclines toward remaining at ease, not
-toward teaching the Dhamma.'
+"Then, bhikkhus, Brahmā Sahampati knew with his heart the thought in my heart,
+and he thought: 'The world is lost! The world is ruined! For the heart of the
+Tathāgata, the arahant, the fully awakened Buddha, inclines toward remaining at
+ease, not toward teaching the Dhamma.'
 
-Then, as quickly as a strong person might extend a bent arm or bend an
-extended arm, Brahmā Sahampati vanished from the Brahmā-world and appeared
-before me. He arranged his robe over one shoulder, raised his cupped hands
-toward me, and said: "Bhante, let the Buddha teach the Dhamma! Let the
-Well-Departed One teach the Dhamma! There are beings with little dust in their
-eyes who are declining for lack of hearing the Dhamma. There will be those who
-understand the Dhamma!"
+Then, bhikkhus, just as a strong person might stretch out a bent arm or bend an
+arm that is stretched out, Brahmā Sahampati vanished from the Brahmā world and
+appeared in front of me. Then, bhikkhus, Brahmā Sahampati arranged his upper
+robe over one shoulder, raised his joined hands toward me, and said to me:
+'Bhante, let the Buddha teach the Dhamma! Let the Sugata teach the Dhamma! There
+are beings with little dust in their eyes who are falling away because they do
+not hear the Dhamma. There will be those who understand the Dhamma.'
 
-That is what Brahmā Sahampati said. Then he said further:
+That is what Brahmā Sahampati said, bhikkhus. When he had said this, he went on
+to say:
 
 > Among the Magadhans there appeared in the past
 > a teaching thought up by those stained with impurity.
@@ -375,80 +440,87 @@ That is what Brahmā Sahampati said. Then he said further:
 
 ### The Lotus Simile
 
-Then, understanding Brahmā's invitation and out of care for beings, I
-surveyed the world with the eye of a Buddha.
+"Then, bhikkhus, I understood Brahmā's request, and out of kindness toward
+beings I surveyed the world with the eye of a Buddha. Surveying the world with
+the eye of a Buddha, bhikkhus, I saw beings with little dust in their eyes and
+with much dust in their eyes, with keen faculties and with dull faculties, with
+good qualities and with bad qualities, easy to teach and hard to teach, some
+living seeing danger in faults and in the other world, and some not living
+seeing danger in faults and in the other world.
 
-Surveying with the eye of a Buddha, I saw beings with little dust in their
-eyes and with much dust in their eyes; with keen faculties and with dull
-faculties; with good qualities and with bad qualities; easy to teach and hard
-to teach; some living seeing the danger of faults in another world, and some
-not.
+Just as in a pond of blue, red, or white lotuses, some of the blue, red, or
+white lotuses are born in the water, grow in the water, do not rise above the
+water, and are nourished while submerged; some of the blue, red, or white
+lotuses are born in the water, grow in the water, and stand level with the
+water; and some of the blue, red, or white lotuses are born in the water, grow
+in the water, rise up above the water, and stand untouched by the water; in the
+same way, bhikkhus, surveying the world with the eye of a Buddha, I saw beings
+with little dust in their eyes and with much dust in their eyes, with keen
+faculties and with dull faculties, with good qualities and with bad qualities,
+easy to teach and hard to teach, some living seeing danger in faults and in the
+other world, and some not living seeing danger in faults and in the other world.
 
-Just as in a pool of blue lotuses, or pink lotuses, or white lotuses, some
-lotuses are born and grow in the water, stay below the surface, and flourish
-submerged; some are born and grow in the water, stand even with the surface;
-and some are born and grow in the water but rise up above the surface and stand
-untouched by the water — in the same way, surveying the world with the eye of
-a Buddha, I saw beings with little dust in their eyes and with much dust in
-their eyes, with keen faculties and with dull faculties, easy to teach and hard
-to teach.
-
-I replied to Brahmā Sahampati in verse:
+Then, bhikkhus, I answered Brahmā Sahampati in verse:
 
 > Open are the doors to the deathless —  
 > let those with ears commit to confidence.  
 > Thinking it would be wearisome, Brahmā,  
 > I did not readily teach the refined Dhamma among humans.
 
-Then Brahmā Sahampati, knowing that his request for the teaching of the Dhamma
-had been granted, bowed to me and circumambulated me with his right side
-toward me, and vanished right there.
+Then, bhikkhus, Brahmā Sahampati thought: 'The Buddha has granted my request to
+teach the Dhamma.' He bowed to me, walked around me with his right side toward
+me, and vanished right there.
 
 ### Who to Teach First
 
-Then it occurred to me: 'To whom should I first teach the Dhamma? Who will
-quickly understand this teaching?' Then I thought: 'Āḷāra Kālāma is wise,
-capable, discerning, and for a long time has had little dust in his eyes. Why
-not teach him first? He will quickly understand this teaching.'
+"Then I thought, bhikkhus: 'To whom should I teach the Dhamma first? Who will
+understand this Dhamma quickly?'
 
-But a deity came and told me: 'Bhante, Āḷāra Kālāma passed away seven days
-ago.' And knowledge and vision arose in me: 'Āḷāra Kālāma passed away seven
-days ago.'
+Then I thought, bhikkhus: 'Āḷāra Kālāma is wise, capable, and clever, and for a
+long time has had little dust in his eyes. What if I were to teach the Dhamma to
+Āḷāra Kālāma first? He will understand this Dhamma quickly.'
 
-I thought: 'This is a great loss for Āḷāra Kālāma. If he had heard this
-teaching, he would have understood it quickly.'
+Then, bhikkhus, a deity came to me and said: 'Bhante, Āḷāra Kālāma died seven
+days ago.' And knowledge and vision arose in me: 'Āḷāra Kālāma died seven days
+ago.'
 
-Then it occurred to me again: 'To whom should I first teach the Dhamma? Who
-will quickly understand this teaching?' Then I thought: 'Uddaka, son of Rāma,
-is wise, capable, discerning, and for a long time has had little dust in his
-eyes. Why not teach him first? He will quickly understand this teaching.'
+Then I thought, bhikkhus: 'Āḷāra Kālāma has suffered a great loss. If he had
+heard this Dhamma, he would have understood it quickly.'
 
-But a deity came and told me: 'Bhante, Uddaka, son of Rāma, passed away just
-last night.' And knowledge and vision arose in me: 'Uddaka, son of Rāma,
-passed away just last night.'
+Then I thought, bhikkhus: 'To whom should I teach the Dhamma first? Who will
+understand this Dhamma quickly?'
 
-I thought: 'This is a great loss for Uddaka. If he had heard this teaching, he
-would have understood it quickly.'
+Then I thought, bhikkhus: 'Uddaka Rāmaputta is wise, capable, and clever, and
+for a long time has had little dust in his eyes. What if I were to teach the
+Dhamma to Uddaka Rāmaputta first? He will understand this Dhamma quickly.'
 
-Then it occurred to me again: 'To whom should I first teach the Dhamma? Who
-will quickly understand this teaching?' Then I thought: 'The group of five
-bhikkhus was very helpful to me — they attended to me during my time of
-resolute striving. Why not teach them first?' Then I wondered: 'Where are the
-group of five bhikkhus staying now?'
+Then, bhikkhus, a deity came to me and said: 'Bhante, Uddaka Rāmaputta died last
+night.' And knowledge and vision arose in me: 'Uddaka Rāmaputta died last
+night.'
 
-With the divine eye, purified and surpassing the human, I saw the group of
-five bhikkhus staying near Vārāṇasī, in the deer park at Isipatana. So, when
-I had stayed in Uruvelā as long as I wished, I set out for Vārāṇasī.
+Then I thought, bhikkhus: 'Uddaka Rāmaputta has suffered a great loss. If he had
+heard this Dhamma, he would have understood it quickly.'
+
+Then I thought, bhikkhus: 'To whom should I teach the Dhamma first? Who will
+understand this Dhamma quickly?'
+
+Then I thought, bhikkhus: 'The five bhikkhus who attended on me when I was
+committed to exertion were very helpful to me. What if I were to teach the
+Dhamma to the five bhikkhus first?'
+
+Then I thought, bhikkhus: 'Where are the five bhikkhus staying now?' With the
+purified divine eye, beyond the human, bhikkhus, I saw the five bhikkhus staying
+at Bārāṇasī, in the deer park at Isipatana. Then, bhikkhus, when I had stayed at
+Uruvelā as long as I wished, I set out for Bārāṇasī.
 
 ### Upaka the Ājīvaka
 
-While I was traveling along the road between Gayā and the place of awakening,
-the wanderer Upaka of the Ājīvaka sect saw me. He said: "Reverend, your
-faculties are very clear, your complexion is pure and bright. In whose name
-have you gone forth, reverend? Who is your teacher? Whose Dhamma do you
-approve of?"
+"Upaka the Ājīvaka saw me, bhikkhus, traveling on the road between Gayā and the
+place of awakening. When he saw me, he said to me: 'Your faculties are clear,
+friend. The color of your skin is pure and bright. For whose sake, friend, have
+you gone forth? Who is your teacher? Whose Dhamma do you approve of?'
 
-I replied to Upaka in verse:
+When this was said, bhikkhus, I spoke to Upaka the Ājīvaka in verse:
 
 > I am the all-conqueror, the knower of all,  
 > unstained in the midst of all things.  
@@ -457,7 +529,7 @@ I replied to Upaka in verse:
 >  
 > I have no teacher;  
 > there is no one like me.  
-> In the world with its gods  
+> In the world with its devas  
 > there is no equal to me.  
 >  
 > For I am the arahant in the world,  
@@ -470,212 +542,255 @@ I replied to Upaka in verse:
 > In a world gone blind  
 > I will beat the drum of the deathless.
 
-Upaka said: "According to what you claim, reverend, you ought to be the
-Infinite Victor."
+'From what you claim, friend, you must be the Infinite Victor.'
 
 > Those like me are victors —  
 > they who have reached the ending of outflows.  
 > Unwholesome qualities are conquered by me —  
 > that is why, Upaka, I am a victor.
 
-When I had spoken, Upaka said: "So be it, reverend," shook his head, took the
-wrong road, and left.
+When this was said, bhikkhus, Upaka the Ājīvaka said: 'It may be so, friend.' He
+shook his head, took a side road, and left.
 
-### The Five Ascetics
+### The Five Bhikkhus
 
-Traveling stage by stage, I arrived at Vārāṇasī, at the deer park at Isipatana,
-and went to where the group of five bhikkhus was staying. The group of five
-bhikkhus saw me coming from a distance. Seeing me, they agreed among themselves:
-"Here comes the renunciant Gotama — he gave up the struggle and turned to
-abundance. We should not bow to him or rise for him or take his bowl and robe.
-But we can set out a seat; if he wishes, he can sit."
+"Then, bhikkhus, I traveled stage by stage until I came to Bārāṇasī, to the deer
+park at Isipatana, where the five bhikkhus were. The five bhikkhus saw me coming
+in the distance, bhikkhus. When they saw me, they agreed among themselves:
+'Friends, here comes the renunciant Gotama. He lives in luxury. He has given up
+exertion and gone back to luxury. We should not bow to him, we should not rise
+for him, and we should not take his bowl and robe. But we should put out a seat.
+If he wants to, he will sit down.'
 
-Yet as I drew near, the group of five bhikkhus found themselves unable to hold
-to their agreement. Some came to meet me and took my bowl and robe; some set
-out a seat; some set out water for washing feet. They addressed me by name,
-however, and as "reverend."
+But the closer I came, bhikkhus, the less those five bhikkhus were able to keep
+to their own agreement. Some came to meet me and took my bowl and robe. Some
+prepared a seat. Some set out water for my feet. But they spoke to me by name
+and as 'friend.'
 
-So I said to them: "Bhikkhus, do not address the Tathāgata by name and as
-'reverend.' The Tathāgata is an arahant, perfectly and fully awakened. Listen,
-bhikkhus: the deathless has been reached! I will instruct you. I will teach you
-the Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the holy life —
-that for which gentlemen rightly go forth from home into homelessness — and
-enter it and live in it."
+When they did this, bhikkhus, I said to the five bhikkhus: 'Bhikkhus, do not
+speak to the Tathāgata by name and as "friend." The Tathāgata, bhikkhus, is an
+arahant, a fully awakened Buddha. Lend an ear, bhikkhus. The deathless has been
+reached. I instruct you. I teach the Dhamma. Practicing as you are instructed,
+you will soon realize for yourselves with direct knowledge, in this very life,
+the unsurpassed end of the holy life, for which children of good families
+rightly go forth from home into homelessness, and you will enter it and live in
+it.'
 
-But the bhikkhus said to me: "Reverend Gotama, even by that conduct, that
-practice, that grueling austerity, you did not reach any superhuman distinction
-in knowledge and vision worthy of a noble one. How will you reach it now that
-you have turned to abundance and given up the struggle?"
+When this was said, bhikkhus, the five bhikkhus said to me: 'But friend Gotama,
+by that conduct, by that practice, by that grueling austerity, you did not reach
+any distinction in knowledge and vision worthy of the noble ones and beyond the
+human. Now that you live in luxury, have given up exertion, and have gone back
+to luxury, how could you reach any distinction in knowledge and vision worthy of
+the noble ones and beyond the human?'
 
-I said: "Bhikkhus, the Tathāgata has not turned to abundance, has not given up
-the struggle. The Tathāgata is an arahant, perfectly and fully awakened.
-Listen, bhikkhus: the deathless has been reached! I will instruct you. I will
-teach you the Dhamma. Practicing as instructed, you will soon realize the
-supreme culmination of the holy life and enter it and live in it."
+When this was said, bhikkhus, I said to the five bhikkhus: 'The Tathāgata,
+bhikkhus, does not live in luxury. He has not given up exertion, and he has not
+gone back to luxury. The Tathāgata, bhikkhus, is an arahant, a fully awakened
+Buddha. Lend an ear, bhikkhus. The deathless has been reached. I instruct you. I
+teach the Dhamma. Practicing as you are instructed, you will soon realize for
+yourselves with direct knowledge, in this very life, the unsurpassed end of the
+holy life, for which children of good families rightly go forth from home into
+homelessness, and you will enter it and live in it.'
 
-A second time the bhikkhus said the same. A second time I replied in the same
-way.
+A second time, bhikkhus, the five bhikkhus said to me: 'But friend Gotama, by
+that conduct, by that practice, by that grueling austerity, you did not reach
+any distinction in knowledge and vision worthy of the noble ones and beyond the
+human. Now that you live in luxury, have given up exertion, and have gone back
+to luxury, how could you reach any distinction in knowledge and vision worthy of
+the noble ones and beyond the human?'
 
-A third time the bhikkhus said: "Reverend Gotama, even by that conduct, that
-practice, that grueling austerity, you did not reach any superhuman distinction
-in knowledge and vision worthy of a noble one. How will you reach it now that
-you have turned to abundance and given up the struggle?"
+A second time, bhikkhus, I said to the five bhikkhus: 'The Tathāgata, bhikkhus,
+does not live in luxury. He has not given up exertion, and he has not gone back
+to luxury. The Tathāgata, bhikkhus, is an arahant, a fully awakened Buddha. Lend
+an ear, bhikkhus. The deathless has been reached. I instruct you. I teach the
+Dhamma. Practicing as you are instructed, you will soon realize for yourselves
+with direct knowledge, in this very life, the unsurpassed end of the holy life,
+for which children of good families rightly go forth from home into
+homelessness, and you will enter it and live in it.'
 
-I said to them: "Bhikkhus, have you ever known me to speak like this before?"
+A third time, bhikkhus, the five bhikkhus said to me: 'But friend Gotama, by
+that conduct, by that practice, by that grueling austerity, you did not reach
+any distinction in knowledge and vision worthy of the noble ones and beyond the
+human. Now that you live in luxury, have given up exertion, and have gone back
+to luxury, how could you reach any distinction in knowledge and vision worthy of
+the noble ones and beyond the human?'
 
-"No, Bhante."
+When this was said, bhikkhus, I said to the five bhikkhus: 'Bhikkhus, have you
+ever known me to speak like this before?'
 
-"The Tathāgata is an arahant, perfectly and fully awakened. Listen, bhikkhus:
-the deathless has been reached! I will instruct you. I will teach you the
-Dhamma. Practicing as instructed, you will soon, in this very life, realize
-with your own higher knowing the supreme culmination of the holy life —
-that for which gentlemen rightly go forth from home into homelessness — and
-enter it and live in it."
+'No, Bhante.'
 
-I was able to bring the group of five bhikkhus around. Then sometimes I would
-instruct two bhikkhus while the other three went on alms-round, and we six
-would live on what those three brought back. Sometimes I would instruct three
-bhikkhus while the other two went on alms-round, and we six would live on
-what those two brought back.
+'The Tathāgata, bhikkhus, is an arahant, a fully awakened Buddha. Lend an ear,
+bhikkhus. The deathless has been reached. I instruct you. I teach the Dhamma.
+Practicing as you are instructed, you will soon realize for yourselves with
+direct knowledge, in this very life, the unsurpassed end of the holy life, for
+which children of good families rightly go forth from home into homelessness,
+and you will enter it and live in it.'
 
-### The Five Achieve the Noble Search
+And I was able, bhikkhus, to convince the five bhikkhus. Sometimes, bhikkhus, I
+instructed two bhikkhus while three bhikkhus walked for alms, and the six of us
+lived on what the three bhikkhus brought back from walking for alms. Sometimes,
+bhikkhus, I instructed three bhikkhus while two bhikkhus walked for alms, and
+the six of us lived on what the two bhikkhus brought back from walking for alms.
 
-The group of five bhikkhus was instructed and guided by me in this way. They
-were themselves subject to birth. Seeing the danger in what is subject to
-birth, they sought nibbāna — the supreme security from the yoke, free from
-birth — and they found it. They were themselves subject to aging. Seeing the
-danger in what is subject to aging, they sought nibbāna — the supreme security
-from the yoke, free from aging — and they found it. They were themselves
-subject to sickness, death, sorrow, and corruption. Seeing the danger in these,
-they sought nibbāna — the supreme security from the yoke, free from sickness,
-death, sorrow, and corruption — and they found it.
+Then, bhikkhus, the five bhikkhus, taught and instructed by me like this,
+reached nibbāna. Being themselves subject to birth, knowing the danger in what
+is subject to birth, and seeking what is free from birth, the unsurpassed
+security from the yoke, nibbāna, they reached what is free from birth, the
+unsurpassed security from the yoke, nibbāna. Being themselves subject to aging,
+knowing the danger in what is subject to aging, and seeking what is free from
+aging, the unsurpassed security from the yoke, nibbāna, they reached what is
+free from aging, the unsurpassed security from the yoke, nibbāna. Being
+themselves subject to sickness, knowing the danger in what is subject to
+sickness, and seeking what is free from sickness, the unsurpassed security from the yoke, nibbāna, they reached what is free from sickness, the unsurpassed
+security from the yoke, nibbāna. Being themselves subject to death, knowing the
+danger in what is subject to death, and seeking the deathless, the unsurpassed
+security from the yoke, nibbāna, they reached the deathless, the unsurpassed
+security from the yoke, nibbāna. Being themselves subject to sorrow, knowing the
+danger in what is subject to sorrow, and seeking what is free from sorrow, the
+unsurpassed security from the yoke, nibbāna, they reached what is free from
+sorrow, the unsurpassed security from the yoke, nibbāna. Being themselves
+subject to corruption, knowing the danger in what is subject to corruption, and
+seeking what is free from corruption, the unsurpassed security from the yoke,
+nibbāna, they reached what is free from corruption, the unsurpassed security from the yoke, nibbāna.
 
-Knowledge and vision arose in them: 'Our release is unshakable. This is our
-last birth. There is no more further becoming.'
+And knowledge and vision arose in them: 'Our release is unshakable. This is our
+last birth. Now there is no renewed becoming.'
 
-### Sensual Pleasure and the Snare
+### The Snare of Sensuality
 
-Bhikkhus, there are five strands of sensual pleasure. What five? Sights
-cognized by the eye that are desired, agreeable, pleasing, of a pleasant
-nature, connected to sensual pleasure, arousing; sounds cognized by the ear;
-smells cognized by the nose; tastes cognized by the tongue; touches cognized
-by the body that are desired, agreeable, pleasing, of a pleasant nature,
-connected to sensual pleasure, arousing. These are the five strands of sensual
-pleasure.
+"There are these five strands of sensuality, bhikkhus. What five?
 
-Those renunciants or brahmins who indulge in these five strands of sensual
-pleasure, tied, infatuated, and immersed in them, not seeing the danger, without
-the discernment of escape — understand that they have met with calamity and
-disaster and are subject to the Wicked One's will.
+- visible forms known by the eye that are wished for, loved, agreeable,
+  delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
 
-Suppose a wild deer lies in the wilderness, caught on a heap of snares.
-Understand that it has met with calamity and disaster and is subject to the
-hunter's will. When the hunter arrives, it cannot go wherever it wishes.
+These, bhikkhus, are the five strands of sensuality.
 
-In the same way, those renunciants or brahmins who indulge in these five strands
-of sensual pleasure, tied, infatuated, and immersed in them, not seeing the
-danger, without the discernment of escape — understand that they have met with
-calamity and disaster and are subject to the Wicked One's will.
+Bhikkhus, any renunciants or brahmins who use these five strands of sensuality
+tied to them, infatuated with them, and immersed in them, not seeing the danger,
+and without the discernment of escape should be understood like this: 'They have
+met with calamity, they have met with disaster, and the Wicked One can do what
+he wants with them.'
 
-Those renunciants or brahmins, however, who indulge in these five strands of
-sensual pleasure without being tied, infatuated, or immersed in them, seeing
-the danger, with the discernment of escape — understand that they have met with
-neither calamity nor disaster and are not subject to the Wicked One's will.
+Suppose, bhikkhus, a wild deer were lying on a heap of snares and caught. It
+should be understood like this: 'It has met with calamity, it has met with
+disaster, and the hunter can do what he wants with it. When the hunter comes, it
+will not be able to go where it wants.'
 
-Suppose a wild deer lies in the wilderness on a heap of snares without being
-caught. Understand that it has met with neither calamity nor disaster and is
-not subject to the hunter's will. When the hunter arrives, it can go wherever
-it wishes.
+In the same way, bhikkhus, any renunciants or brahmins who use these five
+strands of sensuality tied to them, infatuated with them, and immersed in them,
+not seeing the danger, and without the discernment of escape should be
+understood like this: 'They have met with calamity, they have met with disaster,
+and the Wicked One can do what he wants with them.'
 
-In the same way, those renunciants or brahmins who indulge in these five strands
-of sensual pleasure without being tied, infatuated, or immersed in them, seeing
-the danger, with the discernment of escape — understand that they have met with
-neither calamity nor disaster and are not subject to the Wicked One's will.
+But, bhikkhus, any renunciants or brahmins who use these five strands of
+sensuality not tied to them, not infatuated with them, and not immersed in them,
+seeing the danger, and with the discernment of escape should be understood like
+this: 'They have not met with calamity, they have not met with disaster, and the
+Wicked One cannot do what he wants with them.'
 
-Suppose a wild deer wanders in the forest, walking, standing, sitting, and
-lying down in confidence. Why? Because it is beyond the hunter's range.
+Suppose, bhikkhus, a wild deer were lying on a heap of snares and not caught. It
+should be understood like this: 'It has not met with calamity, it has not met
+with disaster, and the hunter cannot do what he wants with it. When the hunter
+comes, it will be able to go where it wants.'
 
-### Blinding Māra: The Mental Themes and Beyond
+In the same way, bhikkhus, any renunciants or brahmins who use these five
+strands of sensuality not tied to them, not infatuated with them, and not
+immersed in them, seeing the danger, and with the discernment of escape should
+be understood like this: 'They have not met with calamity, they have not met
+with disaster, and the Wicked One cannot do what he wants with them.'
 
-In the same way, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded
-from unwholesome things, enters and remains in the first mental theme, with
+Suppose, bhikkhus, a wild deer were roaming in the forest wilderness. It walks
+at ease, stands at ease, sits at ease, and lies down at ease. Why is that?
+Because it is out of the hunter's reach, bhikkhus.
+
+### Out of Māra's Sight
+
+"In the same way, bhikkhus, quite secluded from sensuality, secluded from
+unwholesome things, a bhikkhu enters and remains in the first mental theme, with
 thinking and pondering, and with joy and satisfaction born of seclusion.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
-inner clarity and singleness of heart, a bhikkhu enters and remains in the
-second mental theme, without thinking and pondering, with joy and
-satisfaction born of collectedness.
+Again, bhikkhus, with the subsiding of thinking and pondering, with inner
+clarity and singleness of heart, a bhikkhu enters and remains in the second
+mental theme, without thinking and pondering, with joy and satisfaction born of
+collectedness.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the fading of joy, a bhikkhu remains in
-dynamic balance, remembering and clearly knowing, and experiences satisfaction
-in the body, and enters and remains in the third mental theme, of which the
-noble ones say: 'Someone with dynamic balance and remembering lives in
-satisfaction.'
+Again, bhikkhus, with the fading of joy, a bhikkhu remains in dynamic balance,
+remembering and clearly knowing, and experiences satisfaction in the body. They
+enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and
-dissatisfaction, and with the earlier ending of gladness and distress, a
-bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the complete transcending of recognitions of
-form, with the passing away of recognitions of resistance, with non-attention
-to recognitions of diversity, aware that 'space is boundless,' a bhikkhu
-enters and remains in the sphere of boundless space.
+Again, bhikkhus, by completely going beyond recognitions of form, with the
+ending of recognitions of resistance, and not attending to recognitions of
+diversity, a bhikkhu enters and remains in the sphere of boundless space, aware
+that space is boundless.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, going completely beyond the sphere of boundless space,
-aware that 'knowing is boundless,' a bhikkhu enters and remains in the sphere
-of boundless knowing.
+Again, bhikkhus, by completely going beyond the sphere of boundless space, a
+bhikkhu enters and remains in the sphere of boundless knowing, aware that
+knowing is boundless.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, going completely beyond the sphere of boundless knowing,
-aware that 'there is nothing at all,' a bhikkhu enters and remains in the
-sphere of nothingness.
+Again, bhikkhus, by completely going beyond the sphere of boundless knowing, a
+bhikkhu enters and remains in the sphere of nothingness, aware that there is
+nothing.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, going completely beyond the sphere of nothingness, a
-bhikkhu enters and remains in the sphere of
-neither-recognition-nor-non-recognition.
+Again, bhikkhus, by completely going beyond the sphere of nothingness, a bhikkhu
+enters and remains in the sphere of neither-recognition-nor-non-recognition.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
-a trace, and to have gone where the Wicked One cannot see.
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, going completely beyond the sphere of
+Again, bhikkhus, by completely going beyond the sphere of
 neither-recognition-nor-non-recognition, a bhikkhu enters and remains in the
-quenching of recognition and feeling. When they see this with
-discernment, their outflows are exhausted.
+quenching of recognition and feeling. And when they see with discernment, their
+outflows are worn away.
 
-This bhikkhu is said to have blinded Māra, to have put out Māra's eye without a
-trace, and to have gone where the Wicked One cannot see. They have crossed over
-the world's entanglement. They walk, stand, sit, and lie down in confidence.
-Why? Because they are beyond the Wicked One's range."
+This bhikkhu, bhikkhus, is said to have blinded Māra, to have put out Māra's eye
+without a trace, and to have gone where the Wicked One cannot see. They have
+crossed over attachment to the world. They walk at ease, stand at ease, sit at
+ease, and lie down at ease. Why is that? Because they are out of the Wicked
+One's reach, bhikkhus."
 
-That is what the Buddha said. Satisfied, those bhikkhus approved of the
-Buddha's words.
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
 
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (63)</summary>
+<summary>Words used in this translation (64)</summary>
 <dl>
 <dt><dfn>against the stream</dfn></dt>
 <dd>Resisting the current of sensual indulgence and harmful action, even when changing direction is difficult.</dd>
@@ -740,13 +855,15 @@ The sixth discourse is finished.
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
 <dd>Leaving household life to live as a monastic.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>higher knowing</dfn></dt>
 <dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
@@ -781,8 +898,6 @@ The sixth discourse is finished.
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>security from the yoke</dfn></dt>
 <dd>A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
@@ -799,10 +914,12 @@ The sixth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wearing away</dfn></dt>
+<dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
+<dt><dfn>wholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
-<dt><dfn>world&#x27;s entanglement</dfn></dt>
-<dd>The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.</dd>
 </dl>
 </details>
 
@@ -811,7 +928,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `00707322`
+- **Text last revised:** 2026-12-25 · body version `5e344e5d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -858,9 +975,10 @@ The sixth discourse is finished.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
@@ -878,7 +996,6 @@ The sixth discourse is finished.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[security from the yoke]: A name for nibbāna: safety from the yokes of sensuality, becoming, views, and ignorance that bind a person to further becoming.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
@@ -887,5 +1004,6 @@ The sixth discourse is finished.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
+*[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.
-*[world's entanglement]: The sticky web of wanting and grasping at things that keeps a person caught in the experienced world.

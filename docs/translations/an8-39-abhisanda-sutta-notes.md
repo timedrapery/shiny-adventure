@@ -7,6 +7,9 @@ This document records the source and editorial decisions for
 
 - Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an8.39:1.1`–`an8.39:8.1`.
+- Source check, 2026-12-25: the Pali text of AN 8.39 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Aṭṭhakanipātapāḷi), read through
+  `scripts/vri_source.py`. 264 Pali words.
 - Canonical reader source: <https://suttacentral.net/an8.39/pli/ms>.
 - Source boundary: the discourse ends at `an8.39:8.1`. The segment after it,
   `8.2` (`Navamaṁ`), is collection apparatus marking the ninth discourse of
@@ -149,6 +152,15 @@ reordered.
   abstentions, in the same terms. Going for refuge is presented here as
   something that does you good, not as a membership requirement.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The second stream of benefit and the second, third, and fourth gifts are
+  written out in full. The earlier version said `The next three go the same
+  way`.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -156,8 +168,11 @@ reordered.
 - Source-fidelity check: made while drafting, against the cited segmented
   Pali. This was not an independent sign-off, and none is recorded in
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-09-13.
+  2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

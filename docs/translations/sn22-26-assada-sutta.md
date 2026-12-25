@@ -6,8 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.26 Translation Notes](sn22-26-assada-sutta-notes.md)
-- Source basis: the Pali text of SN 22.26 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 22. Every sentence was checked again on
+  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).26 as segmented in
+  SuttaCentral's Bilara data.
 - House choices that most affect this sutta: `assāda`, `ādīnava`, and
   `nissaraṇa` are rendered `gratification`, `danger`, and `escape`, as in
   DN 15 and MN 11; the five heaps keep their governed names; `pañcupādānakkhandhā`
@@ -23,7 +24,7 @@
 
 At Sāvatthī, the Buddha said:
 
-"Bhikkhus, before my awakening, while I was still unawakened but intent on
+"Before my awakening, bhikkhus, while I was still unawakened but intent on
 awakening, this thought arose in me:
 
 ### The Question
@@ -38,7 +39,7 @@ is the danger in it, and what is the escape from it?'
 
 ### The Answer
 
-"Then this thought arose in me:
+"Then, bhikkhus, this thought arose in me:
 
 'The satisfaction and gladness that arise dependent on form: this is the
 gratification in form. That form is impermanent, dissatisfying, and subject
@@ -75,18 +76,17 @@ the escape from knowing.'
 
 ### The Buddha's Declaration
 
-"As long as I did not directly know, as they really are, the gratification in
-these five grasped-at heaps as gratification, the danger in them as danger, and
-the escape from them as escape, I did not claim unsurpassed full awakening in
-the world with its devas, Māras, and Brahmās, in this generation with its
-renunciants and brahmins, its rulers and its people.
+"As long as I did not directly know, bhikkhus, as they have come to be, the
+gratification in these five grasped-at heaps as gratification, the danger in
+them as danger, and the escape from them as escape, I did not claim unsurpassed
+full awakening in the world with its devas, Māras, and Brahmās, in this
+generation with its renunciants and brahmins, its devas and humans.
 
-But when I directly knew, as they really are, the gratification in these five
-grasped-at heaps as gratification, the danger in them as danger, and the escape
-from them as escape, then I did claim unsurpassed full awakening in the world
-with its devas, Māras, and Brahmās, in this generation with its renunciants
-and
-brahmins, its rulers and its people.
+But when I directly knew, bhikkhus, as they have come to be, the gratification
+in these five grasped-at heaps as gratification, the danger in them as danger,
+and the escape from them as escape, then I did claim unsurpassed full awakening
+in the world with its devas, Māras, and Brahmās, in this generation with its
+renunciants and brahmins, its devas and humans.
 
 Knowledge and seeing arose in me:
 

@@ -131,6 +131,15 @@ source's abbreviation.
 - `pītimanassa` is `when the mind is joyful`, the wording the other texts use.
   It had been `with a joyful heart`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `field of merit` is now `field of benefit`.
+- The Saṅgha is `worthy of offerings, worthy of hospitality, worthy of gifts,
+  worthy of reverential greeting`, as in MN 7.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

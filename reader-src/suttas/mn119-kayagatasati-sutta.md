@@ -7,7 +7,7 @@
 
 *MN 119, the Kāyagatāsati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,087 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,497 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -27,25 +27,34 @@ practical arc.
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-After the meal, several bhikkhus gathered in the meeting hall. This conversation
-came up among them:
+After the meal, when they had come back from the almsround, several bhikkhus
+were sitting together in the meeting hall. This conversation came up among them:
 
-"It is remarkable, friends, truly wonderful, how the Buddha—who knows and
-sees, the arahant, fully awakened—has said that kāyagatā sati, when developed
-and cultivated, brings great fruit and great benefit."
+"It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
+developed and cultivated, bears great fruit and great benefit."
 
-Before they had finished, the Buddha came to the meeting hall, sat on the seat
-prepared for him, and asked what they had been discussing. They told him.
+This conversation among those bhikkhus was not finished when the Buddha came out
+of retreat in the late afternoon, went to the meeting hall, and sat on the seat
+prepared for him. Then he said to the bhikkhus: "What were you sitting here
+talking about just now, bhikkhus? What conversation did you leave unfinished?"
 
-"Bhikkhus, how does kāyagatā sati—sati directed to the body—bring great fruit
-and great benefit when it is developed and cultivated?
+"Bhante, after the meal, when we had come back from the almsround, we were
+sitting together in the meeting hall, and this conversation came up among us:
+'It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
+developed and cultivated, bears great fruit and great benefit.' This was the
+conversation we left unfinished, Bhante, when the Buddha arrived."
+
+"And how, bhikkhus, is kāyagatā sati—sati directed to the body—developed, and
+how is it cultivated, so that it bears great fruit and great benefit?
 
 ### Remembering While Breathing
 
-A bhikkhu goes to the wilderness, the root of a tree, or an empty hut. They sit
-down, fold their legs crosswise, set the body upright, and set remembering to
-the fore. They breathe in remembering the Dhamma; they breathe out remembering
-the Dhamma.
+Here, bhikkhus, a bhikkhu goes to the wilderness, to the root of a tree, or to
+an empty hut. They sit down, fold their legs crosswise, set their body upright,
+and set remembering to the fore. They breathe in remembering the Dhamma; they
+breathe out remembering the Dhamma.
 
 Breathing in long, they know: 'I breathe in long.' Breathing out long, they
 know: 'I breathe out long.'
@@ -59,274 +68,502 @@ They train: 'Breathing in, I will experience the whole body.' They train:
 They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
 
-This is how a bhikkhu develops kāyagatā sati.
+This is how, bhikkhus, a bhikkhu develops kāyagatā sati.
 
 ### Postures and Ordinary Activities
 
-Again, a bhikkhu knows 'I am walking' when walking, 'I am standing' when
-standing, 'I am sitting' when sitting, and 'I am lying down' when lying down.
-However the body is placed, they know it that way.
+Again, bhikkhus, when walking, a bhikkhu knows: 'I am walking.' When standing,
+they know: 'I am standing.' When sitting, they know: 'I am sitting.' When lying
+down, they know: 'I am lying down.' However the body is placed, they know it
+that way.
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
 
-This too is how a bhikkhu develops kāyagatā sati.
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
-Again, they act with clear knowing when going forward and coming back, looking
-ahead and looking away, bending and stretching, carrying robe and bowl, eating,
-drinking, chewing, and tasting, urinating and defecating, walking, standing,
-sitting, falling asleep, waking, speaking, and keeping silent.
+Again, bhikkhus, a bhikkhu acts with clear knowing when going forward and coming
+back. They act with clear knowing when looking ahead and looking away. They act
+with clear knowing when bending and stretching. They act with clear knowing when
+carrying outer robe, bowl, and robes. They act with clear knowing when eating,
+drinking, chewing, and tasting. They act with clear knowing when urinating and
+defecating. They act with clear knowing when walking, standing, sitting, falling
+asleep, waking, speaking, and keeping silent.
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
 
-This too is how a bhikkhu develops kāyagatā sati.
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### Reviewing the Body
 
-Again, a bhikkhu reviews this very body from the soles of the feet up and from
-the hair of the head down, enclosed by skin and full of many kinds of unclean
-things:
+Again, bhikkhus, a bhikkhu reviews this very body from the soles of the feet up
+and from the hair of the head down, enclosed by skin and full of many kinds of
+unclean things:
 
 'In this body there are head hairs, body hairs, nails, teeth, skin, flesh,
 tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
-intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood,
-sweat, fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
+intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood, sweat,
+fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
 
-It is like a bag with openings at both ends, full of hill-rice, ordinary rice,
-mung beans, peas, sesame seeds, and rice grains. A person with good sight could
-open it and identify what is inside. In the same way, the bhikkhu reviews this
-body and identifies what is inside it.
+Suppose, bhikkhus, there were a bag with openings at both ends, full of
+different kinds of grain: hill rice, rice in the husk, mung beans, black gram,
+sesame seeds, and husked rice. A person with good sight, opening it, would
+review it: 'This is hill rice. This is rice in the husk. These are mung beans.
+This is black gram. These are sesame seeds. This is husked rice.'
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+In the same way, bhikkhus, a bhikkhu reviews this very body from the soles of
+the feet up and from the hair of the head down, enclosed by skin and full of
+many kinds of unclean things:
 
-This too is how a bhikkhu develops kāyagatā sati.
+'In this body there are head hairs, body hairs, nails, teeth, skin, flesh,
+tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
+intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood, sweat,
+fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Four Elements
 
-Again, a bhikkhu reviews this very body, however it is placed, in terms of
-elements:
+Again, bhikkhus, a bhikkhu reviews this very body, however it is placed and
+however it is positioned, in terms of elements:
 
 'In this body there are the earth element, the water element, the fire element,
 and the air element.'
 
-It is like a skilled butcher or butcher's apprentice who has killed a cow, cut
-it into portions, and sits with them at a crossroads. In the same way, the
-bhikkhu reviews this body in terms of its elements.
+Suppose, bhikkhus, a skilled butcher or butcher's apprentice had killed a cow
+and were sitting at a crossroads with it cut up into portions.
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+In the same way, bhikkhus, a bhikkhu reviews this very body, however it is
+placed and however it is positioned, in terms of elements:
 
-This too is how a bhikkhu develops kāyagatā sati.
+'In this body there are the earth element, the water element, the fire element,
+and the air element.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### What the Body Becomes
 
-Again, suppose a bhikkhu were to see a corpse thrown away in a charnel ground:
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, one day dead, or two days dead, or three days dead, bloated, livid, and
+oozing. They apply it to this very body: 'This body too is of the same nature,
+will become like that, and has not gone beyond it.'
 
-- one, two, or three days dead, bloated, livid, and oozing;
-- being eaten by crows, hawks, vultures, dogs, jackals, or different kinds of
-  creatures;
-- reduced to a skeleton with flesh and blood, held together by tendons;
-- reduced to a fleshless skeleton smeared with blood, held together by tendons;
-- reduced to a bloodless skeleton, held together by tendons;
-- with bones disconnected and scattered in every direction—hand bones here,
-  foot bones there, ankle, shin, thigh, hip, rib, spine, shoulder, neck, jaw,
-  teeth, and skull elsewhere;
-- bones white like shells;
-- bones heaped up, more than a year old;
-- bones rotten and crumbling to dust.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
 
-At each stage they apply what they see to this body: 'This body too is of the
-same nature. It will become like that and has not gone beyond it.'
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
-As they remain heedful, ardent, and committed, thoughts tied to household life
-are given up. With those thoughts gone, the heart settles within, grows quiet,
-becomes single, and is collected.
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, being eaten by crows, or being eaten by hawks, or being eaten by
+vultures, or being eaten by herons, or being eaten by dogs, or being eaten by
+tigers, or being eaten by leopards, or being eaten by jackals, or being eaten by
+various kinds of small creatures. They apply it to this very body: 'This body
+too is of the same nature, will become like that, and has not gone beyond it.'
 
-This too is how a bhikkhu develops kāyagatā sati.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton with flesh and blood, held together by tendons.
+They apply it to this very body: 'This body too is of the same nature, will
+become like that, and has not gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton without flesh, smeared with blood, held together
+by tendons. They apply it to this very body: 'This body too is of the same
+nature, will become like that, and has not gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton without flesh and blood, held together by tendons.
+They apply it to this very body: 'This body too is of the same nature, will
+become like that, and has not gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to bones that are no longer held together, scattered in all
+directions: a hand bone here, a foot bone there, an ankle bone here, a shin bone
+there, a thigh bone here, a hip bone there, a rib here, a back bone there, a
+shoulder bone here, a neck bone there, a jaw bone here, a tooth there, and the
+skull elsewhere. They apply it to this very body: 'This body too is of the same
+nature, will become like that, and has not gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to white bones, the color of shells. They apply it to this very
+body: 'This body too is of the same nature, will become like that, and has not
+gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to bones heaped up, more than a year old. They apply it to this
+very body: 'This body too is of the same nature, will become like that, and has
+not gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to rotten bones, crumbled to powder. They apply it to this very
+body: 'This body too is of the same nature, will become like that, and has not
+gone beyond it.'
+
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The First Mental Theme
 
-Quite secluded from sensuality, secluded from unwholesome things, a bhikkhu
-enters and remains in the first mental theme, with thinking and pondering, and
-with joy and satisfaction born of seclusion.
+Again, bhikkhus, quite secluded from sensuality, secluded from unwholesome
+things, a bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
-They drench, steep, fill, and suffuse this very body with joy and
-satisfaction born of seclusion, so no part of the whole body remains untouched.
+They drench, saturate, fill, and spread this very body with joy and satisfaction
+born of seclusion, so that no part of the whole body is untouched by joy and
+satisfaction born of seclusion.
 
-It is like a skilled bath attendant who sprinkles bath powder with water and
-kneads it until the whole ball is saturated inside and out without dripping.
+Suppose, bhikkhus, a skilled bath attendant or bath attendant's apprentice were
+to pour bath powder into a metal dish and knead it, sprinkling it with water
+again and again, until the ball of bath powder was moist, soaked with moisture,
+and saturated with moisture inside and out, yet not dripping.
 
-As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
-household life are given up. The heart settles within, grows quiet, becomes
-single, and is collected.
+In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
+this very body with joy and satisfaction born of seclusion, so that no part of
+the whole body is untouched by joy and satisfaction born of seclusion.
 
-This too is how a bhikkhu develops kāyagatā sati.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Second Mental Theme
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, a bhikkhu enters and remains in the second mental theme,
-without thinking and pondering, with joy and satisfaction born of
+Again, bhikkhus, with the subsiding of thinking and pondering, with inner
+clarity and singleness of heart, a bhikkhu enters and remains in the second
+mental theme, without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-They fill and suffuse this very body with joy and satisfaction born of
-collectedness, so no part remains untouched.
+They drench, saturate, fill, and spread this very body with joy and satisfaction
+born of collectedness, so that no part of the whole body is untouched by joy and
+satisfaction born of collectedness.
 
-It is like a deep lake fed by a cool spring from within, with no outside inlet
-and no rain. The cool water fills and suffuses the whole lake.
+Suppose, bhikkhus, there were a deep lake with water welling up from below. It
+has no inlet for water in the east, no inlet for water in the west, no inlet for
+water in the north, and no inlet for water in the south, and the sky does not
+send down good rain from time to time. Yet a stream of cool water, welling up
+from that very lake, would drench, saturate, fill, and spread that same lake
+with cool water, so that no part of the whole lake would be untouched by cool
+water.
 
-As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
-household life are given up. The heart settles within, grows quiet, becomes
-single, and is collected.
+In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
+this very body with joy and satisfaction born of collectedness, so that no part
+of the whole body is untouched by joy and satisfaction born of collectedness.
 
-This too is how a bhikkhu develops kāyagatā sati.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Third Mental Theme
 
-With the fading of joy, a bhikkhu remains in dynamic balance,
-remembering and clearly knowing, and experiences satisfaction in the body.
-They enter and remain in the third mental theme, of which the noble ones say:
+Again, bhikkhus, with the fading of joy, a bhikkhu remains in dynamic balance,
+remembering and clearly knowing, and experiences satisfaction in the body. They
+enter and remain in the third mental theme, of which the noble ones say:
 'Someone with dynamic balance and remembering lives in satisfaction.'
 
-They fill and suffuse this very body with satisfaction free of joy, so no
-part remains untouched.
+They drench, saturate, fill, and spread this very body with satisfaction free of
+joy, so that no part of the whole body is untouched by satisfaction free of joy.
 
-It is like blue, red, or white lotuses born and growing underwater. Cool water
-fills and suffuses them from root to tip.
+Suppose, bhikkhus, in a pond of blue, red, or white lotuses, some of the blue,
+red, or white lotuses are born in the water, grow in the water, do not rise
+above the water, and are nourished while submerged. From tip to root they are
+drenched, saturated, filled, and spread with cool water, so that no part of any
+of those blue, red, or white lotuses is untouched by cool water.
 
-As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
-household life are given up. The heart settles within, grows quiet, becomes
-single, and is collected.
+In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
+this very body with satisfaction free of joy, so that no part of the whole body
+is untouched by satisfaction free of joy.
 
-This too is how a bhikkhu develops kāyagatā sati.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Fourth Mental Theme
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, a bhikkhu enters and remains in the fourth
-mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering.
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
-They sit suffusing this very body with a pure and bright mind, so no part of the
-whole body remains untouched.
+They sit spreading a pure and bright heart through this very body, so that no
+part of the whole body is untouched by a pure and bright heart.
 
-It is like a person sitting wrapped from head to foot in a white cloth, with no
-part of the body left uncovered.
+Suppose, bhikkhus, a person were sitting wrapped, head and all, in a white
+cloth, so that no part of the whole body was untouched by the white cloth.
 
-As the bhikkhu remains heedful, ardent, and committed, thoughts tied to
-household life are given up. The heart settles within, grows quiet, becomes
-single, and is collected.
+In the same way, bhikkhus, a bhikkhu sits spreading a pure and bright heart
+through this very body, so that no part of the whole body is untouched by a pure
+and bright heart.
 
-This too is how a bhikkhu develops kāyagatā sati.
+As they remain heedful, ardent, and committed in this way, memories and
+intentions tied to the household life are given up. With their giving up, the
+heart settles within, grows quiet, becomes single, and is collected.
+
+This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### Everything That Supports Knowledge
 
-For anyone who has developed and cultivated kāyagatā sati, every wholesome
-quality that supports knowledge is included within it.
+Bhikkhus, when anyone has developed and cultivated kāyagatā sati, all the
+wholesome qualities that support knowledge are included within it.
 
-It is like encompassing the great ocean in the mind: every small river that
-flows into the ocean is included within it. In the same way, all wholesome
-qualities that support knowledge are included within developed and cultivated
-kāyagatā sati.
+It is like when anyone has encompassed the great ocean with the heart, bhikkhus:
+all the small rivers that flow into the ocean are included within it.
+
+In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, all the wholesome qualities that support knowledge are included within it.
 
 ### Open to Māra—or Not
 
-When someone has not developed and cultivated kāyagatā sati, Māra finds an
-opening and a foothold in them.
+Bhikkhus, when anyone has not developed and cultivated kāyagatā sati, Māra finds
+an opening in them, Māra finds a foothold in them.
 
-It is like throwing a heavy stone into a mound of wet clay: the stone easily
-sinks in. It is like rubbing a dry fire-stick against dry wood: fire easily
-appears. It is like bringing a load of water to an empty jar: there is room to
-pour it in.
+Suppose, bhikkhus, a person were to throw a heavy stone ball into a mound of wet
+clay. What do you think, bhikkhus? Would that heavy stone ball find an opening
+in the mound of wet clay?"
 
-But when someone has developed and cultivated kāyagatā sati, Māra finds no
-opening and no foothold in them.
+"Yes, Bhante."
 
-It is like throwing a light ball of thread at a solid hardwood door: it cannot
-sink in. It is like rubbing a fire-stick against wet, sappy wood: no fire
-appears. It is like bringing more water to a jar already full to the brim:
-there is nowhere to pour it.
+"In the same way, bhikkhus, when anyone has not developed and cultivated
+kāyagatā sati, Māra finds an opening in them, Māra finds a foothold in them.
+
+Suppose, bhikkhus, there were a dry, sapless piece of wood. Then a person comes
+along with an upper fire-stick, thinking: 'I will light a fire. I will make heat
+appear.' What do you think, bhikkhus? Rubbing that dry, sapless piece of wood
+with the upper fire-stick, could that person light a fire and make heat appear?"
+
+"Yes, Bhante."
+
+"In the same way, bhikkhus, when anyone has not developed and cultivated
+kāyagatā sati, Māra finds an opening in them, Māra finds a foothold in them.
+
+Suppose, bhikkhus, a water jar, empty and hollow, were placed on a stand. Then a
+person comes along with a load of water. What do you think, bhikkhus? Could that
+person pour the water in?"
+
+"Yes, Bhante."
+
+"In the same way, bhikkhus, when anyone has not developed and cultivated
+kāyagatā sati, Māra finds an opening in them, Māra finds a foothold in them.
+
+But, bhikkhus, when anyone has developed and cultivated kāyagatā sati, Māra
+finds no opening in them, Māra finds no foothold in them.
+
+Suppose, bhikkhus, a person were to throw a light ball of thread at a door panel
+made entirely of heartwood. What do you think, bhikkhus? Would that light ball
+of thread find an opening in the door panel made entirely of heartwood?"
+
+"No, Bhante."
+
+"In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, Māra finds no opening in them, Māra finds no foothold in them.
+
+Suppose, bhikkhus, there were a wet, sappy piece of wood. Then a person comes
+along with an upper fire-stick, thinking: 'I will light a fire. I will make heat
+appear.' What do you think, bhikkhus? Rubbing that wet, sappy piece of wood with
+the upper fire-stick, could that person light a fire and make heat appear?"
+
+"No, Bhante."
+
+"In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, Māra finds no opening in them, Māra finds no foothold in them.
+
+Suppose, bhikkhus, a water jar, full of water to the brim so that crows could
+drink from it, were placed on a stand. Then a person comes along with a load of
+water. What do you think, bhikkhus? Could that person pour the water in?"
+
+"No, Bhante."
+
+"In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, Māra finds no opening in them, Māra finds no foothold in them.
 
 ### A Workable Heart
 
-When someone has developed and cultivated kāyagatā sati, they can turn the
-heart toward anything that can be directly known and realized. Whenever the
-necessary basis is present, they become capable of witnessing it directly.
+Bhikkhus, when anyone has developed and cultivated kāyagatā sati, then whatever
+thing can be realized by direct knowledge, if they turn the heart toward
+realizing it by direct knowledge, they become capable of witnessing it for
+themselves, whenever there is a basis for it.
 
-It is like a full water jar: a strong person can tip it in any direction and
-water flows. It is like a square pond full to the brim: open the bank on any
-side and water flows. It is like a well-trained chariot standing on level
-ground: a skilled driver takes the reins and goes forward or back wherever
-they choose.
+Suppose, bhikkhus, a water jar, full of water to the brim so that crows could
+drink from it, were placed on a stand. If a strong person tipped it in any
+direction, would water come out?"
+
+"Yes, Bhante."
+
+"In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, then whatever thing can be realized by direct knowledge, if they turn the
+heart toward realizing it by direct knowledge, they become capable of witnessing
+it for themselves, whenever there is a basis for it.
+
+Suppose, bhikkhus, there were a square pond on level ground, closed in by banks,
+full of water to the brim so that crows could drink from it. If a strong person
+opened the bank on any side, would water come out?"
+
+"Yes, Bhante."
+
+"In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, then whatever thing can be realized by direct knowledge, if they turn the
+heart toward realizing it by direct knowledge, they become capable of witnessing
+it for themselves, whenever there is a basis for it.
+
+Suppose, bhikkhus, a chariot harnessed to thoroughbreds were standing on good
+ground at a crossroads, with the goad lying ready. A skilled trainer, a
+charioteer who tames horses, would climb up, take the reins in the left hand and
+the goad in the right hand, and drive out and back, wherever they wished and
+whichever way they wished.
+
+In the same way, bhikkhus, when anyone has developed and cultivated kāyagatā
+sati, then whatever thing can be realized by direct knowledge, if they turn the
+heart toward realizing it by direct knowledge, they become capable of witnessing
+it for themselves, whenever there is a basis for it.
 
 ### Ten Benefits
 
-When kāyagatā sati has been practiced, developed, cultivated, made a vehicle
-and a basis, maintained, consolidated, and properly undertaken, ten benefits
-can be expected.
+When kāyagatā sati has been practiced, developed, cultivated, made a vehicle,
+made a basis, maintained, consolidated, and properly undertaken, bhikkhus, ten
+benefits can be expected.
 
-1. A bhikkhu can endure discontent and attraction. They overcome discontent
-   when it arises instead of being overcome by it.
-2. They can endure fear and dread. They overcome fear and dread when it arises
-   instead of being overcome by it.
-3. They can endure cold and heat, hunger and thirst, flies and mosquitoes,
-   wind, sun, and creeping things. They can endure harsh and unwelcome speech
-   and painful bodily feelings that are sharp, severe, unpleasant, and even
-   life-threatening.
-4. They can readily enter the four mental themes—higher states of mind that
-   provide a satisfying way of living in this very life.
-5. They can wield many kinds of psychic power: becoming one from many and many
-   from one, appearing and disappearing, passing through barriers, moving
-   through earth or water, walking on water, flying through the sky, touching
-   the sun and moon, and exercising bodily mastery as far as the Brahmā worlds.
-6. With the divine ear, purified and beyond the human, they hear human and
-   divine sounds, whether far or near.
-7. They encompass the hearts of others with their own and know a heart with or
-   without passion, aversion, or delusion; contracted or distracted; expansive
-   or unexpansive; surpassable or unsurpassable; collected or uncollected; released
-   or unreleased.
-8. They recollect many past lives, from one or two births through many eons of
-   world-contraction and expansion, remembering their circumstances and how
-   they passed from one life to another.
-9. With the divine eye, purified and beyond the human, they see beings passing
-   away and reappearing, low and high, beautiful and ugly, in good and bad
-   destinations, and understand how beings move on according to their actions.
-10. With the outflows worn away, they realize and enter the release of heart
-    and release through discernment in this very life by their own higher
-    knowing.
+1. They can endure discontent and delight, and discontent does not overcome
+   them. They live having overcome any discontent that arises.
+2. They can endure fear and dread, and fear and dread do not overcome them. They
+   live having overcome any fear and dread that arise.
+3. They patiently endure cold and heat, hunger and thirst, and the touch of
+   flies, mosquitoes, wind, sun, and creeping things. They patiently endure
+   harsh and unwelcome words. They are the kind of person who bears bodily
+   feelings that arise, painful, severe, sharp, bitter, unpleasant,
+   disagreeable, and life-threatening.
+4. They gain the four mental themes, which belong to the higher heart and are a
+   satisfying way of living in this very life, as they wish, without trouble and
+   without difficulty.
+5. They wield many kinds of psychic power. From one, they become many; from
+   many, they become one. They appear and disappear. They go unhindered through
+   walls, ramparts, and mountains, as if through space. They dive in and out of
+   the earth, as if it were water. They walk on water without sinking, as if it
+   were land. They fly cross-legged through the sky, like a bird. They touch and
+   stroke with the hand the sun and the moon, so mighty and powerful. They
+   exercise mastery with the body as far as the Brahmā world.
+6. With the divine ear, purified and beyond the human, they hear both kinds of
+   sounds, divine and human, whether far or near.
+7. They discern the hearts of other beings and other individuals by encompassing
+   them with their own heart. They discern a heart with passion as 'a heart with
+   passion.' They discern a heart without passion as 'a heart without passion.'
+   They discern a heart with aversion as 'a heart with aversion.' They discern a
+   heart without aversion as 'a heart without aversion.' They discern a heart
+   with delusion as 'a heart with delusion.' They discern a heart without
+   delusion as 'a heart without delusion.' They discern a contracted heart as 'a
+   contracted heart.' They discern a scattered heart as 'a scattered heart.'
+   They discern an expanded heart as 'an expanded heart.' They discern an
+   unexpanded heart as 'an unexpanded heart.' They discern a surpassable heart
+   as 'a surpassable heart.' They discern an unsurpassable heart as 'an
+   unsurpassable heart.' They discern a collected heart as 'a collected heart.'
+   They discern an uncollected heart as 'an uncollected heart.' They discern a
+   released heart as 'a released heart.' They discern an unreleased heart as 'an
+   unreleased heart.'
+8. They recollect many kinds of past lives: one birth, two births, three births,
+   four births, five births, ten births, twenty births, thirty births, forty
+   births, fifty births, a hundred births, a thousand births, a hundred thousand
+   births; many eons of world-contraction, many eons of world-expansion, many
+   eons of world-contraction and expansion. 'There I had such a name, such a
+   clan, such an appearance, such food, such an experience of pleasure and pain,
+   and such an end of life. Passing away from there, I reappeared elsewhere.
+   There too I had such a name, such a clan, such an appearance, such food, such
+   an experience of pleasure and pain, and such an end of life. Passing away
+   from there, I reappeared here.' That is how they recollect many kinds of past
+   lives, with aspects and particulars.
+9. With the purified divine eye, beyond the human, they see beings passing away
+   and reappearing, low and high, beautiful and ugly, in good destinations and
+   bad destinations, and they understand them as moving on according to their
+   actions.
+10. With the wearing away of the outflows, they realize for themselves with
+    direct knowledge the release of heart and release through discernment, both
+    free of outflows, and they enter and live in it in this very life.
 
-These are the ten benefits that can be expected when kāyagatā sati has been
-practiced, developed, cultivated, made a vehicle and a basis, maintained,
-consolidated, and properly undertaken."
+When kāyagatā sati has been practiced, developed, cultivated, made a vehicle,
+made a basis, maintained, consolidated, and properly undertaken, bhikkhus, these
+ten benefits can be expected."
 
-That is what the Buddha said. The bhikkhus were satisfied and delighted in his
-words.
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
 
-The ninth discourse, Kāyagatāsati Sutta, is finished.
+The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (34)</summary>
+<summary>Words used in this translation (35)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
 <dt><dfn>aversion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
-<dt><dfn>becoming</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>birth</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
@@ -355,8 +592,6 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>mental theme</dfn></dt>
@@ -381,6 +616,8 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 <dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wearing away</dfn></dt>
+<dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>world</dfn></dt>
@@ -393,7 +630,7 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `cd439375`
+- **Text last revised:** 2026-12-25 · body version `857ebba5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -411,9 +648,10 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
-*[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
@@ -428,7 +666,6 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
@@ -441,5 +678,6 @@ The ninth discourse, Kāyagatāsati Sutta, is finished.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 12.2 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 12.2 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 347 Pali words.
 - Control surface: the repository's current term policy, especially
   `paticcasamuppada`, `paccaya`, `nirodha`, `avijja`, `sankhara`, `vinnana`,
   `namarupa`, `salayatana`, `phassa`, `vedana`, `tanha`, `upadana`, `bhava`,
@@ -107,6 +110,22 @@ translation choices, source-audit calls, and edition notes that govern it.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The VRI text only names Sāvatthī. `So I heard`, the address to the bhikkhus,
+  and the closing lines about the glad bhikkhus are gone, because this discourse
+  does not have them.
+- `Āyatanānaṃ paṭilābho` is `obtaining of the sense gates`. It had been
+  `obtaining of the fields`. `Nibbatti` is new: `coming to be`.
+- The three kinds of `saṅkhāra` are `what puts the body together`, `what puts
+  speech together`, and `what puts the heart together`, the house terms.
+- In the list `soka, parideva, dukkha, domanassa, upāyāsa`, `dukkha` is `pain`,
+  because MN 141 defines it there as bodily pain. It had been `dissatisfaction`.
+- `Bhikkhus` is back wherever the Buddha says it, and the closing line is
+  translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -114,8 +133,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Review result: the opening exchange, short definitions, and list structure
   keep the analysis usable when heard; the forward and reverse governed
   chains remain unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

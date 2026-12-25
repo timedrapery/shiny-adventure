@@ -48,10 +48,8 @@ and by mind.
 
 Because of the ill will element, recognition of ill will arises. Because of
 recognition of ill will, an attitude of ill will arises. Because of an
-attitude of ill will, desire for ill will arises. Because of desire for ill
-will, fever for ill will arises. Because of fever for ill will, a search for
-ill will arises. Bhikkhus, an unlearned ordinary person, searching for ill
-will, practices wrongly in three ways: by body, by speech, and by mind.
+attitude of ill will, desire for ill will arises. Because of desire for ill will, fever for ill will arises. Because of fever for ill will, a search for
+ill will arises. Bhikkhus, an unlearned ordinary person, searching for ill will, practices wrongly in three ways: by body, by speech, and by mind.
 
 Because of the harming element, recognition of harming arises. Because of
 recognition of harming, an attitude of harming arises. Because of an attitude
@@ -63,7 +61,7 @@ wrongly in three ways: by body, by speech, and by mind.
 Bhikkhus, suppose a man dropped a burning grass torch into a dry thicket of
 grass and did not quickly put it out with his hands and feet. Then, bhikkhus,
 the creatures that live in the grass and wood would meet with calamity and
-disaster. In the same way, bhikkhus, when any ascetic or brahmin does not
+disaster. In the same way, bhikkhus, when any renunciant or brahmin does not
 quickly abandon an unbalanced recognition that has arisen, does not dispel it,
 end it, and bring it to non-being, then in this very life they live in
 dissatisfaction, with vexation, distress, and fever, and when the body breaks
@@ -107,7 +105,7 @@ speech, and by mind.
 Bhikkhus, suppose a man dropped a burning grass torch into a dry thicket of
 grass and quickly put it out with his hands and feet. Then, bhikkhus, the
 creatures that live in the grass and wood would not meet with calamity and
-disaster. In the same way, bhikkhus, when any ascetic or brahmin quickly
+disaster. In the same way, bhikkhus, when any renunciant or brahmin quickly
 abandons an unbalanced recognition that has arisen, dispels it, ends it, and
 brings it to non-being, then in this very life they live at ease, without
 vexation, distress, or fever, and when the body breaks up, after death, a good
@@ -146,7 +144,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn14-12-sanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `b71a6f58`
+- **Text last revised:** 2026-12-25 · body version `aff93e0a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2014.12) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

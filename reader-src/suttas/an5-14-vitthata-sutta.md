@@ -7,7 +7,7 @@
 
 *AN 5.14, the Vitthata Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 400 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 628 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,82 +32,106 @@ and leads to the end of dissatisfaction.
 
 ### The Five Strengths
 
-"Bhikkhus, there are these five strengths.
-
-What five? The confidence strength, the energy strength, the remembering
-strength, the collectedness strength, and the discernment strength.
+"There are these five strengths, bhikkhus. What five? The confidence strength,
+the energy strength, the remembering strength, the collectedness strength, and
+the discernment strength.
 
 ### The Confidence Strength
 
-And what is the confidence strength, bhikkhus?
+And what, bhikkhus, is the confidence strength?
 
-A noble disciple has confidence. They place confidence in the awakening of the
-Tathāgata: 'So indeed is the Buddha — an arahant, perfectly and fully awakened,
-accomplished in knowledge and conduct, well-departed, knower of the world,
-unsurpassed guide for those to be tamed, teacher of gods and humans, awakened,
-blessed.'
+Here, bhikkhus, a noble disciple has confidence. They place confidence in the
+awakening of the Tathāgata: 'That Blessed One is the arahant, the fully awakened
+Buddha, accomplished in knowledge and conduct, holy, knower of the world,
+unsurpassed guide for those fit for training, teacher of gods and humans,
+awakened, blessed.'
 
-Bhikkhus, this is called the confidence strength.
+This, bhikkhus, is called the confidence strength.
 
 ### The Energy Strength
 
-And what is the energy strength, bhikkhus?
+And what, bhikkhus, is the energy strength?
 
-A noble disciple lives with aroused energy for the abandoning of unwholesome
-qualities and the taking up of wholesome qualities — steadfast, firm in
-exertion, not putting down the burden with respect to wholesome qualities.
+Here, bhikkhus, a noble disciple lives with energy aroused for giving up
+unwholesome qualities and for taking up wholesome qualities. They are strong,
+firm in effort, and do not put down the burden with regard to wholesome
+qualities.
 
-Bhikkhus, this is called the energy strength.
+They generate wise wanting so that unarisen harmful, unwholesome qualities do
+not arise; they make an effort, arouse energy, take hold of the heart, and exert
+themselves.
+
+They generate wise wanting so that arisen harmful, unwholesome qualities are
+given up; they make an effort, arouse energy, take hold of the heart, and exert
+themselves.
+
+They generate wise wanting so that unarisen wholesome qualities arise; they make
+an effort, arouse energy, take hold of the heart, and exert themselves.
+
+They generate wise wanting so that arisen wholesome qualities remain, do not
+fade, grow, expand, develop, and come to fulfillment; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
+
+This, bhikkhus, is called the energy strength.
 
 ### The Remembering Strength
 
-And what is the remembering strength, bhikkhus?
+And what, bhikkhus, is the remembering strength?
 
-A noble disciple remembers. They have the highest carefulness in remembering,
-and they recall and call to mind what was done and said long ago.
+Here, bhikkhus, a noble disciple remembers. They have the highest carefulness in
+remembering, and they recall and call to mind what was done long ago and what
+was said long ago.
 
-Bhikkhus, this is called the remembering strength.
+They remain observing the body in relation to the body, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing feeling in relation to feeling, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing things among things, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside.
+
+This, bhikkhus, is called the remembering strength.
 
 ### The Collectedness Strength
 
-And what is the collectedness strength, bhikkhus?
+And what, bhikkhus, is the collectedness strength?
 
-A noble disciple, quite secluded from sensuality, secluded from unwholesome
-things, enters and remains in the first mental theme, with thinking and
-pondering, and with joy and satisfaction born of seclusion.
+Here, bhikkhus, a noble disciple, quite secluded from sensuality, secluded from
+unwholesome things, enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, they enter and remain in the second mental theme, without
-thinking and pondering, with joy and satisfaction born of collectedness.
+With the subsiding of thinking and pondering, with inner clarity and singleness of heart, they enter and remain in the second mental theme, without thinking and pondering, with joy and satisfaction born of collectedness.
 
-With the fading of joy, they remain in dynamic balance, remembering and
-clearly knowing, and experience satisfaction in the body. They enter and
-remain in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+With the fading of joy, they remain in dynamic balance, remembering and clearly knowing, and experience satisfaction in the body. They enter and remain in the
+third mental theme, of which the noble ones say: 'Someone with dynamic balance
+and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
-Bhikkhus, this is called the collectedness strength.
+This, bhikkhus, is called the collectedness strength.
 
 ### The Discernment Strength
 
-And what is the discernment strength, bhikkhus?
+And what, bhikkhus, is the discernment strength?
 
-A noble disciple discerns. They have the discernment that leads to arising and
-passing away — noble, penetrating, rightly leading to the wearing away of
-dissatisfaction.
+Here, bhikkhus, a noble disciple has discernment. They have the discernment that
+sees arising and passing away, noble and penetrating, rightly leading to the
+wearing away of dissatisfaction.
 
-Bhikkhus, this is called the discernment strength.
+This, bhikkhus, is called the discernment strength.
 
-Bhikkhus, these are the five strengths."
+These, bhikkhus, are the five strengths."
 
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (29)</summary>
+<summary>Words used in this translation (34)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -115,6 +139,8 @@ The fourth discourse is finished.
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>Blessed One</dfn></dt>
+<dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
@@ -123,6 +149,8 @@ The fourth discourse is finished.
 <dd>The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.</dd>
 <dt><dfn>clarity</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; — seeing without the confusion and distortion that drive harmful action.</dd>
+<dt><dfn>clear knowing</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
 <dt><dfn>clearly knowing</dfn></dt>
 <dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>collectedness</dfn></dt>
@@ -137,10 +165,14 @@ The fourth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
+<dt><dfn>feeling</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five strengths</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pañca balāni&quot; — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
+<dt><dfn>heart</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>mental theme</dfn></dt>
@@ -165,6 +197,8 @@ The fourth discourse is finished.
 <dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise wanting</dfn></dt>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. When the same Pali word, chanda, is unwholesome, the page says desire.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -175,7 +209,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-14-vitthata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `2d5d3e44`
+- **Text last revised:** 2026-12-25 · body version `d7db6169`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.14) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -194,10 +228,12 @@ The fourth discourse is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
+*[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
 *[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
@@ -205,8 +241,10 @@ The fourth discourse is finished.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five strengths]: This project's rendering of "pañca balāni" — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
+*[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
@@ -219,4 +257,5 @@ The fourth discourse is finished.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wise wanting]: Wanting something you can have right now, such as a wholesome state of heart. When the same Pali word, chanda, is unwholesome, the page says desire.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

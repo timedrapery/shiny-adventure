@@ -7,7 +7,7 @@
 
 *SN 47.20, the Janapadakalyāṇī Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 276 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 273 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -39,7 +39,7 @@ town named Sedaka. There the Buddha addressed the bhikkhus:
 
 "Bhikkhus!"
 
-"Bhante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, suppose a great crowd gathered, saying, 'The most beautiful girl
 in the land! The most beautiful girl in the land!' And that most beautiful
@@ -48,11 +48,11 @@ beautiful girl in the land is dancing and singing!', an even greater crowd
 gathered.
 
 Then a man came along who wanted to live and did not want to die, who wanted
-to be happy and recoiled from pain. Someone said to him: 'Mister, you must
-carry this bowl of oil, filled to the brim, between the great crowd and the
-most beautiful girl in the land. A man with a raised sword will follow right
-behind you. Wherever you spill even a little of it, right there he will cut
-off your head.'
+satisfaction and recoiled from pain. Someone said to him: 'Mister, you must
+carry this bowl of oil, filled to the brim, between the great crowd and the most
+beautiful girl in the land. A man with a raised sword will follow right behind
+you. Wherever you spill even a little of it, right there he will cut off your
+head.'
 
 What do you think, bhikkhus? Would that man stop paying attention to that
 bowl of oil and let himself be heedless about things outside?"
@@ -72,7 +72,7 @@ and properly undertake it.' That is how you should train."
 The tenth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (3)</summary>
+<summary>Words used in this translation (4)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -80,6 +80,8 @@ The tenth discourse is finished.
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 </dl>
 </details>
 
@@ -88,7 +90,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn47-20-janapadakalyani-sutta-notes.md)
-- **Text last revised:** 2026-12-18 · body version `ae6d2e97`
+- **Text last revised:** 2026-12-25 · body version `f94c8e9f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2047.20) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -107,3 +109,4 @@ The tenth discourse is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

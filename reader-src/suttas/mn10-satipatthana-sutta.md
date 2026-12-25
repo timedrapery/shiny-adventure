@@ -7,7 +7,7 @@
 
 *MN 10, the Satipaṭṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,840 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 62 min · 11,049 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -30,7 +30,7 @@ rewards reading straight through.
 
 So I heard.
 
-At one time the Buddha was staying among the Kurus, at their town of
+At one time the Buddha was staying among the Kurus, at a Kuru town named
 Kammāsadhamma.
 
 There the Buddha addressed the bhikkhus: "Bhikkhus."
@@ -43,36 +43,36 @@ The Buddha said this:
 
 "Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of
-remembering.
+right way, for directly realizing nibbāna: the four establishments of remembering.
 
-And what four?
+What four?
 
-A bhikkhu remains observing the body in relation to the body, ardent, with
-clear knowing, with remembering, and with coveting and distress about the world
-put aside.
+Here, bhikkhus, a bhikkhu remains observing the body in relation to the body,
+ardent, with clear knowing, with remembering, and with coveting and distress
+about the world put aside.
 
-They remain observing feeling in relation to feeling, ardent,
-with clear knowing, with remembering, and with coveting and distress about the
-world put aside.
+They remain observing feeling in relation to feeling, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
 
-They remain observing the heart in relation to the heart, ardent, with clear
-knowing, with remembering, and with coveting and distress about the world put
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
 aside.
 
 They remain observing things among things, ardent, with clear knowing, with
 remembering, and with coveting and distress about the world put aside."
 
+The summary is finished.
+
 ### Contemplation of Body
 
 #### Breathing
 
-"And how does a bhikkhu remain observing the body in relation to the body?
+"And how, bhikkhus, does a bhikkhu remain observing the body in relation to the
+body?
 
-A bhikkhu goes to the wilderness, or to the root of a tree, or to an empty hut.
-They sit down, fold their legs crosswise, set their body upright, and set
-remembering to the fore. They breathe in remembering the Dhamma; they breathe
-out remembering the Dhamma.
+Here, bhikkhus, a bhikkhu goes to the wilderness, or to the root of a tree, or
+to an empty hut. They sit down, fold their legs crosswise, set their body
+upright, and set remembering to the fore. They breathe in remembering the
+Dhamma; they breathe out remembering the Dhamma.
 
 Breathing in long, they know: 'I breathe in long.' Breathing out long, they
 know: 'I breathe out long.'
@@ -87,11 +87,10 @@ They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
 Just as a skilled turner or a turner's apprentice, when making a long turn,
-knows 'I am making a long turn,' and when making a short turn, knows 'I am
-making a short turn,' in the same way:
-
-breathing in long, they know: 'I breathe in long.' Breathing out long, they
-know: 'I breathe out long.'
+knows: 'I am making a long turn,' and when making a short turn, knows: 'I am
+making a short turn,' in the same way, bhikkhus, when breathing in long, a
+bhikkhu knows: 'I breathe in long.' Breathing out long, they know: 'I breathe
+out long.'
 
 Breathing in short, they know: 'I breathe in short.' Breathing out short, they
 know: 'I breathe out short.'
@@ -102,350 +101,1165 @@ They train: 'Breathing in, I will experience the whole body.' They train:
 They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
-Then they remain observing the body as internal, observing the body as
+In this way, they remain observing the body as internal, observing the body as
 external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
-present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not grasp at anything in the world."
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on breathing is finished.
 
 #### Postures
 
-"Again, a bhikkhu knows 'I am walking' when walking, 'I am standing' when
-standing, 'I am sitting' when sitting, and 'I am lying down' when lying down.
-Or however the body is placed, they know it that way.
+"Again, bhikkhus, a bhikkhu knows 'I am walking' when walking, 'I am standing'
+when standing, 'I am sitting' when sitting, and 'I am lying down' when lying
+down. Or however the body is placed, they know it that way.
 
-Then they remain observing the body as internal, observing the body as
+In this way, they remain observing the body as internal, observing the body as
 external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
-present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not grasp at anything in the world."
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on the postures is finished.
 
 #### Clear Knowing in Activities
 
-"Again, a bhikkhu acts with clear knowing when going forward and coming back,
-when looking ahead and looking away, when bending and stretching, when
-carrying robe and bowl, when eating, drinking, chewing, and tasting, when
-urinating and defecating, when walking, standing, sitting, falling asleep,
-waking, speaking, and keeping silent.
+"Again, bhikkhus, a bhikkhu acts with clear knowing when going forward and
+coming back. They act with clear knowing when looking ahead and looking away.
+They act with clear knowing when bending and stretching. They act with clear knowing when carrying outer robe, bowl, and robes. They act with clear knowing
+when eating, drinking, chewing, and tasting. They act with clear knowing when
+urinating and defecating. They act with clear knowing when walking, standing,
+sitting, falling asleep, waking, speaking, and keeping silent.
 
-[The same body refrain follows here: internal, external, and both; arising,
-vanishing, and both; 'There is body,' just enough for knowing and remembering;
-without depending on anything and without grasping at anything in the world.]"
-
-#### Reviewing the Body
-
-"Again, a bhikkhu reviews this very body from the soles of the feet up, and
-from the hair of the head down, enclosed by skin and full of many kinds of
-unclean things:
-
-'In this body there are head hairs, body hairs, nails, teeth, skin, flesh,
-tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
-intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood,
-sweat, fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
-
-Suppose there were a bag with openings at both ends, full of different kinds of
-grain. A person with good sight might open it and review it like this: 'These
-are hill-rice, these are ordinary rice grains, these are mung beans, these are
-peas, these are sesame seeds, these are rice grains.' In the same way, a
-bhikkhu reviews this very body from the soles of the feet up, and from the hair
-of the head down, enclosed by skin and full of many kinds of unclean things:
-
-'In this body there are head hairs, body hairs ... and urine.'
-
-[The same body refrain follows here.]"
-
-#### The Elements
-
-"Again, a bhikkhu reviews this very body, however it is placed, however it is
-set, in terms of elements:
-
-'In this body there are the earth element, the water element, the fire
-element, and the air element.'
-
-Just as a skilled butcher or a butcher's apprentice might kill a cow and sit at
-a crossroads with it cut up into pieces, in the same way a bhikkhu reviews this
-very body, however it is placed, however it is set, in terms of elements:
-
-'In this body there are the earth element, the water element, the fire
-element, and the air element.'
-
-[The same body refrain follows here.]"
-
-#### Charnel Ground Reflections
-
-"Again, suppose a bhikkhu were to see a corpse thrown away in a charnel ground:
-
-- one day, two days, or three days dead, bloated, livid, and oozing;
-- being eaten by crows, hawks, vultures, dogs, jackals, or different kinds of
-  creatures;
-- reduced to a skeleton with flesh and blood, held together by tendons;
-- reduced to a fleshless skeleton smeared with blood, held together by
-  tendons;
-- reduced to a bloodless skeleton, held together by tendons;
-- with bones disconnected and scattered in all directions;
-- bones white like shells;
-- bones heaped up, more than a year old;
-- bones rotten and crumbling to dust.
-
-They apply it to this very body like this: 'This body too is of the same
-nature, will become like that, and has not gone beyond it.'
-
-Then they remain observing the body as internal, observing the body as
+In this way, they remain observing the body as internal, observing the body as
 external, and observing the body as both internal and external. They remain
 observing arising qualities in the body, vanishing qualities in the body, and
 both arising and vanishing qualities in the body. Or remembering is simply
-present: 'There is body,' just enough for knowing and for remembering. They
-stay without depending on anything and do not grasp at anything in the world.
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
 
-That is how a bhikkhu remains observing the body in relation to the body."
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on clear knowing is finished.
+
+#### Reviewing the Body
+
+"Again, bhikkhus, a bhikkhu reviews this very body from the soles of the feet
+up, and from the hair of the head down, enclosed by skin and full of many kinds
+of unclean things:
+
+'In this body there are head hairs, body hairs, nails, teeth, skin, flesh,
+tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
+intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood, sweat,
+fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
+
+Suppose, bhikkhus, there were a bag with openings at both ends, full of
+different kinds of grain: hill rice, rice in the husk, mung beans, black gram,
+sesame seeds, and husked rice. A person with good eyesight might open it and
+review it like this: 'This is hill rice, this is rice in the husk, these are
+mung beans, this is black gram, these are sesame seeds, this is husked rice.' In
+the same way, bhikkhus, a bhikkhu reviews this very body from the soles of the
+feet up, and from the hair of the head down, enclosed by skin and full of many
+kinds of unclean things:
+
+'In this body there are head hairs, body hairs, nails, teeth, skin, flesh,
+tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
+intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood, sweat,
+fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on attending to what is repulsive is finished.
+
+#### The Elements
+
+"Again, bhikkhus, a bhikkhu reviews this very body, however it is placed,
+however it is set, in terms of elements:
+
+'In this body there are the earth element, the water element, the fire element,
+and the air element.'
+
+Just as a skilled butcher or a butcher's apprentice might kill a cow and sit at
+a crossroads with it cut up into pieces, in the same way, bhikkhus, a bhikkhu
+reviews this very body, however it is placed, however it is set, in terms of
+elements:
+
+'In this body there are the earth element, the water element, the fire element,
+and the air element.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on attending to the elements is finished.
+
+#### Charnel Ground Reflections
+
+"Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a
+charnel ground, one day dead, or two days dead, or three days dead, bloated,
+livid, and oozing. They apply it to this very body: 'This body too is of the
+same nature, will become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, being eaten by crows, or being eaten by hawks, or being eaten by
+vultures, or being eaten by herons, or being eaten by dogs, or being eaten by
+tigers, or being eaten by leopards, or being eaten by jackals, or being eaten by
+various kinds of small creatures. They apply it to this very body: 'This body
+too is of the same nature, will become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton with flesh and blood, held together by tendons.
+They apply it to this very body: 'This body too is of the same nature, will
+become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton without flesh, smeared with blood, held together
+by tendons. They apply it to this very body: 'This body too is of the same
+nature, will become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to a skeleton without flesh and blood, held together by tendons.
+They apply it to this very body: 'This body too is of the same nature, will
+become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to bones that are no longer held together, scattered in all
+directions: a hand bone here, a foot bone there, an ankle bone here, a shin bone
+there, a thigh bone here, a hip bone there, a rib here, a back bone there, a
+shoulder bone here, a neck bone there, a jaw bone here, a tooth there, and the
+skull elsewhere. They apply it to this very body: 'This body too is of the same
+nature, will become like that, and has not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to white bones, the color of shells. They apply it to this very
+body: 'This body too is of the same nature, will become like that, and has not
+gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to bones heaped up, more than a year old. They apply it to this
+very body: 'This body too is of the same nature, will become like that, and has
+not gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body.
+
+Again, bhikkhus, suppose a bhikkhu were to see a corpse thrown away in a charnel
+ground, reduced to rotten bones, crumbled to powder. They apply it to this very
+body: 'This body too is of the same nature, will become like that, and has not
+gone beyond it.'
+
+In this way, they remain observing the body as internal, observing the body as
+external, and observing the body as both internal and external. They remain
+observing arising qualities in the body, vanishing qualities in the body, and
+both arising and vanishing qualities in the body. Or remembering is simply
+present: 'There is body,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing the body in relation to
+the body."
+
+The section on the nine charnel-ground reflections is finished. The fourteen
+contemplations of the body are finished.
 
 ### Contemplation of Feeling
 
-"And how does a bhikkhu remain observing feeling in relation to feeling?
+"And how, bhikkhus, does a bhikkhu remain observing feeling in relation to
+feeling?
 
-When a bhikkhu feels pleasant feeling, they know: 'I feel pleasant feeling.'
-When they feel unpleasant feeling, they know: 'I feel unpleasant feeling.'
-When they
-feel mixed feeling, they know: 'I feel mixed feeling.'
+Here, bhikkhus, when a bhikkhu feels pleasant feeling, they know: 'I feel
+pleasant feeling.' When they feel unpleasant feeling, they know: 'I feel
+unpleasant feeling.' When they feel a feeling that is neither unpleasant nor pleasant, they know: 'I feel a feeling that is neither unpleasant nor pleasant.'
 
 When they feel worldly pleasant feeling, they know: 'I feel worldly pleasant
 feeling.' When they feel unworldly pleasant feeling, they know: 'I feel
 unworldly pleasant feeling.'
 
-When they feel worldly unpleasant feeling, they know: 'I feel worldly
-unpleasant
+When they feel worldly unpleasant feeling, they know: 'I feel worldly unpleasant
 feeling.' When they feel unworldly unpleasant feeling, they know: 'I feel
 unworldly unpleasant feeling.'
 
-When they feel worldly mixed feeling, they know: 'I feel worldly mixed
-feeling.' When they feel unworldly mixed feeling, they know: 'I feel unworldly
-mixed feeling.'
+When they feel worldly feeling that is neither unpleasant nor pleasant, they
+know: 'I feel worldly feeling that is neither unpleasant nor pleasant.' When
+they feel unworldly feeling that is neither unpleasant nor pleasant, they know:
+'I feel unworldly feeling that is neither unpleasant nor pleasant.'
 
-Then they remain observing feeling as internal, observing feeling as external,
-and observing feeling as both internal and
-external. They remain observing arising qualities in feeling, vanishing
-qualities in feeling, and both arising and vanishing qualities in feeling. Or
-remembering is simply present: 'There is feeling,' just
-enough for knowing and for remembering. They stay without depending on anything
-and do not grasp at anything in the world.
+In this way, they remain observing feeling as internal, observing feeling as
+external, and observing feeling as both internal and external. They remain
+observing arising qualities in feeling, vanishing qualities in feeling, and both
+arising and vanishing qualities in feeling. Or remembering is simply present:
+'There is feeling,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
 
-That is how a bhikkhu remains observing feeling in relation to feeling."
+This too, bhikkhus, is how a bhikkhu remains observing feeling in relation to
+feeling."
+
+The contemplation of feeling is finished.
 
 ### Contemplation of the Heart
 
-"And how does a bhikkhu remain observing the heart in relation to the
+"And how, bhikkhus, does a bhikkhu remain observing the heart in relation to the
 heart?
 
-A bhikkhu discerns a heart with passion as 'heart with passion.' They discern a
-heart without passion as 'heart without passion.'
+Here, bhikkhus, a bhikkhu discerns a heart with passion as 'heart with passion.'
+They discern a heart without passion as 'heart without passion.'
 
-They discern a heart with aversion as 'heart with aversion.' They
-discern a heart without aversion as 'heart without aversion.'
+They discern a heart with aversion as 'heart with aversion.' They discern a
+heart without aversion as 'heart without aversion.'
 
-They discern a heart with delusion as 'heart with delusion.'
-They discern a heart without delusion as 'heart without
-delusion.'
+They discern a heart with delusion as 'heart with delusion.' They discern a
+heart without delusion as 'heart without delusion.'
 
-They discern a contracted heart as 'contracted heart.' They
-discern a scattered heart as 'scattered heart.'
+They discern a contracted heart as 'contracted heart.' They discern a scattered
+heart as 'scattered heart.'
 
-They discern an expanded heart as 'expanded heart.' They discern
-an unexpanded heart as 'unexpanded heart.'
+They discern an expanded heart as 'expanded heart.' They discern an unexpanded
+heart as 'unexpanded heart.'
 
-They discern a surpassable heart as 'surpassable heart.' They
-discern an unsurpassable heart as 'unsurpassable heart.'
+They discern a surpassable heart as 'surpassable heart.' They discern an
+unsurpassable heart as 'unsurpassable heart.'
 
-They discern a collected heart as 'collected heart.' They discern
-an uncollected heart as 'uncollected heart.'
+They discern a collected heart as 'collected heart.' They discern an uncollected
+heart as 'uncollected heart.'
 
-They discern a released heart as 'released heart.' They discern
-an unreleased heart as 'unreleased heart.'
+They discern a released heart as 'released heart.' They discern an unreleased
+heart as 'unreleased heart.'
 
-Then they remain observing the heart as internal, observing the heart as
-external, and observing the heart as both internal and external.
-They remain observing arising qualities in the heart, vanishing
-qualities in the heart, and both arising and vanishing qualities in the
-heart. Or remembering is simply present: 'There is the heart,'
-just enough for knowing and for remembering. They stay without depending on
-anything and do not grasp at anything in the world.
+In this way, they remain observing the heart as internal, observing the heart as
+external, and observing the heart as both internal and external. They remain
+observing arising qualities in the heart, vanishing qualities in the heart, and
+both arising and vanishing qualities in the heart. Or remembering is simply
+present: 'There is the heart,' just enough for knowing and for remembering. They
+stay without depending on anything and do not grasp at anything in the world.
 
-That is how a bhikkhu remains observing the heart in relation to the
-heart."
+This too, bhikkhus, is how a bhikkhu remains observing the heart in relation to
+the heart."
+
+The contemplation of the heart is finished.
 
 ### Contemplation of Things
 
 #### The Five Hindrances
 
-"And how does a bhikkhu remain observing things among things?
+"And how, bhikkhus, does a bhikkhu remain observing things among things?
 
-A bhikkhu remains observing things among things in the five hindrances.
+Here, bhikkhus, a bhikkhu remains observing things among things in the five hindrances.
 
-And how does a bhikkhu remain observing things among things in the five
-hindrances?
+And how, bhikkhus, does a bhikkhu remain observing things among things in the
+five hindrances?
 
-When wishful thinking—thinking about how you want things to be different from
-how they are right now—is present internally, they discern: 'There is wishful
-thinking in me.' When wishful thinking is absent internally, they discern:
-'There is no wishful thinking in me.' They also discern how unarisen wishful
-thinking arises, how arisen wishful thinking is given up, and how abandoned
-wishful thinking does not arise again in the future.
+Here, bhikkhus, when wishful thinking—thinking about how you want things to be
+different from how they are right now—is present internally, a bhikkhu discerns:
+'There is wishful thinking in me.' When wishful thinking is absent internally,
+they discern: 'There is no wishful thinking in me.' They discern how unarisen
+wishful thinking arises. They discern how arisen wishful thinking is given up.
+They discern how wishful thinking that has been given up does not arise again in
+the future.
 
-When angry thinking is present internally, they discern: 'There is
-angry thinking in me.' When angry thinking is absent internally,
-they discern: 'There is no angry thinking in me.' They also discern how
-unarisen angry thinking arises, how arisen angry thinking is given
-up, and how abandoned angry thinking does not arise again in the future.
+When angry thinking is present internally, they discern: 'There is angry thinking in me.' When angry thinking is absent internally, they discern: 'There
+is no angry thinking in me.' They discern how unarisen angry thinking arises.
+They discern how arisen angry thinking is given up. They discern how angry thinking that has been given up does not arise again in the future.
 
 When depressive thinking is present internally, they discern: 'There is
 depressive thinking in me.' When depressive thinking is absent internally, they
-discern: 'There is no depressive thinking in me.' They also discern how
-unarisen depressive thinking arises, how arisen depressive thinking is given
-up, and how abandoned depressive thinking does not arise again in the future.
+discern: 'There is no depressive thinking in me.' They discern how unarisen
+depressive thinking arises. They discern how arisen depressive thinking is given
+up. They discern how depressive thinking that has been given up does not arise
+again in the future.
 
-When anxious thinking is present internally, they discern: 'There is
-anxious thinking in me.' When anxious thinking is absent internally,
-they discern: 'There is no anxious thinking in me.' They also discern how
-unarisen anxious thinking arises, how arisen anxious thinking is given
-up, and how abandoned anxious thinking does not arise again in the future.
+When anxious thinking is present internally, they discern: 'There is anxious thinking in me.' When anxious thinking is absent internally, they discern:
+'There is no anxious thinking in me.' They discern how unarisen anxious thinking
+arises. They discern how arisen anxious thinking is given up. They discern how
+anxious thinking that has been given up does not arise again in the future.
 
-When doubtful thinking is present internally, they discern: 'There is
-doubtful thinking in me.' When doubtful thinking is absent internally,
-they discern: 'There is no doubtful thinking in me.' They also discern how
-unarisen doubtful thinking arises, how arisen doubtful thinking is
-given up, and how abandoned doubtful thinking does not arise again in the
+When doubtful thinking is present internally, they discern: 'There is doubtful thinking in me.' When doubtful thinking is absent internally, they discern:
+'There is no doubtful thinking in me.' They discern how unarisen doubtful thinking arises. They discern how arisen doubtful thinking is given up. They
+discern how doubtful thinking that has been given up does not arise again in the
 future.
 
-Then they remain observing things as internal, observing things as external,
-and observing things as both internal and external. They remain observing
-arising qualities in things, vanishing qualities in things, and both arising
-and vanishing qualities in things. Or remembering is simply present: 'There
-are things,' just enough for knowing and for remembering. They stay without
-depending on anything and do not grasp at anything in the world."
+In this way, they remain observing things as internal, observing things as
+external, and observing things as both internal and external. They remain
+observing arising qualities in things, vanishing qualities in things, and both
+arising and vanishing qualities in things. Or remembering is simply present:
+'There are things,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing things among things in
+the five hindrances."
+
+The section on the hindrances is finished.
 
 #### The Five Grasped-at Heaps
 
-"Again, a bhikkhu remains observing things among things in the five
+"Again, bhikkhus, a bhikkhu remains observing things among things in the five
 grasped-at heaps.
 
-And how does a bhikkhu remain observing things among things in the five
-grasped-at heaps?
+And how, bhikkhus, does a bhikkhu remain observing things among things in the
+five grasped-at heaps?
 
-A bhikkhu discerns:
+Here, bhikkhus, a bhikkhu observes:
 
-- 'This is form; this is the arising of form; this is the vanishing of form.'
-- 'This is feeling; this is the arising of feeling; this is
-  the vanishing of feeling.'
-- 'This is recognition; this is the arising of recognition; this is the
-  vanishing of recognition.'
-- 'These are putting-together activities; this is the arising of
-  putting-together activities; this is the vanishing of putting-together
-  activities.'
-- 'This is knowing; this is the arising of knowing; this is the vanishing of
-  knowing.'
+'Such is form. Such is the arising of form. Such is the vanishing of form.
 
-[The same refrain for things follows here: internal, external, and both;
-arising, vanishing, and both; 'There are things,' just enough for knowing and
-remembering; without depending on anything and without grasping at anything in
-the world.]"
+Such is feeling. Such is the arising of feeling. Such is the vanishing of
+feeling.
+
+Such is recognition. Such is the arising of recognition. Such is the vanishing
+of recognition.
+
+Such are putting-together activities. Such is the arising of putting-together activities. Such is the vanishing of putting-together activities.
+
+Such is knowing. Such is the arising of knowing. Such is the vanishing of
+knowing.'
+
+In this way, they remain observing things as internal, observing things as
+external, and observing things as both internal and external. They remain
+observing arising qualities in things, vanishing qualities in things, and both
+arising and vanishing qualities in things. Or remembering is simply present:
+'There are things,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing things among things in
+the five grasped-at heaps."
+
+The section on the heaps is finished.
 
 #### The Six Internal Sense Gates and External Sense Fields
 
-"Again, a bhikkhu remains observing things among things in the six internal
-sense gates and external sense fields.
+"Again, bhikkhus, a bhikkhu remains observing things among things in the six
+internal sense gates and external sense fields.
 
-And how does a bhikkhu remain observing things among things in the six
-internal sense gates and external sense fields?
+And how, bhikkhus, does a bhikkhu remain observing things among things in the
+six internal sense gates and external sense fields?
 
-A bhikkhu discerns the eye, visible forms, and the fetter that arises dependent
-on both. They also discern how an unarisen fetter arises, how an arisen fetter
-is given up, and how an abandoned fetter does not arise again in the future.
+Here, bhikkhus, a bhikkhu discerns the eye, discerns visible forms, and discerns
+the fetter that arises dependent on both. They discern how an unarisen fetter
+arises. They discern how an arisen fetter is given up. They discern how a fetter
+that has been given up does not arise again in the future.
 
-The same pattern applies for ear and sounds, nose and smells, tongue and
-tastes, and body and tangibles.
+They discern the ear, discern sounds, and discern the fetter that arises
+dependent on both. They discern how an unarisen fetter arises. They discern how
+an arisen fetter is given up. They discern how a fetter that has been given up
+does not arise again in the future.
 
-They discern the mind, things, and the fetter that arises dependent on both.
-They also discern how an unarisen fetter arises, how an arisen fetter is given
-up, and how an abandoned fetter does not arise again in the future.
+They discern the nose, discern smells, and discern the fetter that arises
+dependent on both. They discern how an unarisen fetter arises. They discern how
+an arisen fetter is given up. They discern how a fetter that has been given up
+does not arise again in the future.
 
-[The same refrain for things follows here.]"
+They discern the tongue, discern tastes, and discern the fetter that arises
+dependent on both. They discern how an unarisen fetter arises. They discern how
+an arisen fetter is given up. They discern how a fetter that has been given up
+does not arise again in the future.
+
+They discern the body, discern tangibles, and discern the fetter that arises
+dependent on both. They discern how an unarisen fetter arises. They discern how
+an arisen fetter is given up. They discern how a fetter that has been given up
+does not arise again in the future.
+
+They discern the mind, discern things, and discern the fetter that arises
+dependent on both. They discern how an unarisen fetter arises. They discern how
+an arisen fetter is given up. They discern how a fetter that has been given up
+does not arise again in the future.
+
+In this way, they remain observing things as internal, observing things as
+external, and observing things as both internal and external. They remain
+observing arising qualities in things, vanishing qualities in things, and both
+arising and vanishing qualities in things. Or remembering is simply present:
+'There are things,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing things among things in
+the six internal sense gates and external sense fields."
+
+The section on the sense gates and sense fields is finished.
 
 #### The Seven Awakening Factors
 
-"Again, a bhikkhu remains observing things among things in the seven
+"Again, bhikkhus, a bhikkhu remains observing things among things in the seven
 awakening factors.
 
-And how does a bhikkhu remain observing things among things in the seven
-awakening factors?
+And how, bhikkhus, does a bhikkhu remain observing things among things in the
+seven awakening factors?
 
-When the remembering awakening factor is present internally, they discern: 'The
-remembering awakening factor is present in me.' When it is absent internally,
-they discern: 'The remembering awakening factor is not present in me.' They also
-discerns how the unarisen remembering awakening factor arises, and how the
-arisen remembering awakening factor comes to fulfillment through development.
+Here, bhikkhus, when the remembering awakening factor is present internally, a
+bhikkhu discerns: 'The remembering awakening factor is present in me.' When the
+remembering awakening factor is absent internally, they discern: 'The
+remembering awakening factor is not present in me.' They discern how the
+unarisen remembering awakening factor arises. They discern how the arisen
+remembering awakening factor comes to fulfillment through development.
 
-The same pattern applies for the awakening factor of discernment of qualities,
-the energy awakening factor, the joy awakening factor, the relaxation
-awakening factor, the collectedness awakening factor, and the dynamic
-balance awakening factor.
+When the discernment-of-qualities awakening factor is present internally, they
+discern: 'The discernment-of-qualities awakening factor is present in me.' When
+the discernment-of-qualities awakening factor is absent internally, they
+discern: 'The discernment-of-qualities awakening factor is not present in me.'
+They discern how the unarisen discernment-of-qualities awakening factor arises.
+They discern how the arisen discernment-of-qualities awakening factor comes to
+fulfillment through development.
 
-[The same refrain for things follows here.]"
+When the energy awakening factor is present internally, they discern: 'The
+energy awakening factor is present in me.' When the energy awakening factor is
+absent internally, they discern: 'The energy awakening factor is not present in
+me.' They discern how the unarisen energy awakening factor arises. They discern
+how the arisen energy awakening factor comes to fulfillment through development.
+
+When the joy awakening factor is present internally, they discern: 'The joy
+awakening factor is present in me.' When the joy awakening factor is absent
+internally, they discern: 'The joy awakening factor is not present in me.' They
+discern how the unarisen joy awakening factor arises. They discern how the
+arisen joy awakening factor comes to fulfillment through development.
+
+When the relaxation awakening factor is present internally, they discern: 'The
+relaxation awakening factor is present in me.' When the relaxation awakening factor is absent internally, they discern: 'The relaxation awakening factor is
+not present in me.' They discern how the unarisen relaxation awakening factor
+arises. They discern how the arisen relaxation awakening factor comes to
+fulfillment through development.
+
+When the collectedness awakening factor is present internally, they discern:
+'The collectedness awakening factor is present in me.' When the collectedness
+awakening factor is absent internally, they discern: 'The collectedness
+awakening factor is not present in me.' They discern how the unarisen
+collectedness awakening factor arises. They discern how the arisen collectedness
+awakening factor comes to fulfillment through development.
+
+When the dynamic balance awakening factor is present internally, they discern:
+'The dynamic balance awakening factor is present in me.' When the dynamic balance awakening factor is absent internally, they discern: 'The dynamic balance awakening factor is not present in me.' They discern how the unarisen
+dynamic balance awakening factor arises. They discern how the arisen dynamic balance awakening factor comes to fulfillment through development.
+
+In this way, they remain observing things as internal, observing things as
+external, and observing things as both internal and external. They remain
+observing arising qualities in things, vanishing qualities in things, and both
+arising and vanishing qualities in things. Or remembering is simply present:
+'There are things,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing things among things in
+the seven awakening factors."
+
+The section on the awakening factors is finished.
 
 #### The Four Noble Truths
 
-"Again, a bhikkhu remains observing things among things in the four noble
-truths.
+"Again, bhikkhus, a bhikkhu remains observing things among things in the four
+noble truths.
 
-And how does a bhikkhu remain observing things among things in the four noble
-truths?
+And how, bhikkhus, does a bhikkhu remain observing things among things in the
+four noble truths?
 
-A bhikkhu discerns as they have come to be:
+Here, bhikkhus, a bhikkhu discerns it as it has come to be: 'This is
+dissatisfaction.' They discern it as it has come to be: 'This is the origin of
+dissatisfaction.' They discern it as it has come to be: 'This is the quenching
+of dissatisfaction.' They discern it as it has come to be: 'This is the method of practice leading to the quenching of dissatisfaction.'"
 
-- 'This is dissatisfaction.'
-- 'This is the arising of dissatisfaction.'
-- 'This is the quenching of dissatisfaction.'
-- 'This is the method of practice leading to the quenching of dissatisfaction.'
+The first recitation portion is finished.
 
-Then they remain observing things as internal, observing things as external,
-and observing things as both internal and external. They remain observing
-arising qualities in things, vanishing qualities in things, and both arising
-and vanishing qualities in things. Or remembering is simply present: 'There
-are things,' just enough for knowing and for remembering. They stay without
-depending on anything and do not grasp at anything in the world.
+#### The Noble Truth of Dissatisfaction
 
-That is how a bhikkhu remains observing things among things."
+"And what, bhikkhus, is the noble truth of dissatisfaction?
+
+Birth is dissatisfaction. Aging is dissatisfaction. Death is dissatisfaction.
+Sorrow, lamentation, pain, distress, and despair are dissatisfaction.
+Association with what is disliked is dissatisfaction. Separation from what is
+liked is dissatisfaction. Wanting something and not getting it is also
+dissatisfaction. In brief, the five grasped-at heaps are dissatisfaction.
+
+And what, bhikkhus, is birth?
+
+Whatever birth, being born, descent, appearance, manifestation of the heaps, and
+obtaining of the sense gates there is for the various beings in the various
+classes of beings: this, bhikkhus, is called birth.
+
+And what, bhikkhus, is aging?
+
+Whatever aging, wearing out, brokenness of teeth, graying of hair, wrinkling of
+skin, decline of life, and maturing of the faculties there is for the various
+beings in the various classes of beings: this, bhikkhus, is called aging.
+
+And what, bhikkhus, is death?
+
+Whatever passing away, vanishing, breaking up, disappearance, dying, death,
+time-ending, breakup of the heaps, laying down of the corpse, and cutting off of
+the life faculty there is for the various beings from the various classes of
+beings: this, bhikkhus, is called death.
+
+And what, bhikkhus, is sorrow?
+
+Whatever sorrow, sorrowing, sorrowfulness, inner sorrow, and deep inner sorrow
+there is in someone who has met with one loss or another, who has been touched
+by one dissatisfying thing or another: this, bhikkhus, is called sorrow.
+
+And what, bhikkhus, is lamentation?
+
+Whatever crying, lamenting, act of crying, act of lamenting, state of crying,
+and state of lamenting there is in someone who has met with one loss or another,
+who has been touched by one dissatisfying thing or another: this, bhikkhus, is
+called lamentation.
+
+And what, bhikkhus, is pain?
+
+Whatever bodily pain, bodily unpleasantness, and painful, unpleasant feeling
+born of body-contact there is: this, bhikkhus, is called pain.
+
+And what, bhikkhus, is distress?
+
+Whatever mental pain, mental unpleasantness, and painful, unpleasant feeling
+born of mind-contact there is: this, bhikkhus, is called distress.
+
+And what, bhikkhus, is despair?
+
+Whatever anguish, despair, state of anguish, and state of despair there is in
+someone who has met with one loss or another, who has been touched by one
+dissatisfying thing or another: this, bhikkhus, is called despair.
+
+And what, bhikkhus, is 'association with what is disliked is dissatisfaction'?
+
+Here, someone has forms, sounds, smells, tastes, tangibles, and things that are
+not wished for, not loved, and not agreeable. Or there are people who want their
+harm, their hurt, their discomfort, and their lack of safety. Meeting with them,
+coming together with them, joining with them, and mixing with them: this,
+bhikkhus, is called 'association with what is disliked is dissatisfaction.'
+
+And what, bhikkhus, is 'separation from what is liked is dissatisfaction'?
+
+Here, someone has forms, sounds, smells, tastes, tangibles, and things that are
+wished for, loved, and agreeable. Or there are people who want their welfare,
+their good, their comfort, and their safety: a mother, a father, a brother, a
+sister, friends, companions, or relatives. Not meeting with them, not coming
+together with them, not joining with them, and not mixing with them: this,
+bhikkhus, is called 'separation from what is liked is dissatisfaction.'
+
+And what, bhikkhus, is 'wanting something and not getting it is also
+dissatisfaction'?
+
+In beings who are subject to birth, bhikkhus, this wish arises: 'Oh, if only we
+were not subject to birth, and birth would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to aging, bhikkhus, this wish arises: 'Oh, if only we
+were not subject to aging, and aging would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to illness, bhikkhus, this wish arises: 'Oh, if only
+we were not subject to illness, and illness would not come to us!' But that is
+not gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to death, bhikkhus, this wish arises: 'Oh, if only we
+were not subject to death, and death would not come to us!' But that is not
+gained by wishing. This too is 'wanting something and not getting it is also
+dissatisfaction.'
+
+In beings who are subject to sorrow, lamentation, pain, distress, and despair,
+bhikkhus, this wish arises: 'Oh, if only we were not subject to sorrow,
+lamentation, pain, distress, and despair, and sorrow, lamentation, pain,
+distress, and despair would not come to us!' But that is not gained by wishing.
+This too is 'wanting something and not getting it is also dissatisfaction.'
+
+And what, bhikkhus, are the five grasped-at heaps that, in brief, are
+dissatisfaction?
+
+They are:
+
+- the grasped-at heap of form
+- the grasped-at heap of feeling
+- the grasped-at heap of recognition
+- the grasped-at heap of putting-together activities
+- the grasped-at heap of knowing
+
+These, bhikkhus, are called the five grasped-at heaps that, in brief, are
+dissatisfaction.
+
+This, bhikkhus, is called the noble truth of dissatisfaction."
+
+#### The Noble Truth of the Origin of Dissatisfaction
+
+"And what, bhikkhus, is the noble truth of the origin of dissatisfaction?
+
+It is that ignorant wanting that leads to renewed becoming, accompanied by
+relishing and passion, delighting here and there. That is:
+
+- ignorant wanting for sensuality
+- ignorant wanting for becoming
+- ignorant wanting for non-becoming
+
+But where, bhikkhus, does that ignorant wanting arise when it arises? Where does
+it settle when it settles?
+
+Whatever in the world is delightful and pleasant: this is where that ignorant wanting arises when it arises, and where it settles when it settles.
+
+And what in the world is delightful and pleasant?
+
+In the world, the eye is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, the ear is delightful and pleasant. This is where that ignorant wanting
+arises when it arises, and where it settles when it settles. In the world, the
+nose is delightful and pleasant. This is where that ignorant wanting arises when
+it arises, and where it settles when it settles. In the world, the tongue is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, the body is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, the mind is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles.
+
+In the world, visible forms are delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, sounds are delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, smells are delightful and pleasant. This is where that ignorant wanting
+arises when it arises, and where it settles when it settles. In the world,
+tastes are delightful and pleasant. This is where that ignorant wanting arises
+when it arises, and where it settles when it settles. In the world, tangibles
+are delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, things are
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles.
+
+In the world, eye-knowing is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, ear-knowing is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, nose-knowing is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, tongue-knowing is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, body-knowing is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, mind-knowing is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles.
+
+In the world, eye-contact is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, ear-contact is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, nose-contact is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, tongue-contact is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, body-contact is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles. In the
+world, mind-contact is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles.
+
+In the world, feeling born of eye-contact is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, feeling born of ear-contact is delightful and pleasant.
+This is where that ignorant wanting arises when it arises, and where it settles
+when it settles. In the world, feeling born of nose-contact is delightful and
+pleasant. This is where that ignorant wanting arises when it arises, and where
+it settles when it settles. In the world, feeling born of tongue-contact is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, feeling born of
+body-contact is delightful and pleasant. This is where that ignorant wanting
+arises when it arises, and where it settles when it settles. In the world,
+feeling born of mind-contact is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles.
+
+In the world, recognition of forms is delightful and pleasant. This is where
+that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, recognition of sounds is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, recognition of smells is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, recognition of tastes is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, recognition of tangibles is delightful and pleasant. This
+is where that ignorant wanting arises when it arises, and where it settles when
+it settles. In the world, recognition of things is delightful and pleasant. This
+is where that ignorant wanting arises when it arises, and where it settles when
+it settles.
+
+In the world, intention regarding forms is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, intention regarding sounds is delightful and pleasant.
+This is where that ignorant wanting arises when it arises, and where it settles
+when it settles. In the world, intention regarding smells is delightful and
+pleasant. This is where that ignorant wanting arises when it arises, and where
+it settles when it settles. In the world, intention regarding tastes is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, intention regarding
+tangibles is delightful and pleasant. This is where that ignorant wanting arises
+when it arises, and where it settles when it settles. In the world, intention
+regarding things is delightful and pleasant. This is where that ignorant wanting
+arises when it arises, and where it settles when it settles.
+
+In the world, ignorant wanting for forms is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, ignorant wanting for sounds is delightful and pleasant.
+This is where that ignorant wanting arises when it arises, and where it settles
+when it settles. In the world, ignorant wanting for smells is delightful and
+pleasant. This is where that ignorant wanting arises when it arises, and where
+it settles when it settles. In the world, ignorant wanting for tastes is
+delightful and pleasant. This is where that ignorant wanting arises when it
+arises, and where it settles when it settles. In the world, ignorant wanting for
+tangibles is delightful and pleasant. This is where that ignorant wanting arises
+when it arises, and where it settles when it settles. In the world, ignorant wanting for things is delightful and pleasant. This is where that ignorant wanting arises when it arises, and where it settles when it settles.
+
+In the world, thinking about forms is delightful and pleasant. This is where
+that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, thinking about sounds is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, thinking about smells is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, thinking about tastes is delightful and pleasant. This is
+where that ignorant wanting arises when it arises, and where it settles when it
+settles. In the world, thinking about tangibles is delightful and pleasant. This
+is where that ignorant wanting arises when it arises, and where it settles when
+it settles. In the world, thinking about things is delightful and pleasant. This
+is where that ignorant wanting arises when it arises, and where it settles when
+it settles.
+
+In the world, pondering forms is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, pondering sounds is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, pondering smells is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, pondering tastes is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, pondering tangibles is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles. In
+the world, pondering things is delightful and pleasant. This is where that
+ignorant wanting arises when it arises, and where it settles when it settles.
+
+This, bhikkhus, is called the noble truth of the origin of dissatisfaction."
+
+#### The Noble Truth of the Quenching of Dissatisfaction
+
+"And what, bhikkhus, is the noble truth of the quenching of dissatisfaction?
+
+It is the complete fading and quenching of that very ignorant wanting: giving it
+up, relinquishing it, freedom, non-attachment.
+
+But where, bhikkhus, is that ignorant wanting given up when it is given up?
+Where does it cease when it ceases?
+
+Whatever in the world is delightful and pleasant: this is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases.
+
+And what in the world is delightful and pleasant?
+
+In the world, the eye is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, the ear is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, the nose is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, the tongue is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, the body is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, the mind is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases.
+
+In the world, visible forms are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, sounds are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, smells are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, tastes are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, tangibles are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, things are delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases.
+
+In the world, eye-knowing is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, ear-knowing is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, nose-knowing is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, tongue-knowing is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, body-knowing is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, mind-knowing is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases.
+
+In the world, eye-contact is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, ear-contact is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, nose-contact is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, tongue-contact is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, body-contact is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, mind-contact is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases.
+
+In the world, feeling born of eye-contact is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, feeling born of ear-contact is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, feeling born of nose-contact
+is delightful and pleasant. This is where that ignorant wanting is given up when
+it is given up, and where it ceases when it ceases. In the world, feeling born
+of tongue-contact is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases. In
+the world, feeling born of body-contact is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, feeling born of mind-contact is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases.
+
+In the world, recognition of forms is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, recognition of sounds is delightful and pleasant. This
+is where that ignorant wanting is given up when it is given up, and where it
+ceases when it ceases. In the world, recognition of smells is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, recognition of tastes is
+delightful and pleasant. This is where that ignorant wanting is given up when it
+is given up, and where it ceases when it ceases. In the world, recognition of
+tangibles is delightful and pleasant. This is where that ignorant wanting is
+given up when it is given up, and where it ceases when it ceases. In the world,
+recognition of things is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases.
+
+In the world, intention regarding forms is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, intention regarding sounds is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, intention regarding smells is
+delightful and pleasant. This is where that ignorant wanting is given up when it
+is given up, and where it ceases when it ceases. In the world, intention
+regarding tastes is delightful and pleasant. This is where that ignorant wanting
+is given up when it is given up, and where it ceases when it ceases. In the
+world, intention regarding tangibles is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, intention regarding things is delightful and pleasant.
+This is where that ignorant wanting is given up when it is given up, and where
+it ceases when it ceases.
+
+In the world, ignorant wanting for forms is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, ignorant wanting for sounds is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, ignorant wanting for smells is
+delightful and pleasant. This is where that ignorant wanting is given up when it
+is given up, and where it ceases when it ceases. In the world, ignorant wanting
+for tastes is delightful and pleasant. This is where that ignorant wanting is
+given up when it is given up, and where it ceases when it ceases. In the world,
+ignorant wanting for tangibles is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, ignorant wanting for things is delightful and pleasant.
+This is where that ignorant wanting is given up when it is given up, and where
+it ceases when it ceases.
+
+In the world, thinking about forms is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, thinking about sounds is delightful and pleasant. This
+is where that ignorant wanting is given up when it is given up, and where it
+ceases when it ceases. In the world, thinking about smells is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, thinking about tastes is
+delightful and pleasant. This is where that ignorant wanting is given up when it
+is given up, and where it ceases when it ceases. In the world, thinking about
+tangibles is delightful and pleasant. This is where that ignorant wanting is
+given up when it is given up, and where it ceases when it ceases. In the world,
+thinking about things is delightful and pleasant. This is where that ignorant wanting is given up when it is given up, and where it ceases when it ceases.
+
+In the world, pondering forms is delightful and pleasant. This is where that
+ignorant wanting is given up when it is given up, and where it ceases when it
+ceases. In the world, pondering sounds is delightful and pleasant. This is where
+that ignorant wanting is given up when it is given up, and where it ceases when
+it ceases. In the world, pondering smells is delightful and pleasant. This is
+where that ignorant wanting is given up when it is given up, and where it ceases
+when it ceases. In the world, pondering tastes is delightful and pleasant. This
+is where that ignorant wanting is given up when it is given up, and where it
+ceases when it ceases. In the world, pondering tangibles is delightful and
+pleasant. This is where that ignorant wanting is given up when it is given up,
+and where it ceases when it ceases. In the world, pondering things is delightful
+and pleasant. This is where that ignorant wanting is given up when it is given
+up, and where it ceases when it ceases.
+
+This, bhikkhus, is called the noble truth of the quenching of dissatisfaction."
+
+#### The Noble Truth of the Method of Practice
+
+"And what, bhikkhus, is the noble truth of the method of practice leading to the
+quenching of dissatisfaction?
+
+It is just this noble eightfold path:
+
+- right view
+- right attitude
+- right speech
+- right action
+- right livelihood
+- right effort
+- right remembering
+- right collectedness
+
+And what, bhikkhus, is right view?
+
+Knowledge of dissatisfaction, knowledge of the origin of dissatisfaction,
+knowledge of the quenching of dissatisfaction, and knowledge of the method of practice leading to the quenching of dissatisfaction.
+
+This, bhikkhus, is called right view.
+
+And what, bhikkhus, is right attitude?
+
+An attitude of renunciation, an attitude of non-ill-will, and an attitude of
+non-harming.
+
+This, bhikkhus, is called right attitude.
+
+And what, bhikkhus, is right speech?
+
+Abstaining from false speech, abstaining from divisive speech, abstaining from
+harsh speech, and abstaining from idle chatter.
+
+This, bhikkhus, is called right speech.
+
+And what, bhikkhus, is right action?
+
+Abstaining from taking life, abstaining from taking what is not given, and
+abstaining from sexual misconduct.
+
+This, bhikkhus, is called right action.
+
+And what, bhikkhus, is right livelihood?
+
+Here, bhikkhus, a noble disciple gives up wrong livelihood and makes a living by
+right livelihood.
+
+This, bhikkhus, is called right livelihood.
+
+And what, bhikkhus, is right effort?
+
+Here, bhikkhus, a bhikkhu generates wise wanting so that unarisen harmful,
+unwholesome qualities do not arise; they make an effort, arouse energy, take
+hold of the heart, and exert themselves.
+
+They generate wise wanting so that arisen harmful, unwholesome qualities are
+given up; they make an effort, arouse energy, take hold of the heart, and exert
+themselves.
+
+They generate wise wanting so that unarisen wholesome qualities arise; they make
+an effort, arouse energy, take hold of the heart, and exert themselves.
+
+They generate wise wanting so that arisen wholesome qualities remain, do not
+fade, grow, expand, develop, and come to fulfillment; they make an effort,
+arouse energy, take hold of the heart, and exert themselves.
+
+This, bhikkhus, is called right effort.
+
+And what, bhikkhus, is right remembering?
+
+Here, bhikkhus, a bhikkhu remains observing the body in relation to the body,
+ardent, with clear knowing, with remembering, and with coveting and distress
+about the world put aside.
+
+They remain observing feeling in relation to feeling, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing the heart in relation to the heart, ardent, with clear knowing, with remembering, and with coveting and distress about the world put
+aside.
+
+They remain observing things among things, ardent, with clear knowing, with
+remembering, and with coveting and distress about the world put aside.
+
+This, bhikkhus, is called right remembering.
+
+And what, bhikkhus, is right collectedness?
+
+Here, bhikkhus, a bhikkhu, quite secluded from sensuality, secluded from
+unwholesome things, enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
+
+With the subsiding of thinking and pondering, with inner clarity and singleness of heart, they enter and remain in the second mental theme, without thinking and pondering, with joy and satisfaction born of collectedness.
+
+With the fading of joy, they remain in dynamic balance, remembering and clearly knowing, and experience satisfaction in the body. They enter and remain in the
+third mental theme, of which the noble ones say: 'Someone with dynamic balance
+and remembering lives in satisfaction.'
+
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
+
+This, bhikkhus, is called right collectedness.
+
+This, bhikkhus, is called the noble truth of the method of practice leading to
+the quenching of dissatisfaction.
+
+In this way, they remain observing things as internal, observing things as
+external, and observing things as both internal and external. They remain
+observing arising qualities in things, vanishing qualities in things, and both
+arising and vanishing qualities in things. Or remembering is simply present:
+'There are things,' just enough for knowing and for remembering. They stay
+without depending on anything and do not grasp at anything in the world.
+
+This too, bhikkhus, is how a bhikkhu remains observing things among things in
+the four noble truths."
+
+The section on the truths is finished. The contemplation of things is finished.
 
 ### The Promised Fruits
 
-"Bhikkhus, whoever develops these four establishments of remembering in this way
-for seven years may expect one of two fruits: final knowledge here and now, or,
-if there is some support remaining, non-returner status.
+"Bhikkhus, anyone who develops these four establishments of remembering in this
+way for seven years can expect one of two fruits: final knowledge in this very
+life or, if there is a remainder, the state of a non-returner.
 
-Let alone seven years. The same holds for six years, five years, four years,
-three years, two years, or one year.
+Never mind seven years, bhikkhus. Anyone who develops these four establishments of remembering in this way for six years can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
 
-Let alone one year. The same holds for seven months, six months, five months,
-four months, three months, two months, one month, or half a month.
+Never mind six years, bhikkhus. Anyone who develops these four establishments of remembering in this way for five years can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
 
-Whoever develops these four establishments of remembering in this way for seven
-days may expect one of two fruits: final knowledge here and now, or, if there is
-some support remaining, non-returner status.
+Never mind five years, bhikkhus. Anyone who develops these four establishments of remembering in this way for four years can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
 
-So when it was said:
+Never mind four years, bhikkhus. Anyone who develops these four establishments of remembering in this way for three years can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind three years, bhikkhus. Anyone who develops these four establishments of remembering in this way for two years can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind two years, bhikkhus. Anyone who develops these four establishments of remembering in this way for one year can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind one year, bhikkhus. Anyone who develops these four establishments of remembering in this way for seven months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind seven months, bhikkhus. Anyone who develops these four establishments of remembering in this way for six months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind six months, bhikkhus. Anyone who develops these four establishments of remembering in this way for five months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind five months, bhikkhus. Anyone who develops these four establishments of remembering in this way for four months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind four months, bhikkhus. Anyone who develops these four establishments of remembering in this way for three months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind three months, bhikkhus. Anyone who develops these four establishments of remembering in this way for two months can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind two months, bhikkhus. Anyone who develops these four establishments of remembering in this way for one month can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind one month, bhikkhus. Anyone who develops these four establishments of remembering in this way for half a month can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
+
+Never mind half a month, bhikkhus. Anyone who develops these four establishments of remembering in this way for seven days can expect one of two fruits: final
+knowledge in this very life or, if there is a remainder, the state of a
+non-returner.
 
 'Bhikkhus, this is the direct path for the purification of beings, for going
 beyond sorrow and lamentation, for ending pain and distress, for reaching the
-right way, for directly realizing nibbāna: the four establishments of
-remembering,'
-
-it was said on account of this."
+right way, for directly realizing nibbāna: the four establishments of remembering.' That is what was said, and this is why it was said."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
+The tenth discourse is finished.
+
 <details class="reader-terms">
-<summary>Words used in this translation (40)</summary>
+<summary>Words used in this translation (69)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -457,60 +1271,90 @@ Buddha had said.
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>awakening factor</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bojjhaṅga&quot;: what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.</dd>
+<dt><dfn>becoming</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>birth</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
+<dt><dfn>born of seclusion</dfn></dt>
+<dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
+<dt><dfn>clarity</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; — seeing without the confusion and distortion that drive harmful action.</dd>
 <dt><dfn>clear knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sampajañña&quot;: knowing what you are doing while you are doing it, because you are paying attention.</dd>
+<dt><dfn>clearly knowing</dfn></dt>
+<dd>Acting while plainly aware of what you are doing.</dd>
 <dt><dfn>collectedness</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
+<dt><dfn>contact</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>delusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;moha&quot;: I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
-<dt><dfn>discernment of qualities</dfn></dt>
+<dt><dfn>discernment-of-qualities</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dhammavicaya&quot; — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>establishments of remembering</dfn></dt>
 <dd>The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.</dd>
+<dt><dfn>faculties</dfn></dt>
+<dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
+<dt><dfn>fading</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and mixed (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
+<dt><dfn>feeling that is neither unpleasant nor pleasant</dfn></dt>
+<dd>The third kind of feeling: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; It is still something you feel, so this project does not call it &quot;neutral&quot;.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>gladness</dfn></dt>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>grasped-at heaps</dfn></dt>
 <dd>The five heaps a person grasps as &quot;me&quot; or &quot;mine&quot; — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.</dd>
-<dt><dfn>grasping</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
+<dt><dfn>heaps</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;khandhā&quot; (usually translated &quot;aggregates&quot;). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
+<dt><dfn>ignorant wanting</dfn></dt>
+<dd>Wanting something you can&#x27;t have right now. This project&#x27;s rendering of &quot;taṇhā&quot;, often translated &quot;craving&quot;. We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.</dd>
 <dt><dfn>joy</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
+<dt><dfn>mental theme</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
-<dt><dfn>mixed feeling</dfn></dt>
-<dd>A feeling that is neither clearly pleasant nor clearly unpleasant: &quot;I don&#x27;t know if I like it or not, and I want to find out.&quot; Rendered &quot;mixed&quot; rather than &quot;neutral&quot; to keep it an active third register rather than a flat absence of feeling.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dt><dfn>noble disciple</dfn></dt>
+<dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
+<dt><dfn>noble eightfold path</dfn></dt>
+<dd>The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.</dd>
+<dt><dfn>noble truth</dfn></dt>
+<dd>One of four core observations this teaching rests on. It is true not because you must take it on faith, but because you can check it against direct experience.</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
 <dt><dfn>putting-together activities</dfn></dt>
@@ -523,6 +1367,34 @@ Buddha had said.
 <dd>This project&#x27;s rendering of &quot;passaddhi&quot; — the settling of body and mind that follows gladness and leads into collectedness.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
+<dt><dfn>right action</dfn></dt>
+<dd>Acting without harming — a factor of the eightfold path.</dd>
+<dt><dfn>right attitude</dfn></dt>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right intention&quot; — the underlying motivation a person brings to their actions.</dd>
+<dt><dfn>right collectedness</dfn></dt>
+<dd>The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.</dd>
+<dt><dfn>right effort</dfn></dt>
+<dd>Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.</dd>
+<dt><dfn>right livelihood</dfn></dt>
+<dd>Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.</dd>
+<dt><dfn>right remembering</dfn></dt>
+<dd>This project&#x27;s rendering of the path factor usually translated &quot;right mindfulness&quot; — keeping what actually matters in view, moment to moment, rather than losing track of it.</dd>
+<dt><dfn>right speech</dfn></dt>
+<dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
+<dt><dfn>right view</dfn></dt>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
+<dt><dfn>thinking and pondering</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
+<dt><dfn>unwholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wholesome</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
+<dt><dfn>wise wanting</dfn></dt>
+<dd>Wanting something you can have right now, such as a wholesome state of heart. When the same Pali word, chanda, is unwholesome, the page says desire.</dd>
 <dt><dfn>wishful thinking</dfn></dt>
 <dd>Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.</dd>
 <dt><dfn>world</dfn></dt>
@@ -535,7 +1407,7 @@ Buddha had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn10-satipatthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `06883c3f`
+- **Text last revised:** 2026-12-25 · body version `7742942c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2010) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -556,38 +1428,67 @@ Buddha had said.
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[awakening factor]: This project's rendering of "bojjhaṅga": what comes up when energy becomes momentum. The seven awakening factors become fully developed through repetition: remembering to practice correctly, often and repeatedly.
+*[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
+*[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
+*[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
 *[clear knowing]: This project's rendering of "sampajañña": knowing what you are doing while you are doing it, because you are paying attention.
+*[clearly knowing]: Acting while plainly aware of what you are doing.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
+*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
-*[discernment of qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
+*[discernment-of-qualities]: This project's rendering of "dhammavicaya" — sorting out what is actually going on in experience, and which qualities help and which do not. One of the seven awakening factors.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[establishments of remembering]: The four foundations for establishing remembering the Dhamma: body, feeling, heart, and things.
-*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
+*[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
+*[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
+*[feeling that is neither unpleasant nor pleasant]: The third kind of feeling: "I don't know if I like it or not, and I want to find out." It is still something you feel, so this project does not call it "neutral".
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasped-at heaps]: The five heaps a person grasps as "me" or "mine" — body, feeling, recognition, putting together, and knowing. Each heap is a bunch of stuff stuck together, with no core. Taking them as me and mine hurts.
-*[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
+*[heaps]: This project's rendering of "khandhā" (usually translated "aggregates"). A heap is a bunch of stuff stuck together, with no core. We take the five heaps (form, feeling, recognition, putting together, and knowing) to be me and mine, and that hurts.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
+*[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
+*[mental theme]: This project's rendering of "jhāna" — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
-*[mixed feeling]: A feeling that is neither clearly pleasant nor clearly unpleasant: "I don't know if I like it or not, and I want to find out." Rendered "mixed" rather than "neutral" to keep it an active third register rather than a flat absence of feeling.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
+*[noble eightfold path]: The eight-part practice these texts teach: right view, right attitude, right speech, right action, right livelihood, right effort, right remembering, and right collectedness.
+*[noble truth]: One of four core observations this teaching rests on. It is true not because you must take it on faith, but because you can check it against direct experience.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[relaxation]: This project's rendering of "passaddhi" — the settling of body and mind that follows gladness and leads into collectedness.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
+*[right action]: Acting without harming — a factor of the eightfold path.
+*[right attitude]: This project's rendering of the path factor usually translated "right intention" — the underlying motivation a person brings to their actions.
+*[right collectedness]: The path factor in which the heart and the thinking mind are collected together, supported and directed by the rest of the noble path. They no longer fight each other, so they no longer fight reality.
+*[right effort]: Effort that is well aimed: heading off what is unhelpful and building up what helps — a factor of the eightfold path.
+*[right livelihood]: Making a living in a way that does not depend on harming or deceiving anyone — a factor of the eightfold path.
+*[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
+*[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
+*[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
+*[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
+*[wise wanting]: Wanting something you can have right now, such as a wholesome state of heart. When the same Pali word, chanda, is unwholesome, the page says desire.
 *[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

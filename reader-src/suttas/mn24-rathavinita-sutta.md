@@ -7,7 +7,7 @@
 
 *MN 24, the Rathavinīta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,696 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,711 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -84,16 +84,17 @@ they say, and is staying in Jeta's Grove, Anāthapiṇḍika's monastery." He pu
 lodging in order, took his bowl and robes, and set out walking toward Sāvatthī.
 Walking in stages, he went to Jeta's Grove and to the Buddha, bowed, and sat
 down to one side. The Buddha instructed, encouraged, inspired, and delighted him
-with a talk on the Dhamma. Delighted and glad at what the Buddha had said, the
-venerable Puṇṇa Mantāṇiputta got up from his seat, bowed, kept the Buddha on his
-right, and went to the Blind Men's Grove for the day's rest.
+with a talk on the Dhamma. The venerable Puṇṇa Mantāṇiputta was glad and
+welcomed what the Buddha had said. He got up from his seat, bowed to the Buddha,
+walked around him with his right side toward him, and went to the Blind Men's
+Grove for the day's rest.
 
 Then a certain bhikkhu went to the venerable Sāriputta and said: "Friend
 Sāriputta, that bhikkhu Puṇṇa Mantāṇiputta, whom you have so often praised: the
 Buddha has instructed, encouraged, inspired, and delighted him with a talk on
-the Dhamma. Delighted and glad at what the Buddha said, he got up from his seat,
-bowed, kept the Buddha on his right, and has gone to the Blind Men's Grove for
-the day's rest."
+the Dhamma. He was glad and welcomed what the Buddha had said. He got up from
+his seat, bowed to the Buddha, walked around him with his right side toward him,
+and has gone to the Blind Men's Grove for the day's rest."
 
 The venerable Sāriputta quickly picked up his sitting cloth and followed close
 behind the venerable Puṇṇa Mantāṇiputta, keeping his head in view. The venerable
@@ -101,8 +102,8 @@ Puṇṇa Mantāṇiputta went into the Blind Men's Grove and sat down at the ro
 tree for the day's rest. The venerable Sāriputta also went into the Blind Men's
 Grove and sat down at the root of a tree for the day's rest.
 
-Then in the late afternoon the venerable Sāriputta came out of seclusion, went
-to the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
+Then in the late afternoon the venerable Sāriputta came out of retreat, went to
+the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
 friendly and polite conversation was over, he sat down to one side and said:
 
 ### What Is the Holy Life For?
@@ -136,8 +137,7 @@ path that the holy life is lived under the Buddha?"
 
 "No, friend."
 
-"Then is it for the sake of purification by knowing and seeing the method of
-practice that the holy life is lived under the Buddha?"
+"Then is it for the sake of purification by knowing and seeing the method of practice that the holy life is lived under the Buddha?"
 
 "No, friend."
 
@@ -151,14 +151,12 @@ is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for the
 sake of purification of heart that the holy life is lived under the Buddha?',
 you say, 'No, friend.' When asked, 'Is it for the sake of purification of view
 that the holy life is lived under the Buddha?', you say, 'No, friend.' When
-asked, 'Is it for the sake of purification by overcoming doubt that the holy
-life is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for
+asked, 'Is it for the sake of purification by overcoming doubt that the holy life is lived under the Buddha?', you say, 'No, friend.' When asked, 'Is it for
 the sake of purification by knowing and seeing what is and is not the path that
 the holy life is lived under the Buddha?', you say, 'No, friend.' When asked,
 'Is it for the sake of purification by knowing and seeing the method of practice
 that the holy life is lived under the Buddha?', you say, 'No, friend.' When
-asked, 'Is it for the sake of purification by knowing and seeing that the holy
-life is lived under the Buddha?', you say, 'No, friend.' Then what, friend, is
+asked, 'Is it for the sake of purification by knowing and seeing that the holy life is lived under the Buddha?', you say, 'No, friend.' Then what, friend, is
 the holy life lived under the Buddha for?"
 
 "Friend, the holy life is lived under the Buddha for the sake of final nibbāna
@@ -200,23 +198,19 @@ without grasping?"
 
 "When asked, 'Is purification of conduct final nibbāna without grasping?', you
 say, 'No, friend.' When asked, 'Is purification of heart final nibbāna without
-grasping?', you say, 'No, friend.' When asked, 'Is purification of view final
-nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is purification
+grasping?', you say, 'No, friend.' When asked, 'Is purification of view final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is purification
 by overcoming doubt final nibbāna without grasping?', you say, 'No, friend.'
 When asked, 'Is purification by knowing and seeing what is and is not the path
 final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
 purification by knowing and seeing the method of practice final nibbāna without
-grasping?', you say, 'No, friend.' When asked, 'Is purification by knowing and
-seeing final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
+grasping?', you say, 'No, friend.' When asked, 'Is purification by knowing and seeing final nibbāna without grasping?', you say, 'No, friend.' When asked, 'Is
 final nibbāna without grasping something apart from these qualities?', you say,
 'No, friend.' How, friend, should the meaning of this be understood?"
 
 ### Neither the Same Nor Apart
 
 "Friend, if the Buddha described purification of conduct as final nibbāna
-without grasping, he would be describing something still with grasping as final
-nibbāna without grasping. If the Buddha described purification of heart as final
-nibbāna without grasping, he would be describing something still with grasping
+without grasping, he would be describing something still with grasping as final nibbāna without grasping. If the Buddha described purification of heart as final nibbāna without grasping, he would be describing something still with grasping
 as final nibbāna without grasping. If the Buddha described purification of view
 as final nibbāna without grasping, he would be describing something still with
 grasping as final nibbāna without grasping. If the Buddha described purification
@@ -227,11 +221,9 @@ final nibbāna without grasping, he would be describing something still with
 grasping as final nibbāna without grasping. If the Buddha described purification
 by knowing and seeing the method of practice as final nibbāna without grasping,
 he would be describing something still with grasping as final nibbāna without
-grasping. If the Buddha described purification by knowing and seeing as final
-nibbāna without grasping, he would be describing something still with grasping
+grasping. If the Buddha described purification by knowing and seeing as final nibbāna without grasping, he would be describing something still with grasping
 as final nibbāna without grasping. And if final nibbāna without grasping were
-something apart from these qualities, an ordinary person would reach final
-nibbāna, for an ordinary person is apart from these qualities. So, friend, I
+something apart from these qualities, an ordinary person would reach final nibbāna, for an ordinary person is apart from these qualities. So, friend, I
 will give you a simile. Some wise people here understand the meaning of what is
 said through a simile.
 
@@ -369,7 +361,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn24-rathavinita-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `60e41586`
+- **Text last revised:** 2026-12-25 · body version `75a00599`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2024) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

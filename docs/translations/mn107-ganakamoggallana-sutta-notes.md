@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 107 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 1,117 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 107 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,117 Pali words.
 - **The edition abbreviates with `…pe…`, and the English fills in the
   gaps.** The ear, nose, tongue, and body doors are given in one sentence;
   the second, third, and fourth mental themes are completed from MN 39.
@@ -54,14 +57,33 @@ translation choices, source-audit calls, and edition notes that govern it.
   pleasant way to live, not a way to get somewhere.
 - The road simile puts the walking on the walker. The Buddha points the way.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- The passages that the Pali abbreviates or that the English had shortened are
+  now written out in full: each of the six senses has its own sentence on
+  restraint, and clear knowing is named in each activity.
+- The passages on restraint, food, clear knowing, the secluded lodging, and the
+  hindrances have the wording that MN 27, MN 39, and DN 2 use.
+  `Diṭṭhadhammasukhavihāra` is `living in satisfaction in this very life`.
+
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- The description of the arahant has the wording of MN 1.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered,
   and the abbreviations are filled in as described above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

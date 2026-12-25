@@ -233,8 +233,14 @@ class GeneratedPageTests(unittest.TestCase):
     def test_governed_body_is_unchanged_by_feedback(self) -> None:
         sn = surface("sn36_6")
         body = generate_reader.surface_body(sn.main_path.read_text(encoding="utf-8"))
-        # Verse presentation only adds stanza markers; the words are unchanged.
-        self.assertIn(generate_reader.present_verse(body), self.pages["sn36-6-salla-sutta.md"])
+        # Verse presentation only adds stanza markers, and a glossary phrase split
+        # by a plain wrap is joined; the words and the paragraphs are unchanged.
+        def unwrapped(text: str) -> str:
+            return "\n\n".join(" ".join(block.split()) for block in text.split("\n\n"))
+        self.assertIn(
+            unwrapped(generate_reader.present_verse(body)),
+            unwrapped(self.pages["sn36-6-salla-sutta.md"]),
+        )
 
     def test_epub_drops_feedback_furniture(self) -> None:
         stripped = build_book.strip_web_furniture(self.pages["sn36-6-salla-sutta.md"])

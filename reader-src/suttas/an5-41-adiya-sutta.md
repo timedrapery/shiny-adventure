@@ -30,18 +30,18 @@ Buddha, bowed, and sat down to one side. The Buddha said to him:
 
 "Householder, there are these five uses of wealth. What five?
 
-Here, householder, a noble disciple has wealth gained by initiative and
-effort, built up by the strength of his arms, earned by the sweat of his
-brow, lawful and lawfully gained. With it he makes himself happy and content
-and keeps himself happy as he should. He makes his mother and father happy
-and content and keeps them happy as he should. He makes his children and
-wife, his slaves, workers, and servants happy and content and keeps them
-happy as he should. This is the first use of wealth.
+Here, householder, a noble disciple has wealth gained by initiative and effort,
+built up by the strength of his arms, earned by the sweat of his brow, lawful
+and lawfully gained. With it he makes himself satisfied and content and keeps
+himself satisfied as he should. He makes his mother and father satisfied and
+content and keeps them satisfied as he should. He makes his children and wife,
+his slaves, workers, and servants satisfied and content and keeps them satisfied
+as he should. This is the first use of wealth.
 
-Again, householder, with wealth gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and
-lawfully gained, a noble disciple makes his friends and colleagues happy and
-content and keeps them happy as he should. This is the second use of wealth.
+Again, householder, with wealth gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, a noble disciple makes his friends and colleagues satisfied and content
+and keeps them satisfied as he should. This is the second use of wealth.
 
 Again, householder, with wealth gained by initiative and effort, built up by
 the strength of his arms, earned by the sweat of his brow, lawful and
@@ -56,13 +56,13 @@ lawfully gained, a noble disciple makes the five offerings: to relatives, to
 guests, to the departed, to the king, and to the deities. This is the fourth
 use of wealth.
 
-Again, householder, with wealth gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and
-lawfully gained, a noble disciple establishes an offering to renunciants and
-brahmins who refrain from arrogant intoxication and heedlessness, who are
-settled in patience and gentleness, and who each tame themselves, calm
-themselves, and quench themselves. It is an uplifting offering that leads to
-heaven and ripens in happiness. This is the fifth use of wealth.
+Again, householder, with wealth gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, a noble disciple establishes an offering to renunciants and brahmins who
+refrain from arrogant intoxication and heedlessness, who are settled in patience
+and gentleness, and who each tame themselves, calm themselves, and quench
+themselves. It is an uplifting offering that leads to heaven and ripens in
+satisfaction. This is the fifth use of wealth.
 
 Householder, these are the five uses of wealth.
 
@@ -96,7 +96,7 @@ has grown.' So he has no regret either way."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (7)</summary>
+<summary>Words used in this translation (8)</summary>
 <dl>
 <dt><dfn>good habits</dfn></dt>
 <dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
@@ -110,6 +110,8 @@ The first discourse is finished.
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>stands firm</dfn></dt>
 <dd>AN 4.5&#x27;s river image for a non-returner: someone no longer being swept back into ordinary sensual existence, though the crossing is not yet complete.</dd>
 </dl>
@@ -120,7 +122,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-41-adiya-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `b4d4be94`
+- **Text last revised:** 2026-12-25 · body version `5f698842`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.41) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -142,4 +144,5 @@ The first discourse is finished.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[stands firm]: AN 4.5's river image for a non-returner: someone no longer being swept back into ordinary sensual existence, though the crossing is not yet complete.

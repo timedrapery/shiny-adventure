@@ -24,17 +24,15 @@ source-audit calls, and edition notes that govern it.
 
 - `vedanā` remains `feeling` at the headword level.
 - The opening gives the verb with each of the three kinds, as the Pali does:
-  `feels pleasant feelings, feels unpleasant feelings, and feels mixed
-  feelings`. The labels `pleasant feeling`, `unpleasant feeling`, and
-  `mixed feeling` stay explicit in the repeated prose.
+  `feels pleasant feelings, feels unpleasant feelings, and feels feelings that
+  are neither unpleasant nor pleasant`. The three labels stay explicit in the
+  repeated prose.
 - `assutavā puthujjano` remains `unlearned ordinary person`.
 - `sutavā ariyasāvaka` remains `learned noble disciple`.
 - `dukkhāya vedanāya phuṭṭho samāno ...` reuses the existing MN 148 unpleasant
-  feeling response lines:
-  `when unpleasant feeling touches them, they grieve, they wear themselves
-  out, they wail, they beat their chest and cry, and they lose their
-  bearings`, and the
-  inverse trained line.
+  feeling response lines: `when unpleasant feeling touches them, they grieve,
+  they wear themselves out, they wail, they beat their chest and cry, and they
+  lose their bearings`, and the inverse trained line.
 - `paṭigha` remains `resistance`, and the latent compound remains `underlying
   tendency toward resistance`.
 - `rāgānusaya` remains `underlying tendency toward passion`.
@@ -97,11 +95,11 @@ alone.
   reaction.
 - The ordinary person's second arrow includes sorrow, exhaustion, lamentation,
   chest-beating grief, and confusion.
-- The ordinary pattern then turns toward sensual pleasure as the imagined
-  escape from unpleasant feeling, which leaves the passion tendency in place.
-- The mixed-feeling line remains important: without discerning the arising,
-  vanishing, gratification, danger, and escape in feelings, the ignorance
-  tendency remains.
+- The ordinary pattern then turns toward sensual pleasure as the imagined escape
+  from unpleasant feeling, which leaves the passion tendency in place.
+- The line on the third kind of feeling remains important: without discerning
+  the arising, vanishing, gratification, danger, and escape in feelings, the
+  ignorance tendency remains.
 
 ## Editorial Presentation
 
@@ -148,6 +146,13 @@ alone.
   `They are unbound from dissatisfaction, I say.`
 - The words of the verses did not change. The last stanza is now set as three
   lines of verse, like the others.
+
+## Wording Revision: 2026-12-25
+
+- `adukkhamasukhā vedanā` is `feeling that is neither unpleasant nor pleasant`,
+  in place of `mixed feeling`. The Pali says that, and in everyday English mixed
+  feelings are pleasant and unpleasant at once. The reasons are in the
+  [`adukkhamasukhavedanā` record](../../terms/minor/adukkhamasukha-vedana.json).
 
 ## Readability Review
 
