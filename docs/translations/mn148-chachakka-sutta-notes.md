@@ -17,7 +17,7 @@ source-audit calls, and edition notes that govern it.
   `sakkāya`, `attā`, `anattā`, `anusaya`, `pajānāti`, `nibbidā`, `virāga`,
   and `vimutti`.
 - Working method: the sixfold list, the not-self analysis, the identity
-  formulas, and the pleasant / painful / mixed feeling sequences are governed
+  formulas, and the pleasant / unpleasant / neither sequences are governed
   together so the discourse reads as one practical pattern rather than as a
   loose doctrinal catalog.
 
@@ -32,10 +32,10 @@ source-audit calls, and edition notes that govern it.
   `mind-knowing`.
 - `phassa` remains `contact`.
 - `vedanā` is `feeling` in the main contact chain and in the explicit
-  three-register lines: `pleasant feeling`, `unpleasant feeling`, and `mixed
-  feeling`.
-- `mixed` is deliberate. This edition uses `mixed feeling` for the third
-  register in MN 148.
+  three-register lines: `pleasant feeling`, `unpleasant feeling`, and `feeling
+  that is neither unpleasant nor pleasant`.
+- The third register follows the Pali word for word. It was `mixed feeling`
+  until 2026-12-25.
 - `taṇhā` remains `ignorant wanting`, including in the sixfold list and the
   not-self / identity sections.
 - `sakkāya` remains `identity`, so `sakkāyasamudayagāminī paṭipadā` becomes
@@ -67,7 +67,7 @@ source-audit calls, and edition notes that govern it.
 - `tassā vedanāya samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca
   yathābhūtaṁ pajānāti` is now governed by a dedicated MN 148 phrase record
   rather than remaining translation-local.
-- The mixed-feeling non-discernment line is now governed alongside the
+- The non-discernment line for the third feeling is now governed alongside the
   discernment line so the trained / untrained contrast stays explicit.
 - `netaṁ mama, nesohamasmi, na me so attā` is not treated here as a bare
   metaphysical formula. It is a practical de-appropriation pattern.
@@ -86,7 +86,7 @@ source-audit calls, and edition notes that govern it.
 - The identity section matters because the discourse does not leave
   appropriation abstract. It shows identity arising as taking each part of the
   process as mine, I am this, this is my self.
-- The mixed-feeling line is structurally crucial. The point is not passive
+- The line on the third feeling is structurally crucial. The point is not passive
   neutrality. The point is that ignorance remains when that register is not
   discerned through its arising, vanishing, gratification, danger, and escape.
 - The final sequence from disenchantment to fading to release is therefore the

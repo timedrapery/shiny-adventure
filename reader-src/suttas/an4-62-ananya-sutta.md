@@ -3,7 +3,7 @@
      not this one. Newcomer guidance comes from includes/newcomer-guides;
      legacy reader introductions are preserved across regeneration. -->
 
-# Four Kinds of Happiness
+# Four Kinds of Satisfaction
 
 *AN 4.62, the Ānaṇya Sutta — set 1, Before Any Doctrine*
 
@@ -23,7 +23,7 @@ The verses say the first three are worth less than a sixteenth of the fourth.
 
 ## Translation
 
-### Four Kinds of Happiness
+### Four Kinds of Satisfaction
 
 Then the householder Anāthapiṇḍika went to the Buddha, bowed, and sat down to
 one side. The Buddha said to him:
@@ -105,7 +105,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-62-ananya-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `4df86a54`
+- **Text last revised:** 2026-12-25 · body version `a145cf18`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.62) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

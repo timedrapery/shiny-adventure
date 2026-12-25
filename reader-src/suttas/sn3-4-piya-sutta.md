@@ -117,7 +117,7 @@ hold themselves dear."
 
 <nav class="reading-order" aria-label="Reading order" markdown="1">
 
-- [← Four Kinds of Happiness](an4-62-ananya-sutta.md)
+- [← Four Kinds of Satisfaction](an4-62-ananya-sutta.md)
 - [All suttas](index.md)
 - [To Meet Again →](an4-55-samajivi-sutta.md)
 

@@ -116,8 +116,8 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Good habits need no wishing to bring a clear conscience. One good quality leads to the next, all the way to release.</p>
 </article>
-<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four kinds of happiness an 4.62 ānaṇya sutta four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four. getting started · ethics and conduct">
-<h2><a href="../suttas/an4-62-ananya-sutta/">Four Kinds of Happiness</a></h2>
+<article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four kinds of satisfaction an 4.62 ānaṇya sutta four kinds of happiness for a householder: owning, enjoying, owing nothing, and a blameless life, the best of the four. getting started · ethics and conduct">
+<h2><a href="../suttas/an4-62-ananya-sutta/">Four Kinds of Satisfaction</a></h2>
 <p class="sutta-card__reference">AN 4.62 · <span lang="pi">Ānaṇya Sutta</span></p>
 <p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 450 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
@@ -1029,7 +1029,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="medium" data-search="the ancient city sn 12.65 nagara sutta how the buddha found dependent arising, told in his own words. he compares the path to an old road that leads a man to a lost city. dependent arising">
 <h2><a href="../suttas/sn12-65-nagara-sutta/">The Ancient City</a></h2>
 <p class="sutta-card__reference">SN 12.65 · <span lang="pi">Nagara Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 13 min · 2,195 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Medium · about 13 min · 2,192 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How the Buddha found dependent arising, told in his own words. He compares the path to an old road that leads a man to a lost city.</p>
 </article>

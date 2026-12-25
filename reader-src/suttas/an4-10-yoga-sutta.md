@@ -68,7 +68,7 @@ ignorance.
 
 "Someone yoked like this is yoked to harmful, unwholesome qualities that are
 defiling, lead to renewed becoming, are troubling, ripen in dissatisfaction, and
-lead to future birth, aging, and death. That is why they are called not secure
+lead to future birth, aging, and dying. That is why they are called not secure
 from the yoke. These, bhikkhus, are the four yokes.
 
 ### The Four Unyokings
@@ -114,7 +114,7 @@ unyoking from the yoke of views, and unyoking from the yoke of ignorance.
 
 "Someone unyoked like this is unyoked from harmful, unwholesome qualities that
 are defiling, lead to renewed becoming, are troubling, ripen in dissatisfaction,
-and lead to future birth, aging, and death. That is why they are called secure
+and lead to future birth, aging, and dying. That is why they are called secure
 from the yoke. These, bhikkhus, are the four unyokings."
 
 ### Verses
@@ -171,7 +171,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-10-yoga-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `258d6478`
+- **Text last revised:** 2026-12-25 · body version `6b6a5445`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

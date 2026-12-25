@@ -114,9 +114,9 @@ Current repository tendencies include:
 - `dukkha` -> `dissatisfaction` by default, with approved alternates where documented
 - `taṇhā` -> `ignorant wanting`
 - `sati` -> `remembering`
-- `samādhi` -> `unification of mind`
+- `samādhi` -> `collectedness`
 - `sammā-sati` -> `right remembering`
-- `sammā-samādhi` -> `right unification of mind`
+- `sammā-samādhi` -> `right collectedness`
 - `nīvaraṇa` -> `hindrance`
 - `jhāna` -> `mental theme`
 - `mettā` -> `friendliness`

@@ -331,7 +331,7 @@ town and country come flocking to them, they become infatuated, fall into greed,
 and turn back to luxury. This, Ānanda, is called a teacher ruined by the
 teacher's ruin. Harmful, unwholesome things strike them down: defiling, leading
 to renewed becoming, troubling, ripening in dissatisfaction, and leading to
-future birth, aging, and death. That, Ānanda, is how there is the ruin of a
+future birth, aging, and dying. That, Ānanda, is how there is the ruin of a
 teacher.
 
 And how, Ānanda, is there the ruin of a pupil? A disciple of that same teacher,
@@ -344,7 +344,7 @@ flocking to them, they become infatuated, fall into greed, and turn back to
 luxury. This, Ānanda, is called a pupil ruined by the pupil's ruin. Harmful,
 unwholesome things strike them down: defiling, leading to renewed becoming,
 troubling, ripening in dissatisfaction, and leading to future birth, aging, and
-death. That, Ānanda, is how there is the ruin of a pupil.
+dying. That, Ānanda, is how there is the ruin of a pupil.
 
 And how, Ānanda, is there the ruin of someone who lives the holy life? Here,
 Ānanda, a Tathāgata arises in the world, the arahant, the fully awakened Buddha,
@@ -367,7 +367,7 @@ infatuated, fall into greed, and turn back to luxury. This, Ānanda, is called
 someone who lives the holy life ruined by the ruin of the holy life. Harmful,
 unwholesome things strike them down: defiling, leading to renewed becoming,
 troubling, ripening in dissatisfaction, and leading to future birth, aging, and
-death. That, Ānanda, is how there is the ruin of someone who lives the holy life.
+dying. That, Ānanda, is how there is the ruin of someone who lives the holy life.
 
 And here, Ānanda, the ruin of someone who lives the holy life has a more painful
 and more bitter result than the ruin of a teacher or the ruin of a pupil. It
@@ -529,7 +529,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `d42e8466`
+- **Text last revised:** 2026-12-25 · body version `3666e776`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -501,6 +501,22 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Changed
 
+- The old reader address, timedrapery.github.io/shiny-adventure, sends visitors
+  to the same page on readings.brickwallunlimited.com.
+- Every text was compared sentence by sentence with the Chaṭṭha Saṅgāyana
+  text. Added words were removed, missing lines were put back, and every
+  shortened passage is written out in full. MN 10 now has the whole section on
+  the four truths.
+- Each stock phrase now has one wording in all 176 texts: the setting, the
+  greeting, the leave-taking, the refuge, the arahant description, the offerings,
+  and the sentences on realization. Among the words that changed are
+  `ascetic`, `aristocrat`, and `merit`, now `renunciant`, `ruling noble`, and
+  `benefit`.
+- The fourth truth is `the method of practice leading to the quenching of
+  dissatisfaction`, without `again`. The third kind of feeling is `feeling that
+  is neither unpleasant nor pleasant`, in place of `mixed feeling`.
+- `dukkha` is `pain` in the list `sorrow, lamentation, pain, distress, and
+  despair`.
 - Changed `bodhisatta` to `the one intent on awakening` in DN 16, MN 26, and
   MN 128, to match MN 123 and SN 12.65 (owner decision).
 - Added a source note to 25 more term records whose words come from the

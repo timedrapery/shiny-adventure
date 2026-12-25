@@ -23,8 +23,6 @@
 
 ### The Setting
 
-So I heard.
-
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus:
 

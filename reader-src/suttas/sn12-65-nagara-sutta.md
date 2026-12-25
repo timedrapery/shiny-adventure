@@ -7,7 +7,7 @@
 
 *SN 12.65, the Nagara Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,195 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,192 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,8 +32,6 @@ The road is the noble eightfold path. The Buddha did not invent it. He found it.
 ## Translation
 
 ### The Setting
-
-So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus:
@@ -331,7 +329,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-65-nagara-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `7e4c2492`
+- **Text last revised:** 2026-12-25 · body version `d2123b83`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.65) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

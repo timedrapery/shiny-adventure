@@ -59,7 +59,8 @@ source-audit calls, and edition notes that govern it.
   of cessation-language and does not alter the default `nirodha` policy of
   `quenching` in the identity and path formulas.
 - `sukha-vedanā`, `dukkha-vedanā`, and `adukkhamasukha-vedanā` are rendered
-  `pleasant feeling`, `unpleasant feeling`, and `mixed feeling`.
+  `pleasant feeling`, `unpleasant feeling`, and `feeling that is neither
+  unpleasant nor pleasant`.
 - The release-side close keeps the live sequence `ignorance`, `clear
   knowledge`, `release`, and `nibbāna`.
 

@@ -8,7 +8,7 @@
   [AN 4.62 Translation Notes](an4-62-ananya-sutta-notes.md)
 - Source basis: the Pali text of AN 4.62 in the Chaṭṭha Saṅgāyana edition
   (VRI).
-- House choices that most affect this sutta: `sukha` is `happiness`, as in
+- House choices that most affect this sutta: `sukha` is `satisfaction`, as in
   AN 8.54's lay teaching; `somanassa` is `gladness`; `kulaputta` is `a son of
   good family`; the description of honest wealth follows AN 8.54; and `puñña`
   is `benefit`.
@@ -17,7 +17,7 @@
 
 ## Translation
 
-### Four Kinds of Happiness
+### Four Kinds of Satisfaction
 
 Then the householder Anāthapiṇḍika went to the Buddha, bowed, and sat down to
 one side. The Buddha said to him:
