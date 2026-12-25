@@ -55,16 +55,16 @@ protection is inside, not outside. So they protect themselves."
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "Restraint in body is good,
-> good is restraint in speech,
-> restraint in mind is good,
-> good is restraint everywhere.
-> Someone restrained everywhere, with conscience,
-> is said to be protected."
+> <span class="verse-line">"Restraint in body is good,</span>
+> <span class="verse-line">good is restraint in speech,</span>
+> <span class="verse-line">restraint in mind is good,</span>
+> <span class="verse-line">good is restraint everywhere.</span>
+> <span class="verse-line">Someone restrained everywhere, with conscience,</span>
+> <span class="verse-line verse-line--last">is said to be protected."</span>
+> {: .verse }
 
 <details class="reader-terms">
 <summary>Words used in this translation (5)</summary>

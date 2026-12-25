@@ -100,74 +100,88 @@ Standing to one side, Pañcasikha played his lute of pale beluva wood and
 sang these verses about the Buddha, the Dhamma, the Saṅgha, the arahants,
 and love:
 
-> "Lady Sunshine, I honor your father Timbaru,
-> who fathered you, so lovely,
-> who brings me such joy.
+> <span class="verse-line">"Lady Sunshine, I honor your father Timbaru,</span>
+> <span class="verse-line">who fathered you, so lovely,</span>
+> <span class="verse-line verse-line--last">who brings me such joy.</span>
+> {: .verse }
 
-> "As a breeze is welcome to one who sweats,
-> as a drink to one who thirsts,
-> you are dear to me, radiant one,
-> as the Dhamma is dear to arahants.
+> <span class="verse-line">"As a breeze is welcome to one who sweats,</span>
+> <span class="verse-line">as a drink to one who thirsts,</span>
+> <span class="verse-line">you are dear to me, radiant one,</span>
+> <span class="verse-line verse-line--last">as the Dhamma is dear to arahants.</span>
+> {: .verse }
 
-> "Like medicine for one who is sick,
-> like food for one who is hungry,
-> cool me, lady, put out my fire,
-> as water puts out a blaze.
+> <span class="verse-line">"Like medicine for one who is sick,</span>
+> <span class="verse-line">like food for one who is hungry,</span>
+> <span class="verse-line">cool me, lady, put out my fire,</span>
+> <span class="verse-line verse-line--last">as water puts out a blaze.</span>
+> {: .verse }
 
-> "As an elephant burning in the summer heat
-> plunges into a cool lotus pond
-> dusted with pollen from the flowers,
-> I would plunge into your breasts and belly.
+> <span class="verse-line">"As an elephant burning in the summer heat</span>
+> <span class="verse-line">plunges into a cool lotus pond</span>
+> <span class="verse-line">dusted with pollen from the flowers,</span>
+> <span class="verse-line verse-line--last">I would plunge into your breasts and belly.</span>
+> {: .verse }
 
-> "Like an elephant past the goad,
-> I ignore the prod and spear.
-> I do not know the reason:
-> I am drunk on your lovely thighs.
+> <span class="verse-line">"Like an elephant past the goad,</span>
+> <span class="verse-line">I ignore the prod and spear.</span>
+> <span class="verse-line">I do not know the reason:</span>
+> <span class="verse-line verse-line--last">I am drunk on your lovely thighs.</span>
+> {: .verse }
 
-> "My heart is bound up in you.
-> My heart is changed.
-> I cannot turn back,
-> like a fish that has taken the hook.
+> <span class="verse-line">"My heart is bound up in you.</span>
+> <span class="verse-line">My heart is changed.</span>
+> <span class="verse-line">I cannot turn back,</span>
+> <span class="verse-line verse-line--last">like a fish that has taken the hook.</span>
+> {: .verse }
 
-> "Embrace me, lady with lovely thighs.
-> Embrace me, lady with soft eyes.
-> Hold me close, lovely one.
-> This is all I long for.
+> <span class="verse-line">"Embrace me, lady with lovely thighs.</span>
+> <span class="verse-line">Embrace me, lady with soft eyes.</span>
+> <span class="verse-line">Hold me close, lovely one.</span>
+> <span class="verse-line verse-line--last">This is all I long for.</span>
+> {: .verse }
 
-> "My desire was small at first,
-> lady with curling hair,
-> but it has grown in many ways,
-> as gifts to arahants grow.
+> <span class="verse-line">"My desire was small at first,</span>
+> <span class="verse-line">lady with curling hair,</span>
+> <span class="verse-line">but it has grown in many ways,</span>
+> <span class="verse-line verse-line--last">as gifts to arahants grow.</span>
+> {: .verse }
 
-> "Whatever benefit I have made
-> through gifts to arahants such as these,
-> lady lovely in every limb,
-> may it ripen for me together with you.
+> <span class="verse-line">"Whatever benefit I have made</span>
+> <span class="verse-line">through gifts to arahants such as these,</span>
+> <span class="verse-line">lady lovely in every limb,</span>
+> <span class="verse-line verse-line--last">may it ripen for me together with you.</span>
+> {: .verse }
 
-> "Whatever benefit I have made
-> anywhere on this round earth,
-> lady lovely in every limb,
-> may it ripen for me together with you.
+> <span class="verse-line">"Whatever benefit I have made</span>
+> <span class="verse-line">anywhere on this round earth,</span>
+> <span class="verse-line">lady lovely in every limb,</span>
+> <span class="verse-line verse-line--last">may it ripen for me together with you.</span>
+> {: .verse }
 
-> "As the Sakyan son, through mental theme,
-> collected, wise, and remembering,
-> the sage, seeks the deathless,
-> so I seek you, Lady Sunshine.
+> <span class="verse-line">"As the Sakyan son, through mental theme,</span>
+> <span class="verse-line">collected, wise, and remembering,</span>
+> <span class="verse-line">the sage, seeks the deathless,</span>
+> <span class="verse-line verse-line--last">so I seek you, Lady Sunshine.</span>
+> {: .verse }
 
-> "As the sage would rejoice
-> on reaching supreme awakening,
-> so I would rejoice, lovely one,
-> on becoming one with you.
+> <span class="verse-line">"As the sage would rejoice</span>
+> <span class="verse-line">on reaching supreme awakening,</span>
+> <span class="verse-line">so I would rejoice, lovely one,</span>
+> <span class="verse-line verse-line--last">on becoming one with you.</span>
+> {: .verse }
 
-> "If Sakka, lord of the Thirty-Three,
-> were to grant me a wish,
-> lady, I would wish for you,
-> so strong is my desire.
+> <span class="verse-line">"If Sakka, lord of the Thirty-Three,</span>
+> <span class="verse-line">were to grant me a wish,</span>
+> <span class="verse-line">lady, I would wish for you,</span>
+> <span class="verse-line verse-line--last">so strong is my desire.</span>
+> {: .verse }
 
-> "Like a sal tree that has just come into flower
-> is your father, wise lady.
-> I bow down and honor him,
-> who has a daughter such as you."
+> <span class="verse-line">"Like a sal tree that has just come into flower</span>
+> <span class="verse-line">is your father, wise lady.</span>
+> <span class="verse-line">I bow down and honor him,</span>
+> <span class="verse-line verse-line--last">who has a daughter such as you."</span>
+> {: .verse }
 
 When he had said this, the Buddha said to Pañcasikha:
 
@@ -187,74 +201,88 @@ went to the home of Timbaru, king of the gandhabbas. There I played my lute
 and sang these verses about the Buddha, the Dhamma, the Saṅgha, the arahants,
 and love:
 
-> "'Lady Sunshine, I honor your father Timbaru,
-> who fathered you, so lovely,
-> who brings me such joy.
+> <span class="verse-line">"'Lady Sunshine, I honor your father Timbaru,</span>
+> <span class="verse-line">who fathered you, so lovely,</span>
+> <span class="verse-line verse-line--last">who brings me such joy.</span>
+> {: .verse }
 
-> "'As a breeze is welcome to one who sweats,
-> as a drink to one who thirsts,
-> you are dear to me, radiant one,
-> as the Dhamma is dear to arahants.
+> <span class="verse-line">"'As a breeze is welcome to one who sweats,</span>
+> <span class="verse-line">as a drink to one who thirsts,</span>
+> <span class="verse-line">you are dear to me, radiant one,</span>
+> <span class="verse-line verse-line--last">as the Dhamma is dear to arahants.</span>
+> {: .verse }
 
-> "'Like medicine for one who is sick,
-> like food for one who is hungry,
-> cool me, lady, put out my fire,
-> as water puts out a blaze.
+> <span class="verse-line">"'Like medicine for one who is sick,</span>
+> <span class="verse-line">like food for one who is hungry,</span>
+> <span class="verse-line">cool me, lady, put out my fire,</span>
+> <span class="verse-line verse-line--last">as water puts out a blaze.</span>
+> {: .verse }
 
-> "'As an elephant burning in the summer heat
-> plunges into a cool lotus pond
-> dusted with pollen from the flowers,
-> I would plunge into your breasts and belly.
+> <span class="verse-line">"'As an elephant burning in the summer heat</span>
+> <span class="verse-line">plunges into a cool lotus pond</span>
+> <span class="verse-line">dusted with pollen from the flowers,</span>
+> <span class="verse-line verse-line--last">I would plunge into your breasts and belly.</span>
+> {: .verse }
 
-> "'Like an elephant past the goad,
-> I ignore the prod and spear.
-> I do not know the reason:
-> I am drunk on your lovely thighs.
+> <span class="verse-line">"'Like an elephant past the goad,</span>
+> <span class="verse-line">I ignore the prod and spear.</span>
+> <span class="verse-line">I do not know the reason:</span>
+> <span class="verse-line verse-line--last">I am drunk on your lovely thighs.</span>
+> {: .verse }
 
-> "'My heart is bound up in you.
-> My heart is changed.
-> I cannot turn back,
-> like a fish that has taken the hook.
+> <span class="verse-line">"'My heart is bound up in you.</span>
+> <span class="verse-line">My heart is changed.</span>
+> <span class="verse-line">I cannot turn back,</span>
+> <span class="verse-line verse-line--last">like a fish that has taken the hook.</span>
+> {: .verse }
 
-> "'Embrace me, lady with lovely thighs.
-> Embrace me, lady with soft eyes.
-> Hold me close, lovely one.
-> This is all I long for.
+> <span class="verse-line">"'Embrace me, lady with lovely thighs.</span>
+> <span class="verse-line">Embrace me, lady with soft eyes.</span>
+> <span class="verse-line">Hold me close, lovely one.</span>
+> <span class="verse-line verse-line--last">This is all I long for.</span>
+> {: .verse }
 
-> "'My desire was small at first,
-> lady with curling hair,
-> but it has grown in many ways,
-> as gifts to arahants grow.
+> <span class="verse-line">"'My desire was small at first,</span>
+> <span class="verse-line">lady with curling hair,</span>
+> <span class="verse-line">but it has grown in many ways,</span>
+> <span class="verse-line verse-line--last">as gifts to arahants grow.</span>
+> {: .verse }
 
-> "'Whatever benefit I have made
-> through gifts to arahants such as these,
-> lady lovely in every limb,
-> may it ripen for me together with you.
+> <span class="verse-line">"'Whatever benefit I have made</span>
+> <span class="verse-line">through gifts to arahants such as these,</span>
+> <span class="verse-line">lady lovely in every limb,</span>
+> <span class="verse-line verse-line--last">may it ripen for me together with you.</span>
+> {: .verse }
 
-> "'Whatever benefit I have made
-> anywhere on this round earth,
-> lady lovely in every limb,
-> may it ripen for me together with you.
+> <span class="verse-line">"'Whatever benefit I have made</span>
+> <span class="verse-line">anywhere on this round earth,</span>
+> <span class="verse-line">lady lovely in every limb,</span>
+> <span class="verse-line verse-line--last">may it ripen for me together with you.</span>
+> {: .verse }
 
-> "'As the Sakyan son, through mental theme,
-> collected, wise, and remembering,
-> the sage, seeks the deathless,
-> so I seek you, Lady Sunshine.
+> <span class="verse-line">"'As the Sakyan son, through mental theme,</span>
+> <span class="verse-line">collected, wise, and remembering,</span>
+> <span class="verse-line">the sage, seeks the deathless,</span>
+> <span class="verse-line verse-line--last">so I seek you, Lady Sunshine.</span>
+> {: .verse }
 
-> "'As the sage would rejoice
-> on reaching supreme awakening,
-> so I would rejoice, lovely one,
-> on becoming one with you.
+> <span class="verse-line">"'As the sage would rejoice</span>
+> <span class="verse-line">on reaching supreme awakening,</span>
+> <span class="verse-line">so I would rejoice, lovely one,</span>
+> <span class="verse-line verse-line--last">on becoming one with you.</span>
+> {: .verse }
 
-> "'If Sakka, lord of the Thirty-Three,
-> were to grant me a wish,
-> lady, I would wish for you,
-> so strong is my desire.
+> <span class="verse-line">"'If Sakka, lord of the Thirty-Three,</span>
+> <span class="verse-line">were to grant me a wish,</span>
+> <span class="verse-line">lady, I would wish for you,</span>
+> <span class="verse-line verse-line--last">so strong is my desire.</span>
+> {: .verse }
 
-> "'Like a sal tree that has just come into flower
-> is your father, wise lady.
-> I bow down and honor him,
-> who has a daughter such as you.'
+> <span class="verse-line">"'Like a sal tree that has just come into flower</span>
+> <span class="verse-line">is your father, wise lady.</span>
+> <span class="verse-line">I bow down and honor him,</span>
+> <span class="verse-line verse-line--last">who has a daughter such as you.'</span>
+> {: .verse }
 
 "When I had said this, Bhante, Lady Sunshine said to me: 'Good sir, I have
 not seen the Buddha face to face. But I heard about him when I was dancing in
@@ -353,100 +381,119 @@ companions in the Dhamma reborn in the lowly host of gandhabbas.'
 remembering in this very life, and went to the host of Brahmā's Ministers.
 But one deva stayed settled in sensuality.
 
-> "'I was a lay follower of the One with Vision.
-> My name was Gopikā.
-> I had full clarity in the Buddha and the Dhamma,
-> and I served the Saṅgha with a clear heart.
+> <span class="verse-line">"'I was a lay follower of the One with Vision.</span>
+> <span class="verse-line">My name was Gopikā.</span>
+> <span class="verse-line">I had full clarity in the Buddha and the Dhamma,</span>
+> <span class="verse-line verse-line--last">and I served the Saṅgha with a clear heart.</span>
+> {: .verse }
 
-> "'Because of that Buddha's good Dhamma,
-> I am now a son of Sakka, of great power,
-> reborn in the heaven of the Thirty, full of splendor.
-> Here too they know me as Gopaka.
+> <span class="verse-line">"'Because of that Buddha's good Dhamma,</span>
+> <span class="verse-line">I am now a son of Sakka, of great power,</span>
+> <span class="verse-line">reborn in the heaven of the Thirty, full of splendor.</span>
+> <span class="verse-line verse-line--last">Here too they know me as Gopaka.</span>
+> {: .verse }
 
-> "'Then I saw bhikkhus I had seen before,
-> settled in the host of gandhabbas.
-> These were disciples of Gotama,
-> when we were human beings before.
+> <span class="verse-line">"'Then I saw bhikkhus I had seen before,</span>
+> <span class="verse-line">settled in the host of gandhabbas.</span>
+> <span class="verse-line">These were disciples of Gotama,</span>
+> <span class="verse-line verse-line--last">when we were human beings before.</span>
+> {: .verse }
 
-> "'We served them with food and drink,
-> and clasped their feet in our own home.
-> Where were these gentlemen's ears
-> when they took in the Buddha's teachings?
+> <span class="verse-line">"'We served them with food and drink,</span>
+> <span class="verse-line">and clasped their feet in our own home.</span>
+> <span class="verse-line">Where were these gentlemen's ears</span>
+> <span class="verse-line verse-line--last">when they took in the Buddha's teachings?</span>
+> {: .verse }
 
-> "'Each person must know the Dhamma for themselves,
-> well taught and understood by the One with Vision.
-> I attended on you
-> and heard the good words of the noble ones.
+> <span class="verse-line">"'Each person must know the Dhamma for themselves,</span>
+> <span class="verse-line">well taught and understood by the One with Vision.</span>
+> <span class="verse-line">I attended on you</span>
+> <span class="verse-line verse-line--last">and heard the good words of the noble ones.</span>
+> {: .verse }
 
-> "'Now I am a son of Sakka, of great power,
-> reborn in the heaven of the Thirty, full of splendor.
-> But you attended on the best of men
-> and lived the unsurpassed holy life,
+> <span class="verse-line">"'Now I am a son of Sakka, of great power,</span>
+> <span class="verse-line">reborn in the heaven of the Thirty, full of splendor.</span>
+> <span class="verse-line">But you attended on the best of men</span>
+> <span class="verse-line verse-line--last">and lived the unsurpassed holy life,</span>
+> {: .verse }
 
-> "'and you, gentlemen, were reborn in a lowly host.
-> Your rebirth does not fit.
-> It is a sorry sight we have seen:
-> our companions in the Dhamma reborn in a lowly host.
+> <span class="verse-line">"'and you, gentlemen, were reborn in a lowly host.</span>
+> <span class="verse-line">Your rebirth does not fit.</span>
+> <span class="verse-line">It is a sorry sight we have seen:</span>
+> <span class="verse-line verse-line--last">our companions in the Dhamma reborn in a lowly host.</span>
+> {: .verse }
 
-> "'Reborn in the host of gandhabbas,
-> you come to serve the devas,
-> while I, who lived at home,
-> see the difference in me!
+> <span class="verse-line">"'Reborn in the host of gandhabbas,</span>
+> <span class="verse-line">you come to serve the devas,</span>
+> <span class="verse-line">while I, who lived at home,</span>
+> <span class="verse-line verse-line--last">see the difference in me!</span>
+> {: .verse }
 
-> "'I was a woman, and now I am a male deva,
-> supplied with heavenly sensual pleasures.'
-> Rebuked by Gotama's disciple,
-> they understood Gopaka and felt urgency.
+> <span class="verse-line">"'I was a woman, and now I am a male deva,</span>
+> <span class="verse-line">supplied with heavenly sensual pleasures.'</span>
+> <span class="verse-line">Rebuked by Gotama's disciple,</span>
+> <span class="verse-line verse-line--last">they understood Gopaka and felt urgency.</span>
+> {: .verse }
 
-> "'Come, let us make an effort and strive.
-> Let us not be the servants of others!'
-> Two of the three roused their energy,
-> remembering Gotama's teaching.
+> <span class="verse-line">"'Come, let us make an effort and strive.</span>
+> <span class="verse-line">Let us not be the servants of others!'</span>
+> <span class="verse-line">Two of the three roused their energy,</span>
+> <span class="verse-line verse-line--last">remembering Gotama's teaching.</span>
+> {: .verse }
 
-> "Right here they let their hearts fade from passion,
-> and saw the drawback in sensual pleasures.
-> The fetters and bonds of sensuality,
-> the ties of the Wicked One, so hard to get past,
+> <span class="verse-line">"Right here they let their hearts fade from passion,</span>
+> <span class="verse-line">and saw the drawback in sensual pleasures.</span>
+> <span class="verse-line">The fetters and bonds of sensuality,</span>
+> <span class="verse-line verse-line--last">the ties of the Wicked One, so hard to get past,</span>
+> {: .verse }
 
-> "they cut like an elephant snapping its ropes,
-> and passed beyond the devas of the Thirty-Three.
-> With Inda and with Pajāpati,
-> all the devas were seated in the Hall of Sudhammā.
+> <span class="verse-line">"they cut like an elephant snapping its ropes,</span>
+> <span class="verse-line">and passed beyond the devas of the Thirty-Three.</span>
+> <span class="verse-line">With Inda and with Pajāpati,</span>
+> <span class="verse-line verse-line--last">all the devas were seated in the Hall of Sudhammā.</span>
+> {: .verse }
 
-> "As they sat, those two heroes passed beyond them,
-> fading from passion, making themselves stainless.
-> Seeing them, Vāsava felt urgency,
-> the master of the devas, among the host of devas:
+> <span class="verse-line">"As they sat, those two heroes passed beyond them,</span>
+> <span class="verse-line">fading from passion, making themselves stainless.</span>
+> <span class="verse-line">Seeing them, Vāsava felt urgency,</span>
+> <span class="verse-line verse-line--last">the master of the devas, among the host of devas:</span>
+> {: .verse }
 
-> "'These were reborn in a lowly host,
-> and now they pass beyond the devas of the Thirty-Three!'
-> Hearing the words of the one who felt urgency,
-> Gopaka spoke to Vāsava:
+> <span class="verse-line">"'These were reborn in a lowly host,</span>
+> <span class="verse-line">and now they pass beyond the devas of the Thirty-Three!'</span>
+> <span class="verse-line">Hearing the words of the one who felt urgency,</span>
+> <span class="verse-line verse-line--last">Gopaka spoke to Vāsava:</span>
+> {: .verse }
 
-> "'Lord of people, there is a Buddha in the human world,
-> known as the Sage of the Sakyans, master of sensuality.
-> These were his sons. They had lost their remembering.
-> I rebuked them, and they found it again.
+> <span class="verse-line">"'Lord of people, there is a Buddha in the human world,</span>
+> <span class="verse-line">known as the Sage of the Sakyans, master of sensuality.</span>
+> <span class="verse-line">These were his sons. They had lost their remembering.</span>
+> <span class="verse-line verse-line--last">I rebuked them, and they found it again.</span>
+> {: .verse }
 
-> "'Of those three, one still lives here,
-> settled in the host of gandhabbas.
-> But two follow the path to awakening.
-> Collected in mind, they look down even on the devas.
+> <span class="verse-line">"'Of those three, one still lives here,</span>
+> <span class="verse-line">settled in the host of gandhabbas.</span>
+> <span class="verse-line">But two follow the path to awakening.</span>
+> <span class="verse-line verse-line--last">Collected in mind, they look down even on the devas.</span>
+> {: .verse }
 
-> "'Such is the teaching of the Dhamma here
-> that no disciple has any doubt about it.
-> We pay homage to the Buddha, the victor, lord of people,
-> who has crossed the flood and cut off doubt.'
+> <span class="verse-line">"'Such is the teaching of the Dhamma here</span>
+> <span class="verse-line">that no disciple has any doubt about it.</span>
+> <span class="verse-line">We pay homage to the Buddha, the victor, lord of people,</span>
+> <span class="verse-line verse-line--last">who has crossed the flood and cut off doubt.'</span>
+> {: .verse }
 
-> "Having understood your Dhamma here,
-> they reached a distinction.
-> Two of them reached the host of Brahmā's Ministers,
-> those two who went on to distinction.
+> <span class="verse-line">"Having understood your Dhamma here,</span>
+> <span class="verse-line">they reached a distinction.</span>
+> <span class="verse-line">Two of them reached the host of Brahmā's Ministers,</span>
+> <span class="verse-line verse-line--last">those two who went on to distinction.</span>
+> {: .verse }
 
-> "We have come here, good sir,
-> to reach that Dhamma.
-> If the Buddha gives us leave,
-> we would ask a question, good sir."
+> <span class="verse-line">"We have come here, good sir,</span>
+> <span class="verse-line">to reach that Dhamma.</span>
+> <span class="verse-line">If the Buddha gives us leave,</span>
+> <span class="verse-line verse-line--last">we would ask a question, good sir."</span>
+> {: .verse }
 
 Then the Buddha thought, "For a long time this yakkha has lived purely.
 Whatever question he asks me will be to the point, not beside the point. And
@@ -454,10 +501,11 @@ whatever I answer when he asks, he will quickly understand."
 
 So the Buddha addressed Sakka in verse:
 
-> "Ask me a question, Vāsava,
-> whatever you wish in your mind.
-> I will answer you
-> each and every question."
+> <span class="verse-line">"Ask me a question, Vāsava,</span>
+> <span class="verse-line">whatever you wish in your mind.</span>
+> <span class="verse-line">I will answer you</span>
+> <span class="verse-line verse-line--last">each and every question."</span>
+> {: .verse }
 
 The first recitation section is finished.
 
@@ -802,50 +850,56 @@ and gladness?"
 
 "Bhante, I see six reasons that make me speak of such elation and gladness.
 
-> "While I stay right here,
-> as a deva,
-> I have gained more vitality.
-> Know it like this, good sir.
+> <span class="verse-line">"While I stay right here,</span>
+> <span class="verse-line">as a deva,</span>
+> <span class="verse-line">I have gained more vitality.</span>
+> <span class="verse-line verse-line--last">Know it like this, good sir.</span>
+> {: .verse }
 
 "Bhante, this is the first reason I see that makes me speak of such elation
 and gladness.
 
-> "When I pass away from the heavenly host,
-> leaving behind a life that is not human,
-> I will go undeluded into a womb
-> where my mind delights.
+> <span class="verse-line">"When I pass away from the heavenly host,</span>
+> <span class="verse-line">leaving behind a life that is not human,</span>
+> <span class="verse-line">I will go undeluded into a womb</span>
+> <span class="verse-line verse-line--last">where my mind delights.</span>
+> {: .verse }
 
 "Bhante, this is the second reason I see that makes me speak of such
 elation and gladness.
 
-> "Delighting in the teaching
-> of the one whose wisdom is undeluded,
-> I will live the right way,
-> clear knowing and remembering.
+> <span class="verse-line">"Delighting in the teaching</span>
+> <span class="verse-line">of the one whose wisdom is undeluded,</span>
+> <span class="verse-line">I will live the right way,</span>
+> <span class="verse-line verse-line--last">clear knowing and remembering.</span>
+> {: .verse }
 
 "Bhante, this is the third reason I see that makes me speak of such elation
 and gladness.
 
-> "If awakening comes to me
-> as I go the right way,
-> I will live as one who has understood,
-> and that will be the end.
+> <span class="verse-line">"If awakening comes to me</span>
+> <span class="verse-line">as I go the right way,</span>
+> <span class="verse-line">I will live as one who has understood,</span>
+> <span class="verse-line verse-line--last">and that will be the end.</span>
+> {: .verse }
 
 "Bhante, this is the fourth reason I see that makes me speak of such
 elation and gladness.
 
-> "When I pass away from the human host,
-> leaving behind a human life,
-> I will be a deva again,
-> the highest in the deva world.
+> <span class="verse-line">"When I pass away from the human host,</span>
+> <span class="verse-line">leaving behind a human life,</span>
+> <span class="verse-line">I will be a deva again,</span>
+> <span class="verse-line verse-line--last">the highest in the deva world.</span>
+> {: .verse }
 
 "Bhante, this is the fifth reason I see that makes me speak of such elation
 and gladness.
 
-> "The most refined devas,
-> the Peerless Ones, the glorious:
-> when my last life is turning,
-> that will be my home.
+> <span class="verse-line">"The most refined devas,</span>
+> <span class="verse-line">the Peerless Ones, the glorious:</span>
+> <span class="verse-line">when my last life is turning,</span>
+> <span class="verse-line verse-line--last">that will be my home.</span>
+> {: .verse }
 
 "Bhante, this is the sixth reason I see that makes me speak of such elation
 and gladness.
@@ -853,50 +907,59 @@ and gladness.
 "Bhante, these are the six reasons I see that make me speak of such elation
 and gladness.
 
-> "My intentions unfulfilled,
-> doubtful and uncertain,
-> I wandered a long time
-> searching for the Tathāgata.
+> <span class="verse-line">"My intentions unfulfilled,</span>
+> <span class="verse-line">doubtful and uncertain,</span>
+> <span class="verse-line">I wandered a long time</span>
+> <span class="verse-line verse-line--last">searching for the Tathāgata.</span>
+> {: .verse }
 
-> "Whatever renunciants I thought
-> were living in seclusion,
-> thinking they were fully awakened,
-> I went to attend on them.
+> <span class="verse-line">"Whatever renunciants I thought</span>
+> <span class="verse-line">were living in seclusion,</span>
+> <span class="verse-line">thinking they were fully awakened,</span>
+> <span class="verse-line verse-line--last">I went to attend on them.</span>
+> {: .verse }
 
-> "'How does one succeed?
-> How does one fail?'
-> When I asked, they could not answer
-> about the path and the practices.
+> <span class="verse-line">"'How does one succeed?</span>
+> <span class="verse-line">How does one fail?'</span>
+> <span class="verse-line">When I asked, they could not answer</span>
+> <span class="verse-line verse-line--last">about the path and the practices.</span>
+> {: .verse }
 
-> "When they found out
-> that I was Sakka, come from the devas,
-> they asked me instead,
-> 'What did you do to reach this?'
+> <span class="verse-line">"When they found out</span>
+> <span class="verse-line">that I was Sakka, come from the devas,</span>
+> <span class="verse-line">they asked me instead,</span>
+> <span class="verse-line verse-line--last">'What did you do to reach this?'</span>
+> {: .verse }
 
-> "I taught them the Dhamma
-> as I had heard it among people.
-> They were pleased with that:
-> 'We have seen Vāsava!'
+> <span class="verse-line">"I taught them the Dhamma</span>
+> <span class="verse-line">as I had heard it among people.</span>
+> <span class="verse-line">They were pleased with that:</span>
+> <span class="verse-line verse-line--last">'We have seen Vāsava!'</span>
+> {: .verse }
 
-> "But when I saw the Buddha,
-> who crosses over doubt,
-> today I am free of fear,
-> having attended on the fully awakened Buddha.
+> <span class="verse-line">"But when I saw the Buddha,</span>
+> <span class="verse-line">who crosses over doubt,</span>
+> <span class="verse-line">today I am free of fear,</span>
+> <span class="verse-line verse-line--last">having attended on the fully awakened Buddha.</span>
+> {: .verse }
 
-> "The destroyer of the arrow of ignorant wanting,
-> the Buddha without equal:
-> I bow to the great hero,
-> the Buddha, kinsman of the sun.
+> <span class="verse-line">"The destroyer of the arrow of ignorant wanting,</span>
+> <span class="verse-line">the Buddha without equal:</span>
+> <span class="verse-line">I bow to the great hero,</span>
+> <span class="verse-line verse-line--last">the Buddha, kinsman of the sun.</span>
+> {: .verse }
 
-> "The homage we paid to Brahmā,
-> good sir, together with the devas,
-> today we will pay to you.
-> Come, we pay homage to you.
+> <span class="verse-line">"The homage we paid to Brahmā,</span>
+> <span class="verse-line">good sir, together with the devas,</span>
+> <span class="verse-line">today we will pay to you.</span>
+> <span class="verse-line verse-line--last">Come, we pay homage to you.</span>
+> {: .verse }
 
-> "You alone are the fully awakened Buddha.
-> You are the unsurpassed teacher.
-> In the world with its devas
-> there is no one equal to you."
+> <span class="verse-line">"You alone are the fully awakened Buddha.</span>
+> <span class="verse-line">You are the unsurpassed teacher.</span>
+> <span class="verse-line">In the world with its devas</span>
+> <span class="verse-line verse-line--last">there is no one equal to you."</span>
+> {: .verse }
 
 ### The Dhamma Eye
 

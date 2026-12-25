@@ -6,11 +6,11 @@
   a single Markdown document.
 - Companion translator notes:
   [MN 63 Translation Notes](mn63-culamalukya-sutta-notes.md)
-- Source basis: the Pali text of MN 63 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
-  Saṅgāyana edition (VRI). The sutta is titled `Cūḷamālukyasutta` (the shorter
-  discourse to Mālukyaputta), paired with MN 64 `Mahāmālukyasutta` (the longer
-  discourse to the same disciple).
+- Source basis: the Pali text of MN 63 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-24. The first draft was made
+  from the Mahāsaṅgīti edition. The sutta is titled `Cūḷamālukyasutta` (the
+  shorter discourse to Mālukyaputta), paired with MN 64 `Mahāmālukyasutta` (the
+  longer discourse to the same disciple).
 - House choices that most affect this sutta: `brahmacariya` is rendered
   `holy life`; `loka` is rendered `world`; `tathāgata` remains
   untranslated as `Tathāgata`; `nibbidā` is rendered `disenchantment`;

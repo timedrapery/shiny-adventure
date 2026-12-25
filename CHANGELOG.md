@@ -447,6 +447,14 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Fixed
 
+- Every poem in the reader and the books keeps its lines. Stanzas in block
+  quotes, and stanzas under a heading that does not start with `Verse`, had run
+  together as prose in 40 texts. The line that introduces the verses in
+  seven texts is prose again.
+- The editorial notes of 81 translations name the edition that the text was
+  checked against, with the date. They had still named the edition of the first
+  draft, and in 26 files the sentence had been cut in two. AN 2.9 and SN 56.17
+  now have a recorded source check.
 - Compared the First 12 with the Chaṭṭha Saṅgāyana text and repaired ten of
   them: SN 45.2, AN 8.6, AN 11.12, AN 3.65, SN 56.11, SN 36.6, MN 63, SN 22.59,
   MN 19, and SN 12.44. Passages that had been shortened are given in full, such

@@ -5,12 +5,11 @@ Tatiyanibbānapaṭisaṁyutta Sutta](ud8-3-tatiyanibbanapatisamyutta-sutta.md).
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `ud8.3:1.1`–`ud8.3:3.3`.
 - Source check, 2026-12-25: the Pali text of Ud 8.3 in the Chaṭṭha Saṅgāyana
   edition (VRI, Khuddakanikāya, Udānapāḷi), read through
   `scripts/vri_source.py`. 86 Pali words.
-- Canonical reader source: <https://suttacentral.net/ud8.3/pli/ms>.
 - Source boundary: the discourse ends at `ud8.3:3.3`. The segment after it,
   `3.4` (`Tatiyaṁ`), is collection apparatus marking the third discourse of
   the Pāṭaligāmiya vagga. The closing line `The third discourse is finished.`

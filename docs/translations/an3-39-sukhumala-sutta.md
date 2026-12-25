@@ -7,7 +7,7 @@
 - Companion translator notes:
   [AN 3.39 Translation Notes](an3-39-sukhumala-sutta-notes.md)
 - Source basis: the Pali text of AN 3.39 in the Chaṭṭha Saṅgāyana edition
-  (VRI). VRI and SuttaCentral both number it AN 3.39.
+  (VRI).
 - House choices that most affect this sutta: `mada` is `arrogant
   intoxication`, its record; `assutavā puthujjano` is `an unlearned ordinary
   person`, as in MN 1 and SN 36.6; the rebirth formula follows MN 135;

@@ -7,7 +7,7 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of MN 113 as segmented in SuttaCentral's
+- First draft made from: the Pali text of MN 113 as segmented in SuttaCentral's
   Bilara data (`mn113:1.1` to `mn113:29.5`), fetched from the upstream Bilara
   root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of MN 113 in the Chaṭṭha Saṅgāyana

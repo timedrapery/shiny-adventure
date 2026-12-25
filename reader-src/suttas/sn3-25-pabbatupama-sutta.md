@@ -120,36 +120,40 @@ do what is wholesome, and do what is of benefit?"
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "Just as huge rock mountains,
-> touching the sky,
-> might close in on every side,
-> crushing the four directions,
+> <span class="verse-line">"Just as huge rock mountains,</span>
+> <span class="verse-line">touching the sky,</span>
+> <span class="verse-line">might close in on every side,</span>
+> <span class="verse-line verse-line--last">crushing the four directions,</span>
+> {: .verse }
 >
-> so aging and death
-> close in on living beings:
-> ruling nobles, brahmins, merchants,
-> workers, outcastes, and scavengers.
-> They spare no one.
-> They crush everything.
+> <span class="verse-line">so aging and death</span>
+> <span class="verse-line">close in on living beings:</span>
+> <span class="verse-line">ruling nobles, brahmins, merchants,</span>
+> <span class="verse-line">workers, outcastes, and scavengers.</span>
+> <span class="verse-line">They spare no one.</span>
+> <span class="verse-line verse-line--last">They crush everything.</span>
+> {: .verse }
 >
-> There is no ground there for elephants,
-> for chariots, or for foot soldiers.
-> They cannot be beaten
-> by a battle of counsel or by wealth.
+> <span class="verse-line">There is no ground there for elephants,</span>
+> <span class="verse-line">for chariots, or for foot soldiers.</span>
+> <span class="verse-line">They cannot be beaten</span>
+> <span class="verse-line verse-line--last">by a battle of counsel or by wealth.</span>
+> {: .verse }
 >
-> So a wise person,
-> seeing what is good for themselves,
-> the steady one, should place confidence
-> in the Buddha, the Dhamma, and the Saṅgha.
+> <span class="verse-line">So a wise person,</span>
+> <span class="verse-line">seeing what is good for themselves,</span>
+> <span class="verse-line">the steady one, should place confidence</span>
+> <span class="verse-line verse-line--last">in the Buddha, the Dhamma, and the Saṅgha.</span>
+> {: .verse }
 >
-> Whoever lives by the Dhamma
-> in body, speech, or heart
-> is praised here,
-> and after death rejoices in heaven."
+> <span class="verse-line">Whoever lives by the Dhamma</span>
+> <span class="verse-line">in body, speech, or heart</span>
+> <span class="verse-line">is praised here,</span>
+> <span class="verse-line verse-line--last">and after death rejoices in heaven."</span>
+> {: .verse }
 
 The third chapter is finished.
 

@@ -7,9 +7,9 @@
   Markdown document.
 - Companion translator notes:
   [Snp 1.8 Translation Notes](snp1-8-metta-sutta-notes.md)
-- Source basis: the Pali text of Snp 1. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).8 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of Snp 1.8 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this discourse: `mettā` is `friendliness`,
   as in MN 7; `sukha` is `happy`, `khema` is `secure`, and `sati` is
   `remembering`; and `brahmavihāra` is `the divine way of living`.

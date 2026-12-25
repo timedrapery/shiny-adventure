@@ -733,20 +733,23 @@ Buddha had eaten and taken his hand from his bowl, the two ministers took a
 low seat and sat down to one side. The Buddha expressed his appreciation to
 them with these verses:
 
-> "In whatever place a wise person
-> makes their home,
-> they feed the people of good conduct there,
-> the restrained, who live the holy life.
+> <span class="verse-line">"In whatever place a wise person</span>
+> <span class="verse-line">makes their home,</span>
+> <span class="verse-line">they feed the people of good conduct there,</span>
+> <span class="verse-line verse-line--last">the restrained, who live the holy life.</span>
+> {: .verse }
 >
-> They should dedicate the offering
-> to the devas who live in that place.
-> Honored, the devas honor them.
-> Respected, the devas respect them.
+> <span class="verse-line">They should dedicate the offering</span>
+> <span class="verse-line">to the devas who live in that place.</span>
+> <span class="verse-line">Honored, the devas honor them.</span>
+> <span class="verse-line verse-line--last">Respected, the devas respect them.</span>
+> {: .verse }
 >
-> Then the devas care for them
-> as a mother cares for her own child.
-> A person the devas care for
-> always sees good fortune."
+> <span class="verse-line">Then the devas care for them</span>
+> <span class="verse-line">as a mother cares for her own child.</span>
+> <span class="verse-line">A person the devas care for</span>
+> <span class="verse-line verse-line--last">always sees good fortune."</span>
+> {: .verse }
 
 When the Buddha had expressed his appreciation with these verses, he got up
 from his seat and left.
@@ -775,10 +778,11 @@ were tying together a raft.
 Then, understanding what this meant, the Buddha expressed this inspired
 saying at that time:
 
-> "Those who cross the ocean and the river
-> build a bridge and leave the swamps behind.
-> While people are still tying their rafts,
-> the wise have already crossed."
+> <span class="verse-line">"Those who cross the ocean and the river</span>
+> <span class="verse-line">build a bridge and leave the swamps behind.</span>
+> <span class="verse-line">While people are still tying their rafts,</span>
+> <span class="verse-line verse-line--last">the wise have already crossed."</span>
+> {: .verse }
 
 The first recitation section is finished.
 
@@ -819,15 +823,17 @@ Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Because the four noble truths
-> were not seen as they have come to be,
-> we wandered for a long time
-> through one birth after another.
+> <span class="verse-line">"Because the four noble truths</span>
+> <span class="verse-line">were not seen as they have come to be,</span>
+> <span class="verse-line">we wandered for a long time</span>
+> <span class="verse-line verse-line--last">through one birth after another.</span>
+> {: .verse }
 >
-> Now these truths have been seen.
-> The cord that leads to becoming is pulled out.
-> The root of dissatisfaction is cut off.
-> Now there is no more renewed becoming."
+> <span class="verse-line">Now these truths have been seen.</span>
+> <span class="verse-line">The cord that leads to becoming is pulled out.</span>
+> <span class="verse-line">The root of dissatisfaction is cut off.</span>
+> <span class="verse-line verse-line--last">Now there is no more renewed becoming."</span>
+> {: .verse }
 
 While the Buddha was staying at Koṭi Village, he often gave this Dhamma talk
 to the bhikkhus:
@@ -1442,10 +1448,11 @@ earthquake, terrifying and hair-raising, and the thunder of the heavens burst
 out. Then, understanding what this meant, the Buddha expressed this inspired
 saying at that time:
 
-> "The sage gave up the putting-together of becoming,
-> the measured and the unmeasured, the source of becoming.
-> Delighting within, collected,
-> he burst the shell of self-existence like armor."
+> <span class="verse-line">"The sage gave up the putting-together of becoming,</span>
+> <span class="verse-line">the measured and the unmeasured, the source of becoming.</span>
+> <span class="verse-line">Delighting within, collected,</span>
+> <span class="verse-line verse-line--last">he burst the shell of self-existence like armor."</span>
+> {: .verse }
 
 ### Eight Causes of a Great Earthquake
 
@@ -2190,20 +2197,23 @@ reach final nibbāna."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "I am ripe in years.
-> Little of my life is left.
-> I will leave you and go.
-> I have made a refuge for myself.
+> <span class="verse-line">"I am ripe in years.</span>
+> <span class="verse-line">Little of my life is left.</span>
+> <span class="verse-line">I will leave you and go.</span>
+> <span class="verse-line verse-line--last">I have made a refuge for myself.</span>
+> {: .verse }
 >
-> Be heedful, bhikkhus,
-> remembering, and of good conduct.
-> With your intentions well collected,
-> look after your own mind.
+> <span class="verse-line">Be heedful, bhikkhus,</span>
+> <span class="verse-line">remembering, and of good conduct.</span>
+> <span class="verse-line">With your intentions well collected,</span>
+> <span class="verse-line verse-line--last">look after your own mind.</span>
+> {: .verse }
 >
-> Whoever lives heedfully
-> in this Dhamma and training
-> will leave behind birth and wandering
-> and make an end of dissatisfaction."
+> <span class="verse-line">Whoever lives heedfully</span>
+> <span class="verse-line">in this Dhamma and training</span>
+> <span class="verse-line">will leave behind birth and wandering</span>
+> <span class="verse-line verse-line--last">and make an end of dissatisfaction."</span>
+> {: .verse }
 
 The third recitation section is finished.
 
@@ -2248,15 +2258,17 @@ becoming is worn away. Now there is no more renewed becoming."
 That is what the Buddha said. When the Sugata had said this, the Teacher went
 on to say:
 
-> "Habits, collectedness, discernment,
-> and unsurpassed release:
-> these things were understood
-> by Gotama the renowned.
+> <span class="verse-line">"Habits, collectedness, discernment,</span>
+> <span class="verse-line">and unsurpassed release:</span>
+> <span class="verse-line">these things were understood</span>
+> <span class="verse-line verse-line--last">by Gotama the renowned.</span>
+> {: .verse }
 >
-> So the Buddha, knowing them directly,
-> taught the Dhamma to the bhikkhus.
-> The Teacher, who made an end of dissatisfaction,
-> the one with vision, is fully quenched."
+> <span class="verse-line">So the Buddha, knowing them directly,</span>
+> <span class="verse-line">taught the Dhamma to the bhikkhus.</span>
+> <span class="verse-line">The Teacher, who made an end of dissatisfaction,</span>
+> <span class="verse-line verse-line--last">the one with vision, is fully quenched."</span>
+> {: .verse }
 
 While the Buddha was staying at Bhaṇḍa Village, he often gave this Dhamma talk
 to the bhikkhus:
@@ -2440,15 +2452,17 @@ the Buddha said to Venerable Ānanda:
 
 "Yes, Bhante," Ānanda replied.
 
-> I have heard that after eating the meal
-> of Cunda the smith,
-> the steadfast one was struck by illness,
-> sharp and close to death.
+> <span class="verse-line">I have heard that after eating the meal</span>
+> <span class="verse-line">of Cunda the smith,</span>
+> <span class="verse-line">the steadfast one was struck by illness,</span>
+> <span class="verse-line verse-line--last">sharp and close to death.</span>
+> {: .verse }
 >
-> When he had eaten the sūkaramaddava,
-> a sharp sickness arose in the Teacher.
-> Still purging, the Buddha said:
-> "I am going to the town of Kusinārā."
+> <span class="verse-line">When he had eaten the sūkaramaddava,</span>
+> <span class="verse-line">a sharp sickness arose in the Teacher.</span>
+> <span class="verse-line">Still purging, the Buddha said:</span>
+> <span class="verse-line verse-line--last">"I am going to the town of Kusinārā."</span>
+> {: .verse }
 
 ### Water for the Buddha
 
@@ -2664,10 +2678,11 @@ river."
 
 "Yes, Bhante," Ānanda replied.
 
-> Pukkusa brought a pair of robes
-> of polished gold cloth.
-> Clothed in them, the Teacher
-> shone with the color of gold.
+> <span class="verse-line">Pukkusa brought a pair of robes</span>
+> <span class="verse-line">of polished gold cloth.</span>
+> <span class="verse-line">Clothed in them, the Teacher</span>
+> <span class="verse-line verse-line--last">shone with the color of gold.</span>
+> {: .verse }
 
 ### At the Kakudhā River
 
@@ -2683,23 +2698,27 @@ spread it out. Then the Buddha lay down on his right side in the lion's
 posture, with one foot on top of the other, with remembering and clear knowing, keeping in mind the time to get up. And Venerable Cundaka sat right
 there in front of the Buddha.
 
-> The Buddha went to the Kakudhā river,
-> with its clear, sweet, and bright water.
-> The Teacher went down into it, though very tired,
-> the Tathāgata, without equal in the world.
+> <span class="verse-line">The Buddha went to the Kakudhā river,</span>
+> <span class="verse-line">with its clear, sweet, and bright water.</span>
+> <span class="verse-line">The Teacher went down into it, though very tired,</span>
+> <span class="verse-line verse-line--last">the Tathāgata, without equal in the world.</span>
+> {: .verse }
 >
-> When he had bathed and drunk, the Teacher came out,
-> honored in the middle of the group of bhikkhus.
-> The Buddha, the one who set rolling the Dhamma here,
-> the great sage, went to the mango grove.
+> <span class="verse-line">When he had bathed and drunk, the Teacher came out,</span>
+> <span class="verse-line">honored in the middle of the group of bhikkhus.</span>
+> <span class="verse-line">The Buddha, the one who set rolling the Dhamma here,</span>
+> <span class="verse-line verse-line--last">the great sage, went to the mango grove.</span>
+> {: .verse }
 >
-> He said to the bhikkhu named Cundaka:
-> "Fold my robe in four and spread it out for me to lie down."
-> Urged by the one whose self is developed,
-> Cunda quickly spread out the robe folded in four.
+> <span class="verse-line">He said to the bhikkhu named Cundaka:</span>
+> <span class="verse-line">"Fold my robe in four and spread it out for me to lie down."</span>
+> <span class="verse-line">Urged by the one whose self is developed,</span>
+> <span class="verse-line verse-line--last">Cunda quickly spread out the robe folded in four.</span>
+> {: .verse }
 >
-> The Teacher lay down, very tired,
-> and Cunda sat there in front of him.
+> <span class="verse-line">The Teacher lay down, very tired,</span>
+> <span class="verse-line verse-line--last">and Cunda sat there in front of him.</span>
+> {: .verse }
 
 ### Cunda's Gift
 
@@ -2734,10 +2753,11 @@ the smith has piled up an action that leads to authority.'
 Then, understanding what this meant, the Buddha expressed this inspired saying
 at that time:
 
-> "For one who gives, benefit grows.
-> For one who restrains themselves, no enmity builds up.
-> A wholesome person gives up what is harmful.
-> With passion, aversion, and delusion ended, they are fully quenched."
+> <span class="verse-line">"For one who gives, benefit grows.</span>
+> <span class="verse-line">For one who restrains themselves, no enmity builds up.</span>
+> <span class="verse-line">A wholesome person gives up what is harmful.</span>
+> <span class="verse-line verse-line--last">With passion, aversion, and delusion ended, they are fully quenched."</span>
+> {: .verse }
 
 The fourth recitation section is finished.
 
@@ -3238,12 +3258,13 @@ here is there a first renunciant, a second renunciant, a third renunciant, and a
 fourth renunciant. Other paths are empty of renunciants. And Subhadda, if these
 bhikkhus live rightly, the world will not be empty of arahants.
 
-> I was twenty-nine years old, Subhadda,
-> when I went forth, seeking what is wholesome.
-> It is more than fifty years, Subhadda,
-> since I went forth.
-> Outside here there is not even a renunciant
-> who acts within the true Dhamma's range.
+> <span class="verse-line">I was twenty-nine years old, Subhadda,</span>
+> <span class="verse-line">when I went forth, seeking what is wholesome.</span>
+> <span class="verse-line">It is more than fifty years, Subhadda,</span>
+> <span class="verse-line">since I went forth.</span>
+> <span class="verse-line">Outside here there is not even a renunciant</span>
+> <span class="verse-line verse-line--last">who acts within the true Dhamma's range.</span>
+> {: .verse }
 
 There is no second renunciant, no third renunciant, and no fourth renunciant.
 Other paths are empty of renunciants. And Subhadda, if these bhikkhus live
@@ -3409,41 +3430,46 @@ out.
 When the Buddha reached final nibbāna, at that very moment Brahmā Sahampati
 spoke this verse:
 
-> "All beings in the world
-> must lay down this bodily heap,
-> since even such a Teacher as this,
-> without equal in the world,
-> the Tathāgata, who had gained the powers,
-> the awakened one, is fully quenched."
+> <span class="verse-line">"All beings in the world</span>
+> <span class="verse-line">must lay down this bodily heap,</span>
+> <span class="verse-line">since even such a Teacher as this,</span>
+> <span class="verse-line">without equal in the world,</span>
+> <span class="verse-line">the Tathāgata, who had gained the powers,</span>
+> <span class="verse-line verse-line--last">the awakened one, is fully quenched."</span>
+> {: .verse }
 
 When the Buddha reached final nibbāna, at that very moment Sakka, lord of
 devas, spoke this verse:
 
-> "Put-together things are impermanent.
-> Their nature is to arise and pass away.
-> Having arisen, they are quenched.
-> Their stilling is satisfaction."
+> <span class="verse-line">"Put-together things are impermanent.</span>
+> <span class="verse-line">Their nature is to arise and pass away.</span>
+> <span class="verse-line">Having arisen, they are quenched.</span>
+> <span class="verse-line verse-line--last">Their stilling is satisfaction."</span>
+> {: .verse }
 
 When the Buddha reached final nibbāna, at that very moment Venerable Anuruddha
 spoke these verses:
 
-> "There was no more breathing in and out
-> for the one of steady mind, the stable one.
-> Unstirred, bent on peace,
-> the sage passed away.
+> <span class="verse-line">"There was no more breathing in and out</span>
+> <span class="verse-line">for the one of steady mind, the stable one.</span>
+> <span class="verse-line">Unstirred, bent on peace,</span>
+> <span class="verse-line verse-line--last">the sage passed away.</span>
+> {: .verse }
 >
-> With a mind that did not shrink,
-> he endured the pain.
-> Like the quenching of a lamp
-> was the release of his heart."
+> <span class="verse-line">With a mind that did not shrink,</span>
+> <span class="verse-line">he endured the pain.</span>
+> <span class="verse-line">Like the quenching of a lamp</span>
+> <span class="verse-line verse-line--last">was the release of his heart."</span>
+> {: .verse }
 
 When the Buddha reached final nibbāna, at that very moment Venerable Ānanda
 spoke this verse:
 
-> "Then there was terror,
-> then the hair stood on end,
-> when the awakened one, endowed
-> with every excellence, was fully quenched."
+> <span class="verse-line">"Then there was terror,</span>
+> <span class="verse-line">then the hair stood on end,</span>
+> <span class="verse-line">when the awakened one, endowed</span>
+> <span class="verse-line verse-line--last">with every excellence, was fully quenched."</span>
+> {: .verse }
 
 When the Buddha reached final nibbāna, some of the bhikkhus there who were not
 free of passion raised their arms and wept. They fell down as if their legs
@@ -3725,15 +3751,17 @@ will not give away a share of the Buddha's relics."
 
 When this was said, Doṇa the brahmin said to those groups and communities:
 
-> "Sirs, hear one word from me.
-> Our Buddha taught patience.
-> It would not be good if there were a fight
-> over shares of the best of persons.
+> <span class="verse-line">"Sirs, hear one word from me.</span>
+> <span class="verse-line">Our Buddha taught patience.</span>
+> <span class="verse-line">It would not be good if there were a fight</span>
+> <span class="verse-line verse-line--last">over shares of the best of persons.</span>
+> {: .verse }
 >
-> Sirs, let us all come together in harmony,
-> on friendly terms, and make eight shares.
-> Let there be stupas far and wide in every direction,
-> so that many people gain confidence in the one with vision."
+> <span class="verse-line">Sirs, let us all come together in harmony,</span>
+> <span class="verse-line">on friendly terms, and make eight shares.</span>
+> <span class="verse-line">Let there be stupas far and wide in every direction,</span>
+> <span class="verse-line verse-line--last">so that many people gain confidence in the one with vision."</span>
+> {: .verse }
 
 "Well then, brahmin, you yourself divide the Buddha's relics into eight equal,
 fair shares."
@@ -3771,30 +3799,35 @@ Pipphalivana built a stupa for the embers at Pipphalivana and held a festival.
 So there were eight stupas for the bodily relics, a ninth for the measuring
 vessel, and a tenth for the embers. That is how it was in the past.
 
-> Eight measures of relics of the one with vision:
-> seven measures are worshipped in Jambudīpa,
-> and one measure of the best of men
-> is worshipped by the king of nāgas at Rāmagāma.
+> <span class="verse-line">Eight measures of relics of the one with vision:</span>
+> <span class="verse-line">seven measures are worshipped in Jambudīpa,</span>
+> <span class="verse-line">and one measure of the best of men</span>
+> <span class="verse-line verse-line--last">is worshipped by the king of nāgas at Rāmagāma.</span>
+> {: .verse }
 >
-> One tooth is worshipped in the heaven of the Thirty-Three,
-> and one is worshipped in the city of Gandhāra.
-> One more is in the realm of the king of Kaliṅga,
-> and one more the king of nāgas worships.
+> <span class="verse-line">One tooth is worshipped in the heaven of the Thirty-Three,</span>
+> <span class="verse-line">and one is worshipped in the city of Gandhāra.</span>
+> <span class="verse-line">One more is in the realm of the king of Kaliṅga,</span>
+> <span class="verse-line verse-line--last">and one more the king of nāgas worships.</span>
+> {: .verse }
 >
-> By its glory this rich earth
-> is adorned with the finest offerings.
-> So the body of the one with vision
-> is well honored by those most honored.
+> <span class="verse-line">By its glory this rich earth</span>
+> <span class="verse-line">is adorned with the finest offerings.</span>
+> <span class="verse-line">So the body of the one with vision</span>
+> <span class="verse-line verse-line--last">is well honored by those most honored.</span>
+> {: .verse }
 >
-> It is worshipped by the lords of devas, nāgas, and humans,
-> and likewise by the best rulers of humans.
-> Pay homage to it with joined palms,
-> for a Buddha is hard to meet in a hundred eons.
+> <span class="verse-line">It is worshipped by the lords of devas, nāgas, and humans,</span>
+> <span class="verse-line">and likewise by the best rulers of humans.</span>
+> <span class="verse-line">Pay homage to it with joined palms,</span>
+> <span class="verse-line verse-line--last">for a Buddha is hard to meet in a hundred eons.</span>
+> {: .verse }
 >
-> Forty teeth, all of them equal,
-> and the hair of the head and the body:
-> the devas took them away one by one
-> to the world systems beyond.
+> <span class="verse-line">Forty teeth, all of them equal,</span>
+> <span class="verse-line">and the hair of the head and the body:</span>
+> <span class="verse-line">the devas took them away one by one</span>
+> <span class="verse-line verse-line--last">to the world systems beyond.</span>
+> {: .verse }
 
 <details class="reader-terms">
 <summary>Words used in this translation (84)</summary>

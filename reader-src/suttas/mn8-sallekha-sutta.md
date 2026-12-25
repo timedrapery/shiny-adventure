@@ -504,10 +504,11 @@ instruction to you."
 That is what the Buddha said. Venerable Mahācunda was glad and welcomed what the
 Buddha had said.
 
-Forty-four items are spoken,
-and five sections taught.
-The discourse named Self-Effacement
-is deep, like the ocean.
+<span class="verse-line">Forty-four items are spoken,</span>
+<span class="verse-line">and five sections taught.</span>
+<span class="verse-line">The discourse named Self-Effacement</span>
+<span class="verse-line verse-line--last">is deep, like the ocean.</span>
+{: .verse }
 
 The eighth discourse is finished.
 

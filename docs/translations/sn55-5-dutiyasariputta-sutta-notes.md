@@ -7,8 +7,8 @@ choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of SN 55.5 as segmented in SuttaCentral's
-  Bilara data (22 segments).
+- First draft made from: the Pali text of SN 55.5 as segmented in
+  SuttaCentral's Bilara data (22 segments).
 - Source check, 2026-12-25: the Pali text of SN 55.5 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
   `scripts/vri_source.py`. 138 Pali words.

@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 46.51 Translation Notes](sn46-51-ahara-sutta-notes.md)
-- Source basis: the Pali text of SN 46. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).51 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 46.51 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `āhāra` is rendered here with the
   local feeding and starving idiom rather than the headword default
   `nutriment`; `nīvaraṇa` is rendered `hindrance`; `kāmacchanda` is rendered

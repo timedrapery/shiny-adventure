@@ -6,11 +6,11 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 61 Translation Notes](mn61-ambalatthikarahulovada-sutta-notes.md)
-- Source basis: the Pali text of MN 61 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI). The title names the setting (Ambalaṭṭhikā) and the
-  addressee (Rāhula, the Buddha's son) together: the advice given to Rāhula at
-  Ambalaṭṭhikā.
+- Source basis: the Pali text of MN 61 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition. The title names the setting (Ambalaṭṭhikā) and
+  the addressee (Rāhula, the Buddha's son) together: the advice given to Rāhula
+  at Ambalaṭṭhikā.
 - House choices that most affect this sutta: `kamma` is rendered `action`
   (`kāyakamma` / `vacīkamma` / `manokamma` = `bodily action` / `verbal
   action` / `mental action`); `musāvāda` is rendered `false speech`;

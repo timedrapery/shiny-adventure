@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [MN 36 Translation Notes](mn36-mahasaccaka-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data,
-  segments `mn36:1. Every sentence was checked again on 2026-12-25 against the
-  Chaṭṭha Saṅgāyana edition (VRI).1`–`mn36:48.18`.
+- Source basis: the Pali text of MN 36 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - Saccaka, a skilled debater, claims that some practitioners train the body
   and neglect the mind, and that the Buddha's disciples train the mind and
   neglect the body. The Buddha answers with a different account of what it

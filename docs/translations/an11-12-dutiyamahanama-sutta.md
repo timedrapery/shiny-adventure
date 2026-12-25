@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 11.12 Translation Notes](an11-12-dutiyamahanama-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
-  Every sentence was checked again on 2026-12-24 against the Chaṭṭha Saṅgāyana
-  edition (VRI).
+- Source basis: the Pali text of AN 11.12 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-24. The first draft
+  was made from the Mahāsaṅgīti edition.
 - The Pali gives the recollection of the Buddha and the recollection of devas
   in detail, and abbreviates the four between them. This edition gives all six
   in full, each with its result and its places to practice, from the parallel

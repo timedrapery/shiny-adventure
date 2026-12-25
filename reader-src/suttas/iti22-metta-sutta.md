@@ -56,15 +56,17 @@ giving, taming, and restraint.'"
 
 This is what the Buddha said. And in reference to this, it was said:
 
-> "Train in benefit,
-> which lasts long and brings satisfaction.
-> Develop giving, a life of calm,
-> and a heart of friendliness.
+> <span class="verse-line">"Train in benefit,</span>
+> <span class="verse-line">which lasts long and brings satisfaction.</span>
+> <span class="verse-line">Develop giving, a life of calm,</span>
+> <span class="verse-line verse-line--last">and a heart of friendliness.</span>
+> {: .verse }
 >
-> "Having developed these three qualities,
-> which bring satisfaction,
-> the wise are reborn in a world of satisfaction,
-> free of ill will."
+> <span class="verse-line">"Having developed these three qualities,</span>
+> <span class="verse-line">which bring satisfaction,</span>
+> <span class="verse-line">the wise are reborn in a world of satisfaction,</span>
+> <span class="verse-line verse-line--last">free of ill will."</span>
+> {: .verse }
 
 This too was said by the Buddha — so I heard.
 

@@ -6,9 +6,9 @@
   a single Markdown document.
 - Companion translator notes:
   [MN 9 Translation Notes](mn9-sammaditthi-sutta-notes.md)
-- Source basis: the Pali text of MN 9 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 9 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `sammā-diṭṭhi` is rendered `right
   view`; `ariyasāvaka` is rendered `noble disciple`; `pajānāti` is rendered
   `discerns`; `akusala` is rendered `unwholesome`; `kusala` is rendered

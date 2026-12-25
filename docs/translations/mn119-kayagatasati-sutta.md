@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [MN 119 Translation Notes](mn119-kayagatasati-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of MN 119 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - `kāyagatā sati` remains in Pali and is glossed on first use as `sati directed
   to the body`.
 - Shared breathing, posture, activity, body-parts, elements, charnel-ground,

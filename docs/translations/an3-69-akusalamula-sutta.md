@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 3.69 Translation Notes](an3-69-akusalamula-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of AN 3.69 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `lobha`, `dosa`, and `moha` are rendered as `greed`, `aversion`, and
   `delusion`.
 - Their opposites are `non-greed`, `non-aversion`, and `clarity`. Here

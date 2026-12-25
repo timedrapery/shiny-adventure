@@ -5,14 +5,16 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn56.17:1.1`–`sn56.17:2.2`, stored locally in
   `.bilara-cache/sn56.17_root-pli-ms.json`.
-- Canonical reader source: <https://suttacentral.net/sn56.17/pli/ms>.
 - Cross-check: Bhikkhu Sujato's published English segmentation in
   SuttaCentral's Bilara data was used to confirm the discourse boundary and
   the scope of the closing abbreviation. Its wording does not govern this
   edition.
+- Source check, 2026-12-25: the Pali text of SN 56.17 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 54 Pali words.
 - The source has 53 Pali words after collection and chapter headings are
   excluded.
 - The title `Avijjāsutta` means "The Discourse on Ignorance."
@@ -87,6 +89,14 @@ makes it a useful bridge before the path is defined factor by factor in SN
   restatement; elsewhere the fourth truth is `the method of practice leading to
   the quenching of dissatisfaction`. See the [`paṭipadā`
   record](../../terms/major/patipada.json).
+
+## Source Check: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Nothing is
+  missing, and only the lines the Pali marks with `…pe…` are written out. The
+  wording did not change.
+- `When it ends` and `how to end it` are still freer than the Pali, for the
+  reasons given in Governing Decisions.
 
 ## Readability Review
 

@@ -101,9 +101,10 @@ renunciants and brahmins, its devas and humans.
 
 Knowledge and seeing arose in me:
 
-'My release is unshakeable.
-This is the last birth.
-Now there is no more renewed becoming.'"
+<span class="verse-line">'My release is unshakeable.</span>
+<span class="verse-line">This is the last birth.</span>
+<span class="verse-line verse-line--last">Now there is no more renewed becoming.'"</span>
+{: .verse }
 
 The fifth discourse is finished.
 

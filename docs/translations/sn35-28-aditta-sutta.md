@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 35.28 Translation Notes](sn35-28-aditta-sutta-notes.md)
-- Source basis: the Pali text of SN 35. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).28 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 35.28 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `āditta` is rendered `burning`;
   `rāga` is rendered `passion`; `dosa` is rendered `aversion`; `moha` is
   rendered `delusion`; `vedanā` is rendered `feeling`; `nibbindati`

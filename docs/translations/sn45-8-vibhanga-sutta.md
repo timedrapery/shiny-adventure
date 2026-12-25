@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [SN 45.8 Translation Notes](sn45-8-vibhanga-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of SN 45.8 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - The eight factors follow the repository's governed renderings: `right view`,
   `right attitude`, `right speech`, `right action`, `right livelihood`, `right
   effort`, `right remembering`, and `right collectedness`.

@@ -68,10 +68,11 @@ against the wind, and goes both with and against the wind."
 
 ### Verse
 
-> "The scent of flowers does not go against the wind,
-> nor does sandalwood, tagara, or jasmine.
-> But the scent of the good goes against the wind.
-> A good person pervades every direction."
+> <span class="verse-line">"The scent of flowers does not go against the wind,</span>
+> <span class="verse-line">nor does sandalwood, tagara, or jasmine.</span>
+> <span class="verse-line">But the scent of the good goes against the wind.</span>
+> <span class="verse-line verse-line--last">A good person pervades every direction."</span>
+> {: .verse }
 
 The ninth discourse is finished.
 

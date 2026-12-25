@@ -5,9 +5,9 @@
 - This is a repo-native study translation for practitioners of ānāpānasati,
   designed to be readable as a single Markdown document.
 - Companion translator notes: [MN 118 Translation Notes](mn118-anapanasati-sutta-notes.md)
-- Source basis: the Pali text of MN 118 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 118 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `ānāpānasati` and `bhikkhu`
   remain untranslated, but `ānāpānasati` is glossed here as `remembering the
   Dhamma while breathing in and out`; `sati` is rendered `remembering`;

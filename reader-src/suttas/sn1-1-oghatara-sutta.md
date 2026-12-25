@@ -53,10 +53,11 @@ and without struggling."
 
 ### The Deity's Verse
 
-"After such a long time, at last I see
-a brahmin who has reached complete quenching.
-Without standing still and without struggling,
-they have crossed over the world's entanglement."
+<span class="verse-line">"After such a long time, at last I see</span>
+<span class="verse-line">a brahmin who has reached complete quenching.</span>
+<span class="verse-line">Without standing still and without struggling,</span>
+<span class="verse-line verse-line--last">they have crossed over the world's entanglement."</span>
+{: .verse }
 
 That is what the deity said. The Teacher agreed.
 

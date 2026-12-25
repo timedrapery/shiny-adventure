@@ -200,30 +200,35 @@ steady, imperturbable, and they watch it passing away."
 
 ### Verses
 
-> "For one intent on renunciation
-> and on seclusion of heart,
-> intent on non-ill-will
-> and on the wearing away of grasping,
+> <span class="verse-line">"For one intent on renunciation</span>
+> <span class="verse-line">and on seclusion of heart,</span>
+> <span class="verse-line">intent on non-ill-will</span>
+> <span class="verse-line verse-line--last">and on the wearing away of grasping,</span>
+> {: .verse }
 >
-> "intent on the wearing away of ignorant wanting
-> and on clarity of heart,
-> seeing the arising of the sense fields,
-> the heart is rightly released.
+> <span class="verse-line">"intent on the wearing away of ignorant wanting</span>
+> <span class="verse-line">and on clarity of heart,</span>
+> <span class="verse-line">seeing the arising of the sense fields,</span>
+> <span class="verse-line verse-line--last">the heart is rightly released.</span>
+> {: .verse }
 >
-> "For that bhikkhu, rightly released,
-> whose heart is at peace,
-> there is nothing to add to what has been done,
-> and nothing more to do.
+> <span class="verse-line">"For that bhikkhu, rightly released,</span>
+> <span class="verse-line">whose heart is at peace,</span>
+> <span class="verse-line">there is nothing to add to what has been done,</span>
+> <span class="verse-line verse-line--last">and nothing more to do.</span>
+> {: .verse }
 >
-> "As a mountain of rock, one solid mass,
-> is not stirred by the wind,
-> so all forms, tastes, sounds,
-> smells, and tangibles,
+> <span class="verse-line">"As a mountain of rock, one solid mass,</span>
+> <span class="verse-line">is not stirred by the wind,</span>
+> <span class="verse-line">so all forms, tastes, sounds,</span>
+> <span class="verse-line verse-line--last">smells, and tangibles,</span>
+> {: .verse }
 >
-> "and things wanted and unwanted,
-> do not shake one who is steady.
-> Their heart is steady and set free,
-> and they watch it passing away."
+> <span class="verse-line">"and things wanted and unwanted,</span>
+> <span class="verse-line">do not shake one who is steady.</span>
+> <span class="verse-line">Their heart is steady and set free,</span>
+> <span class="verse-line verse-line--last">and they watch it passing away."</span>
+> {: .verse }
 
 The first discourse is finished.
 

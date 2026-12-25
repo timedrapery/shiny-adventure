@@ -6,10 +6,10 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 8.54 Translation Notes](an8-54-dighajanu-sutta-notes.md)
-- Source basis: the Pali text of AN 8. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).54 as segmented in
-  SuttaCentral's Bilara data. The passages the source abbreviates are written
-  out in full.
+- Source basis: the Pali text of AN 8.54 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition. The passages the source abbreviates
+  are written out in full.
 - House choices that most affect this sutta: `kalyāṇamittatā` is `good
   friendship`, as in SN 45.2, and `pāpamitta` is `bad friend`; `saddhā` is
   `confidence`, `sīla` `good habits`, `cāga` `generosity`, and `paññā`

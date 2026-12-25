@@ -66,22 +66,24 @@ end in death. They do not get past death."
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "All beings will die,
-> for life ends in death.
-> They will go in line with their actions,
-> reaching the fruit of benefit and of harm:
+> <span class="verse-line">"All beings will die,</span>
+> <span class="verse-line">for life ends in death.</span>
+> <span class="verse-line">They will go in line with their actions,</span>
+> <span class="verse-line verse-line--last">reaching the fruit of benefit and of harm:</span>
+> {: .verse }
 >
-> to hell, those whose actions are harmful,
-> to a good destination, those whose actions bring benefit.
+> <span class="verse-line">to hell, those whose actions are harmful,</span>
+> <span class="verse-line verse-line--last">to a good destination, those whose actions bring benefit.</span>
+> {: .verse }
 >
-> So do what is good,
-> a store for the life to come.
-> In the next world, acts of benefit
-> are the support of living beings."
+> <span class="verse-line">So do what is good,</span>
+> <span class="verse-line">a store for the life to come.</span>
+> <span class="verse-line">In the next world, acts of benefit</span>
+> <span class="verse-line verse-line--last">are the support of living beings."</span>
+> {: .verse }
 
 <details class="reader-terms">
 <summary>Words used in this translation (2)</summary>

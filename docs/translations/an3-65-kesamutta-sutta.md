@@ -6,12 +6,11 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 3.65 Translation Notes](an3-65-kesamutta-sutta-notes.md)
-- Source basis: the Pali text of AN 3.65 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
-  The sutta is titled `Kesamuttisutta` in the Bilara (after the
-  town of Kesamutta where it was delivered); it is also widely known as the
-  Kālāma Sutta (after the people addressed).
+- Source basis: the Pali text of AN 3.65 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-24. The first draft
+  was made from the Mahāsaṅgīti edition. The sutta is titled `Kesamuttisutta`
+  in the Pali (after the town of Kesamutta where it was delivered); it is also
+  widely known as the Kālāma Sutta (after the people addressed).
 - House choices that most affect this sutta: `lobha` is rendered `greed`;
   `dosa` is rendered `aversion`; `moha` is rendered `delusion`; `kusala` is
   rendered `wholesome`; `akusala` is rendered `unwholesome`; `mettā` is

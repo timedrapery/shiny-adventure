@@ -391,14 +391,15 @@ troublesome for me.'
 And then, bhikkhus, these verses occurred to me, spontaneous, never heard
 before:
 
-> Struggled hard have I for this attainment —  
-> enough, now, to make it known.  
-> Those overcome by passion and aversion  
-> will not easily understand this teaching.  
-> Going against the stream, subtle,  
-> deep, hard to see, and fine —  
-> those inflamed by passion will not see it,  
-> veiled as they are in a mass of darkness.
+> <span class="verse-line">Struggled hard have I for this attainment —</span>
+> <span class="verse-line">enough, now, to make it known.</span>
+> <span class="verse-line">Those overcome by passion and aversion</span>
+> <span class="verse-line">will not easily understand this teaching.</span>
+> <span class="verse-line">Going against the stream, subtle,</span>
+> <span class="verse-line">deep, hard to see, and fine —</span>
+> <span class="verse-line">those inflamed by passion will not see it,</span>
+> <span class="verse-line verse-line--last">veiled as they are in a mass of darkness.</span>
+> {: .verse }
 
 As I reflected like this, bhikkhus, my heart inclined toward remaining at ease,
 not toward teaching the Dhamma.
@@ -421,22 +422,25 @@ not hear the Dhamma. There will be those who understand the Dhamma.'
 That is what Brahmā Sahampati said, bhikkhus. When he had said this, he went on
 to say:
 
-> Among the Magadhans there appeared in the past
-> a teaching thought up by those stained with impurity.
-> Open wide the door to the deathless!
-> Let them hear the Dhamma found by the stainless one.
+> <span class="verse-line">Among the Magadhans there appeared in the past</span>
+> <span class="verse-line">a teaching thought up by those stained with impurity.</span>
+> <span class="verse-line">Open wide the door to the deathless!</span>
+> <span class="verse-line verse-line--last">Let them hear the Dhamma found by the stainless one.</span>
+> {: .verse }
 >
-> As someone standing on a rocky summit
-> can see the people all around —
-> so too, Wise One, All-Seeing,
-> ascending the palace of Dhamma,
-> look upon the people swamped in sorrow,
-> yourself sorrowless, overcome by birth and aging.
+> <span class="verse-line">As someone standing on a rocky summit</span>
+> <span class="verse-line">can see the people all around —</span>
+> <span class="verse-line">so too, Wise One, All-Seeing,</span>
+> <span class="verse-line">ascending the palace of Dhamma,</span>
+> <span class="verse-line">look upon the people swamped in sorrow,</span>
+> <span class="verse-line verse-line--last">yourself sorrowless, overcome by birth and aging.</span>
+> {: .verse }
 >
-> Rise, hero! Victor in battle,
-> caravan-leader, free of debt, wander the world.
-> Let the Buddha teach the Dhamma —
-> there will be those who understand!
+> <span class="verse-line">Rise, hero! Victor in battle,</span>
+> <span class="verse-line">caravan-leader, free of debt, wander the world.</span>
+> <span class="verse-line">Let the Buddha teach the Dhamma —</span>
+> <span class="verse-line verse-line--last">there will be those who understand!</span>
+> {: .verse }
 
 ### The Lotus Simile
 
@@ -462,10 +466,11 @@ other world, and some not living seeing danger in faults and in the other world.
 
 Then, bhikkhus, I answered Brahmā Sahampati in verse:
 
-> Open are the doors to the deathless —  
-> let those with ears commit to confidence.  
-> Thinking it would be wearisome, Brahmā,  
-> I did not readily teach the refined Dhamma among humans.
+> <span class="verse-line">Open are the doors to the deathless —</span>
+> <span class="verse-line">let those with ears commit to confidence.</span>
+> <span class="verse-line">Thinking it would be wearisome, Brahmā,</span>
+> <span class="verse-line verse-line--last">I did not readily teach the refined Dhamma among humans.</span>
+> {: .verse }
 
 Then, bhikkhus, Brahmā Sahampati thought: 'The Buddha has granted my request to
 teach the Dhamma.' He bowed to me, walked around me with his right side toward
@@ -522,32 +527,37 @@ you gone forth? Who is your teacher? Whose Dhamma do you approve of?'
 
 When this was said, bhikkhus, I spoke to Upaka the Ājīvaka in verse:
 
-> I am the all-conqueror, the knower of all,  
-> unstained in the midst of all things.  
-> I have given up all and am released through the ending of ignorant wanting.  
-> I know this for myself, so whose follower should I be?  
->  
-> I have no teacher;  
-> there is no one like me.  
-> In the world with its devas  
-> there is no equal to me.  
->  
-> For I am the arahant in the world,  
-> I am the unsurpassed teacher.  
-> I alone am perfectly and fully awakened,  
-> cooled, quenched.  
->  
-> To set rolling the Wheel of Dhamma  
-> I go to the city of Kāsi.  
-> In a world gone blind  
-> I will beat the drum of the deathless.
+> <span class="verse-line">I am the all-conqueror, the knower of all,</span>
+> <span class="verse-line">unstained in the midst of all things.</span>
+> <span class="verse-line">I have given up all and am released through the ending of ignorant wanting.</span>
+> <span class="verse-line verse-line--last">I know this for myself, so whose follower should I be?</span>
+> {: .verse }
+>
+> <span class="verse-line">I have no teacher;</span>
+> <span class="verse-line">there is no one like me.</span>
+> <span class="verse-line">In the world with its devas</span>
+> <span class="verse-line verse-line--last">there is no equal to me.</span>
+> {: .verse }
+>
+> <span class="verse-line">For I am the arahant in the world,</span>
+> <span class="verse-line">I am the unsurpassed teacher.</span>
+> <span class="verse-line">I alone am perfectly and fully awakened,</span>
+> <span class="verse-line verse-line--last">cooled, quenched.</span>
+> {: .verse }
+>
+> <span class="verse-line">To set rolling the Wheel of Dhamma</span>
+> <span class="verse-line">I go to the city of Kāsi.</span>
+> <span class="verse-line">In a world gone blind</span>
+> <span class="verse-line verse-line--last">I will beat the drum of the deathless.</span>
+> {: .verse }
 
 'From what you claim, friend, you must be the Infinite Victor.'
 
-> Those like me are victors —  
-> they who have reached the ending of outflows.  
-> Unwholesome qualities are conquered by me —  
-> that is why, Upaka, I am a victor.
+> <span class="verse-line">Those like me are victors —</span>
+> <span class="verse-line">they who have reached the ending of outflows.</span>
+> <span class="verse-line">Unwholesome qualities are conquered by me —</span>
+> <span class="verse-line verse-line--last">that is why, Upaka, I am a victor.</span>
+> {: .verse }
 
 When this was said, bhikkhus, Upaka the Ājīvaka said: 'It may be so, friend.' He
 shook his head, took a side road, and left.
