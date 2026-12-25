@@ -133,6 +133,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - `Puñña` is `benefit`. It had been `merit`.
 - The river is `Bāhukā` in the prose. The verses are unchanged.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

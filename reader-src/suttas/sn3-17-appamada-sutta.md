@@ -36,7 +36,7 @@ this life and the good of the life to come?"
 "There is, great king, one quality that secures both kinds of good, the good
 of this life and the good of the life to come."
 
-"But what is that one quality, bhante?"
+"But what is that one quality, Bhante?"
 
 "Heedfulness, great king, is the one quality that secures both kinds of good,
 the good of this life and the good of the life to come.
@@ -85,7 +85,7 @@ both kinds of good, the good of this life and the good of the life to come."
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-17-appamada-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `740c9d39`
+- **Text last revised:** 2026-12-25 · body version `79aa8e9e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.17) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -102,7 +102,6 @@ both kinds of good, the good of this life and the good of the life to come."
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".

@@ -83,15 +83,15 @@ vanished from the Cool Wood and appeared on the Vulture's Peak.
 
 ### Soṇa Reaches the Goal
 
-Later Venerable Soṇa settled on an evenness of energy, penetrated the
-evenness of the faculties, and took up a sign there. Then, living alone,
-withdrawn, heedful, ardent, and resolute, Venerable Soṇa soon realized the
-goal for which people of good family rightly go forth from the home life into
-homelessness: the unsurpassed end of the holy life. He realized it for
-himself here and now with his own higher knowing, entered it, and lived in
-it. He knew: 'Birth is worn away. The holy life has been lived. What had to
-be done has been done. There is no more of this state of being.' And
-Venerable Soṇa became one of the arahants.
+Later Venerable Soṇa settled on an evenness of energy, penetrated the evenness
+of the faculties, and took up a sign there. Then, living alone, withdrawn,
+heedful, ardent, and committed, Venerable Soṇa before long realized for himself
+with direct knowledge, in this very life, the unsurpassed end of the holy life,
+for which children of good families rightly go forth from home into
+homelessness, and he entered it and lived in it. He directly knew: 'Birth is
+worn away, the holy life has been lived, what had to be done has been done,
+there is no more of this state of being.' And Venerable Soṇa became one of the
+arahants.
 
 Then, when he had reached arahantship, Venerable Soṇa thought: "Why don't I
 go to the Buddha and declare final knowledge in his presence?" So he went to
@@ -101,8 +101,8 @@ Buddha:
 ### Six Things an Arahant Is Intent On
 
 "Bhante, a bhikkhu who is an arahant, whose outflows are worn away, who has
-lived the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge, is intent on six things: intent on renunciation, intent on deep
 seclusion, intent on non-ill-will, intent on the wearing away of ignorant
 wanting, intent on the wearing away of grasping, and intent on clarity.
@@ -162,7 +162,7 @@ knowable by the nose come into range of the nose, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong tastes knowable by the tongue come into range of
 the tongue, they do not take over their heart. Their heart stays unmixed,
-steady, imperturbable, and they watch it passing away. Even if strong touches
+steady, imperturbable, and they watch it passing away. Even if strong tangibles
 knowable by the body come into range of the body, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong mental phenomena knowable by the mind come into
@@ -187,7 +187,7 @@ knowable by the nose come into range of the nose, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong tastes knowable by the tongue come into range of
 the tongue, they do not take over their heart. Their heart stays unmixed,
-steady, imperturbable, and they watch it passing away. Even if strong touches
+steady, imperturbable, and they watch it passing away. Even if strong tangibles
 knowable by the body come into range of the body, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong mental phenomena knowable by the mind come into
@@ -214,7 +214,7 @@ steady, imperturbable, and they watch it passing away."
 > "As a mountain of rock, one solid mass,
 > is not stirred by the wind,
 > so all forms, tastes, sounds,
-> smells, and touches,
+> smells, and tangibles,
 >
 > "and things wanted and unwanted,
 > do not shake one who is steady.

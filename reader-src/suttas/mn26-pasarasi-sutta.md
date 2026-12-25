@@ -529,7 +529,7 @@ When this was said, bhikkhus, I spoke to Upaka the Ājīvaka in verse:
 >  
 > I have no teacher;  
 > there is no one like me.  
-> In the world with its gods  
+> In the world with its devas  
 > there is no equal to me.  
 >  
 > For I am the arahant in the world,  
@@ -928,7 +928,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `0cc7de61`
+- **Text last revised:** 2026-12-25 · body version `5e344e5d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

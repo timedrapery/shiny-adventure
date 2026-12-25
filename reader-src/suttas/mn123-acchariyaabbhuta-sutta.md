@@ -47,11 +47,10 @@ When this was said, Venerable Ānanda said to those bhikkhus: "Friends,
 Tathāgatas are wonderful and have wonderful qualities. Friends, Tathāgatas are
 amazing and have amazing qualities."
 
-This conversation among those bhikkhus was not finished when the Buddha came
-out of seclusion in the late afternoon, went to the meeting hall, and sat on
-the seat prepared for him. Then he said to the bhikkhus: "What were you
-sitting here talking about just now, bhikkhus? What conversation did you leave
-unfinished?"
+This conversation among those bhikkhus was not finished when the Buddha came out
+of retreat in the late afternoon, went to the meeting hall, and sat on the seat
+prepared for him. Then he said to the bhikkhus: "What were you sitting here
+talking about just now, bhikkhus? What conversation did you leave unfinished?"
 
 "Bhante, after the meal, when we had come back from the almsround, we were
 sitting together in the meeting hall, and this conversation came up among us:
@@ -310,7 +309,7 @@ were glad and welcomed what Venerable Ānanda had said.
 The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (17)</summary>
+<summary>Words used in this translation (16)</summary>
 <dl>
 <dt><dfn>awakening</dfn></dt>
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
@@ -340,8 +339,6 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
 <dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>world</dfn></dt>
@@ -354,7 +351,7 @@ The third discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn123-acchariyaabbhuta-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `6535a8f4`
+- **Text last revised:** 2026-12-25 · body version `045c8a0d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20123) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -382,6 +379,5 @@ The third discourse is finished.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[proliferation]: This project's rendering of "papañca": making mountains out of molehills.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

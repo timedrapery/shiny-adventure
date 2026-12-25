@@ -699,11 +699,11 @@ it has come to be: 'This is the quenching of the outflows.' I directly knew as
 it has come to be: 'This is the method of practice leading to the quenching of
 the outflows.'
 
-"Knowing like this and seeing like this, my heart was released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it was released, there was the knowledge: 'It is
-released.' I directly knew: 'Birth is worn away, the holy life has been lived,
-what had to be done has been done, there is no more of this state of being.'
+"Knowing like this and seeing like this, my heart was released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it was released, there was the knowledge: 'It is released.' I
+directly knew: 'Birth is worn away, the holy life has been lived, what had to be
+done has been done, there is no more of this state of being.'
 
 "This was the third clear knowledge I reached, Aggivessana, in the last watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was

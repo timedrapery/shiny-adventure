@@ -614,7 +614,7 @@ discernment."
 "Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
 "Who am I, sir, to praise the renunciant Gotama? Praised by the praised is
-Master Gotama, the best among gods and humans. And the five things, sir, that
+Master Gotama, the best among devas and humans. And the five things, sir, that
 the brahmins lay down for making benefit and for succeeding in what is
 wholesome, the renunciant Gotama calls the requisites of the heart, that is, for
 developing a heart that is without enmity and without ill will."

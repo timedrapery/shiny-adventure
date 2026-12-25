@@ -27,11 +27,11 @@ of remembering: the body, feeling, the heart, and things, watched closely.
 
 ### The Quail and the Hawk
 
-"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and
-seized it. As the hawk carried it off, the quail lamented: 'It is just our bad
-luck, our lack of merit, that we wandered outside our own range, into someone
-else's territory. If today we had kept to our own range, the territory of our
-fathers, this hawk would have been no match for me in a fight.'
+"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and seized
+it. As the hawk carried it off, the quail lamented: 'It is just our bad luck,
+our lack of benefit, that we wandered outside our own range, into someone else's
+territory. If today we had kept to our own range, the territory of our fathers,
+this hawk would have been no match for me in a fight.'
 
 "'But, quail, what is your own range, the territory of your fathers?'
 
@@ -128,7 +128,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn47-6-sakunagghi-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `ab05d478`
+- **Text last revised:** 2026-12-25 · body version `13a68c20`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2047.6) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

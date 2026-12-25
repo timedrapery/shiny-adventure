@@ -30,12 +30,12 @@ At Sāvatthī. King Pasenadi of Kosala sat down to one side and said to the
 Buddha:
 
 "Bhante, while I was alone in seclusion, this thought came to my mind: 'Who
-holds themselves dear, and who does not hold themselves dear?' Then,
-bhante, it occurred to me: 'Those who engage in bad conduct by body, bad
-conduct by speech, and bad conduct by mind do not hold themselves dear. Even
-if they say, "We hold ourselves dear," they do not hold themselves dear. Why
-is that? Because what an enemy would do to an enemy, they do to themselves.
-So they do not hold themselves dear.
+holds themselves dear, and who does not hold themselves dear?' Then, Bhante, it
+occurred to me: 'Those who engage in bad conduct by body, bad conduct by speech,
+and bad conduct by mind do not hold themselves dear. Even if they say, "We hold
+ourselves dear," they do not hold themselves dear. Why is that? Because what an
+enemy would do to an enemy, they do to themselves. So they do not hold
+themselves dear.
 
 Those who engage in good conduct by body, good conduct by speech, and good
 conduct by mind hold themselves dear. Even if they say, "We do not hold
@@ -62,8 +62,8 @@ hold themselves dear."
 {: .verse }
 
 > "If one knew oneself as dear,
-> one would not yoke oneself to evil.
-> Happiness is not easy to find
+> one would not yoke oneself to harm.
+> Satisfaction is not easy to find
 > for someone who does wrong.
 >
 > When the End-maker has seized a person
@@ -73,7 +73,7 @@ hold themselves dear."
 > What follows after them
 > like a shadow that never leaves?
 >
-> Both the benefit and the evil
+> Both the benefit and the harm
 > that a mortal does here:
 > that is truly their own,
 > that they take with them as they go,
@@ -86,7 +86,7 @@ hold themselves dear."
 > for living beings in the next world."
 
 <details class="reader-terms">
-<summary>Words used in this translation (5)</summary>
+<summary>Words used in this translation (6)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -94,6 +94,8 @@ hold themselves dear."
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>conduct</dfn></dt>
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>world</dfn></dt>
@@ -106,7 +108,7 @@ hold themselves dear."
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-4-piya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `78ee2099`
+- **Text last revised:** 2026-12-25 · body version `7cc77040`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.4) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -123,7 +125,6 @@ hold themselves dear."
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.

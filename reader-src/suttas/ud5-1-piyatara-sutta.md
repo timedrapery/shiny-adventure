@@ -27,7 +27,7 @@ yourself, do not harm anyone.
 ### The King and the Queen
 
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
 At that time King Pasenadi of Kosala was upstairs in his fine palace with
 Queen Mallikā. Then King Pasenadi said to Queen Mallikā:
@@ -79,7 +79,7 @@ The first discourse is finished.
 
 - **Pali text:** Khuddakanikāya, Udānapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/ud5-1-piyatara-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f19a1bf3`
+- **Text last revised:** 2026-12-25 · body version `195b2767`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Ud%205.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

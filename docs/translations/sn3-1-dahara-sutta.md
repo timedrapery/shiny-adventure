@@ -19,12 +19,12 @@
 
 ### Four Not to Look Down On
 
-So I have heard.
+So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's monastery. Then King Pasenadi of Kosala went to the Buddha
-and exchanged greetings and polite conversation with him, then sat to one
-side and said to the Buddha:
+Anāthapiṇḍika's monastery. Then King Pasenadi of Kosala went to the Buddha and
+exchanged greetings with him. When the friendly and polite conversation was
+over, he sat down to one side. Sitting there, he said to the Buddha:
 
 "Does Master Gotama also claim to have awoken to the unsurpassed full
 awakening?"
@@ -116,15 +116,15 @@ further:
 
 When this was said, King Pasenadi of Kosala said to the Buddha:
 
-"Excellent, bhante! Excellent, bhante!
+"Excellent, Bhante! Excellent, Bhante!
 
 Just as if someone were to set upright what had been overturned, reveal what
 was hidden, point out the way to someone who was lost, or hold up an oil lamp
 in the dark so that those with eyes could see forms, so too the Buddha has made
 the Dhamma clear in many ways.
 
-I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus.
-May the Buddha remember me as a lay follower gone for refuge from this
-day for life."
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let
+the Buddha remember me as a lay follower who has gone for refuge from this day
+for life."
 
 The first discourse is finished.

@@ -108,7 +108,7 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   acquisitions`.
 - `Ariyacitta` is `someone whose heart is noble`, because `citta` is `heart`.
   `Vacīsaṅkhāra` is `that puts speech together`, as in MN 44.
-- `Pajahati` is `gives up`, `veramaṇī` is `refraining`, `pāpaka` is `harmful`,
+- `Pajahati` is `gives up`, `veramaṇī` is `abstaining`, `pāpaka` is `harmful`,
   and `deva` is `deva`.
 - `Bhikkhus` is back wherever the Buddha says it.
 

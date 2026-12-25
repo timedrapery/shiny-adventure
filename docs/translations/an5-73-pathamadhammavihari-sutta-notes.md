@@ -49,6 +49,17 @@ source-audit calls, and edition notes that govern it.
 - It pairs with MN 19, which ends with the same words about the roots of
   trees.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `out of compassion, wanting their good and caring for them` is now `out of
+  care, wanting their good and caring for them`.
+- `out of compassion` is now `out of care`.
+- The closing line of the VRI text, `The third discourse is finished.`, is
+  added.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

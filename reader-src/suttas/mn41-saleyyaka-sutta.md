@@ -54,12 +54,12 @@ is good in the beginning, good in the middle, and good in the end, meaningful
 and well-phrased. He reveals a holy life that is completely full and pure. It is
 good to see such arahants."
 
-Then the brahmins and householders of Sālā went to the Buddha. Some bowed to
-the Buddha and sat down to one side. Some exchanged greetings with him and,
-when the friendly and polite conversation was over, sat down to one side. Some
+Then the brahmins and householders of Sālā went to the Buddha. Some bowed to the
+Buddha and sat down to one side. Some exchanged greetings with him. When the
+friendly and polite conversation was over, they sat down to one side. Some
 raised their joined palms toward the Buddha and sat down to one side. Some
-announced their name and clan in the Buddha's presence and sat down to one
-side. Some kept silent and sat down to one side.
+announced their name and clan in the Buddha's presence and sat down to one side.
+Some kept silent and sat down to one side.
 
 ### The Question
 
@@ -490,7 +490,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn41-saleyyaka-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `4955d2da`
+- **Text last revised:** 2026-12-25 · body version `e55392b4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2041) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

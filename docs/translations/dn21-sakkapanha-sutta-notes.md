@@ -139,6 +139,21 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   answer is given for each of the six senses. This replaces the earlier decision
   to keep the ellipses.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `may Sakka, lord of devas, be happy, with his` is now `may Sakka, lord of
+  devas, live in satisfaction, with his`.
+- `kinds of beings want to be happy` is now `kinds of beings want satisfaction`.
+- `It is amazing and astonishing that` is now `It is wonderful, it is amazing,
+  that`.
+- `fully awakened ones, the hosts` is now `fully awakened Buddhas, the hosts`.
+- `fully awakened one` is now `fully awakened Buddha`.
+- `five kinds of sensual pleasure` is now `five strands of sensuality`.
+- `touches known by the body` is now `tangibles known by the body`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

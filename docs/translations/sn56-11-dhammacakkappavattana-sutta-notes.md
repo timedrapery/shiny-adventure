@@ -174,6 +174,14 @@ translation choices, source-audit calls, and edition notes that govern it.
   again and again; see the [`paṭipadā` record](../../terms/major/patipada.json).
   The section heading is now `The Noble Truth of the Method of Practice`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `as they really are` is now `as they have come to be`.
+- `Dhamma-eye` is now `Dhamma eye`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

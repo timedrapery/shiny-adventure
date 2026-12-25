@@ -189,8 +189,8 @@ remembering.
 goal, and who live longing for the unsurpassed security from the yoke, this is
 my instruction. But for bhikkhus who are arahants, whose outflows are worn away,
 who have lived the holy life, done what had to be done, laid down the burden,
-reached the goal, worn away the fetters of becoming, and are rightly released
-through final knowledge, these qualities lead to living in satisfaction in this
+reached their own goal, worn away the fetters of becoming, and are released
+through right knowledge, these qualities lead to living in satisfaction in this
 very life, and to remembering and clear knowing."
 
 ### Some Reach It and Some Do Not

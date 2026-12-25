@@ -167,6 +167,15 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   `Venerable`, and the closing line is translated. The Eastern Monastery is `the
   stilt house of Migāra's mother`, as in MN 107.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `field of merit` is now `field of benefit`.
+- The Saṅgha is `worthy of offerings, worthy of hospitality, worthy of gifts,
+  worthy of reverential greeting`, as in MN 7.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

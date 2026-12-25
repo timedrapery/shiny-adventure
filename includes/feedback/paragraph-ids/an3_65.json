@@ -1,6 +1,6 @@
 {
   "surface_key": "an3_65",
-  "body_sha256": "52fb502f9c3c66abaf8e79b90751cc955da9eb6f7e4ba182f92289de220d0d66",
+  "body_sha256": "cbd10aad5a054696848b720ca6de1fb12c6bac2463089d26fba3cb6a13b55ac2",
   "next_id": 70,
   "passages": [
     {
@@ -14,21 +14,23 @@
     },
     {
       "id": "p002",
-      "fingerprint": "af278cb72465351f",
+      "fingerprint": "6600312966f65e02",
       "section": "The Setting",
       "preview": "The Kālāmas of Kesamutta heard: \"Sirs, it seems the renunciant Gotama,…",
       "previous_fingerprints": [
         "ad8598639de86d27",
-        "a8f6801ca402a335"
+        "a8f6801ca402a335",
+        "af278cb72465351f"
       ]
     },
     {
       "id": "p003",
-      "fingerprint": "73113152ddeef361",
+      "fingerprint": "b559c069ab54c6ec",
       "section": "The Setting",
       "preview": "Then the Kālāmas of Kesamutta went to the Buddha. Some bowed to the Bud…",
       "previous_fingerprints": [
-        "db2e3f1f9b44d5f9"
+        "db2e3f1f9b44d5f9",
+        "73113152ddeef361"
       ]
     },
     {
@@ -496,11 +498,12 @@
     },
     {
       "id": "p052",
-      "fingerprint": "64e88ccc70a42a15",
+      "fingerprint": "4a665673f83af7a4",
       "section": "The Four Consolations",
       "preview": "\"'If there is no other world, and if good and bad actions do not bear f…",
       "previous_fingerprints": [
-        "d5565555ff5d9df9"
+        "d5565555ff5d9df9",
+        "64e88ccc70a42a15"
       ]
     },
     {
@@ -553,11 +556,12 @@
     },
     {
       "id": "p058",
-      "fingerprint": "64e88ccc70a42a15",
+      "fingerprint": "4a665673f83af7a4",
       "section": "The Four Consolations",
       "preview": "\"'If there is no other world, and if good and bad actions do not bear f…",
       "previous_fingerprints": [
-        "d5565555ff5d9df9"
+        "d5565555ff5d9df9",
+        "64e88ccc70a42a15"
       ]
     },
     {
@@ -591,12 +595,13 @@
     },
     {
       "id": "p062",
-      "fingerprint": "9543038d47a23901",
+      "fingerprint": "5bb0fdd6a1d0e53c",
       "section": "Going for Refuge",
       "preview": "\"Excellent, Bhante! Excellent, Bhante! Just as if someone were to set u…",
       "previous_fingerprints": [
         "43c1cbba43a44f17",
-        "1e675fcf58cef027"
+        "1e675fcf58cef027",
+        "9543038d47a23901"
       ]
     },
     {

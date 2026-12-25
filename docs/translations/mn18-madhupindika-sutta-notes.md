@@ -140,6 +140,13 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - `Paññatti` is `what is called`, and `paññāpessati` is `point out`. They had
   been `designate`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `alms round` is now `almsround`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

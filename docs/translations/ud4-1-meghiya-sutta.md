@@ -70,27 +70,25 @@ Meghiya, do as you think fit."
 
 ### Three Kinds of Harmful Thinking
 
-Then Venerable Meghiya got up from his seat, bowed to the Buddha, kept him on
-his right, and went to the mango grove. He went deep into the grove and sat
-down at the root of a tree for the day's meditation.
+Then Venerable Meghiya got up from his seat, bowed to the Buddha, walked around
+him with his right side toward him, and went to the mango grove. He went deep
+into the grove and sat down at the root of a tree for the day's meditation.
 
-While Venerable Meghiya was staying in that mango grove, three kinds of
-harmful, unwholesome thinking kept coming over him: thinking of sensuality,
-thinking of ill will, and thinking of harming. Then he thought: "It is
-amazing, it is astonishing! I went forth from home into homelessness out of
-confidence, and yet I am beset by these three kinds of harmful, unwholesome
-thinking: thinking of sensuality, thinking of ill will, and thinking of
-harming."
+While Venerable Meghiya was staying in that mango grove, three kinds of harmful,
+unwholesome thinking kept coming over him: thinking of sensuality, thinking of
+ill will, and thinking of harming. Then he thought: "It is wonderful, it is
+amazing! I went forth from home into homelessness out of confidence, and yet I
+am beset by these three kinds of harmful, unwholesome thinking: thinking of
+sensuality, thinking of ill will, and thinking of harming."
 
-Then in the evening Venerable Meghiya came out of seclusion and went to the
-Buddha, bowed, and sat down to one side. Sitting there, he said to the
-Buddha: "Bhante, while I was staying in that mango grove, three kinds of
-harmful, unwholesome thinking kept coming over me: thinking of sensuality,
-thinking of ill will, and thinking of harming. Then I thought: 'It is
-amazing, it is astonishing! I went forth from home into homelessness out of
-confidence, and yet I am beset by these three kinds of harmful, unwholesome
-thinking: thinking of sensuality, thinking of ill will, and thinking of
-harming.'"
+Then in the evening Venerable Meghiya came out of retreat and went to the
+Buddha, bowed, and sat down to one side. Sitting there, he said to the Buddha:
+"Bhante, while I was staying in that mango grove, three kinds of harmful,
+unwholesome thinking kept coming over me: thinking of sensuality, thinking of
+ill will, and thinking of harming. Then I thought: 'It is wonderful, it is
+amazing! I went forth from home into homelessness out of confidence, and yet I
+am beset by these three kinds of harmful, unwholesome thinking: thinking of
+sensuality, thinking of ill will, and thinking of harming.'"
 
 ### Five Things That Ripen the Heart
 

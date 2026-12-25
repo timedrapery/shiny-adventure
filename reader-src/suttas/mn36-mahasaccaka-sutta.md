@@ -7,7 +7,7 @@
 
 *MN 36, the Mahāsaccaka Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 41 min · 7,224 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 41 min · 7,223 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -703,11 +703,11 @@ it has come to be: 'This is the quenching of the outflows.' I directly knew as
 it has come to be: 'This is the method of practice leading to the quenching of
 the outflows.'
 
-"Knowing like this and seeing like this, my heart was released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it was released, there was the knowledge: 'It is
-released.' I directly knew: 'Birth is worn away, the holy life has been lived,
-what had to be done has been done, there is no more of this state of being.'
+"Knowing like this and seeing like this, my heart was released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it was released, there was the knowledge: 'It is released.' I
+directly knew: 'Birth is worn away, the holy life has been lived, what had to be
+done has been done, there is no more of this state of being.'
 
 "This was the third clear knowledge I reached, Aggivessana, in the last watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
@@ -951,7 +951,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `c50adfe2`
+- **Text last revised:** 2026-12-25 · body version `3d289ba4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

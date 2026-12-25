@@ -53,11 +53,11 @@ for beauty, to delight in it, or to do these things for its sake. A noble discip
 he practices the way that leads to beauty, it leads to gaining beauty. He
 gains beauty, divine or human.
 
-It is not fitting, householder, for a noble disciple who wants happiness to
-pray for happiness, to delight in it, or to do these things for its sake. A
-noble disciple who wants happiness should practice the way that leads to
-happiness. When he practices the way that leads to happiness, it leads to
-gaining happiness. He gains happiness, divine or human.
+It is not fitting, householder, for a noble disciple who wants satisfaction to
+pray for satisfaction, to delight in it, or to do these things for its sake. A
+noble disciple who wants satisfaction should practice the way that leads to
+satisfaction. When he practices the way that leads to satisfaction, it leads to
+gaining satisfaction. He gains satisfaction, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants fame to pray
 for fame, to delight in it, or to do these things for its sake. A noble disciple who wants fame should practice the way that leads to fame. When he
@@ -88,7 +88,7 @@ gains heaven."
 The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (5)</summary>
+<summary>Words used in this translation (6)</summary>
 <dl>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
@@ -98,6 +98,8 @@ The third discourse is finished.
 <dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>noble disciple</dfn></dt>
 <dd>Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -108,7 +110,7 @@ The third discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-43-ittha-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `6ff0e41d`
+- **Text last revised:** 2026-12-25 · body version `db3aa717`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.43) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -128,4 +130,5 @@ The third discourse is finished.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -7,7 +7,7 @@
 
 *MN 128, the Upakkilesa Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 21 min · 3,762 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 21 min · 3,761 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,10 +31,10 @@ Monastery. At that time the bhikkhus at Kosambī were arguing, quarreling, and
 disputing, wounding each other with weapons of words.
 
 Then a certain bhikkhu went to the Buddha, bowed, and stood to one side.
-Standing there, he said to the Buddha: "Bhante, here at Kosambī the bhikkhus
-are arguing, quarreling, and disputing, wounding each other with weapons of
-words. Please, Bhante, out of kindness, would the Buddha go to those
-bhikkhus?" The Buddha agreed by staying silent.
+Standing there, he said to the Buddha: "Bhante, here at Kosambī the bhikkhus are
+arguing, quarreling, and disputing, wounding each other with weapons of words.
+Please, Bhante, out of care, would the Buddha go to those bhikkhus?" The Buddha
+agreed by staying silent.
 
 Then the Buddha went to those bhikkhus and said: "Enough, bhikkhus. No
 arguing, no quarreling, no conflict, no disputes."
@@ -61,9 +61,9 @@ quarreling, conflict, and dispute."
 ### The Verses
 
 Then in the morning the Buddha dressed, took his bowl and robe, and went into
-Kosambī for alms. When he had walked for alms in Kosambī and returned from
-his alms round after the meal, he set his lodging in order, took his bowl and
-robe, and, standing where he was, spoke these verses:
+Kosambī for alms. When he had walked for alms in Kosambī and returned from his
+almsround after the meal, he set his lodging in order, took his bowl and robe,
+and, standing where he was, spoke these verses:
 
 > "Loud is the noise of the crowd.
 > No one thinks, 'I am a fool.'
@@ -419,8 +419,8 @@ enjoyment, and developed collectedness joined with dynamic balance, then
 knowledge and vision arose in me: 'My release of heart is unshakable. This
 is my last birth. There is no more further becoming.'"
 
-That is what the Buddha said. Satisfied, Venerable Anuruddha was delighted
-with what the Buddha said.
+That is what the Buddha said. Venerable Anuruddha was glad and welcomed what the
+Buddha said.
 
 The eighth discourse is finished.
 
@@ -485,7 +485,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn128-upakkilesa-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `0c5731c6`
+- **Text last revised:** 2026-12-25 · body version `a7086c89`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20128) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

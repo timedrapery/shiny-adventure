@@ -148,6 +148,15 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Some words in the lists of games, beds, shows, and low arts are rare, and
   their meaning is not certain. The English gives a likely sense.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `the outflow of sensuality` is now `the sensual outflow`.
+- `May the Buddha remember me as a lay follower gone for refuge` is now `Let the
+  Buddha remember me as a lay follower who has gone for refuge`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

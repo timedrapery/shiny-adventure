@@ -255,6 +255,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - `Bārāṇasī` has the Pali spelling.
 - The verses have not been changed.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `In the world with its gods` is now `In the world with its devas`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

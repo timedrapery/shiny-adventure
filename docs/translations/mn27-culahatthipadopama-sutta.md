@@ -41,7 +41,7 @@ discernment."
 "Master Vacchāyana praises the renunciant Gotama with high praise indeed."
 
 "Who am I, sir, to praise the renunciant Gotama? Praised by the praised is
-Master Gotama, the best among gods and humans."
+Master Gotama, the best among devas and humans."
 
 "But what reason does Master Vacchāyana see that he has such confidence in the
 renunciant Gotama?"
@@ -483,11 +483,11 @@ disciples is practicing well.'
 
 ### The Conclusion
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the Tathāgata
 has brushed against, a mark the Tathāgata has scored. At this point, brahmin,

@@ -27,14 +27,14 @@ and the far shore is nibbāna.
 
 ### The Man Who Fled
 
-"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom.
-Then a man would come along who wants to live and does not want to die, who
-wants happiness and recoils from pain. People would say to him: 'Mister, these
-four vipers of fierce heat and deadly venom must be lifted up from time to
-time, bathed from time to time, fed from time to time, and put to rest from
-time to time. Mister, whenever any one of these four vipers of fierce heat and
-deadly venom becomes angry, you will meet with death or with deadly pain.
-Mister, do what you have to do.'
+"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom. Then
+a man would come along who wants to live and does not want to die, who wants
+satisfaction and recoils from pain. People would say to him: 'Mister, these four
+vipers of fierce heat and deadly venom must be lifted up from time to time,
+bathed from time to time, fed from time to time, and put to rest from time to
+time. Mister, whenever any one of these four vipers of fierce heat and deadly
+venom becomes angry, you will meet with death or with deadly pain. Mister, do
+what you have to do.'
 
 Then, bhikkhus, that man, afraid of the four vipers of fierce heat and deadly
 venom, would flee this way or that. People would say to him: 'Mister, these
@@ -133,7 +133,7 @@ a name for the arahant."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (27)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -187,6 +187,8 @@ The first discourse is finished.
 <dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn></dt>
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 </dl>
 </details>
 
@@ -195,7 +197,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-238-asivisopama-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `d04af8f8`
+- **Text last revised:** 2026-12-25 · body version `1c3aaa3a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.238) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -236,3 +238,4 @@ The first discourse is finished.
 *[right remembering]: This project's rendering of the path factor usually translated "right mindfulness" — keeping what actually matters in view, moment to moment, rather than losing track of it.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

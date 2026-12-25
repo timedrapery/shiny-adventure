@@ -20,8 +20,8 @@
 
 ### The Setting
 
-So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
-Grove, in Anāthapiṇḍika's monastery.
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery.
 
 Then the student Subha, Todeyya's son, went to the Buddha and exchanged
 greetings with him. When the friendly and polite conversation was over, he sat
@@ -65,7 +65,7 @@ short-lived. This is the method of practice that leads to a short life, student:
 someone takes life. They are violent, with blood on their hands, given to
 killing and beating, without mercy for living beings.
 
-"But here, student, some woman or man gives up taking life and abstains from
+"But here, student, some woman or man gives up taking life and refrains from
 taking life. They set aside rod and sword and live scrupulously and kindly, full
 of care for all living beings. Because of that action, so performed and so
 undertaken, when the body breaks up, after death, they are reborn in a good
@@ -73,7 +73,7 @@ destination, a heavenly world. If, when the body breaks up, after death, they
 are not reborn in a good destination, a heavenly world, but come back to the
 human state, then wherever they are reborn, they are long-lived. This is the
 method of practice that leads to a long life, student: someone gives up taking
-life and abstains from taking life. They set aside rod and sword and live
+life and refrains from taking life. They set aside rod and sword and live
 scrupulously and kindly, full of care for all living beings.
 
 ### Sickness and Health

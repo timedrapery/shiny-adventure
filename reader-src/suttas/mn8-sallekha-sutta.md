@@ -32,9 +32,9 @@ bog cannot pull another out.
 ### Getting Rid of Views
 
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
-Then in the late afternoon Venerable Mahācunda came out of seclusion and went to
+Then in the late afternoon Venerable Mahācunda came out of retreat and went to
 the Buddha. He bowed and sat down to one side, and said to the Buddha:
 
 "Bhante, many kinds of views arise in the world, connected with doctrines of the
@@ -82,32 +82,29 @@ unpleasant nor pleasant, purified by dynamic balance and remembering.
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the complete transcending
-of recognitions of form, with the passing away of recognitions of resistance,
-with non-attention to recognitions of diversity, aware that 'space is
-boundless,' might enter and remain in the sphere of boundless space.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond
+recognitions of form, with the ending of recognitions of resistance, and not
+attending to recognitions of diversity, might enter and remain in the sphere of boundless space, aware that space is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless space, aware that 'knowing is boundless,' might enter and
-remain in the sphere of boundless knowing.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless space, might enter and remain in the sphere of boundless knowing, aware that knowing is boundless.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
-sphere of boundless knowing, aware that 'there is nothing at all,' might enter
-and remain in the sphere of nothingness.
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
+sphere of boundless knowing, might enter and remain in the sphere of nothingness, aware that there is nothing.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called peaceful abidings.
 
-"It is possible, Cunda, that some bhikkhu here, going completely beyond the
+"It is possible, Cunda, that some bhikkhu here, by completely going beyond the
 sphere of nothingness, might enter and remain in the sphere of
 neither-recognition-nor-non-recognition.
 
@@ -312,17 +309,17 @@ go around it. Or suppose there were an uneven ford, and another, even ford by
 which to go around it. In the same way, Cunda:
 
 - For a person who is harmful, non-harming is the way around.
-- For a person who takes life, refraining from taking life is the way around.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life is the way around.
+- For a person who takes what is not given, abstaining from taking what is not
   given is the way around.
-- For a person who is unchaste, refraining from unchastity is the way around.
-- For a person who speaks falsely, refraining from false speech is the way
+- For a person who is unchaste, abstaining from unchastity is the way around.
+- For a person who speaks falsely, abstaining from false speech is the way
   around.
-- For a person who speaks divisively, refraining from divisive speech is the way
+- For a person who speaks divisively, abstaining from divisive speech is the way
   around.
-- For a person who speaks harshly, refraining from harsh speech is the way
+- For a person who speaks harshly, abstaining from harsh speech is the way
   around.
-- For a person who chatters idly, refraining from idle chatter is the way
+- For a person who chatters idly, abstaining from idle chatter is the way
   around.
 - For a person who is covetous, non-coveting is the way around.
 - For a person who has a heart full of ill will, non-ill-will is the way around.
@@ -375,15 +372,15 @@ which to go around it. In the same way, Cunda:
 upward. In the same way, Cunda:
 
 - For a person who is harmful, non-harming leads upward.
-- For a person who takes life, refraining from taking life leads upward.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life leads upward.
+- For a person who takes what is not given, abstaining from taking what is not
   given leads upward.
-- For a person who is unchaste, refraining from unchastity leads upward.
-- For a person who speaks falsely, refraining from false speech leads upward.
-- For a person who speaks divisively, refraining from divisive speech leads
+- For a person who is unchaste, abstaining from unchastity leads upward.
+- For a person who speaks falsely, abstaining from false speech leads upward.
+- For a person who speaks divisively, abstaining from divisive speech leads
   upward.
-- For a person who speaks harshly, refraining from harsh speech leads upward.
-- For a person who chatters idly, refraining from idle chatter leads upward.
+- For a person who speaks harshly, abstaining from harsh speech leads upward.
+- For a person who chatters idly, abstaining from idle chatter leads upward.
 - For a person who is covetous, non-coveting leads upward.
 - For a person who has a heart full of ill will, non-ill-will leads upward.
 - For a person who has wrong view, right view leads upward.
@@ -439,15 +436,15 @@ train, and completely quench someone else: that is possible. In the same way,
 Cunda:
 
 - For a person who is harmful, non-harming leads to final nibbāna.
-- For a person who takes life, refraining from taking life leads to final nibbāna.
-- For a person who takes what is not given, refraining from taking what is not
+- For a person who takes life, abstaining from taking life leads to final nibbāna.
+- For a person who takes what is not given, abstaining from taking what is not
   given leads to final nibbāna.
-- For a person who is unchaste, refraining from unchastity leads to final nibbāna.
-- For a person who speaks falsely, refraining from false speech leads to final nibbāna.
-- For a person who speaks divisively, refraining from divisive speech leads to
+- For a person who is unchaste, abstaining from unchastity leads to final nibbāna.
+- For a person who speaks falsely, abstaining from false speech leads to final nibbāna.
+- For a person who speaks divisively, abstaining from divisive speech leads to
   final nibbāna.
-- For a person who speaks harshly, refraining from harsh speech leads to final nibbāna.
-- For a person who chatters idly, refraining from idle chatter leads to final nibbāna.
+- For a person who speaks harshly, abstaining from harsh speech leads to final nibbāna.
+- For a person who chatters idly, abstaining from idle chatter leads to final nibbāna.
 - For a person who is covetous, non-coveting leads to final nibbāna.
 - For a person who has a heart full of ill will, non-ill-will leads to final nibbāna.
 - For a person who has wrong view, right view leads to final nibbāna.
@@ -498,14 +495,14 @@ turning the heart, the exposition on the way around, the exposition on going
 upward, and the exposition on final nibbāna.
 
 "Whatever should be done by a teacher seeking the welfare of disciples, out of
-kindness toward them, has been done for you by me.
+care for them, has been done for you by me.
 
 "Here are these roots of trees, Cunda; here are these empty huts. Think like
 this, Cunda; do not be heedless; do not later become regretful. This is our
 instruction to you."
 
-That is what the Buddha said. Venerable Mahācunda was delighted and welcomed
-what the Buddha had said.
+That is what the Buddha said. Venerable Mahācunda was glad and welcomed what the
+Buddha had said.
 
 Forty-four items are spoken,
 and five sections taught.
@@ -515,7 +512,7 @@ is deep, like the ocean.
 The eighth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (49)</summary>
+<summary>Words used in this translation (48)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -593,8 +590,6 @@ The eighth discourse is finished.
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
@@ -623,7 +618,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn8-sallekha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a0aa5d95`
+- **Text last revised:** 2026-12-25 · body version `607fc1ff`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%208) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -677,7 +672,6 @@ The eighth discourse is finished.
 *[right speech]: Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.

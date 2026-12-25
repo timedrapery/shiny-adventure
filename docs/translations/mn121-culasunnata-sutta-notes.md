@@ -112,6 +112,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - The place names use the shared wording: `the stilt house of Migāra's mother`
   and `at a Sakyan town named Nagaraka`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `as it really is` is now `as it has come to be`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

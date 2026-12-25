@@ -7,7 +7,7 @@
 
 *SN 35.95, the Mālukyaputta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,265 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,264 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -453,23 +453,23 @@ meaning of what I said in brief like this:"
 "This, Mālukyaputta, is how the meaning of what I said in brief should be seen
 in detail."
 
-Then Venerable Mālukyaputta, delighting and rejoicing in what the Buddha had
-said, got up from his seat, bowed to the Buddha, circled him keeping him on
-his right, and left.
+Then Venerable Mālukyaputta was glad and welcomed what the Buddha had said. He
+got up from his seat, bowed to the Buddha, walked around him with his right side
+toward him, and left.
 
 Then Venerable Mālukyaputta, living alone, withdrawn, heedful, ardent, and
-resolute, soon realized the goal for which people of good family rightly go
-forth from the home life into homelessness: the unsurpassed end of the
-holy life. He realized it for himself here and now with his own higher knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
-holy life has been lived. What had to be done has been done. There is no
-more of this state of being.'
+committed, before long realized for himself with direct knowledge, in this very
+life, the unsurpassed end of the holy life, for which children of good families
+rightly go forth from home into homelessness, and he entered it and lived in it.
+He directly knew: 'Birth is worn away, the holy life has been lived, what had to
+be done has been done, there is no more of this state of being.'
 
 And Venerable Mālukyaputta became one of the arahants.
 
 The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (18)</summary>
+<summary>Words used in this translation (17)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -493,8 +493,6 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>knowing</dfn></dt>
@@ -515,7 +513,7 @@ The second discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn35-95-malukyaputta-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `c27dea9f`
+- **Text last revised:** 2026-12-25 · body version `a2b5bf1d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2035.95) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -540,7 +538,6 @@ The second discourse is finished.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[passion]: This project's rendering of "rāga": I want to get it.

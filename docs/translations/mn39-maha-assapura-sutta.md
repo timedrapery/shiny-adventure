@@ -476,11 +476,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 Suppose, bhikkhus, there were a lake in a mountain glen, clear, bright, and
 undisturbed. A person with good eyes, standing on the bank, could see shells and
@@ -501,11 +501,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 ### Seven Names
 

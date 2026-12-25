@@ -65,6 +65,13 @@ This document records the source and editorial decisions for
   `sorrow, lamentation, pain, distress, and despair`. It had ended with
   `pain, sadness, and distress`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `sat to one side` is now `sat down to one side`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

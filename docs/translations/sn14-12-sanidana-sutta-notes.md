@@ -54,6 +54,13 @@ source-audit calls, and edition notes that govern it.
 - It pairs with MN 19, where the Buddha sorts his own thinking into these
   same two kinds.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `any ascetic or brahmin` is now `any renunciant or brahmin`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

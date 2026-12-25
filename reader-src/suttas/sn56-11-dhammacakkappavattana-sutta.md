@@ -7,7 +7,7 @@
 
 *SN 56.11, the Dhammacakkappavattana Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,528 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,533 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -227,14 +227,14 @@ before.
 ### The Buddha's Declaration
 
 "As long as this three-round, twelve-aspect knowledge and seeing regarding these
-four noble truths as they really are was not fully purified, bhikkhus, I did not
-claim unsurpassed full awakening in the world with its devas, Māras, and
+four noble truths as they have come to be was not fully purified, bhikkhus, I
+did not claim unsurpassed full awakening in the world with its devas, Māras, and
 Brahmās, in this generation with its renunciants and brahmins, its devas and
 humans.
 
 "But when this three-round, twelve-aspect knowledge and seeing regarding these
-four noble truths as they really are was fully purified, bhikkhus, then I did
-claim unsurpassed full awakening in the world with its devas, Māras, and
+four noble truths as they have come to be was fully purified, bhikkhus, then I
+did claim unsurpassed full awakening in the world with its devas, Māras, and
 Brahmās, in this generation with its renunciants and brahmins, its devas and
 humans.
 
@@ -246,7 +246,7 @@ birth. Now there is no more renewed becoming.'"
 That is what the Buddha said. The group of five bhikkhus were glad and welcomed
 what the Buddha had said.
 
-And while this explanation was being given, the dustless, stainless Dhamma-eye
+And while this explanation was being given, the dustless, stainless Dhamma eye
 arose in Venerable Koṇḍañña:
 
 "Whatever is subject to origin is all subject to quenching."
@@ -389,7 +389,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn56-11-dhammacakkappavattana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a78e1e70`
+- **Text last revised:** 2026-12-25 · body version `04136de0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2056.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

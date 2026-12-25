@@ -78,6 +78,15 @@ translation choices, source-audit calls, and edition notes that govern it.
   once.
 - `Hitāya sukhāya` is `welfare and satisfaction`, as in the other texts.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `in Jeta's Grove, in Anāthapiṇḍika's monastery` is now `in Jeta's Grove,
+  Anāthapiṇḍika's monastery`.
+- `abstains from` is now `refrains from`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

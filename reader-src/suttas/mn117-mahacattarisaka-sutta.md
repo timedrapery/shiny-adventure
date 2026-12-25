@@ -166,8 +166,7 @@ without outflows, beyond-the-world, a factor of the path.
 And what, bhikkhus, is right speech that has outflows, on the side of benefit,
 ripening in acquisitions?
 
-Refraining from false speech, refraining from divisive speech, refraining from
-harsh speech, and refraining from idle chatter.
+Abstaining from false speech, abstaining from divisive speech, abstaining from harsh speech, and abstaining from idle chatter.
 
 This, bhikkhus, is right speech that has outflows, on the side of benefit,
 ripening in acquisitions.
@@ -206,8 +205,7 @@ without outflows, beyond-the-world, a factor of the path.
 And what, bhikkhus, is right action that has outflows, on the side of benefit,
 ripening in acquisitions?
 
-Refraining from killing living beings, refraining from taking what is not given,
-and refraining from sexual misconduct.
+Abstaining from killing living beings, abstaining from taking what is not given, and abstaining from sexual misconduct.
 
 This, bhikkhus, is right action that has outflows, on the side of benefit,
 ripening in acquisitions.
@@ -477,7 +475,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn117-mahacattarisaka-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `e4a53937`
+- **Text last revised:** 2026-12-25 · body version `7213c393`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20117) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

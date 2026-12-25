@@ -31,18 +31,18 @@ After the meal, when they had come back from the almsround, several bhikkhus
 were sitting together in the meeting hall. This conversation came up among them:
 
 "It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
-sees, the arahant, the fully awakened one, has said that kāyagatā sati, when
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
 developed and cultivated, bears great fruit and great benefit."
 
 This conversation among those bhikkhus was not finished when the Buddha came out
-of seclusion in the late afternoon, went to the meeting hall, and sat on the
-seat prepared for him. Then he said to the bhikkhus: "What were you sitting here
+of retreat in the late afternoon, went to the meeting hall, and sat on the seat
+prepared for him. Then he said to the bhikkhus: "What were you sitting here
 talking about just now, bhikkhus? What conversation did you leave unfinished?"
 
 "Bhante, after the meal, when we had come back from the almsround, we were
 sitting together in the meeting hall, and this conversation came up among us:
 'It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
-sees, the arahant, the fully awakened one, has said that kāyagatā sati, when
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
 developed and cultivated, bears great fruit and great benefit.' This was the
 conversation we left unfinished, Bhante, when the Buddha arrived."
 
@@ -550,7 +550,7 @@ Buddha had said.
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (36)</summary>
+<summary>Words used in this translation (35)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -610,8 +610,6 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>thinking and pondering</dfn></dt>
@@ -632,7 +630,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `e6f7523b`
+- **Text last revised:** 2026-12-25 · body version `857ebba5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -677,7 +675,6 @@ The ninth discourse is finished.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.

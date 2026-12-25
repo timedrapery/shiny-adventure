@@ -54,6 +54,17 @@ readability status that govern the
 - The description is a practice, not a belief. It is done continuously, with
   the heart and with discernment.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `field of merit` is now `field of benefit`.
+- The Saṅgha is `worthy of offerings, worthy of hospitality, worthy of gifts,
+  worthy of reverential greeting`, as in MN 7.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

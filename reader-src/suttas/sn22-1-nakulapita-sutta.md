@@ -7,7 +7,7 @@
 
 *SN 22.1, the Nakulapitā Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,508 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,513 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -38,7 +38,7 @@ one side. As he sat there, he said to the Buddha:
 "Bhante, I am old, aged, elderly, far along in life, and come to the last stage.
 My body is sick, and I am often unwell. I only rarely get to see the Buddha and
 the bhikkhus who inspire the mind. Let the Buddha advise me, Bhante. Let the
-Buddha instruct me, for my welfare and happiness for a long time."
+Buddha instruct me, for my welfare and satisfaction for a long time."
 
 "That is so, householder, that is so! This body is sick, householder, like an
 egg, wrapped in a thin skin. If anyone who carries this body around were to
@@ -48,10 +48,11 @@ will not be sick.' That is how you should train, householder."
 
 ### Sāriputta Asks What He Heard
 
-Then the householder Nakula's father, delighted and pleased by what the Buddha
-had said, got up from his seat, bowed to the Buddha, kept him on his right, and
-went to Venerable Sāriputta. He bowed to Venerable Sāriputta and sat down to one
-side. As he sat there, Venerable Sāriputta said to him:
+Then the householder Nakula's father was glad and welcomed what the Buddha had
+said. He got up from his seat, bowed to the Buddha, walked around him with his
+right side toward him, and went to Venerable Sāriputta. He bowed to Venerable
+Sāriputta and sat down to one side. As he sat there, Venerable Sāriputta said to
+him:
 
 "Householder, your faculties are clear, and your complexion is pure and bright.
 Did you get to hear a talk on the Dhamma from the Buddha himself today?"
@@ -66,8 +67,8 @@ Dhamma, householder?"
 I said to the Buddha: 'Bhante, I am old, aged, elderly, far along in life, and
 come to the last stage. My body is sick, and I am often unwell. I only rarely
 get to see the Buddha and the bhikkhus who inspire the mind. Let the Buddha
-advise me, Bhante. Let the Buddha instruct me, for my welfare and happiness for
-a long time.'
+advise me, Bhante. Let the Buddha instruct me, for my welfare and satisfaction
+for a long time.'
 
 "When I said this, Bhante, the Buddha said to me: 'That is so, householder, that
 is so! This body is sick, householder, like an egg, wrapped in a thin skin. If
@@ -182,7 +183,7 @@ delighted and welcomed what Venerable Sāriputta had said.
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (15)</summary>
+<summary>Words used in this translation (16)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -214,6 +215,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 </dl>
 </details>
 
@@ -222,7 +225,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-1-nakulapita-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d6632a24`
+- **Text last revised:** 2026-12-25 · body version `c82a7a66`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -253,3 +256,4 @@ The first discourse is finished.
 *[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
 *[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".

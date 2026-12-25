@@ -79,7 +79,7 @@ dissatisfaction.
 
 If they do not reach that and do not penetrate it, then with the complete
 wearing away of three fetters, they are a 'seven-times-at-most' person. They
-move on and wander among gods and humans seven times at most and then make an
+move on and wander among devas and humans seven times at most and then make an
 end of dissatisfaction.
 
 ### None of the Training Is Wasted

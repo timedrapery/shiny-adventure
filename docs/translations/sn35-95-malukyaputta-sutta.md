@@ -391,17 +391,16 @@ they are said to be close to nibbāna.
 "This, Mālukyaputta, is how the meaning of what I said in brief should be seen
 in detail."
 
-Then Venerable Mālukyaputta, delighting and rejoicing in what the Buddha had
-said, got up from his seat, bowed to the Buddha, circled him keeping him on
-his right, and left.
+Then Venerable Mālukyaputta was glad and welcomed what the Buddha had said. He
+got up from his seat, bowed to the Buddha, walked around him with his right side
+toward him, and left.
 
 Then Venerable Mālukyaputta, living alone, withdrawn, heedful, ardent, and
-resolute, soon realized the goal for which people of good family rightly go
-forth from the home life into homelessness: the unsurpassed end of the
-holy life. He realized it for himself here and now with his own higher
-knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
-holy life has been lived. What had to be done has been done. There is no
-more of this state of being.'
+committed, before long realized for himself with direct knowledge, in this very
+life, the unsurpassed end of the holy life, for which children of good families
+rightly go forth from home into homelessness, and he entered it and lived in it.
+He directly knew: 'Birth is worn away, the holy life has been lived, what had to
+be done has been done, there is no more of this state of being.'
 
 And Venerable Mālukyaputta became one of the arahants.
 

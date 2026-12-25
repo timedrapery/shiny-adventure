@@ -50,7 +50,7 @@ ease."
 
 > "Greed, aversion, and delusion,
 > arising from within,
-> harm a person with an evil heart,
+> harm a person with a harmful heart,
 > as its own fruit destroys a bamboo."
 
 <details class="reader-terms">
@@ -76,7 +76,7 @@ ease."
 
 - **Pali text:** Saṃyuttanikāya, Sagāthāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn3-2-purisa-sutta-notes.md)
-- **Text last revised:** 2026-12-21 · body version `aff7bc35`
+- **Text last revised:** 2026-12-25 · body version `719e33e0`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%203.2) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

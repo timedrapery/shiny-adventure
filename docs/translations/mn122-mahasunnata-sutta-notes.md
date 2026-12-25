@@ -208,6 +208,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - The heart, not the mind, `becomes involved`, for `cetaso samudācāro`.
 - `Pāpakā` is `harmful`, as in the four right efforts.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `alms round` is now `almsround`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

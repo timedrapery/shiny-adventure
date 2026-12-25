@@ -130,6 +130,13 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The cloth `bārāṇaseyyaka` is `cloth from Bārāṇasī`, with the Pali name of the
   city. It had been `Benares cloth`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `We had little merit` is now `We had little benefit`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

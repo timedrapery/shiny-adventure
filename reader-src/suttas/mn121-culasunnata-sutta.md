@@ -7,7 +7,7 @@
 
 *MN 121, the Cūḷasuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,109 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,125 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -80,7 +80,7 @@ of people. There is only this that is not empty: the oneness that depends on the
 recognition of the forest.' So they regard it as empty of whatever is not there,
 and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Recognition of Earth
@@ -108,7 +108,7 @@ forest. There is only this that is not empty: the oneness that depends on the
 recognition of earth.' So they regard it as empty of whatever is not there, and
 of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Formless Spheres
@@ -130,7 +130,7 @@ earth. There is only this that is not empty: the oneness that depends on the
 recognition of the sphere of boundless space.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of earth, not attending to
@@ -151,7 +151,7 @@ that depends on the recognition of the sphere of boundless knowing.' So they
 regard it as empty of whatever is not there, and of what remains they discern:
 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless space, not attending to the recognition of the sphere of boundless knowing, a
@@ -169,7 +169,7 @@ the recognition of the sphere of boundless knowing. There is only this that is
 not empty: the oneness that depends on the recognition of the sphere of nothingness.' So they regard it as empty of whatever is not there, and of what
 remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless knowing, not attending to the recognition of the sphere of nothingness, a
@@ -191,7 +191,7 @@ empty: the oneness that depends on the recognition of the sphere of
 neither-recognition-nor-non-recognition.' So they regard it as empty of whatever
 is not there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Signless Collectedness
@@ -215,7 +215,7 @@ only this that is not empty: the six sense gates that depend on this very body
 and are conditioned by life.' So they regard it as empty of whatever is not
 there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Release of the Heart
@@ -249,7 +249,7 @@ is only this that is not empty: the six sense gates that depend on this very
 body and are conditioned by life.' So they regard it as empty of whatever is not
 there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, purely, and in the highest and unsurpassed way.
 
 ### The Highest Emptiness
@@ -333,7 +333,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn121-culasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `3e4751f1`
+- **Text last revised:** 2026-12-25 · body version `b8eff089`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

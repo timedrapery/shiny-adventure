@@ -7,7 +7,7 @@
 
 *SN 22.26, the Assāda Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 552 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 556 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -87,16 +87,16 @@ the escape from knowing.'
 
 ### The Buddha's Declaration
 
-"As long as I did not directly know, bhikkhus, as they really are, the
+"As long as I did not directly know, bhikkhus, as they have come to be, the
 gratification in these five grasped-at heaps as gratification, the danger in
 them as danger, and the escape from them as escape, I did not claim unsurpassed
 full awakening in the world with its devas, Māras, and Brahmās, in this
 generation with its renunciants and brahmins, its devas and humans.
 
-But when I directly knew, bhikkhus, as they really are, the gratification in
-these five grasped-at heaps as gratification, the danger in them as danger, and
-the escape from them as escape, then I did claim unsurpassed full awakening in
-the world with its devas, Māras, and Brahmās, in this generation with its
+But when I directly knew, bhikkhus, as they have come to be, the gratification
+in these five grasped-at heaps as gratification, the danger in them as danger,
+and the escape from them as escape, then I did claim unsurpassed full awakening
+in the world with its devas, Māras, and Brahmās, in this generation with its
 renunciants and brahmins, its devas and humans.
 
 Knowledge and seeing arose in me:
@@ -156,7 +156,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-26-assada-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `52e34510`
+- **Text last revised:** 2026-12-25 · body version `bb9c3c08`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.26) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

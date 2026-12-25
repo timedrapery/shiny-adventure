@@ -66,6 +66,13 @@ translation choices, source-audit calls, and edition notes that govern it.
   hindrances have the wording that MN 27, MN 39, and DN 2 use.
   `Diṭṭhadhammasukhavihāra` is `living in satisfaction in this very life`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- The description of the arahant has the wording of MN 1.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

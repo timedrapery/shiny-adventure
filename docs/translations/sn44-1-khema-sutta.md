@@ -39,9 +39,9 @@ he had seen her, he went to King Pasenadi of Kosala and said:
 
 "Sire, there is no renunciant or brahmin in Toraṇavatthu whom you could visit.
 But there is a bhikkhuni named Khemā, sire, a disciple of the Buddha, the
-arahant, the fully awakened one. A good report about this lady has spread:
-'She is wise, capable, and intelligent. She is learned, she speaks
-brilliantly, and she answers well.' Please visit her, sire."
+arahant, the fully awakened Buddha. A good report about this lady has spread:
+'She is wise, capable, and intelligent. She is learned, she speaks brilliantly,
+and she answers well.' Please visit her, sire."
 
 ### Four Questions
 
@@ -265,3 +265,5 @@ and do not differ on the highest matter.
 Then King Pasenadi of Kosala was glad and welcomed what the Buddha had said.
 He got up from his seat, bowed to the Buddha, walked around him with his right
 side toward him, and left.
+
+The first discourse is finished.

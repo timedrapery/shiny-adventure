@@ -7,7 +7,7 @@
 
 *MN 135, the Cūḷakammavibhaṅga Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,812 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,811 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -32,8 +32,8 @@ face is not a beautiful one, and a person who asks good questions learns.
 
 ### The Setting
 
-So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
-Grove, in Anāthapiṇḍika's monastery.
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery.
 
 Then the student Subha, Todeyya's son, went to the Buddha and exchanged
 greetings with him. When the friendly and polite conversation was over, he sat
@@ -77,7 +77,7 @@ short-lived. This is the method of practice that leads to a short life, student:
 someone takes life. They are violent, with blood on their hands, given to
 killing and beating, without mercy for living beings.
 
-"But here, student, some woman or man gives up taking life and abstains from
+"But here, student, some woman or man gives up taking life and refrains from
 taking life. They set aside rod and sword and live scrupulously and kindly, full
 of care for all living beings. Because of that action, so performed and so
 undertaken, when the body breaks up, after death, they are reborn in a good
@@ -85,7 +85,7 @@ destination, a heavenly world. If, when the body breaks up, after death, they
 are not reborn in a good destination, a heavenly world, but come back to the
 human state, then wherever they are reborn, they are long-lived. This is the
 method of practice that leads to a long life, student: someone gives up taking
-life and abstains from taking life. They set aside rod and sword and live
+life and refrains from taking life. They set aside rod and sword and live
 scrupulously and kindly, full of care for all living beings.
 
 ### Sickness and Health
@@ -329,7 +329,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn135-culakammavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `a623a022`
+- **Text last revised:** 2026-12-25 · body version `078e8447`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20135) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

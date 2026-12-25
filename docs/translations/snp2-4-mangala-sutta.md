@@ -24,8 +24,8 @@
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
 Grove, Anāthapiṇḍika's monastery.
 
-Late one night, a radiant deity lit up the whole of Jeta's Grove. The deity
-approached the Buddha, bowed, stood to one side, and addressed him in verse:
+Late one night, a radiant deity lit up the whole of Jeta's Grove. The deity went
+to the Buddha, bowed, stood to one side, and addressed him in verse:
 
 ### Verses
 

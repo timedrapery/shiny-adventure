@@ -7,7 +7,7 @@
 
 *SN 44.1, the Khemā Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,206 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,211 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -48,9 +48,9 @@ he had seen her, he went to King Pasenadi of Kosala and said:
 
 "Sire, there is no renunciant or brahmin in Toraṇavatthu whom you could visit.
 But there is a bhikkhuni named Khemā, sire, a disciple of the Buddha, the
-arahant, the fully awakened one. A good report about this lady has spread:
-'She is wise, capable, and intelligent. She is learned, she speaks
-brilliantly, and she answers well.' Please visit her, sire."
+arahant, the fully awakened Buddha. A good report about this lady has spread:
+'She is wise, capable, and intelligent. She is learned, she speaks brilliantly,
+and she answers well.' Please visit her, sire."
 
 ### Four Questions
 
@@ -273,6 +273,8 @@ Then King Pasenadi of Kosala was glad and welcomed what the Buddha had said.
 He got up from his seat, bowed to the Buddha, walked around him with his right
 side toward him, and left.
 
+The first discourse is finished.
+
 <details class="reader-terms">
 <summary>Words used in this translation (10)</summary>
 <dl>
@@ -304,7 +306,7 @@ side toward him, and left.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn44-1-khema-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `519fe654`
+- **Text last revised:** 2026-12-25 · body version `f294e69b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2044.1) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

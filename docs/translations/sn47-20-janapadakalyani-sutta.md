@@ -25,7 +25,7 @@ town named Sedaka. There the Buddha addressed the bhikkhus:
 
 "Bhikkhus!"
 
-"Bhante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, suppose a great crowd gathered, saying, 'The most beautiful girl
 in the land! The most beautiful girl in the land!' And that most beautiful
@@ -34,11 +34,11 @@ beautiful girl in the land is dancing and singing!', an even greater crowd
 gathered.
 
 Then a man came along who wanted to live and did not want to die, who wanted
-to be happy and recoiled from pain. Someone said to him: 'Mister, you must
-carry this bowl of oil, filled to the brim, between the great crowd and the
-most beautiful girl in the land. A man with a raised sword will follow right
-behind you. Wherever you spill even a little of it, right there he will cut
-off your head.'
+satisfaction and recoiled from pain. Someone said to him: 'Mister, you must
+carry this bowl of oil, filled to the brim, between the great crowd and the most
+beautiful girl in the land. A man with a raised sword will follow right behind
+you. Wherever you spill even a little of it, right there he will cut off your
+head.'
 
 What do you think, bhikkhus? Would that man stop paying attention to that
 bowl of oil and let himself be heedless about things outside?"

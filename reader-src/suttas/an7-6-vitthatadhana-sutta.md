@@ -7,7 +7,7 @@
 
 *AN 7.6, the Vitthatadhana Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 534 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 533 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -29,10 +29,10 @@ moral caution, the wealth of learning, the wealth of generosity, and the
 wealth of discernment.
 
 And what, bhikkhus, is the wealth of confidence? Here, bhikkhus, a noble disciple has confidence. They place confidence in the awakening of the
-Tathāgata: 'So indeed is the Buddha — an arahant, perfectly and fully
-awakened, accomplished in knowledge and conduct, well-departed, knower of the
-world, unsurpassed guide for those to be tamed, teacher of gods and humans,
-awakened, blessed.' This, bhikkhus, is called the wealth of confidence.
+Tathāgata: 'That Blessed One is the arahant, the fully awakened Buddha,
+accomplished in knowledge and conduct, holy, knower of the world, unsurpassed
+guide for those fit for training, teacher of gods and humans, awakened,
+blessed.' This, bhikkhus, is called the wealth of confidence.
 
 And what, bhikkhus, is the wealth of good habits? Here, bhikkhus, a noble disciple refrains from taking life, from taking what is not given, from sexual
 misconduct, from false speech, and from intoxicants that lead to heedlessness.
@@ -85,7 +85,7 @@ Bhikkhus, these are the seven kinds of wealth."
 The sixth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (23)</summary>
+<summary>Words used in this translation (24)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -93,6 +93,8 @@ The sixth discourse is finished.
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>Blessed One</dfn></dt>
+<dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>clarity</dfn></dt>
@@ -141,7 +143,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Sattakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an7-6-vitthatadhana-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `a4b5c179`
+- **Text last revised:** 2026-12-25 · body version `2e521325`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%207.6) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -160,6 +162,7 @@ The sixth discourse is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.

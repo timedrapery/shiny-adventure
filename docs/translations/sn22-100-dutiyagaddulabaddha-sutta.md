@@ -89,7 +89,7 @@ activities? Is knowing permanent or impermanent?"
 
 "Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
 "Dissatisfaction, Bhante."
 

@@ -116,6 +116,24 @@ readability status that govern the
 - `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `So I have heard.` is now `So I heard.`.
+- `experiencing here and now the result` is now `experiencing in this very life
+  the result`.
+- `I will give up evil for good` is now `I will give up doing harm for good`.
+- `How amazing, how astonishing!` is now `It is wonderful, it is amazing!`.
+- `It is amazing, Bhante, it is astonishing, how` is now `It is wonderful,
+  Bhante, it is amazing, how`.
+- `sat to one side` is now `sat down to one side`.
+- `alms round` is now `almsround`.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

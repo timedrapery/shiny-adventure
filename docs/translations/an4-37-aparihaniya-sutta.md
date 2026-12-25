@@ -39,18 +39,18 @@ That is how a bhikkhu is accomplished in good habits.
 
 And how, bhikkhus, is a bhikkhu guarded at the faculty doors?
 
-Here, bhikkhus, on seeing a sight with the eye, a bhikkhu does not grasp at
-the overall sign or at its details. Since living with the eye-faculty
-unguarded would let bad, unwholesome qualities of coveting and distress
-overwhelm them, they practice restraint, guard the eye-faculty, and reach
-restraint of the eye-faculty.
+Here, bhikkhus, on seeing a sight with the eye, a bhikkhu does not grasp at the
+overall sign or at its details. Since living with the eye-faculty unguarded
+would let harmful, unwholesome qualities of coveting and distress overwhelm
+them, they practice restraint, guard the eye-faculty, and reach restraint of the
+eye-faculty.
 
 On hearing a sound with the ear, on smelling a smell with the nose, on tasting
 a flavor with the tongue, on touching a contact with the body, they do not
 grasp at the overall sign or at its details.
 
 On knowing an idea with the mind, they do not grasp at the overall sign or at
-its details. Since living with the mind-faculty unguarded would let bad,
+its details. Since living with the mind-faculty unguarded would let harmful,
 unwholesome qualities of coveting and distress overwhelm them, they practice
 restraint, guard the mind-faculty, and reach restraint of the mind-faculty.
 

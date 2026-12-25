@@ -7,7 +7,7 @@
 
 *MN 62, the Mahārāhulovāda Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,039 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,040 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -66,10 +66,10 @@ and cultivated, Rāhula, it bears great fruit and great benefit."
 
 ### The Five Elements
 
-Then, in the evening, Venerable Rāhula came out of seclusion and went to the
-Buddha. He bowed to the Buddha and sat down to one side. Sitting there, he
-said to the Buddha: "Bhante, how is ānāpānasati developed and cultivated so
-that it bears great fruit and great benefit?"
+Then, in the evening, Venerable Rāhula came out of retreat and went to the
+Buddha. He bowed to the Buddha and sat down to one side. Sitting there, he said
+to the Buddha: "Bhante, how is ānāpānasati developed and cultivated so that it
+bears great fruit and great benefit?"
 
 "Rāhula, whatever is internal, belonging to oneself, hard, solid, and grasped
 at: that is, head hairs, body hairs, nails, teeth, skin, flesh, tendons,
@@ -226,8 +226,8 @@ breathe out remembering.
   'Breathing out, I will gladden the heart.'
 - They train: 'Breathing in, I will bring the heart to collectedness.'
   They train: 'Breathing out, I will bring the heart to collectedness.'
-- They train: 'Breathing in, I will free the heart.' They train:
-  'Breathing out, I will free the heart.'
+- They train: 'Breathing in, I will release the heart.' They train:
+  'Breathing out, I will release the heart.'
 - They train: 'Breathing in, I will observe impermanence.' They train:
   'Breathing out, I will observe impermanence.'
 - They train: 'Breathing in, I will observe fading.' They train:
@@ -243,12 +243,12 @@ cultivated in this way, Rāhula, even the final in-breaths and out-breaths
 cease known, not unknown."
 
 That is what the Buddha said. Venerable Rāhula was glad and welcomed what the
-Buddha said.
+Buddha had said.
 
 The second discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (26)</summary>
+<summary>Words used in this translation (25)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -298,8 +298,6 @@ The second discourse is finished.
 <dd>Seeing accurately how something actually came about, rather than holding a correct opinion about it.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>This is not mine, I am not this, this is not my self</dfn></dt>
 <dd>A three-part formula these texts use to work through attachment to any piece of experience. It means: not owned by me, not identical with me, and not a fixed self underlying me.</dd>
 </dl>
@@ -310,7 +308,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn62-maharahulovada-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `63c3347e`
+- **Text last revised:** 2026-12-25 · body version `7589a763`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2062) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -350,5 +348,4 @@ The second discourse is finished.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[right discernment]: Seeing accurately how something actually came about, rather than holding a correct opinion about it.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[This is not mine, I am not this, this is not my self]: A three-part formula these texts use to work through attachment to any piece of experience. It means: not owned by me, not identical with me, and not a fixed self underlying me.

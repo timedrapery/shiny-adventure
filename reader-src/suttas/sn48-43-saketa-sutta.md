@@ -7,7 +7,7 @@
 
 *SN 48.43, the Sāketa Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 520 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 525 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -79,13 +79,13 @@ discernment strength is the faculty of discernment.
 
 "Bhikkhus, because the five faculties have been developed and cultivated, a
 bhikkhu, with the wearing away of the outflows, realizes for themselves with
-higher knowing release of heart and release through discernment, both free of
-outflows. They enter and live in these releases here and now."
+direct knowledge, in this very life, the release of heart and the release through discernment that are free of outflows, and they enter them and live in
+them."
 
 The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (14)</summary>
+<summary>Words used in this translation (13)</summary>
 <dl>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
@@ -101,8 +101,6 @@ The third discourse is finished.
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>five strengths</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;pañca balāni&quot; — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>refuge</dfn></dt>
@@ -123,7 +121,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn48-43-saketa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4bcd529f`
+- **Text last revised:** 2026-12-25 · body version `d04f4f8a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2048.43) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -146,7 +144,6 @@ The third discourse is finished.
 *[confidence]: This project's rendering of "saddhā" (often translated "faith"): confidence that you can change, and in your ability to do so.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[five strengths]: This project's rendering of "pañca balāni" — confidence, energy, remembering, collectedness, and discernment. The same five qualities as the five faculties, named as strengths.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.

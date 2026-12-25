@@ -63,7 +63,7 @@ FLAGGED_PATTERNS: dict[str, re.Pattern[str]] = {
 PATTERN_GUIDANCE: dict[str, str] = {
     "venerable sir": "Use `bhante` in governed dialogue-address formulas.",
     "the buddha said colon": "Use `The Buddha said this:` in stock opening formulas.",
-    "listen attend carefully": "Use `Listen carefully, attend well, and I will speak.` in stock teaching-introduction formulas.",
+    "listen attend carefully": "Use `Listen and pay close attention. I will speak.` in stock teaching-introduction formulas.",
     "eye and forms formula": "Use `Dependent on eye and visible forms, eye-knowing arises.` in eye-door sense-field formulas.",
     "eye forms designation": "Keep the eye-door designation line aligned with `visible forms`.",
     "no eye no forms designation": "Keep the negative eye-door designation line aligned with `visible forms`.",

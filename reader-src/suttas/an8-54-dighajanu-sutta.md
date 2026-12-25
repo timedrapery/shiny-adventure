@@ -38,16 +38,16 @@ Kakkarapatta. Then Dīghajāṇu the Koliyan went to the Buddha, bowed, and sat 
 to one side. Sitting to one side, Dīghajāṇu the Koliyan said to the Buddha:
 
 "Bhante, we are householders who enjoy sensual pleasures. We live at home
-crowded with children. We enjoy sandalwood from Kāsi, we wear garlands,
-scents, and makeup, and we accept gold and silver. Bhante, please teach us
-the Dhamma in a way that will lead to our welfare and happiness in this life,
-and to our welfare and happiness in the life to come."
+crowded with children. We enjoy sandalwood from Kāsi, we wear garlands, scents,
+and makeup, and we accept gold and silver. Bhante, please teach us the Dhamma in
+a way that will lead to our welfare and satisfaction in this life, and to our
+welfare and satisfaction in the life to come."
 
 ### Four Things for Welfare in This Life
 
-"These four things, Byagghapajja, lead to the welfare and happiness in this life
-of a son of good family. What four? Accomplishment in initiative, accomplishment
-in protection, good friendship, and balanced living.
+"These four things, Byagghapajja, lead to the welfare and satisfaction in this
+life of a son of good family. What four? Accomplishment in initiative,
+accomplishment in protection, good friendship, and balanced living.
 
 And what, Byagghapajja, is accomplishment in initiative? Here, Byagghapajja,
 whatever work a son of good family earns his living by, whether farming, trade,
@@ -113,13 +113,13 @@ grow, not shrink. In the same way, Byagghapajja, wealth gathered in this way has
 four inlets: not chasing women, not drinking, not gambling, and having good
 friends, good companions, and good associates.
 
-These, Byagghapajja, are the four things that lead to the welfare and happiness
-in this life of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in this life of a son of good family.
 
 ### Four Things for Welfare in the Life to Come
 
-These four things, Byagghapajja, lead to the welfare and happiness in the life
-to come of a son of good family. What four? Accomplishment in confidence,
+These four things, Byagghapajja, lead to the welfare and satisfaction in the
+life to come of a son of good family. What four? Accomplishment in confidence,
 accomplishment in good habits, accomplishment in generosity, and accomplishment
 in discernment.
 
@@ -146,8 +146,8 @@ son of good family has discernment. He has the discernment that sees arising and
 passing away, noble and penetrating, rightly leading to the wearing away of
 dissatisfaction. This, Byagghapajja, is called accomplishment in discernment.
 
-These, Byagghapajja, are the four things that lead to the welfare and happiness
-in the life to come of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in the life to come of a son of good family.
 
 ### Verses
 
@@ -166,11 +166,11 @@ in the life to come of a son of good family.
 <span class="verse-line">These eight things</span>
 <span class="verse-line">of a householder with confidence</span>
 <span class="verse-line">were proclaimed by the one truly named</span>
-<span class="verse-line verse-line--last">as bringing happiness in both worlds:</span>
+<span class="verse-line verse-line--last">as bringing satisfaction in both worlds:</span>
 {: .verse }
 
 <span class="verse-line">welfare in this life</span>
-<span class="verse-line">and happiness in the life to come.</span>
+<span class="verse-line">and satisfaction in the life to come.</span>
 <span class="verse-line">This is how, for householders,</span>
 <span class="verse-line verse-line--last">generosity and benefit grow."</span>
 {: .verse }
@@ -178,7 +178,7 @@ in the life to come of a son of good family.
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (16)</summary>
+<summary>Words used in this translation (17)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -204,6 +204,8 @@ The fourth discourse is finished.
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
 <dt><dfn>noble</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;ariya&quot;: worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sensual pleasures</dfn></dt>
 <dd>Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.</dd>
 <dt><dfn>Tathāgata</dfn></dt>
@@ -220,7 +222,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-54-dighajanu-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `f58798ae`
+- **Text last revised:** 2026-12-25 · body version `c902a808`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -248,6 +250,7 @@ The fourth discourse is finished.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sensual pleasures]: Enjoyable sights, sounds, smells, tastes, and touches, when you chase and consume them as sources of satisfaction.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.

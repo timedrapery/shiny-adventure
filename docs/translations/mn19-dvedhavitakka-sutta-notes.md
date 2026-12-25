@@ -171,6 +171,19 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The closing line `The ninth discourse is finished.` gives the number the VRI
   text gives.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `in Jeta's Grove, in Anāthapiṇḍika's monastery` is now `in Jeta's Grove,
+  Anāthapiṇḍika's monastery`.
+- `I directly understood as it really is: '` is now `I discerned it as it has
+  come to be: '`.
+- `the outflow of sensuality` is now `the sensual outflow`.
+- The three clear knowledges have the wording of MN 36, and each number of
+  births is named in full.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

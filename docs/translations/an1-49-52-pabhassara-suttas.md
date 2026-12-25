@@ -35,18 +35,17 @@ The tenth discourse is finished.
 
 ### AN 1.51
 
-"Bhikkhus, this mind is luminous. And it is corrupted by visiting
-corruptions. The unlearned ordinary person does not understand this as it
-really is. That is why I say that for the unlearned ordinary person there is
-no development of the mind."
+"Bhikkhus, this mind is luminous. And it is corrupted by visiting corruptions.
+The unlearned ordinary person does not discern this as it has come to be. That
+is why I say that for the unlearned ordinary person there is no development of
+the mind."
 
 The first discourse is finished.
 
 ### AN 1.52
 
-"Bhikkhus, this mind is luminous. And it is freed from visiting
-corruptions. The learned noble disciple understands this as it really is.
-That is why I say that for the learned noble disciple there is development
-of the mind."
+"Bhikkhus, this mind is luminous. And it is freed from visiting corruptions. The
+learned noble disciple discerns this as it has come to be. That is why I say
+that for the learned noble disciple there is development of the mind."
 
 The second discourse is finished.

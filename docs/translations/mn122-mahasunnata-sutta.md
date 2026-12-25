@@ -31,7 +31,7 @@ Nigrodha grove.
 
 Then, in the morning, the Buddha dressed, took his bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, he returned from
-the alms round after his meal and went to the dwelling of Kāḷakhemaka the Sakyan
+the almsround after his meal and went to the dwelling of Kāḷakhemaka the Sakyan
 to spend the day.
 
 At that time many lodgings had been set out in the dwelling of Kāḷakhemaka the

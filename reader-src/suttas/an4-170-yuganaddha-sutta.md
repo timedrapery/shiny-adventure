@@ -62,12 +62,12 @@ pursue that path, develop it, and keep developing it. As they pursue that
 path, develop it, and keep developing it, the fetters are abandoned and the
 underlying tendencies are ended.
 
-"Again, friends, a bhikkhu's mind is gripped by restlessness about the
-Dhamma. But there comes a time when their heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness. Then the
-path is born in them. They pursue that path, develop it, and keep developing
-it. As they pursue that path, develop it, and keep developing it, the fetters
-are abandoned and the underlying tendencies are ended.
+"Again, friends, a bhikkhu's mind is gripped by restlessness about the Dhamma.
+But there comes a time when their heart becomes still inwardly, settles down,
+becomes single, and comes into collectedness. Then the path is born in them.
+They pursue that path, develop it, and keep developing it. As they pursue that
+path, develop it, and keep developing it, the fetters are abandoned and the
+underlying tendencies are ended.
 
 "Friends, any bhikkhu or bhikkhunī who declares in my presence that they have
 attained arahantship does so by these four paths, or by one of them."
@@ -97,7 +97,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-170-yuganaddha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `f25ebc73`
+- **Text last revised:** 2026-12-25 · body version `75f47f3f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.170) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

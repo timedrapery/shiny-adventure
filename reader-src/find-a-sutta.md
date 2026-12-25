@@ -49,7 +49,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
 <h2><a href="../suttas/an3-65-kesamutta-sutta/">How to Test a Teaching</a></h2>
 <p class="sutta-card__reference">AN 3.65 · <span lang="pi">Kesamutta Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 13 min · 2,195 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 13 min · 2,194 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>A practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. Examine what happens when a teaching is put into practice.</p>
 </article>
@@ -63,7 +63,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="good friendship is the whole path sn 45.2 upaḍḍha sutta ānanda calls good friendship half the holy life; the buddha calls it the whole. a short, social bridge from testing a teaching to actually developing the path. getting started · four truths and path">
 <h2><a href="../suttas/sn45-2-upaddha-sutta/">Good Friendship Is the Whole Path</a></h2>
 <p class="sutta-card__reference">SN 45.2 · <span lang="pi">Upaḍḍha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 3 min · 361 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 3 min · 362 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Four truths and path</p>
 <p>Ānanda calls good friendship half the holy life; the Buddha calls it the whole. A short, social bridge from testing a teaching to actually developing the path.</p>
 </article>
@@ -182,7 +182,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="four not to look down on sn 3.1 dahara sutta king pasenadi doubts so young a teacher. the buddha names four things not to look down on for being young. getting started · ethics and conduct">
 <h2><a href="../suttas/sn3-1-dahara-sutta/">Four Not to Look Down On</a></h2>
 <p class="sutta-card__reference">SN 3.1 · <span lang="pi">Dahara Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 700 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 4 min · 709 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>King Pasenadi doubts so young a teacher. The Buddha names four things not to look down on for being young.</p>
 </article>
@@ -196,7 +196,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="seven kinds of wealth an 7.6 vitthatadhana sutta whoever has these seven kinds of wealth is not poor, and their life is not in vain. none of the seven is money. getting started · ethics and conduct">
 <h2><a href="../suttas/an7-6-vitthatadhana-sutta/">Seven Kinds of Wealth</a></h2>
 <p class="sutta-card__reference">AN 7.6 · <span lang="pi">Vitthatadhana Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 534 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 533 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Ethics and conduct</p>
 <p>Whoever has these seven kinds of wealth is not poor, and their life is not in vain. None of the seven is money.</p>
 </article>
@@ -217,7 +217,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>
 <p class="sutta-card__reference">SN 56.11 · <span lang="pi">Dhammacakkappavattana Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 9 min · 1,528 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 9 min · 1,533 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The first sermon: the four noble truths and the eightfold path, stated directly. It is foundational, but it reads better after Stage 1 sets the frame. Taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize.</p>
 </article>
@@ -280,14 +280,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="sick in body, not in heart sn 22.1 nakulapitā sutta an old, sick man is told to train so that, though his body is sick, his heart is not. sāriputta explains how. mind and senses">
 <h2><a href="../suttas/sn22-1-nakulapita-sutta/">Sick in Body, Not in Heart</a></h2>
 <p class="sutta-card__reference">SN 22.1 · <span lang="pi">Nakulapitā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,508 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,513 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>An old, sick man is told to train so that, though his body is sick, his heart is not. Sāriputta explains how.</p>
 </article>
 <article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="introductory" data-form="teaching with verse" data-length="medium" data-search="when life goes up and down an 8.6 dutiyalokadhamma sutta gain and loss, praise and blame, pleasure and pain happen to everyone. the difference is whether they take over the heart. four truths and path · mind and senses">
 <h2><a href="../suttas/an8-6-dutiyalokadhamma-sutta/">When Life Goes Up and Down</a></h2>
 <p class="sutta-card__reference">AN 8.6 · <span lang="pi">Dutiyalokadhamma Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 6 min · 1,037 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 6 min · 1,069 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>Gain and loss, praise and blame, pleasure and pain happen to everyone. The difference is whether they take over the heart.</p>
 </article>
@@ -322,14 +322,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="true, helpful, and well timed mn 58 abhayarājakumāra sutta a prince brings the buddha a trick question about hurtful speech. the answer: say only what is true and helpful, at the right time, out of care. ethics and conduct">
 <h2><a href="../suttas/mn58-abhayarajakumara-sutta/">True, Helpful, and Well Timed</a></h2>
 <p class="sutta-card__reference">MN 58 · <span lang="pi">Abhayarājakumāra Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,509 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 9 min · 1,521 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A prince brings the Buddha a trick question about hurtful speech. The answer: say only what is true and helpful, at the right time, out of care.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="heirs to our actions mn 135 cūḷakammavibhaṅga sutta a young brahmin asks why some people are healthy and others sick, some rich and others poor. the buddha answers that beings own their actions, and gives seven examples. ethics and conduct">
 <h2><a href="../suttas/mn135-culakammavibhanga-sutta/">Heirs to Our Actions</a></h2>
 <p class="sutta-card__reference">MN 135 · <span lang="pi">Cūḷakammavibhaṅga Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 16 min · 2,812 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 16 min · 2,811 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A young brahmin asks why some people are healthy and others sick, some rich and others poor. The Buddha answers that beings own their actions, and gives seven examples.</p>
 </article>
@@ -343,7 +343,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the dirty cloth mn 7 vattha sutta a mind is like cloth: dye it while it is dirty and the color comes out wrong. ethics introduced through a simile instead of a rule list. ethics and conduct">
 <h2><a href="../suttas/mn7-vattha-sutta/">The Dirty Cloth</a></h2>
 <p class="sutta-card__reference">MN 7 · <span lang="pi">Vattha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 13 min · 2,264 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 13 min · 2,261 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A mind is like cloth: dye it while it is dirty and the color comes out wrong. Ethics introduced through a simile instead of a rule list.</p>
 </article>
@@ -371,7 +371,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="friendliness for the snakes an 4.67 ahirāja sutta after a monk dies of a snakebite, the buddha teaches friendliness toward snakes and all creatures, with a protection chant. ethics and conduct · meditation">
 <h2><a href="../suttas/an4-67-ahiraja-sutta/">Friendliness for the Snakes</a></h2>
 <p class="sutta-card__reference">AN 4.67 · <span lang="pi">Ahirāja Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 364 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 3 min · 363 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>After a monk dies of a snakebite, the Buddha teaches friendliness toward snakes and all creatures, with a protection chant.</p>
 </article>
@@ -385,7 +385,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="the highest blessings snp 2.4 maṅgala sutta a deity asks for the highest blessing. the buddha answers with a list of ways to live, from good company to a heart that does not shake. ethics and conduct">
 <h2><a href="../suttas/snp2-4-mangala-sutta/">The Highest Blessings</a></h2>
 <p class="sutta-card__reference">Snp 2.4 · <span lang="pi">Maṅgala Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 302 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 303 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A deity asks for the highest blessing. The Buddha answers with a list of ways to live, from good company to a heart that does not shake.</p>
 </article>
@@ -406,7 +406,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="the horse trainer an 4.111 kesi sutta a horse trainer asks how the buddha trains people: gently, harshly, or both. and someone who will not learn at all is simply not taught. ethics and conduct">
 <h2><a href="../suttas/an4-111-kesi-sutta/">The Horse Trainer</a></h2>
 <p class="sutta-card__reference">AN 4.111 · <span lang="pi">Kesi Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 5 min · 732 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 5 min · 734 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A horse trainer asks how the Buddha trains people: gently, harshly, or both. And someone who will not learn at all is simply not taught.</p>
 </article>
@@ -518,7 +518,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="we live very happily dhp 197-208 sukhavagga twelve verses on happiness: living without enmity among the hostile, and nibbāna as the highest satisfaction. four truths and path">
 <h2><a href="../suttas/dhp197-208-sukhavagga/">We Live Very Happily</a></h2>
 <p class="sutta-card__reference">Dhp 197-208 · <span lang="pi">Sukhavagga</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 298 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 2 min · 300 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Twelve verses on happiness: living without enmity among the hostile, and nibbāna as the highest satisfaction.</p>
 </article>
@@ -553,28 +553,28 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="visākhā and the hundred dear ones ud 8.8 visākhā sutta visākhā comes to the buddha in wet clothes after her grandchild dies, and he asks how many people she wants to love. four truths and path">
 <h2><a href="../suttas/ud8-8-visakha-sutta/">Visākhā and the Hundred Dear Ones</a></h2>
 <p class="sutta-card__reference">Ud 8.8 · <span lang="pi">Visākhā Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 4 min · 545 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 4 min · 550 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Visākhā comes to the Buddha in wet clothes after her grandchild dies, and he asks how many people she wants to love.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>
 <p class="sutta-card__reference">MN 19 · <span lang="pi">Dvedhāvitakka Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 15 min · 2,636 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 15 min · 2,694 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Sorting thoughts into two bins and learning what to do with each. The simplest possible entry point into mind-training.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="teaching" data-length="medium" data-search="five ways to still a thought mn 20 vitakkasaṇṭhāna sutta five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. the practical sequel to mn 19. meditation">
 <h2><a href="../suttas/mn20-vitakkasanthana-sutta/">Five Ways to Still a Thought</a></h2>
 <p class="sutta-card__reference">MN 20 · <span lang="pi">Vitakkasaṇṭhāna Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Medium · about 10 min · 1,628 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Medium · about 10 min · 1,627 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force. The practical sequel to MN 19.</p>
 </article>
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="analysis" data-length="short" data-search="the mind is luminous an 1.49-52 pabhassara suttas this mind is luminous, and its corruptions are visitors. four very short teachings on why that matters for practice. meditation · mind and senses">
 <h2><a href="../suttas/an1-49-52-pabhassara-suttas/">The Mind Is Luminous</a></h2>
 <p class="sutta-card__reference">AN 1.49-52 · <span lang="pi">Pabhassara Suttas</span></p>
-<p class="sutta-card__meta">Practical · Analysis · Short · about 1 min · 137 words</p>
+<p class="sutta-card__meta">Practical · Analysis · Short · about 1 min · 141 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>This mind is luminous, and its corruptions are visitors. Four very short teachings on why that matters for practice.</p>
 </article>
@@ -595,14 +595,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="before you go off alone ud 4.1 meghiya sutta meghiya goes off to meditate alone and is overrun by thoughts. the buddha names what has to be in place first, starting with a good friend. meditation · mind and senses">
 <h2><a href="../suttas/ud4-1-meghiya-sutta/">Before You Go Off Alone</a></h2>
 <p class="sutta-card__reference">Ud 4.1 · <span lang="pi">Meghiya Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Medium · about 9 min · 1,443 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Medium · about 9 min · 1,447 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Meghiya goes off to meditate alone and is overrun by thoughts. The Buddha names what has to be in place first, starting with a good friend.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="could this be the path to awakening? mn 36 mahāsaccaka sutta a debater says some people train the body and others the mind. the buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. through all of it, neither pain nor pleasure took over his heart. meditation">
 <h2><a href="../suttas/mn36-mahasaccaka-sutta/">Could This Be the Path to Awakening?</a></h2>
 <p class="sutta-card__reference">MN 36 · <span lang="pi">Mahāsaccaka Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 41 min · 7,224 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 41 min · 7,223 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A debater says some people train the body and others the mind. The Buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. Through all of it, neither pain nor pleasure took over his heart.</p>
 </article>
@@ -623,7 +623,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|not-self" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="a mind like the earth mn 62 mahārāhulovāda sutta the longer advice to rāhula. the buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation. meditation · not-self">
 <h2><a href="../suttas/mn62-maharahulovada-sutta/">A Mind Like the Earth</a></h2>
 <p class="sutta-card__reference">MN 62 · <span lang="pi">Mahārāhulovāda Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,039 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,040 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Not-self</p>
 <p>The longer advice to Rāhula. The Buddha teaches him to see the body as five elements and to make his mind like the earth, then gives the sixteen steps of breath meditation.</p>
 </article>
@@ -644,7 +644,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
 <h2><a href="../suttas/an11-12-dutiyamahanama-sutta/">Six Things to Remember Anywhere</a></h2>
 <p class="sutta-card__reference">AN 11.12 · <span lang="pi">Dutiyamahānāma Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,478 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,483 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.</p>
 </article>
@@ -672,7 +672,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="the bowl of oil sn 47.20 janapadakalyāṇī sutta a man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him. meditation">
 <h2><a href="../suttas/sn47-20-janapadakalyani-sutta/">The Bowl of Oil</a></h2>
 <p class="sutta-card__reference">SN 47.20 · <span lang="pi">Janapadakalyāṇī Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 276 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 2 min · 273 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A man carries a bowl of oil, filled to the brim, past a dancing beauty and a great crowd, with a sword behind him.</p>
 </article>
@@ -707,14 +707,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="dwelling in emptiness mn 122 mahāsuññata sutta the buddha&#x27;s own way of dwelling in emptiness. how to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend. meditation">
 <h2><a href="../suttas/mn122-mahasunnata-sutta/">Dwelling in Emptiness</a></h2>
 <p class="sutta-card__reference">MN 122 · <span lang="pi">Mahāsuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 20 min · 3,486 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 20 min · 3,485 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha&#x27;s own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="emptiness, step by step mn 121 cūḷasuññata sutta emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains. meditation">
 <h2><a href="../suttas/mn121-culasunnata-sutta/">Emptiness, Step by Step</a></h2>
 <p class="sutta-card__reference">MN 121 · <span lang="pi">Cūḷasuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,109 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,125 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.</p>
 </article>
@@ -728,14 +728,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="the elephant&#x27;s footprint mn 27 cūḷahatthipadopama sutta one big footprint does not prove the elephant. the buddha walks the whole training and shows where the disciple is finally sure. ethics and conduct · meditation">
 <h2><a href="../suttas/mn27-culahatthipadopama-sutta/">The Elephant&#x27;s Footprint</a></h2>
 <p class="sutta-card__reference">MN 27 · <span lang="pi">Cūḷahatthipadopama Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 25 min · 4,384 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 25 min · 4,383 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>One big footprint does not prove the elephant. The Buddha walks the whole training and shows where the disciple is finally sure.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="where enmity comes from dn 21 sakkapañha sutta sakka, king of the devas, asks why beings live with enmity. the buddha traces it back through envy and stinginess to thinking. ethics and conduct · mind and senses">
 <h2><a href="../suttas/dn21-sakkapanha-sutta/">Where Enmity Comes From</a></h2>
 <p class="sutta-card__reference">DN 21 · <span lang="pi">Sakkapañha Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 37 min · 6,532 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 37 min · 6,531 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Mind and senses</p>
 <p>Sakka, king of the devas, asks why beings live with enmity. The Buddha traces it back through envy and stinginess to thinking.</p>
 </article>
@@ -756,7 +756,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="what makes a genuine renunciant? mn 39 mahā-assapura sutta what actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. ethics and practice fused. ethics and conduct · meditation">
 <h2><a href="../suttas/mn39-maha-assapura-sutta/">What Makes a Genuine Renunciant?</a></h2>
 <p class="sutta-card__reference">MN 39 · <span lang="pi">Mahā-Assapura Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 29 min · 5,128 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 29 min · 5,126 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.</p>
 </article>
@@ -770,7 +770,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="medium" data-search="tuning the strings an 6.55 soṇa sutta soṇa has worked so hard he is ready to quit. the buddha asks how a lute sounds when its strings are too tight or too loose. meditation">
 <h2><a href="../suttas/an6-55-sona-sutta/">Tuning the Strings</a></h2>
 <p class="sutta-card__reference">AN 6.55 · <span lang="pi">Soṇa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Medium · about 11 min · 1,857 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Medium · about 11 min · 1,853 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Soṇa has worked so hard he is ready to quit. The Buddha asks how a lute sounds when its strings are too tight or too loose.</p>
 </article>
@@ -784,7 +784,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="when the light fades mn 128 upakkilesa sutta after the quarrel at kosambī, the buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade. meditation · mind and senses">
 <h2><a href="../suttas/mn128-upakkilesa-sutta/">When the Light Fades</a></h2>
 <p class="sutta-card__reference">MN 128 · <span lang="pi">Upakkilesa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 21 min · 3,762 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 21 min · 3,761 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>After the quarrel at Kosambī, the Buddha visits three monks who live in harmony and tells them the eleven corruptions that made his light and collectedness fade.</p>
 </article>
@@ -798,7 +798,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="medium" data-search="the bandit who stopped mn 86 aṅgulimāla sutta a murderous bandit meets the buddha, stops, and becomes a monk and then an arahant. a story about how far a person can change, and what they still carry. ethics and conduct">
 <h2><a href="../suttas/mn86-angulimala-sutta/">The Bandit Who Stopped</a></h2>
 <p class="sutta-card__reference">MN 86 · <span lang="pi">Aṅgulimāla Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Medium · about 14 min · 2,482 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Medium · about 14 min · 2,484 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A murderous bandit meets the Buddha, stops, and becomes a monk and then an arahant. A story about how far a person can change, and what they still carry.</p>
 </article>
@@ -847,21 +847,21 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="more than learning the dhamma an 5.73 paṭhamadhammavihārī sutta a bhikkhu can learn, teach, recite, or think about the dhamma all day and still not live by it. meditation">
 <h2><a href="../suttas/an5-73-pathamadhammavihari-sutta/">More Than Learning the Dhamma</a></h2>
 <p class="sutta-card__reference">AN 5.73 · <span lang="pi">Paṭhamadhammavihārī Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 462 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 3 min · 467 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A bhikkhu can learn, teach, recite, or think about the Dhamma all day and still not live by it.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="the buddha&#x27;s three-month retreat sn 54.11 icchānaṅgala sutta the buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing. meditation">
 <h2><a href="../suttas/sn54-11-icchanangala-sutta/">The Buddha&#x27;s Three-Month Retreat</a></h2>
 <p class="sutta-card__reference">SN 54.11 · <span lang="pi">Icchānaṅgala Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 669 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 674 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="teaching with verse" data-length="short" data-search="looking at the body as it is snp 1.11 vijaya sutta plain verses about what the body is made of, and what a wise person does with that knowledge. meditation">
 <h2><a href="../suttas/snp1-11-vijaya-sutta/">Looking at the Body as It Is</a></h2>
 <p class="sutta-card__reference">Snp 1.11 · <span lang="pi">Vijaya Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching with verse · Short · about 2 min · 323 words</p>
+<p class="sutta-card__meta">Practical · Teaching with verse · Short · about 2 min · 332 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Plain verses about what the body is made of, and what a wise person does with that knowledge.</p>
 </article>
@@ -875,7 +875,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="short" data-search="like a lump of foam sn 22.95 pheṇapiṇḍūpama sutta five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. look closely and none has a core. not-self">
 <h2><a href="../suttas/sn22-95-phenapindupama-sutta/">Like a Lump of Foam</a></h2>
 <p class="sutta-card__reference">SN 22.95 · <span lang="pi">Pheṇapiṇḍūpama Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 6 min · 976 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Short · about 6 min · 988 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show. Look closely and none has a core.</p>
 </article>
@@ -896,7 +896,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="seven relay chariots mn 24 rathavinīta sutta seven stages of purification are like seven relay chariots. each one carries you to the next, and none of them is the goal. four truths and path">
 <h2><a href="../suttas/mn24-rathavinita-sutta/">Seven Relay Chariots</a></h2>
 <p class="sutta-card__reference">MN 24 · <span lang="pi">Rathavinīta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 15 min · 2,696 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 16 min · 2,711 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Seven stages of purification are like seven relay chariots. Each one carries you to the next, and none of them is the goal.</p>
 </article>
@@ -917,7 +917,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="what the heaps offer, and the way out sn 22.26 assāda sutta before awakening, the buddha asks three things of each of the five heaps: its appeal, its danger, and the way out. not-self">
 <h2><a href="../suttas/sn22-26-assada-sutta/">What the Heaps Offer, and the Way Out</a></h2>
 <p class="sutta-card__reference">SN 22.26 · <span lang="pi">Assāda Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 552 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 4 min · 556 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Before awakening, the Buddha asks three things of each of the five heaps: its appeal, its danger, and the way out.</p>
 </article>
@@ -966,7 +966,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self|mind and senses" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="an old monk asks for a short teaching sn 35.95 mālukyaputta sutta the bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. read it after the bāhiya sutta. not-self · mind and senses">
 <h2><a href="../suttas/sn35-95-malukyaputta-sutta/">An Old Monk Asks for a Short Teaching</a></h2>
 <p class="sutta-card__reference">SN 35.95 · <span lang="pi">Mālukyaputta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 13 min · 2,265 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 13 min · 2,264 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self · Mind and senses</p>
 <p>The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense. Read it after the Bāhiya Sutta.</p>
 </article>
@@ -1036,7 +1036,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 45 min · 7,929 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 44 min · 7,913 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>
@@ -1071,7 +1071,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="be your own island sn 22.43 attadīpa sutta the buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are. not-self">
 <h2><a href="../suttas/sn22-43-attadipa-sutta/">Be Your Own Island</a></h2>
 <p class="sutta-card__reference">SN 22.43 · <span lang="pi">Attadīpa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 766 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 5 min · 781 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The Buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are.</p>
 </article>
@@ -1106,14 +1106,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="advanced" data-form="practice instructions" data-length="short" data-search="the five strengths an 5.14 vitthata sutta the five strengths named and defined, in the same words sn 48.10 uses for the five faculties. meditation">
 <h2><a href="../suttas/an5-14-vitthata-sutta/">The Five Strengths</a></h2>
 <p class="sutta-card__reference">AN 5.14 · <span lang="pi">Vitthata Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 629 words</p>
+<p class="sutta-card__meta">Advanced · Practice instructions · Short · about 4 min · 628 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The five strengths named and defined, in the same words SN 48.10 uses for the five faculties.</p>
 </article>
 <article class="sutta-card" data-topic="meditation|four truths and path" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="one stream or two sn 48.43 sāketa sutta the five faculties and the five strengths are the same five qualities, like a river seen as one stream or two. meditation · four truths and path">
 <h2><a href="../suttas/sn48-43-saketa-sutta/">One Stream or Two</a></h2>
 <p class="sutta-card__reference">SN 48.43 · <span lang="pi">Sāketa Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Short · about 3 min · 520 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 3 min · 525 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Four truths and path</p>
 <p>The five faculties and the five strengths are the same five qualities, like a river seen as one stream or two.</p>
 </article>
@@ -1134,14 +1134,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="seven who watch impermanence an 7.16 aniccānupassī sutta seven people worth giving to. all of them contemplate impermanence without a break; they differ in how far it takes them. four truths and path">
 <h2><a href="../suttas/an7-16-aniccanupassi-sutta/">Seven Who Watch Impermanence</a></h2>
 <p class="sutta-card__reference">AN 7.16 · <span lang="pi">Aniccānupassī Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Short · about 4 min · 630 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 4 min · 680 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>Seven people worth giving to. All of them contemplate impermanence without a break; they differ in how far it takes them.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="who counts as a genuine practitioner? mn 11 cūḷasīhanāda sutta who counts as a genuine practitioner? the answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally. ethics and conduct">
 <h2><a href="../suttas/mn11-culasihanada-sutta/">Who Counts as a Genuine Practitioner?</a></h2>
 <p class="sutta-card__reference">MN 11 · <span lang="pi">Cūḷasīhanāda Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Medium · about 13 min · 2,278 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 13 min · 2,262 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Who counts as a genuine practitioner? The answer turns on whether a teaching can account for all four ways of taking things personally, including taking a doctrine of self personally.</p>
 </article>
@@ -1197,14 +1197,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="short" data-search="the end of the world an 4.45 rohitassa sutta a deva once walked for a hundred years to reach the end of the world. the buddha says the world and its end are found in this body. four truths and path">
 <h2><a href="../suttas/an4-45-rohitassa-sutta/">The End of the World</a></h2>
 <p class="sutta-card__reference">AN 4.45 · <span lang="pi">Rohitassa Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Short · about 4 min · 553 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Short · about 4 min · 552 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A deva once walked for a hundred years to reach the end of the world. The Buddha says the world and its end are found in this body.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="how thought snowballs mn 18 madhupiṇḍika sutta the honey-ball sutta, on how recognition snowballs into proliferating thought. famously dense even by this collection&#x27;s standards. mind and senses">
 <h2><a href="../suttas/mn18-madhupindika-sutta/">How Thought Snowballs</a></h2>
 <p class="sutta-card__reference">MN 18 · <span lang="pi">Madhupiṇḍika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 27 min · 4,716 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 27 min · 4,714 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The honey-ball sutta, on how recognition snowballs into proliferating thought. Famously dense even by this collection&#x27;s standards.</p>
 </article>
@@ -1239,35 +1239,35 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the buddha&#x27;s last days dn 16 mahāparinibbāna sutta the longest text in the set: the buddha&#x27;s last journey, his last teachings, and his death. read it last, when the lists it recalls are already familiar. four truths and path">
 <h2><a href="../suttas/dn16-mahaparinibbana-sutta/">The Buddha&#x27;s Last Days</a></h2>
 <p class="sutta-card__reference">DN 16 · <span lang="pi">Mahāparinibbāna Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,214 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 174 min · 31,303 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The longest text in the set: the Buddha&#x27;s last journey, his last teachings, and his death. Read it last, when the lists it recalls are already familiar.</p>
 </article>
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="teaching" data-length="medium" data-search="how the order of nuns began an 8.51 gotamī sutta mahāpajāpatī gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. a much-discussed text, best read with its notes. ethics and conduct">
 <h2><a href="../suttas/an8-51-gotami-sutta/">How the Order of Nuns Began</a></h2>
 <p class="sutta-card__reference">AN 8.51 · <span lang="pi">Gotamī Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,069 words</p>
+<p class="sutta-card__meta">Advanced · Teaching · Medium · about 12 min · 2,075 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect. A much-discussed text, best read with its notes.</p>
 </article>
 <article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="analysis" data-length="short" data-search="worldly and unworldly joy sn 36.31 nirāmisa sutta joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still. mind and senses">
 <h2><a href="../suttas/sn36-31-niramisa-sutta/">Worldly and Unworldly Joy</a></h2>
 <p class="sutta-card__reference">SN 36.31 · <span lang="pi">Nirāmisa Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Short · about 5 min · 845 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Short · about 6 min · 992 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="a full inquiry into dissatisfaction sn 12.51 parivīmaṃsana sutta how to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together. dependent arising">
 <h2><a href="../suttas/sn12-51-parivimamsana-sutta/">A Full Inquiry into Dissatisfaction</a></h2>
 <p class="sutta-card__reference">SN 12.51 · <span lang="pi">Parivīmaṃsana Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,475 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,474 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="khemā teaches the king sn 44.1 khemā sutta king pasenadi asks the bhikkhuni khemā what happens to a tathāgata after death, and later hears the same answer from the buddha. not-self">
 <h2><a href="../suttas/sn44-1-khema-sutta/">Khemā Teaches the King</a></h2>
 <p class="sutta-card__reference">SN 44.1 · <span lang="pi">Khemā Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 13 min · 2,206 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 13 min · 2,211 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.</p>
 </article>

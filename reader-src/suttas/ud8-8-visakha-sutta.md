@@ -7,7 +7,7 @@
 
 *Ud 8.8, the Visākhā Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 545 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 550 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -97,6 +97,8 @@ at that time:
 > So one who longs for the sorrowless, the stainless,
 > should hold nothing dear anywhere in the world."
 
+The eighth discourse is finished.
+
 <details class="reader-terms">
 <summary>Words used in this translation (3)</summary>
 <dl>
@@ -114,7 +116,7 @@ at that time:
 
 - **Pali text:** Khuddakanikāya, Udānapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/ud8-8-visakha-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `6f705add`
+- **Text last revised:** 2026-12-25 · body version `53e57c07`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Ud%208.8) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

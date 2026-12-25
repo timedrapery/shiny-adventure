@@ -316,7 +316,7 @@ Even those disciples of the renunciant Gotama who fall out with their companions
 in the holy life, give up the training, and return to the lower life speak in
 praise of the Teacher, speak in praise of the Dhamma, and speak in praise of the
 Saṅgha. They blame only themselves. They do not blame others: "We were unlucky.
-We had little merit. We went forth in such a well-proclaimed Dhamma and
+We had little benefit. We went forth in such a well-proclaimed Dhamma and
 training, but we were not able to live the holy life, complete and pure, for as
 long as we live." They become monastery workers or lay followers, and they
 undertake and keep the five training rules.

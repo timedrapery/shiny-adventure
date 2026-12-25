@@ -73,6 +73,14 @@ source-audit calls, and edition notes that govern it.
   now written out in full: each link from becoming back to putting-together
   activities has its own question, answer, and practice.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `"Bhante," the bhikkhus replied. The Buddha said this:` is now `"Bhante," they
+  replied. The Buddha said this:`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

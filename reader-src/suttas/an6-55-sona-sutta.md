@@ -7,7 +7,7 @@
 
 *AN 6.55, the Soṇa Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,857 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,853 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -88,15 +88,15 @@ vanished from the Cool Wood and appeared on the Vulture's Peak.
 
 ### Soṇa Reaches the Goal
 
-Later Venerable Soṇa settled on an evenness of energy, penetrated the
-evenness of the faculties, and took up a sign there. Then, living alone,
-withdrawn, heedful, ardent, and resolute, Venerable Soṇa soon realized the
-goal for which people of good family rightly go forth from the home life into
-homelessness: the unsurpassed end of the holy life. He realized it for
-himself here and now with his own higher knowing, entered it, and lived in
-it. He knew: 'Birth is worn away. The holy life has been lived. What had to
-be done has been done. There is no more of this state of being.' And
-Venerable Soṇa became one of the arahants.
+Later Venerable Soṇa settled on an evenness of energy, penetrated the evenness
+of the faculties, and took up a sign there. Then, living alone, withdrawn,
+heedful, ardent, and committed, Venerable Soṇa before long realized for himself
+with direct knowledge, in this very life, the unsurpassed end of the holy life,
+for which children of good families rightly go forth from home into
+homelessness, and he entered it and lived in it. He directly knew: 'Birth is
+worn away, the holy life has been lived, what had to be done has been done,
+there is no more of this state of being.' And Venerable Soṇa became one of the
+arahants.
 
 Then, when he had reached arahantship, Venerable Soṇa thought: "Why don't I
 go to the Buddha and declare final knowledge in his presence?" So he went to
@@ -106,8 +106,8 @@ Buddha:
 ### Six Things an Arahant Is Intent On
 
 "Bhante, a bhikkhu who is an arahant, whose outflows are worn away, who has
-lived the holy life, done what had to be done, laid down the burden, reached the
-goal, worn away the fetters of becoming, and is rightly released through final
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and is released through right
 knowledge, is intent on six things: intent on renunciation, intent on deep
 seclusion, intent on non-ill-will, intent on the wearing away of ignorant wanting, intent on the wearing away of grasping, and intent on clarity.
 
@@ -166,7 +166,7 @@ knowable by the nose come into range of the nose, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong tastes knowable by the tongue come into range of
 the tongue, they do not take over their heart. Their heart stays unmixed,
-steady, imperturbable, and they watch it passing away. Even if strong touches
+steady, imperturbable, and they watch it passing away. Even if strong tangibles
 knowable by the body come into range of the body, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong mental phenomena knowable by the mind come into
@@ -191,7 +191,7 @@ knowable by the nose come into range of the nose, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong tastes knowable by the tongue come into range of
 the tongue, they do not take over their heart. Their heart stays unmixed,
-steady, imperturbable, and they watch it passing away. Even if strong touches
+steady, imperturbable, and they watch it passing away. Even if strong tangibles
 knowable by the body come into range of the body, they do not take over their
 heart. Their heart stays unmixed, steady, imperturbable, and they watch it
 passing away. Even if strong mental phenomena knowable by the mind come into
@@ -218,7 +218,7 @@ steady, imperturbable, and they watch it passing away."
 > "As a mountain of rock, one solid mass,
 > is not stirred by the wind,
 > so all forms, tastes, sounds,
-> smells, and touches,
+> smells, and tangibles,
 >
 > "and things wanted and unwanted,
 > do not shake one who is steady.
@@ -228,7 +228,7 @@ steady, imperturbable, and they watch it passing away."
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (24)</summary>
+<summary>Words used in this translation (23)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -264,8 +264,6 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>heedful</dfn></dt>
 <dd>Living with heedfulness: awake to what you are doing and keeping up the effort.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>ignorant wanting</dfn></dt>
@@ -286,7 +284,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-55-sona-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `275635ab`
+- **Text last revised:** 2026-12-25 · body version `f6dd16e5`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.55) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -318,7 +316,6 @@ The first discourse is finished.
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[ignorant wanting]: Wanting something you can't have right now. This project's rendering of "taṇhā", often translated "craving". We call it ignorant because it comes from not seeing clearly; ordinary, sensible wanting is something else.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."

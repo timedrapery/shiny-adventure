@@ -30,9 +30,9 @@ the discernment strength.
 And what, bhikkhus, is the confidence strength?
 
 Here, bhikkhus, a noble disciple has confidence. They place confidence in the
-awakening of the Tathāgata: 'So indeed is the Buddha: the arahant, the fully
-awakened Buddha, accomplished in knowledge and conduct, holy, knower of the
-world, unsurpassed guide for those fit for training, teacher of gods and humans,
+awakening of the Tathāgata: 'That Blessed One is the arahant, the fully awakened
+Buddha, accomplished in knowledge and conduct, holy, knower of the world,
+unsurpassed guide for those fit for training, teacher of gods and humans,
 awakened, blessed.'
 
 This, bhikkhus, is called the confidence strength.

@@ -70,15 +70,14 @@ distress, and despair arise in them.
 ### How Sorrow Ends
 
 "But when a person has known the impermanence of form, its change, fading, and
-quenching, they see it as it really is with right discernment: 'In the past
+quenching, they see it as it has come to be with right discernment: 'In the past
 and also now, all form is impermanent, dissatisfying, and subject to change.'
 Then sorrow, lamentation, pain, distress, and despair are given up. With their
-giving up, the person is not agitated. Not agitated, they live in
-satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
-respect'.
+giving up, the person is not agitated. Not agitated, they live in satisfaction.
+A bhikkhu who lives in satisfaction is called 'quenched in that respect'.
 
 "But when a person has known the impermanence of feeling, its change, fading,
-and quenching, they see it as it really is with right discernment: 'In the
+and quenching, they see it as it has come to be with right discernment: 'In the
 past and also now, all feeling is impermanent, dissatisfying, and subject to
 change.' Then sorrow, lamentation, pain, distress, and despair are given up.
 With their giving up, the person is not agitated. Not agitated, they live in
@@ -86,15 +85,15 @@ satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
 respect'.
 
 "But when a person has known the impermanence of recognition, its change,
-fading, and quenching, they see it as it really is with right discernment: 'In
-the past and also now, all recognition is impermanent, dissatisfying, and
+fading, and quenching, they see it as it has come to be with right discernment:
+'In the past and also now, all recognition is impermanent, dissatisfying, and
 subject to change.' Then sorrow, lamentation, pain, distress, and despair are
 given up. With their giving up, the person is not agitated. Not agitated, they
-live in satisfaction. A bhikkhu who lives in satisfaction is called 'quenched
-in that respect'.
+live in satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in
+that respect'.
 
 "But when a person has known the impermanence of putting things together, its
-change, fading, and quenching, they see it as it really is with right
+change, fading, and quenching, they see it as it has come to be with right
 discernment: 'In the past and also now, all putting things together is
 impermanent, dissatisfying, and subject to change.' Then sorrow, lamentation,
 pain, distress, and despair are given up. With their giving up, the person is
@@ -102,9 +101,11 @@ not agitated. Not agitated, they live in satisfaction. A bhikkhu who lives in
 satisfaction is called 'quenched in that respect'.
 
 "But when a person has known the impermanence of knowing, its change, fading,
-and quenching, they see it as it really is with right discernment: 'In the
+and quenching, they see it as it has come to be with right discernment: 'In the
 past and also now, all knowing is impermanent, dissatisfying, and subject to
 change.' Then sorrow, lamentation, pain, distress, and despair are given up.
 With their giving up, the person is not agitated. Not agitated, they live in
 satisfaction. A bhikkhu who lives in satisfaction is called 'quenched in that
 respect'."
+
+The first discourse is finished.

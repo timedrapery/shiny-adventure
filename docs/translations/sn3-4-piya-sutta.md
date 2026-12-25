@@ -22,12 +22,12 @@ At Sāvatthī. King Pasenadi of Kosala sat down to one side and said to the
 Buddha:
 
 "Bhante, while I was alone in seclusion, this thought came to my mind: 'Who
-holds themselves dear, and who does not hold themselves dear?' Then,
-bhante, it occurred to me: 'Those who engage in bad conduct by body, bad
-conduct by speech, and bad conduct by mind do not hold themselves dear. Even
-if they say, "We hold ourselves dear," they do not hold themselves dear. Why
-is that? Because what an enemy would do to an enemy, they do to themselves.
-So they do not hold themselves dear.
+holds themselves dear, and who does not hold themselves dear?' Then, Bhante, it
+occurred to me: 'Those who engage in bad conduct by body, bad conduct by speech,
+and bad conduct by mind do not hold themselves dear. Even if they say, "We hold
+ourselves dear," they do not hold themselves dear. Why is that? Because what an
+enemy would do to an enemy, they do to themselves. So they do not hold
+themselves dear.
 
 Those who engage in good conduct by body, good conduct by speech, and good
 conduct by mind hold themselves dear. Even if they say, "We do not hold
@@ -53,8 +53,8 @@ That is what the Buddha said. Having said this, the Sugata, the Teacher, said
 further:
 
 > "If one knew oneself as dear,
-> one would not yoke oneself to evil.
-> Happiness is not easy to find
+> one would not yoke oneself to harm.
+> Satisfaction is not easy to find
 > for someone who does wrong.
 >
 > When the End-maker has seized a person
@@ -64,7 +64,7 @@ further:
 > What follows after them
 > like a shadow that never leaves?
 >
-> Both the benefit and the evil
+> Both the benefit and the harm
 > that a mortal does here:
 > that is truly their own,
 > that they take with them as they go,

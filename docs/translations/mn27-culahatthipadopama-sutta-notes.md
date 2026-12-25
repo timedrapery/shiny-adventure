@@ -120,6 +120,14 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The passages of the gradual training now use the same words as MN 38, MN 39,
   and DN 2.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `best among gods and humans` is now `best among devas and humans`.
+- `the outflow of sensuality` is now `the sensual outflow`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

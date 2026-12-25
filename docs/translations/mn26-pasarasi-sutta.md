@@ -542,7 +542,7 @@ When this was said, bhikkhus, I spoke to Upaka the Ājīvaka in verse:
 >  
 > I have no teacher;  
 > there is no one like me.  
-> In the world with its gods  
+> In the world with its devas  
 > there is no equal to me.  
 >  
 > For I am the arahant in the world,  

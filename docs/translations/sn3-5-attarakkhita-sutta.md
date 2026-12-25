@@ -22,12 +22,12 @@ At Sāvatthī. King Pasenadi of Kosala sat down to one side and said to the
 Buddha:
 
 "Bhante, while I was alone in seclusion, this thought came to my mind: 'Who
-protects themselves, and who leaves themselves unprotected?' Then, bhante, it
-occurred to me: 'Those who engage in bad conduct by body, bad conduct by
-speech, and bad conduct by mind leave themselves unprotected. Even if a troop
-of elephants, a troop of cavalry, a troop of chariots, or a troop of infantry
-were to protect them, they leave themselves unprotected. Why is that? Because
-that protection is outside, not inside. So they leave themselves unprotected.
+protects themselves, and who leaves themselves unprotected?' Then, Bhante, it
+occurred to me: 'Those who engage in bad conduct by body, bad conduct by speech,
+and bad conduct by mind leave themselves unprotected. Even if a troop of
+elephants, a troop of cavalry, a troop of chariots, or a troop of infantry were
+to protect them, they leave themselves unprotected. Why is that? Because that
+protection is outside, not inside. So they leave themselves unprotected.
 
 Those who engage in good conduct by body, good conduct by speech, and good
 conduct by mind protect themselves. Even if no troop of elephants, no troop of

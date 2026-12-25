@@ -70,6 +70,17 @@ source-audit calls, and edition notes that govern it.
 - It pairs with SN 36.6, the two arrows: the first arrow is the body's pain,
   and the second is the heart's.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `bowed to the Buddha, kept him on his right, and` is now `bowed to the Buddha,
+  walked around him with his right side toward him, and`.
+- `happiness` is now `satisfaction`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

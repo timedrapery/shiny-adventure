@@ -29,7 +29,7 @@ one side. As he sat there, he said to the Buddha:
 "Bhante, I am old, aged, elderly, far along in life, and come to the last stage.
 My body is sick, and I am often unwell. I only rarely get to see the Buddha and
 the bhikkhus who inspire the mind. Let the Buddha advise me, Bhante. Let the
-Buddha instruct me, for my welfare and happiness for a long time."
+Buddha instruct me, for my welfare and satisfaction for a long time."
 
 "That is so, householder, that is so! This body is sick, householder, like an
 egg, wrapped in a thin skin. If anyone who carries this body around were to
@@ -39,10 +39,11 @@ will not be sick.' That is how you should train, householder."
 
 ### Sāriputta Asks What He Heard
 
-Then the householder Nakula's father, delighted and pleased by what the Buddha
-had said, got up from his seat, bowed to the Buddha, kept him on his right, and
-went to Venerable Sāriputta. He bowed to Venerable Sāriputta and sat down to one
-side. As he sat there, Venerable Sāriputta said to him:
+Then the householder Nakula's father was glad and welcomed what the Buddha had
+said. He got up from his seat, bowed to the Buddha, walked around him with his
+right side toward him, and went to Venerable Sāriputta. He bowed to Venerable
+Sāriputta and sat down to one side. As he sat there, Venerable Sāriputta said to
+him:
 
 "Householder, your faculties are clear, and your complexion is pure and bright.
 Did you get to hear a talk on the Dhamma from the Buddha himself today?"
@@ -57,8 +58,8 @@ Dhamma, householder?"
 I said to the Buddha: 'Bhante, I am old, aged, elderly, far along in life, and
 come to the last stage. My body is sick, and I am often unwell. I only rarely
 get to see the Buddha and the bhikkhus who inspire the mind. Let the Buddha
-advise me, Bhante. Let the Buddha instruct me, for my welfare and happiness for
-a long time.'
+advise me, Bhante. Let the Buddha instruct me, for my welfare and satisfaction
+for a long time.'
 
 "When I said this, Bhante, the Buddha said to me: 'That is so, householder, that
 is so! This body is sick, householder, like an egg, wrapped in a thin skin. If

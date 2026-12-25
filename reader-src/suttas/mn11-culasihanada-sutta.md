@@ -7,7 +7,7 @@
 
 *MN 11, the Cūḷasīhanāda Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,278 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,262 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -258,38 +258,37 @@ proclaimed by a fully awakened Buddha.
 ### Where They Come From
 
 And these four kinds of grasping, bhikkhus: what is their source, what is their
-origin, what are they born from, what are they produced from? Ignorant wanting
-is their source, ignorant wanting is their origin. They are born from ignorant wanting and produced from ignorant wanting.
+origin, what are they born from, what produces them? Ignorant wanting is their
+source, ignorant wanting is their origin. They are born from ignorant wanting,
+and ignorant wanting produces them.
 
 And this ignorant wanting, bhikkhus: what is its source, what is its origin,
-what is it born from, what is it produced from? Feeling is its source, feeling
-is its origin. It is born from feeling and produced from feeling.
+what is it born from, what produces it? Feeling is its source, feeling is its
+origin. It is born from feeling, and feeling produces it.
 
 And this feeling, bhikkhus: what is its source, what is its origin, what is it
-born from, what is it produced from? Contact is its source, contact is its
-origin. It is born from contact and produced from contact.
+born from, what produces it? Contact is its source, contact is its origin. It is
+born from contact, and contact produces it.
 
 And this contact, bhikkhus: what is its source, what is its origin, what is it
-born from, what is it produced from? The six sense gates are its source, the six sense gates are its origin. It is born from the six sense gates and produced
-from the six sense gates.
+born from, what produces it? The six sense gates are its source, the six sense gates are its origin. It is born from the six sense gates, and the six sense gates produce it.
 
 And these six sense gates, bhikkhus: what is their source, what is their origin,
-what are they born from, what are they produced from? Name-and-form is their
-source, name-and-form is their origin. They are born from name-and-form and
-produced from name-and-form.
+what are they born from, what produces them? Name-and-form is their source,
+name-and-form is their origin. They are born from name-and-form, and
+name-and-form produces them.
 
 And this name-and-form, bhikkhus: what is its source, what is its origin, what
-is it born from, what is it produced from? Knowing is its source, knowing is its
-origin. It is born from knowing and produced from knowing.
+is it born from, what produces it? Knowing is its source, knowing is its origin.
+It is born from knowing, and knowing produces it.
 
 And this knowing, bhikkhus: what is its source, what is its origin, what is it
-born from, what is it produced from? Putting things together is its source,
-putting things together is its origin. It is born from putting things together
-and produced from putting things together.
+born from, what produces it? Putting things together is its source, putting things together is its origin. It is born from putting things together, and
+putting things together produces it.
 
 And this putting things together, bhikkhus: what is its source, what is its
-origin, what is it born from, what is it produced from? Ignorance is its source,
-ignorance is its origin. It is born from ignorance and produced from ignorance.
+origin, what is it born from, what produces it? Ignorance is its source,
+ignorance is its origin. It is born from ignorance, and ignorance produces it.
 
 ### When Ignorance Is Given Up
 
@@ -379,7 +378,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `ec461c9a`
+- **Text last revised:** 2026-12-25 · body version `73f54c1b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

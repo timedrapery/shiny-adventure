@@ -87,3 +87,5 @@ at that time:
 > who hold nothing dear anywhere in the world.
 > So one who longs for the sorrowless, the stainless,
 > should hold nothing dear anywhere in the world."
+
+The eighth discourse is finished.

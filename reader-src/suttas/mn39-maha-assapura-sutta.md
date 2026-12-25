@@ -7,7 +7,7 @@
 
 *MN 39, the Mahā-Assapura Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 29 min · 5,128 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 29 min · 5,126 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -471,11 +471,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 Suppose, bhikkhus, there were a lake in a mountain glen, clear, bright, and
 undisturbed. A person with good eyes, standing on the bank, could see shells and
@@ -495,11 +495,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 ### Seven Names
 
@@ -667,7 +667,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `17c813c7`
+- **Text last revised:** 2026-12-25 · body version `ba69bd10`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

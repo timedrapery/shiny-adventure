@@ -84,6 +84,13 @@ source-audit calls, and edition notes that govern it.
 - `Udayatthagāminiyā paññāya` is `the discernment that sees arising and passing
   away`, as in SN 48.10.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `happiness` is now `satisfaction`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

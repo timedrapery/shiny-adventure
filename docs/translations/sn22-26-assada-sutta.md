@@ -76,16 +76,16 @@ the escape from knowing.'
 
 ### The Buddha's Declaration
 
-"As long as I did not directly know, bhikkhus, as they really are, the
+"As long as I did not directly know, bhikkhus, as they have come to be, the
 gratification in these five grasped-at heaps as gratification, the danger in
 them as danger, and the escape from them as escape, I did not claim unsurpassed
 full awakening in the world with its devas, Māras, and Brahmās, in this
 generation with its renunciants and brahmins, its devas and humans.
 
-But when I directly knew, bhikkhus, as they really are, the gratification in
-these five grasped-at heaps as gratification, the danger in them as danger, and
-the escape from them as escape, then I did claim unsurpassed full awakening in
-the world with its devas, Māras, and Brahmās, in this generation with its
+But when I directly knew, bhikkhus, as they have come to be, the gratification
+in these five grasped-at heaps as gratification, the danger in them as danger,
+and the escape from them as escape, then I did claim unsurpassed full awakening
+in the world with its devas, Māras, and Brahmās, in this generation with its
 renunciants and brahmins, its devas and humans.
 
 Knowledge and seeing arose in me:

@@ -7,7 +7,7 @@
 
 *Snp 2.4, the Maṅgala Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 302 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 303 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -37,8 +37,8 @@ disrepute, blame and praise, pleasure and pain.
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
 Grove, Anāthapiṇḍika's monastery.
 
-Late one night, a radiant deity lit up the whole of Jeta's Grove. The deity
-approached the Buddha, bowed, stood to one side, and addressed him in verse:
+Late one night, a radiant deity lit up the whole of Jeta's Grove. The deity went
+to the Buddha, bowed, stood to one side, and addressed him in verse:
 
 ### Verses
 
@@ -143,7 +143,7 @@ The fourth discourse, on blessings, is finished.
 
 - **Pali text:** Khuddakanikāya, Suttanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/snp2-4-mangala-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d90397c0`
+- **Text last revised:** 2026-12-25 · body version `a959bc1f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Snp%202.4) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

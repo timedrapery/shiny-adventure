@@ -7,7 +7,7 @@
 
 *AN 4.111, the Kesi Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 732 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 734 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -108,9 +108,9 @@ hidden, point out the way to someone who was lost, or hold up an oil lamp in the
 dark so that those with eyes could see forms, so too the Buddha has made the
 Dhamma clear in many ways.
 
-I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. May
-the Buddha remember me as a lay follower gone for refuge from this day for
-life."
+I go for refuge to the Buddha, to the Dhamma, and to the Saṅgha of bhikkhus. Let
+the Buddha remember me as a lay follower who has gone for refuge from this day
+for life."
 
 The first discourse is finished.
 
@@ -143,7 +143,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-111-kesi-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `4fec8f9b`
+- **Text last revised:** 2026-12-25 · body version `efad149c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.111) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

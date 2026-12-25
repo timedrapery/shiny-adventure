@@ -20,11 +20,11 @@ example phrases carried by the records themselves.
 
 | Measure | Value |
 | --- | --- |
-| Distinct surfaces | 5182 |
+| Distinct surfaces | 5197 |
 | Governed surfaces | 1396 |
-| Ungoverned surfaces | 3786 |
+| Ungoverned surfaces | 3801 |
 | Coverage by surface | 26.9% |
-| Coverage by occurrence | 49.8% |
+| Coverage by occurrence | 49.5% |
 
 Surfaces reach a record by one of three routes. `exact` is a headword hit,
 `inflected` is a hit after a coarse case-ending fold, and `compound` is two
@@ -37,9 +37,9 @@ single row as a lead rather than a fact.
 | `compound` | 157 |
 | `exact` | 534 |
 | `inflected` | 705 |
-| `none` | 3786 |
+| `none` | 3801 |
 
-### Ungoverned surfaces by frequency (3786 total)
+### Ungoverned surfaces by frequency (3801 total)
 
 | Surface | Occurrences | Documents |
 | --- | --- | --- |
@@ -63,11 +63,11 @@ single row as a lead rather than a fact.
 | `bhavita` | 13 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an6-19-maranassati-sutta-notes.md, an6-19-maranassati-sutta.md, dn16-mahaparinibbana-sutta-notes.md |
 | `carana` | 13 | an11-12-dutiyamahanama-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an8-54-dighajanu-sutta-notes.md, dhp179-196-buddhavagga-notes.md, dn16-mahaparinibbana-sutta-notes.md |
 | `dittheva` | 13 | an3-65-kesamutta-sutta-notes.md, an3-69-akusalamula-sutta-notes.md, an3-88-tatiyasikkha-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-5-anusota-sutta-notes.md |
+| `grove` | 13 | an4-67-ahiraja-sutta-notes.md, mn135-culakammavibhanga-sutta-notes.md, mn19-dvedhavitakka-sutta-notes.md, mn8-sallekha-sutta-notes.md, sn22-1-nakulapita-sutta-notes.md |
 | `papaka` | 13 | dn15-mahanidana-sutta-notes.md, dn16-mahaparinibbana-sutta-notes.md, mn117-mahacattarisaka-sutta-notes.md, mn122-mahasunnata-sutta-notes.md, mn18-madhupindika-sutta-notes.md |
 | `tatiyam` | 13 | an3-33-sariputta-sutta-notes.md, an3-65-kesamutta-sutta-notes.md, an4-113-patoda-sutta-notes.md, an8-53-sankhitta-sutta-notes.md, mn113-sappurisa-sutta-notes.md |
 | `gacchati` | 12 | an4-19-tatiyaagati-sutta-notes.md, mn27-culahatthipadopama-sutta-notes.md, mn27-culahatthipadopama-sutta.md, mn72-aggivaccha-sutta-notes.md, sn12-65-nagara-sutta-notes.md |
 | `karoti` | 12 | an3-100-lonakapalla-sutta-notes.md, an4-41-samadhibhavana-sutta-notes.md, an4-62-ananya-sutta-notes.md, an5-41-adiya-sutta-notes.md, mn121-culasunnata-sutta-notes.md |
-| `katamanca` | 12 | terms/ |
 
 ## Drift
 

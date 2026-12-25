@@ -293,7 +293,7 @@ When this was said, the brahmin Sundarika Bhāradvāja said to the Buddha:
 set upright what had been overturned, reveal what was hidden, point out the way
 to someone who was lost, or hold up an oil lamp in the dark so that those with
 eyes could see forms, so too Master Gotama has made the Dhamma clear in many
-ways. I go to Master Gotama for refuge, to the Dhamma, and to the Saṅgha of
+ways. I go for refuge to Master Gotama, to the Dhamma, and to the Saṅgha of
 bhikkhus. May I receive the going forth in Master Gotama's presence. May I
 receive full ordination."
 
@@ -301,10 +301,10 @@ The brahmin Sundarika Bhāradvāja received the going forth in the Buddha's
 presence. He received full ordination.
 
 Not long after his full ordination, Venerable Bhāradvāja, living alone,
-secluded, heedful, ardent, and committed, soon realized for himself with direct
-knowledge, in this very life, the unsurpassed goal of the holy life, for the
-sake of which sons of good family rightly go forth from the household life to
-homelessness, and he entered and lived in it.
+withdrawn, heedful, ardent, and committed, before long realized for himself with
+direct knowledge, in this very life, the unsurpassed end of the holy life, for
+which children of good families rightly go forth from home into homelessness,
+and he entered it and lived in it.
 
 He directly knew: 'Birth is worn away, the holy life has been lived, what had to
 be done has been done, there is no more of this state of being.' And Venerable

@@ -295,6 +295,16 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - The dated notes above give wordings from before this change, for example
   `release of mind`. The wordings here replace them.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `what is it produced from?` is now `what produces it?`.
+- `what are they produced from?` is now `what produces them?`.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

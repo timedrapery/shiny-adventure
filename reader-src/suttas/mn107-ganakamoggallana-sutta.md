@@ -191,8 +191,8 @@ remembering.
 goal, and who live longing for the unsurpassed security from the yoke, this is
 my instruction. But for bhikkhus who are arahants, whose outflows are worn away,
 who have lived the holy life, done what had to be done, laid down the burden,
-reached the goal, worn away the fetters of becoming, and are rightly released
-through final knowledge, these qualities lead to living in satisfaction in this
+reached their own goal, worn away the fetters of becoming, and are released
+through right knowledge, these qualities lead to living in satisfaction in this
 very life, and to remembering and clear knowing."
 
 ### Some Reach It and Some Do Not
@@ -408,7 +408,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn107-ganakamoggallana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `265479aa`
+- **Text last revised:** 2026-12-25 · body version `29766bcf`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20107) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -87,7 +87,7 @@ dissatisfaction.
 
 If they do not reach that and do not penetrate it, then with the complete
 wearing away of three fetters, they are a 'seven-times-at-most' person. They
-move on and wander among gods and humans seven times at most and then make an
+move on and wander among devas and humans seven times at most and then make an
 end of dissatisfaction.
 
 ### None of the Training Is Wasted
@@ -146,7 +146,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Tikanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an3-88-tatiyasikkha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `30784d0b`
+- **Text last revised:** 2026-12-25 · body version `922e7c16`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%203.88) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

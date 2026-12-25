@@ -7,7 +7,7 @@
 
 *MN 27, the Cūḷahatthipadopama Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,384 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,383 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -49,7 +49,7 @@ discernment."
 "Master Vacchāyana praises the renunciant Gotama with high praise indeed."
 
 "Who am I, sir, to praise the renunciant Gotama? Praised by the praised is
-Master Gotama, the best among gods and humans."
+Master Gotama, the best among devas and humans."
 
 "But what reason does Master Vacchāyana see that he has such confidence in the
 renunciant Gotama?"
@@ -483,11 +483,11 @@ disciples is practicing well.'
 
 ### The Conclusion
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the Tathāgata
 has brushed against, a mark the Tathāgata has scored. At this point, brahmin,
@@ -646,7 +646,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn27-culahatthipadopama-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `16fca89e`
+- **Text last revised:** 2026-12-25 · body version `1c91f74a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

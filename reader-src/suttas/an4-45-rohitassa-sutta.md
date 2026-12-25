@@ -7,7 +7,7 @@
 
 *AN 4.45, the Rohitassa Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 553 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 552 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -74,10 +74,8 @@ and does not reappear: I do not say that end of the world can be known, seen,
 or reached by traveling. But, friend, I also do not say that one makes an end
 of dissatisfaction without reaching the end of the world.
 
-"For it is in this very fathom-long body, with its recognition and its
-thinking mind, that I describe the world, the origin of the world, the
-quenching of the world, and the method of practice that leads to the
-quenching of the world."
+"For it is in this very fathom-long body, with its recognition and its thinking mind, that I describe the world, the origin of the world, the quenching of the
+world, and the method of practice leading to the quenching of the world."
 
 > "The end of the world can never
 > be reached by traveling.
@@ -122,7 +120,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-45-rohitassa-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `c9bd60e6`
+- **Text last revised:** 2026-12-25 · body version `b6c43ca9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.45) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

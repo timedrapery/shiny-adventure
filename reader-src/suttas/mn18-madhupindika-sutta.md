@@ -7,7 +7,7 @@
 
 *MN 18, the Madhupiṇḍika Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 27 min · 4,716 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 27 min · 4,714 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -40,7 +40,7 @@ Nigrodha's monastery.
 
 Then, in the morning the Buddha dressed, took his bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, he returned from
-the alms round after his meal and went to the Great Wood to spend the day. He
+the almsround after his meal and went to the Great Wood to spend the day. He
 went deep into the Great Wood and sat down at the root of a young beluva tree to
 spend the day.
 
@@ -74,7 +74,7 @@ addressed the bhikkhus:
 
 "Here, bhikkhus, in the morning I dressed, took my bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, I returned from
-the alms round after my meal and went to the Great Wood to spend the day. I went
+the almsround after my meal and went to the Great Wood to spend the day. I went
 deep into the Great Wood and sat down at the root of a young beluva tree to
 spend the day.
 
@@ -554,7 +554,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn18-madhupindika-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `9338ab07`
+- **Text last revised:** 2026-12-25 · body version `4fbff45c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2018) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

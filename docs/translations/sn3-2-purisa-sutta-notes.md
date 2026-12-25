@@ -39,6 +39,13 @@ source-audit calls, and edition notes that govern it.
 - It pairs with AN 3.65, where the Buddha asks the Kālāmas the same question
   and lets them answer it for themselves.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `with an evil heart` is now `with a harmful heart`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

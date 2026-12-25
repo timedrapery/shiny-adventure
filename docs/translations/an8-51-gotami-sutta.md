@@ -64,18 +64,17 @@ The Buddha stayed at Kapilavatthu as long as he wished, then set out on a
 journey toward Vesālī. Traveling stage by stage, he arrived at Vesālī, and
 stayed there in the Great Wood, at the Hall with the Peaked Roof.
 
-Then Mahāpajāpatī Gotamī had her hair cut off, put on ochre robes, and set
-out for Vesālī with a number of Sakyan women. Traveling stage by stage, she
-arrived at the Hall with the Peaked Roof in the Great Wood. There
-Mahāpajāpatī Gotamī stood outside the gateway, her feet swollen and her body
-covered with dust, suffering and distressed, weeping, with tears on her
-face.
+Then Mahāpajāpatī Gotamī had her hair cut off, put on ochre robes, and set out
+for Vesālī with a number of Sakyan women. Traveling stage by stage, she arrived
+at the Hall with the Peaked Roof in the Great Wood. There Mahāpajāpatī Gotamī
+stood outside the gateway, her feet swollen and her body covered with dust, in
+pain and distress, weeping, with tears on her face.
 
-Venerable Ānanda saw Mahāpajāpatī Gotamī standing outside the gateway, with
-her feet swollen and her body covered with dust, suffering and distressed,
-weeping, with tears on her face. Seeing her, he said: "Gotamī, why are you
-standing outside the gateway, with your feet swollen and your body covered
-with dust, suffering and distressed, weeping, with tears on your face?"
+Venerable Ānanda saw Mahāpajāpatī Gotamī standing outside the gateway, with her
+feet swollen and her body covered with dust, in pain and distress, weeping, with
+tears on her face. Seeing her, he said: "Gotamī, why are you standing outside
+the gateway, with your feet swollen and your body covered with dust, in pain and
+distress, weeping, with tears on your face?"
 
 "Because, Bhante Ānanda, the Buddha does not allow women to go forth from
 home into homelessness in the teaching and discipline proclaimed by the
@@ -87,15 +86,15 @@ proclaimed by the Tathāgata."
 
 ### Ānanda Asks
 
-Then Venerable Ānanda went to the Buddha, bowed, and sat to one side.
+Then Venerable Ānanda went to the Buddha, bowed, and sat down to one side.
 Sitting there, he said to the Buddha:
 
 "Bhante, Mahāpajāpatī Gotamī is standing outside the gateway, with her feet
-swollen and her body covered with dust, suffering and distressed, weeping,
-with tears on her face, because the Buddha does not allow women to go forth
-from home into homelessness in the teaching and discipline proclaimed by the
-Tathāgata. Bhante, it would be good if women could go forth from home into
-homelessness in the teaching and discipline proclaimed by the Tathāgata."
+swollen and her body covered with dust, in pain and distress, weeping, with
+tears on her face, because the Buddha does not allow women to go forth from home
+into homelessness in the teaching and discipline proclaimed by the Tathāgata.
+Bhante, it would be good if women could go forth from home into homelessness in
+the teaching and discipline proclaimed by the Tathāgata."
 
 "Enough, Ānanda. Do not wish for women to go forth from home into
 homelessness in the teaching and discipline proclaimed by the Tathāgata."
@@ -239,9 +238,9 @@ respect, not to be broken as long as I live."
 
 ### How Long the True Dhamma Will Last
 
-Then Venerable Ānanda went to the Buddha, bowed, and sat to one side.
-Sitting there, he said to the Buddha: "Bhante, Mahāpajāpatī Gotamī has
-accepted the eight rules of respect, not to be broken as long as she lives."
+Then Venerable Ānanda went to the Buddha, bowed, and sat down to one side.
+Sitting there, he said to the Buddha: "Bhante, Mahāpajāpatī Gotamī has accepted
+the eight rules of respect, not to be broken as long as she lives."
 
 "Ānanda, if women had not gone forth from home into homelessness in the
 teaching and discipline proclaimed by the Tathāgata, the holy life

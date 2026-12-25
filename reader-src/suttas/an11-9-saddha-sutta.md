@@ -115,7 +115,7 @@ this world as theme, they do not hold the other world as theme, and they do not
 hold as theme whatever is seen, heard, sensed, known, reached, sought, or
 explored by the thinking mind. And yet they do think.
 
-And when a fine thoroughbred person thinks like this, Saddha, the gods together
+And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
@@ -136,7 +136,7 @@ whatever is seen, heard, sensed, known, reached, sought, or explored by the
 thinking mind, and yet they do think?
 
 And how is it, Bhante, that when a fine thoroughbred person thinks like this,
-the gods together with Indra, Brahmā, and Pajāpati worship them from afar:
+the devas together with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
 homage to you, supreme among persons.
@@ -167,7 +167,7 @@ theme, does not hold the other world as theme, and does not hold as theme
 whatever is seen, heard, sensed, known, reached, sought, or explored by the
 thinking mind. And yet they do think.
 
-And when a fine thoroughbred person thinks like this, Saddha, the gods together
+And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
@@ -216,7 +216,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-9-saddha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `4527056d`
+- **Text last revised:** 2026-12-25 · body version `92bb6208`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.9) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

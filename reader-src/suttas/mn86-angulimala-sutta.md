@@ -7,7 +7,7 @@
 
 *MN 86, the Aṅgulimāla Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,482 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,484 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,8 +36,8 @@ harmful.
 
 ### The Bandit
 
-So I have heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
-Grove, Anāthapiṇḍika's monastery.
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery.
 
 At that time, in the realm of King Pasenadi of Kosala, there was a bandit
 named Aṅgulimāla, brutal, with blood on his hands, given to killing and
@@ -45,10 +45,10 @@ violence, and without mercy for living beings. Because of him, villages
 became empty of villagers, towns empty of townsfolk, and whole districts
 empty of people. He kept killing people and wore their fingers as a garland.
 
-Then, in the morning, the Buddha dressed, took his bowl and robe, and went
-into Sāvatthī for alms. After the meal, when he had returned from his alms
-round, he set his lodging in order, took his bowl and robe, and set out on
-the road to where the bandit Aṅgulimāla was.
+Then, in the morning, the Buddha dressed, took his bowl and robe, and went into
+Sāvatthī for alms. After the meal, when he had returned from his almsround, he
+set his lodging in order, took his bowl and robe, and set out on the road to
+where the bandit Aṅgulimāla was.
 
 Cowherds, shepherds, farmers, and travelers saw the Buddha walking on that
 road, and said to him:
@@ -90,10 +90,10 @@ And the Buddha kept walking in silence.
 ### Stop, Renunciant
 
 The bandit Aṅgulimāla saw the Buddha coming in the distance. Seeing him, he
-thought: "How amazing, how astonishing! Ten, twenty, thirty, forty, even
-fifty men band together to travel this road, and even they fall into my
-hands. Yet this renunciant comes alone, without a companion, as if by force.
-Why don't I take this renunciant's life?"
+thought: "It is wonderful, it is amazing! Ten, twenty, thirty, forty, even fifty
+men band together to travel this road, and even they fall into my hands. Yet
+this renunciant comes alone, without a companion, as if by force. Why don't I
+take this renunciant's life?"
 
 Then the bandit Aṅgulimāla took up his sword and shield, strapped on his bow
 and quiver, and followed close behind the Buddha. Then the Buddha worked a
@@ -101,11 +101,11 @@ feat of psychic power, so that the bandit Aṅgulimāla, running with all his
 strength, could not catch up with the Buddha, who was walking at his normal
 pace.
 
-Then the bandit Aṅgulimāla thought: "How amazing, how astonishing! Before, I
+Then the bandit Aṅgulimāla thought: "It is wonderful, it is amazing! Before, I
 could run down and catch an elephant at full speed, a horse at full speed, a
 chariot at full speed, or a deer at full speed. Yet now, running with all my
-strength, I cannot catch up with this renunciant, who is walking at his
-normal pace."
+strength, I cannot catch up with this renunciant, who is walking at his normal
+pace."
 
 He stopped and called out to the Buddha: "Stop, renunciant! Stop,
 renunciant!"
@@ -131,7 +131,7 @@ Then the bandit Aṅgulimāla addressed the Buddha in verse:
 
 > "At long last a revered great sage,
 > a speaker of truth, has come to this great forest.
-> I will give up evil for good,
+> I will give up doing harm for good,
 > now that I have heard your verse, which is in line with the Dhamma."
 
 > With these words the bandit threw his sword and weapons
@@ -158,10 +158,10 @@ became empty of villagers, towns empty of townsfolk, and whole districts
 empty of people. He kept killing people and wore their fingers as a garland.
 Your Majesty must put a stop to him!"
 
-Then King Pasenadi of Kosala left Sāvatthī with about five hundred horsemen
-in the middle of the day and went to the monastery. He went by carriage as
-far as the ground allowed, then got down and went on foot to the Buddha. He
-bowed and sat to one side. The Buddha said to him:
+Then King Pasenadi of Kosala left Sāvatthī with about five hundred horsemen in
+the middle of the day and went to the monastery. He went by carriage as far as
+the ground allowed, then got down and went on foot to the Buddha. He bowed and
+sat down to one side. The Buddha said to him:
 
 "Great king, what is the matter? Is King Seniya Bimbisāra of Magadha angry
 with you, or the Licchavis of Vesālī, or some other hostile king?"
@@ -213,13 +213,13 @@ At that time Venerable Aṅgulimāla was a forest dweller who lived on
 almsfood, wore rag robes, and kept only three robes. So he said to King Pasenadi
 of Kosala: "Enough, great king. I have all the robes I need."
 
-Then King Pasenadi of Kosala went to the Buddha, bowed, and sat to one side.
-Sitting there, he said to the Buddha:
+Then King Pasenadi of Kosala went to the Buddha, bowed, and sat down to one
+side. Sitting there, he said to the Buddha:
 
-"It is amazing, Bhante, it is astonishing, how the Buddha tames the untamed,
-calms the uncalm, and cools those who are not cooled. Bhante, the one we
-could not tame with rods or weapons, the Buddha has tamed without rod or
-weapon. Well now, Bhante, we must go. We have many duties and much to do."
+"It is wonderful, Bhante, it is amazing, how the Buddha tames the untamed, calms
+the uncalm, and cools those who are not cooled. Bhante, the one we could not
+tame with rods or weapons, the Buddha has tamed without rod or weapon. Well now,
+Bhante, we must go. We have many duties and much to do."
 
 "Please, great king, go when you are ready."
 
@@ -233,12 +233,12 @@ and went into Sāvatthī for alms. Walking for alms from house to house in
 Sāvatthī, he saw a woman in a difficult birth, the baby stuck in her womb.
 Seeing her, he thought: "How beings suffer! How beings suffer!"
 
-After the meal, when he had returned from his alms round, Venerable
-Aṅgulimāla went to the Buddha, bowed, and sat to one side. Sitting there, he
-said to the Buddha: "Bhante, this morning I dressed, took my bowl and robe,
-and went into Sāvatthī for alms. Walking for alms from house to house in
-Sāvatthī, I saw a woman in a difficult birth, the baby stuck in her womb.
-Seeing her, I thought: 'How beings suffer! How beings suffer!'"
+After the meal, when he had returned from his almsround, Venerable Aṅgulimāla
+went to the Buddha, bowed, and sat down to one side. Sitting there, he said to
+the Buddha: "Bhante, this morning I dressed, took my bowl and robe, and went
+into Sāvatthī for alms. Walking for alms from house to house in Sāvatthī, I saw
+a woman in a difficult birth, the baby stuck in her womb. Seeing her, I thought:
+'How beings suffer! How beings suffer!'"
 
 "Then, Aṅgulimāla, go to that woman and say to her: 'Sister, since I was
 born, I do not recall ever intentionally taking the life of a living being.
@@ -262,11 +262,11 @@ And the woman was well, and her baby was well.
 ### Arahant
 
 Then Venerable Aṅgulimāla, living alone, withdrawn, heedful, ardent, and
-resolute, soon realized the goal for which people of good family rightly go
-forth from the home life into homelessness: the unsurpassed end of the
-holy life. He realized it for himself here and now with his own higher knowing, entered it, and lived in it. He knew: 'Birth is worn away. The
-holy life has been lived. What had to be done has been done. There is
-no more of this state of being.'
+committed, before long realized for himself with direct knowledge, in this very
+life, the unsurpassed end of the holy life, for which children of good families
+rightly go forth from home into homelessness, and he entered it and lived in it.
+He directly knew: 'Birth is worn away, the holy life has been lived, what had to
+be done has been done, there is no more of this state of being.'
 
 And Venerable Aṅgulimāla became one of the arahants.
 
@@ -281,9 +281,9 @@ Then Venerable Aṅgulimāla went to the Buddha, his head broken open, blood
 flowing, his bowl broken, and his outer robe torn. The Buddha saw him coming
 in the distance, and said to him:
 
-"Endure it, brahmin! Endure it, brahmin! You are experiencing here and now
-the result of actions for which you might have been tormented in a hell
-realm for many years, many hundreds of years, many thousands of years."
+"Endure it, brahmin! Endure it, brahmin! You are experiencing in this very life
+the result of actions for which you might have been tormented in a hell realm
+for many years, many hundreds of years, many thousands of years."
 
 ### Aṅgulimāla's Verses
 
@@ -373,7 +373,7 @@ of release. At that time he spoke these inspired words:
 The Aṅgulimāla Sutta, the sixth, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (23)</summary>
+<summary>Words used in this translation (22)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -403,8 +403,6 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 <dd>This project&#x27;s rendering of &quot;appamāda&quot;: not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated &quot;diligence&quot;.</dd>
 <dt><dfn>heedlessness</dfn></dt>
 <dd>The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.</dd>
-<dt><dfn>higher knowing</dfn></dt>
-<dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
 <dt><dfn>noble</dfn></dt>
@@ -429,7 +427,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn86-angulimala-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `bb43c608`
+- **Text last revised:** 2026-12-25 · body version `4a734358`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2086) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -458,7 +456,6 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 *[heedful]: Living with heedfulness: awake to what you are doing and keeping up the effort.
 *[heedfulness]: This project's rendering of "appamāda": not being careless; remembering to practice right now. Look and see, make the worthwhile change, congratulate yourself, and do it again. Often translated "diligence".
 *[heedlessness]: The opposite of heedfulness: drifting, letting things slide, not noticing what the mind is doing.
-*[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
 *[noble]: This project's rendering of "ariya": worthy; someone who practices correctly. It does not mean born into a high class or caste, an idea the Buddha rejected. Noble here means ennobling: it lifts a person up out of the nonsense.
 *[refuge]: Where someone turns for safety and direction. Going for refuge to the Buddha, the Dhamma, and the Saṅgha is how a person shows they take this path seriously. It is not a conversion ritual.

@@ -7,7 +7,7 @@
 
 *Dhp 197-208, the Sukhavagga — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 298 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 2 min · 300 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -74,7 +74,7 @@ realm who live on joy alone.
 
 <span class="verse-number">203</span><span class="verse-line">Hunger is the worst of illnesses,</span>
 <span class="verse-line">what has been put together the worst dissatisfaction.</span>
-<span class="verse-line">Knowing this as it really is:</span>
+<span class="verse-line">Knowing this as it has come to be:</span>
 <span class="verse-line verse-line--last">nibbāna is the highest satisfaction.</span>
 {: .verse }
 
@@ -150,7 +150,7 @@ The fifteenth chapter, on happiness, is finished.
 
 - **Pali text:** Khuddakanikāya, Dhammapadapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dhp197-208-sukhavagga-notes.md)
-- **Text last revised:** 2026-12-20 · body version `e268ff04`
+- **Text last revised:** 2026-12-25 · body version `222d3966`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20Dhp%20197-208) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

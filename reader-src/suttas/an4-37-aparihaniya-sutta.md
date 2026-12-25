@@ -43,18 +43,18 @@ That is how a bhikkhu is accomplished in good habits.
 
 And how, bhikkhus, is a bhikkhu guarded at the faculty doors?
 
-Here, bhikkhus, on seeing a sight with the eye, a bhikkhu does not grasp at
-the overall sign or at its details. Since living with the eye-faculty
-unguarded would let bad, unwholesome qualities of coveting and distress
-overwhelm them, they practice restraint, guard the eye-faculty, and reach
-restraint of the eye-faculty.
+Here, bhikkhus, on seeing a sight with the eye, a bhikkhu does not grasp at the
+overall sign or at its details. Since living with the eye-faculty unguarded
+would let harmful, unwholesome qualities of coveting and distress overwhelm
+them, they practice restraint, guard the eye-faculty, and reach restraint of the
+eye-faculty.
 
 On hearing a sound with the ear, on smelling a smell with the nose, on tasting
 a flavor with the tongue, on touching a contact with the body, they do not
 grasp at the overall sign or at its details.
 
 On knowing an idea with the mind, they do not grasp at the overall sign or at
-its details. Since living with the mind-faculty unguarded would let bad,
+its details. Since living with the mind-faculty unguarded would let harmful,
 unwholesome qualities of coveting and distress overwhelm them, they practice
 restraint, guard the mind-faculty, and reach restraint of the mind-faculty.
 
@@ -157,7 +157,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-37-aparihaniya-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `4eaa3f15`
+- **Text last revised:** 2026-12-25 · body version `413f733e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.37) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

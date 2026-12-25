@@ -1620,11 +1620,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 Suppose, great king, there were a lake in a mountain hollow, transparent, clear,
 and flawless. A person with clear sight standing on the shore would see oysters
@@ -1650,11 +1650,11 @@ discern it as it has come to be: 'This is the quenching of the outflows.' They
 discern it as it has come to be: 'This is the method of practice leading to the
 quenching of the outflows.'
 
-Knowing like this and seeing like this, their heart is released from the outflow
-of sensuality, released from the outflow of becoming, and released from the
-outflow of ignorance. When it is released, there is the knowledge: 'It is
-released.' They discern: 'Birth is worn away, the holy life has been lived, what
-had to be done has been done, there is no more of this state of being.'
+Knowing like this and seeing like this, their heart is released from the sensual
+outflow, released from the outflow of becoming, and released from the outflow of
+ignorance. When it is released, there is the knowledge: 'It is released.' They
+discern: 'Birth is worn away, the holy life has been lived, what had to be done
+has been done, there is no more of this state of being.'
 
 This too, great king, is a fruit of the renunciant life, visible here and now,
 that is better and more sublime than the earlier fruits of the renunciant life
@@ -1673,8 +1673,8 @@ who was lost, or hold up an oil lamp in the dark so that those with eyes could
 see forms, so too the Buddha has made the Dhamma clear in many ways.
 
 I go for refuge to the Buddha, Bhante, to the Dhamma, and to the Saṅgha of
-bhikkhus. May the Buddha remember me as a lay follower gone for refuge from this
-day for life.
+bhikkhus. Let the Buddha remember me as a lay follower who has gone for refuge
+from this day for life.
 
 A transgression overcame me, Bhante. I was so foolish, so deluded, and so
 unwholesome that I took the life of my father, a principled king, a king of

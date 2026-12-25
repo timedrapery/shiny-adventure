@@ -30,7 +30,7 @@ Nigrodha's monastery.
 
 Then, in the morning the Buddha dressed, took his bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, he returned from
-the alms round after his meal and went to the Great Wood to spend the day. He
+the almsround after his meal and went to the Great Wood to spend the day. He
 went deep into the Great Wood and sat down at the root of a young beluva tree to
 spend the day.
 
@@ -64,7 +64,7 @@ addressed the bhikkhus:
 
 "Here, bhikkhus, in the morning I dressed, took my bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, I returned from
-the alms round after my meal and went to the Great Wood to spend the day. I went
+the almsround after my meal and went to the Great Wood to spend the day. I went
 deep into the Great Wood and sat down at the root of a young beluva tree to
 spend the day.
 

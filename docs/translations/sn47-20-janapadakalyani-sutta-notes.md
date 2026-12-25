@@ -56,6 +56,16 @@ translation choices, source-audit calls, and edition notes that govern it.
   not yet been tested. `kāyagatā sati` is the steady remembering of the body
   that holds in the middle of a crowd.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `who wanted to be happy and recoiled` is now `who wanted satisfaction and
+  recoiled`.
+- `"Bhante," the bhikkhus replied. The Buddha said this:` is now `"Bhante," they
+  replied. The Buddha said this:`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

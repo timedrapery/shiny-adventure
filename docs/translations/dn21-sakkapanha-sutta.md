@@ -31,27 +31,27 @@ At one time the Buddha was staying in Magadha, east of Rājagaha, near a
 brahmin village called Ambasaṇḍā. He was in the Indasāla Cave on Mount
 Vediyaka, north of the village.
 
-At that time Sakka, lord of devas, became eager to see the Buddha. He
-thought, "Where is the Buddha, the arahant, the fully awakened one, staying
-at present?"
+At that time Sakka, lord of devas, became eager to see the Buddha. He thought,
+"Where is the Buddha, the arahant, the fully awakened Buddha, staying at
+present?"
 
 Sakka saw that the Buddha was staying in Magadha, east of Rājagaha, near the
 brahmin village of Ambasaṇḍā, in the Indasāla Cave on Mount Vediyaka, north
 of the village. So he addressed the devas of the Thirty-Three:
 
-"Friends, the Buddha is staying in Magadha, east of Rājagaha, near the
-brahmin village of Ambasaṇḍā, in the Indasāla Cave on Mount Vediyaka, north
-of the village. What if we went to see the Buddha, the arahant, the fully
-awakened one?"
+"Friends, the Buddha is staying in Magadha, east of Rājagaha, near the brahmin
+village of Ambasaṇḍā, in the Indasāla Cave on Mount Vediyaka, north of the
+village. What if we went to see the Buddha, the arahant, the fully awakened
+Buddha?"
 
 "Yes, lord," the devas of the Thirty-Three replied.
 
 Then Sakka addressed Pañcasikha, a young deva of the gandhabbas:
 
-"Dear Pañcasikha, the Buddha is staying in Magadha, east of Rājagaha, near
-the brahmin village of Ambasaṇḍā, in the Indasāla Cave on Mount Vediyaka,
-north of the village. What if we went to see the Buddha, the arahant, the
-fully awakened one?"
+"Dear Pañcasikha, the Buddha is staying in Magadha, east of Rājagaha, near the
+brahmin village of Ambasaṇḍā, in the Indasāla Cave on Mount Vediyaka, north of
+the village. What if we went to see the Buddha, the arahant, the fully awakened
+Buddha?"
 
 "Yes, lord," Pañcasikha replied. He took his lute of pale beluva wood and
 went along as Sakka's attendant.
@@ -71,10 +71,10 @@ flooded with light today?" They were shaken, and their hair stood on end.
 
 Then Sakka addressed Pañcasikha:
 
-"Dear Pañcasikha, Tathāgatas are hard for someone like me to approach while
-they practice mental themes, delight in mental themes, and are in
-seclusion. But if you were to win the Buddha's favor first, then we could go
-to see the Buddha, the arahant, the fully awakened one."
+"Dear Pañcasikha, Tathāgatas are hard for someone like me to approach while they
+practice mental themes, delight in mental themes, and are in seclusion. But if
+you were to win the Buddha's favor first, then we could go to see the Buddha,
+the arahant, the fully awakened Buddha."
 
 "Yes, lord," Pañcasikha replied. He took his lute of pale beluva wood and
 went to the Indasāla Cave. He thought, "At this distance the Buddha will be
@@ -261,9 +261,9 @@ with his ministers and retinue, bows his head at the Buddha's feet.'"
 lord of devas, with his ministers and retinue, bows his head at the Buddha's
 feet."
 
-"Pañcasikha, may Sakka, lord of devas, be happy, with his ministers and
-retinue. For devas, humans, asuras, nāgas, gandhabbas, and all the many
-other kinds of beings want to be happy."
+"Pañcasikha, may Sakka, lord of devas, live in satisfaction, with his ministers
+and retinue. For devas, humans, asuras, nāgas, gandhabbas, and all the many
+other kinds of beings want satisfaction."
 
 That is how Tathāgatas greet such powerful yakkhas.
 
@@ -276,7 +276,7 @@ At that time the uneven floor of the Indasāla Cave became even. The cramped
 cave became spacious. The darkness in the cave vanished, and light appeared,
 as happens through the power of devas.
 
-Then the Buddha said to Sakka, "It is amazing and astonishing that Venerable
+Then the Buddha said to Sakka, "It is wonderful, it is amazing, that Venerable
 Kosiya, who has so many duties and so much to do, has come here."
 
 "Bhante, I have wanted to come and see the Buddha for a long time. But I was
@@ -306,11 +306,11 @@ fact, I came out of that collectedness at the sound of your chariot
 wheels."
 
 "Bhante, I heard this from the devas who were reborn in the host of the
-Thirty-Three before us. I heard it from their own lips: 'When Tathāgatas
-arise in the world, arahants, fully awakened ones, the hosts of devas swell
-and the hosts of asuras dwindle.' And I have seen it with my own eyes, Bhante.
-Since the Tathāgata arose in the world, the arahant, the fully awakened one,
-the hosts of devas have swelled and the hosts of asuras have dwindled.
+Thirty-Three before us. I heard it from their own lips: 'When Tathāgatas arise
+in the world, arahants, fully awakened Buddhas, the hosts of devas swell and the
+hosts of asuras dwindle.' And I have seen it with my own eyes, Bhante. Since the
+Tathāgata arose in the world, the arahant, the fully awakened Buddha, the hosts
+of devas have swelled and the hosts of asuras have dwindled.
 
 ### Gopaka's Rebuke
 
@@ -321,11 +321,10 @@ death, when the body broke up, she was reborn in a good destination, a
 heavenly world, in the company of the devas of the Thirty-Three, as one of
 our sons. There they know him as Gopaka, the young deva Gopaka.
 
-"Bhante, three other bhikkhus lived the holy life under the Buddha, and
-were reborn in the lowly host of gandhabbas. Supplied and furnished with the
-five kinds of sensual pleasure, they amused themselves, and they came to wait
-on us and serve us. When they came to wait on us and serve us, Gopaka
-rebuked them:
+"Bhante, three other bhikkhus lived the holy life under the Buddha, and were
+reborn in the lowly host of gandhabbas. Supplied and furnished with the five
+strands of sensuality, they amused themselves, and they came to wait on us and
+serve us. When they came to wait on us and serve us, Gopaka rebuked them:
 
 "'Good sirs, where were your ears when you heard the Buddha's Dhamma? I was a
 woman. I had clarity in the Buddha, the Dhamma, and the Saṅgha, and I kept my
@@ -629,15 +628,14 @@ question:
 "But good sir, how does a bhikkhu practice so that he is practicing for
 guarding the faculties?"
 
-"Lord of devas, I say that sights known by the eye are of two kinds: the kind
-to pursue and the kind not to pursue. I say that sounds known by the ear are
-of two kinds: the kind to pursue and the kind not to pursue. I say that
-smells known by the nose are of two kinds: the kind to pursue and the kind
-not to pursue. I say that tastes known by the tongue are of two kinds: the
-kind to pursue and the kind not to pursue. I say that touches known by the
-body are of two kinds: the kind to pursue and the kind not to pursue. I say
-that ideas known by the thinking mind are of two kinds: the kind to pursue
-and the kind not to pursue."
+"Lord of devas, I say that sights known by the eye are of two kinds: the kind to
+pursue and the kind not to pursue. I say that sounds known by the ear are of two
+kinds: the kind to pursue and the kind not to pursue. I say that smells known by
+the nose are of two kinds: the kind to pursue and the kind not to pursue. I say
+that tastes known by the tongue are of two kinds: the kind to pursue and the
+kind not to pursue. I say that tangibles known by the body are of two kinds: the
+kind to pursue and the kind not to pursue. I say that ideas known by the
+thinking mind are of two kinds: the kind to pursue and the kind not to pursue."
 
 When he had said this, Sakka said to the Buddha:
 
@@ -876,7 +874,7 @@ and gladness.
 > "But when I saw the Buddha,
 > who crosses over doubt,
 > today I am free of fear,
-> having attended on the fully awakened one.
+> having attended on the fully awakened Buddha.
 
 > "The destroyer of the arrow of ignorant wanting,
 > the Buddha without equal:
@@ -888,7 +886,7 @@ and gladness.
 > today we will pay to you.
 > Come, we pay homage to you.
 
-> "You alone are the fully awakened one.
+> "You alone are the fully awakened Buddha.
 > You are the unsurpassed teacher.
 > In the world with its devas
 > there is no one equal to you."
@@ -897,19 +895,19 @@ and gladness.
 
 Then Sakka addressed Pañcasikha the gandhabba:
 
-"Dear Pañcasikha, you have done me a great service by winning the Buddha's
-favor first. Since you won his favor first, we could go to see the Buddha,
-the arahant, the fully awakened one. I will put you in your father's place.
-You will be king of the gandhabbas. And I give you Lady Sunshine, for she is
-the one you long for."
+"Dear Pañcasikha, you have done me a great service by winning the Buddha's favor
+first. Since you won his favor first, we could go to see the Buddha, the
+arahant, the fully awakened Buddha. I will put you in your father's place. You
+will be king of the gandhabbas. And I give you Lady Sunshine, for she is the one
+you long for."
 
 Then Sakka touched the earth with his hand and cried out three times:
 
-> "Homage to that Buddha, the arahant, the fully awakened one!"
+> "Homage to that Buddha, the arahant, the fully awakened Buddha!"
 >
-> "Homage to that Buddha, the arahant, the fully awakened one!"
+> "Homage to that Buddha, the arahant, the fully awakened Buddha!"
 >
-> "Homage to that Buddha, the arahant, the fully awakened one!"
+> "Homage to that Buddha, the arahant, the fully awakened Buddha!"
 
 While this answer was being given, the stainless, immaculate Dhamma eye
 arose in Sakka, lord of devas: "Whatever has the nature to arise, all that

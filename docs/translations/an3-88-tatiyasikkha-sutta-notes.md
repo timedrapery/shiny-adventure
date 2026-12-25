@@ -135,6 +135,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   incapable`. The words `of success` had been added.
 - `Bhikkhus` is back wherever the Buddha says it.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `among gods and humans seven` is now `among devas and humans seven`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

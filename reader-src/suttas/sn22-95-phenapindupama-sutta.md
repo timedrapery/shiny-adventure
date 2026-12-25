@@ -7,7 +7,7 @@
 
 *SN 22.95, the Pheṇapiṇḍūpama Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 976 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 988 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -105,8 +105,10 @@ hollow, and without core. What core could there be in knowing?"
 
 ### Disenchantment, Fading, and Release
 
-"Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with
-form, feeling, recognition, putting-together activities, and knowing.
+"Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
+grows disenchanted with feeling, grows disenchanted with recognition, grows
+disenchanted with putting-together activities, and grows disenchanted with
+knowing.
 
 As they grow disenchanted, their passion fades. Through its fading, they are
 released.
@@ -214,7 +216,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-95-phenapindupama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `92c055d1`
+- **Text last revised:** 2026-12-25 · body version `99ec0847`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.95) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

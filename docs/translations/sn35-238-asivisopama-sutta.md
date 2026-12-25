@@ -20,14 +20,14 @@
 
 ### The Man Who Fled
 
-"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom.
-Then a man would come along who wants to live and does not want to die, who
-wants happiness and recoils from pain. People would say to him: 'Mister, these
-four vipers of fierce heat and deadly venom must be lifted up from time to
-time, bathed from time to time, fed from time to time, and put to rest from
-time to time. Mister, whenever any one of these four vipers of fierce heat and
-deadly venom becomes angry, you will meet with death or with deadly pain.
-Mister, do what you have to do.'
+"Bhikkhus, suppose there were four vipers of fierce heat and deadly venom. Then
+a man would come along who wants to live and does not want to die, who wants
+satisfaction and recoils from pain. People would say to him: 'Mister, these four
+vipers of fierce heat and deadly venom must be lifted up from time to time,
+bathed from time to time, fed from time to time, and put to rest from time to
+time. Mister, whenever any one of these four vipers of fierce heat and deadly
+venom becomes angry, you will meet with death or with deadly pain. Mister, do
+what you have to do.'
 
 Then, bhikkhus, that man, afraid of the four vipers of fierce heat and deadly
 venom, would flee this way or that. People would say to him: 'Mister, these

@@ -32,11 +32,11 @@ the one who brought almsfood.
 
 ### What to Tell People Who Ask
 
-Then, when the three months had passed, the Buddha came out of seclusion and
-said to the bhikkhus:
+Then, when the three months had passed, the Buddha came out of retreat and said
+to the bhikkhus:
 
-"Bhikkhus, wanderers of other sects might ask you: 'Friends, in what abiding
-did the renunciant Gotama mostly spend the rains?' If they ask you this,
+"Bhikkhus, wanderers of other traditions might ask you: 'Friends, in what
+abiding did the renunciant Gotama mostly spend the rains?' If they ask you this,
 bhikkhus, you should answer those wanderers: 'Friends, the Buddha mostly spent
 the rains in the collectedness of remembering while breathing in and out.'
 
@@ -104,14 +104,16 @@ goal and who are still aspiring to the unsurpassed security from the yoke. For
 them, when the collectedness of remembering while breathing in and out is
 developed and cultivated, it leads to the wearing away of the outflows.
 
-"And there are bhikkhus who are arahants, whose outflows are worn away, who
-have lived the holy life, done what had to be done, laid down the burden,
-reached the goal, worn away the fetters of becoming, and are rightly released
-through final knowledge. For them, when the collectedness of remembering while
-breathing in and out is developed and cultivated, it leads to living in
-satisfaction in this very life, and to remembering and clear knowing.
+"And there are bhikkhus who are arahants, whose outflows are worn away, who have
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and are released through
+right knowledge. For them, when the collectedness of remembering while breathing
+in and out is developed and cultivated, it leads to living in satisfaction in
+this very life, and to remembering and clear knowing.
 
 "Bhikkhus, if anything can rightly be called 'a noble abiding', 'a divine
 abiding', and 'the Tathāgata's abiding', it is the collectedness of
 remembering while breathing in and out that can rightly be called 'a noble
 abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
+
+The first discourse is finished.

@@ -27,16 +27,16 @@ Kakkarapatta. Then Dīghajāṇu the Koliyan went to the Buddha, bowed, and sat 
 to one side. Sitting to one side, Dīghajāṇu the Koliyan said to the Buddha:
 
 "Bhante, we are householders who enjoy sensual pleasures. We live at home
-crowded with children. We enjoy sandalwood from Kāsi, we wear garlands,
-scents, and makeup, and we accept gold and silver. Bhante, please teach us
-the Dhamma in a way that will lead to our welfare and happiness in this life,
-and to our welfare and happiness in the life to come."
+crowded with children. We enjoy sandalwood from Kāsi, we wear garlands, scents,
+and makeup, and we accept gold and silver. Bhante, please teach us the Dhamma in
+a way that will lead to our welfare and satisfaction in this life, and to our
+welfare and satisfaction in the life to come."
 
 ### Four Things for Welfare in This Life
 
-"These four things, Byagghapajja, lead to the welfare and happiness in this life
-of a son of good family. What four? Accomplishment in initiative, accomplishment
-in protection, good friendship, and balanced living.
+"These four things, Byagghapajja, lead to the welfare and satisfaction in this
+life of a son of good family. What four? Accomplishment in initiative,
+accomplishment in protection, good friendship, and balanced living.
 
 And what, Byagghapajja, is accomplishment in initiative? Here, Byagghapajja,
 whatever work a son of good family earns his living by, whether farming, trade,
@@ -103,13 +103,13 @@ grow, not shrink. In the same way, Byagghapajja, wealth gathered in this way has
 four inlets: not chasing women, not drinking, not gambling, and having good
 friends, good companions, and good associates.
 
-These, Byagghapajja, are the four things that lead to the welfare and happiness
-in this life of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in this life of a son of good family.
 
 ### Four Things for Welfare in the Life to Come
 
-These four things, Byagghapajja, lead to the welfare and happiness in the life
-to come of a son of good family. What four? Accomplishment in confidence,
+These four things, Byagghapajja, lead to the welfare and satisfaction in the
+life to come of a son of good family. What four? Accomplishment in confidence,
 accomplishment in good habits, accomplishment in generosity, and accomplishment
 in discernment.
 
@@ -136,8 +136,8 @@ son of good family has discernment. He has the discernment that sees arising and
 passing away, noble and penetrating, rightly leading to the wearing away of
 dissatisfaction. This, Byagghapajja, is called accomplishment in discernment.
 
-These, Byagghapajja, are the four things that lead to the welfare and happiness
-in the life to come of a son of good family.
+These, Byagghapajja, are the four things that lead to the welfare and
+satisfaction in the life to come of a son of good family.
 
 ### Verses
 
@@ -154,10 +154,10 @@ to well-being in the life to come.
 These eight things
 of a householder with confidence
 were proclaimed by the one truly named
-as bringing happiness in both worlds:
+as bringing satisfaction in both worlds:
 
 welfare in this life
-and happiness in the life to come.
+and satisfaction in the life to come.
 This is how, for householders,
 generosity and benefit grow."
 

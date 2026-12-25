@@ -88,6 +88,14 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - `Bhikkhus` is back wherever the Buddha says it, and the closing lines follow
   the house wording.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `fully awakened one` is now `fully awakened Buddha`.
+- `came out of seclusion` is now `came out of retreat`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

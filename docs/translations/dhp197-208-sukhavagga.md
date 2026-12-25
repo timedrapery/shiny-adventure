@@ -54,7 +54,7 @@ no satisfaction higher than peace.
 
 **203** Hunger is the worst of illnesses,
 what has been put together the worst dissatisfaction.
-Knowing this as it really is:
+Knowing this as it has come to be:
 nibbāna is the highest satisfaction.
 
 **204** Health is the highest gain,

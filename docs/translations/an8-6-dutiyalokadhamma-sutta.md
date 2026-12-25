@@ -48,35 +48,35 @@ The Buddha said this:
 
 "When gain comes to an unlearned ordinary person, bhikkhus, they do not reflect:
 'This gain has come to me. It is impermanent, dissatisfying, and subject to
-change.' They do not understand it as it really is.
+change.' They do not discern it as it has come to be.
 
 "When loss comes to them, they do not reflect: 'This loss has come to me. It is
-impermanent, dissatisfying, and subject to change.' They do not understand it as
-it really is.
+impermanent, dissatisfying, and subject to change.' They do not discern it as it
+has come to be.
 
 "When fame comes to them, they do not reflect: 'This fame has come to me. It is
-impermanent, dissatisfying, and subject to change.' They do not understand it as
-it really is.
+impermanent, dissatisfying, and subject to change.' They do not discern it as it
+has come to be.
 
 "When disrepute comes to them, they do not reflect: 'This disrepute has come to
 me. It is impermanent, dissatisfying, and subject to change.' They do not
-understand it as it really is.
+discern it as it has come to be.
 
 "When blame comes to them, they do not reflect: 'This blame has come to me. It
-is impermanent, dissatisfying, and subject to change.' They do not understand it
-as it really is.
+is impermanent, dissatisfying, and subject to change.' They do not discern it as
+it has come to be.
 
 "When praise comes to them, they do not reflect: 'This praise has come to me. It
-is impermanent, dissatisfying, and subject to change.' They do not understand it
-as it really is.
+is impermanent, dissatisfying, and subject to change.' They do not discern it as
+it has come to be.
 
 "When pleasure comes to them, they do not reflect: 'This pleasure has come to
 me. It is impermanent, dissatisfying, and subject to change.' They do not
-understand it as it really is.
+discern it as it has come to be.
 
 "When pain comes to them, they do not reflect: 'This pain has come to me. It is
-impermanent, dissatisfying, and subject to change.' They do not understand it as
-it really is.
+impermanent, dissatisfying, and subject to change.' They do not discern it as it
+has come to be.
 
 "Gain takes over their heart. Loss takes over their heart. Fame takes over their
 heart. Disrepute takes over their heart. Blame takes over their heart. Praise
@@ -95,35 +95,35 @@ are not freed from dissatisfaction, I say.
 
 "But when gain comes to a learned noble disciple, bhikkhus, they reflect: 'This
 gain has come to me. It is impermanent, dissatisfying, and subject to change.'
-They understand it as it really is.
+They discern it as it has come to be.
 
 "When loss comes to them, they reflect: 'This loss has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When fame comes to them, they reflect: 'This fame has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When disrepute comes to them, they reflect: 'This disrepute has come to me. It
-is impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+is impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When blame comes to them, they reflect: 'This blame has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When praise comes to them, they reflect: 'This praise has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When pleasure comes to them, they reflect: 'This pleasure has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "When pain comes to them, they reflect: 'This pain has come to me. It is
-impermanent, dissatisfying, and subject to change.' They understand it as it
-really is.
+impermanent, dissatisfying, and subject to change.' They discern it as it has
+come to be.
 
 "Gain does not take over their heart. Loss does not take over their heart. Fame
 does not take over their heart. Disrepute does not take over their heart. Blame

@@ -55,10 +55,10 @@ and cultivated, Rāhula, it bears great fruit and great benefit."
 
 ### The Five Elements
 
-Then, in the evening, Venerable Rāhula came out of seclusion and went to the
-Buddha. He bowed to the Buddha and sat down to one side. Sitting there, he
-said to the Buddha: "Bhante, how is ānāpānasati developed and cultivated so
-that it bears great fruit and great benefit?"
+Then, in the evening, Venerable Rāhula came out of retreat and went to the
+Buddha. He bowed to the Buddha and sat down to one side. Sitting there, he said
+to the Buddha: "Bhante, how is ānāpānasati developed and cultivated so that it
+bears great fruit and great benefit?"
 
 "Rāhula, whatever is internal, belonging to oneself, hard, solid, and grasped
 at: that is, head hairs, body hairs, nails, teeth, skin, flesh, tendons,
@@ -221,8 +221,8 @@ breathe out remembering.
   'Breathing out, I will gladden the heart.'
 - They train: 'Breathing in, I will bring the heart to collectedness.'
   They train: 'Breathing out, I will bring the heart to collectedness.'
-- They train: 'Breathing in, I will free the heart.' They train:
-  'Breathing out, I will free the heart.'
+- They train: 'Breathing in, I will release the heart.' They train:
+  'Breathing out, I will release the heart.'
 - They train: 'Breathing in, I will observe impermanence.' They train:
   'Breathing out, I will observe impermanence.'
 - They train: 'Breathing in, I will observe fading.' They train:
@@ -238,6 +238,6 @@ cultivated in this way, Rāhula, even the final in-breaths and out-breaths
 cease known, not unknown."
 
 That is what the Buddha said. Venerable Rāhula was glad and welcomed what the
-Buddha said.
+Buddha had said.
 
 The second discourse is finished.

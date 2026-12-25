@@ -22,54 +22,54 @@
 Then the householder Anāthapiṇḍika went to the Buddha, bowed, and sat down to
 one side. The Buddha said to him:
 
-"Householder, there are these four kinds of happiness that a layperson who
+"Householder, there are these four kinds of satisfaction that a layperson who
 enjoys sensual pleasures can attain, from time to time and on occasion. What
-four? The happiness of owning, the happiness of enjoying, the happiness of
-being free of debt, and the happiness of blamelessness.
+four? The satisfaction of owning, the satisfaction of enjoying, the satisfaction
+of being free of debt, and the satisfaction of blamelessness.
 
-And what, householder, is the happiness of owning? Here, householder, a son of
-good family has wealth gained by initiative and effort, built up by the
+And what, householder, is the satisfaction of owning? Here, householder, a son
+of good family has wealth gained by initiative and effort, built up by the
 strength of his arms, earned by the sweat of his brow, lawful and lawfully
 gained. He thinks, 'I have wealth gained by initiative and effort, built up by
 the strength of my arms, earned by the sweat of my brow, lawful and lawfully
-gained,' and he finds happiness, he finds gladness. Householder, this is
-called the happiness of owning.
+gained,' and he finds satisfaction, he finds gladness. Householder, this is
+called the satisfaction of owning.
 
-And what, householder, is the happiness of enjoying? Here, householder, a son
-of good family uses his wealth, gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and lawfully
-gained, and he does what brings benefit with it. He thinks, 'With wealth
-gained by initiative and effort, built up by the strength of my arms, earned
-by the sweat of my brow, lawful and lawfully gained, I use what I have and do
-what brings benefit,' and he finds happiness, he finds gladness. Householder,
-this is called the happiness of enjoying.
+And what, householder, is the satisfaction of enjoying? Here, householder, a son
+of good family uses his wealth, gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, and he does what brings benefit with it. He thinks, 'With wealth gained
+by initiative and effort, built up by the strength of my arms, earned by the
+sweat of my brow, lawful and lawfully gained, I use what I have and do what
+brings benefit,' and he finds satisfaction, he finds gladness. Householder, this
+is called the satisfaction of enjoying.
 
-And what, householder, is the happiness of being free of debt? Here,
+And what, householder, is the satisfaction of being free of debt? Here,
 householder, a son of good family owes nothing to anyone, little or much. He
-thinks, 'I owe nothing to anyone, little or much,' and he finds happiness, he
-finds gladness. Householder, this is called the happiness of being free of
+thinks, 'I owe nothing to anyone, little or much,' and he finds satisfaction, he
+finds gladness. Householder, this is called the satisfaction of being free of
 debt.
 
-And what, householder, is the happiness of blamelessness? Here, householder,
-a noble disciple has blameless conduct of body, blameless conduct of speech,
-and blameless conduct of mind. He thinks, 'I have blameless conduct of body,
+And what, householder, is the satisfaction of blamelessness? Here, householder,
+a noble disciple has blameless conduct of body, blameless conduct of speech, and
+blameless conduct of mind. He thinks, 'I have blameless conduct of body,
 blameless conduct of speech, and blameless conduct of mind,' and he finds
-happiness, he finds gladness. Householder, this is called the happiness of
+satisfaction, he finds gladness. Householder, this is called the satisfaction of
 blamelessness.
 
-Householder, these are the four kinds of happiness that a layperson who
+Householder, these are the four kinds of satisfaction that a layperson who
 enjoys sensual pleasures can attain, from time to time and on occasion."
 
 ### Verses
 
-> "Knowing the happiness of being free of debt,
-> and then the happiness of owning,
-> a mortal who enjoys the happiness of using wealth
+> "Knowing the satisfaction of being free of debt,
+> and then the satisfaction of owning,
+> a mortal who enjoys the satisfaction of using wealth
 > then sees clearly with discernment.
 >
 > Seeing clearly, the wise one knows
-> both kinds of happiness.
+> both kinds of satisfaction.
 > They are not worth a sixteenth part
-> of the happiness of blamelessness."
+> of the satisfaction of blamelessness."
 
 The second discourse is finished.

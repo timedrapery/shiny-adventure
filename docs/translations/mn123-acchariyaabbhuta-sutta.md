@@ -41,11 +41,10 @@ When this was said, Venerable Ānanda said to those bhikkhus: "Friends,
 Tathāgatas are wonderful and have wonderful qualities. Friends, Tathāgatas are
 amazing and have amazing qualities."
 
-This conversation among those bhikkhus was not finished when the Buddha came
-out of seclusion in the late afternoon, went to the meeting hall, and sat on
-the seat prepared for him. Then he said to the bhikkhus: "What were you
-sitting here talking about just now, bhikkhus? What conversation did you leave
-unfinished?"
+This conversation among those bhikkhus was not finished when the Buddha came out
+of retreat in the late afternoon, went to the meeting hall, and sat on the seat
+prepared for him. Then he said to the bhikkhus: "What were you sitting here
+talking about just now, bhikkhus? What conversation did you leave unfinished?"
 
 "Bhante, after the meal, when we had come back from the almsround, we were
 sitting together in the meeting hall, and this conversation came up among us:

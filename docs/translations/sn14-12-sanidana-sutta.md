@@ -56,7 +56,7 @@ wrongly in three ways: by body, by speech, and by mind.
 Bhikkhus, suppose a man dropped a burning grass torch into a dry thicket of
 grass and did not quickly put it out with his hands and feet. Then, bhikkhus,
 the creatures that live in the grass and wood would meet with calamity and
-disaster. In the same way, bhikkhus, when any ascetic or brahmin does not
+disaster. In the same way, bhikkhus, when any renunciant or brahmin does not
 quickly abandon an unbalanced recognition that has arisen, does not dispel it,
 end it, and bring it to non-being, then in this very life they live in
 dissatisfaction, with vexation, distress, and fever, and when the body breaks
@@ -100,7 +100,7 @@ speech, and by mind.
 Bhikkhus, suppose a man dropped a burning grass torch into a dry thicket of
 grass and quickly put it out with his hands and feet. Then, bhikkhus, the
 creatures that live in the grass and wood would not meet with calamity and
-disaster. In the same way, bhikkhus, when any ascetic or brahmin quickly
+disaster. In the same way, bhikkhus, when any renunciant or brahmin quickly
 abandons an unbalanced recognition that has arisen, dispels it, ends it, and
 brings it to non-being, then in this very life they live at ease, without
 vexation, distress, or fever, and when the body breaks up, after death, a good

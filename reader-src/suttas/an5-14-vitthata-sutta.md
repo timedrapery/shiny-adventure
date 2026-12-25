@@ -7,7 +7,7 @@
 
 *AN 5.14, the Vitthata Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 629 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 628 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -41,9 +41,9 @@ the discernment strength.
 And what, bhikkhus, is the confidence strength?
 
 Here, bhikkhus, a noble disciple has confidence. They place confidence in the
-awakening of the Tathāgata: 'So indeed is the Buddha: the arahant, the fully
-awakened Buddha, accomplished in knowledge and conduct, holy, knower of the
-world, unsurpassed guide for those fit for training, teacher of gods and humans,
+awakening of the Tathāgata: 'That Blessed One is the arahant, the fully awakened
+Buddha, accomplished in knowledge and conduct, holy, knower of the world,
+unsurpassed guide for those fit for training, teacher of gods and humans,
 awakened, blessed.'
 
 This, bhikkhus, is called the confidence strength.
@@ -131,7 +131,7 @@ These, bhikkhus, are the five strengths."
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (33)</summary>
+<summary>Words used in this translation (34)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -139,6 +139,8 @@ The fourth discourse is finished.
 <dd>Coming fully awake to how things are. Sometimes translated &quot;enlightenment,&quot; a word this project avoids as needlessly mystical.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>Blessed One</dfn></dt>
+<dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
@@ -207,7 +209,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Pañcakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an5-14-vitthata-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `c20cc0a9`
+- **Text last revised:** 2026-12-25 · body version `d7db6169`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%205.14) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -226,6 +228,7 @@ The fourth discourse is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[awakening]: Coming fully awake to how things are. Sometimes translated "enlightenment," a word this project avoids as needlessly mystical.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
+*[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[burden]: The five grasped-at heaps pictured as a load that a person carries. Ignorant wanting picks it up; someone who has laid down the burden no longer takes it up.

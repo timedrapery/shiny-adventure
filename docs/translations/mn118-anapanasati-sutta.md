@@ -72,8 +72,8 @@ addressed the bhikkhus:
 bhikkhus. It is pure, established in the core.
 
 Such is this Saṅgha of bhikkhus, bhikkhus; such is this assembly, bhikkhus, that
-it is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of
-reverential greeting, the unsurpassed field of merit for the world.
+it is worthy of offerings, worthy of hospitality, worthy of gifts, worthy of
+reverential greeting, the unsurpassed field of benefit for the world.
 
 Such is this Saṅgha of bhikkhus, bhikkhus; such is this assembly, bhikkhus, that
 a little given to it becomes much, and much given to it becomes still more.

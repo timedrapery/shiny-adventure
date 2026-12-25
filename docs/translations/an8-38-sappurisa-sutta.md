@@ -19,18 +19,18 @@
 ### Like a Great Rain Cloud
 
 "Bhikkhus, when a good person is born into a family, it is for the good,
-welfare, and happiness of many people: for the good, welfare, and happiness of
-his mother and father, of his partner and children, of his slaves, workers,
-and servants, of his friends and colleagues, of the departed ancestors, of the
-king, of the devas, and of renunciants and brahmins.
+welfare, and satisfaction of many people: for the good, welfare, and
+satisfaction of his mother and father, of his partner and children, of his
+slaves, workers, and servants, of his friends and colleagues, of the departed
+ancestors, of the king, of the devas, and of renunciants and brahmins.
 
-Bhikkhus, just as a great rain cloud, bringing all the crops to fullness, is
-for the good, welfare, and happiness of many people, in the same way,
-bhikkhus, when a good person is born into a family, it is for the good,
-welfare, and happiness of many people: for the good, welfare, and happiness of
-his mother and father, of his partner and children, of his slaves, workers,
-and servants, of his friends and colleagues, of the departed ancestors, of the
-king, of the devas, and of renunciants and brahmins."
+Bhikkhus, just as a great rain cloud, bringing all the crops to fullness, is for
+the good, welfare, and satisfaction of many people, in the same way, bhikkhus,
+when a good person is born into a family, it is for the good, welfare, and
+satisfaction of many people: for the good, welfare, and satisfaction of his
+mother and father, of his partner and children, of his slaves, workers, and
+servants, of his friends and colleagues, of the departed ancestors, of the king,
+of the devas, and of renunciants and brahmins."
 
 ### Verses
 

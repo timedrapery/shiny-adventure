@@ -7,7 +7,7 @@
 
 *MN 24, the Rathavinīta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,696 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 16 min · 2,711 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -84,16 +84,17 @@ they say, and is staying in Jeta's Grove, Anāthapiṇḍika's monastery." He pu
 lodging in order, took his bowl and robes, and set out walking toward Sāvatthī.
 Walking in stages, he went to Jeta's Grove and to the Buddha, bowed, and sat
 down to one side. The Buddha instructed, encouraged, inspired, and delighted him
-with a talk on the Dhamma. Delighted and glad at what the Buddha had said, the
-venerable Puṇṇa Mantāṇiputta got up from his seat, bowed, kept the Buddha on his
-right, and went to the Blind Men's Grove for the day's rest.
+with a talk on the Dhamma. The venerable Puṇṇa Mantāṇiputta was glad and
+welcomed what the Buddha had said. He got up from his seat, bowed to the Buddha,
+walked around him with his right side toward him, and went to the Blind Men's
+Grove for the day's rest.
 
 Then a certain bhikkhu went to the venerable Sāriputta and said: "Friend
 Sāriputta, that bhikkhu Puṇṇa Mantāṇiputta, whom you have so often praised: the
 Buddha has instructed, encouraged, inspired, and delighted him with a talk on
-the Dhamma. Delighted and glad at what the Buddha said, he got up from his seat,
-bowed, kept the Buddha on his right, and has gone to the Blind Men's Grove for
-the day's rest."
+the Dhamma. He was glad and welcomed what the Buddha had said. He got up from
+his seat, bowed to the Buddha, walked around him with his right side toward him,
+and has gone to the Blind Men's Grove for the day's rest."
 
 The venerable Sāriputta quickly picked up his sitting cloth and followed close
 behind the venerable Puṇṇa Mantāṇiputta, keeping his head in view. The venerable
@@ -101,8 +102,8 @@ Puṇṇa Mantāṇiputta went into the Blind Men's Grove and sat down at the ro
 tree for the day's rest. The venerable Sāriputta also went into the Blind Men's
 Grove and sat down at the root of a tree for the day's rest.
 
-Then in the late afternoon the venerable Sāriputta came out of seclusion, went
-to the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
+Then in the late afternoon the venerable Sāriputta came out of retreat, went to
+the venerable Puṇṇa Mantāṇiputta, and exchanged greetings with him. When the
 friendly and polite conversation was over, he sat down to one side and said:
 
 ### What Is the Holy Life For?
@@ -360,7 +361,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn24-rathavinita-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `60e41586`
+- **Text last revised:** 2026-12-25 · body version `75a00599`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2024) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

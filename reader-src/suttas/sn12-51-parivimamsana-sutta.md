@@ -7,7 +7,7 @@
 
 *SN 12.51, the Parivīmaṃsana Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,475 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,474 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,7 +36,7 @@ cool it. It cools where it stands.
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha said to the bhikkhus: "Bhikkhus."
 
-"Bhante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, when a bhikkhu inquires, how should they inquire for the complete
 and right wearing away of dissatisfaction?"
@@ -398,7 +398,7 @@ The first discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Nidānavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn12-51-parivimamsana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `0eff254b`
+- **Text last revised:** 2026-12-25 · body version `22888fed`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2012.51) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

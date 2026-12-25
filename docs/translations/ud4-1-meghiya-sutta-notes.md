@@ -60,6 +60,16 @@ source-audit calls, and edition notes that govern it.
 - The four further practices each answer one problem: passion, ill will,
   busy thinking, and the conceit "I am".
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `bowed to the Buddha, kept him on his right, and` is now `bowed to the Buddha,
+  walked around him with his right side toward him, and`.
+- `It is amazing, it is astonishing!` is now `It is wonderful, it is amazing!`.
+- `came out of seclusion` is now `came out of retreat`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

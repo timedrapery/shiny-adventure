@@ -40,12 +40,12 @@ is good in the beginning, good in the middle, and good in the end, meaningful
 and well-phrased. He reveals a holy life that is completely full and pure. It is
 good to see such arahants."
 
-Then the brahmins and householders of Sālā went to the Buddha. Some bowed to
-the Buddha and sat down to one side. Some exchanged greetings with him and,
-when the friendly and polite conversation was over, sat down to one side. Some
+Then the brahmins and householders of Sālā went to the Buddha. Some bowed to the
+Buddha and sat down to one side. Some exchanged greetings with him. When the
+friendly and polite conversation was over, they sat down to one side. Some
 raised their joined palms toward the Buddha and sat down to one side. Some
-announced their name and clan in the Buddha's presence and sat down to one
-side. Some kept silent and sat down to one side.
+announced their name and clan in the Buddha's presence and sat down to one side.
+Some kept silent and sat down to one side.
 
 ### The Question
 

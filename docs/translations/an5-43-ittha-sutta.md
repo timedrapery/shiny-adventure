@@ -48,11 +48,11 @@ disciple who wants beauty should practice the way that leads to beauty. When
 he practices the way that leads to beauty, it leads to gaining beauty. He
 gains beauty, divine or human.
 
-It is not fitting, householder, for a noble disciple who wants happiness to
-pray for happiness, to delight in it, or to do these things for its sake. A
-noble disciple who wants happiness should practice the way that leads to
-happiness. When he practices the way that leads to happiness, it leads to
-gaining happiness. He gains happiness, divine or human.
+It is not fitting, householder, for a noble disciple who wants satisfaction to
+pray for satisfaction, to delight in it, or to do these things for its sake. A
+noble disciple who wants satisfaction should practice the way that leads to
+satisfaction. When he practices the way that leads to satisfaction, it leads to
+gaining satisfaction. He gains satisfaction, divine or human.
 
 It is not fitting, householder, for a noble disciple who wants fame to pray
 for fame, to delight in it, or to do these things for its sake. A noble

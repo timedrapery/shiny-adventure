@@ -25,7 +25,7 @@
 So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha said to the bhikkhus: "Bhikkhus."
 
-"Bhante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 "Bhikkhus, when a bhikkhu inquires, how should they inquire for the complete
 and right wearing away of dissatisfaction?"

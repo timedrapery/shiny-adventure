@@ -62,7 +62,7 @@ of people. There is only this that is not empty: the oneness that depends on the
 recognition of the forest.' So they regard it as empty of whatever is not there,
 and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Recognition of Earth
@@ -90,7 +90,7 @@ forest. There is only this that is not empty: the oneness that depends on the
 recognition of earth.' So they regard it as empty of whatever is not there, and
 of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Formless Spheres
@@ -113,7 +113,7 @@ earth. There is only this that is not empty: the oneness that depends on the
 recognition of the sphere of boundless space.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of earth, not attending to
@@ -135,7 +135,7 @@ that depends on the recognition of the sphere of boundless knowing.' So they
 regard it as empty of whatever is not there, and of what remains they discern:
 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless
@@ -157,7 +157,7 @@ not empty: the oneness that depends on the recognition of the sphere of
 nothingness.' So they regard it as empty of whatever is not there, and of what
 remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless
@@ -180,7 +180,7 @@ empty: the oneness that depends on the recognition of the sphere of
 neither-recognition-nor-non-recognition.' So they regard it as empty of whatever
 is not there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Signless Collectedness
@@ -205,7 +205,7 @@ only this that is not empty: the six sense gates that depend on this very body
 and are conditioned by life.' So they regard it as empty of whatever is not
 there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, and purely.
 
 ### The Release of the Heart
@@ -240,7 +240,7 @@ is only this that is not empty: the six sense gates that depend on this very
 body and are conditioned by life.' So they regard it as empty of whatever is not
 there, and of what remains they discern: 'This is present.'
 
-That too, Ānanda, is how they come into emptiness as it really is, without
+That too, Ānanda, is how they come into emptiness as it has come to be, without
 distortion, purely, and in the highest and unsurpassed way.
 
 ### The Highest Emptiness

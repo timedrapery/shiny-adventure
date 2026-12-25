@@ -7,7 +7,7 @@
 
 *SN 54.11, the Icchānaṅgala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 669 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 674 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -38,11 +38,11 @@ the one who brought almsfood.
 
 ### What to Tell People Who Ask
 
-Then, when the three months had passed, the Buddha came out of seclusion and
-said to the bhikkhus:
+Then, when the three months had passed, the Buddha came out of retreat and said
+to the bhikkhus:
 
-"Bhikkhus, wanderers of other sects might ask you: 'Friends, in what abiding
-did the renunciant Gotama mostly spend the rains?' If they ask you this,
+"Bhikkhus, wanderers of other traditions might ask you: 'Friends, in what
+abiding did the renunciant Gotama mostly spend the rains?' If they ask you this,
 bhikkhus, you should answer those wanderers: 'Friends, the Buddha mostly spent
 the rains in the collectedness of remembering while breathing in and out.'
 
@@ -110,17 +110,19 @@ goal and who are still aspiring to the unsurpassed security from the yoke. For
 them, when the collectedness of remembering while breathing in and out is
 developed and cultivated, it leads to the wearing away of the outflows.
 
-"And there are bhikkhus who are arahants, whose outflows are worn away, who
-have lived the holy life, done what had to be done, laid down the burden,
-reached the goal, worn away the fetters of becoming, and are rightly released
-through final knowledge. For them, when the collectedness of remembering while
-breathing in and out is developed and cultivated, it leads to living in
-satisfaction in this very life, and to remembering and clear knowing.
+"And there are bhikkhus who are arahants, whose outflows are worn away, who have
+lived the holy life, done what had to be done, laid down the burden, reached
+their own goal, worn away the fetters of becoming, and are released through
+right knowledge. For them, when the collectedness of remembering while breathing
+in and out is developed and cultivated, it leads to living in satisfaction in
+this very life, and to remembering and clear knowing.
 
 "Bhikkhus, if anything can rightly be called 'a noble abiding', 'a divine
 abiding', and 'the Tathāgata's abiding', it is the collectedness of
 remembering while breathing in and out that can rightly be called 'a noble
 abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
+
+The first discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (22)</summary>
@@ -177,7 +179,7 @@ abiding', 'a divine abiding', and 'the Tathāgata's abiding'."
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn54-11-icchanangala-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `e1947829`
+- **Text last revised:** 2026-12-25 · body version `4010b9ec`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2054.11) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

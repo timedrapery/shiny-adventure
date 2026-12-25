@@ -7,7 +7,7 @@
 
 *MN 122, the Mahāsuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 20 min · 3,486 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 20 min · 3,485 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -46,7 +46,7 @@ Nigrodha grove.
 
 Then, in the morning, the Buddha dressed, took his bowl and robe, and went into
 Kapilavatthu for alms. After walking for alms in Kapilavatthu, he returned from
-the alms round after his meal and went to the dwelling of Kāḷakhemaka the Sakyan
+the almsround after his meal and went to the dwelling of Kāḷakhemaka the Sakyan
 to spend the day.
 
 At that time many lodgings had been set out in the dwelling of Kāḷakhemaka the
@@ -529,7 +529,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn122-mahasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `864c2a6c`
+- **Text last revised:** 2026-12-25 · body version `d42e8466`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20122) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

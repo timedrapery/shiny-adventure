@@ -18,7 +18,7 @@
 
 ### A Bhikkhu Dies of a Snakebite
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. At that time in Sāvatthī a certain bhikkhu had been
 bitten by a snake and had died.
 

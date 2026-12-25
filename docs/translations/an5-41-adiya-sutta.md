@@ -26,18 +26,18 @@ Buddha, bowed, and sat down to one side. The Buddha said to him:
 
 "Householder, there are these five uses of wealth. What five?
 
-Here, householder, a noble disciple has wealth gained by initiative and
-effort, built up by the strength of his arms, earned by the sweat of his
-brow, lawful and lawfully gained. With it he makes himself happy and content
-and keeps himself happy as he should. He makes his mother and father happy
-and content and keeps them happy as he should. He makes his children and
-wife, his slaves, workers, and servants happy and content and keeps them
-happy as he should. This is the first use of wealth.
+Here, householder, a noble disciple has wealth gained by initiative and effort,
+built up by the strength of his arms, earned by the sweat of his brow, lawful
+and lawfully gained. With it he makes himself satisfied and content and keeps
+himself satisfied as he should. He makes his mother and father satisfied and
+content and keeps them satisfied as he should. He makes his children and wife,
+his slaves, workers, and servants satisfied and content and keeps them satisfied
+as he should. This is the first use of wealth.
 
-Again, householder, with wealth gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and
-lawfully gained, a noble disciple makes his friends and colleagues happy and
-content and keeps them happy as he should. This is the second use of wealth.
+Again, householder, with wealth gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, a noble disciple makes his friends and colleagues satisfied and content
+and keeps them satisfied as he should. This is the second use of wealth.
 
 Again, householder, with wealth gained by initiative and effort, built up by
 the strength of his arms, earned by the sweat of his brow, lawful and
@@ -52,13 +52,13 @@ lawfully gained, a noble disciple makes the five offerings: to relatives, to
 guests, to the departed, to the king, and to the deities. This is the fourth
 use of wealth.
 
-Again, householder, with wealth gained by initiative and effort, built up by
-the strength of his arms, earned by the sweat of his brow, lawful and
-lawfully gained, a noble disciple establishes an offering to renunciants and
-brahmins who refrain from arrogant intoxication and heedlessness, who are
-settled in patience and gentleness, and who each tame themselves, calm
-themselves, and quench themselves. It is an uplifting offering that leads to
-heaven and ripens in happiness. This is the fifth use of wealth.
+Again, householder, with wealth gained by initiative and effort, built up by the
+strength of his arms, earned by the sweat of his brow, lawful and lawfully
+gained, a noble disciple establishes an offering to renunciants and brahmins who
+refrain from arrogant intoxication and heedlessness, who are settled in patience
+and gentleness, and who each tame themselves, calm themselves, and quench
+themselves. It is an uplifting offering that leads to heaven and ripens in
+satisfaction. This is the fifth use of wealth.
 
 Householder, these are the five uses of wealth.
 

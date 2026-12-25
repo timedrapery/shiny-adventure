@@ -45,6 +45,14 @@ source-audit calls, and edition notes that govern it.
   Friendliness does not need this kind of holding on, as Snp 1.8 shows.
 - It pairs with SN 3.22, where King Pasenadi has lost his grandmother.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- The closing line of the VRI text, `The eighth discourse is finished.`, is
+  added.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

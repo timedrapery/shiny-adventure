@@ -85,6 +85,16 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `kāyasaṅkhāra`, `vacīsaṅkhāra`, and `cittasaṅkhāra` now read `what puts the body together`, `what puts speech together`, and `what puts the heart together`, in place of `body conditioner`, `verbal conditioner`, and `mind conditioner`. `padhānasaṅkhārā` in SN 51.13 now reads `the exertions that put it together`, and the DN 16 heading for `āyusaṅkhāra` now matches the body text, `force of vitality`. Earlier notes above keep the older wording as history.
 - `anukampā` now reads `care` / `caring`, in place of `compassion`, `compassionate`, and `sympathy`; `muditā` now reads `gladness for others`, so plain `gladness` stays for `pāmojja` and `somanassa`. Earlier notes above keep the older wording as history.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Venerable Rāhula was glad and welcomed what the Buddha said.` is now
+  `Venerable Rāhula was glad and welcomed what the Buddha had said.`.
+- `came out of seclusion` is now `came out of retreat`.
+- `I will free the heart` is now `I will release the heart`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

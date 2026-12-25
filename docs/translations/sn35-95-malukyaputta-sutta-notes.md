@@ -98,6 +98,16 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
   now written out in full: the Buddha repeats all of the verses. This replaces
   the earlier decision to keep the ellipsis.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `Venerable Mālukyaputta, was glad` is now `Venerable Mālukyaputta was glad`.
+- The sentence on realizing the end of the holy life has the wording of MN 27.
+- Stock sentences that other texts share now have the same words here, such as
+  the greeting, the leave-taking, and the sentences on realization.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

@@ -121,7 +121,7 @@ this world as theme, they do not hold the other world as theme, and they do not
 hold as theme whatever is seen, heard, sensed, known, reached, sought, or
 explored by the thinking mind. And yet they do think.
 
-And when a fine thoroughbred person thinks like this, Saddha, the gods together
+And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
@@ -143,7 +143,7 @@ whatever is seen, heard, sensed, known, reached, sought, or explored by the
 thinking mind, and yet they do think?
 
 And how is it, Bhante, that when a fine thoroughbred person thinks like this,
-the gods together with Indra, Brahmā, and Pajāpati worship them from afar:
+the devas together with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
 homage to you, supreme among persons.
@@ -177,7 +177,7 @@ theme, does not hold the other world as theme, and does not hold as theme
 whatever is seen, heard, sensed, known, reached, sought, or explored by the
 thinking mind. And yet they do think.
 
-And when a fine thoroughbred person thinks like this, Saddha, the gods together
+And when a fine thoroughbred person thinks like this, Saddha, the devas together
 with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,

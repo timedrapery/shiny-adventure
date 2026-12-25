@@ -323,7 +323,7 @@ Even those disciples of the renunciant Gotama who fall out with their companions
 in the holy life, give up the training, and return to the lower life speak in
 praise of the Teacher, speak in praise of the Dhamma, and speak in praise of the
 Saṅgha. They blame only themselves. They do not blame others: "We were unlucky.
-We had little merit. We went forth in such a well-proclaimed Dhamma and
+We had little benefit. We went forth in such a well-proclaimed Dhamma and
 training, but we were not able to live the holy life, complete and pure, for as
 long as we live." They become monastery workers or lay followers, and they
 undertake and keep the five training rules.
@@ -1290,7 +1290,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn77-mahasakuludayi-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `29291afd`
+- **Text last revised:** 2026-12-25 · body version `51005497`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2077) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

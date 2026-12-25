@@ -24,10 +24,10 @@
 At one time the Buddha was staying near Vesālī, in the Great Wood, at the Hall
 with the Peaked Roof.
 
-Then in the late afternoon the Buddha came out of seclusion and went to the
-sick room. The Buddha saw a certain bhikkhu who was weak and sick. When he had
-seen him, he sat down on the seat prepared for him. Then the Buddha said to
-the bhikkhus:
+Then in the late afternoon the Buddha came out of retreat and went to the sick
+room. The Buddha saw a certain bhikkhu who was weak and sick. When he had seen
+him, he sat down on the seat prepared for him. Then the Buddha said to the
+bhikkhus:
 
 ### What Not to Lose
 

@@ -618,7 +618,7 @@ discernment."
 "Master Bhāradvāja praises the renunciant Gotama with high praise indeed."
 
 "Who am I, sir, to praise the renunciant Gotama? Praised by the praised is
-Master Gotama, the best among gods and humans. And the five things, sir, that
+Master Gotama, the best among devas and humans. And the five things, sir, that
 the brahmins lay down for making benefit and for succeeding in what is
 wholesome, the renunciant Gotama calls the requisites of the heart, that is, for
 developing a heart that is without enmity and without ill will."
@@ -722,7 +722,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `82f863d6`
+- **Text last revised:** 2026-12-25 · body version `972c2f21`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

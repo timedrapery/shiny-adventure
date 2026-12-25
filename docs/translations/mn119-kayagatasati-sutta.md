@@ -26,18 +26,18 @@ After the meal, when they had come back from the almsround, several bhikkhus
 were sitting together in the meeting hall. This conversation came up among them:
 
 "It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
-sees, the arahant, the fully awakened one, has said that kāyagatā sati, when
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
 developed and cultivated, bears great fruit and great benefit."
 
 This conversation among those bhikkhus was not finished when the Buddha came out
-of seclusion in the late afternoon, went to the meeting hall, and sat on the
-seat prepared for him. Then he said to the bhikkhus: "What were you sitting here
+of retreat in the late afternoon, went to the meeting hall, and sat on the seat
+prepared for him. Then he said to the bhikkhus: "What were you sitting here
 talking about just now, bhikkhus? What conversation did you leave unfinished?"
 
 "Bhante, after the meal, when we had come back from the almsround, we were
 sitting together in the meeting hall, and this conversation came up among us:
 'It is wonderful, friends, it is amazing, friends, how the Buddha, who knows and
-sees, the arahant, the fully awakened one, has said that kāyagatā sati, when
+sees, the arahant, the fully awakened Buddha, has said that kāyagatā sati, when
 developed and cultivated, bears great fruit and great benefit.' This was the
 conversation we left unfinished, Bhante, when the Buddha arrived."
 

@@ -78,8 +78,8 @@ addressed the bhikkhus:
 bhikkhus. It is pure, established in the core.
 
 Such is this Saṅgha of bhikkhus, bhikkhus; such is this assembly, bhikkhus, that
-it is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of
-reverential greeting, the unsurpassed field of merit for the world.
+it is worthy of offerings, worthy of hospitality, worthy of gifts, worthy of
+reverential greeting, the unsurpassed field of benefit for the world.
 
 Such is this Saṅgha of bhikkhus, bhikkhus; such is this assembly, bhikkhus, that
 a little given to it becomes much, and much given to it becomes still more.
@@ -660,7 +660,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn118-anapanasati-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `7e4f4170`
+- **Text last revised:** 2026-12-25 · body version `c78f8d8a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20118) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

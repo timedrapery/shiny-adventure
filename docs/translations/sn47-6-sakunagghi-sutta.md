@@ -22,11 +22,11 @@
 
 ### The Quail and the Hawk
 
-"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and
-seized it. As the hawk carried it off, the quail lamented: 'It is just our bad
-luck, our lack of merit, that we wandered outside our own range, into someone
-else's territory. If today we had kept to our own range, the territory of our
-fathers, this hawk would have been no match for me in a fight.'
+"Once upon a time, bhikkhus, a hawk swooped down suddenly on a quail and seized
+it. As the hawk carried it off, the quail lamented: 'It is just our bad luck,
+our lack of benefit, that we wandered outside our own range, into someone else's
+territory. If today we had kept to our own range, the territory of our fathers,
+this hawk would have been no match for me in a fight.'
 
 "'But, quail, what is your own range, the territory of your fathers?'
 

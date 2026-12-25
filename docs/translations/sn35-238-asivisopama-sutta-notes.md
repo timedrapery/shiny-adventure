@@ -60,6 +60,13 @@ translation choices, source-audit calls, and edition notes that govern it.
   now written out in full: the empty village is examined by way of each of the
   six sense gates.
 
+## Stock Wording: 2026-12-25
+
+- One wording was chosen for each stock phrase and used in every text. Where an
+  earlier decision in this file quotes a wording that is listed here as changed,
+  this section replaces it.
+- `who wants happiness and recoils` is now `who wants satisfaction and recoils`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`

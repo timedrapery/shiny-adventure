@@ -166,8 +166,7 @@ without outflows, beyond-the-world, a factor of the path.
 And what, bhikkhus, is right speech that has outflows, on the side of benefit,
 ripening in acquisitions?
 
-Refraining from false speech, refraining from divisive speech, refraining from
-harsh speech, and refraining from idle chatter.
+Abstaining from false speech, abstaining from divisive speech, abstaining from harsh speech, and abstaining from idle chatter.
 
 This, bhikkhus, is right speech that has outflows, on the side of benefit,
 ripening in acquisitions.
@@ -208,8 +207,7 @@ without outflows, beyond-the-world, a factor of the path.
 And what, bhikkhus, is right action that has outflows, on the side of benefit,
 ripening in acquisitions?
 
-Refraining from killing living beings, refraining from taking what is not given,
-and refraining from sexual misconduct.
+Abstaining from killing living beings, abstaining from taking what is not given, and abstaining from sexual misconduct.
 
 This, bhikkhus, is right action that has outflows, on the side of benefit,
 ripening in acquisitions.

@@ -7,7 +7,7 @@
 
 *MN 20, the Vitakkasaṇṭhāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,628 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 10 min · 1,627 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -37,7 +37,7 @@ At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus:
 "Bhikkhus."
 
-"Bhadante," the bhikkhus replied. The Buddha said this:
+"Bhante," they replied. The Buddha said this:
 
 ### Five Signs
 
@@ -46,83 +46,83 @@ five signs from time to time. What five?
 
 ### A Different Sign
 
-Here, bhikkhus, when a bhikkhu gives attention to some sign, and because of
-that sign bad, unwholesome thinking arises, connected with desire, with
-aversion, or with delusion, then that bhikkhu should give attention to a
-different sign, one connected with the wholesome. When they give attention to
-that different sign connected with the wholesome, that bad, unwholesome
-thinking connected with desire, with aversion, or with delusion is abandoned
-and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness.
+Here, bhikkhus, when a bhikkhu gives attention to some sign, and because of that
+sign harmful, unwholesome thinking arises, connected with desire, with aversion,
+or with delusion, then that bhikkhu should give attention to a different sign,
+one connected with the wholesome. When they give attention to that different
+sign connected with the wholesome, that harmful, unwholesome thinking connected
+with desire, with aversion, or with delusion is abandoned and comes to an end.
+With its abandoning, the heart becomes still inwardly, settles down, becomes
+single, and comes into collectedness.
 
-Bhikkhus, it is like a skilled carpenter or a carpenter's apprentice who
-knocks out, drives out, and removes a coarse peg with a fine one. In the same
-way, bhikkhus, when a bhikkhu gives attention to some sign, and because of
-that sign bad, unwholesome thinking arises, connected with desire, with
-aversion, or with delusion, then that bhikkhu should give attention to a
-different sign, one connected with the wholesome. When they give attention to
-that different sign connected with the wholesome, that bad, unwholesome
-thinking connected with desire, with aversion, or with delusion is abandoned
-and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness.
+Bhikkhus, it is like a skilled carpenter or a carpenter's apprentice who knocks
+out, drives out, and removes a coarse peg with a fine one. In the same way,
+bhikkhus, when a bhikkhu gives attention to some sign, and because of that sign
+harmful, unwholesome thinking arises, connected with desire, with aversion, or
+with delusion, then that bhikkhu should give attention to a different sign, one
+connected with the wholesome. When they give attention to that different sign
+connected with the wholesome, that harmful, unwholesome thinking connected with
+desire, with aversion, or with delusion is abandoned and comes to an end. With
+its abandoning, the heart becomes still inwardly, settles down, becomes single,
+and comes into collectedness.
 
 ### The Danger in That Thinking
 
-"Bhikkhus, if, while that bhikkhu gives attention to a different sign
-connected with the wholesome, bad, unwholesome thinking arises, connected with
-desire, with aversion, or with delusion all the same, then that bhikkhu should
-examine the danger in that thinking: 'This thinking is unwholesome, this
-thinking is blameworthy, this thinking ripens in pain.' When they examine the
-danger in that thinking, that bad, unwholesome thinking connected with desire,
-with aversion, or with delusion is abandoned and comes to an end. With its
-abandoning, the heart becomes still inwardly, settles down, becomes direct,
-and comes into collectedness.
+"Bhikkhus, if, while that bhikkhu gives attention to a different sign connected
+with the wholesome, harmful, unwholesome thinking arises, connected with desire,
+with aversion, or with delusion all the same, then that bhikkhu should examine
+the danger in that thinking: 'This thinking is unwholesome, this thinking is
+blameworthy, this thinking ripens in pain.' When they examine the danger in that
+thinking, that harmful, unwholesome thinking connected with desire, with
+aversion, or with delusion is abandoned and comes to an end. With its
+abandoning, the heart becomes still inwardly, settles down, becomes single, and
+comes into collectedness.
 
 Bhikkhus, it is like a young woman or man, fond of adornment, who would be
 horrified, humiliated, and disgusted if the carcass of a snake, a dog, or a
 human being were hung around their neck. In the same way, bhikkhus, if, while
 that bhikkhu gives attention to a different sign connected with the wholesome,
-bad, unwholesome thinking arises, connected with desire, with aversion, or
-with delusion all the same, then that bhikkhu should examine the danger in
-that thinking: 'This thinking is unwholesome, this thinking is blameworthy,
-this thinking ripens in pain.' When they examine the danger in that thinking,
-that bad, unwholesome thinking connected with desire, with aversion, or with
+harmful, unwholesome thinking arises, connected with desire, with aversion, or
+with delusion all the same, then that bhikkhu should examine the danger in that
+thinking: 'This thinking is unwholesome, this thinking is blameworthy, this
+thinking ripens in pain.' When they examine the danger in that thinking, that
+harmful, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
-becomes still inwardly, settles down, becomes direct, and comes into
+becomes still inwardly, settles down, becomes single, and comes into
 collectedness.
 
 ### Not Remembering, Not Attending
 
-"Bhikkhus, if, while that bhikkhu examines the danger in that thinking, bad,
+"Bhikkhus, if, while that bhikkhu examines the danger in that thinking, harmful,
 unwholesome thinking arises, connected with desire, with aversion, or with
 delusion all the same, then that bhikkhu should practice not remembering that
 thinking and not giving it attention. When they practice not remembering that
-thinking and not giving it attention, that bad, unwholesome thinking connected
-with desire, with aversion, or with delusion is abandoned and comes to an end.
-With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into collectedness.
+thinking and not giving it attention, that harmful, unwholesome thinking
+connected with desire, with aversion, or with delusion is abandoned and comes to
+an end. With its abandoning, the heart becomes still inwardly, settles down,
+becomes single, and comes into collectedness.
 
-Bhikkhus, it is like a person with good eyes who does not want to see the
-forms that come into view. They would close their eyes or look away. In the
-same way, bhikkhus, if, while that bhikkhu examines the danger in that
-thinking, bad, unwholesome thinking arises, connected with desire, with
-aversion, or with delusion all the same, then that bhikkhu should practice not
-remembering that thinking and not giving it attention. When they practice not
-remembering that thinking and not giving it attention, that bad, unwholesome
-thinking connected with desire, with aversion, or with delusion is abandoned
-and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness.
+Bhikkhus, it is like a person with good eyes who does not want to see the forms
+that come into view. They would close their eyes or look away. In the same way,
+bhikkhus, if, while that bhikkhu examines the danger in that thinking, harmful,
+unwholesome thinking arises, connected with desire, with aversion, or with
+delusion all the same, then that bhikkhu should practice not remembering that
+thinking and not giving it attention. When they practice not remembering that
+thinking and not giving it attention, that harmful, unwholesome thinking
+connected with desire, with aversion, or with delusion is abandoned and comes to
+an end. With its abandoning, the heart becomes still inwardly, settles down,
+becomes single, and comes into collectedness.
 
 ### Stilling What Puts the Thinking Together
 
 "Bhikkhus, if, while that bhikkhu practices not remembering that thinking and
-not giving it attention, bad, unwholesome thinking arises, connected with
+not giving it attention, harmful, unwholesome thinking arises, connected with
 desire, with aversion, or with delusion all the same, then that bhikkhu should
 give attention to stilling what puts that thinking together. When they give
-attention to stilling what puts that thinking together, that bad, unwholesome
-thinking connected with desire, with aversion, or with delusion is abandoned
-and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness.
+attention to stilling what puts that thinking together, that harmful,
+unwholesome thinking connected with desire, with aversion, or with delusion is
+abandoned and comes to an end. With its abandoning, the heart becomes still
+inwardly, settles down, becomes single, and comes into collectedness.
 
 Bhikkhus, it is like a person walking fast. They might think, 'Why am I
 walking fast? What if I walk slowly?' So they walk slowly. Then they might
@@ -132,74 +132,73 @@ they might think, 'Why am I sitting? What if I lie down?' So they lie down. In
 this way, bhikkhus, that person would give up each coarser posture and take up
 a finer one.
 
-In the same way, bhikkhus, if, while that bhikkhu practices not remembering
-that thinking and not giving it attention, bad, unwholesome thinking arises,
+In the same way, bhikkhus, if, while that bhikkhu practices not remembering that
+thinking and not giving it attention, harmful, unwholesome thinking arises,
 connected with desire, with aversion, or with delusion all the same, then that
-bhikkhu should give attention to stilling what puts that thinking together.
-When they give attention to stilling what puts that thinking together, that
-bad, unwholesome thinking connected with desire, with aversion, or with
-delusion is abandoned and comes to an end. With its abandoning, the heart
-becomes still inwardly, settles down, becomes direct, and comes into
-collectedness.
+bhikkhu should give attention to stilling what puts that thinking together. When
+they give attention to stilling what puts that thinking together, that harmful,
+unwholesome thinking connected with desire, with aversion, or with delusion is
+abandoned and comes to an end. With its abandoning, the heart becomes still
+inwardly, settles down, becomes single, and comes into collectedness.
 
 ### Holding Down the Heart
 
 "Bhikkhus, if, while that bhikkhu gives attention to stilling what puts that
-thinking together, bad, unwholesome thinking arises, connected with desire,
+thinking together, harmful, unwholesome thinking arises, connected with desire,
 with aversion, or with delusion all the same, then that bhikkhu should, with
 teeth clenched and tongue pressed against the roof of the mouth, hold down,
 press down, and beat down the heart with the mind. When they hold down, press
 down, and beat down the heart with the mind, teeth clenched and tongue pressed
-against the roof of the mouth, that bad, unwholesome thinking connected with
+against the roof of the mouth, that harmful, unwholesome thinking connected with
 desire, with aversion, or with delusion is abandoned and comes to an end. With
-its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into collectedness.
+its abandoning, the heart becomes still inwardly, settles down, becomes single,
+and comes into collectedness.
 
 Bhikkhus, it is like a strong man who seizes a weaker man by the head, the
 throat, or the shoulders, and holds him down, presses him down, and beats him
 down. In the same way, bhikkhus, if, while that bhikkhu gives attention to
-stilling what puts that thinking together, bad, unwholesome thinking arises,
+stilling what puts that thinking together, harmful, unwholesome thinking arises,
 connected with desire, with aversion, or with delusion all the same, then that
 bhikkhu should, with teeth clenched and tongue pressed against the roof of the
 mouth, hold down, press down, and beat down the heart with the mind. When they
-hold down, press down, and beat down the heart with the mind, teeth clenched
-and tongue pressed against the roof of the mouth, that bad, unwholesome
-thinking connected with desire, with aversion, or with delusion is abandoned
-and comes to an end. With its abandoning, the heart becomes still inwardly,
-settles down, becomes direct, and comes into collectedness.
+hold down, press down, and beat down the heart with the mind, teeth clenched and
+tongue pressed against the roof of the mouth, that harmful, unwholesome thinking
+connected with desire, with aversion, or with delusion is abandoned and comes to
+an end. With its abandoning, the heart becomes still inwardly, settles down,
+becomes single, and comes into collectedness.
 
 ### A Master of the Ways of Thinking
 
 "Bhikkhus, there is a bhikkhu who, when they give attention to some sign, and
-because of that sign bad, unwholesome thinking arises, connected with desire,
-with aversion, or with delusion, gives attention to a different sign, one
-connected with the wholesome, and that bad, unwholesome thinking connected
-with desire, with aversion, or with delusion is abandoned and comes to an end.
-With its abandoning, the heart becomes still inwardly, settles down, becomes
-direct, and comes into collectedness.
+because of that sign harmful, unwholesome thinking arises, connected with
+desire, with aversion, or with delusion, gives attention to a different sign,
+one connected with the wholesome, and that harmful, unwholesome thinking
+connected with desire, with aversion, or with delusion is abandoned and comes to
+an end. With its abandoning, the heart becomes still inwardly, settles down,
+becomes single, and comes into collectedness.
 
-When they examine the danger in that thinking, that bad, unwholesome thinking
-connected with desire, with aversion, or with delusion is abandoned and comes
-to an end. With its abandoning, the heart becomes still inwardly, settles
-down, becomes direct, and comes into collectedness.
+When they examine the danger in that thinking, that harmful, unwholesome
+thinking connected with desire, with aversion, or with delusion is abandoned and
+comes to an end. With its abandoning, the heart becomes still inwardly, settles
+down, becomes single, and comes into collectedness.
 
 When they practice not remembering that thinking and not giving it attention,
-that bad, unwholesome thinking connected with desire, with aversion, or with
+that harmful, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
-becomes still inwardly, settles down, becomes direct, and comes into
+becomes still inwardly, settles down, becomes single, and comes into
 collectedness.
 
 When they give attention to stilling what puts that thinking together, that
-bad, unwholesome thinking connected with desire, with aversion, or with
+harmful, unwholesome thinking connected with desire, with aversion, or with
 delusion is abandoned and comes to an end. With its abandoning, the heart
-becomes still inwardly, settles down, becomes direct, and comes into
+becomes still inwardly, settles down, becomes single, and comes into
 collectedness.
 
 When they hold down, press down, and beat down the heart with the mind, teeth
-clenched and tongue pressed against the roof of the mouth, that bad,
+clenched and tongue pressed against the roof of the mouth, that harmful,
 unwholesome thinking connected with desire, with aversion, or with delusion is
 abandoned and comes to an end. With its abandoning, the heart becomes still
-inwardly, settles down, becomes direct, and comes into collectedness.
+inwardly, settles down, becomes single, and comes into collectedness.
 
 Bhikkhus, this is called a bhikkhu who is a master of the ways of thinking.
 They will think whatever thought they want to think, and they will not think
@@ -213,10 +212,12 @@ Buddha had said.
 The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (12)</summary>
+<summary>Words used in this translation (13)</summary>
 <dl>
 <dt><dfn>aversion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
@@ -247,7 +248,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn20-vitakkasanthana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `290ef3eb`
+- **Text last revised:** 2026-12-25 · body version `292719c4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2020) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -264,6 +265,7 @@ The Vitakkasaṇṭhāna Sutta, the tenth, is finished.
 
 
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
