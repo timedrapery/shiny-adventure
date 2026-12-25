@@ -9,6 +9,9 @@ choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 117 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 117 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,156 Pali words.
 - Control surface: the repository's current term policy, especially
   `sammā-diṭṭhi`, `sammā-saṅkappa`, `sammā-vāyāma`, `sammā-sati`,
   `sammā-samādhi`, `sammāñāṇa`, `sammāvimutti`, `lokiya`, `lokuttara`,
@@ -91,6 +94,24 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `bala` reads `strength` in place of `power`; `maraṇassati` reads `remembering death` in place of `recollection of death`; `sukha` reads `satisfaction` in place of `happiness`; `citta` reads `heart` in place of `mind`; and `aparāmaṭṭha` reads `not grasped at` in place of `not clung to`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The twenty sides are written out for all ten factors. The earlier version gave
+  right view and then said `The same pattern applies`.
+- `Sir` is back in the ten criticisms, and so is the word `honor` beside
+  `praise`. The names `Okkala`, `Vassa`, and `Bhañña` are back. The earlier
+  version left them out.
+- `Puññabhāgiya` is `on the side of benefit`, from the house term for `puñña`.
+  The earlier version had `merit`. `Upadhivepakka` stays `ripening in
+  acquisitions`.
+- `Ariyacitta` is `someone whose heart is noble`, because `citta` is `heart`.
+  `Vacīsaṅkhāra` is `that puts speech together`, as in MN 44.
+- `Pajahati` is `gives up`, `veramaṇī` is `refraining`, `pāpaka` is `harmful`,
+  and `deva` is `deva`.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -102,8 +123,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   deliberate repetition.
 - Governed wording left unchanged: the repeated `For one with ... comes forth`
   path sequence remains source-facing pending any policy-level revision.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 38 Translation Notes](mn38-mahatanhasankhaya-sutta-notes.md)
 - Source basis: the Pali text of MN 38 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `viññāṇa` is rendered `knowing`;
   `taṇhā` is rendered `ignorant wanting`; `āhāra` is rendered `nutriment`;
   `saṅkhārā` is rendered `putting things together`; `vedanā` is rendered
@@ -34,748 +35,1020 @@
 
 ### The Setting
 
-At one time the Buddha was staying near Sāvatthī in Jeta's Grove,
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
-### Sāti's Wrong View
+### Sāti's Harmful View
 
-Now at that time a bhikkhu called Sāti, the fisherman's son, had developed the
-following pernicious view: "As I understand the Buddha's teaching, it is this
-very knowing that roams and transmigrates, not another."
+At that time this harmful view had arisen in a bhikkhu named Sāti, the
+fisherman's son: "As I understand the Dhamma taught by the Buddha, it is this
+very same knowing that runs on and wanders on, and not another."
 
-Several bhikkhus heard this rumor. They went to the bhikkhu Sāti and said:
-"Is it really true, Reverend Sāti, that you hold this pernicious view: 'As I
-understand the Buddha's teaching, it is this very knowing that roams and
-transmigrates, not another'?"
+Several bhikkhus heard: "This harmful view has arisen, it is said, in the
+bhikkhu named Sāti, the fisherman's son: 'As I understand the Dhamma taught by
+the Buddha, it is this very same knowing that runs on and wanders on, and not
+another.'" Then those bhikkhus went to the bhikkhu Sāti, the fisherman's son,
+and said to him:
 
-"It is exactly so, reverends. As I understand the Buddha's teaching, it is this
-very knowing that roams and transmigrates, not another."
+"Is it true, friend Sāti, that this harmful view has arisen in you: 'As I
+understand the Dhamma taught by the Buddha, it is this very same knowing that
+runs on and wanders on, and not another'?"
 
-Then, wishing to dissuade the bhikkhu Sāti from this pernicious view, those
-bhikkhus pressed him, challenged him, and argued with him: "Do not say that,
-Reverend Sāti. Do not misrepresent the Buddha — misrepresenting the
-Buddha is not good, and the Buddha would not say that. In many ways,
-Reverend Sāti, the Buddha has said that knowing is dependently arisen.
-Without a condition there is no arising of knowing."
+"Exactly so, friends. As I understand the Dhamma taught by the Buddha, it is
+this very same knowing that runs on and wanders on, and not another."
 
-But even when pressed, challenged, and argued with in this way, the bhikkhu
-Sāti held to that pernicious view stubbornly, insisting on it: "It is exactly
-so, reverends. As I understand the Buddha's teaching, it is this very knowing
-that roams and transmigrates, not another."
+Then those bhikkhus, wanting to turn the bhikkhu Sāti, the fisherman's son, away
+from this harmful view, pressed him, pushed him, and questioned him: "Do not say
+that, friend Sāti. Do not misrepresent the Buddha. It is not good to
+misrepresent the Buddha. The Buddha would not say that. In many ways, friend
+Sāti, the Buddha has said that knowing arises dependently. Without a condition,
+knowing does not come to be."
 
-When those bhikkhus were unable to dissuade the bhikkhu Sāti from that
-pernicious view, they went to the Buddha, bowed, sat to one side, and
-told him what had happened: "Bhante, a bhikkhu called Sāti, the fisherman's
-son, has developed this pernicious view: 'As I understand the Buddha's
-teaching, it is this very knowing that roams and transmigrates, not another.'
-We went to him and said: 'Do not say that, Reverend Sāti. Do not
-misrepresent the Buddha — misrepresenting the Buddha is not good,
-and the Buddha would not say that. In many ways, Reverend Sāti, the
-Buddha has said that knowing is dependently arisen. Without a condition
-there is no arising of knowing.' But even when pressed in this way, Reverend
-Sāti held to that pernicious view stubbornly, insisting on it. Since we were
-unable to dissuade him, we are reporting this matter to the Buddha."
+But the bhikkhu Sāti, the fisherman's son, even when those bhikkhus pressed him,
+pushed him, and questioned him like this, held firmly to that same harmful view,
+clung to it, insisted on it, and said: "Exactly so, friends. As I understand the
+Dhamma taught by the Buddha, it is this very same knowing that runs on and
+wanders on, and not another."
 
-Then the Buddha addressed a certain bhikkhu: "Come, bhikkhu. In my name,
-tell the bhikkhu Sāti that the teacher summons him."
+When those bhikkhus were not able to turn the bhikkhu Sāti, the fisherman's son,
+away from this harmful view, they went to the Buddha, bowed, and sat down to one
+side. Sitting to one side, those bhikkhus said to the Buddha:
 
-"Yes, Bhante," that bhikkhu replied. He went to the bhikkhu Sāti and said:
-"Reverend Sāti, the teacher summons you."
+"Bhante, this harmful view has arisen in a bhikkhu named Sāti, the fisherman's
+son: 'As I understand the Dhamma taught by the Buddha, it is this very same
+knowing that runs on and wanders on, and not another.'
 
-"Yes, reverend," the bhikkhu Sāti replied. He went to the Buddha, bowed,
-and sat to one side. The Buddha said to him: "Is it really true, Sāti,
-that you hold this pernicious view: 'As I understand the Buddha's teaching, it
-is this very knowing that roams and transmigrates, not another'?"
+We heard, Bhante: 'This harmful view has arisen, it is said, in the bhikkhu
+named Sāti, the fisherman's son: "As I understand the Dhamma taught by the
+Buddha, it is this very same knowing that runs on and wanders on, and not
+another."'
 
-"It is exactly so, Bhante. As I understand the Buddha's teaching, it is this
-very knowing that roams and transmigrates, not another."
+Then, Bhante, we went to the bhikkhu Sāti, the fisherman's son, and said to him:
+'Is it true, friend Sāti, that this harmful view has arisen in you: "As I
+understand the Dhamma taught by the Buddha, it is this very same knowing that
+runs on and wanders on, and not another"?'
 
-"What knowing, Sāti?"
+When this was said, Bhante, the bhikkhu Sāti, the fisherman's son, said to us:
+'Exactly so, friends. As I understand the Dhamma taught by the Buddha, it is
+this very same knowing that runs on and wanders on, and not another.'
 
-"Bhante, this same knowing speaks and knows. It experiences the results
-of wholesome and unwholesome actions here and there."
+Then, Bhante, wanting to turn the bhikkhu Sāti, the fisherman's son, away from
+this harmful view, we pressed him, pushed him, and questioned him: 'Do not say
+that, friend Sāti. Do not misrepresent the Buddha. It is not good to
+misrepresent the Buddha. The Buddha would not say that. In many ways, friend
+Sāti, the Buddha has said that knowing arises dependently. Without a condition,
+knowing does not come to be.'
 
-"Stupid man, who on earth have you ever known me to teach in that way? Stupid
-man, have I not said in many ways that knowing is dependently arisen? Without a
-condition there is no arising of knowing. But you, stupid man, by your wrong
-grasp, misrepresent me, harm yourself, and accumulate much demerit. That will
-be for your long-lasting harm and dissatisfaction."
+But, Bhante, the bhikkhu Sāti, the fisherman's son, even when we pressed him,
+pushed him, and questioned him like this, held firmly to that same harmful view,
+clung to it, insisted on it, and said: 'Exactly so, friends. As I understand the
+Dhamma taught by the Buddha, it is this very same knowing that runs on and
+wanders on, and not another.'
 
-Then the Buddha said to the bhikkhus: "What do you think, bhikkhus? Has
-this bhikkhu Sāti kindled even a spark of warmth in this teaching and
-training?"
+Since we were not able, Bhante, to turn the bhikkhu Sāti, the fisherman's son,
+away from this harmful view, we are telling this matter to the Buddha."
 
-"How could he, Bhante? He has not."
+Then the Buddha addressed a certain bhikkhu: "Come, bhikkhu. In my name, call
+the bhikkhu Sāti, the fisherman's son: 'The Teacher calls you, friend Sāti.'"
 
-When this was said, the bhikkhu Sāti sat silent, abashed, shoulders drooping,
-downcast, dejected, unable to respond.
+"Yes, Bhante," that bhikkhu replied to the Buddha. He went to the bhikkhu Sāti,
+the fisherman's son, and said to him: "The Teacher calls you, friend Sāti."
 
-Knowing this, the Buddha said to him: "Stupid man, you will be known by your
-own pernicious view. I will now question the bhikkhus about this."
+"Yes, friend," the bhikkhu Sāti, the fisherman's son, replied to that bhikkhu.
+He went to the Buddha, bowed, and sat down to one side. As he was sitting to one
+side, the Buddha said to him:
+
+"Is it true, Sāti, that this harmful view has arisen in you: 'As I understand
+the Dhamma taught by the Buddha, it is this very same knowing that runs on and
+wanders on, and not another'?"
+
+"Exactly so, Bhante. As I understand the Dhamma taught by the Buddha, it is this
+very same knowing that runs on and wanders on, and not another."
+
+"Which knowing is that, Sāti?"
+
+"Bhante, it is this one that speaks and feels, and that experiences here and
+there the results of good and harmful actions."
+
+"Stupid man, to whom have you ever known me to teach the Dhamma like that?
+Stupid man, have I not said in many ways that knowing arises dependently?
+Without a condition, knowing does not come to be. But you, stupid man, with your
+own wrong grasp, misrepresent us, dig yourself up, and make much harm for
+yourself. That, stupid man, will lead to your harm and dissatisfaction for a
+long time."
+
+Then the Buddha addressed the bhikkhus: "What do you think, bhikkhus? Has this
+bhikkhu Sāti, the fisherman's son, made even a spark of warmth in this Dhamma
+and training?"
+
+"How could he, Bhante? No, Bhante."
+
+When this was said, the bhikkhu Sāti, the fisherman's son, sat silent, ashamed,
+with drooping shoulders and lowered head, brooding, and with nothing to say.
+
+Then the Buddha, knowing that the bhikkhu Sāti, the fisherman's son, was silent,
+ashamed, with drooping shoulders and lowered head, brooding, and with nothing to
+say, said to him: "Stupid man, you will be known by this harmful view of your
+own. Here I will question the bhikkhus."
 
 ### Knowing Named by Its Condition
 
-Then the Buddha said to the bhikkhus: "Bhikkhus, do you understand my
-teaching as this bhikkhu Sāti does — when he misrepresents me by his wrong
-grasp, harms himself, and accumulates much demerit?"
+Then the Buddha addressed the bhikkhus: "Bhikkhus, do you too understand the
+Dhamma I have taught in the way this bhikkhu Sāti, the fisherman's son, does,
+when with his own wrong grasp he misrepresents us, digs himself up, and makes
+much harm for himself?"
 
-"No, Bhante. In many ways the Buddha has told us that knowing is
-dependently arisen. Without a condition there is no arising of knowing."
+"No, Bhante. In many ways the Buddha has said that knowing arises dependently.
+Without a condition, knowing does not come to be."
 
-"Good, good, bhikkhus! It is good that you understand my teaching in this way.
-In many ways I have told you that knowing is dependently arisen. Without a
-condition there is no arising of knowing. But still this bhikkhu Sāti
-misrepresents me by his wrong grasp, harms himself, and accumulates much
-demerit. That will be for his long-lasting harm and dissatisfaction.
+"Good, good, bhikkhus! It is good that you understand the Dhamma I have taught
+in this way. In many ways I have said that knowing arises dependently. Without a
+condition, knowing does not come to be. But this bhikkhu Sāti, the fisherman's
+son, with his own wrong grasp, misrepresents us, digs himself up, and makes much
+harm for himself. That will lead to this stupid man's harm and dissatisfaction
+for a long time.
 
-Bhikkhus, whatever knowing arises depending on a condition, it is reckoned by
-that very condition. Knowing that arises in dependence on eye and sights is
-reckoned as eye-knowing. Knowing that arises in dependence on ear and sounds is
-reckoned as ear-knowing. Knowing that arises in dependence on nose and smells
-is reckoned as nose-knowing. Knowing that arises in dependence on tongue and
-tastes is reckoned as tongue-knowing. Knowing that arises in dependence on body
-and touches is reckoned as body-knowing. Knowing that arises in dependence on
-thinking mind and ideas is reckoned as mind-knowing.
+Bhikkhus, knowing is named by whatever condition it arises dependent on. Knowing
+that arises dependent on the eye and visible forms is named eye-knowing. Knowing
+that arises dependent on the ear and sounds is named ear-knowing. Knowing that
+arises dependent on the nose and smells is named nose-knowing. Knowing that
+arises dependent on the tongue and tastes is named tongue-knowing. Knowing that
+arises dependent on the body and tangibles is named body-knowing. Knowing that
+arises dependent on the mind and things is named mind-knowing.
 
-It is like fire. Whatever fire burns depending on a condition, it is reckoned
-by that very condition. A fire that burns in dependence on logs is reckoned as
-a log-fire. A fire that burns in dependence on kindling-chips is reckoned as a
-kindling-chip-fire. A fire that burns in dependence on grass is reckoned as a
-grass-fire. A fire that burns in dependence on cow-dung is reckoned as a
-cow-dung-fire. A fire that burns in dependence on husks is reckoned as a
-husk-fire. A fire that burns in dependence on rubbish is reckoned as a
-rubbish-fire.
+Just as fire, bhikkhus, is named by whatever condition it burns dependent on.
+Fire that burns dependent on logs is named a log fire. Fire that burns dependent
+on wood chips is named a wood-chip fire. Fire that burns dependent on grass is
+named a grass fire. Fire that burns dependent on cow dung is named a cow-dung
+fire. Fire that burns dependent on husks is named a husk fire. Fire that burns
+dependent on rubbish is named a rubbish fire.
 
-In the same way, bhikkhus, whatever knowing arises depending on a condition, it
-is reckoned by that very condition. Knowing that arises in dependence on eye
-and sights is reckoned as eye-knowing. Knowing that arises in dependence on ear
-and sounds is reckoned as ear-knowing. Knowing that arises in dependence on
-nose and smells is reckoned as nose-knowing. Knowing that arises in dependence
-on tongue and tastes is reckoned as tongue-knowing. Knowing that arises in
-dependence on body and touches is reckoned as body-knowing. Knowing that arises
-in dependence on thinking mind and ideas is reckoned as mind-knowing.
+In the same way, bhikkhus, knowing is named by whatever condition it arises
+dependent on. Knowing that arises dependent on the eye and visible forms is
+named eye-knowing. Knowing that arises dependent on the ear and sounds is named
+ear-knowing. Knowing that arises dependent on the nose and smells is named
+nose-knowing. Knowing that arises dependent on the tongue and tastes is named
+tongue-knowing. Knowing that arises dependent on the body and tangibles is named
+body-knowing. Knowing that arises dependent on the mind and things is named
+mind-knowing."
 
 ### What Has Come to Be
 
-Do you see, bhikkhus, that this has come to be?"
+"Do you see, bhikkhus: 'This has come to be'?"
 
 "Yes, Bhante."
 
-"Do you see that it arose from nutriment?"
+"Do you see, bhikkhus: 'It comes to be from that nutriment'?"
 
 "Yes, Bhante."
 
-"Do you see that when that nutriment ceases, what has come to be is subject to
-quenching?"
+"Do you see, bhikkhus: 'With the quenching of that nutriment, what has come to
+be is subject to quenching'?"
 
 "Yes, Bhante."
 
-"Does doubt arise in someone who is uncertain whether this has come to be?"
+"When someone is uncertain, bhikkhus, thinking: 'This has perhaps not come to
+be', does doubt arise?"
 
 "Yes, Bhante."
 
-"Does doubt arise in someone who is uncertain whether it arose from nutriment?"
+"When someone is uncertain, bhikkhus, thinking: 'It perhaps does not come to be
+from that nutriment', does doubt arise?"
 
 "Yes, Bhante."
 
-"Does doubt arise in someone who is uncertain whether, when that nutriment
-ceases, what has come to be is subject to quenching?"
+"When someone is uncertain, bhikkhus, thinking: 'With the quenching of that
+nutriment, what has come to be is perhaps not subject to quenching', does doubt
+arise?"
 
 "Yes, Bhante."
 
-"Is doubt given up in someone who sees clearly with right discernment that this
-has come to be?"
+"When someone sees with right discernment, bhikkhus, as it has come to be: 'This
+has come to be', is their doubt given up?"
 
 "Yes, Bhante."
 
-"Is doubt given up in someone who sees clearly with right discernment that it
-arose from nutriment?"
+"When someone sees with right discernment, bhikkhus, as it has come to be: 'It
+comes to be from that nutriment', is their doubt given up?"
 
 "Yes, Bhante."
 
-"Is doubt given up in someone who sees clearly with right discernment that when
-that nutriment ceases, what has come to be is subject to quenching?"
+"When someone sees with right discernment, bhikkhus, as it has come to be: 'With
+the quenching of that nutriment, what has come to be is subject to quenching',
+is their doubt given up?"
 
 "Yes, Bhante."
 
-"Are you without doubt, bhikkhus, as to whether this has come to be?"
+"'This has come to be': are you free from doubt about this, bhikkhus?"
 
 "Yes, Bhante."
 
-"Are you without doubt as to whether it arose from nutriment?"
+"'It comes to be from that nutriment': are you free from doubt about this,
+bhikkhus?"
 
 "Yes, Bhante."
 
-"Are you without doubt as to whether, when that nutriment ceases, what has
-come to be is subject to quenching?"
+"'With the quenching of that nutriment, what has come to be is subject to
+quenching': are you free from doubt about this, bhikkhus?"
 
 "Yes, Bhante."
 
-"Have you truly seen clearly with right discernment that this has come to be?"
+"'This has come to be': have you seen this well with right discernment,
+bhikkhus, as it has come to be?"
 
 "Yes, Bhante."
 
-"Have you truly seen clearly with right discernment that it arose from
-nutriment?"
+"'It comes to be from that nutriment': have you seen this well with right
+discernment, bhikkhus, as it has come to be?"
 
 "Yes, Bhante."
 
-"Have you truly seen clearly with right discernment that when that nutriment
-ceases, what has come to be is subject to quenching?"
+"'With the quenching of that nutriment, what has come to be is subject to
+quenching': have you seen this well with right discernment, bhikkhus, as it has
+come to be?"
 
 "Yes, Bhante."
 
-"Bhikkhus, if you were to cling to, dally with, treasure, and treat as your
-own this view — so pure, so bright as it is — would you understand the teaching
-shown as like a raft, for crossing over, not for holding on?"
+"Bhikkhus, if you were to cling to this view, so pure and so bright, if you were
+to cherish it, treasure it, and treat it as your own, would you understand the
+Dhamma I have taught as like a raft, for crossing over, not for holding on?"
 
 "No, Bhante."
 
-"And if you were not to cling to, dally with, treasure, or treat as your own
-this view — so pure, so bright as it is — would you understand the teaching
-shown as like a raft, for crossing over, not for holding on?"
+"Bhikkhus, if you were not to cling to this view, so pure and so bright, if you
+were not to cherish it, not to treasure it, and not to treat it as your own,
+would you understand the Dhamma I have taught as like a raft, for crossing over,
+not for holding on?"
 
 "Yes, Bhante."
 
 ### The Four Nutriments
 
-"Bhikkhus, there are four nutriments that sustain beings that have come to be
-and support those seeking to come to be. What four? Edible-food nutriment,
-whether coarse or subtle; contact nutriment is the second; mental-intention
-nutriment is the third; knowing nutriment is the fourth.
+"There are these four nutriments, bhikkhus, for the maintenance of beings that
+have come to be, or for the support of those seeking to come to be. What four?
+Edible food, coarse or subtle, is the first, contact is the second, mental
+intention is the third, and knowing is the fourth.
 
-### The Arising Chain
+And these four nutriments, bhikkhus: what is their source, what is their origin,
+what are they born from, what are they produced from? Ignorant wanting is their
+source, ignorant wanting is their origin. They are born from ignorant wanting
+and produced from ignorant wanting.
 
-And these four nutriments, bhikkhus — what is their source? What is their
-origin? What are they born from? What produces them?
+And this ignorant wanting, bhikkhus: what is its source, what is its origin,
+what is it born from, what is it produced from? Feeling is its source, feeling
+is its origin. It is born from feeling and produced from feeling.
 
-Ignorant wanting is their source, ignorant wanting is their origin; they are
-born from ignorant wanting, and ignorant wanting produces them.
+And this feeling, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? Contact is its source, contact is its
+origin. It is born from contact and produced from contact.
 
-And this ignorant wanting, bhikkhus — what is its source? What is its origin?
-What is it born from? What produces it?
+And this contact, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? The six sense gates are its source, the six
+sense gates are its origin. It is born from the six sense gates and produced
+from the six sense gates.
 
-Feeling is its source, feeling is its origin; it is born from
-feeling, and feeling produces it.
+And these six sense gates, bhikkhus: what is their source, what is their origin,
+what are they born from, what are they produced from? Name-and-form is their
+source, name-and-form is their origin. They are born from name-and-form and
+produced from name-and-form.
 
-And this feeling, bhikkhus — what is its source? What is its origin?
-What is it born from? What produces it?
+And this name-and-form, bhikkhus: what is its source, what is its origin, what
+is it born from, what is it produced from? Knowing is its source, knowing is its
+origin. It is born from knowing and produced from knowing.
 
-Contact is its source, contact is its origin; it is born from contact, and
-contact produces it.
+And this knowing, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? Putting things together is its source,
+putting things together is its origin. It is born from putting things together
+and produced from putting things together.
 
-And this contact, bhikkhus — what is its source? What is its origin? What is it
-born from? What produces it?
+And this putting things together, bhikkhus: what is its source, what is its
+origin, what is it born from, what is it produced from? Ignorance is its source,
+ignorance is its origin. It is born from ignorance and produced from ignorance.
 
-The six sense gates are its source, the six sense gates are its origin; it is
-born from the six sense gates, and the six sense gates produce it.
+### How Dissatisfaction Arises
 
-And these six sense gates, bhikkhus — what is their source? What is their
-origin? What are they born from? What produces them?
+"So, bhikkhus, ignorance is the condition for putting things together.
 
-Name-and-form is their source, name-and-form is their origin; they are born
-from name-and-form, and name-and-form produces them.
+Putting things together is the condition for knowing.
 
-And this name-and-form, bhikkhus — what is its source? What is its origin? What
-is it born from? What produces it?
+Knowing is the condition for name-and-form.
 
-Knowing is its source, knowing is its origin; it is born from knowing, and
-knowing produces it.
+Name-and-form is the condition for the six sense gates.
 
-And this knowing, bhikkhus — what is its source? What is its origin? What is it
-born from? What produces it?
+The six sense gates are the condition for contact.
 
-Putting things together is its source, putting things together is its origin;
-it is born from putting things together, and putting things together produces
-it.
+Contact is the condition for feeling.
 
-And this putting things together, bhikkhus — what is its source? What is its
-origin? What is it born from? What produces it?
+Feeling is the condition for ignorant wanting.
 
-Ignorance is its source, ignorance is its origin; it is born from ignorance,
-and ignorance produces it.
+Ignorant wanting is the condition for grasping.
 
-So, bhikkhus:
+Grasping is the condition for becoming.
+
+Becoming is the condition for birth.
+
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
+
+That is how this whole heap of dissatisfaction comes to arise.
+
+'Birth is the condition for aging and dying': that is what was said. Is birth
+the condition for aging and dying, bhikkhus, or not, or how is it here?"
+
+"Birth is the condition for aging and dying, Bhante. That is how it is for us
+here: 'Birth is the condition for aging and dying.'"
+
+"'Becoming is the condition for birth': that is what was said. Is becoming the
+condition for birth, bhikkhus, or not, or how is it here?"
+
+"Becoming is the condition for birth, Bhante. That is how it is for us here:
+'Becoming is the condition for birth.'"
+
+"'Grasping is the condition for becoming': that is what was said. Is grasping
+the condition for becoming, bhikkhus, or not, or how is it here?"
+
+"Grasping is the condition for becoming, Bhante. That is how it is for us here:
+'Grasping is the condition for becoming.'"
+
+"'Ignorant wanting is the condition for grasping': that is what was said. Is
+ignorant wanting the condition for grasping, bhikkhus, or not, or how is it
+here?"
+
+"Ignorant wanting is the condition for grasping, Bhante. That is how it is for
+us here: 'Ignorant wanting is the condition for grasping.'"
+
+"'Feeling is the condition for ignorant wanting': that is what was said. Is
+feeling the condition for ignorant wanting, bhikkhus, or not, or how is it
+here?"
+
+"Feeling is the condition for ignorant wanting, Bhante. That is how it is for us
+here: 'Feeling is the condition for ignorant wanting.'"
+
+"'Contact is the condition for feeling': that is what was said. Is contact the
+condition for feeling, bhikkhus, or not, or how is it here?"
+
+"Contact is the condition for feeling, Bhante. That is how it is for us here:
+'Contact is the condition for feeling.'"
+
+"'The six sense gates are the condition for contact': that is what was said. Are
+the six sense gates the condition for contact, bhikkhus, or not, or how is it
+here?"
+
+"The six sense gates are the condition for contact, Bhante. That is how it is
+for us here: 'The six sense gates are the condition for contact.'"
+
+"'Name-and-form is the condition for the six sense gates': that is what was
+said. Is name-and-form the condition for the six sense gates, bhikkhus, or not,
+or how is it here?"
+
+"Name-and-form is the condition for the six sense gates, Bhante. That is how it
+is for us here: 'Name-and-form is the condition for the six sense gates.'"
+
+"'Knowing is the condition for name-and-form': that is what was said. Is knowing
+the condition for name-and-form, bhikkhus, or not, or how is it here?"
+
+"Knowing is the condition for name-and-form, Bhante. That is how it is for us
+here: 'Knowing is the condition for name-and-form.'"
+
+"'Putting things together is the condition for knowing': that is what was said.
+Is putting things together the condition for knowing, bhikkhus, or not, or how
+is it here?"
+
+"Putting things together is the condition for knowing, Bhante. That is how it is
+for us here: 'Putting things together is the condition for knowing.'"
+
+"'Ignorance is the condition for putting things together': that is what was
+said. Is ignorance the condition for putting things together, bhikkhus, or not,
+or how is it here?"
+
+"Ignorance is the condition for putting things together, Bhante. That is how it
+is for us here: 'Ignorance is the condition for putting things together.'"
+
+"Good, bhikkhus. So you say this, bhikkhus, and I too say this: 'When this is,
+this comes to be; from the arising of this, this arises.' That is:
 
 Ignorance is the condition for putting things together.
+
 Putting things together is the condition for knowing.
+
 Knowing is the condition for name-and-form.
+
 Name-and-form is the condition for the six sense gates.
+
 The six sense gates are the condition for contact.
+
 Contact is the condition for feeling.
+
 Feeling is the condition for ignorant wanting.
+
 Ignorant wanting is the condition for grasping.
+
 Grasping is the condition for becoming.
+
 Becoming is the condition for birth.
-Birth is the condition for aging and dying, sorrow, lamentation, pain,
-distress, and despair to arise.
 
-This is how this entire mass of dissatisfaction originates.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair.
 
-'Birth is the condition for aging and dying' — that is what was said.
-Bhikkhus, is birth indeed the condition for aging and dying, or not?"
+That is how this whole heap of dissatisfaction comes to arise.
 
-"Birth is the condition for aging and dying, Bhante. That is how it stands
-here."
+### How Dissatisfaction Quenches
 
-"'Becoming is the condition for birth.' Is becoming indeed the condition for
-birth, or not?"
+"But when ignorance completely fades and quenches, putting things together
+quenches.
 
-"Becoming is the condition for birth, Bhante. That is how it stands here."
+When putting things together quenches, knowing quenches.
 
-"'Grasping is the condition for becoming.' Is grasping indeed
-the condition for becoming, or not?"
+When knowing quenches, name-and-form quenches.
 
-"Grasping is the condition for becoming, Bhante. That is how it stands
-here."
+When name-and-form quenches, the six sense gates quench.
 
-"'Ignorant wanting is the condition for grasping.' Is ignorant wanting
-indeed the condition for grasping, or not?"
+When the six sense gates quench, contact quenches.
 
-"Ignorant wanting is the condition for grasping, Bhante. That is how
-it stands here."
+When contact quenches, feeling quenches.
 
-"'Feeling is the condition for ignorant wanting.' Is feeling
-indeed the condition for ignorant wanting, or not?"
+When feeling quenches, ignorant wanting quenches.
 
-"Feeling is the condition for ignorant wanting, Bhante. That is how it
-stands here."
+When ignorant wanting quenches, grasping quenches.
 
-"'Contact is the condition for feeling.' Is contact indeed the condition
-for feeling, or not?"
+When grasping quenches, becoming quenches.
 
-"Contact is the condition for feeling, Bhante. That is how it stands
-here."
+When becoming quenches, birth quenches.
 
-"'The six sense gates are the condition for contact.' Are the six sense gates
-indeed the condition for contact, or not?"
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
-"The six sense gates are the condition for contact, Bhante. That is how it
-stands here."
+That is how this whole heap of dissatisfaction quenches.
 
-"'Name-and-form is the condition for the six sense gates.' Is name-and-form
-indeed the condition for the six sense gates, or not?"
+'When birth quenches, aging and dying quench': that is what was said. When birth
+quenches, do aging and dying quench, bhikkhus, or not, or how is it here?"
 
-"Name-and-form is the condition for the six sense gates, Bhante. That is how
-it stands here."
+"When birth quenches, aging and dying quench, Bhante. That is how it is for us
+here: 'When birth quenches, aging and dying quench.'"
 
-"'Knowing is the condition for name-and-form.' Is knowing indeed the condition
-for name-and-form, or not?"
+"'When becoming quenches, birth quenches': that is what was said. When becoming
+quenches, does birth quench, bhikkhus, or not, or how is it here?"
 
-"Knowing is the condition for name-and-form, Bhante. That is how it stands
-here."
+"When becoming quenches, birth quenches, Bhante. That is how it is for us here:
+'When becoming quenches, birth quenches.'"
 
-"'Putting things together is the condition for knowing.' Is putting things
-together indeed the condition for knowing, or not?"
+"'When grasping quenches, becoming quenches': that is what was said. When
+grasping quenches, does becoming quench, bhikkhus, or not, or how is it here?"
 
-"Putting things together is the condition for knowing, Bhante. That is how it
-stands here."
+"When grasping quenches, becoming quenches, Bhante. That is how it is for us
+here: 'When grasping quenches, becoming quenches.'"
 
-"'Ignorance is the condition for putting things together.' Is ignorance indeed
-the condition for putting things together, or not?"
+"'When ignorant wanting quenches, grasping quenches': that is what was said.
+When ignorant wanting quenches, does grasping quench, bhikkhus, or not, or how
+is it here?"
 
-"Ignorance is the condition for putting things together, Bhante. That is how
-it stands here."
+"When ignorant wanting quenches, grasping quenches, Bhante. That is how it is
+for us here: 'When ignorant wanting quenches, grasping quenches.'"
 
-"Well said, bhikkhus! Both you and I say this. When this exists, this comes to
-be; from the arising of this, this arises — that is:
+"'When feeling quenches, ignorant wanting quenches': that is what was said. When
+feeling quenches, does ignorant wanting quench, bhikkhus, or not, or how is it
+here?"
 
-Ignorance is the condition for putting things together.
-Putting things together is the condition for knowing.
-Knowing is the condition for name-and-form.
-Name-and-form is the condition for the six sense gates.
-The six sense gates are the condition for contact.
-Contact is the condition for feeling.
-Feeling is the condition for ignorant wanting.
-Ignorant wanting is the condition for grasping.
-Grasping is the condition for becoming.
-Becoming is the condition for birth.
-Birth is the condition for aging and dying, sorrow, lamentation, pain,
-distress, and despair to arise.
+"When feeling quenches, ignorant wanting quenches, Bhante. That is how it is for
+us here: 'When feeling quenches, ignorant wanting quenches.'"
 
-This is how this entire mass of dissatisfaction originates.
+"'When contact quenches, feeling quenches': that is what was said. When contact
+quenches, does feeling quench, bhikkhus, or not, or how is it here?"
 
-### The Quenching Chain
+"When contact quenches, feeling quenches, Bhante. That is how it is for us here:
+'When contact quenches, feeling quenches.'"
 
-With the remainderless fading and quenching of ignorance, putting things
-together ceases. With the quenching of putting things together, knowing ceases.
-With the quenching of knowing, name-and-form ceases. With the quenching of
-name-and-form, the six sense gates cease. With the quenching of the six sense
-gates, contact ceases. With the quenching of contact, feeling ceases.
-With the quenching of feeling, ignorant wanting ceases. With the
-quenching of ignorant wanting, grasping ceases. With the quenching of
-grasping, becoming ceases. With the quenching of becoming, birth
-ceases. With the quenching of birth, aging and dying, sorrow, lamentation,
-pain, distress, and despair cease.
+"'When the six sense gates quench, contact quenches': that is what was said.
+When the six sense gates quench, does contact quench, bhikkhus, or not, or how
+is it here?"
 
-This is how this entire mass of dissatisfaction ceases.
+"When the six sense gates quench, contact quenches, Bhante. That is how it is
+for us here: 'When the six sense gates quench, contact quenches.'"
 
-'When birth ceases, aging and dying cease' — that is what was said.
-Bhikkhus, when birth ceases, do aging and dying cease, or not?"
+"'When name-and-form quenches, the six sense gates quench': that is what was
+said. When name-and-form quenches, do the six sense gates quench, bhikkhus, or
+not, or how is it here?"
 
-"When birth ceases, aging and dying cease, Bhante. That is how it stands
-here."
+"When name-and-form quenches, the six sense gates quench, Bhante. That is how it
+is for us here: 'When name-and-form quenches, the six sense gates quench.'"
 
-"'When becoming ceases, birth ceases.' When becoming ceases, does birth cease,
-or not?"
+"'When knowing quenches, name-and-form quenches': that is what was said. When
+knowing quenches, does name-and-form quench, bhikkhus, or not, or how is it
+here?"
 
-"When becoming ceases, birth ceases, Bhante. That is how it stands here."
+"When knowing quenches, name-and-form quenches, Bhante. That is how it is for us
+here: 'When knowing quenches, name-and-form quenches.'"
 
-"'When grasping ceases, becoming ceases.' When grasping
-ceases, does becoming cease, or not?"
+"'When putting things together quenches, knowing quenches': that is what was
+said. When putting things together quenches, does knowing quench, bhikkhus, or
+not, or how is it here?"
 
-"When grasping ceases, becoming ceases, Bhante. That is how it stands
-here."
+"When putting things together quenches, knowing quenches, Bhante. That is how it
+is for us here: 'When putting things together quenches, knowing quenches.'"
 
-"'When ignorant wanting ceases, grasping ceases.' When ignorant
-wanting ceases, does grasping cease, or not?"
+"'When ignorance quenches, putting things together quenches': that is what was
+said. When ignorance quenches, does putting things together quench, bhikkhus, or
+not, or how is it here?"
 
-"When ignorant wanting ceases, grasping ceases, Bhante. That is how
-it stands here."
+"When ignorance quenches, putting things together quenches, Bhante. That is how
+it is for us here: 'When ignorance quenches, putting things together quenches.'"
 
-"'When feeling ceases, ignorant wanting ceases.' When feeling
-ceases, does ignorant wanting cease, or not?"
+"Good, bhikkhus. So you say this, bhikkhus, and I too say this: 'When this is
+not, this does not come to be; with the quenching of this, this ceases.' That
+is:
 
-"When feeling ceases, ignorant wanting ceases, Bhante. That is how it
-stands here."
+When ignorance quenches, putting things together quenches.
 
-"'When contact ceases, feeling ceases.' When contact ceases, does feeling
-cease, or not?"
+When putting things together quenches, knowing quenches.
 
-"When contact ceases, feeling ceases, Bhante. That is how it stands
-here."
+When knowing quenches, name-and-form quenches.
 
-"'When the six sense gates cease, contact ceases.' When the six sense gates
-cease, does contact cease, or not?"
+When name-and-form quenches, the six sense gates quench.
 
-"When the six sense gates cease, contact ceases, Bhante. That is how it stands
-here."
+When the six sense gates quench, contact quenches.
 
-"'When name-and-form ceases, the six sense gates cease.' When name-and-form
-ceases, do the six sense gates cease, or not?"
+When contact quenches, feeling quenches.
 
-"When name-and-form ceases, the six sense gates cease, Bhante. That is how it
-stands here."
+When feeling quenches, ignorant wanting quenches.
 
-"'When knowing ceases, name-and-form ceases.' When knowing ceases, does
-name-and-form cease, or not?"
+When ignorant wanting quenches, grasping quenches.
 
-"When knowing ceases, name-and-form ceases, Bhante. That is how it stands
-here."
+When grasping quenches, becoming quenches.
 
-"'When putting things together ceases, knowing ceases.' When putting things
-together ceases, does knowing cease, or not?"
+When becoming quenches, birth quenches.
 
-"When putting things together ceases, knowing ceases, Bhante. That is how it
-stands here."
+When birth quenches, aging and dying, sorrow, lamentation, pain, distress, and
+despair quench.
 
-"'When ignorance ceases, putting things together ceases.' When ignorance
-ceases, does putting things together cease, or not?"
-
-"When ignorance ceases, putting things together ceases, Bhante. That is how it
-stands here."
-
-"Well said, bhikkhus! Both you and I say this. When this does not exist, this
-does not come to be; from the quenching of this, this ceases — that is:
-
-With the quenching of ignorance, putting things together ceases.
-With the quenching of putting things together, knowing ceases.
-With the quenching of knowing, name-and-form ceases.
-With the quenching of name-and-form, the six sense gates cease.
-With the quenching of the six sense gates, contact ceases.
-With the quenching of contact, feeling ceases.
-With the quenching of feeling, ignorant wanting ceases.
-With the quenching of ignorant wanting, grasping ceases.
-With the quenching of grasping, becoming ceases.
-With the quenching of becoming, birth ceases.
-With the quenching of birth, aging and dying, sorrow, lamentation, pain,
-distress, and despair cease.
-
-This is how this entire mass of dissatisfaction ceases.
+That is how this whole heap of dissatisfaction quenches.
 
 ### Known and Seen for Yourselves
 
-Knowing and seeing in this way, bhikkhus, would you run back to the past,
-wondering: 'Did we exist in past time? Did we not? What were we in past time?
-How were we? After being what, what did we become?'"
+"Knowing like this and seeing like this, bhikkhus, would you run back to the
+past: 'Were we in the past? Were we not in the past? What were we in the past?
+How were we in the past? After being what, what were we in the past?'"
 
 "No, Bhante."
 
-"Would you run forward to the future, wondering: 'Will we exist in future time?
-Will we not? What will we be? How will we be? After being what, what will we
-become?'"
+"Knowing like this and seeing like this, bhikkhus, would you run ahead to the
+future: 'Will we be in the future? Will we not be in the future? What will we be
+in the future? How will we be in the future? After being what, what will we be
+in the future?'"
 
 "No, Bhante."
 
-"Would you be uncertain about the present, wondering: 'Am I? Am I not? What
-am I? How am I? This being — where has it come from? Where will it go?'"
+"Knowing like this and seeing like this, bhikkhus, would you now be uncertain
+within yourselves about the present: 'Am I? Am I not? What am I? How am I? Where
+has this being come from? Where will it go?'"
 
 "No, Bhante."
 
-"Would you say: 'Our teacher is venerable — we speak out of reverence for our
-teacher'?"
+"Knowing like this and seeing like this, bhikkhus, would you say: 'The Teacher
+is respected by us, and we say this out of respect for the Teacher'?"
 
 "No, Bhante."
 
-"Would you say: 'The renunciant says this — and we speak as we do because it is
-what the renunciant says'?"
+"Knowing like this and seeing like this, bhikkhus, would you say: 'The
+renunciant said this, and we say this because of the renunciant'?"
 
 "No, Bhante."
 
-"Would you seek out another teacher?"
+"Knowing like this and seeing like this, bhikkhus, would you look to another
+teacher?"
 
 "No, Bhante."
 
-"Would you return to the observances and auspicious rites of the various
-renunciants and brahmins as something essential?"
+"Knowing like this and seeing like this, bhikkhus, would you go back to the
+observances, the excitements, and the omens of the many renunciants and
+brahmins, taking them as the essence?"
 
 "No, Bhante."
 
-"Are you not speaking only of what you have yourselves known, yourselves seen,
-yourselves realized?"
+"Bhikkhus, do you not say only what you have known for yourselves, seen for
+yourselves, and understood for yourselves?"
 
 "Yes, Bhante."
 
-"Well said, bhikkhus! You have been guided by me with this teaching that is
-apparent in the present life, immediately effective, inviting inspection,
-leading inward — to be known for themselves by those with discernment. When I
-said that this teaching is apparent in the present life, immediately effective,
-inviting inspection, leading inward — to be known for themselves by those with
-discernment — it is this that I was referring to.
+"Good, bhikkhus. You have been led by me, bhikkhus, with this Dhamma that is
+visible here and now, timeless, inviting you to come and see, leading onward, to
+be known personally by the wise. 'This Dhamma, bhikkhus, is visible here and
+now, timeless, inviting you to come and see, leading onward, to be known
+personally by the wise': that is what was said, and this is why it was said.
 
-### How a Being Is Conceived
+### How a Child Is Conceived
 
-Bhikkhus, when three things come together, there is the descent of an embryo.
-Here, mother and father come together, but the mother is not in her fertile
-period and the gandhabba is not present — no descent of an embryo occurs.
-Here, mother and father come together and the mother is in her fertile period,
-but the gandhabba is not present — no descent of an embryo occurs. But when
-mother and father come together, the mother is in her fertile period, and the
-gandhabba is present — these three things coming together make for the descent
-of an embryo.
+"Bhikkhus, conception happens when three things come together. Here, the mother
+and father come together, but it is not the mother's fertile time, and the
+gandhabba is not present. Then conception does not happen yet.
 
-The mother carries that embryo in her womb for nine or ten months with great
-difficulty, bearing a heavy burden. After nine or ten months, the mother gives
-birth with great difficulty, bearing a heavy burden. She then nourishes the
-newborn with her own blood — for in the training of the noble ones, mother's
-milk is regarded as blood.
+Here, the mother and father come together, and it is the mother's fertile time,
+but the gandhabba is not present. Then conception does not happen yet.
+
+But when, bhikkhus, the mother and father come together, and it is the mother's
+fertile time, and the gandhabba is present, then conception happens, because
+these three things come together.
+
+Then, bhikkhus, for nine or ten months the mother carries the child in her womb
+with great worry, as a heavy burden. After nine or ten months, bhikkhus, the
+mother gives birth with great worry, as a heavy burden. When the child is born,
+she feeds it with her own blood. For in the noble discipline, bhikkhus, mother's
+milk is called blood.
 
 ### The Ordinary Course
 
-That boy grows up and his faculties mature. He plays the games that boys play:
-toy plows, tipcat, handstands, pinwheels, toy measures, toy carts, toy bows.
+"That boy, bhikkhus, grows up and his faculties mature. He plays the games that
+boys play: toy plows, tipcat, somersaults, pinwheels, toy measures, toy carts,
+and toy bows.
 
-That boy grows up and his faculties mature further. He amuses himself,
-furnished with the five strands of sensual pleasure: sights cognized by the
-eye that are desired, agreeable, pleasing, of a pleasant nature, connected to
-sensual pleasure, arousing; sounds cognized by the ear... smells cognized by
-the nose... tastes cognized by the tongue... touches cognized by the body that
-are desired, agreeable, pleasing, of a pleasant nature, connected to sensual
-pleasure, arousing.
+That boy, bhikkhus, grows up and his faculties mature. Supplied and equipped
+with the five strands of sensuality, he enjoys himself with:
 
-When he sees a sight with his eyes, he is drawn toward what is pleasing and
-repelled by what is displeasing. He lives with remembering of the body
-unestablished, with a diminished heart. He does not truly understand
-that release of heart and release through discernment where those arisen bad,
-unwholesome qualities cease without remainder.
+- visible forms known by the eye that are wished for, loved, agreeable,
+  delightful, charming, and bound up with sensuality
+- sounds known by the ear that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- smells known by the nose that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tastes known by the tongue that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
+- tangibles known by the body that are wished for, loved, agreeable, delightful,
+  charming, and bound up with sensuality
 
-Being full of favoring and opposing in this way, whatever feeling he experiences
-— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
-clinging to it. From this, relishing arises. The relishing of feeling — that is
-grasping. Grasping is the condition for becoming. Becoming is the condition for
-birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
-pain, distress, and despair. This is how this entire mass of dissatisfaction
-originates.
+When seeing a visible form with the eye, he feels passion for visible forms that
+are agreeable, and he feels aversion to visible forms that are disagreeable. He
+lives with remembering of the body not established and with a limited heart. He
+does not discern, as it has come to be, that release of heart and release
+through discernment where those harmful, unwholesome qualities cease without
+remainder.
 
-When he hears a sound with his ears... when he smells a smell with his nose...
-when he tastes a taste with his tongue... when he feels a touch with his
-body... when he cognizes an idea with his thinking mind, he is drawn toward
-what is pleasing and repelled by what is displeasing. He lives with remembering
-of the body unestablished, with a diminished heart. He does not truly
-understand that release of heart and release through discernment where those
-arisen bad, unwholesome qualities cease without remainder.
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
 
-Being full of favoring and opposing in this way, whatever feeling he experiences
-— pleasant, unpleasant, or neither — he approves of it, welcomes it, keeps
-clinging to it. From this, relishing arises. The relishing of feeling — that is
-grasping. Grasping is the condition for becoming. Becoming is the condition for
-birth. Birth is the condition for aging and dying, and for sorrow, lamentation,
-pain, distress, and despair. This is how this entire mass of dissatisfaction
-originates.
+When hearing a sound with the ear, he feels passion for sounds that are
+agreeable, and he feels aversion to sounds that are disagreeable. He lives with
+remembering of the body not established and with a limited heart. He does not
+discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
+
+When smelling a smell with the nose, he feels passion for smells that are
+agreeable, and he feels aversion to smells that are disagreeable. He lives with
+remembering of the body not established and with a limited heart. He does not
+discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
+
+When tasting a taste with the tongue, he feels passion for tastes that are
+agreeable, and he feels aversion to tastes that are disagreeable. He lives with
+remembering of the body not established and with a limited heart. He does not
+discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
+
+When touching a tangible with the body, he feels passion for tangibles that are
+agreeable, and he feels aversion to tangibles that are disagreeable. He lives
+with remembering of the body not established and with a limited heart. He does
+not discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
+
+When knowing a thing with the mind, he feels passion for things that are
+agreeable, and he feels aversion to things that are disagreeable. He lives with
+remembering of the body not established and with a limited heart. He does not
+discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+Caught in favoring and opposing like this, whatever feeling he feels, pleasant,
+unpleasant, or neither, he delights in that feeling, welcomes it, and keeps
+holding on to it. When he delights in that feeling, welcomes it, and keeps
+holding on to it, relishing arises. Relishing of feelings is grasping. That
+grasping is the condition for becoming. Becoming is the condition for birth.
+Birth is the condition for aging and dying, and for sorrow, lamentation, pain,
+distress, and despair. That is how this whole heap of dissatisfaction comes to
+arise.
 
 ### The Arising of the Tathāgata
 
-Bhikkhus, a Tathāgata arises in the world — an arahant, perfectly and fully
-awakened, accomplished in knowledge and conduct, well-departed, knower of the
-world, unsurpassed guide for those to be tamed, teacher of gods and humans,
-awakened, blessed. He has realized for himself, with direct knowledge, this
-world with its gods, Māras, and Brahmās, this population with its renunciants
-and brahmins, its gods and humans, and he makes it known to others. He teaches a
-Dhamma that is good in the beginning, good in the middle, and good in the end,
-with meaning and with phrasing. He reveals a holy life that is utterly full and
-utterly pure.
+"Here, bhikkhus, a Tathāgata arises in the world, the arahant, the fully
+awakened Buddha, accomplished in knowledge and conduct, holy, knower of the
+world, unsurpassed guide for those fit for training, teacher of gods and humans,
+awakened, blessed.
 
-### Going Forth and the Training
+He has realized for himself with direct knowledge this world with its devas,
+Māras, and Brahmās, this generation with its renunciants and brahmins, its devas
+and humans, and he makes it known. He teaches a Dhamma that is good in the
+beginning, good in the middle, and good in the end, meaningful and well-phrased.
+He reveals a holy life that is completely full and pure.
 
-A householder hears that Dhamma, or a householder's child, or someone born into
-a family. When they hear it, they gain confidence in the Tathāgata. With that
-confidence, they reflect: 'Household life is cramped and dusty; the going-forth
-is wide open. It is not easy for someone living at home to live the holy
-life perfectly full and perfectly pure, like a polished shell. Why not shave
-off hair and beard, put on ochre robes, and go forth from home into
-homelessness?'
+A householder, a householder's child, or someone born in some other family hears
+that Dhamma. Hearing that Dhamma, they gain confidence in the Tathāgata. With
+the confidence they have gained, they reflect: 'Life at home is crowded and
+dusty. Going forth is wide open. It is not easy for someone living at home to
+live the holy life utterly full and utterly pure, as if polished like a shell.
+What if I were to shave off my hair and beard, put on ochre robes, and go forth
+from home into homelessness?'
 
-At some later time they give up a small or large fortune, give up a small or
-large circle of kin, shave off hair and beard, put on ochre robes, and go forth
-from home into homelessness.
+After some time, they give up a small fortune or give up a great fortune, they
+give up a small circle of relatives or give up a great circle of relatives, they
+shave off their hair and beard, put on ochre robes, and go forth from home into
+homelessness.
 
-Once they have gone forth, they take up the training and livelihood of the
-bhikkhus. Abandoning the taking of life, they refrain from taking life — laying
-down the rod and the sword, scrupulous, kind, and full of care for all living
-beings. Abandoning the taking of what is not given, they refrain — taking only
-what is given, expecting only what is given, they live cleanly without stealing.
-Abandoning unchastity, they live the holy life, celibate, set apart, refraining
-from the vulgar act of sex. Abandoning false speech, they refrain — speaking the
-truth, holding to the truth, trustworthy, reliable, not deceiving the world.
-Abandoning divisive speech, they refrain — not repeating here what they heard
-there to divide people, not repeating there what they heard here to divide
-people. They reconcile those who are divided, unite those who are united,
-delighting in harmony, loving harmony, speaking words that promote harmony.
-Abandoning harsh speech, they refrain — they speak in a way that is gentle,
-pleasing to the ear, endearing, going to the heart, gracious, agreeable and
-likable to many. Abandoning idle chatter, they refrain — they speak at the right
-time, speak what is true, speak what is beneficial, speak the Dhamma, speak the
-training; at the right time they say things that are worth treasuring,
-well-reasoned, clearly defined, connected with what is beneficial.
+### Good Habits and Contentment
 
-They refrain from injuring plant life and seeds. They eat at one sitting, not
-at night, refraining from food at the wrong time. They refrain from attending
-shows of dancing, singing, and music. They refrain from adorning and
-beautifying themselves with garlands, fragrance, and cosmetics. They refrain
-from high and luxurious beds. They refrain from accepting gold and silver, raw
-grain, raw meat, women and girls, male and female servants, goats and sheep,
-chickens and pigs, elephants, cattle, horses, and mares, and fields and land.
-They refrain from running errands and carrying messages; from buying and
-selling; from cheating with false weights, metals, and measures; from bribery,
-fraud, deception, and duplicity; from mutilation, murder, abduction, banditry,
-plunder, and violence.
+"When they have gone forth like this, they take up the bhikkhus' training and
+way of life.
 
-They are content with robes to protect the body and almsfood to protect the
-belly. Wherever they go they set out taking only these. Like a bird that flies
-wherever it goes bearing only its wings as its burden — in the same way, a
-bhikkhu is content with robes to protect the body and almsfood to protect the
-belly, and wherever they go they set out taking only these.
+Giving up killing living beings, they refrain from killing living beings. They
+have laid down the rod and laid down the sword. They have conscience and are
+kind, and they live with care for the welfare of all living beings.
 
-Possessed of this entire noble heap of habits, they experience within
-themselves a blameless satisfaction.
+Giving up taking what is not given, they refrain from taking what is not given.
+They take only what is given, expect only what is given, and live without
+stealing, clean in themselves.
+
+Giving up what is not the holy life, they live the holy life. They live apart,
+refraining from sexual activity, the way of village people.
+
+Giving up false speech, they refrain from false speech. They speak the truth and
+hold to the truth. They are reliable and trustworthy, and they do not deceive
+the world.
+
+Giving up divisive speech, they refrain from divisive speech. What they have
+heard here they do not repeat there to divide these people, and what they have
+heard there they do not repeat here to divide those people. They reconcile those
+who are divided and support those who are united. They delight in harmony, love
+harmony, rejoice in harmony, and speak words that make harmony.
+
+Giving up harsh speech, they refrain from harsh speech. They speak words that
+are gentle, pleasing to the ear, affectionate, going to the heart, courteous,
+liked by many, and agreeable to many.
+
+Giving up idle chatter, they refrain from idle chatter. They speak at the right
+time, speak what is so, speak what is beneficial, speak the Dhamma, and speak
+the training. At the right time they speak words worth treasuring, reasoned,
+measured, and beneficial.
+
+They refrain from injuring seeds and plants. They eat one meal a day, they do
+not eat at night, and they refrain from eating at the wrong time. They refrain
+from the following:
+
+- seeing shows of dancing, singing, and music
+- wearing garlands, scents, and makeup, which are for adornment and decoration
+- high and luxurious beds
+- accepting gold and money
+- accepting raw grain
+- accepting raw meat
+- accepting women and girls
+- accepting female and male slaves
+- accepting goats and sheep
+- accepting chickens and pigs
+- accepting elephants, cattle, horses, and mares
+- accepting fields and land
+- running errands and carrying messages
+- buying and selling
+- cheating with weights, cheating with metals, and cheating with measures
+- bribery, fraud, deceit, and trickery
+- mutilation, killing, capture, banditry, plunder, and violence
+
+They are content with a robe to protect the body and with almsfood to support
+the belly. Wherever they go, they set out taking only these along. Just as a
+winged bird, wherever it flies, flies with its wings as its only load, in the
+same way a bhikkhu is content with a robe to protect the body and with almsfood
+to support the belly. Wherever they go, they set out taking only these along.
+
+With this noble heap of habits, they experience blameless satisfaction within.
 
 ### Guarding the Faculties and Clear Knowing
 
-When they see a sight with their eyes, they do not grasp at its features or
-its details. Since, if the faculty of sight were left unrestrained, bad
-unwholesome qualities of coveting and distress would overwhelm them, they
-practice restraint over it — they guard the faculty of sight, they arrive at
-restraint of the faculty of sight.
+"When seeing a visible form with the eye, they do not get caught up in its
+features and details. If the eye-faculty were left unguarded, harmful and
+unwholesome states of coveting and distress would flood in. So they practice
+restraint, guard the eye-faculty, and keep the eye-faculty restrained.
 
-When they hear a sound with their ears... when they smell a smell with their
-nose... when they taste a taste with their tongue... when they feel a touch
-with their body... when they cognize an idea with their thinking mind, they do
-not grasp at its features or its details. Since, if the faculty of thinking
-mind were left unrestrained, bad unwholesome qualities of coveting and distress
-would overwhelm them, they practice restraint over it — they guard the faculty
-of thinking mind, they arrive at restraint of the faculty of thinking mind.
+When hearing a sound with the ear, they do not get caught up in its features and
+details. If the ear-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So they practice restraint, guard the
+ear-faculty, and keep the ear-faculty restrained.
 
-Possessed of this noble restraint of the sense faculties, they experience
-within themselves an unsullied satisfaction.
+When smelling a smell with the nose, they do not get caught up in its features
+and details. If the nose-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So they practice restraint,
+guard the nose-faculty, and keep the nose-faculty restrained.
 
-They act with clear knowing when going forward and returning; when looking
-ahead and aside; when bending and extending the limbs; when wearing the outer
-robe, bowl, and robes; when eating, drinking, chewing, and tasting; when
-urinating and defecating; when walking, standing, sitting, sleeping, waking,
-speaking, and keeping silent.
+When tasting a taste with the tongue, they do not get caught up in its features
+and details. If the tongue-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So they practice restraint,
+guard the tongue-faculty, and keep the tongue-faculty restrained.
 
-Possessed of this entire noble heap of habits, this noble contentment,
-this noble restraint of the sense faculties, and this noble remembering and
-clear knowing, they resort to a secluded dwelling — a wilderness, the foot of
-a tree, a hill, a ravine, a mountain cave, a charnel ground, a forest, the
-open air, a heap of straw.
+When touching a tangible with the body, they do not get caught up in its
+features and details. If the body-faculty were left unguarded, harmful and
+unwholesome states of coveting and distress would flood in. So they practice
+restraint, guard the body-faculty, and keep the body-faculty restrained.
 
-### Abandoning the Hindrances and Entering the Mental Themes
+When knowing a thing with the mind, they do not get caught up in its features
+and details. If the mind-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So they practice restraint,
+guard the mind-faculty, and keep the mind-faculty restrained.
 
-Returning from the alms-round after the meal, they sit down cross-legged, hold
-their body erect, and establish remembering in front.
+With this noble restraint of the faculties, they experience unsullied
+satisfaction within.
 
-Abandoning coveting for the world, they live with a heart rid of
-coveting, cleansing the heart of coveting. Abandoning angry
-thinking and malevolence, they live with a heart free of angry
-thinking, full of care for all living beings, cleansing the heart
-of angry thinking. Abandoning depressive thinking, they live
-rid of depressive thinking, recognizing light, remembering and clearly
-knowing, cleansing the heart of depressive thinking. Abandoning
-anxious thinking, they live unrestless, with the heart inwardly
-at peace, cleansing the heart of anxious thinking. Abandoning
-doubtful thinking, they have crossed beyond uncertainty. They are no
-longer undecided about wholesome qualities, and they cleanse the heart
-of doubtful thinking.
+They act with clear knowing when going forward and coming back. They act with
+clear knowing when looking ahead and looking away. They act with clear knowing
+when bending and stretching. They act with clear knowing when carrying outer
+robe, bowl, and robes. They act with clear knowing when eating, drinking,
+chewing, and tasting. They act with clear knowing when urinating and defecating.
+They act with clear knowing when walking, standing, sitting, falling asleep,
+waking, speaking, and keeping silent.
 
-They have abandoned these five hindrances, the corruptions of the heart
-that weaken discernment. Then, quite secluded from sensuality, secluded from
-unwholesome things, they enter and remain in the first mental theme, with
-thinking and pondering, and with joy and satisfaction born of seclusion.
+### Giving Up the Hindrances and Entering the Mental Themes
 
-With the subsiding of thinking and pondering, with inner clarity and
-singleness of heart, they enter and remain in the second mental theme, without
-thinking and pondering, with joy and satisfaction born of collectedness.
+"With this noble heap of habits, with this noble contentment, with this noble
+restraint of the faculties, and with this noble remembering and clear knowing,
+they resort to a secluded lodging: the wilderness, the root of a tree, a
+mountain, a ravine, a hillside cave, a charnel ground, a forest thicket, the
+open air, or a heap of straw.
 
-With the fading of joy they remain in dynamic balance, remembering and
-clearly knowing, and experience satisfaction in the body, and they enter and
-remain in the third mental theme, of which the noble ones say: 'Someone with
-dynamic balance and remembering lives in satisfaction.'
+After the meal, back from the almsround, they sit down, fold their legs
+crosswise, set their body upright, and set remembering to the fore.
 
-With the giving up of satisfaction and dissatisfaction, and with the earlier
-passing away of gladness and distress, they enter and remain in the fourth
-mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering.
+Giving up coveting for the world, they stay with a heart free of coveting,
+cleansing the heart of coveting.
 
-### Release Through the Ending of Ignorant Wanting
+Giving up angry thinking and malice, they stay with a heart free of angry
+thinking, full of care for all living beings, cleansing the heart of angry
+thinking and malice.
 
-When they see a sight with their eyes, they are not drawn toward what is
-pleasing and not repelled by what is displeasing. They live with remembering
-of the body established, with a boundless heart. They truly understand
-that release of heart and release through discernment where those arisen bad,
-unwholesome qualities cease without remainder.
+Giving up depressive thinking, they stay free from depressive thinking,
+recognizing light, remembering and clearly knowing, cleansing the heart of
+depressive thinking.
 
-Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or neither — they do not approve of it, do
-not welcome it, do not keep clinging to it. As a result, the relishing of
-feeling ceases. With the quenching of relishing, grasping ceases; with the
-quenching of grasping, becoming ceases; with the quenching of becoming, birth
-ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
-distress, and despair cease. This is how this entire mass of dissatisfaction
-ceases.
+Giving up anxious thinking, they stay unagitated, with the heart inwardly at
+peace, cleansing the heart of anxious thinking.
 
-When they hear a sound with their ears... when they smell a smell with their
-nose... when they taste a taste with their tongue... when they feel a touch
-with their body... when they cognize an idea with their thinking mind, they are
-not drawn toward what is pleasing and not repelled by what is displeasing. They
-live with remembering of the body established, with a boundless heart. They
-truly understand that release of heart and release through discernment where
-those arisen bad, unwholesome qualities cease without remainder.
+Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful
+thinking.
 
-Once they have given up favoring and opposing in this way, whatever feeling they
-experience — pleasant, unpleasant, or neither — they do not approve of it, do
-not welcome it, do not keep clinging to it. As a result, the relishing of
-feeling ceases. With the quenching of relishing, grasping ceases; with the
-quenching of grasping, becoming ceases; with the quenching of becoming, birth
-ceases; with the quenching of birth, aging and dying, sorrow, lamentation, pain,
-distress, and despair cease. This is how this entire mass of dissatisfaction
-ceases.
+When they have given up these five hindrances, corruptions of the heart that
+weaken discernment, quite secluded from sensuality, secluded from unwholesome
+things, they enter and remain in the first mental theme, with thinking and
+pondering, and with joy and satisfaction born of seclusion.
 
-Bhikkhus, hold this brief statement on release through the ending of ignorant
-wanting. But the bhikkhu Sāti, the fisherman's son, is caught up in a vast net
-of ignorant wanting, entangled in a tangle of ignorant wanting."
+Again, bhikkhus, with the subsiding of thinking and pondering, with inner
+clarity and singleness of heart, a bhikkhu enters and remains in the second
+mental theme, without thinking and pondering, with joy and satisfaction born of
+collectedness.
 
-That is what the Buddha said. Satisfied, those bhikkhus approved of the
-Buddha's words.
+Again, bhikkhus, with the fading of joy, a bhikkhu remains in dynamic balance,
+remembering and clearly knowing, and experiences satisfaction in the body. They
+enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
+
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
+
+### Release Through the Wearing Away of Ignorant Wanting
+
+"When seeing a visible form with the eye, they do not feel passion for visible
+forms that are agreeable, and they do not feel aversion to visible forms that
+are disagreeable. They live with remembering of the body established and with an
+immeasurable heart. They discern, as it has come to be, that release of heart
+and release through discernment where those harmful, unwholesome qualities cease
+without remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+When hearing a sound with the ear, they do not feel passion for sounds that are
+agreeable, and they do not feel aversion to sounds that are disagreeable. They
+live with remembering of the body established and with an immeasurable heart.
+They discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+When smelling a smell with the nose, they do not feel passion for smells that
+are agreeable, and they do not feel aversion to smells that are disagreeable.
+They live with remembering of the body established and with an immeasurable
+heart. They discern, as it has come to be, that release of heart and release
+through discernment where those harmful, unwholesome qualities cease without
+remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+When tasting a taste with the tongue, they do not feel passion for tastes that
+are agreeable, and they do not feel aversion to tastes that are disagreeable.
+They live with remembering of the body established and with an immeasurable
+heart. They discern, as it has come to be, that release of heart and release
+through discernment where those harmful, unwholesome qualities cease without
+remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+When touching a tangible with the body, they do not feel passion for tangibles
+that are agreeable, and they do not feel aversion to tangibles that are
+disagreeable. They live with remembering of the body established and with an
+immeasurable heart. They discern, as it has come to be, that release of heart
+and release through discernment where those harmful, unwholesome qualities cease
+without remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+When knowing a thing with the mind, they do not feel passion for things that are
+agreeable, and they do not feel aversion to things that are disagreeable. They
+live with remembering of the body established and with an immeasurable heart.
+They discern, as it has come to be, that release of heart and release through
+discernment where those harmful, unwholesome qualities cease without remainder.
+
+When they have given up favoring and opposing like this, whatever feeling they
+feel, pleasant, unpleasant, or neither, they do not delight in that feeling, do
+not welcome it, and do not keep holding on to it. When they do not delight in
+that feeling, do not welcome it, and do not keep holding on to it, relishing of
+feelings ceases. When relishing quenches, grasping quenches. When grasping
+quenches, becoming quenches. When becoming quenches, birth quenches. When birth
+quenches, aging and dying, sorrow, lamentation, pain, distress, and despair
+quench. That is how this whole heap of dissatisfaction quenches.
+
+Remember this, bhikkhus, as my brief teaching on release through the wearing
+away of ignorant wanting. But remember the bhikkhu Sāti, the fisherman's son, as
+caught in the great net of ignorant wanting, in the tangle of ignorant wanting."
+
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
 
 The eighth discourse is finished.

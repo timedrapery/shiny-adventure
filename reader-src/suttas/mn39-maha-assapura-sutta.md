@@ -7,7 +7,7 @@
 
 *MN 39, the Mahā-Assapura Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,357 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 29 min · 5,128 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -31,450 +31,532 @@ someone a renunciant is the training, not the robe.
 
 ### The Setting
 
-So I have heard.
+So I heard. At one time the Buddha was staying among the Aṅgas, at an Aṅgan town
+named Assapura. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
-At one time the Buddha was staying in the land of the Aṅgas, near the
-Aṅgan town named Assapura. There the Buddha addressed the bhikkhus:
-"Bhikkhus."
-
-"Bhante," those bhikkhus replied.
+"Bhante," they replied.
 
 The Buddha said this:
 
-### What Makes a True Renunciant
+### What Makes a Renunciant
 
-"Bhikkhus, people recognize you as renunciants. And when asked what you are, you
-claim to be renunciants. Given this recognition and this claim, you should train
-like this: 'We will undertake and follow the qualities expected of a renunciant
-and a brahmin. In this way our recognition will be accurate and our claim
-true. The services of those whose robes, almsfood, lodgings, medicines, and
-supplies for the sick we enjoy will be very fruitful and beneficial for them.
-And our going forth will not be without fruit — it will be fruitful and
-worthwhile.'
+"'Renunciants, renunciants': that is how people recognize you, bhikkhus. And
+when you are asked, 'What are you?' you claim: 'We are renunciants.' Since you
+have this name, bhikkhus, and since you make this claim, you should train like
+this: 'We will take up and practice the qualities that make someone a renunciant
+and that make someone a brahmin. In this way our name will be true, and our
+claim will be real. The gifts of those whose robes, almsfood, lodgings, and
+medicines for the sick we use will be of great fruit and great benefit for them.
+And our own going forth will not be barren. It will be fruitful and will bring
+good results.' That is how you should train, bhikkhus.
 
-So you should train, bhikkhus.
+And what, bhikkhus, are the qualities that make someone a renunciant and that
+make someone a brahmin?
 
-And what qualities are expected of a renunciant and a brahmin?
+'We will have conscience and moral caution.' That is how you should train,
+bhikkhus.
 
-You should train like this: 'We will have conscience and moral caution.'
+But you might think, bhikkhus: 'We have conscience and moral caution. That is
+enough. That much is done. We have reached the goal of the renunciant life.
+There is nothing further for us to do.' And you might be satisfied with just
+that much. I declare to you, bhikkhus, I announce to you, bhikkhus: you who seek
+the goal of the renunciant life, do not let the goal of the renunciant life slip
+away while there is something further to do.
 
-But bhikkhus, you might think: 'We have conscience and moral caution. That is
-enough — enough has been done; the renunciant's goal has been reached; there is
-nothing more for us to do.' And you might settle for just that much.
+And what, bhikkhus, is there further to do?
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to
-do.'
+'Our conduct in body will be pure, clear, and open, without gaps and restrained.
+And because of our pure conduct in body we will not praise ourselves and will
+not look down on others.' That is how you should train, bhikkhus.
 
-And what more is there to do?
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. That is enough. That much is done. We have reached the
+goal of the renunciant life. There is nothing further for us to do.' And you
+might be satisfied with just that much. I declare to you, bhikkhus, I announce
+to you, bhikkhus: you who seek the goal of the renunciant life, do not let the
+goal of the renunciant life slip away while there is something further to do.
 
-You should train like this: 'Our bodily conduct will be pure — open, disclosed,
-neither inconsistent nor concealed. And on account of our pure bodily conduct
-we will neither praise ourselves nor look down on others.'
+And what, bhikkhus, is there further to do?
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
-conduct is pure. That is enough …' And you might settle for just that much.
+'Our conduct in speech will be pure, clear, and open, without gaps and
+restrained. And because of our pure conduct in speech we will not praise
+ourselves and will not look down on others.' That is how you should train,
+bhikkhus.
 
-I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to
-do.'
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. That is enough. That
+much is done. We have reached the goal of the renunciant life. There is nothing
+further for us to do.' And you might be satisfied with just that much. I declare
+to you, bhikkhus, I announce to you, bhikkhus: you who seek the goal of the
+renunciant life, do not let the goal of the renunciant life slip away while
+there is something further to do.
 
-And what more is there to do?
+And what, bhikkhus, is there further to do?
 
-You should train like this: 'Our verbal conduct will be pure — open, disclosed,
-neither inconsistent nor concealed. And on account of our pure verbal conduct
-we will neither praise ourselves nor look down on others.'
+'Our conduct in mind will be pure, clear, and open, without gaps and restrained.
+And because of our pure conduct in mind we will not praise ourselves and will
+not look down on others.' That is how you should train, bhikkhus.
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our bodily
-conduct is pure; our verbal conduct is pure. That is enough …'
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. That is enough. That much is done. We have reached the goal of the
+renunciant life. There is nothing further for us to do.' And you might be
+satisfied with just that much. I declare to you, bhikkhus, I announce to you,
+bhikkhus: you who seek the goal of the renunciant life, do not let the goal of
+the renunciant life slip away while there is something further to do.
 
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
+And what, bhikkhus, is there further to do?
 
-And what more is there to do?
+'Our livelihood will be pure, clear, and open, without gaps and restrained. And
+because of our pure livelihood we will not praise ourselves and will not look
+down on others.' That is how you should train, bhikkhus.
 
-You should train like this: 'Our mental conduct will be pure — open, disclosed,
-neither inconsistent nor concealed. And on account of our pure mental conduct
-we will neither praise ourselves nor look down on others.'
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. Our livelihood is pure. That is enough. That much is done. We have reached
+the goal of the renunciant life. There is nothing further for us to do.' And you
+might be satisfied with just that much. I declare to you, bhikkhus, I announce
+to you, bhikkhus: you who seek the goal of the renunciant life, do not let the
+goal of the renunciant life slip away while there is something further to do.
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure. That is enough …'
+### Guarding the Doors, Eating, and Wakefulness
 
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
+"And what, bhikkhus, is there further to do?
 
-And what more is there to do?
+'We will guard the doors of the faculties. When seeing a visible form with the
+eye, we will not get caught up in its features and details. If the eye-faculty
+were left unguarded, harmful and unwholesome states of coveting and distress
+would flood in. So we will practice restraint, guard the eye-faculty, and keep
+the eye-faculty restrained.
 
-You should train like this: 'Our livelihood will be pure — open, disclosed,
-neither inconsistent nor concealed. And on account of our pure livelihood we
-will neither praise ourselves nor look down on others.'
+When hearing a sound with the ear, we will not get caught up in its features and
+details. If the ear-faculty were left unguarded, harmful and unwholesome states
+of coveting and distress would flood in. So we will practice restraint, guard
+the ear-faculty, and keep the ear-faculty restrained.
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure; our livelihood is pure. That is
-enough …'
+When smelling a smell with the nose, we will not get caught up in its features
+and details. If the nose-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So we will practice restraint,
+guard the nose-faculty, and keep the nose-faculty restrained.
 
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
+When tasting a taste with the tongue, we will not get caught up in its features
+and details. If the tongue-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So we will practice restraint,
+guard the tongue-faculty, and keep the tongue-faculty restrained.
 
-And what more is there to do?
+When touching a tangible with the body, we will not get caught up in its
+features and details. If the body-faculty were left unguarded, harmful and
+unwholesome states of coveting and distress would flood in. So we will practice
+restraint, guard the body-faculty, and keep the body-faculty restrained.
 
-You should train like this: 'We will be guarded at the faculty doors. On
-seeing a sight with the eye, we will not grasp at the overall sign or at its
-details. Since living with the eye-faculty unguarded would let bad, unwholesome
-qualities of coveting and distress overwhelm us, we will practice
-restraint, guard the eye-faculty, and reach restraint of the eye-faculty.
+When knowing a thing with the mind, we will not get caught up in its features
+and details. If the mind-faculty were left unguarded, harmful and unwholesome
+states of coveting and distress would flood in. So we will practice restraint,
+guard the mind-faculty, and keep the mind-faculty restrained.' That is how you
+should train, bhikkhus.
 
-On hearing a sound with the ear …
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. Our livelihood is pure. We guard the doors of the faculties. That is
+enough. That much is done. We have reached the goal of the renunciant life.
+There is nothing further for us to do.' And you might be satisfied with just
+that much. I declare to you, bhikkhus, I announce to you, bhikkhus: you who seek
+the goal of the renunciant life, do not let the goal of the renunciant life slip
+away while there is something further to do.
 
-On smelling a smell with the nose …
+And what, bhikkhus, is there further to do?
 
-On tasting a flavor with the tongue …
+'We will know the right measure in eating. Reflecting wisely, we will take food
+not for fun, not for indulgence, not for adornment, not for decoration, but only
+to sustain this body, to keep it going, to prevent harm, and to support the holy life. In this way we will put an end to the old feeling and not give rise to a
+new one, and we will live in health, blamelessness, and ease.' That is how you
+should train, bhikkhus.
 
-On touching a contact with the body …
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. Our livelihood is pure. We guard the doors of the faculties. We know the
+right measure in eating. That is enough. That much is done. We have reached the
+goal of the renunciant life. There is nothing further for us to do.' And you
+might be satisfied with just that much. I declare to you, bhikkhus, I announce
+to you, bhikkhus: you who seek the goal of the renunciant life, do not let the
+goal of the renunciant life slip away while there is something further to do.
 
-On knowing an idea with the mind, we will not grasp at the overall sign or at
-its details. Since living with the mind-faculty unguarded would let bad,
-unwholesome qualities of coveting and distress overwhelm us, we will
-practice restraint, guard the mind-faculty, and reach restraint of the
-mind-faculty.'
+And what, bhikkhus, is there further to do?
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
-guarded at the faculty doors. That is enough …'
+'We will be devoted to wakefulness. During the day, by walking and sitting, we
+will purify the heart from obstructing qualities. In the first watch of the
+night, by walking and sitting, we will purify the heart from obstructing
+qualities. In the middle watch of the night, we will lie down on the right side
+in the lion's posture, one foot on the other, with remembering and clear knowing, intending to get up. In the last watch of the night, we will get up,
+and by walking and sitting, we will purify the heart from obstructing
+qualities.' That is how you should train, bhikkhus.
 
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. Our livelihood is pure. We guard the doors of the faculties. We know the
+right measure in eating. We are devoted to wakefulness. That is enough. That
+much is done. We have reached the goal of the renunciant life. There is nothing
+further for us to do.' And you might be satisfied with just that much. I declare
+to you, bhikkhus, I announce to you, bhikkhus: you who seek the goal of the
+renunciant life, do not let the goal of the renunciant life slip away while
+there is something further to do.
 
-And what more is there to do?
+And what, bhikkhus, is there further to do?
 
-You should train like this: 'We will know measure in eating. Reflecting wisely,
-we will take food — not for fun, not for indulgence, not for adornment, not
-for decoration, but only to sustain this body, to keep it going, to prevent
-harm, and to support the holy life. In this way we will put an end to the
-old feeling and not give rise to a new one, and we will live in health,
-blamelessness, and ease.'
+'We will have remembering and clear knowing. We will act with clear knowing when
+going forward and coming back. We will act with clear knowing when looking ahead
+and looking away. We will act with clear knowing when bending and stretching. We
+will act with clear knowing when carrying outer robe, bowl, and robes. We will
+act with clear knowing when eating, drinking, chewing, and tasting. We will act
+with clear knowing when urinating and defecating. We will act with clear knowing
+when walking, standing, sitting, falling asleep, waking, speaking, and keeping
+silent.' That is how you should train, bhikkhus.
 
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
-guarded at the faculty doors; we know measure in eating. That is enough …'
-
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
-
-And what more is there to do?
-
-You should train like this: 'We will be devoted to wakefulness. During the
-day, by walking and sitting, we will purify the heart from obstructing
-qualities. In the first watch of the night, by walking and sitting, we will
-purify the heart from obstructing qualities. In the middle watch of the
-night, we will lie down on the right side in the lion's posture, one foot on
-the other, with remembering and clear knowing, intending to get up. In the
-last watch of the night, getting up and walking and sitting, we will purify
-the heart from obstructing qualities.'
-
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
-guarded at the faculty doors; we know measure in eating; we are devoted to
-wakefulness. That is enough …'
-
-I declare to you: do not let the renunciant's goal decline while there is still
-more to do.
-
-And what more is there to do?
-
-You should train like this: 'We will have remembering and clear knowing. We
-will act with clear knowing when going out and coming back; when looking ahead
-and looking aside; when bending and extending; when bearing the outer robe,
-bowl, and robes; when eating, drinking, chewing, and tasting; when using the
-toilet; when walking, standing, sitting, lying down, waking, speaking, and
-keeping silent.'
-
-But bhikkhus, you might think: 'We have conscience and moral caution; our
-bodily, verbal, and mental conduct is pure; our livelihood is pure; we are
-guarded at the faculty doors; we know measure in eating; we are devoted to
-wakefulness; we have remembering and clear knowing. That is enough — enough has
-been done; the renunciant's goal has been reached; there is nothing more for us
-to do.' And you might settle for just that much.
-
-I declare to you, bhikkhus, I announce to you: 'You who seek the renunciant's
-goal — do not let the renunciant's goal decline while there is still more to
-do.'
+But you might think, bhikkhus: 'We have conscience and moral caution. Our
+conduct in body is pure. Our conduct in speech is pure. Our conduct in mind is
+pure. Our livelihood is pure. We guard the doors of the faculties. We know the
+right measure in eating. We are devoted to wakefulness. We have remembering and
+clear knowing. That is enough. That much is done. We have reached the goal of
+the renunciant life. There is nothing further for us to do.' And you might be
+satisfied with just that much. I declare to you, bhikkhus, I announce to you,
+bhikkhus: you who seek the goal of the renunciant life, do not let the goal of
+the renunciant life slip away while there is something further to do.
 
 ### Settling Into Seclusion
 
-And what more is there to do?
+"And what, bhikkhus, is there further to do? Here, bhikkhus, a bhikkhu resorts
+to a secluded lodging: the wilderness, the root of a tree, a mountain, a ravine,
+a hillside cave, a charnel ground, a forest thicket, the open air, or a heap of
+straw.
 
-Bhikkhus, a bhikkhu frequents a secluded lodging — a wilderness, the root of a
-tree, a hillside, a ravine, a mountain cave, a charnel ground, a forest, the
-open air, a heap of straw.
+After the meal, back from the almsround, they sit down, fold their legs
+crosswise, set their body upright, and set remembering to the fore.
 
-After returning from the alms-round following the meal, they sit down, cross
-their legs, set their body upright, and establish remembering before them.
+Giving up coveting for the world, they stay with a heart free of coveting,
+cleansing the heart of coveting.
 
-### Abandoning the Five Hindrances
+Giving up angry thinking and malice, they stay with a heart free of angry thinking, full of care for all living beings, cleansing the heart of angry thinking and malice.
 
-Giving up coveting for the world, they remain with a heart free of coveting,
-and purify the heart of coveting.
+Giving up depressive thinking, they stay free from depressive thinking,
+recognizing light, remembering and clearly knowing, cleansing the heart of
+depressive thinking.
 
-Giving up angry thinking and malice, they remain with a heart free of angry thinking, full of care for all living beings, and purify the heart
-of angry thinking.
+Giving up anxious thinking, they stay unagitated, with the heart inwardly at
+peace, cleansing the heart of anxious thinking.
 
-Giving up depressive thinking, they remain with the heart free of depressive thinking, with recognition of light, with remembering and clear knowing, and
-purify the heart of depressive thinking.
-
-Giving up anxious thinking, they remain without agitation, the heart
-inwardly stilled, and purify the heart of anxious thinking.
-
-Giving up doubtful thinking, they have crossed over uncertainty. They do
-not waver over wholesome qualities, and they purify the heart of
-doubtful thinking.
+Giving up doubtful thinking, they live as someone who has crossed beyond doubt,
+no longer uncertain about wholesome qualities, cleansing the heart of doubtful thinking.
 
 ### Five Similes for the Hindrances
 
-Bhikkhus, suppose a man were to take out a loan and apply himself to work, and
-his work were to succeed. He would pay off his original debts and have enough
-left over to support a partner.
+"Suppose, bhikkhus, a person took out a loan and put it into their work, and
+their work succeeded. They would pay off the old debts, and there would be
+something left over to support a wife. They would think: 'Before, I took out a
+loan and put it into my work, and my work succeeded. I have paid off the old
+debts, and there is something left over to support a wife.' Because of that they
+would gain an actively happy state and find gladness.
 
-He would think: 'Before, I took out a loan and applied myself to work; my work
-succeeded. I paid off my original debts and have enough left over to support
-a partner.'
+Suppose, bhikkhus, a person were sick, in pain, and gravely ill. Their food
+would not agree with them, and there would be no strength in their body. After
+some time they would recover from that illness. Their food would agree with
+them, and there would be strength in their body. They would think: 'Before, I
+was sick, in pain, and gravely ill. My food did not agree with me, and there was
+no strength in my body. Now I have recovered from that illness. My food agrees
+with me, and there is strength in my body.' Because of that they would gain an
+actively happy state and find gladness.
 
-From that he would gain gladness and arrive at joy.
+Suppose, bhikkhus, a person were locked up in a prison. After some time they
+would be released from that prison, safe and without danger, and with no loss of
+their property. They would think: 'Before, I was locked up in a prison. Now I
+have been released from that prison, safe and without danger, and with no loss
+of my property.' Because of that they would gain an actively happy state and
+find gladness.
 
-Bhikkhus, suppose a person were sick, in pain, gravely ill. Their food would
-not agree with them and their body would have no strength. After a time they
-would recover from that illness; their food would agree with them; their body
-would have strength.
+Suppose, bhikkhus, a person were a slave, not their own master, dependent on
+others, not free to go where they want. After some time they would be released
+from that slavery, their own master, not dependent on others, a free person,
+free to go where they want. They would think: 'Before, I was a slave, not my own
+master, dependent on others, not free to go where I want. Now I have been
+released from that slavery, my own master, not dependent on others, a free
+person, free to go where I want.' Because of that they would gain an actively
+happy state and find gladness.
 
-They would think: 'Before, I was sick, in pain, gravely ill; my food did not
-agree with me and my body had no strength. Now I have recovered; my food
-agrees with me; my body has strength.'
+Suppose, bhikkhus, a person with wealth and property were to travel on a road
+through a desert. After some time they would cross that desert, safe and without
+danger, and with no loss of their property. They would think: 'Before, with
+wealth and property, I traveled on a road through a desert. Now I have crossed
+that desert, safe and without danger, and with no loss of my property.' Because
+of that they would gain an actively happy state and find gladness.
 
-From that they would gain gladness and arrive at joy.
+In the same way, bhikkhus, when these five hindrances are not given up in
+themselves, a bhikkhu sees them as a debt, as an illness, as a prison, as
+slavery, and as a road through a desert.
 
-Bhikkhus, suppose a person were imprisoned. After a time they were released
-from prison safely and without loss of property.
-
-They would think: 'Before, I was imprisoned. Now I have been released safely
-and without loss of property.'
-
-From that they would gain gladness and arrive at joy.
-
-Bhikkhus, suppose a person were a slave — not their own master, bound to
-another, unable to go where they wish. After a time they were freed from that
-slavery, their own master, not bound to another, free to go where they wish.
-
-They would think: 'Before, I was a slave — not my own master, bound to
-another, unable to go where I wished. Now I am freed — my own master, not
-bound to another, free to go where I wish.'
-
-From that they would gain gladness and arrive at joy.
-
-Bhikkhus, suppose a person with wealth and property were to travel along a
-desert road. After a time they crossed the desert safely and without loss of
-property.
-
-They would think: 'Before, I had wealth and property and traveled along a
-desert road. Now I have crossed the desert safely and without loss of
-property.'
-
-From that they would gain gladness and arrive at joy.
-
-In the same way, bhikkhus, as long as a bhikkhu sees these five hindrances
-as not given up within themselves, they regard them as a debt, an illness, a
-prison, slavery, and a desert road.
-
-But when a bhikkhu sees these five hindrances as given up within themselves,
-they regard this as freedom from debt, good health, release from prison,
-freedom, and safe ground.
+And just as freedom from debt, bhikkhus, just as good health, just as release
+from prison, just as being a free person, and just as a place of safety, that is
+how a bhikkhu sees these five hindrances when they are given up in themselves.
 
 ### The Four Mental Themes
 
-Giving up these five hindrances — corruptions of the heart that
-weaken discernment — quite secluded from sensuality, secluded from unwholesome
+"When they have given up these five hindrances, corruptions of the heart that
+weaken discernment, quite secluded from sensuality, secluded from unwholesome
 things, they enter and remain in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
-They drench, saturate, fill, and spread this very body with joy and
-satisfaction born of seclusion, so that no part of the whole body goes
-undrenched with joy and satisfaction born of seclusion.
+They drench, saturate, fill, and spread this very body with joy and satisfaction
+born of seclusion, so that no part of the whole body is untouched by joy and
+satisfaction born of seclusion.
 
-Bhikkhus, suppose a skilled bathhouse attendant or their apprentice were to
-scatter bath powder into a bronze basin and knead it with water little by
-little until the powder ball was thoroughly saturated with moisture — inside
-and out, soaked through — yet nothing dripped off.
-
-In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with joy and satisfaction born of seclusion, so that no part
-of the whole body goes undrenched with joy and satisfaction born of seclusion.
-
-Furthermore, bhikkhus, with the subsiding of thinking and pondering, with
-inner clarity and singleness of heart, a bhikkhu enters and remains in the
-second mental theme, without thinking and pondering, with joy and
-satisfaction born of collectedness.
-
-They drench, saturate, fill, and spread this very body with joy and
-satisfaction born of collectedness, so that no part of the whole body goes
-undrenched with joy and satisfaction born of collectedness.
-
-Bhikkhus, suppose there were a lake with spring water welling up inside it,
-with no inlet from the east, west, north, or south, and the sky giving no
-rainfall from time to time. A cool stream of water would well up from within
-that lake and drench, saturate, fill, and spread throughout the lake, so that
-no part of the whole lake went undrenched with cool water.
+Suppose, bhikkhus, a skilled bath attendant or bath attendant's apprentice were
+to pour bath powder into a metal dish and knead it, sprinkling it with water
+again and again, until the ball of bath powder was moist, soaked with moisture,
+and saturated with moisture inside and out, yet not dripping.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with joy and satisfaction born of collectedness, so that no
-part of the whole body goes undrenched with joy and satisfaction born of
+this very body with joy and satisfaction born of seclusion, so that no part of
+the whole body is untouched by joy and satisfaction born of seclusion.
+
+Again, bhikkhus, with the subsiding of thinking and pondering, with inner
+clarity and singleness of heart, a bhikkhu enters and remains in the second
+mental theme, without thinking and pondering, with joy and satisfaction born of
 collectedness.
 
-Furthermore, bhikkhus, with the fading of joy, a bhikkhu remains in
-dynamic balance, remembering and clearly knowing, and experiences satisfaction
-in the body. They enter and remain in the third mental theme, of which the
-noble ones say: 'Someone with dynamic balance and remembering lives in
-satisfaction.'
+They drench, saturate, fill, and spread this very body with joy and satisfaction
+born of collectedness, so that no part of the whole body is untouched by joy and
+satisfaction born of collectedness.
 
-They drench, saturate, fill, and spread this very body with satisfaction free
-of joy, so that no part of the whole body goes undrenched with
-satisfaction free of joy.
-
-Bhikkhus, suppose in a pond of blue lotuses, or pink or white lotuses, some
-lotuses were born and grew in the water, rose no higher than the water, and
-were nourished while submerged. From tip to root they would be drenched,
-saturated, filled, and permeated with cool water, so that no part of any lotus
-went undrenched with cool water.
+Suppose, bhikkhus, there were a deep lake with water welling up from below. It
+has no inlet for water in the east, no inlet for water in the west, no inlet for
+water in the north, and no inlet for water in the south, and the sky does not
+send down good rain from time to time. Yet a stream of cool water, welling up
+from that very lake, would drench, saturate, fill, and spread that same lake
+with cool water, so that no part of the whole lake would be untouched by cool
+water.
 
 In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
-this very body with satisfaction free of joy, so that no part of the whole
-body goes undrenched with satisfaction free of joy.
+this very body with joy and satisfaction born of collectedness, so that no part
+of the whole body is untouched by joy and satisfaction born of collectedness.
 
-Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
-and with the earlier passing away of gladness and distress, a bhikkhu enters and
+Again, bhikkhus, with the fading of joy, a bhikkhu remains in dynamic balance,
+remembering and clearly knowing, and experiences satisfaction in the body. They
+enter and remain in the third mental theme, of which the noble ones say:
+'Someone with dynamic balance and remembering lives in satisfaction.'
+
+They drench, saturate, fill, and spread this very body with satisfaction free of
+joy, so that no part of the whole body is untouched by satisfaction free of joy.
+
+Suppose, bhikkhus, in a pond of blue, red, or white lotuses, some of the blue,
+red, or white lotuses are born in the water, grow in the water, do not rise
+above the water, and are nourished while submerged. From tip to root they are
+drenched, saturated, filled, and spread with cool water, so that no part of any
+of those blue, red, or white lotuses is untouched by cool water.
+
+In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
+this very body with satisfaction free of joy, so that no part of the whole body
+is untouched by satisfaction free of joy.
+
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
 remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
 dynamic balance and remembering.
 
-They sit suffusing this very body with a pure, bright heart, so that no
-part of the whole body goes unsuffused with a pure, bright heart.
+They sit spreading a pure and bright heart through this very body, so that no
+part of the whole body is untouched by a pure and bright heart.
 
-Bhikkhus, suppose a person were to sit wrapped from head to foot in white
-cloth, so that no part of the whole body went unwrapped in white cloth.
+Suppose, bhikkhus, a person were sitting wrapped, head and all, in a white
+cloth, so that no part of the whole body was untouched by the white cloth.
 
-In the same way, bhikkhus, a bhikkhu sits suffusing this very body with a
-pure, bright heart, so that no part of the whole body goes unsuffused
-with a pure, bright heart.
+In the same way, bhikkhus, a bhikkhu sits spreading a pure and bright heart
+through this very body, so that no part of the whole body is untouched by a pure
+and bright heart.
 
-### Three Higher Knowledges
+### The Three Clear Knowledges
 
-With the heart so collected, purified, bright, without blemish, free
-from corruption, pliable, workable, steady, and imperturbable, they direct it
-toward the knowledge of remembering past lives.
+"When the heart is collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, they turn it toward the
+knowledge of recollecting past lives.
 
-They remember many kinds of past lives in their various modes and details.
+They recollect many kinds of past lives: one birth, two births, three births,
+four births, five births, ten births, twenty births, thirty births, forty
+births, fifty births, a hundred births, a thousand births, a hundred thousand
+births; many eons of world-contraction, many eons of world-expansion, many eons
+of world-contraction and expansion.
 
-Bhikkhus, suppose a person were to leave their home village, go to another
-village, and from that village go to yet another village — and then return to
-their home village. They would think: 'I left my home village and went to that
-village. There I stood like this, sat like that, spoke like this, kept silent
-like that. From that village I went to yet another village. There too I stood
-like this, sat like that, spoke like this, kept silent like that. And from
-that village I returned to my home village.'
+'There I had such a name, such a clan, such an appearance, such food, such an
+experience of pleasure and pain, and such an end of life. Passing away from
+there, I reappeared elsewhere. There too I had such a name, such a clan, such an
+appearance, such food, such an experience of pleasure and pain, and such an end
+of life. Passing away from there, I reappeared here.'
 
-In the same way, bhikkhus, a bhikkhu remembers many kinds of past lives in
-their various modes and details.
+That is how they recollect many kinds of past lives, with aspects and
+particulars.
 
-With the heart so collected, purified, bright, without blemish, free
-from corruption, pliable, workable, steady, and imperturbable, they direct it
-toward the knowledge of the death and rebirth of beings.
+Suppose, bhikkhus, a person were to go from their own village to another
+village, and from that village to yet another village, and from that village
+they came back to their own village. They would think: 'I went from my own
+village to that village. There I stood like this, sat like this, spoke like
+this, and was silent like this. From that village I went to that other village.
+There too I stood like this, sat like this, spoke like this, and was silent like
+this. And from that village I have come back to my own village.'
 
-With the divine eye — purified, beyond the human range — they see beings
-passing away and being reborn, lower and higher, beautiful and ugly, fortunate
-and unfortunate, and they understand how beings pass on according to their
-actions.
+In the same way, bhikkhus, a bhikkhu recollects many kinds of past lives: one
+birth, two births, three births, four births, five births, ten births, twenty
+births, thirty births, forty births, fifty births, a hundred births, a thousand
+births, a hundred thousand births; many eons of world-contraction, many eons of
+world-expansion, many eons of world-contraction and expansion.
 
-Bhikkhus, suppose there were two houses with doors, and a person with good
-eyes standing between them could see people entering and leaving a house,
-walking back and forth.
+'There I had such a name, such a clan, such an appearance, such food, such an
+experience of pleasure and pain, and such an end of life. Passing away from
+there, I reappeared elsewhere. There too I had such a name, such a clan, such an
+appearance, such food, such an experience of pleasure and pain, and such an end
+of life. Passing away from there, I reappeared here.'
 
-In the same way, with the divine eye — purified, beyond the human range — a
-bhikkhu sees beings passing away and being reborn, lower and higher, beautiful
-and ugly, fortunate and unfortunate, and understands how beings pass on
+That is how they recollect many kinds of past lives, with aspects and
+particulars.
+
+When the heart is collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, they turn it toward the
+knowledge of the passing away and reappearance of beings.
+
+With the purified divine eye, beyond the human, they see beings passing away and
+reappearing, low and high, beautiful and ugly, in good destinations and bad
+destinations, and they understand beings as moving on according to their
+actions: 'These beings, sirs, had misconduct in body, misconduct in speech, and
+misconduct in mind. They criticized the noble ones, held wrong view, and
+undertook actions out of wrong view. When the body broke up, after death, they
+were reborn in a woeful state, a bad destination, a downfall state, a hell
+realm. But these beings, sirs, had good conduct in body, good conduct in speech,
+and good conduct in mind. They did not criticize the noble ones, held right view, and undertook actions out of right view. When the body broke up, after
+death, they were reborn in a good destination, a heavenly world.'
+
+In this way, with the purified divine eye, beyond the human, they see beings
+passing away and reappearing, low and high, beautiful and ugly, in good
+destinations and bad destinations, and they understand beings as moving on
 according to their actions.
 
-With the heart so collected, purified, bright, without blemish, free
-from corruption, pliable, workable, steady, and imperturbable, they direct it
-toward the knowledge of the destruction of outflows.
+Suppose, bhikkhus, there were two houses with doors, and a person with good
+eyes, standing between them, could see people entering a house, leaving it, and
+walking back and forth.
 
-They truly understand: 'This is dissatisfaction.' They truly understand: 'This
-is the arising of dissatisfaction.' They truly understand: 'This is the
-quenching of dissatisfaction.' They truly understand: 'This is the method of practice leading to the quenching of dissatisfaction.'
+In the same way, bhikkhus, with the purified divine eye, beyond the human, a
+bhikkhu sees beings passing away and reappearing, low and high, beautiful and
+ugly, in good destinations and bad destinations, and understands beings as
+moving on according to their actions: 'These beings, sirs, had misconduct in
+body, misconduct in speech, and misconduct in mind. They criticized the noble
+ones, held wrong view, and undertook actions out of wrong view. When the body
+broke up, after death, they were reborn in a woeful state, a bad destination, a
+downfall state, a hell realm. But these beings, sirs, had good conduct in body,
+good conduct in speech, and good conduct in mind. They did not criticize the
+noble ones, held right view, and undertook actions out of right view. When the
+body broke up, after death, they were reborn in a good destination, a heavenly
+world.'
 
-They truly understand: 'These are the outflows.' They truly understand: 'This is
-the arising of outflows.' They truly understand: 'This is the quenching of
-outflows.' They truly understand: 'This is the method of practice leading to the
-quenching of outflows.'
+In this way, with the purified divine eye, beyond the human, they see beings
+passing away and reappearing, low and high, beautiful and ugly, in good
+destinations and bad destinations, and they understand beings as moving on
+according to their actions.
 
-Knowing and seeing in this way, the heart is released from the outflow
-of sensual desire, released from the outflow of becoming, released from the
-outflow of ignorance.
+When the heart is collected like this, purified, bright, stainless, free from
+corruption, pliable, workable, steady, and unshakable, they turn it toward the
+knowledge of the wearing away of the outflows.
 
-When it is released, there is the knowledge: 'It is released.' They discern:
-'Birth is worn away, the holy life has been lived, what had to be done has
-been done, there is no more of this state of being.'
+They discern it as it has come to be: 'This is dissatisfaction.' They discern it
+as it has come to be: 'This is the origin of dissatisfaction.' They discern it
+as it has come to be: 'This is the quenching of dissatisfaction.' They discern
+it as it has come to be: 'This is the method of practice leading to the
+quenching of dissatisfaction.'
 
-Bhikkhus, suppose in a mountain glen there were a lake, clear, limpid, and
-undisturbed. A person with good eyes standing on the bank would see oysters
-and shells, pebbles and gravel, and schools of fish moving about or keeping
-still.
+They discern them as they have come to be: 'These are the outflows.' They
+discern it as it has come to be: 'This is the origin of the outflows.' They
+discern it as it has come to be: 'This is the quenching of the outflows.' They
+discern it as it has come to be: 'This is the method of practice leading to the
+quenching of the outflows.'
 
-They would think: 'This lake is clear, limpid, and undisturbed. There are the
-oysters and shells, pebbles and gravel, and schools of fish moving about or
-keeping still.'
+Knowing like this and seeing like this, their heart is released from the outflow
+of sensuality, released from the outflow of becoming, and released from the
+outflow of ignorance. When it is released, there is the knowledge: 'It is
+released.' They discern: 'Birth is worn away, the holy life has been lived, what
+had to be done has been done, there is no more of this state of being.'
 
-In the same way, a bhikkhu truly understands: 'This is dissatisfaction … this is
-the method of practice leading to the quenching of dissatisfaction.' They truly
-understand: 'These are the outflows … there is no more of this state of being.'
+Suppose, bhikkhus, there were a lake in a mountain glen, clear, bright, and
+undisturbed. A person with good eyes, standing on the bank, could see shells and
+mussels, gravel and pebbles, and schools of fish, moving about and keeping
+still. They would think: 'This lake is clear, bright, and undisturbed. In it are
+these shells and mussels, gravel and pebbles, and schools of fish, moving about
+and keeping still.'
 
-### Seven Titles Explained
+In the same way, bhikkhus, a bhikkhu discerns it as it has come to be: 'This is
+dissatisfaction.' They discern it as it has come to be: 'This is the origin of
+dissatisfaction.' They discern it as it has come to be: 'This is the quenching
+of dissatisfaction.' They discern it as it has come to be: 'This is the method of practice leading to the quenching of dissatisfaction.'
 
-Bhikkhus, this bhikkhu is called a renunciant, a brahmin, a bathed one, a
-knowledge-master, one cleansed, a noble one, a perfected one.
+They discern them as they have come to be: 'These are the outflows.' They
+discern it as it has come to be: 'This is the origin of the outflows.' They
+discern it as it has come to be: 'This is the quenching of the outflows.' They
+discern it as it has come to be: 'This is the method of practice leading to the
+quenching of the outflows.'
 
-And how is a bhikkhu a renunciant, bhikkhus? Their bad, unwholesome qualities —
-corrupting, leading to further becoming, accompanied by trouble, resulting in
-painful fruit, causing future birth, aging, and death — have been calmed. That
-is how a bhikkhu is a renunciant.
+Knowing like this and seeing like this, their heart is released from the outflow
+of sensuality, released from the outflow of becoming, and released from the
+outflow of ignorance. When it is released, there is the knowledge: 'It is
+released.' They discern: 'Birth is worn away, the holy life has been lived, what
+had to be done has been done, there is no more of this state of being.'
 
-And how is a bhikkhu a brahmin? Those same bad, unwholesome qualities have been
-expelled. That is how a bhikkhu is a brahmin.
+### Seven Names
 
-And how is a bhikkhu a bathed one? Those same bad, unwholesome qualities have
-been bathed away. That is how a bhikkhu is a bathed one.
+"This bhikkhu, bhikkhus, is called 'a renunciant,' 'a brahmin,' 'a bathed one,'
+'a knowledge-master,' 'a cleansed one,' 'a noble one,' and 'an arahant.'
 
-And how is a bhikkhu a knowledge-master? Those same bad, unwholesome qualities
-have been fully known. That is how a bhikkhu is a knowledge-master.
+And how, bhikkhus, is a bhikkhu a renunciant? The harmful, unwholesome qualities
+that corrupt, that lead to renewed becoming, that bring trouble, that result in
+dissatisfaction, and that lead to birth, aging, and dying in the future have
+been calmed in them. That is how, bhikkhus, a bhikkhu is a renunciant.
 
-And how is a bhikkhu one cleansed? Those same bad, unwholesome qualities have
-been scoured off. That is how a bhikkhu is one cleansed.
+And how, bhikkhus, is a bhikkhu a brahmin? The harmful, unwholesome qualities
+that corrupt, that lead to renewed becoming, that bring trouble, that result in
+dissatisfaction, and that lead to birth, aging, and dying in the future have
+been driven out of them. That is how, bhikkhus, a bhikkhu is a brahmin.
 
-And how is a bhikkhu a noble one? Those same bad, unwholesome qualities are
-kept far away. That is how a bhikkhu is a noble one.
+And how, bhikkhus, is a bhikkhu a bathed one? The harmful, unwholesome qualities
+that corrupt, that lead to renewed becoming, that bring trouble, that result in
+dissatisfaction, and that lead to birth, aging, and dying in the future have
+been washed off them. That is how, bhikkhus, a bhikkhu is a bathed one.
 
-And how is a bhikkhu a perfected one? Those same bad, unwholesome qualities —
-corrupting, leading to further becoming, accompanied by trouble, resulting in
-painful fruit, causing future birth, aging, and death — are kept impeccably
-far away. That is how a bhikkhu is a perfected one."
+And how, bhikkhus, is a bhikkhu a knowledge-master? The harmful, unwholesome
+qualities that corrupt, that lead to renewed becoming, that bring trouble, that
+result in dissatisfaction, and that lead to birth, aging, and dying in the
+future have been fully known by them. That is how, bhikkhus, a bhikkhu is a
+knowledge-master.
 
-That is what the Buddha said. Satisfied, those bhikkhus approved of the
-Buddha's words.
+And how, bhikkhus, is a bhikkhu a cleansed one? The harmful, unwholesome
+qualities that corrupt, that lead to renewed becoming, that bring trouble, that
+result in dissatisfaction, and that lead to birth, aging, and dying in the
+future have been made to flow away from them. That is how, bhikkhus, a bhikkhu
+is a cleansed one.
 
-The Greater Discourse at Assapura is finished.
+And how, bhikkhus, is a bhikkhu a noble one? The harmful, unwholesome qualities
+that corrupt, that lead to renewed becoming, that bring trouble, that result in
+dissatisfaction, and that lead to birth, aging, and dying in the future have
+been left far away from them. That is how, bhikkhus, a bhikkhu is a noble one.
+
+And how, bhikkhus, is a bhikkhu an arahant? The harmful, unwholesome qualities
+that corrupt, that lead to renewed becoming, that bring trouble, that result in
+dissatisfaction, and that lead to birth, aging, and dying in the future have
+been left far away from them. That is how, bhikkhus, a bhikkhu is an arahant."
+
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
+Buddha had said.
+
+The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (51)</summary>
+<summary>Words used in this translation (54)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
 <dt><dfn>anxious thinking</dfn></dt>
 <dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
+<dt><dfn>arahant</dfn></dt>
+<dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
 <dt><dfn>Bhante</dfn></dt>
@@ -503,24 +585,28 @@ The Greater Discourse at Assapura is finished.
 <dd>How a person actually behaves. Where it renders &quot;sīla&quot;, the translation usually says habits instead and keeps conduct only where it reads better.</dd>
 <dt><dfn>conscience</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;hiri&quot;: self-respect. It does not mean guilt or toxic shame.</dd>
-<dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
-<dt><dfn>crossed over</dfn></dt>
-<dd>Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>doubt</dfn></dt>
+<dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
+<dt><dfn>faculties</dfn></dt>
+<dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>five hindrances</dfn></dt>
 <dd>Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.</dd>
+<dt><dfn>flood</dfn></dt>
+<dd>A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.</dd>
+<dt><dfn>form</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>gladness</dfn></dt>
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>going forth</dfn></dt>
@@ -535,8 +621,6 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;pīti&quot; (often translated &quot;rapture&quot;). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.</dd>
 <dt><dfn>knowing</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
-<dt><dfn>knowing and seeing</dfn></dt>
-<dd>Knowing something and seeing it for yourself. Kept as two words because these texts treat them as two related things rather than one.</dd>
 <dt><dfn>mental theme</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jhāna&quot; — a single theme the mind rests on and holds steadily. Described in a sequence of four, each calmer than the last. Most translations leave the word in Pāli.</dd>
 <dt><dfn>method of practice</dfn></dt>
@@ -551,28 +635,30 @@ The Greater Discourse at Assapura is finished.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
-<dt><dfn>recognition</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 <dt><dfn>remembering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>renunciants</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;samaṇa&quot;: people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.</dd>
+<dt><dfn>right view</dfn></dt>
+<dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
-<dt><dfn>sensual desire</dfn></dt>
-<dd>When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.</dd>
 <dt><dfn>singleness of heart</dfn></dt>
 <dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>thinking and pondering</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vitakka&quot; and &quot;vicāra&quot;: thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.</dd>
 <dt><dfn>unwholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;akusala&quot;. Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.</dd>
+<dt><dfn>wearing away</dfn></dt>
+<dd>The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.</dd>
 <dt><dfn>wholesome</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;kusala&quot;: wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
+<dt><dfn>wrong view</dfn></dt>
+<dd>Seeing things in a way that misses how they actually work; the opposite of right view.</dd>
 </dl>
 </details>
 
@@ -581,7 +667,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `239185d2`
+- **Text last revised:** 2026-12-25 · body version `17c813c7`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -599,6 +685,7 @@ The Greater Discourse at Assapura is finished.
 
 *[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
 *[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
+*[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
@@ -613,15 +700,17 @@ The Greater Discourse at Assapura is finished.
 *[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[conduct]: How a person actually behaves. Where it renders "sīla", the translation usually says habits instead and keeps conduct only where it reads better.
 *[conscience]: This project's rendering of "hiri": self-respect. It does not mean guilt or toxic shame.
-*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
-*[crossed over]: Having completed the crossing rather than merely moving toward the other side. This preserves the river image used for completion of the path.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
+*[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
+*[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[five hindrances]: Five kinds of thinking that hinder the heart and pull it off task: wishful thinking, angry thinking, depressive thinking, anxious thinking, and doubtful thinking.
+*[flood]: A force that overwhelms a person and carries them along unless they cross it. SN 1.1 leaves the image open; it does not define it as one specific mental state.
+*[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[going forth]: Leaving household life to live as a monastic.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
@@ -636,13 +725,14 @@ The Greater Discourse at Assapura is finished.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
-*[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.
+*[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
 *[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[thinking and pondering]: This project's rendering of "vitakka" and "vicāra": thinking about what is here now, and pondering where it is heading. You are the gate guard who decides whether a thought goes out or comes through. The first mental theme always has thinking in it.
 *[unwholesome]: This project's rendering of "akusala". Roughly: mentally and ethically harmful. It is blameworthy, leads to harm, and people with good judgment criticize it.
+*[wearing away]: The gradual using-up of something until it runs out completely. The texts use it especially for what has to run out before release.
 *[wholesome]: This project's rendering of "kusala": wholesome, worthwhile. It is blameless, leads to well-being, and people with good judgment praise it.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.
+*[wrong view]: Seeing things in a way that misses how they actually work; the opposite of right view.

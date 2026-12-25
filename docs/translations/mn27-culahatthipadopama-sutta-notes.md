@@ -10,6 +10,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 27 in the Chaṭṭha Saṅgāyana edition
   (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 1,793 Pali words.
+- Source check, 2026-12-25: the Pali text of MN 27 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,793 Pali words.
 - The Pali abbreviates the learned brahmins, householders, and renunciants
   of Pilotika's second to fourth footprints, the senses after the eye, the
   refrain after the second and third mental themes, and the recollection of
@@ -98,14 +101,36 @@ translation choices, source-audit calls, and edition notes that govern it.
   The same holds for `āsavanirodhagāminī paṭipadā`, `the method of practice
   leading to the quenching of the outflows`.
 
+## Full Text and Shared Wording: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The first repair of this text on 2026-12-24 still shortened some passages
+  where the printed Pali has `…pe…`. They are now written out: the second,
+  third, and fourth footprints, the six sense gates, the past lives, and the
+  divine eye.
+- The noble disciple's conclusion is quoted in full after every step.
+- The things that a bhikkhu refrains from accepting are listed one by one, as in
+  the Pali.
+- `Paññāveyyattiya` is `clarity of discernment`, because `paññā` is
+  `discernment`. It had been `skill in wisdom`.
+- `Khattiya` is `ruling noble`, and `devamanussa` in this passage is `devas and
+  humans`.
+- `Yathābhūtaṃ pajānāti` is `discern it as it has come to be`.
+- The passages of the gradual training now use the same words as MN 38, MN 39,
+  and DN 2.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the VRI text; every sentence is rendered,
   with the abbreviations handled as recorded above.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-12-20.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

@@ -9,6 +9,9 @@ choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 38 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 38 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 3,356 Pali words.
 - Control surface: the repository's current term policy, especially `viññāṇa`,
   `taṇhā`, `āhāra`, `upādāna`, `nīvaraṇa`, `nandī`, `cetovimutti`,
   `paññāvimutti`, `gandhabba`, `sati`, `sampajañña`, `jhāna`, `pīti`, `sukha`,
@@ -268,6 +271,30 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The story of Sāti is told in full. The bhikkhus hear about the view, ask him,
+  press him, and then tell the Buddha everything that was said. The earlier
+  version shortened their report.
+- The questions about what has come to be, about dependent arising, and about
+  the past, the future, and the present are each asked in full.
+- The gradual training is given in full, in the same words as MN 27 and MN 39.
+  The passages on the six sense gates before and after it are given for all six.
+- `Pāpaka diṭṭhigata` is `harmful view`. It had been `pernicious view`. `Apuñña`
+  is `harm`. It had been `demerit`.
+- `Mano` is `mind`, and `dhammā` in the sixth pair is `things`. They had been
+  `thinking mind` and `ideas`.
+- `Āvuso` is `friend`. It had been `reverend`.
+- `Nirodha` is `quenching`, and the chain now has the shared wording `When birth
+  quenches, aging and dying … quench`.
+- `Kāmaguṇa` is `strand of sensuality`. `Taṇhāsaṅkhaya` is `the wearing away of
+  ignorant wanting`. It had been `ending`.
+- `Attānañca khaṇasi` is `dig yourself up`, which keeps the image in the Pali.
+- The dated notes above give wordings from before this change, for example
+  `release of mind`. The wordings here replace them.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -275,8 +302,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review: clarified Sāti's repeated claim and the householder's going-forth
   sequence; preserved the conditioned-knowing and fire teaching, the nutriment
   dialogue, both full conditional chains, and the six-door parallel.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 - Sāti's mistaken claim now names its referent directly: `this same

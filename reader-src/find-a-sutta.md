@@ -728,7 +728,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="the elephant&#x27;s footprint mn 27 cūḷahatthipadopama sutta one big footprint does not prove the elephant. the buddha walks the whole training and shows where the disciple is finally sure. ethics and conduct · meditation">
 <h2><a href="../suttas/mn27-culahatthipadopama-sutta/">The Elephant&#x27;s Footprint</a></h2>
 <p class="sutta-card__reference">MN 27 · <span lang="pi">Cūḷahatthipadopama Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 18 min · 3,178 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 25 min · 4,384 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>One big footprint does not prove the elephant. The Buddha walks the whole training and shows where the disciple is finally sure.</p>
 </article>
@@ -756,7 +756,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="what makes a genuine renunciant? mn 39 mahā-assapura sutta what actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. ethics and practice fused. ethics and conduct · meditation">
 <h2><a href="../suttas/mn39-maha-assapura-sutta/">What Makes a Genuine Renunciant?</a></h2>
 <p class="sutta-card__reference">MN 39 · <span lang="pi">Mahā-Assapura Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,357 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 29 min · 5,128 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one. Ethics and practice fused.</p>
 </article>
@@ -1036,7 +1036,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="dialogue" data-length="long" data-search="does the same consciousness continue? mn 38 mahātaṇhāsaṅkhaya sutta a monk holds a wrong view: that the same consciousness travels on unchanged. the buddha corrects it and restates dependent arising as a reasoned story, not a bare formula. dependent arising · mind and senses">
 <h2><a href="../suttas/mn38-mahatanhasankhaya-sutta/">Does the Same Consciousness Continue?</a></h2>
 <p class="sutta-card__reference">MN 38 · <span lang="pi">Mahātaṇhāsaṅkhaya Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 30 min · 5,380 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Long · about 45 min · 7,929 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>A monk holds a wrong view: that the same consciousness travels on unchanged. The Buddha corrects it and restates dependent arising as a reasoned story, not a bare formula.</p>
 </article>
@@ -1162,7 +1162,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="the eightfold path in detail mn 117 mahācattārīsaka sutta a technical analysis of the eightfold path, factor by factor. four truths and path">
 <h2><a href="../suttas/mn117-mahacattarisaka-sutta/">The Eightfold Path in Detail</a></h2>
 <p class="sutta-card__reference">MN 117 · <span lang="pi">Mahācattārīsaka Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 12 min · 2,104 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 15 min · 2,651 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A technical analysis of the eightfold path, factor by factor.</p>
 </article>
@@ -1211,7 +1211,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="household life or renunciant life? mn 99 subha sutta a dialogue defending renunciant life against a brahmin&#x27;s claim that household life is better. good late-stage read for weighing the whole path against the alternative. ethics and conduct">
 <h2><a href="../suttas/mn99-subha-sutta/">Household Life or Renunciant Life?</a></h2>
 <p class="sutta-card__reference">MN 99 · <span lang="pi">Subha Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Long · about 22 min · 3,870 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 29 min · 5,195 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>A dialogue defending renunciant life against a brahmin&#x27;s claim that household life is better. Good late-stage read for weighing the whole path against the alternative.</p>
 </article>

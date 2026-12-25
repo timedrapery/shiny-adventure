@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 99 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 99 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 2,393 Pali words.
 - Control surface: the repository's current term policy, especially
   `gahaṭṭha`, `pabbajita`, `nīvaraṇa`, `kāmacchanda`, `byāpāda`,
   `thīna-middha`, `uddhacca-kukkucca`, `vicikicchā`, `jhāna`, `mettā`,
@@ -102,6 +105,31 @@ source-audit calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The comparison of household life with farming, and of the renunciant life with
+  trade, is given in four full sentences. The earlier version had two short
+  ones.
+- The full list of ancient seers, and the questions about one brahmin and about
+  the teachers back to the seventh generation, are repeated in the Buddha's
+  summary, as in the Pali.
+- The colors and lights that the person blind from birth denies are given one by
+  one, each with `there is no one who sees them`. Subha's answer gives them one
+  by one too.
+- The five things are each given in full for householders and for renunciants.
+- An explanation of wishful thinking that is not in the Pali is removed.
+- `Puñña` is `benefit`, `brahmacariya` is `the holy life`, `pabbajita` is
+  `renunciant`, `citta` is `heart`, `pīti` is `joy`, and `parikkhāra` is
+  `requisites`. The earlier version had `merit`, `chaste conduct`, `renunciate`,
+  `mind`, `delight`, and `supports`.
+- `Brahmā` is `Brahmā`, and `brahmaloka` is `the Brahmā world`. The earlier
+  version had `divinity`.
+- `Kāmaguṇa` is `strands of sensuality`, with the shared list of qualities.
+- The greeting, the leave-taking, the refuge passage, and the closing line have
+  the shared wording.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -113,8 +141,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   repetition.
 - Governed wording left unchanged: `On this point, student, I analyze. I do not
   speak one-sidedly` remains the controlled answer to Subha's either-or claim.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

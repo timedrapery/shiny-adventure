@@ -7,7 +7,8 @@
 - Companion translator notes:
   [MN 117 Translation Notes](mn117-mahacattarisaka-sutta-notes.md)
 - Source basis: the Pali text of MN 117 as segmented in SuttaCentral's Bilara
-  data.
+  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `bhikkhu` remains untranslated;
   `sammā-saṅkappa` is rendered `right attitude`; `sammā-sati` is rendered
   `right remembering`; `sammā-samādhi` is rendered `right collectedness`;
@@ -21,9 +22,7 @@
 
 ### The Setting
 
-So I heard.
-
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
 Anāthapiṇḍika's monastery.
 
 There the Buddha addressed the bhikkhus: "Bhikkhus."
@@ -34,378 +33,383 @@ The Buddha said this:
 
 ### Noble Right Collectedness With Its Supports
 
-"Bhikkhus, I will teach you noble right collectedness with its supports and
-its requisites. Listen carefully, attend well, and I will speak."
+"Bhikkhus, I will teach you noble right collectedness with its supports and its
+requisites. Listen and pay close attention. I will speak."
 
-"Yes, bhante," the bhikkhus replied.
+"Yes, Bhante," the bhikkhus replied.
 
 The Buddha said this:
 
-"And what is noble right collectedness with its supports and requisites,
-bhikkhus? It is this: right view, right attitude, right speech, right action,
+"And what, bhikkhus, is noble right collectedness with its supports and its
+requisites? It is this: right view, right attitude, right speech, right action,
 right livelihood, right effort, and right remembering. The directness of heart
-furnished with these seven factors is called noble right collectedness
-with supports, and also with requisites."
+that is furnished with these seven factors, bhikkhus, is called noble right
+collectedness with its supports, and also with its requisites.
 
 ### Right View
 
-"In this case, bhikkhus, right view comes first.
+"Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first? They discern wrong view as 'wrong view.' They discern right
+view as 'right view.' That is their right view.
 
-"And how does right view come first? They discern wrong view as 'wrong view'
-and right view as 'right view'; that is their right view.
+And what, bhikkhus, is wrong view?
 
-"And what is wrong view?
-
-"'There is no meaning in giving, sacrifice, or offerings. There is no fruit or
+'There is no meaning in giving, sacrifice, or offerings. There is no fruit or
 result of good and bad actions. There is no this world, no other world, no
 mother, no father, no beings who arise spontaneously, and no renunciants or
-brahmins in the world who are rightly gone and rightly practicing and who have
-directly known and realized this world and the other world for themselves and
+brahmins in the world who are rightly gone and rightly practicing, and who have
+realized this world and the other world for themselves with direct knowledge and
 make them known.'
 
-"This is wrong view.
+This, bhikkhus, is wrong view.
 
-"And what is right view? Right view, I say, is twofold.
+And what, bhikkhus, is right view? Right view, I say, bhikkhus, is of two kinds.
 
-"There is right view with outflows, on the side of merit, ripening in
-acquisitions.
+There is, bhikkhus, right view that has outflows, on the side of benefit,
+ripening in acquisitions. There is, bhikkhus, right view that is noble, without
+outflows, beyond-the-world, a factor of the path.
 
-"And there is right view that is noble, without outflows, beyond-the-world, a
-factor of the path.
+And what, bhikkhus, is right view that has outflows, on the side of benefit,
+ripening in acquisitions?
 
-"And what is right view with outflows, on the side of merit, ripening in
-acquisitions?
-
-"'There is meaning in giving, sacrifice, and offerings. There is fruit and
-result of good and bad actions. There is this world and the other world. There
-is mother and father. There are beings who arise spontaneously. And there are
+'There is meaning in giving, sacrifice, and offerings. There is fruit and result
+of good and bad actions. There is this world, there is the other world, there is
+mother, there is father, there are beings who arise spontaneously, and there are
 renunciants and brahmins in the world who are rightly gone and rightly
-practicing
-and who have directly known and realized this world and the other world for
-themselves and make them known.'
+practicing, and who have realized this world and the other world for themselves
+with direct knowledge and make them known.'
 
-"This is right view with outflows, on the side of merit, ripening in
-acquisitions.
+This, bhikkhus, is right view that has outflows, on the side of benefit,
+ripening in acquisitions.
 
-"And what is right view that is noble, without outflows, beyond-the-world, a
-factor of the path?
+And what, bhikkhus, is right view that is noble, without outflows,
+beyond-the-world, a factor of the path?
 
-"That discernment, the faculty of discernment, the strength of discernment, the
-awakening factor of discernment of qualities, and the right-view factor of the
-path in someone whose mind is noble and without outflows, who has the noble
-path and develops it, is called right view that is noble, without outflows,
-beyond-the-world, a factor of the path.
+The discernment, the faculty of discernment, the strength of discernment, the
+discernment-of-qualities awakening factor, and the path factor of right view in
+someone whose heart is noble and without outflows, who possesses the noble path
+and develops the noble path: this, bhikkhus, is called right view that is noble,
+without outflows, beyond-the-world, a factor of the path.
 
-"They make effort to abandon wrong view and to take up right view; that is
-their right effort.
+They make an effort to give up wrong view and to take up right view. That is
+their right effort. Remembering, they give up wrong view. Remembering, they take
+up right view and live in it. That is their right remembering.
 
-"Remembering, they abandon wrong view; remembering, they take up right view and
-live in it; that is their right remembering.
-
-"These three qualities keep running and circling around right view, namely:
-right view, right effort, and right remembering.
+In this way these three things run and circle around right view: right view,
+right effort, and right remembering.
 
 ### Right Attitude
 
-"In this case, bhikkhus, right view comes first.
+"Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first? They discern wrong attitude as 'wrong attitude.' They discern
+right attitude as 'right attitude.' That is their right view.
 
-"And how does right view come first? They discern wrong attitude as 'wrong
-attitude' and right attitude as 'right attitude'; that is their right view.
+And what, bhikkhus, is wrong attitude?
 
-"And what is wrong attitude?
+The attitude of sensuality, the attitude of ill will, and the attitude of
+harming.
 
-"Attitude of sensuality, attitude of ill will, and attitude of harming.
+This, bhikkhus, is wrong attitude.
 
-"This is wrong attitude.
+And what, bhikkhus, is right attitude? Right attitude, I say, bhikkhus, is of
+two kinds.
 
-"And what is right attitude? Right attitude, I say, is twofold.
-
-"There is right attitude with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And there is right attitude that is noble, without outflows, beyond-the-world,
-a factor of the path.
-
-"And what is right attitude with outflows, on the side of merit, ripening in
-acquisitions?
-
-"Attitude of renunciation, attitude of non-ill-will, and attitude of
-non-harming.
-
-"This is right attitude with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And what is right attitude that is noble, without outflows, beyond-the-world,
-a factor of the path?
-
-"Whatever thinking, thought, attitude, placing, directing, and settling of mind
-there is in someone whose mind is noble and without outflows, who has the noble
-path and develops it, that verbal conditioning is right attitude that is noble,
+There is, bhikkhus, right attitude that has outflows, on the side of benefit,
+ripening in acquisitions. There is, bhikkhus, right attitude that is noble,
 without outflows, beyond-the-world, a factor of the path.
 
-"They make effort to abandon wrong attitude and to take up right attitude; that
-is their right effort.
+And what, bhikkhus, is right attitude that has outflows, on the side of benefit,
+ripening in acquisitions?
 
-"Remembering, they abandon wrong attitude; remembering, they take up right
-attitude and live in it; that is their right remembering.
+The attitude of renunciation, the attitude of non-ill-will, and the attitude of
+non-harming.
 
-"These three qualities keep running and circling around right attitude, namely:
-right view, right effort, and right remembering.
+This, bhikkhus, is right attitude that has outflows, on the side of benefit,
+ripening in acquisitions.
+
+And what, bhikkhus, is right attitude that is noble, without outflows,
+beyond-the-world, a factor of the path?
+
+The turning over, thinking, attitude, placing, directing, and settling of heart
+that puts speech together in someone whose heart is noble and without outflows,
+who possesses the noble path and develops the noble path: this, bhikkhus, is
+right attitude that is noble, without outflows, beyond-the-world, a factor of
+the path.
+
+They make an effort to give up wrong attitude and to take up right attitude.
+That is their right effort. Remembering, they give up wrong attitude.
+Remembering, they take up right attitude and live in it. That is their right
+remembering.
+
+In this way these three things run and circle around right attitude: right view,
+right effort, and right remembering.
 
 ### Speech, Action, and Livelihood
 
-"In this case, bhikkhus, right view comes first.
+"Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first? They discern wrong speech as 'wrong speech.' They discern right
+speech as 'right speech.' That is their right view.
 
-"And how does right view come first? They discern wrong speech as 'wrong
-speech' and right speech as 'right speech'; that is their right view.
+And what, bhikkhus, is wrong speech?
 
-"And what is wrong speech?
+False speech, divisive speech, harsh speech, and idle chatter.
 
-"False speech, divisive speech, harsh speech, and idle chatter.
+This, bhikkhus, is wrong speech.
 
-"This is wrong speech.
+And what, bhikkhus, is right speech? Right speech, I say, bhikkhus, is of two
+kinds.
 
-"And what is right speech? Right speech, I say, is twofold.
+There is, bhikkhus, right speech that has outflows, on the side of benefit,
+ripening in acquisitions. There is, bhikkhus, right speech that is noble,
+without outflows, beyond-the-world, a factor of the path.
 
-"There is right speech with outflows, on the side of merit, ripening in
-acquisitions.
+And what, bhikkhus, is right speech that has outflows, on the side of benefit,
+ripening in acquisitions?
 
-"And there is right speech that is noble, without outflows, beyond-the-world, a
-factor of the path.
+Refraining from false speech, refraining from divisive speech, refraining from
+harsh speech, and refraining from idle chatter.
 
-"And what is right speech with outflows, on the side of merit, ripening in
-acquisitions?
+This, bhikkhus, is right speech that has outflows, on the side of benefit,
+ripening in acquisitions.
 
-"Abstaining from false speech, abstaining from divisive speech, abstaining from
-harsh speech, abstaining from idle chatter.
-
-"This is right speech with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And what is right speech that is noble, without outflows, beyond-the-world, a
-factor of the path?
-
-"That avoidance, abstaining, complete abstaining, and refraining from the four
-verbal misconducts in someone whose mind is noble and without outflows, who has
-the noble path and develops it, is right speech that is noble, without
-outflows, beyond-the-world, a factor of the path.
-
-"They make effort to abandon wrong speech and to take up right speech; that is
-their right effort.
-
-"Remembering, they abandon wrong speech; remembering, they take up right speech
-and live in it; that is their right remembering.
-
-"These three qualities keep running and circling around right speech, namely:
-right view, right effort, and right remembering.
-
-"In this case, bhikkhus, right view comes first.
-
-"And how does right view come first? They discern wrong action as 'wrong
-action' and right action as 'right action'; that is their right view.
-
-"And what is wrong action?
-
-"Killing living beings, taking what is not given, and sexual misconduct.
-
-"This is wrong action.
-
-"And what is right action? Right action, I say, is twofold.
-
-"There is right action with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And there is right action that is noble, without outflows, beyond-the-world, a
-factor of the path.
-
-"And what is right action with outflows, on the side of merit, ripening in
-acquisitions?
-
-"Abstaining from killing living beings, abstaining from taking what is not
-given, abstaining from sexual misconduct.
-
-"This is right action with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And what is right action that is noble, without outflows, beyond-the-world, a
-factor of the path?
-
-"That avoidance, abstaining, complete abstaining, and refraining from the three
-bodily misconducts in someone whose mind is noble and without outflows, who has
-the noble path and develops it, is right action that is noble, without
-outflows, beyond-the-world, a factor of the path.
-
-"They make effort to abandon wrong action and to take up right action; that is
-their right effort.
-
-"Remembering, they abandon wrong action; remembering, they take up right action
-and live in it; that is their right remembering.
-
-"These three qualities keep running and circling around right action, namely:
-right view, right effort, and right remembering.
-
-"In this case, bhikkhus, right view comes first.
-
-"And how does right view come first? They discern wrong livelihood as 'wrong
-livelihood' and right livelihood as 'right livelihood'; that is their right
-view.
-
-"And what is wrong livelihood?
-
-"Deceiving, flattery, hinting, belittling, and chasing gain with gain.
-
-"This is wrong livelihood.
-
-"And what is right livelihood? Right livelihood, I say, is twofold.
-
-"There is right livelihood with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And there is right livelihood that is noble, without outflows,
-beyond-the-world, a factor of the path.
-
-"And what is right livelihood with outflows, on the side of merit, ripening in
-acquisitions?
-
-"A noble disciple abandons wrong livelihood and earns a living by right
-livelihood.
-
-"This is right livelihood with outflows, on the side of merit, ripening in
-acquisitions.
-
-"And what is right livelihood that is noble, without outflows,
+And what, bhikkhus, is right speech that is noble, without outflows,
 beyond-the-world, a factor of the path?
 
-"That avoidance, abstaining, complete abstaining, and refraining from wrong
-livelihood in someone whose mind is noble and without outflows, who has the
-noble path and develops it, is right livelihood that is noble, without
-outflows, beyond-the-world, a factor of the path.
+The avoiding, abstaining, complete abstaining, and refraining from the four
+kinds of misconduct in speech in someone whose heart is noble and without
+outflows, who possesses the noble path and develops the noble path: this,
+bhikkhus, is right speech that is noble, without outflows, beyond-the-world, a
+factor of the path.
 
-"They make effort to abandon wrong livelihood and to take up right livelihood;
-that is their right effort.
+They make an effort to give up wrong speech and to take up right speech. That is
+their right effort. Remembering, they give up wrong speech. Remembering, they
+take up right speech and live in it. That is their right remembering.
 
-"Remembering, they abandon wrong livelihood; remembering, they take up right
-livelihood and live in it; that is their right remembering.
+In this way these three things run and circle around right speech: right view,
+right effort, and right remembering.
 
-"These three qualities keep running and circling around right livelihood,
-namely:
-right view, right effort, and right remembering.
+Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first? They discern wrong action as 'wrong action.' They discern right
+action as 'right action.' That is their right view.
+
+And what, bhikkhus, is wrong action?
+
+Killing living beings, taking what is not given, and sexual misconduct.
+
+This, bhikkhus, is wrong action.
+
+And what, bhikkhus, is right action? Right action, I say, bhikkhus, is of two
+kinds.
+
+There is, bhikkhus, right action that has outflows, on the side of benefit,
+ripening in acquisitions. There is, bhikkhus, right action that is noble,
+without outflows, beyond-the-world, a factor of the path.
+
+And what, bhikkhus, is right action that has outflows, on the side of benefit,
+ripening in acquisitions?
+
+Refraining from killing living beings, refraining from taking what is not given,
+and refraining from sexual misconduct.
+
+This, bhikkhus, is right action that has outflows, on the side of benefit,
+ripening in acquisitions.
+
+And what, bhikkhus, is right action that is noble, without outflows,
+beyond-the-world, a factor of the path?
+
+The avoiding, abstaining, complete abstaining, and refraining from the three
+kinds of misconduct in body in someone whose heart is noble and without
+outflows, who possesses the noble path and develops the noble path: this,
+bhikkhus, is right action that is noble, without outflows, beyond-the-world, a
+factor of the path.
+
+They make an effort to give up wrong action and to take up right action. That is
+their right effort. Remembering, they give up wrong action. Remembering, they
+take up right action and live in it. That is their right remembering.
+
+In this way these three things run and circle around right action: right view,
+right effort, and right remembering.
+
+Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first? They discern wrong livelihood as 'wrong livelihood.' They
+discern right livelihood as 'right livelihood.' That is their right view.
+
+And what, bhikkhus, is wrong livelihood?
+
+Deceiving, flattering, hinting, belittling, and chasing gain with gain.
+
+This, bhikkhus, is wrong livelihood.
+
+And what, bhikkhus, is right livelihood? Right livelihood, I say, bhikkhus, is
+of two kinds.
+
+There is, bhikkhus, right livelihood that has outflows, on the side of benefit,
+ripening in acquisitions. There is, bhikkhus, right livelihood that is noble,
+without outflows, beyond-the-world, a factor of the path.
+
+And what, bhikkhus, is right livelihood that has outflows, on the side of
+benefit, ripening in acquisitions?
+
+Here, bhikkhus, a noble disciple gives up wrong livelihood and earns a living by
+right livelihood.
+
+This, bhikkhus, is right livelihood that has outflows, on the side of benefit,
+ripening in acquisitions.
+
+And what, bhikkhus, is right livelihood that is noble, without outflows,
+beyond-the-world, a factor of the path?
+
+The avoiding, abstaining, complete abstaining, and refraining from wrong
+livelihood in someone whose heart is noble and without outflows, who possesses
+the noble path and develops the noble path: this, bhikkhus, is right livelihood
+that is noble, without outflows, beyond-the-world, a factor of the path.
+
+They make an effort to give up wrong livelihood and to take up right livelihood.
+That is their right effort. Remembering, they give up wrong livelihood.
+Remembering, they take up right livelihood and live in it. That is their right
+remembering.
+
+In this way these three things run and circle around right livelihood: right
+view, right effort, and right remembering.
 
 ### The Path Sequence
 
-"In this case, bhikkhus, right view comes first.
+"Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first?
 
-"And how does right view come first?
+For someone with right view, bhikkhus, right attitude comes forth.
 
-"For someone with right view, right attitude comes forth.
+For someone with right attitude, right speech comes forth.
 
-"For someone with right attitude, right speech comes forth.
+For someone with right speech, right action comes forth.
 
-"For someone with right speech, right action comes forth.
+For someone with right action, right livelihood comes forth.
 
-"For someone with right action, right livelihood comes forth.
+For someone with right livelihood, right effort comes forth.
 
-"For someone with right livelihood, right effort comes forth.
+For someone with right effort, right remembering comes forth.
 
-"For someone with right effort, right remembering comes forth.
+For someone with right remembering, right collectedness comes forth.
 
-"For someone with right remembering, right collectedness comes forth.
+For someone with right collectedness, right knowledge comes forth.
 
-"For someone with right collectedness, right knowledge comes forth.
+For someone with right knowledge, right release comes forth.
 
-"For someone with right knowledge, right release comes forth.
+So, bhikkhus, a trainee has eight factors, and an arahant has ten factors.
 
-"So a trainee has eight factors, while an arahant has ten factors.
-
-"And here too, through right knowledge, many bad, unwholesome qualities wear
-away, and development reaches fulfillment.
+Here too, through right knowledge, many harmful, unwholesome qualities are gone,
+and they come to fulfillment in development.
 
 ### Twenty Wholesome and Twenty Unwholesome Sides
 
-"In this case, bhikkhus, right view comes first.
+"Among these, bhikkhus, right view comes first. And how, bhikkhus, does right
+view come first?
 
-"And how does right view come first?
-
-"For someone with right view, wrong view is worn away.
-
-"And the many bad, unwholesome qualities that arise because of wrong view are
-worn away.
-
-"And through right view, many wholesome qualities come to fulfillment in
+For someone with right view, bhikkhus, wrong view is worn away. The many
+harmful, unwholesome qualities that arise because of wrong view are worn away
+too. And because of right view, many wholesome qualities come to fulfillment in
 development.
 
-"The same pattern applies to right attitude, right speech, right action, right
-livelihood, right effort, right remembering, right collectedness, right
-knowledge, and right release: the corresponding wrong factor is worn away, the
-many bad and unwholesome qualities that arise because of that wrong factor are
-worn away, and through the right factor many wholesome qualities come to
+For someone with right attitude, bhikkhus, wrong attitude is worn away. The many
+harmful, unwholesome qualities that arise because of wrong attitude are worn
+away too. And because of right attitude, many wholesome qualities come to
 fulfillment in development.
 
-"So there are twenty on the wholesome side and twenty on the unwholesome
-side.
+For someone with right speech, bhikkhus, wrong speech is worn away. The many
+harmful, unwholesome qualities that arise because of wrong speech are worn away
+too. And because of right speech, many wholesome qualities come to fulfillment
+in development.
+
+For someone with right action, bhikkhus, wrong action is worn away. The many
+harmful, unwholesome qualities that arise because of wrong action are worn away
+too. And because of right action, many wholesome qualities come to fulfillment
+in development.
+
+For someone with right livelihood, bhikkhus, wrong livelihood is worn away. The
+many harmful, unwholesome qualities that arise because of wrong livelihood are
+worn away too. And because of right livelihood, many wholesome qualities come to
+fulfillment in development.
+
+For someone with right effort, bhikkhus, wrong effort is worn away. The many
+harmful, unwholesome qualities that arise because of wrong effort are worn away
+too. And because of right effort, many wholesome qualities come to fulfillment
+in development.
+
+For someone with right remembering, bhikkhus, wrong remembering is worn away.
+The many harmful, unwholesome qualities that arise because of wrong remembering
+are worn away too. And because of right remembering, many wholesome qualities
+come to fulfillment in development.
+
+For someone with right collectedness, bhikkhus, wrong collectedness is worn
+away. The many harmful, unwholesome qualities that arise because of wrong
+collectedness are worn away too. And because of right collectedness, many
+wholesome qualities come to fulfillment in development.
+
+For someone with right knowledge, bhikkhus, wrong knowledge is worn away. The
+many harmful, unwholesome qualities that arise because of wrong knowledge are
+worn away too. And because of right knowledge, many wholesome qualities come to
+fulfillment in development.
+
+For someone with right release, bhikkhus, wrong release is worn away. The many
+harmful, unwholesome qualities that arise because of wrong release are worn away
+too. And because of right release, many wholesome qualities come to fulfillment
+in development.
+
+So, bhikkhus, there are twenty on the wholesome side and twenty on the
+unwholesome side.
 
 ### The Great Forty Cannot Be Rolled Back
 
-"This Dhamma exposition called 'The Great Forty' has been set rolling, and it
-cannot be rolled back by any renunciant or brahmin, any god, Māra, Brahmā, or
-anyone at all in the world.
+"This Dhamma exposition, 'The Great Forty,' has been set rolling, and it cannot
+be rolled back by any renunciant or brahmin, by any deva, by Māra, by Brahmā, or
+by anyone in the world.
 
-"If any renunciant or brahmin should imagine that this Dhamma exposition
-called
-'The Great Forty' ought to be criticized and rejected, then already in this
-very life ten legitimate grounds for rebuttal and criticism would come upon
+If any renunciant or brahmin, bhikkhus, should think that this Dhamma
+exposition, 'The Great Forty,' ought to be criticized and rejected, then in this
+very life ten legitimate grounds for rebuttal and criticism come upon them:
+
+'If you criticize right view, sir, then the renunciants and brahmins with wrong
+view are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right attitude, sir, then the renunciants and brahmins with
+wrong attitude are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right speech, sir, then the renunciants and brahmins with
+wrong speech are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right action, sir, then the renunciants and brahmins with
+wrong action are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right livelihood, sir, then the renunciants and brahmins with
+wrong livelihood are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right effort, sir, then the renunciants and brahmins with
+wrong effort are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right remembering, sir, then the renunciants and brahmins with
+wrong remembering are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right collectedness, sir, then the renunciants and brahmins
+with wrong collectedness are the ones you honor, and they are the ones you
+praise.'
+
+'If you criticize right knowledge, sir, then the renunciants and brahmins with
+wrong knowledge are the ones you honor, and they are the ones you praise.'
+
+'If you criticize right release, sir, then the renunciants and brahmins with
+wrong release are the ones you honor, and they are the ones you praise.'
+
+If any renunciant or brahmin, bhikkhus, should think that this Dhamma
+exposition, 'The Great Forty,' ought to be criticized and rejected, then in this
+very life these ten legitimate grounds for rebuttal and criticism come upon
 them.
 
-"If they criticize right view, then they honor and praise renunciants and
-brahmins
-of wrong view.
-
-"If they criticize right attitude, then they honor and praise renunciants and
-brahmins of wrong attitude.
-
-"If they criticize right speech, then they honor and praise renunciants and
-brahmins
-of wrong speech.
-
-"If they criticize right action, then they honor and praise renunciants and
-brahmins
-of wrong action.
-
-"If they criticize right livelihood, then they honor and praise renunciants
-and
-brahmins of wrong livelihood.
-
-"If they criticize right effort, then they honor and praise renunciants and
-brahmins of wrong effort.
-
-"If they criticize right remembering, then they honor and praise renunciants
-and
-brahmins of wrong remembering.
-
-"If they criticize right collectedness, then they honor and praise
-renunciants
-and brahmins of wrong collectedness.
-
-"If they criticize right knowledge, then they honor and praise renunciants and
-brahmins of wrong knowledge.
-
-"If they criticize right release, then they honor and praise renunciants and
-brahmins of wrong release.
-
-"If any renunciant or brahmin should think that this Dhamma exposition called
-'The
-Great Forty' ought to be criticized and rejected, then already in this very
-life these ten legitimate grounds of rebuttal and criticism would come upon
-them.
-
-"Even those renunciants and brahmins who loudly and boldly proclaimed
-no-cause,
-no-action, and nothingness did not imagine that The Great Forty should be
-criticized or rejected.
-
-"Why not?
-
-"For fear of blame, attack, and reproach."
+Even those people of Okkala, bhikkhus, Vassa and Bhañña, who taught that there
+is no cause, that there is no action, and that nothing exists, did not think
+that the Dhamma exposition 'The Great Forty' ought to be criticized and
+rejected. Why is that? For fear of blame, attack, and reproach."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
+
+The seventh discourse is finished.
