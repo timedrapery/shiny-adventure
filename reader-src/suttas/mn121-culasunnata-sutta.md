@@ -7,7 +7,7 @@
 
 *MN 121, the Cūḷasuññata Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,053 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 12 min · 2,109 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -42,50 +42,52 @@ It pairs naturally with MN 122, the longer discourse on emptiness.
 So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in the Eastern Monastery, in
-Migāra's Mother's mansion.
+the stilt house of Migāra's mother.
 
-Then in the late afternoon Venerable Ānanda came out of retreat, went to the
-Buddha, bowed, and sat down to one side. Seated there, he said to the Buddha:
+Then, in the late afternoon, Venerable Ānanda came out of retreat, went to the
+Buddha, bowed, and sat down to one side. Sitting to one side, Venerable Ānanda
+said to the Buddha:
 
-"Bhante, at one time the Buddha was staying among the Sakyans, at their town of
-Nagaraka. There I heard and learned from the Buddha's own mouth: 'Ānanda, these
-days I mostly dwell in emptiness.' I hope I heard that correctly, learned it
-correctly, attended to it correctly, and remembered it correctly?"
+"At one time, Bhante, the Buddha was staying among the Sakyans, at a Sakyan town
+named Nagaraka. There, Bhante, I heard this in the presence of the Buddha and
+learned it in his presence: 'These days, Ānanda, I mostly dwell in emptiness.'
+Did I hear that correctly, Bhante, learn it correctly, attend to it correctly,
+and remember it correctly?"
 
 "Yes, Ānanda, you heard it correctly, learned it correctly, attended to it
-correctly, and remembered it correctly. Both before and now, I mostly dwell in
-emptiness.
+correctly, and remembered it correctly. Both before, Ānanda, and now, I mostly
+dwell in emptiness.
 
 ### The Recognition of the Forest
 
-This mansion of Migāra's Mother is empty of elephants, cattle, horses, and
-mares, empty of gold and silver, and empty of gatherings of men and women.
-There is only this that is not empty: the oneness that depends on the Saṅgha of
-bhikkhus. In the same way, Ānanda, a bhikkhu does not attend to the recognition
-of the village or to the recognition of people. They attend to the oneness that
-depends on the recognition of the forest. Their heart leaps forward into the
-recognition of the forest, becomes clear, settles, and commits to it.
+Just as this stilt house of Migāra's mother, Ānanda, is empty of elephants,
+cattle, horses, and mares, empty of gold and silver, and empty of gatherings of
+women and men, and there is only this that is not empty: the oneness that
+depends on the Saṅgha of bhikkhus, in the same way, Ānanda, a bhikkhu does not
+attend to the recognition of the village or to the recognition of people. They
+attend to the oneness that depends on the recognition of the forest. Their heart
+leaps forward into the recognition of the forest, becomes clear, settles, and
+commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of the village are not present here. Whatever disturbances there
-would be dependent on the recognition of people are not present here. There is
-only this much disturbance: the oneness that depends on the recognition of the
-forest.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of the village are not present here. Whatever disturbances there would be
+dependent on the recognition of people are not present here. There is only this
+much disturbance: the oneness that depends on the recognition of the forest.'
 
 They discern: 'This field of recognition is empty of the recognition of the
 village.' They discern: 'This field of recognition is empty of the recognition
-of people. There is only this that is not empty: the oneness that depends on
-the recognition of the forest.' So they regard it as empty of whatever is not
-there, and of what remains they discern: 'This is present.'
+of people. There is only this that is not empty: the oneness that depends on the
+recognition of the forest.' So they regard it as empty of whatever is not there,
+and of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 ### The Recognition of Earth
 
-Then again, Ānanda, not attending to the recognition of people, not attending
-to the recognition of the forest, a bhikkhu attends to the oneness that depends
-on the recognition of earth. Their heart leaps forward into the recognition of
+Then again, Ānanda, not attending to the recognition of people, not attending to
+the recognition of the forest, a bhikkhu attends to the oneness that depends on
+the recognition of earth. Their heart leaps forward into the recognition of
 earth, becomes clear, settles, and commits to it.
 
 Just as a bull's hide is stretched out with a hundred pegs until it is free of
@@ -95,20 +97,19 @@ ground, a bhikkhu attends to the oneness that depends on the recognition of
 earth. Their heart leaps forward into the recognition of earth, becomes clear,
 settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of people are not present here. Whatever disturbances there would
-be dependent on the recognition of the forest are not present here. There is
-only this much disturbance: the oneness that depends on the recognition of
-earth.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of people are not present here. Whatever disturbances there would be dependent
+on the recognition of the forest are not present here. There is only this much
+disturbance: the oneness that depends on the recognition of earth.'
 
-They discern: 'This field of recognition is empty of the recognition of
-people.' They discern: 'This field of recognition is empty of the recognition
-of the forest. There is only this that is not empty: the oneness that depends
-on the recognition of earth.' So they regard it as empty of whatever is not
-there, and of what remains they discern: 'This is present.'
+They discern: 'This field of recognition is empty of the recognition of people.'
+They discern: 'This field of recognition is empty of the recognition of the
+forest. There is only this that is not empty: the oneness that depends on the
+recognition of earth.' So they regard it as empty of whatever is not there, and
+of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 ### The Formless Spheres
 
@@ -118,31 +119,30 @@ depends on the recognition of the sphere of boundless space. Their heart leaps
 forward into the recognition of the sphere of boundless space, becomes clear,
 settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of the forest are not present here. Whatever disturbances there
-would be dependent on the recognition of earth are not present here. There is
-only this much disturbance: the oneness that depends on the recognition of the
-sphere of boundless space.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of the forest are not present here. Whatever disturbances there would be
+dependent on the recognition of earth are not present here. There is only this
+much disturbance: the oneness that depends on the recognition of the sphere of boundless space.'
 
 They discern: 'This field of recognition is empty of the recognition of the
-forest.' They discern: 'This field of recognition is empty of the recognition
-of earth. There is only this that is not empty: the oneness that depends on the
+forest.' They discern: 'This field of recognition is empty of the recognition of
+earth. There is only this that is not empty: the oneness that depends on the
 recognition of the sphere of boundless space.' So they regard it as empty of
 whatever is not there, and of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of earth, not attending to
 the recognition of the sphere of boundless space, a bhikkhu attends to the
 oneness that depends on the recognition of the sphere of boundless knowing.
 Their heart leaps forward into the recognition of the sphere of boundless knowing, becomes clear, settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of earth are not present here. Whatever disturbances there would be
-dependent on the recognition of the sphere of boundless space are not present
-here. There is only this much disturbance: the oneness that depends on the
-recognition of the sphere of boundless knowing.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of earth are not present here. Whatever disturbances there would be dependent on
+the recognition of the sphere of boundless space are not present here. There is
+only this much disturbance: the oneness that depends on the recognition of the
+sphere of boundless knowing.'
 
 They discern: 'This field of recognition is empty of the recognition of earth.'
 They discern: 'This field of recognition is empty of the recognition of the
@@ -151,25 +151,26 @@ that depends on the recognition of the sphere of boundless knowing.' So they
 regard it as empty of whatever is not there, and of what remains they discern:
 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless space, not attending to the recognition of the sphere of boundless knowing, a
 bhikkhu attends to the oneness that depends on the recognition of the sphere of nothingness. Their heart leaps forward into the recognition of the sphere of nothingness, becomes clear, settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of the sphere of boundless space are not present here. Whatever
-disturbances there would be dependent on the recognition of the sphere of boundless knowing are not present here. There is only this much disturbance:
-the oneness that depends on the recognition of the sphere of nothingness.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of the sphere of boundless space are not present here. Whatever disturbances
+there would be dependent on the recognition of the sphere of boundless knowing
+are not present here. There is only this much disturbance: the oneness that
+depends on the recognition of the sphere of nothingness.'
 
 They discern: 'This field of recognition is empty of the recognition of the
-sphere of boundless space.' They discern: 'This field of recognition is empty
-of the recognition of the sphere of boundless knowing. There is only this that
-is not empty: the oneness that depends on the recognition of the sphere of nothingness.' So they regard it as empty of whatever is not there, and of what
+sphere of boundless space.' They discern: 'This field of recognition is empty of
+the recognition of the sphere of boundless knowing. There is only this that is
+not empty: the oneness that depends on the recognition of the sphere of nothingness.' So they regard it as empty of whatever is not there, and of what
 remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 Then again, Ānanda, not attending to the recognition of the sphere of boundless knowing, not attending to the recognition of the sphere of nothingness, a
 bhikkhu attends to the oneness that depends on the recognition of the sphere of
@@ -177,21 +178,21 @@ neither-recognition-nor-non-recognition. Their heart leaps forward into the
 recognition of the sphere of neither-recognition-nor-non-recognition, becomes
 clear, settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of the sphere of boundless knowing are not present here. Whatever
-disturbances there would be dependent on the recognition of the sphere of nothingness are not present here. There is only this much disturbance: the
-oneness that depends on the recognition of the sphere of
-neither-recognition-nor-non-recognition.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of the sphere of boundless knowing are not present here. Whatever disturbances
+there would be dependent on the recognition of the sphere of nothingness are not
+present here. There is only this much disturbance: the oneness that depends on
+the recognition of the sphere of neither-recognition-nor-non-recognition.'
 
 They discern: 'This field of recognition is empty of the recognition of the
 sphere of boundless knowing.' They discern: 'This field of recognition is empty
 of the recognition of the sphere of nothingness. There is only this that is not
 empty: the oneness that depends on the recognition of the sphere of
-neither-recognition-nor-non-recognition.' So they regard it as empty of
-whatever is not there, and of what remains they discern: 'This is present.'
+neither-recognition-nor-non-recognition.' So they regard it as empty of whatever
+is not there, and of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 ### The Signless Collectedness
 
@@ -200,22 +201,22 @@ neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
 depends on the signless collectedness. Their heart leaps forward into the
 signless collectedness, becomes clear, settles, and commits to it.
 
-They discern: 'Whatever disturbances there would be dependent on the
-recognition of the sphere of nothingness are not present here. Whatever
-disturbances there would be dependent on the recognition of the sphere of
-neither-recognition-nor-non-recognition are not present here. There is only
-this much disturbance: the six sense gates that depend on this very
-body and are conditioned by life.'
+They discern: 'Whatever disturbances there would be dependent on the recognition
+of the sphere of nothingness are not present here. Whatever disturbances there
+would be dependent on the recognition of the sphere of
+neither-recognition-nor-non-recognition are not present here. There is only this
+much disturbance: the six sense gates that depend on this very body and are
+conditioned by life.'
 
 They discern: 'This field of recognition is empty of the recognition of the
-sphere of nothingness.' They discern: 'This field of recognition is empty of
-the recognition of the sphere of neither-recognition-nor-non-recognition. There
-is only this that is not empty: the six sense gates that depend on
-this very body and are conditioned by life.' So they regard it as empty of
-whatever is not there, and of what remains they discern: 'This is present.'
+sphere of nothingness.' They discern: 'This field of recognition is empty of the
+recognition of the sphere of neither-recognition-nor-non-recognition. There is
+only this that is not empty: the six sense gates that depend on this very body
+and are conditioned by life.' So they regard it as empty of whatever is not
+there, and of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-and purely.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, and purely.
 
 ### The Release of the Heart
 
@@ -224,49 +225,46 @@ neither-recognition-nor-non-recognition, a bhikkhu attends to the oneness that
 depends on the signless collectedness. Their heart leaps forward into the
 signless collectedness, becomes clear, settles, and commits to it.
 
-They discern: 'This signless collectedness too is constructed and
-intended.' They discern: 'Whatever is constructed and intended is impermanent
-and subject to quenching.'
+They discern: 'This signless collectedness too is put together and intended.'
+They discern: 'Whatever is put together and intended is impermanent and subject
+to quenching.'
 
 As they know and see like this, the heart is released from the sensual outflow,
-from the outflow of becoming, and from the outflow of ignorance. When it is
-released, there is the knowledge: 'It is released.' They discern: 'Birth is
-worn away, the holy life has been lived, what had to be done has been
-done, there is no more of this state of being.'
+the heart is released from the outflow of becoming, and the heart is released
+from the outflow of ignorance. When it is released, there is the knowledge: 'It
+is released.' They discern: 'Birth is worn away, the holy life has been lived,
+what had to be done has been done, there is no more of this state of being.'
 
 They discern: 'Whatever disturbances there would be dependent on the sensual
 outflow are not present here. Whatever disturbances there would be dependent on
 the outflow of becoming are not present here. Whatever disturbances there would
 be dependent on the outflow of ignorance are not present here. There is only
-this much disturbance: the six sense gates that depend on this very
-body and are conditioned by life.'
+this much disturbance: the six sense gates that depend on this very body and are
+conditioned by life.'
 
 They discern: 'This field of recognition is empty of the sensual outflow.' They
 discern: 'This field of recognition is empty of the outflow of becoming.' They
 discern: 'This field of recognition is empty of the outflow of ignorance. There
-is only this that is not empty: the six sense gates that depend on
-this very body and are conditioned by life.' So they regard it as empty of
-whatever is not there, and of what remains they discern: 'This is present.'
+is only this that is not empty: the six sense gates that depend on this very
+body and are conditioned by life.' So they regard it as empty of whatever is not
+there, and of what remains they discern: 'This is present.'
 
-Ānanda, this too is how they come into emptiness genuinely, without distortion,
-purely, and in the highest and unsurpassed way.
+That too, Ānanda, is how they come into emptiness as it really is, without
+distortion, purely, and in the highest and unsurpassed way.
 
 ### The Highest Emptiness
 
-Ānanda, whatever renunciants or brahmins in the past entered and remained in
-the
-pure, highest, unsurpassed emptiness, all of them entered and remained in this
-same pure, highest, unsurpassed emptiness.
+Whatever renunciants or brahmins, Ānanda, in the past entered and remained in
+the pure, highest, unsurpassed emptiness, all of them entered and remained in
+this same pure, highest, unsurpassed emptiness.
 
-Whatever renunciants or brahmins in the future will enter and remain in the
-pure,
-highest, unsurpassed emptiness, all of them will enter and remain in this same
+Whatever renunciants or brahmins, Ānanda, in the future will enter and remain in
+the pure, highest, unsurpassed emptiness, all of them will enter and remain in
+this same pure, highest, unsurpassed emptiness.
+
+Whatever renunciants or brahmins, Ānanda, at present enter and remain in the
+pure, highest, unsurpassed emptiness, all of them enter and remain in this same
 pure, highest, unsurpassed emptiness.
-
-Whatever renunciants or brahmins at present enter and remain in the pure,
-highest,
-unsurpassed emptiness, all of them enter and remain in this same pure, highest,
-unsurpassed emptiness.
 
 So, Ānanda, you should train like this: 'We will enter and remain in the pure,
 highest, unsurpassed emptiness.'"
@@ -277,7 +275,7 @@ Buddha had said.
 The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (23)</summary>
+<summary>Words used in this translation (24)</summary>
 <dl>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
@@ -309,6 +307,8 @@ The first discourse is finished.
 <dd>This project&#x27;s rendering of &quot;ekatta&quot; in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.</dd>
 <dt><dfn>outflow</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsava&quot;: an outburst, something reactive, like a child&#x27;s fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated &quot;taint&quot;.</dd>
+<dt><dfn>put together</dfn></dt>
+<dd>In &quot;all that has been put together&quot;, this project&#x27;s rendering of &quot;saṅkhārā&quot; on its result side: anything assembled from conditions, as opposed to the activity of assembling.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -333,7 +333,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn121-culasunnata-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0b243f78`
+- **Text last revised:** 2026-12-25 · body version `3e4751f1`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20121) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -363,6 +363,7 @@ The first discourse is finished.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[oneness]: This project's rendering of "ekatta" in MN 121: the single recognition the mind rests on at each step, once it has set the coarser ones aside.
 *[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
+*[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[renunciants]: This project's rendering of "samaṇa": people who left ordinary working life to practice full time. They belonged to any of the traditions of the period, not only this one.

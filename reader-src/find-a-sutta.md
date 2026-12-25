@@ -469,7 +469,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching with verse" data-length="medium" data-search="think like a thoroughbred an 11.9 saddha sutta a wild colt tied to its trough can think of nothing but &quot;fodder, fodder!&quot; the contrast with a trained horse becomes a contrast between two ways of sitting down to meditate. four truths and path">
 <h2><a href="../suttas/an11-9-saddha-sutta/">Think Like a Thoroughbred</a></h2>
 <p class="sutta-card__reference">AN 11.9 · <span lang="pi">Saddha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 8 min · 1,262 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 9 min · 1,474 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>A wild colt tied to its trough can think of nothing but &quot;Fodder, fodder!&quot; The contrast with a trained horse becomes a contrast between two ways of sitting down to meditate.</p>
 </article>
@@ -707,14 +707,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="long" data-search="dwelling in emptiness mn 122 mahāsuññata sutta the buddha&#x27;s own way of dwelling in emptiness. how to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend. meditation">
 <h2><a href="../suttas/mn122-mahasunnata-sutta/">Dwelling in Emptiness</a></h2>
 <p class="sutta-card__reference">MN 122 · <span lang="pi">Mahāsuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Long · about 19 min · 3,243 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Long · about 20 min · 3,484 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>The Buddha&#x27;s own way of dwelling in emptiness. How to train toward it when the heart will not go there, and why a teacher who keeps correcting you is a friend.</p>
 </article>
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="emptiness, step by step mn 121 cūḷasuññata sutta emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains. meditation">
 <h2><a href="../suttas/mn121-culasunnata-sutta/">Emptiness, Step by Step</a></h2>
 <p class="sutta-card__reference">MN 121 · <span lang="pi">Cūḷasuññata Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,053 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 12 min · 2,109 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Emptiness, step by step: each time, notice what has dropped away and what remains, until only this living body remains.</p>
 </article>
@@ -742,7 +742,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="ten recognitions for a sick monk an 10.60 girimānanda sutta ten recognitions taught to a sick monk. practical and, unusually for this stage, comforting. meditation">
 <h2><a href="../suttas/an10-60-giriminanda-sutta/">Ten Recognitions for a Sick Monk</a></h2>
 <p class="sutta-card__reference">AN 10.60 · <span lang="pi">Girimānanda Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,458 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,445 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Ten recognitions taught to a sick monk. Practical and, unusually for this stage, comforting.</p>
 </article>
@@ -791,7 +791,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct" data-difficulty="practical" data-form="teaching" data-length="long" data-search="the good person and the bad person mn 113 sappurisa sutta twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them. ethics and conduct">
 <h2><a href="../suttas/mn113-sappurisa-sutta/">The Good Person and the Bad Person</a></h2>
 <p class="sutta-card__reference">MN 113 · <span lang="pi">Sappurisa Sutta</span></p>
-<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,689 words</p>
+<p class="sutta-card__meta">Practical · Teaching · Long · about 21 min · 3,729 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Twenty-six things a monk might be proud of, from family to deep meditation, and how a good person refuses to rank themselves by them.</p>
 </article>
@@ -805,7 +805,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="what feeds and starves the hindrances sn 46.51 āhāra sutta what feeds the hindrances that block practice, and what starves them. a closing, practical text for this stage. meditation">
 <h2><a href="../suttas/sn46-51-ahara-sutta/">What Feeds and Starves the Hindrances</a></h2>
 <p class="sutta-card__reference">SN 46.51 · <span lang="pi">Āhāra Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,533 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,574 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>What feeds the hindrances that block practice, and what starves them. A closing, practical text for this stage.</p>
 </article>
@@ -924,14 +924,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="can you pin down the tathāgata? sn 22.86 anurādha sutta anurādha tries to place the tathāgata outside four claims about what happens after death. the buddha asks whether you can pin down the tathāgata through the five heaps even here and now. not-self">
 <h2><a href="../suttas/sn22-86-anuradha-sutta/">Can You Pin Down the Tathāgata?</a></h2>
 <p class="sutta-card__reference">SN 22.86 · <span lang="pi">Anurādha Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 7 min · 1,209 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 10 min · 1,679 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Anurādha tries to place the Tathāgata outside four claims about what happens after death. The Buddha asks whether you can pin down the Tathāgata through the five heaps even here and now.</p>
 </article>
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="dialogue" data-length="medium" data-search="the lingering sense of &#x27;i am&#x27; sn 22.89 khemaka sutta a subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of &quot;i am.&quot; not-self">
 <h2><a href="../suttas/sn22-89-khemaka-sutta/">The Lingering Sense of &#x27;I Am&#x27;</a></h2>
 <p class="sutta-card__reference">SN 22.89 · <span lang="pi">Khemaka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 12 min · 2,042 words</p>
+<p class="sutta-card__meta">Intermediate · Dialogue · Medium · about 13 min · 2,294 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of &quot;I am.&quot;</p>
 </article>
@@ -945,7 +945,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching with verse" data-length="medium" data-search="don&#x27;t chase the past or long for the future mn 131 bhaddekaratta sutta do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. the explanation asks whether you are turning any part of present experience into self. not-self">
 <h2><a href="../suttas/mn131-bhaddekaratta-sutta/">Don&#x27;t Chase the Past or Long for the Future</a></h2>
 <p class="sutta-card__reference">MN 131 · <span lang="pi">Bhaddekaratta Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 6 min · 1,045 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching with verse · Medium · about 6 min · 1,047 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>Do not chase the past or long for the future — but do not mistake that for a slogan about living in the moment. The explanation asks whether you are turning any part of present experience into self.</p>
 </article>
@@ -994,14 +994,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="short" data-search="body and mind keep changing sn 12.61 assutavā sutta an argument that runs the opposite way from what you expect. if you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not. dependent arising">
 <h2><a href="../suttas/sn12-61-assutava-sutta/">Body and Mind Keep Changing</a></h2>
 <p class="sutta-card__reference">SN 12.61 · <span lang="pi">Assutavā Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Short · about 4 min · 694 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Short · about 5 min · 748 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>An argument that runs the opposite way from what you expect. If you must identify with something, the body is the safer choice, because its changes are easy to see and the mind&#x27;s are not.</p>
 </article>
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="from dissatisfaction to freedom sn 12.23 upanisa sutta the positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain. dependent arising">
 <h2><a href="../suttas/sn12-23-upanisa-sutta/">From Dissatisfaction to Freedom</a></h2>
 <p class="sutta-card__reference">SN 12.23 · <span lang="pi">Upanisa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 8 min · 1,270 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 8 min · 1,386 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.</p>
 </article>
@@ -1117,10 +1117,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Four truths and path</p>
 <p>The five faculties and the five strengths are the same five qualities, like a river seen as one stream or two.</p>
 </article>
-<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="medium" data-search="the five lower fetters mn 64 mahāmālukya sutta the five lower fetters, and the companion piece to mn 63 — same disciple, later in his practice. mind and senses">
+<article class="sutta-card" data-topic="mind and senses" data-difficulty="advanced" data-form="dialogue" data-length="long" data-search="the five lower fetters mn 64 mahāmālukya sutta the five lower fetters, and the companion piece to mn 63 — same disciple, later in his practice. mind and senses">
 <h2><a href="../suttas/mn64-mahamalukya-sutta/">The Five Lower Fetters</a></h2>
 <p class="sutta-card__reference">MN 64 · <span lang="pi">Mahāmālukya Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Dialogue · Medium · about 14 min · 2,400 words</p>
+<p class="sutta-card__meta">Advanced · Dialogue · Long · about 18 min · 3,072 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.</p>
 </article>
@@ -1169,7 +1169,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="advanced" data-form="analysis" data-length="medium" data-search="six things examined an 6.63 nibbedhika sutta one analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. includes the line that defines action as intention. four truths and path">
 <h2><a href="../suttas/an6-63-nibbedhika-sutta/">Six Things Examined</a></h2>
 <p class="sutta-card__reference">AN 6.63 · <span lang="pi">Nibbedhika Sutta</span></p>
-<p class="sutta-card__meta">Advanced · Analysis · Medium · about 12 min · 2,098 words</p>
+<p class="sutta-card__meta">Advanced · Analysis · Medium · about 16 min · 2,832 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction. Includes the line that defines action as intention.</p>
 </article>

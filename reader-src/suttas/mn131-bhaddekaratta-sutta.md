@@ -7,7 +7,7 @@
 
 *MN 131, the Bhaddekaratta Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,045 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,047 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -33,20 +33,22 @@ definition is available in the words-used panel below the translation.
 
 ### The Setting
 
-So I have heard. At one time the Buddha was staying near Sāvatthī, in Jeta's
-Grove, Anāthapiṇḍika's monastery.
+So I heard.
+
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery.
 
 There the Buddha addressed the bhikkhus:
 
 "Bhikkhus."
 
-"Yes, Bhante," they replied.
+"Bhante," they replied.
 
 The Buddha said this:
 
 ### One Fine Night
 
-"Bhikkhus, I will teach you the summary and explanation of 'One Fine Night.'
+"I will teach you, bhikkhus, the summary and explanation of 'One Fine Night.'
 Listen and pay close attention. I will speak."
 
 "Yes, Bhante," the bhikkhus replied.
@@ -75,134 +77,124 @@ someone who has lived one fine night."
 
 ### Chasing After the Past
 
-"And how do you chase after the past, bhikkhus?
+"And how, bhikkhus, do you chase after the past?
 
 You think, 'This was what my form was like in the past,' and you relish that.
 
-You think, 'This was what my feeling was like in the past,' and you
-relish that.
+You think, 'This was what my feeling was like in the past,' and you relish that.
 
-You think, 'This was what my recognition was like in the past,' and you
-relish that.
+You think, 'This was what my recognition was like in the past,' and you relish
+that.
 
 You think, 'This was how I put things together in the past,' and you relish
 that.
 
-You think, 'This was what my knowing was like in the past,' and you relish
-that.
+You think, 'This was what my knowing was like in the past,' and you relish that.
 
-This is how you chase after the past.
+That, bhikkhus, is how you chase after the past.
 
 ### Not Chasing After the Past
 
-"And how do you not chase after the past, bhikkhus?
+"And how, bhikkhus, do you not chase after the past?
 
-You think, 'This was what my form was like in the past,' without relishing
+You think, 'This was what my form was like in the past,' without relishing that.
+
+You think, 'This was what my feeling was like in the past,' without relishing
 that.
-
-You think, 'This was what my feeling was like in the past,' without
-relishing that.
 
 You think, 'This was what my recognition was like in the past,' without
 relishing that.
 
-You think, 'This was how I put things together in the past,' without
-relishing that.
+You think, 'This was how I put things together in the past,' without relishing
+that.
 
 You think, 'This was what my knowing was like in the past,' without relishing
 that.
 
-This is how you do not chase after the past.
+That, bhikkhus, is how you do not chase after the past.
 
 ### Longing for the Future
 
-"And how do you long for the future, bhikkhus?
+"And how, bhikkhus, do you long for the future?
 
-You think, 'My form may be like this in the future,' and you relish
+You think, 'My form may be like this in the future,' and you relish that.
+
+You think, 'My feeling may be like this in the future,' and you relish that.
+
+You think, 'My recognition may be like this in the future,' and you relish that.
+
+You think, 'I may put things together like this in the future,' and you relish
 that.
 
-You think, 'My feeling may be like this in the future,' and
-you relish that.
+You think, 'My knowing may be like this in the future,' and you relish that.
 
-You think, 'My recognition may be like this in the future,' and you
-relish that.
-
-You think, 'I may put things together like this in the future,' and
-you relish that.
-
-You think, 'My knowing may be like this in the future,' and you
-relish that.
-
-This is how you long for the future.
+That, bhikkhus, is how you long for the future.
 
 ### Not Longing for the Future
 
-"And how do you not long for the future, bhikkhus?
+"And how, bhikkhus, do you not long for the future?
 
-You think, 'My form may be like this in the future,' without
+You think, 'My form may be like this in the future,' without relishing that.
+
+You think, 'My feeling may be like this in the future,' without relishing that.
+
+You think, 'My recognition may be like this in the future,' without relishing
+that.
+
+You think, 'I may put things together like this in the future,' without
 relishing that.
 
-You think, 'My feeling may be like this in the future,'
-without relishing that.
+You think, 'My knowing may be like this in the future,' without relishing that.
 
-You think, 'My recognition may be like this in the future,' without
-relishing that.
-
-You think, 'I may put things together like this in the future,'
-without relishing that.
-
-You think, 'My knowing may be like this in the future,' without
-relishing that.
-
-This is how you do not long for the future.
+That, bhikkhus, is how you do not long for the future.
 
 ### Being Pulled Away by the Present
 
-"And how are you pulled away by what is happening now, bhikkhus?
+"And how, bhikkhus, are you pulled away by what is happening now?
 
-An unlearned ordinary person has not seen the noble ones and is unskilled and
-untrained in the noble Dhamma. They have not seen true persons and are
-unskilled and untrained in the true person's Dhamma.
+Here, bhikkhus, an unlearned ordinary person, who has not seen the noble ones,
+who is unskilled and untrained in the noble Dhamma, who has not seen good
+people, who is unskilled and untrained in the good person's Dhamma, regards form
+as self, or self as having form, or form as in self, or self as in form.
 
-They regard form as self, or self as having form, or form as in self, or self
-as in form.
-
-They regard feeling as self, or self as having feeling, or
-feeling as in self, or self as in feeling.
+They regard feeling as self, or self as having feeling, or feeling as in self,
+or self as in feeling.
 
 They regard recognition as self, or self as having recognition, or recognition
 as in self, or self as in recognition.
 
-They regard putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
+They regard putting-together activities as self, or self as having
+putting-together activities, or putting-together activities as in self, or self
+as in putting-together activities.
 
 They regard knowing as self, or self as having knowing, or knowing as in self,
 or self as in knowing.
 
-This is how you are pulled away by what is happening now.
+That, bhikkhus, is how you are pulled away by what is happening now.
 
 ### Not Being Pulled Away by the Present
 
-"And how are you not pulled away by what is happening now, bhikkhus?
+"And how, bhikkhus, are you not pulled away by what is happening now?
 
-A learned noble disciple has seen the noble ones and is skilled and trained in
-the noble Dhamma. They have seen true persons and are skilled and trained in
-the true person's Dhamma.
+Here, bhikkhus, a learned noble disciple, who has seen the noble ones, who is
+skilled and trained in the noble Dhamma, who has seen good people, who is
+skilled and trained in the good person's Dhamma, does not regard form as self,
+or self as having form, or form as in self, or self as in form.
 
-They do not regard form as self, or self as having form, or form as in self,
-or self as in form.
-
-They do not regard feeling as self, or self as having feeling,
-or feeling as in self, or self as in feeling.
+They do not regard feeling as self, or self as having feeling, or feeling as in
+self, or self as in feeling.
 
 They do not regard recognition as self, or self as having recognition, or
 recognition as in self, or self as in recognition.
 
-They do not regard putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
+They do not regard putting-together activities as self, or self as having
+putting-together activities, or putting-together activities as in self, or self
+as in putting-together activities.
 
 They do not regard knowing as self, or self as having knowing, or knowing as in
 self, or self as in knowing.
 
-This is how you are not pulled away by what is happening now.
+That, bhikkhus, is how you are not pulled away by what is happening now.
 
 ### The Teaching Repeated
 
@@ -226,7 +218,8 @@ energetic, tireless day and night—
 is what the peaceful sage calls
 someone who has lived one fine night."
 
-"Bhikkhus, when I said, 'I will teach you the summary and explanation of One Fine Night,' this is what I was referring to."
+"'I will teach you, bhikkhus, the summary and explanation of "One Fine Night."'
+That is what was said, and this is why it was said."
 
 That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
@@ -256,8 +249,8 @@ The first discourse is finished.
 <dd>The title&#x27;s image for a whole day and night lived well. You do not relish past or future versions of yourself, you do not turn present experience into a self, and you do the work now.</dd>
 <dt><dfn>ordinary person</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;puthujjana&quot; — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.</dd>
-<dt><dfn>putting things together</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
 </dl>
@@ -268,7 +261,7 @@ The first discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn131-bhaddekaratta-sutta-notes.md)
-- **Text last revised:** 2026-12-16 · body version `8f306066`
+- **Text last revised:** 2026-12-25 · body version `f91d46b6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20131) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -295,5 +288,5 @@ The first discourse is finished.
 *[One Fine Night]: The title's image for a whole day and night lived well. You do not relish past or future versions of yourself, you do not turn present experience into a self, and you do the work now.
 *[one fine night]: The title's image for a whole day and night lived well. You do not relish past or future versions of yourself, you do not turn present experience into a self, and you do the work now.
 *[ordinary person]: This project's rendering of "puthujjana" — someone who has not yet had the breakthrough into the path. It is the standard term for the untrained starting point, not an insult.
-*[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.

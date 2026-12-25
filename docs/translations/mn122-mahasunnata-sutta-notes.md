@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 122 as segmented in SuttaCentral's
   Bilara data (`mn122:0.1` to `mn122:27.7`), fetched from the upstream Bilara
   root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of MN 122 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,589 Pali words.
 - Control surfaces: MN 18 for the setting and the closing formula; MN 19 for
   the four mental themes and the three kinds of thinking; MN 119 for
   `saṇṭhapeti sannisādeti ekodiṁ karoti samādahati`; SN 56.11 for `hīna gamma
@@ -191,6 +194,20 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The talk that a bhikkhu does not engage in is written out item by item, with
+  `talk about` each time, as in the Pali. The VRI text has `surākathā`, `talk
+  about liquor`, where the earlier version said `heroes`. `Nānattakathā` is
+  `talk about this and that`.
+- `Kāmaguṇa` is `strand of sensuality`, as in AN 6.63. It had been `kind of
+  sensual stimulation`, and `iṭṭhā kantā …` had its own wording here.
+- The four postures and the three kinds of ruin repeat every sentence.
+- The heart, not the mind, `becomes involved`, for `cetaso samudācāro`.
+- `Pāpakā` is `harmful`, as in the four right efforts.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -198,8 +215,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Source check: drafted against the pinned segmented Pali; every segment from
   `mn122:1.1` to `mn122:27.7` is rendered, with the abbreviated passages
   expanded.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 6.63 as segmented in SuttaCentral's
   Bilara data (142 segments).
+- Source check, 2026-12-25: the Pali text of AN 6.63 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Aṅguttaranikāya, Chakkanipātapāḷi), read through
+  `scripts/vri_source.py`. 1,130 Pali words.
 - Control surface: the repository's current term policy, especially `kamma`,
   `cetanā`, `vipāka`, `kāma`, `vedanā`, `saññā`, `āsava`, `dukkha`, `nirodha`,
   `nidāna`, `paṭipadā`, and the eight path factors, together with the governed
@@ -131,6 +134,18 @@ and `cetanā`.
 - `paṭipadā` now reads `method of practice` everywhere, in place of `path of practice`, `way of practice`, `way leading to`, and `practice leading to`. It is what you do again and again, as often as you remember, once you see the first three noble truths. Where `nirodha` read `cessation` in the four-truths lines, it now reads `quenching`. Earlier notes above keep the older wording as history.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Each of the six topics is stated in full each time. The earlier version said
+  `and so on through to`, and it was joined with semicolons.
+- `Pajānāti` is `discerns`, and the noble disciple's six kinds of discerning are
+  written out for every topic.
+- `Pariyādinnacitto` is `with the heart taken over by it`, as in AN 3.69. It had
+  been `their mind consumed by it`.
+- `Bhikkhus` is back wherever the Buddha says it.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -138,8 +153,11 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 - Review result: the repeated six-question framework keeps each topic
   predictable and hearable; the action-as-intention line and governed topic
   vocabulary remain unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

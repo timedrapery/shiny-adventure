@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of Dhp 273-289 as segmented in SuttaCentral's
   Bilara data (`dhp273:0.1` to `dhp289:5`), fetched from the upstream Bilara
   root.
+- Source check, 2026-12-25: the Pali text of Dhp 273-289 in the Chaṭṭha
+  Saṅgāyana edition (VRI, Khuddakanikāya, Dhammapadapāḷi), read through
+  `scripts/vri_source.py`. 198 Pali words.
 - Control surfaces: Dhp 21-32 for the Dhammapada framing and the verse
   register; AN 3.136 and the three formula records for verses 277 to 279;
   SN 36.6 for `salla`; the `magga`, `nibbidā`, `virāga`, `santi`, `saṅkappa`,
@@ -93,14 +96,24 @@ above verse 288.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every verse was compared with the Chaṭṭha Saṅgāyana text. Nothing was missing
+  and nothing was added.
+- The verse lines are not changed . House rule: verse is never reworded only to
+  make it easier.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the segmented Pali; every verse from 273 to
   289 is rendered, and the chapter close is kept.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

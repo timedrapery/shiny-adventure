@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of Dhp 21-32 as segmented in SuttaCentral's
   Bilara data (`dhp21:0.1` to `dhp32:5`), fetched from the upstream Bilara
   root.
+- Source check, 2026-12-25: the Pali text of Dhp 21-32 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Khuddakanikāya, Dhammapadapāḷi), read through
+  `scripts/vri_source.py`. 126 Pali words.
 - Control surfaces: the `appamāda`, `amatapada`, `amata`, `jhāna`,
   `jhāyati`, `yogakkhema`, and `nibbāna` records; SN 1.1 and SN 36.6 for
   existing verse register.
@@ -88,14 +91,24 @@ prose.
   about rebirth. The heedful `do not die` in the sense that they are on the
   path to the deathless.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every verse was compared with the Chaṭṭha Saṅgāyana text. Nothing was missing
+  and nothing was added.
+- The verse lines are not changed . House rule: verse is never reworded only to
+  make it easier.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the segmented Pali; every verse line from
   `dhp21:1` to `dhp32:4` is rendered, and the chapter close `dhp32:5`.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

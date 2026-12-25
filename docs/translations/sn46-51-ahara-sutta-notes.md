@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 46.51 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 46.51 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
+  `scripts/vri_source.py`. 754 Pali words.
 - Control surface: the repository's current term policy, especially `ahara`,
   `nivarana`, `kamacchanda`, `byapada`, `thina-middha`,
   `uddhacca-kukkucca`, `vicikiccha`, `yoniso-manasikara`,
@@ -128,6 +131,15 @@ would materially reduce drift.
 - The five hindrances are now named as five kinds of thinking inside the hindrance lists: `kāmacchanda` is `wishful thinking` (the first list in a text gives the full phrase, `thinking about how you want things to be different from how they are right now`), `byāpāda` is `angry thinking`, `thīna-middha` is `depressive thinking`, `uddhacca-kukkucca` is `anxious thinking`, and `vicikicchā` is `doubtful thinking`. Stand-alone `ill will` and `doubt` outside the lists stay. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text.
+- The opening is shorter, as in the VRI text: `Listen.` The bhikkhus' answer is
+  not in this discourse.
+- `Bhikkhus` is back in every question and answer.
+- The words after `wishful thinking` that explain the hindrance stay, by the
+  recorded house decision for the first use in a list of hindrances.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -135,8 +147,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review result: the feeding / starving question is repeated as the audible
   frame, and each answer names one practical support; governed hindrance
   and awakening-factor labels remain unchanged.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

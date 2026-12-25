@@ -8,7 +8,9 @@
 - Companion translator notes:
   [Dhp 273-289 Translation Notes](dhp273-289-maggavagga-notes.md)
 - Source basis: the Pali text of Dhp 273-289 as segmented in SuttaCentral's
-  Bilara data. The verse titles from the later commentary are not translated.
+  Bilara data. Every sentence was checked again on 2026-12-25 against the
+  Chaṭṭha Saṅgāyana edition (VRI). The verse titles from the later commentary
+  are not translated.
 - House choices that most affect this chapter: `magga` is `path`; verses 277
   to 279 keep the formula wording of AN 3.136, `all that has been put
   together is impermanent`, `... is dissatisfying`, and `all things are not-self`; `nibbidā` is `disenchantment`; `virāga` is `fading`; `jhāyin` is

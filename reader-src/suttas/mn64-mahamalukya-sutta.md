@@ -7,7 +7,7 @@
 
 *MN 64, the Mahāmālukya Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 14 min · 2,400 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,072 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -33,12 +33,8 @@ road, and it reads best after that text.
 
 So I heard.
 
-At one time the Buddha was staying near Sāvatthī, in Jeta's Grove, in
-Anāthapiṇḍika's monastery.
-
-There the Buddha addressed the bhikkhus:
-
-"Bhikkhus."
+At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
 "Bhante," they replied.
 
@@ -46,362 +42,363 @@ The Buddha said this:
 
 ### Mālukyaputta's List
 
-"Bhikkhus, do you remember the five lower fetters I have taught?"
+"Do you remember, bhikkhus, the five lower fetters I have taught?"
 
 When this was said, Venerable Mālukyaputta said to the Buddha:
 
-"Bhante, I remember the five lower fetters the Buddha has taught."
+"I remember, Bhante, the five lower fetters the Buddha has taught."
 
-"But, Mālukyaputta, how do you remember the five lower fetters I have taught?"
+"But how, Mālukyaputta, do you remember the five lower fetters I have taught?"
 
-"Bhante, I remember personality belief as a lower fetter taught by the Buddha.
+"I remember personality belief, Bhante, as a lower fetter taught by the Buddha.
 
-I remember doubt as a lower fetter taught by the Buddha.
+I remember doubt, Bhante, as a lower fetter taught by the Buddha.
 
-I remember grasping at habits and observances as a lower fetter taught by
-the Buddha.
+I remember grasping at habits and observances, Bhante, as a lower fetter taught
+by the Buddha.
 
-I remember sensual desire as a lower fetter taught by the Buddha.
+I remember sensual desire, Bhante, as a lower fetter taught by the Buddha.
 
-I remember ill will as a lower fetter taught by the Buddha.
+I remember ill will, Bhante, as a lower fetter taught by the Buddha.
 
 That is how, Bhante, I remember the five lower fetters taught by the Buddha."
 
 ### The Infant Simile
 
-"Mālukyaputta, for whom do you remember these five lower fetters as taught in
-this way?
+"To whom, Mālukyaputta, do you remember these five lower fetters being taught in
+this way? Would the wanderers of other traditions not criticize you,
+Mālukyaputta, with the simile of the infant?
 
-Wouldn't wanderers of other traditions challenge you with this simile of a
-tender infant?
+A young, tender infant, Mālukyaputta, lying on its back, does not even have the
+thought 'personality.' So how could personality belief arise in it? Yet the
+underlying tendency to personality belief lies in it.
 
-For a young, tender infant lying on its back does not even have personality. So
-how could personality belief arise in that child?
+A young, tender infant, Mālukyaputta, lying on its back, does not even have the
+thought 'things.' So how could doubt about things arise in it? Yet the
+underlying tendency to doubt lies in it.
 
-Yet the underlying tendency toward personality belief lies underneath.
+A young, tender infant, Mālukyaputta, lying on its back, does not even have the
+thought 'habits.' So how could grasping at habits and observances arise in it?
+Yet the underlying tendency to grasping at habits and observances lies in it.
 
-A young, tender infant lying on its back does not even have the idea of things.
-So how could doubt about things arise in that child?
+A young, tender infant, Mālukyaputta, lying on its back, does not even have the
+thought 'sensuality.' So how could sensual desire for sensuality arise in it?
+Yet the underlying tendency to sensual passion lies in it.
 
-Yet the underlying tendency toward doubt lies underneath.
+A young, tender infant, Mālukyaputta, lying on its back, does not even have the
+thought 'beings.' So how could ill will toward beings arise in it? Yet the
+underlying tendency to ill will lies in it.
 
-A young, tender infant lying on its back does not even have rules. So how
-could grasping at habits and observances arise in that child?
-
-Yet the underlying tendency toward grasping at habits and observances lies
-underneath.
-
-A young, tender infant lying on its back does not even have sensualities. So
-how could sensual desire regarding sensualities arise in that child?
-
-Yet the underlying tendency toward sensual passion lies underneath.
-
-A young, tender infant lying on its back does not even have beings. So how
-could ill will toward beings arise in that child?
-
-Yet the underlying tendency toward ill will lies underneath.
-
-Wouldn't wanderers of other traditions challenge you with this simile of a
-tender infant?"
+Would the wanderers of other traditions not criticize you, Mālukyaputta, with
+the simile of the infant?"
 
 ### Ānanda Requests the Teaching
 
 When this was said, Venerable Ānanda said to the Buddha:
 
-"Now is the time, Blessed One. Now is the time, Fortunate One, for the
-Buddha to teach the five lower fetters. Once the bhikkhus have heard it from
-the Buddha, they will remember it."
+"Now is the time, Blessed One, now is the time, Sugata, for the Buddha to teach
+the five lower fetters. When the bhikkhus have heard it from the Buddha, they
+will remember it."
 
-"Then, Ānanda, listen carefully, attend well, and I will speak."
+"Then listen, Ānanda, and pay close attention. I will speak."
 
-"Yes, Bhante," Venerable Ānanda replied.
+"Yes, Bhante," Venerable Ānanda replied to the Buddha.
 
 The Buddha said this:
 
 ### The Unlearned Ordinary Person
 
-"Ānanda, an unlearned ordinary person, someone who has not seen the noble ones,
-who is unskilled and untrained in the noble Dhamma, someone who has not seen
-true persons, who is unskilled and untrained in the true person's Dhamma, lives
-with a heart overwhelmed by personality belief, possessed by personality belief.
+"Here, Ānanda, an unlearned ordinary person, who has not seen the noble ones,
+who is unskilled and untrained in the noble Dhamma, who has not seen good
+people, who is unskilled and untrained in the good person's Dhamma, lives with
+the heart taken over by personality belief, overcome by personality belief, and
+they do not discern, as it has come to be, the escape from personality belief
+that has arisen. Their personality belief has grown strong and has not been
+removed, and it is a lower fetter.
 
-When personality belief has arisen, that person does not discern its escape as
-it has come to be. For that person, personality belief is firmly established,
-not brought under training, a lower fetter.
+They live with the heart taken over by doubt, overcome by doubt, and they do not
+discern, as it has come to be, the escape from doubt that has arisen. Their
+doubt has grown strong and has not been removed, and it is a lower fetter.
 
-That person lives with a heart overwhelmed by doubt,
-possessed by doubt.
+They live with the heart taken over by grasping at habits and observances,
+overcome by grasping at habits and observances, and they do not discern, as it
+has come to be, the escape from grasping at habits and observances that has
+arisen. Their grasping at habits and observances has grown strong and has not
+been removed, and it is a lower fetter.
 
-When doubt has arisen, that person does not discern its escape
-as it has come to be. For that person, doubt is firmly
-established, not brought under training, a lower fetter.
+They live with the heart taken over by passion for sensuality, overcome by
+passion for sensuality, and they do not discern, as it has come to be, the
+escape from passion for sensuality that has arisen. Their passion for sensuality
+has grown strong and has not been removed, and it is a lower fetter.
 
-That person lives with a heart overwhelmed by grasping at habits and
-observances, possessed by grasping at habits and observances.
-
-When grasping at habits and observances has arisen, that person does not
-discern its escape as it has come to be. For that person, grasping at habits
-and observances is firmly established, not brought under training, a lower
+They live with the heart taken over by ill will, overcome by ill will, and they
+do not discern, as it has come to be, the escape from ill will that has arisen.
+Their ill will has grown strong and has not been removed, and it is a lower
 fetter.
-
-That person lives with a heart overwhelmed by passion for sensuality,
-possessed by passion for sensuality.
-
-When passion for sensuality has arisen, that person does not discern its
-escape as it has come to be. For that person, passion for sensuality is firmly
-established, not brought under training, a lower fetter.
-
-That person lives with a heart overwhelmed by ill will,
-possessed by ill will.
-
-When ill will has arisen, that person does not discern its escape
-as it has come to be. For that person, ill will is firmly
-established, not brought under training, a lower fetter.
 
 ### The Learned Noble Disciple
 
-"But, Ānanda, a learned noble disciple, someone who has seen the noble ones,
-who is skilled and trained in the noble Dhamma, someone who has seen true
-persons, who is skilled and trained in the true person's Dhamma, does not live
-with a heart overwhelmed by personality belief, or possessed by personality belief.
+But, Ānanda, a learned noble disciple, who has seen the noble ones, who is
+skilled and trained in the noble Dhamma, who has seen good people, who is
+skilled and trained in the good person's Dhamma, does not live with the heart
+taken over by personality belief, overcome by personality belief, and they
+discern, as it has come to be, the escape from personality belief that has
+arisen. Their personality belief is given up, together with its underlying tendency.
 
-When personality belief has arisen, that disciple discerns its escape as it has
-come to be. For that disciple, personality belief is abandoned together with its
-underlying tendency.
+They do not live with the heart taken over by doubt, overcome by doubt, and they
+discern, as it has come to be, the escape from doubt that has arisen. Their
+doubt is given up, together with its underlying tendency.
 
-That disciple does not live with a heart overwhelmed by
-doubt, or possessed by doubt.
+They do not live with the heart taken over by grasping at habits and
+observances, overcome by grasping at habits and observances, and they discern,
+as it has come to be, the escape from grasping at habits and observances that
+has arisen. Their grasping at habits and observances is given up, together with
+its underlying tendency.
 
-When doubt has arisen, that disciple discerns its escape as it
-has come to be. For that disciple, doubt is abandoned together
-with its underlying tendency.
+They do not live with the heart taken over by passion for sensuality, overcome
+by passion for sensuality, and they discern, as it has come to be, the escape
+from passion for sensuality that has arisen. Their passion for sensuality is
+given up, together with its underlying tendency.
 
-That disciple does not live with a heart overwhelmed by grasping at
-habits and observances, or possessed by grasping at habits and observances.
-
-When grasping at habits and observances has arisen, that disciple discerns
-its escape as it has come to be. For that disciple, grasping at habits and
-observances is abandoned together with its underlying tendency.
-
-That disciple does not live with a heart overwhelmed by passion for
-sensuality, or possessed by passion for sensuality.
-
-When passion for sensuality has arisen, that disciple discerns its escape as
-it has come to be. For that disciple, passion for sensuality is abandoned
-together with its underlying tendency.
-
-That disciple does not live with a heart overwhelmed by ill will, or possessed by ill will.
-
-When ill will has arisen, that disciple discerns its escape as it
-has come to be. For that disciple, ill will is abandoned together
-with its underlying tendency.
+They do not live with the heart taken over by ill will, overcome by ill will,
+and they discern, as it has come to be, the escape from ill will that has
+arisen. Their ill will is given up, together with its underlying tendency.
 
 ### The Path Cannot Be Skipped
 
-"Ānanda, suppose someone were to say:
+That someone, Ānanda, without coming to the path and the method of practice for
+giving up the five lower fetters, will know, will see, or will give up the five lower fetters: that is not possible.
 
-'Without coming to the path and the method of practice for abandoning the five lower fetters, I will know, see, and abandon the five lower fetters.'
+Suppose, Ānanda, there were a great standing tree with heartwood. That someone,
+without cutting through the bark, without cutting through the sapwood, will cut
+out the heartwood: that is not possible.
 
-That is not possible.
+In the same way, Ānanda, that someone, without coming to the path and the method of practice for giving up the five lower fetters, will know, will see, or will
+give up the five lower fetters: that is not possible.
 
-It is like saying:
+That someone, Ānanda, by coming to the path and the method of practice for
+giving up the five lower fetters, will know, will see, or will give up the five lower fetters: that is possible.
 
-'I will cut the heartwood from a great standing tree without first cutting
-through its bark and sapwood.'
+Suppose, Ānanda, there were a great standing tree with heartwood. That someone,
+by cutting through the bark, by cutting through the sapwood, will cut out the
+heartwood: that is possible.
 
-That is not possible.
-
-In the same way, without coming to the path and the method of practice for
-abandoning the five lower fetters, it is not possible to know, see, and
-abandon the five lower fetters.
-
-"But suppose someone were to say:
-
-'By coming to the path and the method of practice for abandoning the five lower fetters, I will know, see, and abandon the five lower fetters.'
-
-That is possible.
-
-It is like saying:
-
-'I will cut the heartwood from a great standing tree after first cutting
-through its bark and sapwood.'
-
-That is possible.
-
-In the same way, by coming to the path and the method of practice for abandoning
-the five lower fetters, it is possible to know, see, and abandon the five lower fetters.
+In the same way, Ānanda, that someone, by coming to the path and the method of practice for giving up the five lower fetters, will know, will see, or will give
+up the five lower fetters: that is possible.
 
 ### The Ganges Simile
 
-"Suppose, Ānanda, the Ganges River were full of water, brimming, with water up
-to the banks so a crow could drink from it.
+Suppose, Ānanda, the river Ganges were full of water, level with its banks, so
+that a crow could drink from it. Then a weak person would come along, thinking:
+'I will cut across the current of this river Ganges with my arms and go safely
+to the far shore.' But that person would not be able to cut across the current
+of the river Ganges with their arms and go safely to the far shore. In the same
+way, Ānanda, when the Dhamma is taught for the quenching of personality, there
+are those whose heart does not leap forward, does not become clear, does not
+settle, and is not released. They should be seen like that weak person.
 
-Then a weak person might come along and think:
-
-'I will cross this Ganges River safely by cutting across the current with my
-arms.'
-
-But that person would not be able to cross the Ganges River safely by cutting
-across the current with the arms.
-
-In the same way, when the Dhamma is being taught for the quenching of
-personality, there are people whose heart does not leap forward, does not
-become confident, does not settle, and is not released. They should be seen
-like that weak person.
-
-"Again, suppose the Ganges River were full of water, brimming, with water up
-to the banks so a crow could drink from it.
-
-Then a strong person might come along and think:
-
-'I will cross this Ganges River safely by cutting across the current with my
-arms.'
-
-That person would be able to cross the Ganges River safely by cutting across
-the current with the arms.
-
-In the same way, when the Dhamma is being taught for the quenching of
-personality, there are people whose heart leaps forward, becomes
-confident, settles, and is released. They should be seen like that strong
-person.
+Suppose, Ānanda, the river Ganges were full of water, level with its banks, so
+that a crow could drink from it. Then a strong person would come along,
+thinking: 'I will cut across the current of this river Ganges with my arms and
+go safely to the far shore.' That person would be able to cut across the current
+of the river Ganges with their arms and go safely to the far shore. In the same
+way, Ānanda, when the Dhamma is taught for the quenching of personality, there
+are those whose heart leaps forward, becomes clear, settles, and is released.
+They should be seen like that strong person.
 
 ### The First Mental Theme
 
-"Ānanda, what is the path, what is the method of practice for abandoning the
+And what, Ānanda, is the path, what is the method of practice for giving up the
 five lower fetters?
 
-Ānanda, with seclusion from supports, with the abandoning of unwholesome
-things, and with the complete calming of bodily heaviness, quite secluded
-from sensuality, secluded from unwholesome things, a bhikkhu enters and
-remains in the first mental theme, with thinking and pondering, and with
-joy and satisfaction born of seclusion.
+Here, Ānanda, with seclusion from supports, with the giving up of unwholesome
+things, with the complete calming of bodily heaviness, quite secluded from
+sensuality, secluded from unwholesome things, a bhikkhu enters and remains in
+the first mental theme, with thinking and pondering, and with joy and
+satisfaction born of seclusion.
 
-Whatever is there connected with form, feeling, recognition, putting things together, and knowing: that bhikkhu observes those things as
-impermanent, as dissatisfaction, as disease, as a boil, as a dart, as misery,
-as affliction, as alien, as disintegrating, as empty, as not-self.
+Whatever is there that belongs to form, feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those things.
-
-Once they have turned the heart back from those things, they bring the
-heart to the element of the deathless:
-
-'This is peace. This is refined: the calming of all constructions, the
-relinquishment of all supports, the wearing away of ignorant wanting, fading,
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
 quenching, nibbāna.'
 
-Standing there, they reach the wearing away of the outflows.
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
 
-But if they do not reach the wearing away of the outflows, then because of that
-passion for the Dhamma and that relishing in the Dhamma, with the complete
-wearing away of the five lower fetters, they are spontaneously reborn, finally
-quenched there, and not liable to return from that world.
-
-Ānanda, this too is the path, this is the method of practice for abandoning the
+This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters.
 
 ### The Higher Mental Themes
 
-"Again, Ānanda, with the subsiding of thinking and pondering, a bhikkhu enters
-and remains in the second mental theme.
+Furthermore, Ānanda, with the subsiding of thinking and pondering, with inner
+clarity and singleness of heart, a bhikkhu enters and remains in the second
+mental theme, without thinking and pondering, with joy and satisfaction born of
+collectedness.
 
-Again, a bhikkhu enters and remains in the third mental theme.
+Whatever is there that belongs to form, feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
 
-Again, a bhikkhu enters and remains in the fourth mental theme.
-
-In each case, whatever is there connected with form, feeling,
-recognition, putting things together, and knowing, they observe those things
-as impermanent, as dissatisfaction, as disease, as a boil, as a dart, as
-misery, as affliction, as alien, as disintegrating, as empty, as not-self.
-
-They turn the heart back from those things and bring it to the element
-of the deathless:
-
-'This is peace. This is refined: the calming of all constructions, the
-relinquishment of all supports, the wearing away of ignorant wanting, fading,
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
 quenching, nibbāna.'
 
-Standing there, they reach the wearing away of the outflows. But if they do not
-reach the wearing away of the outflows, then because of that passion for the
-Dhamma and that relishing in the Dhamma, with the complete wearing away of the
-five lower fetters, they are spontaneously reborn, finally quenched there, and
-not liable to return from that world.
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
 
-Ānanda, this too is the path, this is the method of practice for abandoning the
+This too, Ānanda, is the path, this is the method of practice for giving up the
+five lower fetters.
+
+Furthermore, Ānanda, with the fading of joy, a bhikkhu remains in dynamic balance, remembering and clearly knowing, and experiences satisfaction in the
+body. They enter and remain in the third mental theme, of which the noble ones
+say: 'Someone with dynamic balance and remembering lives in satisfaction.'
+
+Whatever is there that belongs to form, feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
+
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
+quenching, nibbāna.'
+
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
+
+This too, Ānanda, is the path, this is the method of practice for giving up the
+five lower fetters.
+
+Furthermore, Ānanda, with the abandoning of satisfaction and dissatisfaction,
+and with the earlier ending of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
+
+Whatever is there that belongs to form, feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
+
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
+quenching, nibbāna.'
+
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
+
+This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters.
 
 ### The Formless Spheres
 
-"Again, Ānanda, by completely going beyond recognitions of form, with the
+Furthermore, Ānanda, by completely going beyond recognitions of form, with the
 ending of recognitions of resistance, and not attending to recognitions of
-diversity, a bhikkhu enters and remains in the sphere of boundless space,
-aware that 'space is boundless.'
+diversity, a bhikkhu enters and remains in the sphere of boundless space, aware
+that space is boundless.
 
-Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things as impermanent, as
-dissatisfaction, as disease, as a boil, as a dart, as misery, as affliction, as
-alien, as disintegrating, as empty, as not-self.
+Whatever is there that belongs to feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
 
-They turn the heart back from those things and bring it to the element
-of the deathless.
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
+quenching, nibbāna.'
 
-Standing there, they reach the wearing away of the outflows. But if they do not
-reach the wearing away of the outflows, then because of that passion for the
-Dhamma and that relishing in the Dhamma, with the complete wearing away of the
-five lower fetters, they are spontaneously reborn, finally quenched there, and
-not liable to return from that world.
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
 
-Ānanda, this too is the path, this is the method of practice for abandoning the
+This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters.
 
-"Again, Ānanda, by completely going beyond the sphere of boundless space, a
+Furthermore, Ānanda, by completely going beyond the sphere of boundless space, a
 bhikkhu enters and remains in the sphere of boundless knowing, aware that
-'knowing is boundless.'
+knowing is boundless.
 
-Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things in the same way, turn the
-heart back from those things, and bring it to the element of the
-deathless.
+Whatever is there that belongs to feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
 
-Standing there, they reach the wearing away of the outflows. But if they do not
-reach the wearing away of the outflows, then because of that passion for the
-Dhamma and that relishing in the Dhamma, with the complete wearing away of the
-five lower fetters, they are spontaneously reborn, finally quenched there, and
-not liable to return from that world.
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
+quenching, nibbāna.'
 
-Ānanda, this too is the path, this is the method of practice for abandoning the
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
+
+This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters.
 
-"Again, Ānanda, by completely going beyond the sphere of boundless knowing, a
-bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
-nothing.'
+Furthermore, Ānanda, by completely going beyond the sphere of boundless knowing,
+a bhikkhu enters and remains in the sphere of nothingness, aware that there is
+nothing.
 
-Whatever is there connected with feeling, recognition, putting things together, and knowing, they observe those things in the same way, turn the
-heart back from those things, and bring it to the element of the
-deathless.
+Whatever is there that belongs to feeling, recognition, putting-together activities, and knowing, they observe those things as impermanent, as
+dissatisfaction, as a disease, as a boil, as an arrow, as misery, as an
+affliction, as alien, as disintegrating, as empty, as not-self.
 
-Standing there, they reach the wearing away of the outflows. But if they do not
-reach the wearing away of the outflows, then because of that passion for the
-Dhamma and that relishing in the Dhamma, with the complete wearing away of the
-five lower fetters, they are spontaneously reborn, finally quenched there, and
-not liable to return from that world.
+They turn the heart away from those things. Once they have turned the heart away
+from those things, they bring the heart to the deathless element: 'This is
+peaceful, this is sublime: the calming of all putting-things-together, the
+relinquishing of all supports, the wearing away of ignorant wanting, fading,
+quenching, nibbāna.'
 
-Ānanda, this too is the path, this is the method of practice for abandoning the
+Standing there, they reach the wearing away of the outflows. If they do not
+reach the wearing away of the outflows, then, because of that passion for the
+Dhamma, because of that relishing in the Dhamma, with the wearing away of the
+five lower fetters they are spontaneously reborn, attain final nibbāna there,
+and are not subject to return from that world.
+
+This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters."
 
 ### Release of Heart and Release Through Discernment
 
-"Bhante, if this is the path and the method of practice for abandoning the five lower fetters, why do some bhikkhus have release of heart while others have
-release through discernment?"
+"If this, Bhante, is the path, this is the method of practice for giving up the
+five lower fetters, then why are some bhikkhus here released in heart, and some
+bhikkhus released through discernment?"
 
-"Ānanda, I say the difference is in their faculties."
+"Here, Ānanda, I say it is because of the difference in their faculties."
 
-That is what the Buddha said.
+That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
+Buddha had said.
 
-Venerable Ānanda was satisfied and welcomed what the Buddha had said.
-
-The Mahāmālukya Sutta, the fourth discourse, is finished.
+The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (55)</summary>
+<summary>Words used in this translation (65)</summary>
 <dl>
+<dt><dfn>arrow</dfn></dt>
+<dd>A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person&#x27;s pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
@@ -410,10 +407,18 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>Blessed One</dfn></dt>
 <dd>One of the Buddha&#x27;s traditional titles, used respectfully in place of his name in these texts.</dd>
+<dt><dfn>body</dfn></dt>
+<dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>born of seclusion</dfn></dt>
 <dd>Coming from having stepped away from busyness and distraction, rather than from anything acquired.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
+<dt><dfn>clarity</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;amoha,&quot; literally &quot;non-delusion&quot; — seeing without the confusion and distortion that drive harmful action.</dd>
+<dt><dfn>clearly knowing</dfn></dt>
+<dd>Acting while plainly aware of what you are doing.</dd>
+<dt><dfn>collectedness</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;samādhi&quot; — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.</dd>
 <dt><dfn>deathless</dfn></dt>
 <dd>A name for nibbāna: what does not die, because it was never born.</dd>
 <dt><dfn>Dhamma</dfn></dt>
@@ -422,20 +427,28 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
 <dt><dfn>doubt</dfn></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
+<dt><dfn>dynamic balance</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;upekkhā&quot; (often translated &quot;equanimity&quot;): having your sea legs. A steadiness that stays engaged rather than checking out.</dd>
 <dt><dfn>escape</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>faculties</dfn></dt>
 <dd>The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
+<dt><dfn>far shore</dfn></dt>
+<dd>The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.</dd>
 <dt><dfn>feeling</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;vedanā&quot;. It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant (&quot;I like it&quot;), unpleasant (&quot;I don&#x27;t like it&quot;), and neither unpleasant nor pleasant (&quot;I don&#x27;t know if I like it or not&quot;). It is not an emotion or a mood.</dd>
 <dt><dfn>fetter</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saṃyojana&quot;: bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.</dd>
+<dt><dfn>final nibbāna</dfn></dt>
+<dd>The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.</dd>
 <dt><dfn>five lower fetters</dfn></dt>
 <dd>Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
+<dt><dfn>gladness</dfn></dt>
+<dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>grasping</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;upādāna&quot;. What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say &quot;clinging&quot; or &quot;attachment.&quot;</dd>
 <dt><dfn>habits</dfn></dt>
@@ -474,8 +487,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>The five grasped-at heaps taken as who you are.</dd>
 <dt><dfn>personality belief</dfn></dt>
 <dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
-<dt><dfn>putting things together</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -484,8 +497,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>Release from the heart&#x27;s side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.</dd>
 <dt><dfn>release through discernment</dfn></dt>
 <dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
-<dt><dfn>relinquishment</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;vossagga&quot; — letting go, in the sense of releasing a hold rather than pushing something away.</dd>
+<dt><dfn>remembering</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sati&quot; (often translated &quot;mindfulness&quot;): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
 <dt><dfn>satisfaction</dfn></dt>
@@ -494,6 +507,8 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>sensual desire</dfn></dt>
 <dd>When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.</dd>
+<dt><dfn>singleness of heart</dfn></dt>
+<dd>The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -520,7 +535,7 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `d158db4d`
+- **Text last revised:** 2026-12-25 · body version `e6fc430c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -536,23 +551,32 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 </nav>
 
 
+*[arrow]: A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person's pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[Blessed One]: One of the Buddha's traditional titles, used respectfully in place of his name in these texts.
+*[body]: The physical body, as distinct from speech and the mental side of experience.
 *[born of seclusion]: Coming from having stepped away from busyness and distraction, rather than from anything acquired.
 *[calming]: A settling and quieting of the mind on the way toward full release.
+*[clarity]: This project's rendering of "amoha," literally "non-delusion" — seeing without the confusion and distortion that drive harmful action.
+*[clearly knowing]: Acting while plainly aware of what you are doing.
+*[collectedness]: This project's rendering of "samādhi" — the heart and the thinking mind collected together. They no longer fight each other, so they no longer fight reality. It does not mean narrowing attention onto one point.
 *[deathless]: A name for nibbāna: what does not die, because it was never born.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[doubt]: Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.
+*[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[faculties]: The capacities used in practice, especially confidence, energy, remembering, collectedness, and discernment. You can train them and bring them into balance.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
+*[far shore]: The safe side of the river image: the completion reached after crossing beyond the forces that keep a person bound.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and neither unpleasant nor pleasant ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[fetter]: This project's rendering of "saṃyojana": bondage; what ties you up and keeps you from making a worthwhile change to this thought here now.
+*[final nibbāna]: The final-completion use of nibbāna language. It is not a synonym for death, annihilation, or heaven.
 *[five lower fetters]: Five patterns said to bind a person to ordinary sensual existence: personality belief, doubt, grasping at habits and observances, sensual passion, and aversion.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
+*[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[grasping]: This project's rendering of "upādāna". What you grasp, you carry into the next moment and keep maintaining, though it is not yours. Other translations often say "clinging" or "attachment."
 *[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
@@ -572,16 +596,15 @@ The Mahāmālukya Sutta, the fourth discourse, is finished.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[personality]: The five grasped-at heaps taken as who you are.
 *[personality belief]: Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.
-*[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
-*[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
-*[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
-*[relinquishment]: This project's rendering of "vossagga" — letting go, in the sense of releasing a hold rather than pushing something away.
+*[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[sensual desire]: When wanting something pleasant pulls you off track. Named as a lower fetter; in the hindrance lists the page says wishful thinking.
+*[singleness of heart]: The heart become single and undivided as thinking and pondering settle in the second mental theme. Kept distinct from collectedness (samādhi).
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.

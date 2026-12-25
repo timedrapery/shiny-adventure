@@ -10,6 +10,9 @@ source-audit calls, and edition notes that govern it.
 - Primary source: the Pali text of MN 121 as segmented in SuttaCentral's
   Bilara data (`mn121:1.1` to `mn121:13.8`), fetched from the upstream Bilara
   root and matching its hash in `reviews/source-pins.json`.
+- Source check, 2026-12-25: the Pali text of MN 121 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,027 Pali words.
 - Control surfaces: MN 122 for `suññatā`, `pakkhandati pasīdati santiṭṭhati`,
   and `arañña`; MN 26 for the names of the formless spheres; MN 43 for
   `animitta cetosamādhi`; MN 36 for the release of the heart from the three
@@ -98,14 +101,28 @@ source-audit calls, and edition notes that govern it.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The text was
+  already written out in full.
+- `Abhisaṅkhato` is `put together`, from the house term for `saṅkhāra`. It had
+  been `constructed`.
+- `The heart is released from` is repeated for each of the three outflows, as in
+  the Pali.
+- The place names use the shared wording: `the stilt house of Migāra's mother`
+  and `at a Sakyan town named Nagaraka`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source check: drafted against the pinned segmented Pali; every segment from
   `mn121:1.1` to `mn121:13.8` is rendered.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-11-09.
+  2026-12-25.
 - Human read-aloud usability review: optional, not recorded.
 - Newcomer comprehension review: optional, not recorded.
 

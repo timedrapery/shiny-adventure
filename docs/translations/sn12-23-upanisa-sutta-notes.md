@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 12.23 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 12.23 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 414 Pali words.
 - Control surface: the repository's current term policy, especially `upanisa`,
   `saddha`, `pamojja`, `piti`, `passaddhi`, `sukha`, `samadhi`, `nibbida`,
   `viraga`, `vimutti`, `asava`, `tanha`, `vedana`, `vinnana`, `sankhara`,
@@ -142,6 +145,20 @@ have sufficient lexicon coverage:
 - `pīti` as a noun is `joy` (`joy and satisfaction born of seclusion`, `the joy awakening factor`, `the fading of joy`) in place of `rejoicing`; the verb stays `rejoice`. `sukha` in practice passages is `satisfaction`, replacing `ease` and `happiness` where they had crept in.
 `saḷāyatana` now reads `six sense gates` in place of `six fields of experience` or `six sense fields`; the internal bases are the eye gate, ear gate, and so on. The outer side keeps `external sense fields`, and `sense doors` stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- `Upādāna` is `grasping` here too. It had been `appropriation`, a word that no
+  other text uses.
+- `Āsavānaṃ khaya` is `the wearing away of the outflows`. It had been `the
+  destruction of outflows`.
+- `Iti rūpaṃ, iti rūpassa samudayo` is `Such is form. Such is the arising of
+  form`, as in SN 22.89.
+- `Tissa vacanīyaṃ` is `It should be said`, as in SN 22.22, and the first
+  sentence about the knowledge of wearing away says `When the outflows have worn
+  away`, for `khayasmiṃ khayeñāṇaṃ`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -149,8 +166,11 @@ have sufficient lexicon coverage:
 - Review result: the question-and-answer sequence and rain simile carry the
   long progression in spoken steps; the repeated governed links remain
   stable and intentionally repetitive.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

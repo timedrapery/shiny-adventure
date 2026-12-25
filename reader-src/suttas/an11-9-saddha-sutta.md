@@ -7,7 +7,7 @@
 
 *AN 11.9, the Saddha Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 8 min · 1,262 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,474 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -30,107 +30,93 @@ is a text about how to meditate, not about faith.
 
 ### The Setting
 
-At one time the Buddha was staying at Ñātika, in the brick house.
-
-Then Venerable Saddha went to the Buddha, bowed, and sat to one side.
-The Buddha said this to Venerable Saddha sitting to one side:
+At one time the Buddha was staying at Nātika, in the brick house. Then Venerable
+Saddha went to the Buddha, bowed, and sat down to one side. When he was sitting
+to one side, the Buddha said to Venerable Saddha:
 
 ### The Wild Colt's Way
 
-"Saddha, think like a thoroughbred — not in the way of a wild colt.
+"Think the thoroughbred's way, Saddha, and not the wild colt's way.
 
-And how is it the wild colt's way?
+And what is the wild colt's way? A wild colt, Saddha, tied to the feeding
+trough, holds a theme: 'Fodder, fodder!' Why is that? Because, Saddha, a wild
+colt tied to the feeding trough does not think: 'What task will the horse
+trainer have me do today? How should I respond?' Tied to the feeding trough, it
+holds a theme: 'Fodder, fodder!'
 
-A wild colt, tied to the feeding trough, holds a theme: 'Fodder, fodder!'
+In the same way, Saddha, a certain wild person goes to the wilderness, to the
+root of a tree, or to an empty hut. They remain with the heart taken over by
+wishful thinking—thinking about how you want things to be different from how
+they are right now—overcome by wishful thinking, and they do not discern, as it
+has come to be, the escape from wishful thinking that has arisen. They make
+wishful thinking their theme, and they think on it, dwell on it, brood over it,
+and keep circling back to it.
 
-Why is that?
+They remain with the heart taken over by angry thinking, overcome by angry thinking, and they do not discern, as it has come to be, the escape from angry thinking that has arisen. They make angry thinking their theme, and they think
+on it, dwell on it, brood over it, and keep circling back to it.
 
-Because a wild colt tied to the feeding trough never thinks: 'What task will
-the horse trainer have me do today? How should I respond?' Tied to the feeding
-trough, it holds a theme: 'Fodder, fodder!'
+They remain with the heart taken over by depressive thinking, overcome by
+depressive thinking, and they do not discern, as it has come to be, the escape
+from depressive thinking that has arisen. They make depressive thinking their
+theme, and they think on it, dwell on it, brood over it, and keep circling back
+to it.
 
-In the same way, Saddha, a wild person who has gone to the forest, to the root
-of a tree, or to an empty dwelling. They remain with their heart overcome and
-seized by wishful thinking—thinking about how you want things to be different
-from how they are right now—and they do not truly understand the escape from
-wishful thinking that has arisen. Harboring wishful thinking as their theme,
+They remain with the heart taken over by anxious thinking, overcome by anxious thinking, and they do not discern, as it has come to be, the escape from anxious thinking that has arisen. They make anxious thinking their theme, and they think
+on it, dwell on it, brood over it, and keep circling back to it.
+
+They remain with the heart taken over by doubtful thinking, overcome by doubtful thinking, and they do not discern, as it has come to be, the escape from
+doubtful thinking that has arisen. They make doubtful thinking their theme, and
 they think on it, dwell on it, brood over it, and keep circling back to it.
 
-They remain with their heart overcome by angry thinking, and they
-do not truly understand the escape from angry thinking that has arisen.
-Harboring angry thinking as their theme, they think on it, dwell on it,
-brood over it, and keep circling back to it.
+They hold earth as theme, they hold water as theme, they hold fire as theme,
+they hold air as theme, they hold the sphere of boundless space as theme, they
+hold the sphere of boundless knowing as theme, they hold the sphere of nothingness as theme, they hold the sphere of
+neither-recognition-nor-non-recognition as theme, they hold this world as theme,
+they hold the other world as theme, and they hold as theme whatever is seen,
+heard, sensed, known, reached, sought, or explored by the thinking mind.
 
-They remain with their heart overcome by depressive thinking, and they do
-not truly understand the escape from depressive thinking that has arisen.
-Harboring depressive thinking as their theme, they think on it, dwell on it,
-brood over it, and keep circling back to it.
-
-They remain with their heart overcome by anxious thinking, and they
-do not truly understand the escape from anxious thinking that has arisen.
-Harboring anxious thinking as their theme, they think on it, dwell on it,
-brood over it, and keep circling back to it.
-
-They remain with their heart overcome and seized by
-doubtful thinking, and they do not truly understand the escape from
-doubtful thinking that has arisen. Harboring doubtful thinking as their theme,
-they think on it, dwell on it, brood over it, and keep circling back to it.
-
-They hold earth as theme, water as theme, fire as theme, and air as theme.
-They hold the base of infinite space as theme, the base of infinite
-knowing as theme, the base of nothingness as theme, and the base of
-neither-recognition-nor-non-recognition as theme. They hold this world as
-theme and the other world as theme. They hold as theme whatever is seen,
-heard, sensed, cognized, reached, sought, or explored by the thinking mind.
-
-That is the wild colt's way of thinking.
+That, Saddha, is the wild person's way of thinking.
 
 ### The Fine Thoroughbred's Way
 
-And how is it the fine thoroughbred's way?
+And what, Saddha, is the thoroughbred's way? A fine thoroughbred horse, Saddha,
+tied to the feeding trough, does not hold a theme: 'Fodder, fodder!' Why is
+that? Because, Saddha, a fine thoroughbred horse tied to the feeding trough
+thinks: 'What task will the horse trainer have me do today? How should I
+respond?' Tied to the feeding trough, it does not hold a theme: 'Fodder,
+fodder!' For a fine thoroughbred horse, Saddha, regards the touch of the goad as
+a debt, a bond, a loss, and a misfortune.
 
-A fine thoroughbred, tied to the feeding trough, does not hold a theme:
-'Fodder, fodder!'
+In the same way, Saddha, a fine thoroughbred person goes to the wilderness, to
+the root of a tree, or to an empty hut. They do not remain with the heart taken
+over by wishful thinking, overcome by wishful thinking, and they discern, as it
+has come to be, the escape from wishful thinking that has arisen.
 
-Why is that?
+They do not remain with the heart taken over by angry thinking, overcome by
+angry thinking, and they discern, as it has come to be, the escape from angry thinking that has arisen.
 
-Because a fine thoroughbred tied to the feeding trough does think: 'What task
-will the horse trainer have me do today? How should I respond?' Tied to the
-feeding trough, it does not hold a theme: 'Fodder, fodder!'
+They do not remain with the heart taken over by depressive thinking, overcome by
+depressive thinking, and they discern, as it has come to be, the escape from
+depressive thinking that has arisen.
 
-For the fine thoroughbred regards the goad's contact as a debt, a bond, a
-loss, and a misfortune.
+They do not remain with the heart taken over by anxious thinking, overcome by
+anxious thinking, and they discern, as it has come to be, the escape from
+anxious thinking that has arisen.
 
-In the same way, Saddha, the fine thoroughbred person who has gone to the
-forest, to the root of a tree, or to an empty dwelling does not remain with
-their heart overcome and seized by wishful thinking, and they truly
-understand the escape from wishful thinking that has arisen.
+They do not remain with the heart taken over by doubtful thinking, overcome by
+doubtful thinking, and they discern, as it has come to be, the escape from
+doubtful thinking that has arisen.
 
-They do not remain with their heart overcome by angry thinking,
-and they truly understand the escape from angry thinking that has arisen.
+They do not hold earth as theme, they do not hold water as theme, they do not
+hold fire as theme, they do not hold air as theme, they do not hold the sphere of boundless space as theme, they do not hold the sphere of boundless knowing as
+theme, they do not hold the sphere of nothingness as theme, they do not hold the
+sphere of neither-recognition-nor-non-recognition as theme, they do not hold
+this world as theme, they do not hold the other world as theme, and they do not
+hold as theme whatever is seen, heard, sensed, known, reached, sought, or
+explored by the thinking mind. And yet they do think.
 
-They do not remain with their heart overcome by depressive thinking, and
-they truly understand the escape from depressive thinking that has arisen.
-
-They do not remain with their heart overcome by anxious thinking,
-and they truly understand the escape from anxious thinking that has arisen.
-
-They do not remain with their heart overcome and seized by
-doubtful thinking, and they truly understand the escape from doubtful thinking
-that has arisen.
-
-They do not hold earth as theme, water as theme, fire as theme, or air as
-theme. They do not hold the base of infinite space as theme, the base of
-infinite knowing as theme, the base of nothingness as theme, or the
-base of neither-recognition-nor-non-recognition as theme. They do not hold
-this world as theme or the other world as theme. They do not hold as theme
-whatever is seen, heard, sensed, cognized, reached, sought, or explored by
-the thinking mind.
-
-And yet they do think like this.
-
-When a fine thoroughbred person thinks like this, the gods together with
-Indra, Brahmā, and Pajāpati worship them from afar:
+And when a fine thoroughbred person thinks like this, Saddha, the gods together
+with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
 homage to you, supreme among persons.
@@ -139,53 +125,50 @@ on what your thinking stands.'
 
 ### Saddha's Question
 
-When this was said, Venerable Saddha asked the Buddha: "But Bhante, how
-does a fine thoroughbred person not hold earth as theme, water as theme, fire
-as theme, or air as theme; not hold the base of infinite space as theme, the
-base of infinite knowing as theme, the base of nothingness as theme, or
-the base of neither-recognition-nor-non-recognition as theme; not hold this
-world as theme or the other world as theme; not hold as theme whatever is
-seen, heard, sensed, cognized, reached, sought, or explored by the thinking mind —
+When this was said, Venerable Saddha said to the Buddha: "But how, Bhante, does
+a fine thoroughbred person think, so that they do not hold earth as theme, they
+do not hold water as theme, they do not hold fire as theme, they do not hold air
+as theme, they do not hold the sphere of boundless space as theme, they do not
+hold the sphere of boundless knowing as theme, they do not hold the sphere of nothingness as theme, they do not hold the sphere of
+neither-recognition-nor-non-recognition as theme, they do not hold this world as
+theme, they do not hold the other world as theme, and they do not hold as theme
+whatever is seen, heard, sensed, known, reached, sought, or explored by the
+thinking mind, and yet they do think?
 
-and yet think like this?
-
-And when thinking like this, how is it that the gods together with Indra,
-Brahmā, and Pajāpati worship them from afar:
+And how is it, Bhante, that when a fine thoroughbred person thinks like this,
+the gods together with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
 homage to you, supreme among persons.
 We do not understand
-on what your thinking stands.'?"
+on what your thinking stands.'"
 
 ### Recognition Has Vanished
 
-"Saddha, for a fine thoroughbred person, the recognition of earth has vanished
-in relation to earth. The recognition of water has vanished in relation to
-water. The recognition of fire has vanished in relation to fire. The
-recognition of air has vanished in relation to air. The recognition of the
-base of infinite space has vanished in relation to the base of infinite space.
-The recognition of the base of infinite knowing has vanished in relation
-to the base of infinite knowing. The recognition of the base of
-nothingness has vanished in relation to the base of nothingness. The
-recognition of the base of neither-recognition-nor-non-recognition has
-vanished in relation to the base of neither-recognition-nor-non-recognition.
-The recognition of this world has vanished in relation to this world. The
-recognition of the other world has vanished in relation to the other world.
-The recognition of whatever is seen, heard, sensed, cognized, reached, sought,
-or explored by the thinking mind — that recognition too has vanished.
+"Here, Saddha, for a fine thoroughbred person, the recognition of earth has
+vanished in relation to earth, the recognition of water has vanished in relation
+to water, the recognition of fire has vanished in relation to fire, the
+recognition of air has vanished in relation to air, the recognition of the
+sphere of boundless space has vanished in relation to the sphere of boundless space, the recognition of the sphere of boundless knowing has vanished in
+relation to the sphere of boundless knowing, the recognition of the sphere of nothingness has vanished in relation to the sphere of nothingness, the
+recognition of the sphere of neither-recognition-nor-non-recognition has
+vanished in relation to the sphere of neither-recognition-nor-non-recognition,
+the recognition of this world has vanished in relation to this world, the
+recognition of the other world has vanished in relation to the other world, and
+the recognition of whatever is seen, heard, sensed, known, reached, sought, or
+explored by the thinking mind has also vanished.
 
-That is how a fine thoroughbred person does not hold earth as theme, water as
-theme, fire as theme, or air as theme; does not hold the base of infinite
-space as theme, the base of infinite knowing as theme, the base of
-nothingness as theme, or the base of
-neither-recognition-nor-non-recognition as theme; does not hold this world as
-theme or the other world as theme; does not hold as theme whatever is seen,
-heard, sensed, cognized, reached, sought, or explored by the thinking mind —
+A fine thoroughbred person who thinks like this, Saddha, does not hold earth as
+theme, does not hold water as theme, does not hold fire as theme, does not hold
+air as theme, does not hold the sphere of boundless space as theme, does not
+hold the sphere of boundless knowing as theme, does not hold the sphere of nothingness as theme, does not hold the sphere of
+neither-recognition-nor-non-recognition as theme, does not hold this world as
+theme, does not hold the other world as theme, and does not hold as theme
+whatever is seen, heard, sensed, known, reached, sought, or explored by the
+thinking mind. And yet they do think.
 
-and yet thinks like this.
-
-And when thinking like this, the gods together with Indra, Brahmā, and
-Pajāpati worship them from afar:
+And when a fine thoroughbred person thinks like this, Saddha, the gods together
+with Indra, Brahmā, and Pajāpati worship them from afar:
 
 'Homage to you, thoroughbred individual,
 homage to you, supreme among persons.
@@ -195,7 +178,7 @@ on what your thinking stands.'"
 The ninth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (13)</summary>
+<summary>Words used in this translation (14)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -203,8 +186,6 @@ The ninth discourse is finished.
 <dd>Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.</dd>
 <dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
-<dt><dfn>contact</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;phassa&quot; — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.</dd>
 <dt><dfn>depressive thinking</dfn></dt>
 <dd>Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
@@ -213,10 +194,14 @@ The ninth discourse is finished.
 <dd>This project&#x27;s rendering of &quot;nissaraṇa&quot;. It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
-<dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>recognition</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saññā&quot; (often translated &quot;perception&quot;) — the mind&#x27;s act of identifying and labeling what it encounters.</dd>
+<dt><dfn>sphere of boundless knowing</dfn></dt>
+<dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
+<dt><dfn>sphere of boundless space</dfn></dt>
+<dd>A deep meditative state in which awareness rests on space without limit.</dd>
+<dt><dfn>sphere of nothingness</dfn></dt>
+<dd>A deep meditative state in which awareness rests on there being nothing at all to take up.</dd>
 <dt><dfn>thinking mind</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;mano&quot;: the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.</dd>
 <dt><dfn>wishful thinking</dfn></dt>
@@ -231,7 +216,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-9-saddha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0cbd6d8b`
+- **Text last revised:** 2026-12-25 · body version `4527056d`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.9) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -250,13 +235,14 @@ The ninth discourse is finished.
 *[angry thinking]: Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.
 *[anxious thinking]: Restless, worried, regretful thinking that will not settle. The fourth of the five hindrances.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[escape]: This project's rendering of "nissaraṇa". It is the real way out of whatever the text is discussing, unlike the false escapes an untrained mind reaches for. In SN 36.6 the escape is from being stuck in a feeling; in Ud 8.3 it is from everything born, made, and conditioned.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
+*[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
+*[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
+*[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.
 *[thinking mind]: This project's rendering of "mano": the part of mind that thinks and registers ideas. These texts count it as a sixth sense, alongside the eye, ear, nose, tongue, and body.
 *[wishful thinking]: Thinking about how you want things to be different from how they are right now; not only unrealistic hope. The first of the five hindrances.
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 22.89 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of SN 22.89 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Khandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 1,027 Pali words.
 - Control surface: the repository's current term policy, especially
   `pañcupādānakkhandhā`, `rūpa`, `vedanā`, `saññā`, `saṅkhārā`, `viññāṇa`,
   `atta`, `attaniya`, `asmimāna`, `māna`, `chanda`, `anusaya`,
@@ -118,6 +121,17 @@ source-audit calls, and edition notes that govern it.
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
 - `cetovimutti` now reads `release of heart` everywhere, in place of `release of mind` and `liberation of mind`; `vimutta` / `vimuccati` read `released`, in place of `freed`, `freedom`, or `liberation`; `cetaso ekodibhāva` now reads `singleness of heart`; and `citta` leaks that read `mind` now read `heart`. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- Every message that Venerable Dāsaka carries is given in full each time, as in
+  the Pali. The earlier version said `relayed the message`.
+- `Anusahagata` is `a subtle remainder of`. It had been `following along among`.
+- `Dukkhito` is `in pain`. It had been `suffering`.
+- The closing line `The seventh discourse is finished` is added, as in the VRI
+  text.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -125,8 +139,11 @@ source-audit calls, and edition notes that govern it.
 - Review result: the messenger exchange, Khemaka's interruption, and the two
   concrete scent similes already sound like a live discussion; the exact
   `I am` / `I am this` distinction is preserved.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 
