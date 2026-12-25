@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of DN 2 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-25: the Pali text of DN 2 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Dīghanikāya, Sīlakkhandhavaggapāḷi), read through
+  `scripts/vri_source.py`. 7,023 Pali words.
 - Control surface: the repository's current term policy, especially `sila`,
   `patimokkha`, `samvara`, `indriya-samvara`, `sati-sampajanna`,
   `sampajanna`, `santutthi`, `nivarana`, `panca-nivarana`, `jhana`,
@@ -118,6 +121,33 @@ Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `viññāṇa` reads `knowing` where `consciousness` had slipped in (`base of infinite knowing`); `saññā` reads `recognition` in place of `perceiving`, `awareness`, or `conscious`; `bhava` reads `becoming` in place of `existence`; and `taṇhā` reads `ignorant wanting` where bare `wanting` had slipped in.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The six ministers, the king's question to each teacher, the sixteen answers of
+  Sañjaya Belaṭṭhaputta, the three sections on good habits, the five similes for
+  the hindrances, and the second half of every simile are now given in full. The
+  earlier version had joined, shortened, or left out much of this. The full Pali
+  numbers in Makkhali Gosāla's answer are included.
+- `Pāpa` is `harmful` and `puñña` is `benefit` in Pūraṇa Kassapa's answer. They
+  had been `evil` and `merit`.
+- Where Ajita Kesakambala says `natthi dinnaṃ`, the text reads `there is nothing
+  given`, as in MN 41 and MN 117.
+- `Cittaṃ pasīdeyya` is `our heart may become clear`. It had been `my mind might
+  find peace`.
+- `Upasama` is `calm` in the king's wish for his son. It had been `peace`.
+- `Dāsa` is `slave`. It had been `servant`.
+- `Sandiṭṭhika` is `visible here and now` and `diṭṭheva dhamme` is `in this very
+  life`. The two had been joined.
+- `Paṇītatara` is `more sublime`. It had been `finer`.
+- `Dhammika dhammarājā` is `a principled king, a king of Dhamma`. It had been `a
+  just and principled king`.
+- The names follow the Pali text used for this check: `Ajita Kesakambala`,
+  `Sañjaya Belaṭṭhaputta`, `Nigaṇṭha Nāṭaputta`, and `Udayabhadda`.
+- Some words in the lists of games, beds, shows, and low arts are rare, and
+  their meaning is not certain. The English gives a likely sense.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -132,8 +162,11 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
   source-facing pending any policy-level revision. The third-theme saying now
   reads `Someone with dynamic balance and remembering lives in satisfaction.`
   under the 2026-12-16 mental-theme ruling.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

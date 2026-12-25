@@ -7,7 +7,7 @@
 
 *DN 15, the Mahānidāna Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,418 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,481 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -30,782 +30,689 @@ someone who does not. This is the capstone of the set, not the way into it.
 
 ### The Setting
 
-So I heard.
+So I heard. At one time the Buddha was staying among the Kurus, at a Kuru town
+named Kammāsadhamma.
 
-At one time the Buddha was staying among the Kurus, near a Kuru town named
-Kammāsadhamma.
+Then Venerable Ānanda went to the Buddha, bowed, and sat down to one side.
+Sitting to one side, Venerable Ānanda said to the Buddha:
 
-Then Venerable Ānanda approached the Buddha, bowed, and sat to one side.
-Sitting to one side, Venerable Ānanda said this to the Buddha:
+"It is wonderful, Bhante, it is amazing, Bhante, how deep this dependent arising
+is, and how deep it appears. And yet to me it seems very clear and open."
 
-"Wonderful, bhante. Amazing, bhante.
-
-This dependent arising is deep and appears deep, yet to me it seems very clear
-and open."
-
-"Do not say that, Ānanda. Do not say that, Ānanda.
-
-This dependent arising is deep and appears deep.
-
-Because this Dhamma is not understood and not penetrated, this population has
-become tangled like string, knotted like a tangle, matted like muñja grass and
-reeds, and does not go beyond a woeful state, a bad destination, a downfall
-state, and saṃsāra.
+"Do not say that, Ānanda. Do not say that, Ānanda. This dependent arising is
+deep, Ānanda, and it appears deep. Because this Dhamma is not understood and not
+penetrated, Ānanda, this generation has become like a tangled string, like a
+knotted ball of thread, like muñja grass and reeds, and does not go beyond the
+woeful state, the bad destination, the downfall state, and saṃsāra.
 
 ### The Conditional Chain
 
-"If, when asked, 'Is there aging and dying because of this conditionality?'
-they should answer, 'There is.'
+"If someone is asked, 'Is there aging and dying because of this conditionality?'
+they should answer, Ānanda: 'There is.' If someone says, 'What is the condition
+for aging and dying?' they should answer: 'Birth is the condition for aging and dying.'
 
-If they ask, 'What is the condition for aging and dying?' they should answer,
-'Birth is the condition for aging and dying.'
+If someone is asked, 'Is there birth because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+birth?' they should answer: 'Becoming is the condition for birth.'
 
-If, when asked, 'Is there birth because of this conditionality?' they should
-answer, 'There is.'
+If someone is asked, 'Is there becoming because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+becoming?' they should answer: 'Grasping is the condition for becoming.'
 
-If they ask, 'What is the condition for birth?' they should answer, 'Becoming
-is the condition for birth.'
+If someone is asked, 'Is there grasping because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+grasping?' they should answer: 'Ignorant wanting is the condition for grasping.'
 
-If, when asked, 'Is there becoming because of this conditionality?' they should
-answer, 'There is.'
+If someone is asked, 'Is there ignorant wanting because of this conditionality?'
+they should answer, Ānanda: 'There is.' If someone says, 'What is the condition
+for ignorant wanting?' they should answer: 'Feeling is the condition for
+ignorant wanting.'
 
-If they ask, 'What is the condition for becoming?' they should answer, 'Grasping
-is the condition for becoming.'
+If someone is asked, 'Is there feeling because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+feeling?' they should answer: 'Contact is the condition for feeling.'
 
-If, when asked, 'Is there grasping because of this conditionality?'
-they should answer, 'There is.'
+If someone is asked, 'Is there contact because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+contact?' they should answer: 'Name-and-form is the condition for contact.'
 
-If they ask, 'What is the condition for grasping?' they should
-answer, 'Ignorant wanting is the condition for grasping.'
+If someone is asked, 'Is there name-and-form because of this conditionality?'
+they should answer, Ānanda: 'There is.' If someone says, 'What is the condition
+for name-and-form?' they should answer: 'Knowing is the condition for
+name-and-form.'
 
-If, when asked, 'Is there ignorant wanting because of this conditionality?'
-they should answer, 'There is.'
+If someone is asked, 'Is there knowing because of this conditionality?' they
+should answer, Ānanda: 'There is.' If someone says, 'What is the condition for
+knowing?' they should answer: 'Name-and-form is the condition for knowing.'
 
-If they ask, 'What is the condition for ignorant wanting?' they should answer,
-'Feeling is the condition for ignorant wanting.'
-
-If, when asked, 'Is there feeling because of this conditionality?' they
-should answer, 'There is.'
-
-If they ask, 'What is the condition for feeling?' they should answer,
-'Contact is the condition for feeling.'
-
-If, when asked, 'Is there contact because of this conditionality?' they should
-answer, 'There is.'
-
-If they ask, 'What is the condition for contact?' they should answer,
-'Name-and-form is the condition for contact.'
-
-If, when asked, 'Is there name-and-form because of this conditionality?' they
-should answer, 'There is.'
-
-If they ask, 'What is the condition for name-and-form?' they should answer,
-'Knowing is the condition for name-and-form.'
-
-If, when asked, 'Is there knowing because of this conditionality?' they should
-answer, 'There is.'
-
-If they ask, 'What is the condition for knowing?' they should answer,
-'Name-and-form is the condition for knowing.'
-
-So, Ānanda:
-
-Name-and-form is the condition for knowing. Knowing is the condition for
-name-and-form. Name-and-form is the condition for contact. Contact is the
+So, Ānanda, name-and-form is the condition for knowing. Knowing is the condition
+for name-and-form. Name-and-form is the condition for contact. Contact is the
 condition for feeling. Feeling is the condition for ignorant wanting. Ignorant
 wanting is the condition for grasping. Grasping is the condition for becoming.
 Becoming is the condition for birth. Birth is the condition for aging and dying,
-and for sorrow, lamentation, pain, distress, and despair.
-
-That is how this whole heap of dissatisfaction comes to arise.
+and for sorrow, lamentation, pain, distress, and despair. That is how this whole
+heap of dissatisfaction comes to arise.
 
 ### Birth as Condition for Aging and Dying
 
-"It was said, 'Birth is the condition for aging and dying.'
+"'Birth is the condition for aging and dying.' That is what was said, Ānanda,
+and this is the way to understand how birth is the condition for aging and dying. If there were no birth at all, Ānanda, in any way, of anyone anywhere,
+such as the birth of devas as devas, of gandhabbas as gandhabbas, of yakkhas as
+yakkhas, of spirits as spirits, of humans as humans, of quadrupeds as
+quadrupeds, of birds as birds, or of reptiles as reptiles, and if there were no
+birth of these various beings into these various states, then with birth wholly
+absent, with the quenching of birth, would aging and dying be found?"
 
-This is the way to understand how birth is the condition for aging and dying.
-
-If there were no birth at all, in any way, of anyone anywhere, in any class of
-beings — gods as gods, gandhabbas as gandhabbas, yakkhas as yakkhas, spirits
-as spirits, humans as humans, quadrupeds as quadrupeds, birds as birds, or
-reptiles as reptiles — if birth into this or that state were absent for those
-beings, then with birth wholly absent, with the quenching of birth, would
-aging and dying be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for aging and dying, namely birth.
 
 ### Becoming as Condition for Birth
 
-"It was said, 'Becoming is the condition for birth.'
+"'Becoming is the condition for birth.' That is what was said, Ānanda, and this
+is the way to understand how becoming is the condition for birth. If there were
+no becoming at all, Ānanda, in any way, of anyone anywhere, such as sensual
+becoming, form becoming, or formless becoming, then with becoming wholly absent,
+with the quenching of becoming, would birth be found?"
 
-This is the way to understand how becoming is the condition for birth.
-
-If there were no becoming at all, in any way, of anyone anywhere — sensual
-becoming, form becoming, or formless becoming — then with becoming wholly
-absent, with the quenching of becoming, would birth be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for birth, namely becoming.
 
 ### Grasping as Condition for Becoming
 
-"It was said, 'Grasping is the condition for becoming.'
+"'Grasping is the condition for becoming.' That is what was said, Ānanda, and
+this is the way to understand how grasping is the condition for becoming. If
+there were no grasping at all, Ānanda, in any way, of anyone anywhere, such as
+grasping at sensuality, grasping at views, grasping at habits and observances,
+or grasping at self-doctrine, then with grasping wholly absent, with the
+quenching of grasping, would becoming be found?"
 
-This is the way to understand how grasping is the condition for
-becoming.
-
-If there were no grasping at all, in any way, of anyone anywhere — grasping at
-sensuality, grasping at views, grasping at habits and observances, or grasping
-at self-doctrine — then with grasping wholly absent, with the quenching of
-grasping, would becoming be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for becoming, namely grasping.
 
 ### Ignorant Wanting as Condition for Grasping
 
-"It was said, 'Ignorant wanting is the condition for grasping.'
+"'Ignorant wanting is the condition for grasping.' That is what was said,
+Ānanda, and this is the way to understand how ignorant wanting is the condition
+for grasping. If there were no ignorant wanting at all, Ānanda, in any way, of
+anyone anywhere, such as ignorant wanting for forms, ignorant wanting for
+sounds, ignorant wanting for smells, ignorant wanting for tastes, ignorant wanting for tangibles, or ignorant wanting for things, then with ignorant wanting wholly absent, with the quenching of ignorant wanting, would grasping be
+found?"
 
-This is the way to understand how ignorant wanting is the condition for
-grasping.
-
-If there were no ignorant wanting at all, in any way, of anyone anywhere -
-ignorant wanting for forms, sounds, smells, tastes, tangibles, or things -
-then with ignorant wanting wholly absent, with the quenching of ignorant wanting, would grasping be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for grasping, namely ignorant wanting.
 
 ### Feeling as Condition for Ignorant Wanting
 
-"It was said, 'Feeling is the condition for ignorant wanting.'
+"'Feeling is the condition for ignorant wanting.' That is what was said, Ānanda,
+and this is the way to understand how feeling is the condition for ignorant wanting. If there were no feeling at all, Ānanda, in any way, of anyone
+anywhere, such as feeling born of eye-contact, feeling born of ear-contact,
+feeling born of nose-contact, feeling born of tongue-contact, feeling born of
+body-contact, or feeling born of mind-contact, then with feeling wholly absent,
+with the quenching of feeling, would ignorant wanting be found?"
 
-This is the way to understand how feeling is the condition for
-ignorant wanting.
-
-If there were no feeling at all, in any way, of anyone anywhere -
-feeling born of eye-contact, ear-contact, nose-contact, tongue-contact,
-body-contact, or mind-contact — then with feeling wholly absent, with
-the quenching of feeling, would ignorant wanting be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for ignorant wanting, namely feeling.
 
 ### From Feeling to Conflict
 
-"So, Ānanda:
+"So, Ānanda, depending on feeling, there is ignorant wanting. Depending on
+ignorant wanting, there is searching. Depending on searching, there is gain.
+Depending on gain, there is evaluation. Depending on evaluation, there is desire
+and passion. Depending on desire and passion, there is fixation. Depending on
+fixation, there is possession. Depending on possession, there is stinginess.
+Depending on stinginess, there is guarding. Because of guarding, many harmful,
+unwholesome things come to be: the taking up of rods, the taking up of weapons,
+quarrels, fights, disputes, accusations, divisive speech, and false speech.
 
-depending on feeling, there is ignorant wanting;
-depending on ignorant wanting, searching;
-depending on searching, gain;
-depending on gain, evaluation;
-depending on evaluation, desire and passion;
-depending on desire and passion, fixation;
-depending on fixation, possession;
-depending on possession, stinginess;
-depending on stinginess, guarding.
+'Because of guarding, many harmful, unwholesome things come to be: the taking up
+of rods, the taking up of weapons, quarrels, fights, disputes, accusations,
+divisive speech, and false speech.' That is what was said, Ānanda, and this is
+the way to understand how, because of guarding, many harmful, unwholesome things
+come to be: the taking up of rods, the taking up of weapons, quarrels, fights,
+disputes, accusations, divisive speech, and false speech. If there were no
+guarding at all, Ānanda, in any way, of anyone anywhere, then with guarding
+wholly absent, with the quenching of guarding, would those many harmful,
+unwholesome things come to be: the taking up of rods, the taking up of weapons,
+quarrels, fights, disputes, accusations, divisive speech, and false speech?"
 
-Because of guarding, many bad, unwholesome things come to be: taking up rods,
-taking up weapons, quarrels, fights, disputes, accusations, divisive speech,
-and false speech.
-
-"It was said, 'Because of guarding, many bad, unwholesome things come to be:
-taking up rods, taking up weapons, quarrels, fights, disputes, accusations,
-divisive speech, and false speech.'
-
-This is the way to understand this.
-
-If there were no guarding at all, in any way, of anyone anywhere, then with
-guarding wholly absent, with the quenching of guarding, would those many bad,
-unwholesome things come to be?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
-this is the condition for the arising of those many bad, unwholesome things,
-namely guarding.
+this is the condition for the coming to be of those many harmful, unwholesome
+things, the taking up of rods, the taking up of weapons, quarrels, fights,
+disputes, accusations, divisive speech, and false speech, namely guarding.
 
-"It was said, 'Depending on stinginess, guarding.'
-
-If there were no stinginess at all, in any way, of anyone anywhere, then with
+'Depending on stinginess, there is guarding.' That is what was said, Ānanda, and
+this is the way to understand how guarding depends on stinginess. If there were
+no stinginess at all, Ānanda, in any way, of anyone anywhere, then with
 stinginess wholly absent, with the quenching of stinginess, would guarding be
 found?"
 
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for guarding, namely stinginess.
 
-"It was said, 'Depending on possession, stinginess.'
+'Depending on possession, there is stinginess.' That is what was said, Ānanda,
+and this is the way to understand how stinginess depends on possession. If there
+were no possession at all, Ānanda, in any way, of anyone anywhere, then with
+possession wholly absent, with the quenching of possession, would stinginess be
+found?"
 
-If there were no possession at all, in any way, of anyone anywhere, then with
-possession wholly absent, with the quenching of possession, would stinginess
-be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for stinginess, namely possession.
 
-"It was said, 'Depending on fixation, possession.'
+'Depending on fixation, there is possession.' That is what was said, Ānanda, and
+this is the way to understand how possession depends on fixation. If there were
+no fixation at all, Ānanda, in any way, of anyone anywhere, then with fixation
+wholly absent, with the quenching of fixation, would possession be found?"
 
-If there were no fixation at all, in any way, of anyone anywhere, then with
-fixation wholly absent, with the quenching of fixation, would possession be
-found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for possession, namely fixation.
 
-"It was said, 'Depending on desire and passion, fixation.'
+'Depending on desire and passion, there is fixation.' That is what was said,
+Ānanda, and this is the way to understand how fixation depends on desire and
+passion. If there were no desire and passion at all, Ānanda, in any way, of
+anyone anywhere, then with desire and passion wholly absent, with the quenching
+of desire and passion, would fixation be found?"
 
-If there were no desire and passion at all, in any way, of anyone anywhere,
-then with desire and passion wholly absent, with the quenching of desire and
-passion, would fixation be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for fixation, namely desire and passion.
 
-"It was said, 'Depending on evaluation, desire and passion.'
+'Depending on evaluation, there is desire and passion.' That is what was said,
+Ānanda, and this is the way to understand how desire and passion depends on
+evaluation. If there were no evaluation at all, Ānanda, in any way, of anyone
+anywhere, then with evaluation wholly absent, with the quenching of evaluation,
+would desire and passion be found?"
 
-If there were no evaluation at all, in any way, of anyone anywhere, then with
-evaluation wholly absent, with the quenching of evaluation, would desire and
-passion be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for desire and passion, namely evaluation.
 
-"It was said, 'Depending on gain, evaluation.'
+'Depending on gain, there is evaluation.' That is what was said, Ānanda, and
+this is the way to understand how evaluation depends on gain. If there were no
+gain at all, Ānanda, in any way, of anyone anywhere, then with gain wholly
+absent, with the quenching of gain, would evaluation be found?"
 
-If there were no gain at all, in any way, of anyone anywhere, then with gain
-wholly absent, with the quenching of gain, would evaluation be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for evaluation, namely gain.
 
-"It was said, 'Depending on searching, gain.'
+'Depending on searching, there is gain.' That is what was said, Ānanda, and this
+is the way to understand how gain depends on searching. If there were no
+searching at all, Ānanda, in any way, of anyone anywhere, then with searching
+wholly absent, with the quenching of searching, would gain be found?"
 
-If there were no searching at all, in any way, of anyone anywhere, then with
-searching wholly absent, with the quenching of searching, would gain be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for gain, namely searching.
 
-"It was said, 'Depending on ignorant wanting, searching.'
+'Depending on ignorant wanting, there is searching.' That is what was said,
+Ānanda, and this is the way to understand how searching depends on ignorant wanting. If there were no ignorant wanting at all, Ānanda, in any way, of anyone
+anywhere, such as ignorant wanting for sensuality, ignorant wanting for
+becoming, or ignorant wanting for non-becoming, then with ignorant wanting
+wholly absent, with the quenching of ignorant wanting, would searching be
+found?"
 
-If there were no ignorant wanting at all, in any way, of anyone anywhere -
-ignorant wanting for sensuality, ignorant wanting for becoming, or ignorant wanting for non-becoming — then with ignorant wanting wholly absent, with the
-quenching of ignorant wanting, would searching be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for searching, namely ignorant wanting.
 
-So, Ānanda, these two things meet at the two aspects of feeling.
+So, Ānanda, these two things, as a pair, come together as one in feeling.
 
 ### Contact as Condition for Feeling
 
-"It was said, 'Contact is the condition for feeling.'
+"'Contact is the condition for feeling.' That is what was said, Ānanda, and this
+is the way to understand how contact is the condition for feeling. If there were
+no contact at all, Ānanda, in any way, of anyone anywhere, such as eye-contact,
+ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact, then
+with contact wholly absent, with the quenching of contact, would feeling be
+found?"
 
-This is the way to understand how contact is the condition for feeling.
-
-If there were no contact at all, in any way, of anyone anywhere — eye-contact,
-ear-contact, nose-contact, tongue-contact, body-contact, or mind-contact -
-then with contact wholly absent, with the quenching of contact, would feeling
-be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for feeling, namely contact.
 
 ### Name-and-Form as Condition for Contact
 
-"It was said, 'Name-and-form is the condition for contact.'
+"'Name-and-form is the condition for contact.' That is what was said, Ānanda,
+and this is the way to understand how name-and-form is the condition for
+contact. If those features, marks, signs, and indications by which the name-body
+is designated were absent, Ānanda, would designation-contact in the form-body be
+found?"
 
-This is the way to understand how name-and-form is the condition for contact.
+"No, Bhante."
 
-If the features, marks, signs, and indications by which the name-body is
-designated were absent, would designation-contact be found in the form-body?"
+"If those features, marks, signs, and indications by which the form-body is
+designated were absent, Ānanda, would resistance-contact in the name-body be
+found?"
 
-"No, bhante."
+"No, Bhante."
 
-"If the features, marks, signs, and indications by which the form-body is
-designated were absent, would resistance-contact be found in the name-body?"
+"If those features, marks, signs, and indications by which both the name-body
+and the form-body are designated were absent, Ānanda, would designation-contact
+or resistance-contact be found?"
 
-"No, bhante."
+"No, Bhante."
 
-"If the features, marks, signs, and indications by which both the name-body and
-the form-body are designated were absent, would designation-contact or
-resistance-contact be found?"
+"If those features, marks, signs, and indications by which name-and-form is
+designated were absent, Ānanda, would contact be found?"
 
-"No, bhante."
-
-"If the features, marks, signs, and indications by which name-and-form is
-designated were absent, would contact be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for contact, namely name-and-form.
 
 ### Knowing as Condition for Name-and-Form
 
-"It was said, 'Knowing is the condition for name-and-form.'
+"'Knowing is the condition for name-and-form.' That is what was said, Ānanda,
+and this is the way to understand how knowing is the condition for
+name-and-form. If knowing did not descend into the mother's womb, Ānanda, would
+name-and-form take shape in the mother's womb?"
 
-This is the way to understand how knowing is the condition for name-and-form.
+"No, Bhante."
 
-If knowing did not descend into the mother's womb, would name-and-form gather
-there in the mother's womb?"
+"If knowing, after descending into the mother's womb, were to depart, Ānanda,
+would name-and-form be brought forth into this state of being?"
 
-"No, bhante."
+"No, Bhante."
 
-"If knowing, after descending into the mother's womb, were to depart, would
-name-and-form be brought forth into this state of being?"
-
-"No, bhante."
-
-"If the knowing of a young boy or a young girl were cut off while still young,
+"If the knowing of someone still young, a boy or a girl, were cut off, Ānanda,
 would name-and-form grow, increase, and reach fullness?"
 
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for name-and-form, namely knowing.
 
 ### Name-and-Form as Condition for Knowing
 
-"It was said, 'Name-and-form is the condition for knowing.'
+"'Name-and-form is the condition for knowing.' That is what was said, Ānanda,
+and this is the way to understand how name-and-form is the condition for
+knowing. If knowing did not gain a footing in name-and-form, Ānanda, would the
+coming to be of birth, aging, and dying in the future, the arising of
+dissatisfaction, be found?"
 
-This is the way to understand how name-and-form is the condition for knowing.
-
-If knowing did not gain a footing in name-and-form, would the arising of future
-birth, aging and dying, and dissatisfaction be found?"
-
-"No, bhante."
+"No, Bhante."
 
 "Therefore, Ānanda, this is the cause, this is the source, this is the origin,
 this is the condition for knowing, namely name-and-form.
 
-To this extent, Ānanda, they may be born, age, die, pass away, or reappear.
-
-To this extent there is the path of designation, the path of expression, the
-path of concept, and the field of discernment. To this extent the round turns
-for designating this state of being, namely name-and-form together with
-knowing, proceeding by mutual conditionality.
+To this extent, Ānanda, they may be born, age, die, pass away, or reappear. To
+this extent there is the path of designation, to this extent there is the path
+of expression, to this extent there is the path of concept, to this extent there
+is the field of discernment, and to this extent the round turns for the
+designating of this state of being, namely name-and-form together with knowing,
+proceeding by mutual conditionality.
 
 ### Designating a Self
 
-"And to what extent does someone designate a self, Ānanda?
+"And to what extent, Ānanda, does someone who designates a self designate it?
 
-They designate a self as having form and being limited:
+Someone designates a self, Ānanda, as having form and being limited: 'My self
+has form and is limited.'
 
-'My self has form and is limited.'
+Or they designate a self, Ānanda, as having form and being infinite: 'My self
+has form and is infinite.'
 
-They designate a self as having form and being infinite:
+Or they designate a self, Ānanda, as being formless and limited: 'My self is
+formless and limited.'
 
-'My self has form and is infinite.'
+Or they designate a self, Ānanda, as being formless and infinite: 'My self is
+formless and infinite.'
 
-They designate a self as being formless and limited:
+Here, Ānanda, someone who designates a self as having form and being limited
+either designates a self as having form and being limited in the present, or
+designates a self as having form and being limited that will be there in the
+future, or thinks: 'Although it is not like that, I will make it be like that.'
+This being so, Ānanda, it is enough to say that a view of a limited self with
+form lies underneath.
 
-'My self is formless and limited.'
+Here, Ānanda, someone who designates a self as having form and being infinite
+either designates a self as having form and being infinite in the present, or
+designates a self as having form and being infinite that will be there in the
+future, or thinks: 'Although it is not like that, I will make it be like that.'
+This being so, Ānanda, it is enough to say that a view of an infinite self with
+form lies underneath.
 
-They designate a self as being formless and infinite:
-
-'My self is formless and infinite.'
-
-"Ānanda, someone who designates a self as having form and being limited
-either
-designates it that way in the present, or designates it that way in the future,
-or thinks, 'Although it is not like that, I will make it be like that.'
-
-In this case, it is enough to say that a view of a limited self with form lies
+Here, Ānanda, someone who designates a self as being formless and limited either
+designates a self as being formless and limited in the present, or designates a
+self as being formless and limited that will be there in the future, or thinks:
+'Although it is not like that, I will make it be like that.' This being so,
+Ānanda, it is enough to say that a view of a limited formless self lies
 underneath.
 
-Someone who designates a self as having form and being infinite either
-designates it that way in the present, or designates it that way in the future,
-or thinks,
-'Although it is not like that, I will make it be like that.'
+Here, Ānanda, someone who designates a self as being formless and infinite
+either designates a self as being formless and infinite in the present, or
+designates a self as being formless and infinite that will be there in the
+future, or thinks: 'Although it is not like that, I will make it be like that.'
+This being so, Ānanda, it is enough to say that a view of an infinite formless
+self lies underneath.
 
-In this case, it is enough to say that a view of an infinite self with form
-lies underneath.
-
-Someone who designates a self as being formless and limited either designates
-it that way in the present, or designates it that way in the future, or thinks,
-'Although it is not like that, I will make it be like that.'
-
-In this case, it is enough to say that a view of a limited formless self lies
-underneath.
-
-Someone who designates a self as being formless and infinite either designates
-it that way in the present, or designates it that way in the future, or thinks,
-'Although it is not like that, I will make it be like that.'
-
-In this case, it is enough to say that a view of an infinite formless self lies
-underneath.
-
-To this extent, Ānanda, they designate a self.
+To this extent, Ānanda, someone who designates a self designates it.
 
 ### Not Designating a Self
 
-"And to what extent does someone not designate a self, Ānanda?
+"And to what extent, Ānanda, does someone who does not designate a self not
+designate it?
 
-They do not designate a self as having form and being limited:
+Someone does not designate a self, Ānanda, as having form and being limited: 'My
+self has form and is limited.'
 
-'My self has form and is limited.'
+They do not designate a self, Ānanda, as having form and being infinite: 'My
+self has form and is infinite.'
 
-They do not designate a self as having form and being infinite:
+They do not designate a self, Ānanda, as being formless and limited: 'My self is
+formless and limited.'
 
-'My self has form and is infinite.'
+They do not designate a self, Ānanda, as being formless and infinite: 'My self
+is formless and infinite.'
 
-They do not designate a self as being formless and limited:
+Here, Ānanda, someone who does not designate a self as having form and being
+limited does not designate a self as having form and being limited in the
+present, does not designate a self as having form and being limited that will be
+there in the future, and does not think: 'Although it is not like that, I will
+make it be like that.' This being so, Ānanda, it is enough to say that a view of
+a limited self with form does not lie underneath.
 
-'My self is formless and limited.'
+Here, Ānanda, someone who does not designate a self as having form and being
+infinite does not designate a self as having form and being infinite in the
+present, does not designate a self as having form and being infinite that will
+be there in the future, and does not think: 'Although it is not like that, I
+will make it be like that.' This being so, Ānanda, it is enough to say that a
+view of an infinite self with form does not lie underneath.
 
-They do not designate a self as being formless and infinite:
+Here, Ānanda, someone who does not designate a self as being formless and
+limited does not designate a self as being formless and limited in the present,
+does not designate a self as being formless and limited that will be there in
+the future, and does not think: 'Although it is not like that, I will make it be
+like that.' This being so, Ānanda, it is enough to say that a view of a limited
+formless self does not lie underneath.
 
-'My self is formless and infinite.'
+Here, Ānanda, someone who does not designate a self as being formless and
+infinite does not designate a self as being formless and infinite in the
+present, does not designate a self as being formless and infinite that will be
+there in the future, and does not think: 'Although it is not like that, I will
+make it be like that.' This being so, Ānanda, it is enough to say that a view of
+an infinite formless self does not lie underneath.
 
-"Ānanda, someone who does not designate a self as having form and being limited
-does not designate it that way in the present, does not designate it that way
-in the future, and does not think, 'Although it is not like that, I will make
-it be like that.'
-
-In this case, it is enough to say that a view of a limited self with form does
-not lie underneath.
-
-Someone who does not designate a self as having form and being infinite does
-not designate it that way in the present, does not designate it that way in the
-future, and does not think, 'Although it is not like that, I will make it be
-like that.'
-
-In this case, it is enough to say that a view of an infinite self with form
-does not lie underneath.
-
-Someone who does not designate a self as being formless and limited does not
-designate it that way in the present, does not designate it that way in the
-future, and does not think, 'Although it is not like that, I will make it be
-like that.'
-
-In this case, it is enough to say that a view of a limited formless self does
-not lie underneath.
-
-Someone who does not designate a self as being formless and infinite does not
-designate it that way in the present, does not designate it that way in the
-future, and does not think, 'Although it is not like that, I will make it be
-like that.'
-
-In this case, it is enough to say that a view of an infinite formless self does
-not lie underneath.
-
-To this extent, Ānanda, they do not designate a self.
+To this extent, Ānanda, someone who does not designate a self does not designate
+it.
 
 ### Regarding a Self
 
-"And to what extent does someone regard a self, Ānanda?
+"And to what extent, Ānanda, does someone who regards a self regard it?
 
-Someone regards feeling as self:
+Someone regards feeling as self, Ānanda: 'Feeling is my self.'
 
-'Feeling is my self.'
+Or they regard a self like this, Ānanda: 'Feeling is not my self. My self does
+not feel.'
 
-Or they regard self in this way:
+Or they regard a self like this, Ānanda: 'Feeling is not my self, and it is not
+that my self does not feel. My self feels, for my self has the nature of
+feeling.'
 
-'Feeling is not my self. My self does not feel.'
+Here, Ānanda, someone who says, 'Feeling is my self,' should be told: 'Friend,
+there are these three feelings: pleasant feeling, unpleasant feeling, and
+feeling that is neither unpleasant nor pleasant. Which of these three feelings
+do you regard as self?'
 
-Or they regard self in this way:
+At a time when someone feels pleasant feeling, Ānanda, they do not at that time
+feel unpleasant feeling or feeling that is neither unpleasant nor pleasant. At
+that time they feel only pleasant feeling.
 
-'Feeling is not my self. Nor is my self without feeling. My
-self feels, for my self has the nature of feeling.'
+At a time when someone feels unpleasant feeling, Ānanda, they do not at that
+time feel pleasant feeling or feeling that is neither unpleasant nor pleasant.
+At that time they feel only unpleasant feeling.
 
-"Ānanda, when someone says:
-
-'Feeling is my self,'
-
-they should be told:
-
-'Friend, there are these three feelings: pleasant feeling, unpleasant feeling,
-and feeling that is neither unpleasant nor pleasant. Which of these three
-feelings do you regard as self?'
-
-When someone feels pleasant feeling, they do not at that time feel unpleasant
-feeling or feeling that is neither unpleasant nor pleasant. At that time they
-feel only pleasant feeling.
-
-When someone feels unpleasant feeling, they do not at that time feel pleasant
-feeling or feeling that is neither unpleasant nor pleasant. At that time they
-feel only unpleasant feeling.
-
-When someone feels a feeling that is neither unpleasant nor pleasant, they do
-not at that time feel pleasant feeling or unpleasant feeling. At that time they
-feel only feeling that is neither unpleasant nor pleasant.
+At a time when someone feels feeling that is neither unpleasant nor pleasant,
+Ānanda, they do not at that time feel pleasant feeling or unpleasant feeling. At
+that time they feel only feeling that is neither unpleasant nor pleasant.
 
 Pleasant feeling, Ānanda, is impermanent, conditioned, dependently arisen,
-liable to wearing away, passing away, fading, and quenching.
+subject to wearing away, subject to passing away, subject to fading, and subject
+to quenching. Unpleasant feeling, Ānanda, is impermanent, conditioned,
+dependently arisen, subject to wearing away, subject to passing away, subject to
+fading, and subject to quenching. Feeling that is neither unpleasant nor
+pleasant, Ānanda, is impermanent, conditioned, dependently arisen, subject to
+wearing away, subject to passing away, subject to fading, and subject to
+quenching.
 
-Unpleasant feeling is impermanent, conditioned, dependently arisen, liable to
-wearing away, passing away, fading, and quenching.
+Feeling pleasant feeling, they think: 'This is my self.' With the quenching of
+that same pleasant feeling, they think: 'My self has gone away.' Feeling
+unpleasant feeling, they think: 'This is my self.' With the quenching of that
+same unpleasant feeling, they think: 'My self has gone away.' Feeling feeling that is neither unpleasant nor pleasant, they think: 'This is my self.' With the
+quenching of that same feeling that is neither unpleasant nor pleasant, they
+think: 'My self has gone away.'
 
-Mixed feeling is impermanent, conditioned, dependently arisen, liable to
-wearing away, passing away, fading, and quenching.
+So someone who says, 'Feeling is my self,' regards as self something that in
+this very life is impermanent, mixed with satisfaction and dissatisfaction, and
+subject to arising and passing away. Therefore, Ānanda, for this reason too it
+is not fitting to regard a self like this: 'Feeling is my self.'
 
-Feeling pleasant feeling, they think, 'This is my self.'
+Here, Ānanda, someone who says, 'Feeling is not my self. My self does not feel,'
+should be told: 'Friend, where nothing at all is felt, could there be the
+thought "I am this" there?'"
 
-With the quenching of that very pleasant feeling, they think, 'My self has gone
-away.'
+"No, Bhante."
 
-Feeling unpleasant feeling, they think, 'This is my self.'
+"Therefore, Ānanda, for this reason too it is not fitting to regard a self like
+this: 'Feeling is not my self. My self does not feel.'
 
-With the quenching of that very unpleasant feeling, they think, 'My self has
-gone
-away.'
+Here, Ānanda, someone who says, 'Feeling is not my self, and it is not that my
+self does not feel. My self feels, for my self has the nature of feeling,'
+should be told: 'Friend, suppose feelings were to cease completely, in every
+way, without remainder. With feeling wholly absent, with the quenching of
+feeling, could there be the thought "I am this" there?'"
 
-Feeling a feeling that is neither unpleasant nor pleasant, they think, 'This is
-my self.'
+"No, Bhante."
 
-With the quenching of that very feeling that is neither unpleasant nor pleasant,
-they think, 'My self has gone away.'
-
-So, in this very life, someone who says, 'Feeling is my self,' regards
-self as impermanent, mixed with pleasant and painful experience, and liable to
-arising and passing away.
-
-Therefore, Ānanda, it does not fit to regard feeling as self.
-
-"Ānanda, when someone says:
-
-'Feeling is not my self. My self does not feel,'
-
-they should be told:
-
-'Friend, where there is no feeling at all, could there be this:
-"I am this"?'
-
-"No, bhante."
-
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
-not my self. My self does not feel.'
-
-"Ānanda, when someone says:
-
-'Feeling is not my self. Nor is my self without feeling. My
-self feels, for my self has the nature of feeling,'
-
-they should be told:
-
-'Friend, if feeling were wholly and completely quenched without
-remainder, then with feeling wholly absent, with the quenching of feeling,
-could there be this: "I am this"?'
-
-"No, bhante."
-
-"Therefore, Ānanda, it does not fit to regard self in this way: 'Feeling is
-not my self. Nor is my self without feeling. My self
+"Therefore, Ānanda, for this reason too it is not fitting to regard a self like
+this: 'Feeling is not my self, and it is not that my self does not feel. My self
 feels, for my self has the nature of feeling.'
 
 ### Released from the Self-Views
 
-"Ānanda, when a bhikkhu does not regard feeling as self, does not
-regard a self that does not feel, and does not regard self in this way - 'My
-self feels, for my self has the nature of feeling' — then, not
-regarding in this way, they do not grasp at anything in the world.
+"When a bhikkhu does not regard feeling as self, Ānanda, does not regard a self
+that does not feel, and does not regard a self like this, 'My self feels, for my
+self has the nature of feeling,' then, not regarding in this way, they do not
+grasp at anything in the world. Not grasping, they are not agitated. Not
+agitated, they personally reach final nibbāna. They discern: 'Birth is worn
+away, the holy life has been lived, what had to be done has been done, there is
+no more of this state of being.'
 
-Not grasping at anything, they are not agitated.
+Suppose someone were to say of a bhikkhu whose heart is released like this,
+Ānanda: 'It is their view that the Tathāgata exists after death.' That would not
+be fitting. Or: 'It is their view that the Tathāgata does not exist after
+death.' That would not be fitting. Or: 'It is their view that the Tathāgata both
+exists and does not exist after death.' That would not be fitting. Or: 'It is
+their view that the Tathāgata neither exists nor does not exist after death.'
+That would not be fitting.
 
-Not agitated, one personally reaches final nibbāna.
-
-They discern:
-
-'Birth is worn away. The holy life has been lived. What had to be done has
-been done. There is no more of this state of being.'
-
-"If someone were to say of a bhikkhu whose heart is released in this way, 'It is
-their view that the Tathāgata exists after death,' that would be unsuitable.
-
-If someone were to say, 'It is their view that the Tathāgata does not exist
-after death,' that would be unsuitable.
-
-If someone were to say, 'It is their view that the Tathāgata both exists and
-does not exist after death,' that would be unsuitable.
-
-If someone were to say, 'It is their view that the Tathāgata neither exists nor
-does not exist after death,' that would be unsuitable.
-
-Why is that?
-
-Whatever extent there is of designation and the path of designation, whatever
-extent there is of expression and the path of expression, whatever extent
-there is of concept and the path of concept, whatever extent there is of
-discernment and the field of discernment, whatever extent there is of the
-round and the turning of the round — from all that the bhikkhu is released
-through higher knowing.
-
-To say of a bhikkhu released through higher knowing from all that, 'It is their
-view that they do not know and do not see,' would be unsuitable.
+Why is that? As far as there is designation, Ānanda, and as far as there is the
+path of designation, as far as there is expression and as far as there is the
+path of expression, as far as there is concept and as far as there is the path
+of concept, as far as there is discernment and as far as there is the field of
+discernment, as far as there is the round and as far as the round turns, a
+bhikkhu is released through higher knowing of all that. To say of a bhikkhu
+released through higher knowing of all that, 'It is their view that they do not
+know and do not see,' would not be fitting.
 
 ### The Seven Stations of Knowing
 
-"Ānanda, there are seven stations of knowing and two fields.
-
-What are the seven?
+"There are seven stations of knowing, Ānanda, and two fields. What seven?
 
 There are beings diverse in body and diverse in recognition, such as humans,
-some devas, and some beings in downfall states.
+some devas, and some beings in downfall states, Ānanda. This is the first
+station of knowing.
 
-This is the first station of knowing.
+There are beings diverse in body and unified in recognition, such as the devas
+of Brahmā's company, first reborn there, Ānanda. This is the second station of
+knowing.
 
-There are beings diverse in body and unified in recognition, such as the
-Brahmā-company devas newly arisen.
+There are beings unified in body and diverse in recognition, such as the devas
+of Streaming Radiance, Ānanda. This is the third station of knowing.
 
-This is the second station of knowing.
-
-There are beings unified in body and diverse in recognition, such as the
-Abhassara devas.
-
-This is the third station of knowing.
-
-There are beings unified in body and unified in recognition, such as the
-Subhakiṇha devas.
-
-This is the fourth station of knowing.
+There are beings unified in body and unified in recognition, such as the devas
+of Full Beauty, Ānanda. This is the fourth station of knowing.
 
 There are beings who, by completely going beyond recognitions of form, with the
 ending of recognitions of resistance, and not attending to recognitions of
-diversity, have gone to the sphere of boundless space, aware that 'space is
-boundless.'
-
-This is the fifth station of knowing.
+diversity, have gone to the sphere of boundless space, aware that space is
+boundless, Ānanda. This is the fifth station of knowing.
 
 There are beings who, by completely going beyond the sphere of boundless space,
-have gone to the sphere of boundless knowing, aware that 'knowing is
-boundless.'
+have gone to the sphere of boundless knowing, aware that knowing is boundless,
+Ānanda. This is the sixth station of knowing.
 
-This is the sixth station of knowing.
+There are beings who, by completely going beyond the sphere of boundless knowing, have gone to the sphere of nothingness, aware that there is nothing,
+Ānanda. This is the seventh station of knowing.
 
-There are beings who, by completely going beyond the sphere of boundless knowing, have gone to the sphere of nothingness, aware that 'there is nothing.'
-
-This is the seventh station of knowing.
-
-The field of non-recognizing beings and the sphere of
-neither-recognition-nor-non-recognition are the two fields.
-
-"Ānanda, there is the first station of knowing: diverse in body and diverse in
-recognition, such as humans, some devas, and some beings in downfall states.
-
-If they discern this, discern its arising, discern its vanishing, discern its
-gratification, discern its danger, and discern its escape, is it fit to
-delight in it?"
-
-"No, bhante."
-
-"The same pattern applies to the remaining stations of knowing.
-
-And here, Ānanda, there is the field of non-recognizing beings.
-
-If they discern this, discern its arising, discern its vanishing, discern its
-gratification, discern its danger, and discern its escape, is it fit to
-delight in it?"
-
-"No, bhante."
-
-"And here, Ānanda, there is the sphere of
+There is the field of non-recognizing beings, and the second is the field of
 neither-recognition-nor-non-recognition.
 
-If they discern this, discern its arising, discern its vanishing, discern its
-gratification, discern its danger, and discern its escape, is it fit to
+Here, Ānanda, there is the first station of knowing, beings diverse in body and
+diverse in recognition, such as humans, some devas, and some beings in downfall
+states. If someone discerns it, discerns its arising, discerns its vanishing,
+discerns its gratification, discerns its danger, and discerns the escape from
+it, is it fitting for them to delight in it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the second station of knowing, beings diverse in body
+and unified in recognition, such as the devas of Brahmā's company, first reborn
+there. If someone discerns it, discerns its arising, discerns its vanishing,
+discerns its gratification, discerns its danger, and discerns the escape from
+it, is it fitting for them to delight in it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the third station of knowing, beings unified in body and
+diverse in recognition, such as the devas of Streaming Radiance. If someone
+discerns it, discerns its arising, discerns its vanishing, discerns its
+gratification, discerns its danger, and discerns the escape from it, is it
+fitting for them to delight in it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the fourth station of knowing, beings unified in body
+and unified in recognition, such as the devas of Full Beauty. If someone
+discerns it, discerns its arising, discerns its vanishing, discerns its
+gratification, discerns its danger, and discerns the escape from it, is it
+fitting for them to delight in it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the fifth station of knowing, beings who, by completely
+going beyond recognitions of form, with the ending of recognitions of
+resistance, and not attending to recognitions of diversity, have gone to the
+sphere of boundless space, aware that space is boundless. If someone discerns
+it, discerns its arising, discerns its vanishing, discerns its gratification,
+discerns its danger, and discerns the escape from it, is it fitting for them to
 delight in it?"
 
-"No, bhante."
+"No, Bhante."
 
-"Ānanda, when a bhikkhu has known as they have come to be the arising,
-vanishing, gratification, danger, and escape of these seven stations of knowing
-and these two fields, and is released through not grasping, this
-bhikkhu is called one released through discernment.
+"Here, Ānanda, there is the sixth station of knowing, beings who, by completely
+going beyond the sphere of boundless space, have gone to the sphere of boundless knowing, aware that knowing is boundless. If someone discerns it, discerns its
+arising, discerns its vanishing, discerns its gratification, discerns its
+danger, and discerns the escape from it, is it fitting for them to delight in
+it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the seventh station of knowing, beings who, by
+completely going beyond the sphere of boundless knowing, have gone to the sphere of nothingness, aware that there is nothing. If someone discerns it, discerns
+its arising, discerns its vanishing, discerns its gratification, discerns its
+danger, and discerns the escape from it, is it fitting for them to delight in
+it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the field of non-recognizing beings. If someone discerns
+it, discerns its arising, discerns its vanishing, discerns its gratification,
+discerns its danger, and discerns the escape from it, is it fitting for them to
+delight in it?"
+
+"No, Bhante."
+
+"Here, Ānanda, there is the field of neither-recognition-nor-non-recognition. If
+someone discerns it, discerns its arising, discerns its vanishing, discerns its
+gratification, discerns its danger, and discerns the escape from it, is it
+fitting for them to delight in it?"
+
+"No, Bhante."
+
+"When a bhikkhu has known the arising, the vanishing, the gratification, the
+danger, and the escape of these seven stations of knowing and these two fields
+as they have come to be, Ānanda, and is released through not grasping, this
+bhikkhu, Ānanda, is called released through discernment.
 
 ### The Eight Releases
 
-"Ānanda, there are these eight releases.
+"There are these eight releases, Ānanda. What eight?
 
-What are the eight?
+Someone who has form sees forms. This is the first release.
 
-Someone who has form sees forms.
+Not recognizing form internally, they see forms externally. This is the second
+release.
 
-This is the first release.
+They are intent only on the beautiful. This is the third release.
 
-Not recognizing form internally, they see forms externally.
-
-This is the second release.
-
-They are intent only on the beautiful.
-
-This is the third release.
-
-By completely going beyond recognitions of form, with the ending of
-recognitions of resistance, and not attending to recognitions of diversity,
-they enter and remain in the sphere of boundless space, aware that 'space is
-boundless.'
-
-This is the fourth release.
+By completely going beyond recognitions of form, with the ending of recognitions
+of resistance, and not attending to recognitions of diversity, they enter and
+remain in the sphere of boundless space, aware that space is boundless. This is
+the fourth release.
 
 By completely going beyond the sphere of boundless space, they enter and remain
-in the sphere of boundless knowing, aware that 'knowing is boundless.'
-
-This is the fifth release.
+in the sphere of boundless knowing, aware that knowing is boundless. This is the
+fifth release.
 
 By completely going beyond the sphere of boundless knowing, they enter and
-remain in the sphere of nothingness, aware that 'there is nothing.'
-
-This is the sixth release.
+remain in the sphere of nothingness, aware that there is nothing. This is the
+sixth release.
 
 By completely going beyond the sphere of nothingness, they enter and remain in
-the sphere of neither-recognition-nor-non-recognition.
-
-This is the seventh release.
+the sphere of neither-recognition-nor-non-recognition. This is the seventh
+release.
 
 By completely going beyond the sphere of
-neither-recognition-nor-non-recognition, they enter and remain in the quenching of recognition and
-feeling.
+neither-recognition-nor-non-recognition, they enter and remain in the quenching
+of recognition and feeling. This is the eighth release.
 
-This is the eighth release.
+These, Ānanda, are the eight releases.
 
-These are the eight releases.
+When a bhikkhu enters these eight releases in forward order, Ānanda, enters them
+in reverse order, and enters them in forward and reverse order, when they enter
+them and emerge from them wherever they wish, whichever they wish, and for as
+long as they wish, and when, with the wearing away of the outflows, they realize
+for themselves with direct knowledge the release of heart and release through discernment, both free of outflows, and enter and live in it in this very life,
+this bhikkhu, Ānanda, is called released on both sides. And there is no other
+two-sided release, Ānanda, higher or more sublime than this two-sided release."
 
-"Ānanda, when a bhikkhu enters these eight releases forward, enters them in
-reverse, enters them forward and reverse, and, wherever they wish, however they
-wish, and as long as they wish, enters them and emerges from them;
-
-and when, through the wearing away of the outflows, one personally realizes the
-outflow-free release of heart and release through discernment in this very life,
-and enters and remains in it:
-
-this, Ānanda, is called a bhikkhu with two-sided release.
-
-There is no other two-sided release higher or more refined than this two-sided
-release."
-
-That is what the Buddha said.
-
-Venerable Ānanda was satisfied and welcomed what the Buddha had said.
+That is what the Buddha said. Venerable Ānanda was glad and welcomed what the
+Buddha had said.
 
 <details class="reader-terms">
 <summary>Words used in this translation (44)</summary>
@@ -814,7 +721,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
-<dt><dfn>bhante</dfn></dt>
+<dt><dfn>Bhante</dfn></dt>
 <dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
@@ -868,8 +775,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>name-and-form</dfn></dt>
 <dd>Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.</dd>
-<dt><dfn>outflow</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;āsava&quot;: an outburst, something reactive, like a child&#x27;s fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated &quot;taint&quot;.</dd>
 <dt><dfn>outflows</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
@@ -884,6 +789,8 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 <dd>Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.</dd>
 <dt><dfn>resistance</dfn></dt>
 <dd>A reflexive pushing-away from what&#x27;s unwanted, arising automatically in response to unpleasant feeling.</dd>
+<dt><dfn>satisfaction</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -906,7 +813,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn15-mahanidana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `fe3141b1`
+- **Text last revised:** 2026-12-25 · body version `70a49bf4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2015) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -924,7 +831,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 
 *[aging and dying]: Growing old and dying, treated in these texts as one linked process and as the end point of the dependent-arising sequence.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
@@ -951,7 +858,6 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[name-and-form]: Always the same pair: the naming, story side and the form, matter side of experience. One link in the dependent-arising sequence.
-*[outflow]: This project's rendering of "āsava": an outburst, something reactive, like a child's fit. When the child does not get its way, everybody knows it and everybody feels dissatisfied. Often translated "taint".
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
@@ -959,6 +865,7 @@ Venerable Ānanda was satisfied and welcomed what the Buddha had said.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
 *[release through discernment]: Release described from the clear-understanding side, paired with release of heart rather than reduced to intellectual knowledge.
 *[resistance]: A reflexive pushing-away from what's unwanted, arising automatically in response to unpleasant feeling.
+*[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.

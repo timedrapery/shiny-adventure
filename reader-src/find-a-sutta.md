@@ -84,7 +84,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="the two searches mn 26 pāsarāsi sutta the buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. a narrative, not a doctrine — a human anchor before the vocabulary gets technical. getting started">
 <h2><a href="../suttas/mn26-pasarasi-sutta/">The Two Searches</a></h2>
 <p class="sutta-card__reference">MN 26 · <span lang="pi">Pāsarāsi Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Long · about 31 min · 5,437 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Long · about 40 min · 7,070 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>The Buddha&#x27;s own account of leaving home, studying under two teachers, and finding them insufficient. A narrative, not a doctrine — a human anchor before the vocabulary gets technical.</p>
 </article>
@@ -602,7 +602,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="could this be the path to awakening? mn 36 mahāsaccaka sutta a debater says some people train the body and others the mind. the buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. through all of it, neither pain nor pleasure took over his heart. meditation">
 <h2><a href="../suttas/mn36-mahasaccaka-sutta/">Could This Be the Path to Awakening?</a></h2>
 <p class="sutta-card__reference">MN 36 · <span lang="pi">Mahāsaccaka Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 36 min · 6,321 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 41 min · 7,224 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>A debater says some people train the body and others the mind. The Buddha answers with his own story: two teachers, self-torment that nearly killed him, and the memory that pointed another way. Through all of it, neither pain nor pleasure took over his heart.</p>
 </article>
@@ -721,7 +721,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="ethics and conduct|meditation" data-difficulty="practical" data-form="dialogue" data-length="long" data-search="what does a renunciant gain? dn 2 sāmaññaphala sutta a king asks what a renunciant actually gets out of the life. a full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view. ethics and conduct · meditation">
 <h2><a href="../suttas/dn2-samannaphala-sutta/">What Does a Renunciant Gain?</a></h2>
 <p class="sutta-card__reference">DN 2 · <span lang="pi">Sāmaññaphala Sutta</span></p>
-<p class="sutta-card__meta">Practical · Dialogue · Long · about 39 min · 6,959 words</p>
+<p class="sutta-card__meta">Practical · Dialogue · Long · about 92 min · 16,495 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct · Meditation</p>
 <p>A king asks what a renunciant actually gets out of the life. A full narrative walk through the gradual path from an outsider&#x27;s curious, slightly skeptical point of view.</p>
 </article>
@@ -1043,7 +1043,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising" data-difficulty="intermediate" data-form="analysis" data-length="long" data-search="dependent arising in depth dn 15 mahānidāna sutta the deepest and longest exposition of dependent arising in the set. the capstone of this stage, not an entry point to it. dependent arising">
 <h2><a href="../suttas/dn15-mahanidana-sutta/">Dependent Arising in Depth</a></h2>
 <p class="sutta-card__reference">DN 15 · <span lang="pi">Mahānidāna Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Long · about 25 min · 4,418 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Long · about 31 min · 5,481 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising</p>
 <p>The deepest and longest exposition of dependent arising in the set. The capstone of this stage, not an entry point to it.</p>
 </article>

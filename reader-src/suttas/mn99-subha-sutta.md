@@ -236,7 +236,7 @@ no one who sees them. There are no yellow forms, and there is no one who sees
 them. There are no red forms, and there is no one who sees them. There are no
 crimson forms, and there is no one who sees them. There is no level and uneven
 ground, and there is no one who sees it. There are no stars, and there is no one
-who sees them. There are no moon and no sun, and there is no one who sees them.
+who sees them. There is no moon and no sun, and there is no one who sees them.
 I do not know this. I do not see this. Therefore it does not exist.' Speaking
 like this, student, would they be speaking rightly?"
 
@@ -722,7 +722,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn99-subha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `dedb2b86`
+- **Text last revised:** 2026-12-25 · body version `82f863d6`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2099) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

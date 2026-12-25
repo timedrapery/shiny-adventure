@@ -4,8 +4,8 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 
 ## Dīgha Nikāya (DN) — the long discourses
 
-- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 39 min · 6,959 words · Set 3. A king asks what a renunciant actually gets out of the life.
-- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 25 min · 4,418 words · Set 4. The deepest and longest exposition of dependent arising in the set.
+- [**What Does a Renunciant Gain?**](dn2-samannaphala-sutta.md) — DN 2 · Sāmaññaphala Sutta · about 92 min · 16,495 words · Set 3. A king asks what a renunciant actually gets out of the life.
+- [**Dependent Arising in Depth**](dn15-mahanidana-sutta.md) — DN 15 · Mahānidāna Sutta · about 31 min · 5,481 words · Set 4. The deepest and longest exposition of dependent arising in the set.
 - [**The Buddha's Last Days**](dn16-mahaparinibbana-sutta.md) — DN 16 · Mahāparinibbāna Sutta · about 174 min · 31,214 words · Set 5. The longest text in the set: the Buddha's last journey, his last teachings, and his death.
 - [**Where Enmity Comes From**](dn21-sakkapanha-sutta.md) — DN 21 · Sakkapañha Sutta · about 34 min · 6,021 words · Set 3. Sakka, king of the devas, asks why beings live with enmity.
 
@@ -24,9 +24,9 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Simile of the Saw**](mn21-kakacupama-sutta.md) — MN 21 · Kakacūpama Sutta · about 20 min · 3,478 words · Set 2. How to keep friendliness when people criticize you, or even hurt you.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 37 min · 6,566 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
 - [**Seven Relay Chariots**](mn24-rathavinita-sutta.md) — MN 24 · Rathavinīta Sutta · about 15 min · 2,696 words · Set 4. Seven stages of purification are like seven relay chariots.
-- [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 31 min · 5,437 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
+- [**The Two Searches**](mn26-pasarasi-sutta.md) — MN 26 · Pāsarāsi Sutta · about 40 min · 7,070 words · Set 1. The Buddha's own account of leaving home, studying under two teachers, and finding them insufficient.
 - [**The Elephant's Footprint**](mn27-culahatthipadopama-sutta.md) — MN 27 · Cūḷahatthipadopama Sutta · about 25 min · 4,384 words · Set 3. One big footprint does not prove the elephant.
-- [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 36 min · 6,321 words · Set 3. A debater says some people train the body and others the mind.
+- [**Could This Be the Path to Awakening?**](mn36-mahasaccaka-sutta.md) — MN 36 · Mahāsaccaka Sutta · about 41 min · 7,224 words · Set 3. A debater says some people train the body and others the mind.
 - [**Does the Same Consciousness Continue?**](mn38-mahatanhasankhaya-sutta.md) — MN 38 · Mahātaṇhāsaṅkhaya Sutta · about 45 min · 7,929 words · Set 4. A monk holds a wrong view: that the same consciousness travels on unchanged.
 - [**What Makes a Genuine Renunciant?**](mn39-maha-assapura-sutta.md) — MN 39 · Mahā-Assapura Sutta · about 29 min · 5,128 words · Set 3. What actually makes someone a genuine renunciant, as opposed to someone who merely looks like one.
 - [**Ten Ways of Acting Well**](mn41-saleyyaka-sutta.md) — MN 41 · Sāleyyaka Sutta · about 14 min · 2,458 words · Set 2. Villagers ask why some people have a good rebirth and others a bad one.

@@ -226,7 +226,7 @@ no one who sees them. There are no yellow forms, and there is no one who sees
 them. There are no red forms, and there is no one who sees them. There are no
 crimson forms, and there is no one who sees them. There is no level and uneven
 ground, and there is no one who sees it. There are no stars, and there is no one
-who sees them. There are no moon and no sun, and there is no one who sees them.
+who sees them. There is no moon and no sun, and there is no one who sees them.
 I do not know this. I do not see this. Therefore it does not exist.' Speaking
 like this, student, would they be speaking rightly?"
 
