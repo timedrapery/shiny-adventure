@@ -396,7 +396,7 @@ got up from his seat, bowed to the Buddha, walked around him with his right side
 toward him, and left.
 
 Then Venerable Mālukyaputta, living alone, withdrawn, heedful, ardent, and
-committed, before long realized for himself with direct knowledge, in this very
+resolute, before long realized for himself with direct knowledge, in this very
 life, the unsurpassed end of the holy life, for which children of good families
 rightly go forth from home into homelessness, and he entered it and lived in it.
 He directly knew: 'Birth is worn away, the holy life has been lived, what had to

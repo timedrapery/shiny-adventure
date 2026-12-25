@@ -301,7 +301,7 @@ The brahmin Sundarika Bhāradvāja received the going forth in the Buddha's
 presence. He received full ordination.
 
 Not long after his full ordination, Venerable Bhāradvāja, living alone,
-withdrawn, heedful, ardent, and committed, before long realized for himself with
+withdrawn, heedful, ardent, and resolute, before long realized for himself with
 direct knowledge, in this very life, the unsurpassed end of the holy life, for
 which children of good families rightly go forth from home into homelessness,
 and he entered it and lived in it.

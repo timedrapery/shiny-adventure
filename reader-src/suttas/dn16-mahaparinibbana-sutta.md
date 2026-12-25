@@ -3286,7 +3286,7 @@ presence."
 
 And Subhadda received the going forth and the full ordination in the Buddha's
 presence. Not long after his full ordination, Venerable Subhadda, living alone,
-withdrawn, heedful, ardent, and committed, before long realized for himself with
+withdrawn, heedful, ardent, and resolute, before long realized for himself with
 direct knowledge, in this very life, the unsurpassed end of the holy life, for
 which children of good families rightly go forth from home into homelessness,
 and he entered it and lived in it. He directly knew: 'Birth is worn away, the
@@ -3975,7 +3975,7 @@ vessel, and a tenth for the embers. That is how it was in the past.
 
 - **Pali text:** Dīghanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn16-mahaparinibbana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `5383879f`
+- **Text last revised:** 2026-12-25 · body version `94ebf3a3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%2016) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

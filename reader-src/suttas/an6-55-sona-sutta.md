@@ -90,7 +90,7 @@ vanished from the Cool Wood and appeared on the Vulture's Peak.
 
 Later Venerable Soṇa settled on an evenness of energy, penetrated the evenness
 of the faculties, and took up a sign there. Then, living alone, withdrawn,
-heedful, ardent, and committed, Venerable Soṇa before long realized for himself
+heedful, ardent, and resolute, Venerable Soṇa before long realized for himself
 with direct knowledge, in this very life, the unsurpassed end of the holy life,
 for which children of good families rightly go forth from home into
 homelessness, and he entered it and lived in it. He directly knew: 'Birth is
@@ -284,7 +284,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Chakkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an6-55-sona-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `f6dd16e5`
+- **Text last revised:** 2026-12-25 · body version `c3296f24`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%206.55) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

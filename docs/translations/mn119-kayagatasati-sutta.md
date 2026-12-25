@@ -63,7 +63,7 @@ They train: 'Breathing in, I will experience the whole body.' They train:
 They train: 'Breathing in, I will calm what puts the body together.' They train:
 'Breathing out, I will calm what puts the body together.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -76,7 +76,7 @@ they know: 'I am standing.' When sitting, they know: 'I am sitting.' When lying
 down, they know: 'I am lying down.' However the body is placed, they know it
 that way.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -90,7 +90,7 @@ drinking, chewing, and tasting. They act with clear knowing when urinating and
 defecating. They act with clear knowing when walking, standing, sitting, falling
 asleep, waking, speaking, and keeping silent.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -122,7 +122,7 @@ tendons, bones, bone marrow, kidneys, heart, liver, membranes, spleen, lungs,
 intestines, mesentery, stomach contents, feces, bile, phlegm, pus, blood, sweat,
 fat, tears, grease, saliva, mucus, joint-fluid, and urine.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -145,7 +145,7 @@ placed and however it is positioned, in terms of elements:
 'In this body there are the earth element, the water element, the fire element,
 and the air element.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -158,7 +158,7 @@ ground, one day dead, or two days dead, or three days dead, bloated, livid, and
 oozing. They apply it to this very body: 'This body too is of the same nature,
 will become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -171,7 +171,7 @@ tigers, or being eaten by leopards, or being eaten by jackals, or being eaten by
 various kinds of small creatures. They apply it to this very body: 'This body
 too is of the same nature, will become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -182,7 +182,7 @@ ground, reduced to a skeleton with flesh and blood, held together by tendons.
 They apply it to this very body: 'This body too is of the same nature, will
 become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -193,7 +193,7 @@ ground, reduced to a skeleton without flesh, smeared with blood, held together
 by tendons. They apply it to this very body: 'This body too is of the same
 nature, will become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -204,7 +204,7 @@ ground, reduced to a skeleton without flesh and blood, held together by tendons.
 They apply it to this very body: 'This body too is of the same nature, will
 become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -218,7 +218,7 @@ shoulder bone here, a neck bone there, a jaw bone here, a tooth there, and the
 skull elsewhere. They apply it to this very body: 'This body too is of the same
 nature, will become like that, and has not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -229,7 +229,7 @@ ground, reduced to white bones, the color of shells. They apply it to this very
 body: 'This body too is of the same nature, will become like that, and has not
 gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -240,7 +240,7 @@ ground, reduced to bones heaped up, more than a year old. They apply it to this
 very body: 'This body too is of the same nature, will become like that, and has
 not gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -251,7 +251,7 @@ ground, reduced to rotten bones, crumbled to powder. They apply it to this very
 body: 'This body too is of the same nature, will become like that, and has not
 gone beyond it.'
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -276,7 +276,7 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with joy and satisfaction born of seclusion, so that no part of
 the whole body is untouched by joy and satisfaction born of seclusion.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -305,7 +305,7 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with joy and satisfaction born of collectedness, so that no part
 of the whole body is untouched by joy and satisfaction born of collectedness.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -331,7 +331,7 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with satisfaction free of joy, so that no part of the whole body
 is untouched by satisfaction free of joy.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 
@@ -354,7 +354,7 @@ In the same way, bhikkhus, a bhikkhu sits spreading a pure and bright heart
 through this very body, so that no part of the whole body is untouched by a pure
 and bright heart.
 
-As they remain heedful, ardent, and committed in this way, memories and
+As they remain heedful, ardent, and resolute in this way, memories and
 intentions tied to the household life are given up. With their giving up, the
 heart settles within, grows quiet, becomes single, and is collected.
 

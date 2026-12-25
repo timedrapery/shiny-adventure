@@ -7,7 +7,7 @@
 
 *AN 11.12, the Dutiyamahānāma Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,483 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,485 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -193,8 +193,8 @@ around you.
 
 "Again, Mahānāma, remember your own generosity: 'It is my gain, it is my good
 fortune, that among people taken over by the stain of stinginess I live at home
-with a heart free from the stain of stinginess. I am openhanded, glad to let go,
-responsive when asked, and glad to give and share.'
+with a heart free from the stain of stinginess. I am freely generous,
+openhanded, glad to let go, responsive when asked, and glad to give and share.'
 
 "When a noble disciple remembers their generosity, Mahānāma, at that time their
 heart is not taken over by passion, not taken over by aversion, and not taken
@@ -296,7 +296,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-12-dutiyamahanama-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `495b3b65`
+- **Text last revised:** 2026-12-25 · body version `84dc6f68`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.12) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

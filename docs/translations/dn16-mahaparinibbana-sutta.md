@@ -3298,7 +3298,7 @@ presence."
 
 And Subhadda received the going forth and the full ordination in the Buddha's
 presence. Not long after his full ordination, Venerable Subhadda, living alone,
-withdrawn, heedful, ardent, and committed, before long realized for himself with
+withdrawn, heedful, ardent, and resolute, before long realized for himself with
 direct knowledge, in this very life, the unsurpassed end of the holy life, for
 which children of good families rightly go forth from home into homelessness,
 and he entered it and lived in it. He directly knew: 'Birth is worn away, the

@@ -247,7 +247,7 @@ And the woman was well, and her baby was well.
 ### Arahant
 
 Then Venerable Aṅgulimāla, living alone, withdrawn, heedful, ardent, and
-committed, before long realized for himself with direct knowledge, in this very
+resolute, before long realized for himself with direct knowledge, in this very
 life, the unsurpassed end of the holy life, for which children of good families
 rightly go forth from home into homelessness, and he entered it and lived in it.
 He directly knew: 'Birth is worn away, the holy life has been lived, what had to

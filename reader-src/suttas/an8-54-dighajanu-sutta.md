@@ -7,7 +7,7 @@
 
 *AN 8.54, the Dīghajāṇu Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,204 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 7 min · 1,206 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -138,8 +138,9 @@ accomplishment in good habits.
 
 And what, Byagghapajja, is accomplishment in generosity? Here, Byagghapajja, a
 son of good family lives at home with a heart free from the stain of stinginess.
-He is openhanded, glad to let go, responsive when asked, and glad to give and
-share. This, Byagghapajja, is called accomplishment in generosity.
+He is freely generous, openhanded, glad to let go, responsive when asked, and
+glad to give and share. This, Byagghapajja, is called accomplishment in
+generosity.
 
 And what, Byagghapajja, is accomplishment in discernment? Here, Byagghapajja, a
 son of good family has discernment. He has the discernment that sees arising and
@@ -222,7 +223,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Aṭṭhakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an8-54-dighajanu-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `c902a808`
+- **Text last revised:** 2026-12-25 · body version `04dc9757`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%208.54) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -147,8 +147,8 @@ around you.
 
 "Again, Mahānāma, remember your own generosity: 'It is my gain, it is my good
 fortune, that among people taken over by the stain of stinginess I live at home
-with a heart free from the stain of stinginess. I am openhanded, glad to let go,
-responsive when asked, and glad to give and share.'
+with a heart free from the stain of stinginess. I am freely generous,
+openhanded, glad to let go, responsive when asked, and glad to give and share.'
 
 "When a noble disciple remembers their generosity, Mahānāma, at that time their
 heart is not taken over by passion, not taken over by aversion, and not taken

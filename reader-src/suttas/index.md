@@ -125,7 +125,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Three Kinds of Pride**](an3-39-sukhumala-sutta.md) — AN 3.39 · Sukhumāla Sutta · about 5 min · 808 words · Set 1. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
 - [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 13 min · 2,194 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
 - [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 11 min · 1,945 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
-- [**The Scent That Goes Against the Wind**](an3-79-gandha-sutta.md) — AN 3.79 · Gandha Sutta · about 3 min · 497 words · Set 1. The scent of flowers goes only with the wind.
+- [**The Scent That Goes Against the Wind**](an3-79-gandha-sutta.md) — AN 3.79 · Gandha Sutta · about 3 min · 503 words · Set 1. The scent of flowers goes only with the wind.
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 4 min · 563 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
 - [**A Pinch of Salt**](an3-100-lonakapalla-sutta.md) — AN 3.100 · Loṇakapalla Sutta · about 9 min · 1,577 words · Set 2. A pinch of salt ruins a cup of water but not the Ganges: the same small harm weighs differently on a small heart and a large one.
 - [**True Whether or Not a Buddha Appears**](an3-136-uppada-sutta.md) — AN 3.136 · Uppāda Sutta · about 2 min · 239 words · Set 2. Three short claims about everything that has been put together, and a frame that says they hold whether or not a Buddha ever appears.
@@ -153,7 +153,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Recollecting Death, One Breath at a Time**](an6-19-maranassati-sutta.md) — AN 6.19 · Maraṇassati Sutta · about 5 min · 761 words · Set 3. Six monks say how they recollect death, each with less time than the last.
 - [**Tuning the Strings**](an6-55-sona-sutta.md) — AN 6.55 · Soṇa Sutta · about 11 min · 1,853 words · Set 3. Soṇa has worked so hard he is ready to quit.
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 16 min · 2,832 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
-- [**Seven Kinds of Wealth**](an7-6-vitthatadhana-sutta.md) — AN 7.6 · Vitthatadhana Sutta · about 3 min · 533 words · Set 1. Whoever has these seven kinds of wealth is not poor, and their life is not in vain.
+- [**Seven Kinds of Wealth**](an7-6-vitthatadhana-sutta.md) — AN 7.6 · Vitthatadhana Sutta · about 3 min · 535 words · Set 1. Whoever has these seven kinds of wealth is not poor, and their life is not in vain.
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 680 words · Set 5. Seven people worth giving to.
 - [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 6 min · 1,069 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.
 - [**Like a Great Rain Cloud**](an8-38-sappurisa-sutta.md) — AN 8.38 · Sappurisa Sutta · about 2 min · 271 words · Set 1. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
@@ -161,11 +161,11 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 803 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
 - [**How the Order of Nuns Began**](an8-51-gotami-sutta.md) — AN 8.51 · Gotamī Sutta · about 12 min · 2,075 words · Set 5. Mahāpajāpatī Gotamī asks for women to go forth, and the order of bhikkhunīs begins under eight rules of respect.
 - [**Where Does It Lead?**](an8-53-sankhitta-sutta.md) — AN 8.53 · Saṅkhitta Sutta · about 2 min · 284 words · Set 1. Mahāpajāpatī Gotamī asks for a short teaching and gets eight tests for any teaching: look at where it leads.
-- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,204 words · Set 2. A householder asks how to live well now and later.
+- [**A Good Life Now and Later**](an8-54-dighajanu-sutta.md) — AN 8.54 · Dīghajāṇu Sutta · about 7 min · 1,206 words · Set 2. A householder asks how to live well now and later.
 - [**No Need to Wish**](an10-2-cetanakaraniya-sutta.md) — AN 10.2 · Cetanākaraṇīya Sutta · about 3 min · 515 words · Set 1. Good habits need no wishing to bring a clear conscience.
 - [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,441 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 9 min · 1,474 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
-- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 9 min · 1,483 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
+- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 9 min · 1,485 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
 
 ## Itivuttaka (Iti) — the short sayings, in the Khuddaka Nikāya
 

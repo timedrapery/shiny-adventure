@@ -653,7 +653,7 @@ particulars.
 "This was the first clear knowledge I reached, Aggivessana, in the first watch
 of the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 "When my heart was collected like this, purified, bright, stainless, free from
@@ -680,7 +680,7 @@ according to their actions.
 "This was the second clear knowledge I reached, Aggivessana, in the middle watch
 of the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 "When my heart was collected like this, purified, bright, stainless, free from
@@ -708,7 +708,7 @@ done has been done, there is no more of this state of being.'
 "This was the third clear knowledge I reached, Aggivessana, in the last watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed. But even pleasant feeling like that, Aggivessana, once it arose, did
+resolute. But even pleasant feeling like that, Aggivessana, once it arose, did
 not take over my heart.
 
 ### Teaching and Resting

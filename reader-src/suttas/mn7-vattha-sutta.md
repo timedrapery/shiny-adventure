@@ -307,7 +307,7 @@ The brahmin Sundarika Bhāradvāja received the going forth in the Buddha's
 presence. He received full ordination.
 
 Not long after his full ordination, Venerable Bhāradvāja, living alone,
-withdrawn, heedful, ardent, and committed, before long realized for himself with
+withdrawn, heedful, ardent, and resolute, before long realized for himself with
 direct knowledge, in this very life, the unsurpassed end of the holy life, for
 which children of good families rightly go forth from home into homelessness,
 and he entered it and lived in it.
@@ -399,7 +399,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn7-vattha-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `31db574f`
+- **Text last revised:** 2026-12-25 · body version `7c7bcbde`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%207) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

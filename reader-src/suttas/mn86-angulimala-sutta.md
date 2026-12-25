@@ -262,7 +262,7 @@ And the woman was well, and her baby was well.
 ### Arahant
 
 Then Venerable Aṅgulimāla, living alone, withdrawn, heedful, ardent, and
-committed, before long realized for himself with direct knowledge, in this very
+resolute, before long realized for himself with direct knowledge, in this very
 life, the unsurpassed end of the holy life, for which children of good families
 rightly go forth from home into homelessness, and he entered it and lived in it.
 He directly knew: 'Birth is worn away, the holy life has been lived, what had to
@@ -427,7 +427,7 @@ The Aṅgulimāla Sutta, the sixth, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn86-angulimala-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `4a734358`
+- **Text last revised:** 2026-12-25 · body version `70ce01e8`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2086) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

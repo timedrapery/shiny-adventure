@@ -7,7 +7,7 @@
 
 *AN 7.6, the Vitthatadhana Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 533 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 3 min · 535 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -55,9 +55,9 @@ They remember them, recite them aloud, examine them in the mind, and
 understand them thoroughly through right view. This, bhikkhus, is called the
 wealth of learning.
 
-And what, bhikkhus, is the wealth of generosity? Here, bhikkhus, a noble disciple lives at home with a heart free from the stain of stinginess. They
-are openhanded, glad to let go, responsive when asked, and glad to give and
-share. This, bhikkhus, is called the wealth of generosity.
+And what, bhikkhus, is the wealth of generosity? Here, bhikkhus, a noble disciple lives at home with a heart free from the stain of stinginess. They are
+freely generous, openhanded, glad to let go, responsive when asked, and glad to
+give and share. This, bhikkhus, is called the wealth of generosity.
 
 And what, bhikkhus, is the wealth of discernment? Here, bhikkhus, a noble disciple discerns. They have the discernment that leads to arising and passing
 away — noble, penetrating, rightly leading to the wearing away of
@@ -143,7 +143,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Sattakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an7-6-vitthatadhana-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `2e521325`
+- **Text last revised:** 2026-12-25 · body version `c015b9b3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%207.6) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

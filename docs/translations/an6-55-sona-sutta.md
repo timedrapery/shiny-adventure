@@ -85,7 +85,7 @@ vanished from the Cool Wood and appeared on the Vulture's Peak.
 
 Later Venerable Soṇa settled on an evenness of energy, penetrated the evenness
 of the faculties, and took up a sign there. Then, living alone, withdrawn,
-heedful, ardent, and committed, Venerable Soṇa before long realized for himself
+heedful, ardent, and resolute, Venerable Soṇa before long realized for himself
 with direct knowledge, in this very life, the unsurpassed end of the holy life,
 for which children of good families rightly go forth from home into
 homelessness, and he entered it and lived in it. He directly knew: 'Birth is

@@ -45,7 +45,7 @@ and thinking of non-harming in the second.
 
 ### The Unwholesome Class
 
-"Then, while I was heedful, ardent, and resolved, thinking of sensuality arose
+"Then, while I was heedful, ardent, and resolute, thinking of sensuality arose
 in me. I understood: 'This thinking of sensuality has arisen in me. It leads to
 harming myself, to harming others, and to harming both. It blocks discernment,
 is on the side of distress, and does not lead to nibbāna.'
@@ -57,7 +57,7 @@ side of distress, and does not lead to nibbāna,' it subsided. So, bhikkhus,
 whenever thinking of sensuality arose in me, I abandoned it, drove it out, and
 brought it to an end.
 
-"Then, while I was heedful, ardent, and resolved, thinking of ill will arose in
+"Then, while I was heedful, ardent, and resolute, thinking of ill will arose in
 me. I understood: 'This thinking of ill will has arisen in me. It leads to
 harming myself, to harming others, and to harming both. It blocks discernment,
 is on the side of distress, and does not lead to nibbāna.'
@@ -69,7 +69,7 @@ side of distress, and does not lead to nibbāna,' it subsided. So, bhikkhus,
 whenever thinking of ill will arose in me, I abandoned it, drove it out, and
 brought it to an end.
 
-"Then, while I was heedful, ardent, and resolved, thinking of harming arose in
+"Then, while I was heedful, ardent, and resolute, thinking of harming arose in
 me. I understood: 'This thinking of harming has arisen in me. It leads to
 harming myself, to harming others, and to harming both. It blocks discernment,
 is on the side of distress, and does not lead to nibbāna.'
@@ -112,7 +112,7 @@ renunciation, the side of cleansing.
 
 ### The Wholesome Class
 
-"Then, while I was heedful, ardent, and resolved, thinking of renunciation arose
+"Then, while I was heedful, ardent, and resolute, thinking of renunciation arose
 in me. I understood: 'This thinking of renunciation has arisen in me. It does
 not lead to harming myself, to harming others, or to harming both. It nourishes
 discernment, is on the side of non-distress, and leads to nibbāna.'
@@ -128,7 +128,7 @@ strained, it is far from collectedness. So, bhikkhus, I stilled the heart
 inwardly, settled it down, made it single, and brought it into collectedness.
 Why is that? So that my heart would not become strained.
 
-"Then, while I was heedful, ardent, and resolved, thinking of non-ill-will arose
+"Then, while I was heedful, ardent, and resolute, thinking of non-ill-will arose
 in me. I understood: 'This thinking of non-ill-will has arisen in me. It does
 not lead to harming myself, to harming others, or to harming both. It nourishes
 discernment, is on the side of non-distress, and leads to nibbāna.'
@@ -144,7 +144,7 @@ strained, it is far from collectedness. So, bhikkhus, I stilled the heart
 inwardly, settled it down, made it single, and brought it into collectedness.
 Why is that? So that my heart would not become strained.
 
-"Then, while I was heedful, ardent, and resolved, thinking of non-harming arose
+"Then, while I was heedful, ardent, and resolute, thinking of non-harming arose
 in me. I understood: 'This thinking of non-harming has arisen in me. It does not
 lead to harming myself, to harming others, or to harming both. It nourishes
 discernment, is on the side of non-distress, and leads to nibbāna.'
@@ -232,7 +232,7 @@ particulars.
 "This was the first clear knowledge I reached, bhikkhus, in the first watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed.
+resolute.
 
 "When my heart was collected like this, purified, bright, stainless, free from
 corruption, pliable, workable, steady, and unshakable, I turned it toward the
@@ -258,7 +258,7 @@ according to their actions.
 "This was the second clear knowledge I reached, bhikkhus, in the middle watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed.
+resolute.
 
 "When my heart was collected like this, purified, bright, stainless, free from
 corruption, pliable, workable, steady, and unshakable, I turned it toward the
@@ -285,7 +285,7 @@ done has been done, there is no more of this state of being.'
 "This was the third clear knowledge I reached, bhikkhus, in the last watch of
 the night. Ignorance was dispelled and clear knowledge arose; darkness was
 dispelled and light arose, as happens for someone who lives heedful, ardent, and
-committed.
+resolute.
 
 ### The Deer Simile
 
