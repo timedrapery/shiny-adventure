@@ -103,7 +103,7 @@ to find any verse in other translations.
 The eleventh chapter, on old age, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (9)</summary>
+<summary>Words used in this translation (10)</summary>
 <dl>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
@@ -111,6 +111,8 @@ The eleventh chapter, on old age, is finished.
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
 <dt><dfn>Dhamma</dfn></dt>
 <dd>With a capital, reality, and the Buddha&#x27;s teaching that describes it. In lower case, a dhamma is just a thing, so this project says &quot;things&quot; (&quot;All things are not-self&quot;).</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>form</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rūpa&quot; — the physical, material aspect of experience, one of the five heaps.</dd>
 <dt><dfn>heart</dfn></dt>
@@ -149,6 +151,7 @@ The eleventh chapter, on old age, is finished.
 
 *[body]: The physical body, as distinct from speech and the mental side of experience.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.

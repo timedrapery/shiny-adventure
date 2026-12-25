@@ -8,7 +8,7 @@ All 176 translations in this collection are readable here. Each one rests on a g
 
 You need no Pali and no Buddhist background. Start with a human question rather than a vocabulary lesson.
 
-[Read **Good Friendship Is the Whole Path** — about 2 minutes](suttas/sn45-2-upaddha-sutta.md){ .md-button .md-button--primary }
+[Read **Good Friendship Is the Whole Path** — about 3 minutes](suttas/sn45-2-upaddha-sutta.md){ .md-button .md-button--primary }
 
 ## Choose what brings you here
 
@@ -20,7 +20,7 @@ You need no Pali and no Buddhist background. Start with a human question rather 
 
 Begin with how to evaluate a teaching and why some questions are set aside.
 
-About 22 minutes total:
+About 32 minutes total:
 
 - [**How to Test a Teaching**](suttas/an3-65-kesamutta-sutta.md)
 - [**The Man Struck by a Poisoned Arrow**](suttas/mn63-culamalukya-sutta.md)
@@ -34,7 +34,7 @@ About 22 minutes total:
 
 Start with pain, changing circumstances, and the practical meaning of ignorance.
 
-About 10 minutes total:
+About 12 minutes total:
 
 - [**One Arrow, Not Two**](suttas/sn36-6-salla-sutta.md)
 - [**When Life Goes Up and Down**](suttas/an8-6-dutiyalokadhamma-sutta.md)
@@ -48,7 +48,7 @@ About 10 minutes total:
 
 Begin with ethical awareness, everyday recollection, and training thought.
 
-About 14 minutes total:
+About 24 minutes total:
 
 - [**What Keeps the World Human**](suttas/an2-9-cariya-sutta.md)
 - [**Six Things to Remember Anywhere**](suttas/an11-12-dutiyamahanama-sutta.md)

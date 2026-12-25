@@ -7,7 +7,7 @@
 
 *SN 22.59, the Anattalakkhaṇa Sutta — set 4, Not-Self and Dependent Arising*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,005 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 6 min · 1,033 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -33,7 +33,7 @@ Is any part of your experience something you can rightly call 'mine,' 'I am this
 
 ### Main point
 
-Each of the five changes, cannot satisfy for good, and does not obey your wishes. The text's words for this are impermanent, dissatisfactory, and not-self. Seeing it clearly, a person grows disenchanted with the five, their passion fades, and release comes.
+Each of the five changes, cannot satisfy for good, and does not obey your wishes. The text's words for this are impermanent, dissatisfying, and not-self. Seeing it clearly, a person grows disenchanted with the five, their passion fades, and release comes.
 
 ### Reading tip
 
@@ -67,8 +67,6 @@ The text does not try to prove that nobody exists. It asks only whether these fi
 
 ### The Setting
 
-So I heard.
-
 At one time the Buddha was staying near Bārāṇasī, at Isipatana, in the Deer
 Park.
 
@@ -82,169 +80,172 @@ The Buddha said this:
 
 "Bhikkhus, form is not-self.
 
-For if form were self, form would not lead to affliction, and it would be
+"For if form were self, bhikkhus, form would not lead to affliction, and it
+would be possible to say of form: 'May my form be like this; may my form not be
+like that.'
+
+"But because form is not-self, bhikkhus, form leads to affliction, and it is not
 possible to say of form: 'May my form be like this; may my form not be like
 that.'
 
-But because form is not-self, form leads to affliction, and it is not
-possible to say of form: 'May my form be like this; may my form not be like
-that.'
+"Feeling is not-self.
 
-Feeling is not-self.
+"For if feeling were self, bhikkhus, feeling would not lead to affliction, and
+it would be possible to say of feeling: 'May my feeling be like this; may my
+feeling not be like that.'
 
-For if feeling were self, feeling would not lead to
-affliction, and it would be possible to say of feeling: 'May my feeling be
-like this; may my feeling not be like that.'
-
-But because feeling is not-self, feeling leads to affliction,
-and it is not possible to say of feeling: 'May my feeling be
-like this; may my feeling not be like that.'
-
-Recognition is not-self.
-
-For if recognition were self, recognition would not lead to affliction, and it
-would be possible to say of recognition: 'May my recognition be like this; may
-my recognition not be like that.'
-
-But because recognition is not-self, recognition leads to affliction, and it
-is not possible to say of recognition: 'May my recognition be like this; may
-my recognition not be like that.'
-
-Putting-together activities are not-self.
-
-For if putting-together activities were self, putting-together activities
-would not lead to affliction, and it would be possible to say of
-putting-together activities: 'May my putting-together activities be like this;
-may my putting-together activities not be like that.'
-
-But because putting-together activities are not-self, putting-together
-activities lead to affliction, and it is not possible to say of
-putting-together activities: 'May my putting-together activities be like this;
-may my putting-together activities not be like that.'
-
-Knowing is not-self.
-
-For if knowing were self, knowing would not lead to affliction, and it would
-be possible to say of knowing: 'May my knowing be like this; may my knowing
+"But because feeling is not-self, bhikkhus, feeling leads to affliction, and it
+is not possible to say of feeling: 'May my feeling be like this; may my feeling
 not be like that.'
 
-But because knowing is not-self, knowing leads to affliction, and it is not
-possible to say of knowing: 'May my knowing be like this; may my knowing not
-be like that.'"
+"Recognition is not-self.
 
-### Impermanence, Dissatisfactoriness, And Not-Self
+"For if recognition were self, bhikkhus, recognition would not lead to
+affliction, and it would be possible to say of recognition: 'May my recognition
+be like this; may my recognition not be like that.'
+
+"But because recognition is not-self, bhikkhus, recognition leads to affliction,
+and it is not possible to say of recognition: 'May my recognition be like this;
+may my recognition not be like that.'
+
+"Putting-together activities are not-self.
+
+"For if putting-together activities were self, bhikkhus, putting-together
+activities would not lead to affliction, and it would be possible to say of
+putting-together activities: 'May my putting-together activities be like this;
+may my putting-together activities not be like that.'
+
+"But because putting-together activities are not-self, bhikkhus,
+putting-together activities lead to affliction, and it is not possible to say of
+putting-together activities: 'May my putting-together activities be like this;
+may my putting-together activities not be like that.'
+
+"Knowing is not-self.
+
+"For if knowing were self, bhikkhus, knowing would not lead to affliction, and
+it would be possible to say of knowing: 'May my knowing be like this; may my
+knowing not be like that.'
+
+"But because knowing is not-self, bhikkhus, knowing leads to affliction, and it
+is not possible to say of knowing: 'May my knowing be like this; may my knowing
+not be like that.'
+
+### Impermanent, Dissatisfying, Not-Self
 
 "What do you think, bhikkhus? Is form permanent or impermanent?"
 
-"Impermanent, bhante."
+"Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
-"Dissatisfaction, bhante."
+"Dissatisfying, Bhante."
 
 "And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
-"No, bhante."
+"No, Bhante."
 
 "Is feeling permanent or impermanent?"
 
-"Impermanent, bhante."
+"Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
-"Dissatisfaction, bhante."
+"Dissatisfying, Bhante."
 
 "And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
-"No, bhante."
+"No, Bhante."
 
 "Is recognition permanent or impermanent?"
 
-"Impermanent, bhante."
+"Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
-"Dissatisfaction, bhante."
+"Dissatisfying, Bhante."
 
 "And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
-"No, bhante."
+"No, Bhante."
 
 "Are putting-together activities permanent or impermanent?"
 
-"Impermanent, bhante."
+"Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
-"Dissatisfaction, bhante."
+"Dissatisfying, Bhante."
 
 "And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
-"No, bhante."
+"No, Bhante."
 
 "Is knowing permanent or impermanent?"
 
-"Impermanent, bhante."
+"Impermanent, Bhante."
 
-"And what is impermanent: is it dissatisfaction or happiness?"
+"And what is impermanent: is it dissatisfying or satisfying?"
 
-"Dissatisfaction, bhante."
+"Dissatisfying, Bhante."
 
 "And what is impermanent, dissatisfying, and subject to change: is it fit to
 regard it like this: 'This is mine, I am this, this is my self'?"
 
-"No, bhante."
+"No, Bhante."
 
-### The De-appropriation Refrain
+### Not Mine, Not This, Not My Self
 
 "So then, bhikkhus, any kind of form there is, past, future, or present,
-internal or external, coarse or subtle, inferior or superior, far or near:
-all form should be seen with right discernment as it has come to be: 'This is
-not mine, I am not this, this is not my self.'
+internal or external, coarse or subtle, inferior or superior, far or near: all
+form should be seen with right discernment as it has come to be: 'This is not
+mine, I am not this, this is not my self.'
 
-Any kind of feeling there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all feeling
-should be seen with right discernment as it has come to be: 'This
-is not mine, I am not this, this is not my self.'
+"Any kind of feeling there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: all feeling should be seen
+with right discernment as it has come to be: 'This is not mine, I am not this,
+this is not my self.'
 
-Any kind of recognition there is, past, future, or present, internal or
-external, coarse or subtle, inferior or superior, far or near: all
-recognition should be seen with right discernment as it has come to be: 'This
-is not mine, I am not this, this is not my self.'
+"Any kind of recognition there is, past, future, or present, internal or
+external, coarse or subtle, inferior or superior, far or near: all recognition
+should be seen with right discernment as it has come to be: 'This is not mine, I
+am not this, this is not my self.'
 
-Any kind of putting-together activities there are, past, future, or present,
-internal or external, coarse or subtle, inferior or superior, far or near:
-all putting-together activities should be seen with right discernment as they
-have come to be: 'This is not mine, I am not this, this is not my self.'
+"Any kind of putting-together activities there are, past, future, or present,
+internal or external, coarse or subtle, inferior or superior, far or near: all
+putting-together activities should be seen with right discernment as they have
+come to be: 'This is not mine, I am not this, this is not my self.'
 
-Any kind of knowing there is, past, future, or present, internal or external,
-coarse or subtle, inferior or superior, far or near: all knowing should be
-seen with right discernment as it has come to be: 'This is not mine, I am not
-this, this is not my self.'"
+"Any kind of knowing there is, past, future, or present, internal or external,
+coarse or subtle, inferior or superior, far or near: all knowing should be seen
+with right discernment as it has come to be: 'This is not mine, I am not this,
+this is not my self.'
 
-### Disenchantment, Fading, And Release
+### Disenchantment, Fading, and Release
 
-"Bhikkhus, seeing this, a learned noble disciple becomes disenchanted with
-form, feeling, recognition, putting-together activities, and knowing.
+"Bhikkhus, seeing this, a learned noble disciple grows disenchanted with form,
+grows disenchanted with feeling, grows disenchanted with recognition, grows
+disenchanted with putting-together activities, and grows disenchanted with
+knowing.
 
-As they grow disenchanted, their passion fades. Through its fading, they are
+"As they grow disenchanted, their passion fades. Through its fading, they are
 released.
 
-When it is released, there is the knowledge: 'It is released.'
+"When it is released, there is the knowledge: 'It is released.'
 
-They discern: 'Birth is worn away, the holy life has been lived, what had
-to be done has been done, there is no more of this state of being.'"
+"They discern: 'Birth is worn away, the holy life has been lived, what had to be
+done has been done, there is no more of this state of being.'"
 
-That is what the Buddha said.
+That is what the Buddha said. The group of five bhikkhus were glad and welcomed
+what the Buddha had said.
 
-The group of five bhikkhus were glad and welcomed what the Buddha said.
-
-And while this exposition was being spoken, the minds of the group of five
+And while this explanation was being given, the hearts of the group of five
 bhikkhus were released from the outflows through not grasping at anything.
+
+The seventh discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (21)</summary>
@@ -257,8 +258,8 @@ bhikkhus were released from the outflows through not grasping at anything.
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>disenchantment</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nibbidā&quot;: no longer having passion for maintaining things.</dd>
-<dt><dfn>dissatisfaction</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>fading</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;virāga&quot;: the passion cooling off after disenchantment.</dd>
 <dt><dfn>feeling</dfn></dt>
@@ -299,7 +300,7 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 - **Pali text:** Saṃyuttanikāya, Khandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn22-59-anattalakkhana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0b54644c`
+- **Text last revised:** 2026-12-24 · body version `cefc13f4`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2022.59) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -316,9 +317,8 @@ bhikkhus were released from the outflows through not grasping at anything.
 
 
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
-*[bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
-*[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[feeling]: This project's rendering of "vedanā". It is the first tone of an experience, before any story is built on top of it. There are three kinds: pleasant ("I like it"), unpleasant ("I don't like it"), and mixed ("I don't know if I like it or not"). It is not an emotion or a mood.
 *[form]: This project's rendering of "rūpa" — the physical, material aspect of experience, one of the five heaps.

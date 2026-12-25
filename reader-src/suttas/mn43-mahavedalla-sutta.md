@@ -543,7 +543,7 @@ Venerable Mahākoṭṭhika was satisfied and delighted in what Venerable Sārip
 had said.
 
 <details class="reader-terms">
-<summary>Words used in this translation (50)</summary>
+<summary>Words used in this translation (51)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -569,6 +569,8 @@ had said.
 <dd>This project&#x27;s rendering of &quot;cittekaggatā&quot;: the heart going directly, not taking the long way home.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
@@ -681,6 +683,7 @@ had said.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[directness of heart]: This project's rendering of "cittekaggatā": the heart going directly, not taking the long way home.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.

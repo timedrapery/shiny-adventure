@@ -125,6 +125,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>This project&#x27;s rendering of &quot;nibbidā&quot;: no longer having passion for maintaining things.</dd>
 <dt><dfn>dissatisfaction</dfn> <span class="glossary-pali" lang="pi">(dukkha)</span></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>doubt</dfn> <span class="glossary-pali" lang="pi">(vicikicchā)</span></dt>
 <dd>Uncertainty and indecision, especially about the practice and the teaching. As one of the five hindrances, it keeps the mind wavering instead of committing.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
@@ -382,6 +384,8 @@ Each sutta also has a visible words-used panel. Some browsers show the same defi
 <dd>Speech that is truthful, kind, timely, and worth saying — a factor of the eightfold path.</dd>
 <dt><dfn>right view</dfn> <span class="glossary-pali" lang="pi">(sammā-diṭṭhi)</span></dt>
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
+<dt><dfn>ruling noble</dfn> <span class="glossary-pali" lang="pi">(khattiya)</span></dt>
+<dd>This project&#x27;s rendering of &quot;khattiya&quot;: a member of the class that ruled and fought in the Buddha&#x27;s India. A ruling noble is noble by birth. A noble disciple is noble by practice.</dd>
 </dl>
 
 ## S

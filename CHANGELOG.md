@@ -447,6 +447,29 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Fixed
 
+- Compared the First 12 with the Chaṭṭha Saṅgāyana text and repaired ten of
+  them: SN 45.2, AN 8.6, AN 11.12, AN 3.65, SN 56.11, SN 36.6, MN 63, SN 22.59,
+  MN 19, and SN 12.44. Passages that had been shortened are given in full, such
+  as the six chains of SN 12.44, the six recollections of AN 11.12, and the
+  thoughts of ill will and harming in MN 19. Words that are not in the Pali are
+  gone, such as the sorrow and lamentation line in SN 56.11. Stock phrases
+  follow their records. No verse was reworded. Each text's notes list its
+  changes. AN 2.9 and SN 56.17 did not change.
+- Seven term records quote the new lines: `anicca`, `aññā`, `bhagavā`,
+  `ekaggatā`, `pāpa`, `moghapurisa`, and the ten criteria of AN 3.65. The
+  newcomer guides for AN 3.65, AN 8.6, AN 11.12, and SN 22.59 name the new
+  section headings and use the texts' own words.
+- The review ledger says that the ten repaired texts need a fresh read-aloud and
+  a review of the whole text against the Pali. The comparison made now is a
+  drafting check, not a source-fidelity sign-off.
+- The reader's glossary has entries for `dissatisfying` and `ruling noble`.
+  `noble` in `a ruling noble` had shown the definition of `ariya`, which says
+  that the word does not mean noble birth.
+- `scripts/paragraph_ids.py` keeps a passage id on its own passage when a
+  revision edits every paragraph and also adds or merges some. It paired them by
+  position before, so later ids moved to other passages. It also keeps the
+  `split_from` record on later runs.
+
 - MN 86 now renders `samaṇa` as `renunciant`, the house rendering settled on
   2026-12-16, in place of `ascetic`.
 

@@ -6,12 +6,13 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 56.11 Translation Notes](sn56-11-dhammacakkappavattana-sutta-notes.md)
-- Source basis: the Pali text of SN 56.11 as segmented in SuttaCentral's
-  Bilara data.
+- Source basis: the Pali text of SN 56.11 as segmented in SuttaCentral's Bilara
+  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
+  Saṅgāyana edition (VRI).
 - House choices that most affect this sutta: `ariyasacca` is rendered
   `noble truth`; `dukkha` is rendered `dissatisfaction`; `samudaya` is
   rendered `origin`; `nirodha` is rendered `quenching`; `magga` is rendered
-  `path`; `patipada` is rendered `method of practice`; `taṇhā` is rendered
+  `path`; `paṭipadā` is rendered `method of practice`; `taṇhā` is rendered
   `ignorant wanting`; `pañcupādānakkhandhā` is rendered `five grasped-at heaps`;
   `sammā-sati` is rendered `right remembering`; and `sammā-samādhi` is
   rendered `right collectedness`.
@@ -25,36 +26,30 @@
 
 ### The Setting
 
-So I heard.
-
 At one time the Buddha was staying near Bārāṇasī, at Isipatana, in the Deer
 Park.
 
-There the Buddha addressed the group of five bhikkhus: "Bhikkhus."
-
-"Bhante," they replied.
-
-The Buddha said this:
+There the Buddha addressed the group of five bhikkhus:
 
 ### The Two Extremes
 
 "Bhikkhus, someone who has gone forth should not go near these two extremes.
 Which two?
 
-Devotion to the pleasure of sensuality: low, vulgar, ordinary, not noble, and
+"Devotion to the pleasure of sensuality: low, vulgar, ordinary, not noble, and
 unbeneficial.
 
-Devotion to self-mortification: painful, not noble, and unbeneficial.
+"Devotion to self-mortification: painful, not noble, and unbeneficial.
 
-Without going near either extreme, the Tathāgata has awakened to the middle
-method of practice, which gives vision, gives knowledge, and leads to peace,
-higher knowing, awakening, and nibbāna.
+"Without going near either extreme, bhikkhus, the Tathāgata has awakened to the
+middle method of practice, which gives vision, gives knowledge, and leads to
+calming, higher knowing, awakening, and nibbāna.
 
-And what is that middle method of practice awakened to by the Tathāgata, which
-gives vision, gives knowledge, and leads to peace, higher knowing, awakening,
-and nibbāna?
+"And what, bhikkhus, is that middle method of practice awakened to by the
+Tathāgata, which gives vision, gives knowledge, and leads to calming, higher
+knowing, awakening, and nibbāna?
 
-It is just this noble eightfold path:
+"It is just this noble eightfold path:
 
 - right view
 - right attitude
@@ -65,27 +60,26 @@ It is just this noble eightfold path:
 - right remembering
 - right collectedness
 
-This is the middle method of practice awakened to by the Tathāgata, which gives
-vision, gives knowledge, and leads to peace, higher knowing, awakening, and
-nibbāna.
+"This, bhikkhus, is the middle method of practice awakened to by the Tathāgata,
+which gives vision, gives knowledge, and leads to calming, higher knowing,
+awakening, and nibbāna.
 
 ### The Noble Truth of Dissatisfaction
 
-"Bhikkhus, this is the noble truth of dissatisfaction:
+"Bhikkhus, this is the noble truth of dissatisfaction.
 
-birth is dissatisfaction; aging is dissatisfaction; illness is
-dissatisfaction; death is dissatisfaction; sorrow, lamentation, pain, distress,
-and despair are dissatisfaction; association with what is disliked is
-dissatisfaction; separation from what is liked is dissatisfaction; wanting
-something and not getting it is dissatisfaction; in brief, the five grasped-at
-heaps are dissatisfaction.
+"Birth is dissatisfaction. Aging is dissatisfaction. Illness is dissatisfaction.
+Death is dissatisfaction. Association with what is disliked is dissatisfaction.
+Separation from what is liked is dissatisfaction. Wanting something and not
+getting it is also dissatisfaction. In brief, the five grasped-at heaps are
+dissatisfaction.
 
 ### The Noble Truth of the Origin of Dissatisfaction
 
-"Bhikkhus, this is the noble truth of the origin of dissatisfaction:
+"Bhikkhus, this is the noble truth of the origin of dissatisfaction.
 
-that ignorant wanting that leads to renewed becoming, accompanied by relishing
-and passion, delighting here and there. That is:
+"It is that ignorant wanting that leads to renewed becoming, accompanied by
+relishing and passion, delighting here and there. That is:
 
 - ignorant wanting for sensuality
 - ignorant wanting for becoming
@@ -93,16 +87,16 @@ and passion, delighting here and there. That is:
 
 ### The Noble Truth of the Quenching of Dissatisfaction
 
-"Bhikkhus, this is the noble truth of the quenching of dissatisfaction:
+"Bhikkhus, this is the noble truth of the quenching of dissatisfaction.
 
-the complete fading and quenching of that very ignorant wanting: giving it up,
-relinquishing it, freedom, non-attachment.
+"It is the complete fading and quenching of that very ignorant wanting: giving
+it up, relinquishing it, freedom, non-attachment.
 
 ### The Noble Truth of How to Quench It Again
 
-"Bhikkhus, this is the noble truth of how to quench dissatisfaction again:
+"Bhikkhus, this is the noble truth of how to quench dissatisfaction again.
 
-it is just this noble eightfold path:
+"It is just this noble eightfold path:
 
 - right view
 - right attitude
@@ -117,121 +111,167 @@ it is just this noble eightfold path:
 
 "'This is the noble truth of dissatisfaction.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of dissatisfaction should be fully understood.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of dissatisfaction has been fully understood.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This is the noble truth of the origin of dissatisfaction.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of the origin of dissatisfaction should be abandoned.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of the origin of dissatisfaction has been abandoned.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This is the noble truth of the quenching of dissatisfaction.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of the quenching of dissatisfaction should be directly
 known.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of the quenching of dissatisfaction has been directly known.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This is the noble truth of how to quench dissatisfaction again.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of how to quench dissatisfaction again should be developed.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 "'This noble truth of how to quench dissatisfaction again has been developed.'
 
-Vision arose in me, knowledge arose in me, discernment arose in me, clear
-knowledge arose in me, and light arose in me regarding things not heard before.
+"Bhikkhus, vision arose in me, knowledge arose in me, discernment arose in me,
+clear knowledge arose in me, and light arose in me regarding things not heard
+before.
 
 ### The Buddha's Declaration
 
-"As long as this three-round, twelve-aspect knowledge and seeing regarding
-these four noble truths as they really are was not fully purified, I did not
+"As long as this three-round, twelve-aspect knowledge and seeing regarding these
+four noble truths as they really are was not fully purified, bhikkhus, I did not
 claim unsurpassed full awakening in the world with its devas, Māras, and
-Brahmās, in this generation with its renunciants and brahmins, its rulers and
-its
-people.
+Brahmās, in this generation with its renunciants and brahmins, its devas and
+humans.
 
-But when this three-round, twelve-aspect knowledge and seeing regarding these
-four noble truths as they really are was fully purified, then I did claim
-unsurpassed full awakening in the world with its devas, Māras, and Brahmās, in
-this generation with its renunciants and brahmins, its rulers and its people.
+"But when this three-round, twelve-aspect knowledge and seeing regarding these
+four noble truths as they really are was fully purified, bhikkhus, then I did
+claim unsurpassed full awakening in the world with its devas, Māras, and
+Brahmās, in this generation with its renunciants and brahmins, its devas and
+humans.
 
-Knowledge and seeing arose in me:
+"Knowledge and seeing arose in me: 'My release is unshakeable. This is the last
+birth. Now there is no more renewed becoming.'"
 
-'My release is unshakeable.
-This is the last birth.
-Now there is no more renewed becoming.'"
-
-### Kondañña's Dhamma Eye
+### Koṇḍañña's Dhamma Eye
 
 That is what the Buddha said. The group of five bhikkhus were glad and welcomed
 what the Buddha had said.
 
-While this explanation was being given, the dustless, stainless Dhamma-eye
-arose in Venerable Kondañña:
+And while this explanation was being given, the dustless, stainless Dhamma-eye
+arose in Venerable Koṇḍañña:
 
 "Whatever is subject to origin is all subject to quenching."
 
 ### The Wheel Rolls
 
-When the Buddha had set the wheel of Dhamma rolling, the earth devas cried
+When the Buddha had set the wheel of Dhamma rolling, the earth devas cried out:
+
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
+
+Hearing the cry of the earth devas, the devas of the Four Great Kings cried out:
+
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
+
+Hearing the cry of the devas of the Four Great Kings, the devas of the
+Thirty-Three cried out:
+
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
+
+Hearing the cry of the devas of the Thirty-Three, the Yāma devas cried out:
+
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
+
+Hearing the cry of the Yāma devas, the Contented devas cried out:
+
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
+
+Hearing the cry of the Contented devas, the devas Delighting in Creation cried
 out:
 
-"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
-or
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
-On hearing the cry of the earth devas, the devas of the Four Great Kings took
-up the cry; then the devas of the Thirty-three, the Yāma devas, the Contented
-devas, the devas delighting in creation, the devas wielding power over others'
-creations, and the Brahmā-company devas took up the same cry:
+Hearing the cry of the devas Delighting in Creation, the devas who Control What
+Others Create cried out:
 
-"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling
-the unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant
-or
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
 brahmin or deva or Māra or Brahmā or anyone in the world."
 
-At that moment the cry rose all the way to the Brahmā worlds. This ten-thousand
-world system shook, trembled, and quivered, and a vast immeasurable radiance
-appeared in the world, surpassing the glory of the devas.
+Hearing the cry of the devas who Control What Others Create, the devas of
+Brahmā's company cried out:
 
-Then the Buddha exclaimed:
+"Near Bārāṇasī, at Isipatana in the Deer Park, the Buddha has set rolling the
+unsurpassed wheel of Dhamma that cannot be rolled back by any renunciant or
+brahmin or deva or Māra or Brahmā or anyone in the world."
 
-"Kondañña really knows. Kondañña really knows."
+So in that moment, in that instant, the cry rose as far as the Brahmā world.
+This ten-thousandfold world system shook, trembled, and quivered, and a
+measureless, great radiance appeared in the world, surpassing the glory of the
+devas.
 
-That is how Venerable Kondañña came to be known as Aññā-Kondañña.
+Then the Buddha spoke this inspired saying:
+
+"Koṇḍañña really knows! Koṇḍañña really knows!"
+
+That is how Venerable Koṇḍañña came to be known as Aññā-Koṇḍañña.
+
+The first discourse is finished.

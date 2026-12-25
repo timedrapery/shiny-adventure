@@ -1,5 +1,9 @@
 # Source-Fidelity Recheck: 2026-11-08 Rulings
 
+> **Out of date since 2026-12-24.** Both texts were compared with the Chaṭṭha
+> Saṅgāyana text that day and repaired throughout, so checking the lines below is
+> no longer enough. Review the whole of each text. This packet stays as a record.
+
 Two texts had their source-fidelity sign-off superseded when the 2026-11-08
 term rulings changed their wording. Only the lines below changed. Everything
 else in each body is identical to the text that was signed off, so a recheck

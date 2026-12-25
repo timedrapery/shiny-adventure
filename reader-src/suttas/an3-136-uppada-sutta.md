@@ -54,10 +54,12 @@ it plain: 'All things are not-self.'"
 The fourth discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (7)</summary>
+<summary>Words used in this translation (8)</summary>
 <dl>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
+<dt><dfn>dissatisfying</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>impermanent</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;anicca&quot;: everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.</dd>
 <dt><dfn>not-self</dfn></dt>
@@ -94,6 +96,7 @@ The fourth discourse is finished.
 </nav>
 
 
+*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[impermanent]: This project's rendering of "anicca": everything is always changing. There is nothing but process. As soon as something is put together, it falls apart.
 *[not-self]: This project's rendering of "anattā": no soul, no core, like a palm tree with no heartwood. It is a process. Seeing this is liberating. It does not claim that you don't exist.
 *[put together]: In "all that has been put together", this project's rendering of "saṅkhārā" on its result side: anything assembled from conditions, as opposed to the activity of assembling.

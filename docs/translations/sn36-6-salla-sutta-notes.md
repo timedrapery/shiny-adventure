@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of SN 36.6 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-24: the Pali text of SN 36.6 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Saḷāyatanavaggapāḷi), read through
+  `scripts/vri_source.py`. 460 Pali words.
 - Control surface: the repository's current term policy, especially `vedanā`,
   `sukha-vedanā`, `dukkha-vedanā`, `adukkhamasukha-vedanā`, `puthujjana`,
   `ariyasāvaka`, `paṭigha`, `anusaya`, `rāga`, `avijjā`, `nissaraṇa`,
@@ -20,11 +23,10 @@ source-audit calls, and edition notes that govern it.
 ## Governing Decisions
 
 - `vedanā` remains `feeling` at the headword level.
-- The explicit three-register opening coordinates the three governed labels as
-  `pleasant, unpleasant, and mixed feelings`. The full labels `pleasant
-  feeling`,
-  `unpleasant feeling`, and `mixed feeling` remain explicit in the repeated
-  prose.
+- The opening gives the verb with each of the three kinds, as the Pali does:
+  `feels pleasant feelings, feels unpleasant feelings, and feels mixed
+  feelings`. The labels `pleasant feeling`, `unpleasant feeling`, and
+  `mixed feeling` stay explicit in the repeated prose.
 - `assutavā puthujjano` remains `unlearned ordinary person`.
 - `sutavā ariyasāvaka` remains `learned noble disciple`.
 - `dukkhāya vedanāya phuṭṭho samāno ...` reuses the existing MN 148 unpleasant
@@ -107,28 +109,63 @@ alone.
   `The Difference`, `Two Arrows`, `One Arrow`, and `Verses`.
 - Those headings are editorial aids, not claims that such headings stand in the
   root text itself.
-- The repeated painful-feeling response is expanded rather than compressed
+- The repeated unpleasant-feeling response is expanded rather than compressed
   because SN 36.6 is now a control passage for the bodily / mental reaction
   distinction.
 
 ## Wording Revision: 2026-12-20
 
 - These changes apply the [December 2026 house term decisions](../house-term-decisions-2026-12.md).
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read
+  `wholesome` and `unwholesome` in place of `skillful` and `unskillful`;
+  `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in
+  place of `confusion`; `ottappa` reads `moral caution` in place of `concern`;
+  `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda`
+  read `heedful` and `heedless` in place of `diligent` and `negligent`; and
+  `anariya` reads `not noble` in place of `ignoble`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Several lines
+  had been shortened or paraphrased. They now say everything the Pali says.
+- The opening gives the verb with each kind of feeling. It had read
+  `feels pleasant, unpleasant, and mixed feelings`.
+- The question about the difference, and its answer, keep all three of the Pali
+  words `visesa`, `adhippayāsa`, and `nānākaraṇa`, in the wording of MN 11.
+  They had been shortened to
+  `So what's the difference, bhikkhus? What sets them apart?`
+- The bhikkhus' request is the full house formula. It had been a paraphrase,
+  `Please explain what this means. We will listen and remember it.`
+- `Tamenaṃ … paṭighavantaṃ` is back: `As they resist it, the underlying
+  tendency toward resistance in unpleasant feeling remains.`
+- `kāmasukhaṃ abhinandati` is `they delight in sensual pleasure`, as in the
+  line after it. It had been `they turn to sensual pleasure`.
+- The five-part list about feelings is repeated in full where `all this` had
+  stood in for it.
+- The two summaries end as in MN 11:
+  `They are bound to dissatisfaction, I say.` and
+  `They are unbound from dissatisfaction, I say.`
+- The words of the verses did not change. The last stanza is now set as three
+  lines of verse, like the others.
 
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
 - Source-fidelity review: pending. The 2026-08-24 sign-off was for an earlier
-  body; the 2026-12-16 `feeling` ruling changed `felt experience` and
-  `painful feeling`, so those lines need rechecking.
+  body; the 2026-12-16 `feeling` ruling and the 2026-12-24 repair both changed
+  the text.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The 2026-09-17 read was for an
   earlier body; the 2026-12-16 `feeling` ruling reopened it. That reviewer
   raised `unpleasant feeling` against `painful feeling`, which the ruling
-  adopts. See `reviews/newcomer-review-ledger.json`.
+  adopts. The 2026-12-24 repair changed the text again, so it needs a fresh
+  full read. See `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending; target is at least four of five
   readers accurately stating both what happens and the practical point.
 

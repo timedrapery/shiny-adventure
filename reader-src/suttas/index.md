@@ -19,7 +19,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,840 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?
 - [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,459 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
-- [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 10 min · 1,770 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
+- [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 15 min · 2,634 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
 - [**Five Ways to Still a Thought**](mn20-vitakkasanthana-sutta.md) — MN 20 · Vitakkasaṇṭhāna Sutta · about 10 min · 1,628 words · Set 3. Five ways to deal with a thought that will not leave, from swapping in a better one to holding it down by force.
 - [**The Simile of the Saw**](mn21-kakacupama-sutta.md) — MN 21 · Kakacūpama Sutta · about 20 min · 3,478 words · Set 2. How to keep friendliness when people criticize you, or even hurt you.
 - [**The Snake and the Raft**](mn22-alagaddupama-sutta.md) — MN 22 · Alagaddūpama Sutta · about 24 min · 4,182 words · Set 4. The snake simile and the raft simile carry genuinely difficult not-self doctrine on strong enough imagery that it stays followable.
@@ -35,7 +35,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**True, Helpful, and Well Timed**](mn58-abhayarajakumara-sutta.md) — MN 58 · Abhayarājakumāra Sutta · about 9 min · 1,509 words · Set 2. A prince brings the Buddha a trick question about hurtful speech.
 - [**The Water Vessel**](mn61-ambalatthikarahulovada-sutta.md) — MN 61 · Ambalaṭṭhikarāhulovāda Sutta · about 13 min · 2,169 words · Set 3. The Buddha teaches his son Rāhula with a water vessel, emptied and turned upside down, and then a war elephant.
 - [**A Mind Like the Earth**](mn62-maharahulovada-sutta.md) — MN 62 · Mahārāhulovāda Sutta · about 12 min · 2,039 words · Set 3. The longer advice to Rāhula.
-- [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 11 min · 1,803 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
+- [**The Man Struck by a Poisoned Arrow**](mn63-culamalukya-sutta.md) — MN 63 · Cūḷamālukya Sutta · about 17 min · 3,060 words · Set 1. Why the teaching refuses to answer certain metaphysical questions.
 - [**The Five Lower Fetters**](mn64-mahamalukya-sutta.md) — MN 64 · Mahāmālukya Sutta · about 14 min · 2,400 words · Set 5. The five lower fetters, and the companion piece to MN 63 — same disciple, later in his practice.
 - [**The Fire That Went Out**](mn72-aggivaccha-sutta.md) — MN 72 · Aggivaccha Sutta · about 16 min · 2,826 words · Set 1. A wanderer asks where a released person goes after death.
 - [**Why His Disciples Honor Him**](mn77-mahasakuludayi-sutta.md) — MN 77 · Mahāsakuludāyi Sutta · about 34 min · 6,094 words · Set 3. Why the Buddha's disciples honor him.
@@ -73,7 +73,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Between 'It Exists' and 'It Doesn't'**](sn12-15-kaccanagotta-sutta.md) — SN 12.15 · Kaccānagotta Sutta · about 3 min · 421 words · Set 4. One page, defining right view as the middle between "it exists" and "it doesn't."
 - [**Discovered, Not Invented**](sn12-20-paccaya-sutta.md) — SN 12.20 · Paccaya Sutta · about 4 min · 576 words · Set 4. Dependent arising as a pattern that holds whether or not anyone discovers it, kept apart from the changing things it runs through.
 - [**From Dissatisfaction to Freedom**](sn12-23-upanisa-sutta.md) — SN 12.23 · Upanisa Sutta · about 8 min · 1,270 words · Set 4. The positive chain, dissatisfaction leading step by step to freedom, mirroring the well-known negative chain.
-- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 2 min · 332 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
+- [**How the World Arises—and Ends**](sn12-44-loka-sutta.md) — SN 12.44 · Loka Sutta · about 6 min · 954 words · Set 4. How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction.
 - [**A Full Inquiry into Dissatisfaction**](sn12-51-parivimamsana-sutta.md) — SN 12.51 · Parivīmaṃsana Sutta · about 8 min · 1,338 words · Set 5. How to trace dissatisfaction back to ignorance, link by link, and what is left when nothing more is put together.
 - [**Body and Mind Keep Changing**](sn12-61-assutava-sutta.md) — SN 12.61 · Assutavā Sutta · about 4 min · 694 words · Set 4. An argument that runs the opposite way from what you expect.
 - [**The Ancient City**](sn12-65-nagara-sutta.md) — SN 12.65 · Nagara Sutta · about 6 min · 1,021 words · Set 4. How the Buddha found dependent arising, told in his own words.
@@ -85,7 +85,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Be Your Own Island**](sn22-43-attadipa-sutta.md) — SN 22.43 · Attadīpa Sutta · about 5 min · 766 words · Set 4. The Buddha asks where sorrow comes from, and shows how it ends when the five heaps are seen as they are.
 - [**The Five Heaps**](sn22-48-khandha-sutta.md) — SN 22.48 · Khandha Sutta · about 2 min · 356 words · Set 4. What the five heaps actually are, stated directly.
 - [**Five Kinds of Seed**](sn22-54-bija-sutta.md) — SN 22.54 · Bīja Sutta · about 3 min · 478 words · Set 4. A seed grows when it has earth and water.
-- [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,005 words · Set 4. The second sermon.
+- [**What Is Fit to Call Self?**](sn22-59-anattalakkhana-sutta.md) — SN 22.59 · Anattalakkhaṇa Sutta · about 6 min · 1,033 words · Set 4. The second sermon.
 - [**Can You Pin Down the Tathāgata?**](sn22-86-anuradha-sutta.md) — SN 22.86 · Anurādha Sutta · about 7 min · 1,209 words · Set 4. Anurādha tries to place the Tathāgata outside four claims about what happens after death.
 - [**The Lingering Sense of 'I Am'**](sn22-89-khemaka-sutta.md) — SN 22.89 · Khemaka Sutta · about 12 min · 2,042 words · Set 4. A subtler point: even someone who has genuinely seen not-self can still carry a faint, hard-to-locate sense of "I am."
 - [**Like a Lump of Foam**](sn22-95-phenapindupama-sutta.md) — SN 22.95 · Pheṇapiṇḍūpama Sutta · about 6 min · 976 words · Set 4. Five pictures for the five heaps: foam, a bubble, a mirage, a plantain tree, and a magic show.
@@ -96,10 +96,10 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Fire Sermon**](sn35-28-aditta-sutta.md) — SN 35.28 · Āditta Sutta · about 4 min · 677 words · Set 5. The fire sermon.
 - [**An Old Monk Asks for a Short Teaching**](sn35-95-malukyaputta-sutta.md) — SN 35.95 · Mālukyaputta Sutta · about 10 min · 1,625 words · Set 4. The Bāhiya teaching given to an old monk, who then explains it in his own verses, sense by sense.
 - [**Vipers, Killers, and a Raft**](sn35-238-asivisopama-sutta.md) — SN 35.238 · Āsīvisopama Sutta · about 6 min · 911 words · Set 4. A man flees vipers, killers, and bandits, then crosses a flood on a raft he builds himself.
-- [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 783 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
+- [**One Arrow, Not Two**](sn36-6-salla-sutta.md) — SN 36.6 · Salla Sutta · about 5 min · 898 words · Set 2. The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it.
 - [**Worldly and Unworldly Joy**](sn36-31-niramisa-sutta.md) — SN 36.31 · Nirāmisa Sutta · about 5 min · 843 words · Set 5. Joy, satisfaction, dynamic balance, and release each come in three kinds: worldly, unworldly, and more unworldly still.
 - [**Khemā Teaches the King**](sn44-1-khema-sutta.md) — SN 44.1 · Khemā Sutta · about 13 min · 2,206 words · Set 5. King Pasenadi asks the bhikkhuni Khemā what happens to a Tathāgata after death, and later hears the same answer from the Buddha.
-- [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 2 min · 329 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
+- [**Good Friendship Is the Whole Path**](sn45-2-upaddha-sutta.md) — SN 45.2 · Upaḍḍha Sutta · about 3 min · 361 words · Set 1. Ānanda calls good friendship half the holy life; the Buddha calls it the whole.
 - [**What the Eightfold Path Means**](sn45-8-vibhanga-sutta.md) — SN 45.8 · Vibhaṅga Sutta · about 3 min · 523 words · Set 2. The eightfold path unpacked one factor at a time: how to understand, speak, act, work, train, remember, and unify the heart.
 - [**Conduct Is Where Practice Grows**](sn46-1-himavanta-sutta.md) — SN 46.1 · Himavanta Sutta · about 2 min · 312 words · Set 3. Nāgas grow big enough for the ocean by first growing on a mountain.
 - [**What the Mind Lives On**](sn46-2-kaya-sutta.md) — SN 46.2 · Kāya Sutta · about 6 min · 923 words · Set 3. The body lasts because of food.
@@ -113,7 +113,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Four Bases of Power**](sn51-13-chandasamadhi-sutta.md) — SN 51.13 · Chandasamādhi Sutta · about 3 min · 537 words · Set 5. One short formula, stated four times, defining the four bases of power.
 - [**The Buddha's Three-Month Retreat**](sn54-11-icchanangala-sutta.md) — SN 54.11 · Icchānaṅgala Sutta · about 3 min · 431 words · Set 3. The Buddha spends three months alone and tells the bhikkhus what he practiced: remembering while breathing.
 - [**Four Steps That Lead to the Path**](sn55-5-dutiyasariputta-sutta.md) — SN 55.5 · Dutiyasāriputta Sutta · about 2 min · 252 words · Set 2. What leads to the path, in four ordinary steps: find good company, hear the teaching, attend to it carefully, then practice in line with it.
-- [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 7 min · 1,204 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.
+- [**The First Teaching**](sn56-11-dhammacakkappavattana-sutta.md) — SN 56.11 · Dhammacakkappavattana Sutta · about 9 min · 1,509 words · Set 2. The first sermon: the four noble truths and the eightfold path, stated directly.
 - [**What Ignorance Means**](sn56-17-avijja-sutta.md) — SN 56.17 · Avijjā Sutta · about 1 min · 99 words · Set 2. A bhikkhu asks what ignorance means.
 - [**The Handful of Leaves**](sn56-31-simsapa-sutta.md) — SN 56.31 · Siṁsapā Sutta · about 2 min · 302 words · Set 2. A handful of leaves against a forest: the Buddha teaches only what leads to the end of dissatisfaction, and that is the four truths.
 
@@ -123,7 +123,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**What Keeps the World Human**](an2-9-cariya-sutta.md) — AN 2.9 · Cariya Sutta · about 1 min · 109 words · Set 2. Two bright qualities protect the human world: conscience, the inward sense of integrity, and moral caution about harm and consequences.
 - [**No 'I', No 'Mine'**](an3-33-sariputta-sutta.md) — AN 3.33 · Sāriputta Sutta · about 2 min · 327 words · Set 4. The Buddha teaches Sāriputta a short training: no I-making, mine-making, or conceit, about this body or anything outside it.
 - [**Three Kinds of Pride**](an3-39-sukhumala-sutta.md) — AN 3.39 · Sukhumāla Sutta · about 5 min · 808 words · Set 1. The Buddha remembers his delicate youth, and how his pride in youth, health, and life fell away when he saw he would age, sicken, and die too.
-- [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 10 min · 1,796 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
+- [**How to Test a Teaching**](an3-65-kesamutta-sutta.md) — AN 3.65 · Kesamutta Sutta · about 13 min · 2,195 words · Set 1. A practical starting point for judging a teaching: tradition, reasoning, and a teacher's authority are not sufficient on their own.
 - [**What Drives Harm—and What Ends It**](an3-69-akusalamula-sutta.md) — AN 3.69 · Akusalamūla Sutta · about 7 min · 1,217 words · Set 2. The text traces greed, aversion, and delusion from their roots to their effects on action, speech, power, and the heart.
 - [**The Scent That Goes Against the Wind**](an3-79-gandha-sutta.md) — AN 3.79 · Gandha Sutta · about 3 min · 497 words · Set 1. The scent of flowers goes only with the wind.
 - [**Three Trainings Cover Everything**](an3-88-tatiyasikkha-sutta.md) — AN 3.88 · Tatiyasikkhā Sutta · about 3 min · 366 words · Set 2. More than 150 monastic rules, gathered into three trainings: conduct, the mind, and discernment.
@@ -155,7 +155,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**Six Things Examined**](an6-63-nibbedhika-sutta.md) — AN 6.63 · Nibbedhika Sutta · about 11 min · 1,945 words · Set 5. One analytical frame applied six times over, to sensuality, feeling, recognition, the outflows, action, and dissatisfaction.
 - [**Seven Kinds of Wealth**](an7-6-vitthatadhana-sutta.md) — AN 7.6 · Vitthatadhana Sutta · about 3 min · 534 words · Set 1. Whoever has these seven kinds of wealth is not poor, and their life is not in vain.
 - [**Seven Who Watch Impermanence**](an7-16-aniccanupassi-sutta.md) — AN 7.16 · Aniccānupassī Sutta · about 4 min · 630 words · Set 5. Seven people worth giving to.
-- [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 5 min · 824 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.
+- [**When Life Goes Up and Down**](an8-6-dutiyalokadhamma-sutta.md) — AN 8.6 · Dutiyalokadhamma Sutta · about 6 min · 1,037 words · Set 2. Gain and loss, praise and blame, pleasure and pain happen to everyone.
 - [**Like a Great Rain Cloud**](an8-38-sappurisa-sutta.md) — AN 8.38 · Sappurisa Sutta · about 2 min · 271 words · Set 1. When a good person is born into a family, many people benefit, as all the crops do from a great rain cloud.
 - [**Eight Streams of Benefit**](an8-39-abhisanda-sutta.md) — AN 8.39 · Abhisanda Sutta · about 5 min · 732 words · Set 2. The five precepts seen from the other side.
 - [**Living Like an Arahant for a Day**](an8-41-sankhittuposatha-sutta.md) — AN 8.41 · Saṅkhittūposatha Sutta · about 5 min · 802 words · Set 2. The eight factors of the observance day: for one night and day, a lay disciple lives as the arahants live for life.
@@ -165,7 +165,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**No Need to Wish**](an10-2-cetanakaraniya-sutta.md) — AN 10.2 · Cetanākaraṇīya Sutta · about 3 min · 515 words · Set 1. Good habits need no wishing to bring a clear conscience.
 - [**Ten Recognitions for a Sick Monk**](an10-60-giriminanda-sutta.md) — AN 10.60 · Girimānanda Sutta · about 9 min · 1,458 words · Set 3. Ten recognitions taught to a sick monk.
 - [**Think Like a Thoroughbred**](an11-9-saddha-sutta.md) — AN 11.9 · Saddha Sutta · about 8 min · 1,262 words · Set 2. A wild colt tied to its trough can think of nothing but "Fodder, fodder!"
-- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 4 min · 552 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
+- [**Six Things to Remember Anywhere**](an11-12-dutiyamahanama-sutta.md) — AN 11.12 · Dutiyamahānāma Sutta · about 9 min · 1,478 words · Set 3. Mahānāma asks how to practice in ordinary life while the Buddha is away.
 
 ## Itivuttaka (Iti) — the short sayings, in the Khuddaka Nikāya
 

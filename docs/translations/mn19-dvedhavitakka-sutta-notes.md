@@ -9,6 +9,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 19 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-24: the Pali text of MN 19 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,120 Pali words.
 - Control surface: the repository's current term policy, especially
   `vitakka`, `vicāra`, `nekkhamma`, `byāpāda`, `abyāpāda`, `avihiṁsā`,
   `samādhi`, `ekaggatā`, `citta`, `jhāna`, and `jhāyati`.
@@ -70,13 +73,13 @@ translation choices, source-audit calls, and edition notes that govern it.
 - The sutta is one of the repository's clearest sources for rejecting passive
   equality among all kinds of thinking. Some kinds of thinking are to be
   abandoned because they lead to distress; others are to be cultivated because
-  they nourish discernment and lead toward quenching.
+  they nourish discernment and lead to nibbāna.
 - This means the discourse is not governed here as a doctrine of staring at
   mental content without judgment. The one intent on awakening actively discerns, abandons,
   and cultivates.
 - The second half of the discourse is equally important. Once wholesome
   thinking is established, the training is not endless discursiveness. The
-  heart is stilled, settled, made direct, and brought into unification of mind.
+  heart is stilled, settled, made single, and brought into collectedness.
 - The first mental theme is therefore not treated in this repository as a
   separate trance system disconnected from right thinking. In MN 19 the line
   runs from ethical sorting of thinking to gatheredness, unification of mind,
@@ -123,8 +126,50 @@ translation choices, source-audit calls, and edition notes that govern it.
 - `cetovimutti` now reads `release of heart` everywhere, in place of `release of mind` and `liberation of mind`; `vimutta` / `vimuccati` read `released`, in place of `freed`, `freedom`, or `liberation`; `cetaso ekodibhāva` now reads `singleness of heart`; and `citta` leaks that read `mind` now read `heart`. Earlier notes above keep the older wording as history.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 - `paṭipadā` now reads `method of practice` everywhere, in place of `path of practice`, `way of practice`, `way leading to`, and `practice leading to`. It is what you do again and again, as often as you remember, once you see the first three noble truths. Where `nirodha` read `cessation` in the four-truths lines, it now reads `quenching`. Earlier notes above keep the older wording as history.
-Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
-Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
+- Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read
+  `things` ("All things are not-self", "observing things among things");
+  `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma
+  exposition, the refuge) stays. This follows the December 2026 house term
+  decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier
+  wording recorded above where they conflict.
+- Word slips fixed under the December 2026 house term decisions
+  (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read
+  `wholesome` and `unwholesome` in place of `skillful` and `unskillful`;
+  `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in
+  place of `confusion`; `ottappa` reads `moral caution` in place of `concern`;
+  `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda`
+  read `heedful` and `heedless` in place of `diligent` and `negligent`; and
+  `anariya` reads `not noble` in place of `ignoble`.
+
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had shortened or summarized several passages. They are now given in
+  full, including the ones the Pali abbreviates with `…pe…`.
+- Thinking of ill will, of harming, of non-ill-will, and of non-harming each
+  have their full round again. They had been replaced by `The same was true for
+  thinking of ill will and thinking of harming.` and `The same was true for
+  thinking of non-ill-will and thinking of non-harming.`
+- `nibbāna` is back in the lines about the two classes. `anibbānasaṃvattaniko`
+  is `does not lead to nibbāna`, and `nibbānasaṃvattaniko` is
+  `leads to nibbāna`. Both had read `quenching`, which is the house word for
+  `nirodha`.
+- The passages on past lives and on the divine eye, which the Pali abbreviates,
+  are given in full.
+- `dukkhasamudaya` and `āsavasamudaya` are `the origin of dissatisfaction` and
+  `the origin of the outflows`. Both had read `arising`.
+- `ekodiṃ karomi` is `made it single`, so that it matches `singleness of heart`
+  in the second mental theme. `ekagga` stays `direct`.
+- `vijjā` in the three knowledges is `clear knowledge`.
+- `pītigamanīyo` is said of the path: `path that leads to joy`, with the house
+  word for `pīti`. It had been `path leading to delight`.
+- `Māra pāpimā` is `Māra the Wicked One`, and `anukampaṃ upādāya` is
+  `out of care`, the house wordings. They had been `Māra the Evil One` and
+  `out of kindness`.
+- The Buddha's `bhikkhave` is translated more often, 23 times instead of 9. The
+  Pali has it 59 times, and not every one can be carried in plain English.
+- The closing line `The ninth discourse is finished.` gives the number the VRI
+  text gives.
 
 ## Readability Review
 
@@ -137,10 +182,14 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Governed wording left unchanged: the final `Think like this` instruction and
   `heart` / `mental theme` vocabulary remain repository-level choices
   and were not replaced with more familiar meditation language.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The earlier read was for an
-  earlier body; the 2026-12-16 mental-theme ruling reopened it. See
+  earlier body; the 2026-12-16 mental-theme ruling reopened it. The 2026-12-24
+  repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 

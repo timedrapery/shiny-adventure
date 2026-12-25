@@ -49,7 +49,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="how to test a teaching an 3.65 kesamutta sutta a practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. examine what happens when a teaching is put into practice. getting started">
 <h2><a href="../suttas/an3-65-kesamutta-sutta/">How to Test a Teaching</a></h2>
 <p class="sutta-card__reference">AN 3.65 · <span lang="pi">Kesamutta Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 10 min · 1,796 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 13 min · 2,195 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>A practical starting point for judging a teaching: tradition, reasoning, and a teacher&#x27;s authority are not sufficient on their own. Examine what happens when a teaching is put into practice.</p>
 </article>
@@ -63,14 +63,14 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="getting started|four truths and path" data-difficulty="introductory" data-form="dialogue" data-length="short" data-search="good friendship is the whole path sn 45.2 upaḍḍha sutta ānanda calls good friendship half the holy life; the buddha calls it the whole. a short, social bridge from testing a teaching to actually developing the path. getting started · four truths and path">
 <h2><a href="../suttas/sn45-2-upaddha-sutta/">Good Friendship Is the Whole Path</a></h2>
 <p class="sutta-card__reference">SN 45.2 · <span lang="pi">Upaḍḍha Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Short · about 2 min · 329 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Short · about 3 min · 361 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started · Four truths and path</p>
 <p>Ānanda calls good friendship half the holy life; the Buddha calls it the whole. A short, social bridge from testing a teaching to actually developing the path.</p>
 </article>
-<article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="medium" data-search="the man struck by a poisoned arrow mn 63 cūḷamālukya sutta why the teaching refuses to answer certain metaphysical questions. directly answers the objection a skeptical reader will already be forming after the first text. getting started">
+<article class="sutta-card" data-topic="getting started" data-difficulty="introductory" data-form="dialogue" data-length="long" data-search="the man struck by a poisoned arrow mn 63 cūḷamālukya sutta why the teaching refuses to answer certain metaphysical questions. directly answers the objection a skeptical reader will already be forming after the first text. getting started">
 <h2><a href="../suttas/mn63-culamalukya-sutta/">The Man Struck by a Poisoned Arrow</a></h2>
 <p class="sutta-card__reference">MN 63 · <span lang="pi">Cūḷamālukya Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Dialogue · Medium · about 11 min · 1,803 words</p>
+<p class="sutta-card__meta">Introductory · Dialogue · Long · about 17 min · 3,060 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Getting started</p>
 <p>Why the teaching refuses to answer certain metaphysical questions. Directly answers the objection a skeptical reader will already be forming after the first text.</p>
 </article>
@@ -217,7 +217,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="medium" data-search="the first teaching sn 56.11 dhammacakkappavattana sutta the first sermon: the four noble truths and the eightfold path, stated directly. it is foundational, but it reads better after stage 1 sets the frame. taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize. four truths and path">
 <h2><a href="../suttas/sn56-11-dhammacakkappavattana-sutta/">The First Teaching</a></h2>
 <p class="sutta-card__reference">SN 56.11 · <span lang="pi">Dhammacakkappavattana Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Medium · about 7 min · 1,204 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Medium · about 9 min · 1,509 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The first sermon: the four noble truths and the eightfold path, stated directly. It is foundational, but it reads better after Stage 1 sets the frame. Taken cold, its formulas can feel like a list to memorize, not a diagnosis to recognize.</p>
 </article>
@@ -273,7 +273,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="four truths and path" data-difficulty="introductory" data-form="teaching" data-length="short" data-search="one arrow, not two sn 36.6 salla sutta the one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it. concrete, bodily, and immediately recognizable. four truths and path">
 <h2><a href="../suttas/sn36-6-salla-sutta/">One Arrow, Not Two</a></h2>
 <p class="sutta-card__reference">SN 36.6 · <span lang="pi">Salla Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 783 words</p>
+<p class="sutta-card__meta">Introductory · Teaching · Short · about 5 min · 898 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path</p>
 <p>The one-arrow/two-arrows teaching: physical pain versus the added mental suffering piled on top of it. Concrete, bodily, and immediately recognizable.</p>
 </article>
@@ -284,10 +284,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Mind and senses</p>
 <p>An old, sick man is told to train so that, though his body is sick, his heart is not. Sāriputta explains how.</p>
 </article>
-<article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="introductory" data-form="teaching with verse" data-length="short" data-search="when life goes up and down an 8.6 dutiyalokadhamma sutta gain and loss, praise and blame, pleasure and pain happen to everyone. the difference is whether they take over the heart. four truths and path · mind and senses">
+<article class="sutta-card" data-topic="four truths and path|mind and senses" data-difficulty="introductory" data-form="teaching with verse" data-length="medium" data-search="when life goes up and down an 8.6 dutiyalokadhamma sutta gain and loss, praise and blame, pleasure and pain happen to everyone. the difference is whether they take over the heart. four truths and path · mind and senses">
 <h2><a href="../suttas/an8-6-dutiyalokadhamma-sutta/">When Life Goes Up and Down</a></h2>
 <p class="sutta-card__reference">AN 8.6 · <span lang="pi">Dutiyalokadhamma Sutta</span></p>
-<p class="sutta-card__meta">Introductory · Teaching with verse · Short · about 5 min · 824 words</p>
+<p class="sutta-card__meta">Introductory · Teaching with verse · Medium · about 6 min · 1,037 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Four truths and path · Mind and senses</p>
 <p>Gain and loss, praise and blame, pleasure and pain happen to everyone. The difference is whether they take over the heart.</p>
 </article>
@@ -560,7 +560,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="meditation" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="two kinds of thinking mn 19 dvedhāvitakka sutta sorting thoughts into two bins and learning what to do with each. the simplest possible entry point into mind-training. meditation">
 <h2><a href="../suttas/mn19-dvedhavitakka-sutta/">Two Kinds of Thinking</a></h2>
 <p class="sutta-card__reference">MN 19 · <span lang="pi">Dvedhāvitakka Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 10 min · 1,770 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 15 min · 2,634 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation</p>
 <p>Sorting thoughts into two bins and learning what to do with each. The simplest possible entry point into mind-training.</p>
 </article>
@@ -641,10 +641,10 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <p class="sutta-card__topics"><strong>Topics:</strong> Ethics and conduct</p>
 <p>Deep meditation is a pleasant place to rest, not self-effacement. Self-effacement is forty-four plain qualities kept up while others go the other way.</p>
 </article>
-<article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="short" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
+<article class="sutta-card" data-topic="meditation|mind and senses" data-difficulty="practical" data-form="practice instructions" data-length="medium" data-search="six things to remember anywhere an 11.12 dutiyamahānāma sutta mahānāma asks how to practice in ordinary life while the buddha is away. the answer gives five qualities to stand on and six things to remember while moving, working, or living with family. meditation · mind and senses">
 <h2><a href="../suttas/an11-12-dutiyamahanama-sutta/">Six Things to Remember Anywhere</a></h2>
 <p class="sutta-card__reference">AN 11.12 · <span lang="pi">Dutiyamahānāma Sutta</span></p>
-<p class="sutta-card__meta">Practical · Practice instructions · Short · about 4 min · 552 words</p>
+<p class="sutta-card__meta">Practical · Practice instructions · Medium · about 9 min · 1,478 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Meditation · Mind and senses</p>
 <p>Mahānāma asks how to practice in ordinary life while the Buddha is away. The answer gives five qualities to stand on and six things to remember while moving, working, or living with family.</p>
 </article>
@@ -868,7 +868,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="not-self" data-difficulty="intermediate" data-form="teaching" data-length="medium" data-search="what is fit to call self? sn 22.59 anattalakkhaṇa sutta the second sermon. not-self laid out as a clean, followable argument rather than an assertion. not-self">
 <h2><a href="../suttas/sn22-59-anattalakkhana-sutta/">What Is Fit to Call Self?</a></h2>
 <p class="sutta-card__reference">SN 22.59 · <span lang="pi">Anattalakkhaṇa Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,005 words</p>
+<p class="sutta-card__meta">Intermediate · Teaching · Medium · about 6 min · 1,033 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Not-self</p>
 <p>The second sermon. Not-self laid out as a clean, followable argument rather than an assertion.</p>
 </article>
@@ -987,7 +987,7 @@ Use one or more filters, or simply browse the complete list below. Every result 
 <article class="sutta-card" data-topic="dependent arising|mind and senses" data-difficulty="intermediate" data-form="analysis" data-length="short" data-search="how the world arises—and ends sn 12.44 loka sutta how the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. and how that process ends, without the senses having to disappear. dependent arising · mind and senses">
 <h2><a href="../suttas/sn12-44-loka-sutta/">How the World Arises—and Ends</a></h2>
 <p class="sutta-card__reference">SN 12.44 · <span lang="pi">Loka Sutta</span></p>
-<p class="sutta-card__meta">Intermediate · Analysis · Short · about 2 min · 332 words</p>
+<p class="sutta-card__meta">Intermediate · Analysis · Short · about 6 min · 954 words</p>
 <p class="sutta-card__topics"><strong>Topics:</strong> Dependent arising · Mind and senses</p>
 <p>How the lived world grows through the six senses into wanting, taking experience personally, and dissatisfaction. And how that process ends, without the senses having to disappear.</p>
 </article>

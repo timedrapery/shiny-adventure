@@ -11,6 +11,9 @@ This document records the source and editorial decisions for
 - Cross-check: SuttaCentral's published Bhikkhu Sujato segmentation was used
   to confirm the source boundary and the scope of each peyyāla. Its wording
   was not used as the governing English surface.
+- Source check, 2026-12-24: the Pali text of SN 12.44 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
+  `scripts/vri_source.py`. 172 Pali words.
 - Control surfaces: the six-door contact formulas in MN 148, the governed
   dependent-arising sequence in SN 12.2, and the experiential use of `loka`
   recorded in SN 12.15.
@@ -59,20 +62,16 @@ This document records the source and editorial decisions for
 ## Peyyāla Handling
 
 The source prints the eye sequence in full, abbreviates the ear, nose, tongue,
-and body sequences, then gives the mind opening and the final tail. It uses the
-same structure on the ending side.
+and body sequences, then prints the mind sequence in full. It uses the same
+structure on the ending side.
 
-This edition expands the six entry points but consolidates their identical
-tail. Each half therefore:
+This edition gives all six sequences in full in both halves, from the meeting
+of the three to `sorrow, lamentation, dissatisfaction, distress, and despair`.
+No causal link is added or removed.
 
-1. gives the eye formula in full;
-2. names the five remaining sense door and object pairs; and
-3. states once that the same contact and dependent-arising sequence follows
-   in every case.
-
-This supplies everything represented by the peyyāla without making a reader
-work through the same eleven-link paragraph six times. No causal link is added
-or removed.
+Until 2026-12-24 this edition named the six sense doors and then printed their
+shared sequence once in each half. The standing rule is never to shorten
+repetition, so the sequence now follows from each door.
 
 ## Practice Clarifications
 
@@ -88,6 +87,16 @@ or removed.
   Thoughts and ideas enter through the mind-and-dhammas case just as sights,
   sounds, smells, tastes, and touches enter through the bodily senses.
 
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The wording of
+  the links did not change.
+- The whole sequence now follows from each of the six sense doors, in both
+  halves. See Peyyāla Handling above.
+- The questions and answers are full sentences, with the Buddha's form of
+  address: `And how, bhikkhus, does the world arise?` and
+  `This, bhikkhus, is how the world arises.`, and the same for `end`.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -95,10 +104,14 @@ or removed.
 - Source-fidelity review: pending. A sign-off dated 2026-08-25 could not be tied
   to the published body and no longer counts; see
   `reviews/newcomer-review-ledger.json`.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository suite passed on
-  2026-08-25.
+  2026-12-24.
 - Human read-aloud usability review: pending. The earlier read was for an
-  earlier body; the 2026-12-16 dependent-arising ruling reopened it. See
+  earlier body; the 2026-12-16 dependent-arising ruling reopened it. The
+  2026-12-24 repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
 

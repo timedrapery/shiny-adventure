@@ -88,7 +88,7 @@ test.describe("passage feedback", () => {
     expect(record).toBeTruthy();
     expect(record.category).toBe("sentence");
     expect(record.body_sha256).toMatch(/^[0-9a-f]{64}$/);
-    expect(record.passage_text).toBe("They feel it twice: once in the body and once in the mind.");
+    expect(record.passage_text).toBe('"They feel it twice: once in the body and once in the mind.');
     expect(record.terms.map((t) => t.id)).toContain("sn36-6-two-feelings-painful-feeling");
     expect(record.introduction_version).toMatch(/^[0-9a-f]{12}$/);
     expect(record.channel).toBe("public");
@@ -292,7 +292,7 @@ test.describe("maintainer access", () => {
     await expect(queue).not.toHaveTitle(/pwned/);
     const link = queue.locator("table a").filter({ hasText: /\d{4}-\d{2}-\d{2}/ }).first();
     await link.click();
-    await expect(queue.locator("blockquote")).toContainText("So what's the difference");
+    await expect(queue.locator("blockquote")).toContainText("So what is the distinction here, bhikkhus? What is the difference?");
     await expect(queue.locator(".original")).toContainText("<img src=x");
     expect(await queue.locator("img").count()).toBe(0);
     expect(fired).toEqual([]);

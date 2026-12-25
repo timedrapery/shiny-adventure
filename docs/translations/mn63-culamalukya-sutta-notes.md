@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 63 as segmented in SuttaCentral's Bilara
   data.
+- Source check, 2026-12-24: the Pali text of MN 63 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Majjhimapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 1,583 Pali words.
 - Control surface: the repository's current term policy, especially
   `brahmacariya`, `loka`, `tathāgata`, `dukkha`, `jāti`, `jarāmaraṇa`, `soka`,
   `parideva`, `domanassa`, `upāyāsa`, `nibbidā`, `virāga`, `nirodha`,
@@ -16,7 +19,7 @@ source-audit calls, and edition notes that govern it.
 - Working method: the discourse was governed as the repository's control
   surface for the ten undeclared points (`avyākata`), the poisoned-arrow
   simile against demanding metaphysical answers before practicing, and the
-  "understand as declared what I have declared" formula that closes the
+  "remember as declared what I have declared" formula that closes the
   discourse.
 - Companion surface: MN 64 (Mahāmālukya Sutta) already governs the same
   disciple, Mālukyaputta, in a later-life episode about the five lower
@@ -27,10 +30,11 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- `brahmacariya` is rendered `spiritual life` (existing minor entry). The
-  recurring line `brahmacariyaṁ carissāmi` / `na brahmacariyaṁ careyyaṁ` is
-  rendered "I will continue to live the spiritual life" / "I will renounce
-  the training."
+- `brahmacariya` is rendered `holy life`. Mālukyaputta's two choices,
+  `evāhaṃ bhagavati brahmacariyaṃ carissāmi` and
+  `evāhaṃ sikkhaṃ paccakkhāya hīnāyāvattissāmi`, are "then I will live the holy
+  life under the Buddha" and "then I will give up the training and return to
+  the lower life."
 - `loka` is rendered `world` (major lexicon entry). `Sassato loko` / `asassato
   loko` = "the world is eternal" / "the world is not eternal." `Antavā loko` /
   `anantavā loko` = "the world is finite" / "the world is infinite."
@@ -45,15 +49,14 @@ source-audit calls, and edition notes that govern it.
   SN 12.15. This sutta's version of the formula does not use the compound
   `ariyasacca` explicitly, so the translation follows the source and does not
   insert "noble truth" where the Pali does not have it.
-- The recurring consequence clause `atthi, mālukyaputta, jāti, atthi
-  jarāmaraṇaṁ, atthi soka-parideva-dukkha-domanassupāyāsā, yesāhaṁ
-  diṭṭheva dhamme nirodhaṁ paññapemi` is rendered "there is still birth,
-  aging and death, sorrow, lamentation, pain, distress, and despair — and it
-  is the ending of these, here and now, that I declare." This reuses the
-  exact five-term rendering of `soka-parideva-dukkha-domanassa-upāyāsa`
-  ("sorrow, lamentation, pain, distress, and despair") already governed in
-  MN 141, MN 9, MN 38, and SN 12.15, and the "birth... aging and death"
-  pairing already governed in MN 38 and SN 12.15.
+- The recurring consequence clause `attheva jāti, atthi jarā, atthi maraṇaṃ,
+  santi sokaparidevadukkhadomanassupāyāsā; yesāhaṃ diṭṭheva dhamme nighātaṃ
+  paññapemi` is rendered "there is still birth, there is aging, there is death,
+  there are sorrow, lamentation, pain, distress, and despair, and it is the
+  destruction of these, in this very life, that I describe." The VRI text reads
+  `nighāta`, destruction, where the edition first used here read `nirodha`. The
+  list `sorrow, lamentation, pain, distress, and despair` is the one governed
+  in MN 141, MN 9, MN 38, and SN 12.15.
 - The seven-term formula `na etaṁ atthasaṁhitaṁ, na etaṁ ādibrahmacariyakaṁ,
   na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na
   sambodhāya na nibbānāya saṁvattati` is rendered "it is not beneficial, it is
@@ -109,14 +112,12 @@ source-audit calls, and edition notes that govern it.
   `terms/minor/salla.json`, which explicitly keeps this sutta's poisoned-arrow
   image distinct from SN 36.6's two-arrows contrast rather than collapsing
   them into one cross-reference.
-- The bow, bowstring, shaft, fletching, and binding-sinew details in the
-  poisoned-arrow simile are rendered with generalized, legible modern English
-  (e.g., "vulture, heron, hawk, peacock, or some other bird" for the
-  feather-fletching list) rather than with maximally precise botanical or
-  material terms, several of which do not have a single settled modern
-  English equivalent. If a future revision wants maximal source-fidelity on
-  this list, that should be a deliberate, separately reviewed editorial
-  decision rather than an incidental effect of this pass.
+- The poisoned-arrow simile names everything the Pali names, in plain English.
+  Where a word is rare, the commentary decides it: `saṇhassa` is split bamboo
+  (`veṇuvilīvassa`), `bheravassa` is a lion's (`kāḷasīhassa`), and `semhārassa`
+  is a monkey's (`makkaṭassa`). The commentary says only that `sithilahanu`,
+  literally `loose-jawed`, is the name of a bird; `a stork's` is this edition's
+  choice.
 - Resolved, then reopened and resolved again: `Bhagavā` in MN 64 was first
   harmonized to `Blessed One` to match this surface. Both surfaces now use
   `the Buddha` under the governed `bhagava` record. See MN 64's notes, Edition
@@ -128,20 +129,11 @@ source-audit calls, and edition notes that govern it.
   `Mālukyaputta's Reflection`, `Mālukyaputta's Challenge`, `Not Promised, Not
   Agreed`, `The Poisoned Arrow`, `Not Dependent On These Views`, and
   `Undeclared And Declared`.
-- The ten-point list appears in full at each of its three occurrences
-  (Mālukyaputta's private reflection, his restatement to the Buddha, and
-  the Buddha's final declared/undeclared summary), consistent with the
-  repository's policy of preserving repetition for study readability rather
-  than collapsing it to "and so on" outside of the one clearly bracketed
-  editorial abridgment in `Mālukyaputta's Challenge` (marked in square
-  brackets because the Bilara segmentation itself abbreviates that one
-  restatement with `pe`).
-- The `Not Dependent On These Views` section groups the ten points into their
-  four natural pairs/quadruple (world-eternal, world-finite, soul-body,
-  Tathāgata-after-death) rather than writing out ten nearly identical
-  paragraphs, since the source itself treats these as one repeating
-  structural unit per group. This keeps the section readable while still
-  stating every one of the ten views explicitly.
+- The ten-point list appears in full every time the discourse gives it,
+  including where the Pali abbreviates it with `…pe…`. The bracketed summary
+  that used to stand in `Mālukyaputta's Challenge` is gone.
+- The `Not Dependent On These Views` section keeps the source's five pairs of
+  views, and gives the consequence clause in full after each pair.
 
 ## Edition Status
 
@@ -158,6 +150,41 @@ source-audit calls, and edition notes that govern it.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 - `paṭipadā` now reads `method of practice` everywhere, in place of `path of practice`, `way of practice`, `way leading to`, and `practice leading to`. It is what you do again and again, as often as you remember, once you see the first three noble truths. Where `nirodha` read `cessation` in the four-truths lines, it now reads `quenching`. Earlier notes above keep the older wording as history.
 
+## Source Check and Wording Revision: 2026-12-24
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version had left out one question, shortened many passages, and changed some
+  details. It now says everything the Pali says.
+- `Mālukyaputta's Challenge` had ended with a bracketed summary in place of
+  four of the five rounds. All five rounds are now given in full, and so are
+  his decision to stay or leave, and the exchange about what was and was not
+  promised.
+- The simile opens again with the question about whether the man who shot the
+  arrow is `a ruling noble, a brahmin, a merchant, or a worker`, which had been
+  left out.
+- The simile's details follow the Pali. The feathers are named as five birds',
+  not `some other bird`; the sinew is an ox's, a buffalo's, a lion's, or a
+  monkey's, not a deer's; and the arrows include `a razor-tipped one` and
+  `an iron one`.
+- `He would say:` introduces each of the eleven questions, as `so evaṃ vadeyya`
+  does in the Pali.
+- `ko santo kaṃ paccācikkhasi` is `who are you, and whom are you giving up?` It
+  had been `what promise are you accusing of being broken?` The verb is the one
+  in `sikkhaṃ paccakkhāya`, giving up the training. The commentary explains
+  that people can only turn away someone they asked, or someone who asked them,
+  and neither of the two had asked anything of the other.
+- `hīnāyāvattissāmi` is `return to the lower life`. The words `of a layperson`
+  were not in the Pali.
+- `dhāretha` in the closing instruction is `remember`. It had been
+  `understand`.
+- `nighātaṃ paññapemi` is `the destruction of these … that I describe`; see
+  Governing Decisions. It had been `the ending of these`.
+- In the round about whether the world is finite, the VRI text has Mālukyaputta
+  ask to be told that it is infinite if the Buddha knows it is finite. Every
+  other round repeats the same view, so this is a slip in the printing, and the
+  English says `finite` both times.
+- `Anāthapiṇḍika's monastery` is lower-case, as in the other texts.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -165,12 +192,13 @@ source-audit calls, and edition notes that govern it.
 - Review: tightened Mālukyaputta's private and spoken challenge; preserved all
   ten undeclared points, the poisoned-arrow inventory, the declared/undeclared
   contrast, the seven-term formula, and intentional repetition.
+- Source check, 2026-12-24: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
 - Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  suite passed on 2026-12-24.
 - Human read-aloud usability review: pending. The 2026-11-11 read was for an
-  earlier body; the December 2026 `holy life` decision reopened it. See
+  earlier body; the December 2026 `holy life` decision reopened it. The
+  2026-12-24 repair changed the text again, so it needs a fresh full read. See
   `reviews/newcomer-review-ledger.json`.
 - Newcomer comprehension review: pending.
-- Source-sensitive wording retained: `who are you, and what promise are you
-  accusing of being broken?` remains unchanged because a smoother local
-  paraphrase could over-resolve the Pali challenge.

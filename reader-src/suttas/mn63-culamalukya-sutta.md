@@ -7,7 +7,7 @@
 
 *MN 63, the Cūḷamālukya Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,803 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 3,060 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -65,189 +65,305 @@ The text does not reject every kind of question. It separates questions that do 
 
 ### The Setting
 
-So I have heard. At one time the Buddha was staying near Sāvatthī, in
-Jeta's Grove, Anāthapiṇḍika's Monastery.
+So I heard. At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
+Anāthapiṇḍika's monastery.
 
 ### Mālukyaputta's Reflection
 
-Then, while Venerable Mālukyaputta was alone in seclusion, this reflection
-arose in his mind: "These points have been left undeclared by the Buddha. He
-has set them aside and rejected them: 'the world is eternal,' 'the world is not
-eternal,' 'the world is finite,' 'the world is infinite,' 'the soul and the
-body are the same,' 'the soul is one thing and the body another,' 'the
-Tathāgata exists after death,' 'the Tathāgata does not exist after death,'
-'the Tathāgata both exists and does not exist after death,' 'the Tathāgata
-neither exists nor does not exist after death.' The Buddha does not declare
-these to me. I do not approve of this, and I do not accept it. I will go to
-the Buddha and ask him about this. If the Buddha declares to me that the world
-is eternal, or that the world is not
-eternal, or that the world is finite, or that the world is infinite, or that
+Then, while Venerable Mālukyaputta was alone in seclusion, this reflection arose
+in his mind: "These views have been left undeclared by the Buddha. He has set
+them aside and rejected them: 'the world is eternal,' 'the world is not
+eternal,' 'the world is finite,' 'the world is infinite,' 'the soul and the body
+are the same,' 'the soul is one thing and the body another,' 'the Tathāgata
+exists after death,' 'the Tathāgata does not exist after death,' 'the Tathāgata
+both exists and does not exist after death,' 'the Tathāgata neither exists nor
+does not exist after death.' The Buddha does not declare these to me. I do not
+approve of this, and I do not accept it. I will go to the Buddha and ask him
+about this.
+
+"If the Buddha declares to me that the world is eternal, or that the world is
+not eternal, or that the world is finite, or that the world is infinite, or that
 the soul and the body are the same, or that the soul is one thing and the body
 another, or that the Tathāgata exists after death, or that the Tathāgata does
 not exist after death, or that the Tathāgata both exists and does not exist
 after death, or that the Tathāgata neither exists nor does not exist after
-death — then I will continue to live the holy life under the Buddha.
-But if the Buddha does not declare these to me, then I will renounce the
-training and return to the lower life of a layperson."
+death, then I will live the holy life under the Buddha.
+
+"But if the Buddha does not declare to me that the world is eternal, or that the
+world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death, then I will give up the training and return to the lower
+life."
 
 ### Mālukyaputta's Challenge
 
 Then, when it was evening, Venerable Mālukyaputta rose from seclusion and went
-to the Buddha. He bowed to the Buddha and sat down to one side.
-Seated to one side, Venerable Mālukyaputta said to the Buddha:
+to the Buddha. He bowed to the Buddha and sat down to one side. Seated to one
+side, Venerable Mālukyaputta said to the Buddha:
 
 "Bhante, while I was alone in seclusion, this reflection arose in my mind:
-'These points have been left undeclared by the Buddha. He has set them aside
-and rejected them: that the world is eternal, or not eternal; that the world is
-finite, or infinite; that the soul and the body are the same, or that the
-soul is one thing and the body another; that the Tathāgata exists after
-death, does not exist after death, both exists and does not exist after
-death, or neither exists nor does not exist after death. The Buddha does not
-declare these to me. I do not approve of this, and I do not accept it.'
+'These views have been left undeclared by the Buddha. He has set them aside and
+rejected them: that the world is eternal; that the world is not eternal; that
+the world is finite; that the world is infinite; that the soul and the body are
+the same; that the soul is one thing and the body another; that the Tathāgata
+exists after death; that the Tathāgata does not exist after death; that the
+Tathāgata both exists and does not exist after death; that the Tathāgata neither
+exists nor does not exist after death. The Buddha does not declare these to me.
+I do not approve of this, and I do not accept it. I will go to the Buddha and
+ask him about this.
 
-If the Buddha knows that the world is eternal, let the Buddha
-declare to me that the world is eternal. If the Buddha knows that the
-world is not eternal, let the Buddha declare to me that the world is not
-eternal. If the Buddha does not know whether the world is eternal or not
-eternal, then, not knowing, not seeing, the honest thing for the Buddha
-to say is: 'I do not know, I do not see.'
+"'If the Buddha declares to me that the world is eternal, or that the world is
+not eternal, or that the world is finite, or that the world is infinite, or that
+the soul and the body are the same, or that the soul is one thing and the body
+another, or that the Tathāgata exists after death, or that the Tathāgata does
+not exist after death, or that the Tathāgata both exists and does not exist
+after death, or that the Tathāgata neither exists nor does not exist after
+death, then I will live the holy life under the Buddha.
 
-[And so with each of the remaining points: whether the world is finite or
-infinite; whether the soul and the body are the same or different; and
-whether the Tathāgata exists after death, does not exist after death, both
-exists and does not exist after death, or neither exists nor does not exist
-after death — if the Buddha knows, let him declare it; if he does not
-know, let him say so.]"
+"'But if the Buddha does not declare to me that the world is eternal, or that
+the world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death, then I will give up the training and return to the lower
+life.'
+
+"If the Buddha knows that the world is eternal, let the Buddha declare to me
+that the world is eternal. If the Buddha knows that the world is not eternal,
+let the Buddha declare to me that the world is not eternal. If the Buddha does
+not know whether the world is eternal or not eternal, then, for someone who does
+not know and does not see, the straightforward thing is to say: 'I do not know,
+I do not see.'
+
+"If the Buddha knows that the world is finite, let the Buddha declare to me that
+the world is finite. If the Buddha knows that the world is infinite, let the
+Buddha declare to me that the world is infinite. If the Buddha does not know
+whether the world is finite or infinite, then, for someone who does not know and
+does not see, the straightforward thing is to say: 'I do not know, I do not
+see.'
+
+"If the Buddha knows that the soul and the body are the same, let the Buddha
+declare to me that the soul and the body are the same. If the Buddha knows that
+the soul is one thing and the body another, let the Buddha declare to me that
+the soul is one thing and the body another. If the Buddha does not know whether
+the soul and the body are the same or the soul is one thing and the body
+another, then, for someone who does not know and does not see, the
+straightforward thing is to say: 'I do not know, I do not see.'
+
+"If the Buddha knows that the Tathāgata exists after death, let the Buddha
+declare to me that the Tathāgata exists after death. If the Buddha knows that
+the Tathāgata does not exist after death, let the Buddha declare to me that the
+Tathāgata does not exist after death. If the Buddha does not know whether the
+Tathāgata exists after death or does not exist after death, then, for someone
+who does not know and does not see, the straightforward thing is to say: 'I do
+not know, I do not see.'
+
+"If the Buddha knows that the Tathāgata both exists and does not exist after
+death, let the Buddha declare to me that the Tathāgata both exists and does not
+exist after death. If the Buddha knows that the Tathāgata neither exists nor
+does not exist after death, let the Buddha declare to me that the Tathāgata
+neither exists nor does not exist after death. If the Buddha does not know
+whether the Tathāgata both exists and does not exist after death or neither
+exists nor does not exist after death, then, for someone who does not know and
+does not see, the straightforward thing is to say: 'I do not know, I do not
+see.'"
 
 ### Not Promised, Not Agreed
 
-"What do you think, Mālukyaputta — did I ever say to you, 'Come, Mālukyaputta,
-live the holy life under me, and I will declare to you that the world is
-eternal, or that the world is not eternal, or that the world is finite, or
-infinite, or that the soul and the body are the same or different, or that the
-Tathāgata exists after death, does not exist after death, both exists and does
-not exist after death, or neither exists nor does not exist after death'?"
+"Did I ever say this to you, Mālukyaputta: 'Come, Mālukyaputta, live the holy
+life under me, and I will declare to you that the world is eternal, or that the
+world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death'?"
 
 "No, Bhante."
 
-"Or did you say to me, 'Bhante, I will live the holy life under the
-Buddha, and the Buddha will declare to me that the world is
-eternal...' and so on through all ten points?"
+"Or did you ever say this to me: 'Bhante, I will live the holy life under the
+Buddha, and the Buddha will declare to me that the world is eternal, or that the
+world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death'?"
 
 "No, Bhante."
 
-"That being so, stupid man, who are you, and what promise are you accusing of
-being broken?
+"So it seems, Mālukyaputta, that I never told you, 'Come, Mālukyaputta, live the
+holy life under me, and I will declare to you that the world is eternal, or that
+the world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death.'
 
-Mālukyaputta, if anyone were to say, 'I will not live the holy life under
-the Buddha until the Buddha declares to me that the world is
-eternal' — that would still be undeclared by the Tathāgata, and meanwhile that
-person would die.
+"And it seems that you never told me, 'Bhante, I will live the holy life under
+the Buddha, and the Buddha will declare to me that the world is eternal, or that
+the world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death.'
+
+"That being so, stupid man, who are you, and whom are you giving up?
+
+"Mālukyaputta, if anyone were to say, 'I will not live the holy life under the
+Buddha until the Buddha declares to me that the world is eternal, or that the
+world is not eternal, or that the world is finite, or that the world is
+infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death,' that would still be undeclared by the Tathāgata,
+Mālukyaputta, and meanwhile that person would die.
 
 ### The Poisoned Arrow
 
-Suppose, Mālukyaputta, a man were wounded by an arrow thickly smeared with
+"Suppose, Mālukyaputta, a man were wounded by an arrow thickly smeared with
 poison, and his friends and companions, his relatives and family, brought a
-surgeon to treat him. But the man would say: 'I will not let this arrow be
-pulled out until I know the name and clan of the man who wounded me. I will not
-let it be pulled out until I know whether the man who wounded me was tall,
-short, or of middle height. I will not let it be pulled out until I know
-whether the man who wounded me was dark-skinned, brown-skinned, or
-golden-skinned. I will not let it be pulled out until I know which village,
-town, or city the man who wounded me comes from. I will not let it be pulled
-out until I know whether the bow that wounded me was a long bow or a crossbow.
-I will not let it be pulled out until I know whether the bowstring was made of
-fiber, reed, sinew, hemp, or bark. I will not let it be pulled out until I know
-whether the shaft was from a wild plant or a cultivated one. I will not let it
-be pulled out until I know what kind of feathers were bound to the shaft —
-vulture, heron, hawk, peacock, or some other bird. I will not let it be pulled
-out until I know what kind of sinew was used to wrap the shaft — ox, buffalo,
-deer, or monkey sinew. I will not let it be pulled out until I know what sort
-of arrow it was — an ordinary arrow, a curved one, a barbed one, one shaped
-like a calf's tooth, or one shaped like an oleander thorn.'
+surgeon to treat him.
 
-That man would die, Mālukyaputta, before he ever knew these things.
+"He would say: 'I will not have this arrow pulled out until I know whether the
+man who wounded me is a ruling noble, a brahmin, a merchant, or a worker.'
 
-In the same way, if anyone were to say, 'I will not live the holy life
-under the Buddha until the Buddha declares to me that the world is
-eternal, or that the world is not eternal, or that the world is finite, or
-infinite, or that the soul and the body are the same or different, or that the
-Tathāgata exists after death, does not exist after death, both exists and does
-not exist after death, or neither exists nor does not exist after death' —
-that would still be undeclared by the Tathāgata, and meanwhile that person
+"He would say: 'I will not have this arrow pulled out until I know the name and
+clan of the man who wounded me.'
+
+"He would say: 'I will not have this arrow pulled out until I know whether the
+man who wounded me is tall, short, or of middle height.'
+
+"He would say: 'I will not have this arrow pulled out until I know whether the
+man who wounded me is dark-skinned, brown-skinned, or golden-skinned.'
+
+"He would say: 'I will not have this arrow pulled out until I know which
+village, town, or city the man who wounded me comes from.'
+
+"He would say: 'I will not have this arrow pulled out until I know whether the
+bow that wounded me was a long bow or a crossbow.'
+
+"He would say: 'I will not have this arrow pulled out until I know whether the
+bowstring that wounded me was made of milkweed, split bamboo, sinew, hemp, or
+milk-leaf bark.'
+
+"He would say: 'I will not have this arrow pulled out until I know whether the
+shaft that wounded me was from a wild reed or a planted one.'
+
+"He would say: 'I will not have this arrow pulled out until I know whose
+feathers were bound to the shaft that wounded me: a vulture's, a heron's, a
+hawk's, a peacock's, or a stork's.'
+
+"He would say: 'I will not have this arrow pulled out until I know whose sinew
+was wrapped around the shaft that wounded me: an ox's, a buffalo's, a lion's, or
+a monkey's.'
+
+"He would say: 'I will not have this arrow pulled out until I know what kind of
+arrow wounded me: an ordinary arrow, a razor-tipped one, a curved one, an iron
+one, one shaped like a calf's tooth, or one shaped like an oleander leaf.'
+
+"This would still be unknown to that man, Mālukyaputta, and meanwhile that man
 would die.
+
+"In the same way, Mālukyaputta, if anyone were to say, 'I will not live the holy
+life under the Buddha until the Buddha declares to me that the world is eternal,
+or that the world is not eternal, or that the world is finite, or that the world
+is infinite, or that the soul and the body are the same, or that the soul is one
+thing and the body another, or that the Tathāgata exists after death, or that
+the Tathāgata does not exist after death, or that the Tathāgata both exists and
+does not exist after death, or that the Tathāgata neither exists nor does not
+exist after death,' that would still be undeclared by the Tathāgata,
+Mālukyaputta, and meanwhile that person would die.
 
 ### Not Dependent On These Views
 
-Mālukyaputta, the holy life does not depend on the view that the world
-is eternal. Nor does the holy life depend on the view that the world is
-not eternal. Whether the view is held that the world is eternal, or that the
-world is not eternal, there is still birth, aging and death, sorrow,
-lamentation, pain, distress, and despair — and it is the ending of these,
-here and now, that I declare.
+"Mālukyaputta, the holy life does not depend on the view that the world is
+eternal. Nor does the holy life depend on the view that the world is not
+eternal. Whether the view is that the world is eternal or that the world is not
+eternal, there is still birth, there is aging, there is death, there are sorrow,
+lamentation, pain, distress, and despair, and it is the destruction of these, in
+this very life, that I describe.
 
-The holy life does not depend on the view that the world is finite, nor
-on the view that the world is infinite. Whether the view is held that the
-world is finite, or that the world is infinite, there is still birth, aging
-and death, sorrow, lamentation, pain, distress, and despair — and it is the
-ending of these, here and now, that I declare.
+"Mālukyaputta, the holy life does not depend on the view that the world is
+finite. Nor does the holy life depend on the view that the world is infinite.
+Whether the view is that the world is finite or that the world is infinite,
+there is still birth, there is aging, there is death, there are sorrow,
+lamentation, pain, distress, and despair, and it is the destruction of these, in
+this very life, that I describe.
 
-The holy life does not depend on the view that the soul and the body are
-the same, nor on the view that the soul is one thing and the body another.
-Whether the view is held that the soul and the body are the same, or that the
-soul is one thing and the body another, there is still birth, aging and
-death, sorrow, lamentation, pain, distress, and despair — and it is the
-ending of these, here and now, that I declare.
+"Mālukyaputta, the holy life does not depend on the view that the soul and the
+body are the same. Nor does the holy life depend on the view that the soul is
+one thing and the body another. Whether the view is that the soul and the body
+are the same or that the soul is one thing and the body another, there is still
+birth, there is aging, there is death, there are sorrow, lamentation, pain,
+distress, and despair, and it is the destruction of these, in this very life,
+that I describe.
 
-The holy life does not depend on the view that the Tathāgata exists
-after death, nor on the view that the Tathāgata does not exist after death,
-nor on the view that the Tathāgata both exists and does not exist after
-death, nor on the view that the Tathāgata neither exists nor does not exist
-after death. Whether any of these four views is held, there is still birth,
-aging and death, sorrow, lamentation, pain, distress, and despair — and it is
-the ending of these, here and now, that I declare.
+"Mālukyaputta, the holy life does not depend on the view that the Tathāgata
+exists after death. Nor does the holy life depend on the view that the Tathāgata
+does not exist after death. Whether the view is that the Tathāgata exists after
+death or that the Tathāgata does not exist after death, there is still birth,
+there is aging, there is death, there are sorrow, lamentation, pain, distress,
+and despair, and it is the destruction of these, in this very life, that I
+describe.
+
+"Mālukyaputta, the holy life does not depend on the view that the Tathāgata both
+exists and does not exist after death. Nor does the holy life depend on the view
+that the Tathāgata neither exists nor does not exist after death. Whether the
+view is that the Tathāgata both exists and does not exist after death or that
+the Tathāgata neither exists nor does not exist after death, there is still
+birth, there is aging, there is death, there are sorrow, lamentation, pain,
+distress, and despair, and it is the destruction of these, in this very life,
+that I describe.
 
 ### Undeclared And Declared
 
-So, Mālukyaputta, understand as undeclared what I have left undeclared, and
-understand as declared what I have declared.
+"So, Mālukyaputta, remember as undeclared what I have left undeclared, and
+remember as declared what I have declared.
 
-And what have I left undeclared? 'The world is eternal' — this I have left
-undeclared. 'The world is not eternal' — this I have left undeclared. 'The
-world is finite' — this I have left undeclared. 'The world is infinite' —
-this I have left undeclared. 'The soul and the body are the same' — this I
-have left undeclared. 'The soul is one thing and the body another' — this I
-have left undeclared. 'The Tathāgata exists after death' — this I have left
-undeclared. 'The Tathāgata does not exist after death' — this I have left
-undeclared. 'The Tathāgata both exists and does not exist after death' — this
-I have left undeclared. 'The Tathāgata neither exists nor does not exist
-after death' — this I have left undeclared.
+"And what, Mālukyaputta, have I left undeclared? 'The world is eternal': this I
+have left undeclared. 'The world is not eternal': this I have left undeclared.
+'The world is finite': this I have left undeclared. 'The world is infinite':
+this I have left undeclared. 'The soul and the body are the same': this I have
+left undeclared. 'The soul is one thing and the body another': this I have left
+undeclared. 'The Tathāgata exists after death': this I have left undeclared.
+'The Tathāgata does not exist after death': this I have left undeclared. 'The
+Tathāgata both exists and does not exist after death': this I have left
+undeclared. 'The Tathāgata neither exists nor does not exist after death': this
+I have left undeclared.
 
-Why have I left this undeclared? Because it is not beneficial, it is not
-relevant to the fundamentals of the holy life, and it does not lead to
-disenchantment, fading, quenching, calming, higher knowing, awakening, or
-nibbāna. That is why I have left it undeclared.
+"And why, Mālukyaputta, have I left this undeclared? Because it is not
+beneficial, Mālukyaputta, it is not relevant to the fundamentals of the holy
+life, and it does not lead to disenchantment, fading, quenching, calming, higher
+knowing, awakening, or nibbāna. That is why I have left it undeclared.
 
-And what have I declared? 'This is dissatisfaction' — this I have declared.
-'This is the origin of dissatisfaction' — this I have declared. 'This is the
-quenching of dissatisfaction' — this I have declared. 'This is the method
-of practice leading to the quenching of dissatisfaction' — this I have declared.
+"And what, Mālukyaputta, have I declared? 'This is dissatisfaction': this I have
+declared. 'This is the origin of dissatisfaction': this I have declared. 'This
+is the quenching of dissatisfaction': this I have declared. 'This is the method
+of practice leading to the quenching of dissatisfaction': this I have declared.
 
-Why have I declared this? Because it is beneficial, it is relevant to the
-fundamentals of the holy life, and it leads to disenchantment, fading,
-quenching, calming, higher knowing, awakening, and nibbāna. That is why I have
-declared it.
+"And why, Mālukyaputta, have I declared this? Because it is beneficial,
+Mālukyaputta, it is relevant to the fundamentals of the holy life, and it leads
+to disenchantment, fading, quenching, calming, higher knowing, awakening, and
+nibbāna. That is why I have declared it.
 
-So, Mālukyaputta, understand as undeclared what I have left undeclared, and
-understand as declared what I have declared."
+"So, Mālukyaputta, remember as undeclared what I have left undeclared, and
+remember as declared what I have declared."
 
-That is what the Buddha said. Venerable Mālukyaputta was satisfied and
-welcomed what the Buddha had said.
+That is what the Buddha said. Venerable Mālukyaputta was glad and welcomed what
+the Buddha had said.
 
 The Cūḷamālukya Sutta, the third discourse, is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (20)</summary>
+<summary>Words used in this translation (21)</summary>
 <dl>
 <dt><dfn>arrow</dfn></dt>
 <dd>A recurring image with more than one meaning. In MN 63 it is a poisoned arrow: refusing treatment until you know every background fact about the wound. It warns against blocking practice with questions no one can answer. In SN 36.6 the image is different. An ordinary person&#x27;s pain is one arrow, and the extra suffering they add on top is a second arrow they could avoid.</dd>
@@ -259,6 +375,8 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
 <dt><dfn>body</dfn></dt>
 <dd>The physical body, as distinct from speech and the mental side of experience.</dd>
+<dt><dfn>brahmin</dfn></dt>
+<dd>Originally a member of ancient India&#x27;s hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.</dd>
 <dt><dfn>calming</dfn></dt>
 <dd>A settling and quieting of the mind on the way toward full release.</dd>
 <dt><dfn>disenchantment</dfn></dt>
@@ -271,14 +389,14 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 <dd>Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.</dd>
 <dt><dfn>holy life</dfn></dt>
 <dd>The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.</dd>
-<dt><dfn>knowing</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viññāṇa&quot; (often translated &quot;consciousness&quot;) — bare awareness of an object through one of the senses or the mind.</dd>
 <dt><dfn>method of practice</dfn></dt>
 <dd>What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.</dd>
 <dt><dfn>nibbāna</dfn></dt>
 <dd>The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
+<dt><dfn>ruling noble</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;khattiya&quot;: a member of the class that ruled and fought in the Buddha&#x27;s India. A ruling noble is noble by birth. A noble disciple is noble by practice.</dd>
 <dt><dfn>seclusion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>soul</dfn></dt>
@@ -297,7 +415,7 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn63-culamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `fb23caba`
+- **Text last revised:** 2026-12-24 · body version `672c5ea2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2063) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -318,16 +436,17 @@ The Cūḷamālukya Sutta, the third discourse, is finished.
 *[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
 *[body]: The physical body, as distinct from speech and the mental side of experience.
+*[brahmin]: Originally a member of ancient India's hereditary priestly class. These texts sometimes reuse the title for an ideal practitioner who has completed the path. Context shows whether caste or conduct is the point.
 *[calming]: A settling and quieting of the mind on the way toward full release.
 *[disenchantment]: This project's rendering of "nibbidā": no longer having passion for maintaining things.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
 *[fading]: This project's rendering of "virāga": the passion cooling off after disenchantment.
 *[higher knowing]: Direct, personally realized understanding — knowing something for yourself rather than taking it on faith. In some texts it also names the extraordinary knowings that arise from deep collectedness.
 *[holy life]: The whole life of practice — not just a set of beliefs, but a whole way of living. What is more holy than to see dissatisfaction and bring it to an end? Nothing; that is why it is the holy life.
-*[knowing]: This project's rendering of "viññāṇa" (often translated "consciousness") — bare awareness of an object through one of the senses or the mind.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[nibbāna]: The ultimate cool. You blow on hot soup to cool it; you turn off a running engine and it cools to the temperature around it. When the thirst ends, everything is cool. Left untranslated.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
+*[ruling noble]: This project's rendering of "khattiya": a member of the class that ruled and fought in the Buddha's India. A ruling noble is noble by birth. A noble disciple is noble by practice.
 *[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[soul]: This translation's rendering of "jīva" — the felt sense of an inner self or life-essence. Whether it exists, and whether it's the same as the body, is one of the questions MN 63 leaves undeclared.
 *[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."

@@ -140,8 +140,8 @@ The source abbreviates four times.
   full list of past-life details from DN 2 is not imported.
 - **The divine eye (`mn36:40.2`).** The source abbreviates after `yathākammūpage
   satte pajānāmi`. The English ends the description there, at `according to
-  their actions`, as MN 19 does. The longer account of good and bad conduct
-  is not imported.
+  their actions`. The longer account of good and bad conduct is not imported.
+  MN 19 has given that account in full since 2026-12-24.
 - **Rival teachers (`mn36:48.7`–`48.11`).** The source gives Pūraṇa Kassapa
   in full, abbreviates Makkhali Gosāla, Ajita Kesakambala, Pakudha Kaccāyana,
   and Sañjaya Belaṭṭhaputta, and gives Nigaṇṭha Nātaputta in full again. The

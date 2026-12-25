@@ -42,6 +42,8 @@ readability status that govern the
   stilled the heart inwardly, settled it down, made it direct, and brought it
   into unification of mind`. MN 20 follows it: `the heart becomes still
   inwardly, settles down, becomes direct, and comes into unification of mind`.
+  MN 19 has read `made it single` since 2026-12-24. MN 20 still reads `direct`;
+  see [open items](../open-items.md).
 - `ādīnava` is `danger`. `sāvajja` is `blameworthy`, as in AN 3.65.
   `dukkhavipāka` is `ripens in pain`, the counterpart of AN 8.39's
   `sukhavipāka`, `ripen in ease`.

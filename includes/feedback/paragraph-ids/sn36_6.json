@@ -1,46 +1,54 @@
 {
   "surface_key": "sn36_6",
-  "body_sha256": "45927cee251090cf5692206526b96c0f0d282125bcf1ba65a75710c904218f62",
+  "body_sha256": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
   "next_id": 39,
   "passages": [
     {
       "id": "p001",
-      "fingerprint": "0223c49fa8bc556f",
+      "fingerprint": "1a1a122f9dd49558",
       "section": "The Difference",
-      "preview": "\"Bhikkhus, an unlearned ordinary person feels pleasant, unpleasant, and…",
+      "preview": "\"Bhikkhus, an unlearned ordinary person feels pleasant feelings, feels…",
       "previous_fingerprints": [
-        "63ed37e14c4e2c24"
+        "63ed37e14c4e2c24",
+        "0223c49fa8bc556f"
       ]
     },
     {
       "id": "p002",
-      "fingerprint": "e83c7d67fb92a3c0",
+      "fingerprint": "58381e4379100df0",
       "section": "The Difference",
-      "preview": "A learned noble disciple feels pleasant, unpleasant, and mixed feelings…",
+      "preview": "\"A learned noble disciple, bhikkhus, feels pleasant feelings, feels unp…",
       "previous_fingerprints": [
-        "503d21adefec8eef"
+        "503d21adefec8eef",
+        "e83c7d67fb92a3c0"
       ]
     },
     {
       "id": "p003",
-      "fingerprint": "f4d28a113d49bd39",
+      "fingerprint": "136d7c4a4c231de9",
       "section": "The Difference",
-      "preview": "So what's the difference, bhikkhus? What sets them apart?\"",
-      "previous_fingerprints": []
+      "preview": "\"So what is the distinction here, bhikkhus? What is the difference? Wha…",
+      "previous_fingerprints": [
+        "f4d28a113d49bd39"
+      ]
     },
     {
       "id": "p004",
-      "fingerprint": "bc4d1534adb86c36",
+      "fingerprint": "d015d5add78ab521",
       "section": "The Difference",
-      "preview": "\"Bhante, our teachings come from the Buddha. The Buddha is our guide, a…",
-      "previous_fingerprints": []
+      "preview": "\"Bhante, our teachings are rooted in the Buddha, guided by the Buddha,…",
+      "previous_fingerprints": [
+        "bc4d1534adb86c36"
+      ]
     },
     {
       "id": "p005",
-      "fingerprint": "4f68bf917d151e40",
+      "fingerprint": "7c448a503694a137",
       "section": "The Difference",
-      "preview": "\"Then listen carefully and pay close attention. I will speak.\"",
-      "previous_fingerprints": []
+      "preview": "\"Then listen, bhikkhus, and pay close attention. I will speak.\"",
+      "previous_fingerprints": [
+        "4f68bf917d151e40"
+      ]
     },
     {
       "id": "p006",
@@ -67,203 +75,194 @@
     },
     {
       "id": "p009",
-      "fingerprint": "182db92a99b7b685",
+      "fingerprint": "7f8e7f1be32b1eda",
       "section": "Two Arrows",
-      "preview": "They feel it twice: once in the body and once in the mind.",
-      "previous_fingerprints": []
+      "preview": "\"They feel it twice: once in the body and once in the mind.",
+      "previous_fingerprints": [
+        "182db92a99b7b685"
+      ]
     },
     {
       "id": "p010",
-      "fingerprint": "3318f37e06467cb8",
+      "fingerprint": "2b39945897b9a514",
       "section": "Two Arrows",
-      "preview": "Suppose, bhikkhus, someone is shot with an arrow. Then they are shot ag…",
-      "previous_fingerprints": []
+      "preview": "\"Suppose, bhikkhus, someone is shot with an arrow. Then they are shot a…",
+      "previous_fingerprints": [
+        "3318f37e06467cb8"
+      ]
     },
     {
       "id": "p011",
-      "fingerprint": "79910701c07fcde6",
+      "fingerprint": "7aa2777a62dd36b7",
       "section": "Two Arrows",
-      "preview": "It is the same for an unlearned ordinary person. When unpleasant feelin…",
+      "preview": "\"It is the same for an unlearned ordinary person, bhikkhus. When unplea…",
       "previous_fingerprints": [
-        "04588827e281d413"
+        "04588827e281d413",
+        "79910701c07fcde6"
       ]
     },
     {
       "id": "p012",
-      "fingerprint": "182db92a99b7b685",
+      "fingerprint": "7f8e7f1be32b1eda",
       "section": "Two Arrows",
-      "preview": "They feel it twice: once in the body and once in the mind.",
-      "previous_fingerprints": []
+      "preview": "\"They feel it twice: once in the body and once in the mind.",
+      "previous_fingerprints": [
+        "182db92a99b7b685"
+      ]
     },
     {
       "id": "p013",
-      "fingerprint": "187041697add21ab",
+      "fingerprint": "f99fe0ff8f887620",
       "section": "Two Arrows",
-      "preview": "When that same unpleasant feeling touches them, they resist it. The und…",
+      "preview": "\"When that same unpleasant feeling touches them, they resist it. As the…",
       "previous_fingerprints": [
-        "23f27470284f1c8e"
+        "23f27470284f1c8e",
+        "187041697add21ab"
       ]
     },
     {
       "id": "p014",
-      "fingerprint": "1c0e03aa9c7b83dd",
+      "fingerprint": "27de99ed2aa7508b",
       "section": "Two Arrows",
-      "preview": "When unpleasant feeling touches them, they turn to sensual pleasure.",
+      "preview": "\"When unpleasant feeling touches them, they delight in sensual pleasure…",
       "previous_fingerprints": [
-        "169d5121ca520378"
-      ]
-    },
-    {
-      "id": "p015",
-      "fingerprint": "5d8a995a6fa7cf7c",
-      "section": "Two Arrows",
-      "preview": "Why?",
-      "previous_fingerprints": []
-    },
-    {
-      "id": "p016",
-      "fingerprint": "7e5cc1b94a5215d3",
-      "section": "Two Arrows",
-      "preview": "Because sensual pleasure is the only escape from unpleasant feeling the…",
-      "previous_fingerprints": [
-        "37dffb3608c46f3e"
+        "169d5121ca520378",
+        "1c0e03aa9c7b83dd"
       ]
     },
     {
       "id": "p017",
-      "fingerprint": "8bb0429c1189bd59",
+      "fingerprint": "88a88d14062d6489",
       "section": "Two Arrows",
-      "preview": "They do not understand those feelings as they have come to be: how they…",
+      "preview": "\"They do not understand those feelings as they have come to be: how the…",
       "previous_fingerprints": [
         "8bb0429c1189bd59"
       ]
     },
     {
       "id": "p018",
-      "fingerprint": "432ae707c0cc2d98",
+      "fingerprint": "bab7410329072a94",
       "section": "Two Arrows",
-      "preview": "If they feel a pleasant feeling, they feel it while bound. If they feel…",
+      "preview": "\"If they feel a pleasant feeling, they feel it while bound. If they fee…",
       "previous_fingerprints": [
         "b497c082401c72e3",
-        "f0f41eaa9a0e3169"
+        "f0f41eaa9a0e3169",
+        "432ae707c0cc2d98"
       ]
     },
     {
       "id": "p019",
-      "fingerprint": "cff7a42693231bf9",
+      "fingerprint": "982f5c4295f072cf",
       "section": "Two Arrows",
-      "preview": "Bhikkhus, this is what it means to call someone an unlearned ordinary p…",
+      "preview": "\"Bhikkhus, this is what it means to call someone an unlearned ordinary…",
       "previous_fingerprints": [
-        "6a54231aeb7b99e4"
+        "6a54231aeb7b99e4",
+        "cff7a42693231bf9"
       ]
     },
     {
       "id": "p020",
-      "fingerprint": "b73ec11dbb6ddd18",
+      "fingerprint": "4145870bdaac630a",
       "section": "One Arrow",
       "preview": "\"But, bhikkhus, when a learned noble disciple is touched by unpleasant…",
       "previous_fingerprints": [
         "5463ec345f6cdc26",
-        "1f8f78a283bd199d"
+        "1f8f78a283bd199d",
+        "b73ec11dbb6ddd18"
       ]
     },
     {
       "id": "p021",
-      "fingerprint": "a4dfe37ca0e56fba",
+      "fingerprint": "2c0b660a8ecf3597",
       "section": "One Arrow",
-      "preview": "They feel it once: in the body, not in the mind.",
-      "previous_fingerprints": []
+      "preview": "\"They feel it once: in the body, not in the mind.",
+      "previous_fingerprints": [
+        "a4dfe37ca0e56fba"
+      ]
     },
     {
       "id": "p022",
-      "fingerprint": "7ac42f3afd75a557",
+      "fingerprint": "94a4dba7046ae155",
       "section": "One Arrow",
-      "preview": "Suppose, bhikkhus, someone is shot with an arrow but not with a second…",
-      "previous_fingerprints": []
+      "preview": "\"Suppose, bhikkhus, someone is shot with an arrow but not with a second…",
+      "previous_fingerprints": [
+        "7ac42f3afd75a557"
+      ]
     },
     {
       "id": "p023",
-      "fingerprint": "76d37de5993df5f6",
+      "fingerprint": "78d4571e92a0a4fb",
       "section": "One Arrow",
-      "preview": "It is the same for a learned noble disciple. When unpleasant feeling to…",
+      "preview": "\"It is the same for a learned noble disciple, bhikkhus. When unpleasant…",
       "previous_fingerprints": [
-        "870c81a2efc4f96a"
+        "870c81a2efc4f96a",
+        "76d37de5993df5f6"
       ]
     },
     {
       "id": "p024",
-      "fingerprint": "a4dfe37ca0e56fba",
+      "fingerprint": "2c0b660a8ecf3597",
       "section": "One Arrow",
-      "preview": "They feel it once: in the body, not in the mind.",
-      "previous_fingerprints": []
+      "preview": "\"They feel it once: in the body, not in the mind.",
+      "previous_fingerprints": [
+        "a4dfe37ca0e56fba"
+      ]
     },
     {
       "id": "p025",
-      "fingerprint": "58c7c353072fd135",
+      "fingerprint": "ff7a33adc209b6b2",
       "section": "One Arrow",
-      "preview": "When that same unpleasant feeling touches them, they do not resist it.…",
+      "preview": "\"When that same unpleasant feeling touches them, they do not resist it.…",
       "previous_fingerprints": [
-        "2e67ab8b9634d507"
+        "2e67ab8b9634d507",
+        "58c7c353072fd135"
       ]
     },
     {
       "id": "p026",
-      "fingerprint": "f5f5f4c33eb2a7a3",
+      "fingerprint": "37070d824d46d5da",
       "section": "One Arrow",
-      "preview": "When unpleasant feeling touches them, they do not turn to sensual pleas…",
+      "preview": "\"When unpleasant feeling touches them, they do not delight in sensual p…",
       "previous_fingerprints": [
-        "b5ea443ce3bb7f61"
-      ]
-    },
-    {
-      "id": "p027",
-      "fingerprint": "5d8a995a6fa7cf7c",
-      "section": "One Arrow",
-      "preview": "Why?",
-      "previous_fingerprints": []
-    },
-    {
-      "id": "p028",
-      "fingerprint": "3baefab28af8f5a6",
-      "section": "One Arrow",
-      "preview": "Because they know an escape from unpleasant feeling other than sensual…",
-      "previous_fingerprints": [
-        "8039243e8e85ce02"
+        "b5ea443ce3bb7f61",
+        "f5f5f4c33eb2a7a3"
       ]
     },
     {
       "id": "p029",
-      "fingerprint": "0f11a5adfefd996a",
+      "fingerprint": "f634a895bfcd5e3a",
       "section": "One Arrow",
-      "preview": "They understand those feelings as they have come to be: how they arise…",
+      "preview": "\"They understand those feelings as they have come to be: how they arise…",
       "previous_fingerprints": [
         "0f11a5adfefd996a"
       ]
     },
     {
       "id": "p030",
-      "fingerprint": "a5955bf4cf5123dd",
+      "fingerprint": "56784cd4f8deef57",
       "section": "One Arrow",
-      "preview": "If they feel a pleasant feeling, they feel it while unbound. If they fe…",
+      "preview": "\"If they feel a pleasant feeling, they feel it while unbound. If they f…",
       "previous_fingerprints": [
         "f16dde2f51b04d41",
-        "246174f2ceea6dd2"
+        "246174f2ceea6dd2",
+        "a5955bf4cf5123dd"
       ]
     },
     {
       "id": "p031",
-      "fingerprint": "1b4678f12b090bec",
+      "fingerprint": "bfd03f78095bd526",
       "section": "One Arrow",
-      "preview": "Bhikkhus, this is what it means to call someone a learned noble discipl…",
+      "preview": "\"Bhikkhus, this is what it means to call someone a learned noble discip…",
       "previous_fingerprints": [
-        "86afcb5cabe6d4ce"
+        "86afcb5cabe6d4ce",
+        "1b4678f12b090bec"
       ]
     },
     {
       "id": "p032",
-      "fingerprint": "783ebdf4e3ccc91b",
+      "fingerprint": "7863b77677f06832",
       "section": "One Arrow",
-      "preview": "That, bhikkhus, is the difference. That is what sets a learned noble di…",
+      "preview": "\"This, bhikkhus, is the distinction. This is the difference. This is wh…",
       "previous_fingerprints": [
         "783ebdf4e3ccc91b"
       ]
@@ -277,33 +276,40 @@
     },
     {
       "id": "p034",
-      "fingerprint": "651d1bdba764905d",
+      "fingerprint": "5fe71f350c22c661",
       "section": "Verses",
-      "preview": "This is the great difference between the steady, wholesome person and t…",
+      "preview": "\"This is the great difference between the steady, wholesome person and…",
       "previous_fingerprints": [
-        "731e7fe10e8fb991"
+        "731e7fe10e8fb991",
+        "651d1bdba764905d"
       ]
     },
     {
       "id": "p035",
-      "fingerprint": "ac735080973a8c13",
+      "fingerprint": "854d2a8f6f55b340",
       "section": "Verses",
-      "preview": "The learned person has understood the teaching and sees this world and…",
-      "previous_fingerprints": []
+      "preview": "\"The learned person has understood the teaching and sees this world and…",
+      "previous_fingerprints": [
+        "ac735080973a8c13"
+      ]
     },
     {
       "id": "p036",
-      "fingerprint": "1f450bae2ca423f8",
+      "fingerprint": "ae96d11b91eecbef",
       "section": "Verses",
-      "preview": "Favoring and opposing have been blown away. They are finished. They are…",
-      "previous_fingerprints": []
+      "preview": "\"Favoring and opposing have been blown away. They are finished. They ar…",
+      "previous_fingerprints": [
+        "1f450bae2ca423f8"
+      ]
     },
     {
       "id": "p037",
-      "fingerprint": "afed9033bd41bfbb",
+      "fingerprint": "0b12a93e5b85b030",
       "section": "Verses",
-      "preview": "That person knows the dustless, sorrowless state. They have gone beyond…",
-      "previous_fingerprints": []
+      "preview": "\"That person knows the dustless, sorrowless state. They have gone beyon…",
+      "previous_fingerprints": [
+        "afed9033bd41bfbb"
+      ]
     },
     {
       "id": "p038",
@@ -313,5 +319,34 @@
       "previous_fingerprints": []
     }
   ],
-  "retired": []
+  "retired": [
+    {
+      "id": "p015",
+      "fingerprint": "5d8a995a6fa7cf7c",
+      "retired_in": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
+      "reason": "merged",
+      "merged_into": "p014"
+    },
+    {
+      "id": "p016",
+      "fingerprint": "7e5cc1b94a5215d3",
+      "retired_in": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
+      "reason": "merged",
+      "merged_into": "p014"
+    },
+    {
+      "id": "p027",
+      "fingerprint": "5d8a995a6fa7cf7c",
+      "retired_in": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
+      "reason": "merged",
+      "merged_into": "p026"
+    },
+    {
+      "id": "p028",
+      "fingerprint": "3baefab28af8f5a6",
+      "retired_in": "d61261effca635f2a4540fccd6fce476f59347bc9fba81f71b129313735df420",
+      "reason": "merged",
+      "merged_into": "p026"
+    }
+  ]
 }

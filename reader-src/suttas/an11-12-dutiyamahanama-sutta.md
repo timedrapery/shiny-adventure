@@ -7,7 +7,7 @@
 
 *AN 11.12, the Dutiyamahānāma Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 552 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,478 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -33,15 +33,15 @@ What can you keep in mind and develop while working, moving around, and living a
 
 ### Main point
 
-First, stand on five qualities, among them remembering and a steady, collected mind, which the text calls collectedness. Then call to mind six good things again and again: the Buddha, the Dhamma, the Saṅgha, your conduct, your generosity, and the devas. Each one points the heart straight, and the heart grows glad, relaxed, and unified.
+First, stand on five qualities, among them remembering and a steady, collected mind, which the text calls collectedness. Then call to mind six good things again and again: the Buddha, the Dhamma, the Saṅgha, your good habits, your generosity, and the devas. Each one points the heart straight, and the heart grows glad, relaxed, and collected.
 
 ### Reading tip
 
-The six recollections contain old formulas and unfamiliar names. Watch what each one does to the heart. The last instruction says to practice anywhere, even at work and with family.
+The six recollections contain old formulas and unfamiliar names. Each one has the same three parts: what to remember, what it does to the heart, and where to practice it. The places include work and family life.
 
 ### This text is not saying
 
-The text does not limit practice to formal meditation, solitude, or monastic life. Its closing instruction places these recollections in movement, work, and family life.
+The text does not limit practice to formal meditation, solitude, or monastic life. Each of the six recollections ends with places to practice it: walking, standing, sitting, lying down, working, and living at home with children.
 
 ### Key words
 
@@ -68,94 +68,175 @@ The text does not limit practice to formal meditation, solitude, or monastic lif
 ### Mahānāma Asks How to Practice
 
 At one time the Buddha was staying among the Sakyans near Kapilavatthu, in the
-Banyan Tree Monastery.
+Banyan Tree Monastery. At that time Mahānāma the Sakyan had recently recovered
+from an illness.
 
-Mahānāma the Sakyan had recently recovered from an illness. At that time,
-several bhikkhus were making a robe for the Buddha. People were saying:
+At that time several bhikkhus were making a robe for the Buddha, thinking: "When
+the robe is finished and the three months are over, the Buddha will set out
+traveling."
 
-"When the robe is finished and the three months are over, the Buddha will set
-out traveling."
+Mahānāma the Sakyan heard: "Several bhikkhus are making a robe for the Buddha,
+thinking: 'When the robe is finished and the three months are over, the Buddha
+will set out traveling.'"
 
-Mahānāma heard about this. He went to the Buddha, bowed, sat to one side, and
-said:
+Then Mahānāma the Sakyan went to the Buddha, bowed to him, and sat down to one
+side. Seated to one side, Mahānāma the Sakyan said to the Buddha:
 
-"Bhante, I have heard that several bhikkhus are making a robe for the Buddha,
-and that when it is finished and the three months are over, the Buddha will
-set out traveling.
+"Bhante, I have heard: 'Several bhikkhus are making a robe for the Buddha,
+thinking: "When the robe is finished and the three months are over, the Buddha
+will set out traveling."' Bhante, we live in many different ways. How should we
+live?"
 
-We live in many different ways. How should we live?"
-
-"Good, Mahānāma, good. It is fitting for people like you to come to the
-Buddha and ask this.
+"Good, Mahānāma, good. It is fitting for people of good family like you to come
+to the Tathāgata and ask: 'Bhante, we live in many different ways. How should we
+live?'
 
 ### Five Qualities to Stand On
 
-People with confidence succeed; people without it do not.
+"People with confidence succeed, Mahānāma; people without it do not.
 
-People who have aroused their energy succeed; lazy people do not.
+"People who have aroused their energy succeed; lazy people do not.
 
-People who keep remembering succeed; forgetful people do not.
+"People who keep remembering succeed; forgetful people do not.
 
-People who are collected succeed; people who are not collected do not.
+"People who are collected succeed; people who are not collected do not.
 
-People with discernment succeed; people without discernment do not.
+"People with discernment succeed; people without discernment do not.
 
-Stand firmly in these five qualities, Mahānāma. Then develop six more.
+"Stand firmly in these five qualities, Mahānāma. Then develop six more.
 
-### Six Things to Remember
+### Remembering the Buddha
 
-Remember the Buddha:
+"Here, Mahānāma, remember the Tathāgata: 'That Blessed One is the arahant, the
+fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of
+the world, unsurpassed guide for those fit for training, teacher of gods and
+humans, awakened, blessed.'
 
-> That Blessed One is the arahant, the fully awakened Buddha, accomplished in
-> knowledge and conduct, holy, knower of the world, unsurpassed guide for
-> those fit for training, teacher of gods and humans, awakened, blessed.
+"When a noble disciple remembers the Tathāgata, Mahānāma, at that time their
+heart is not taken over by passion, not taken over by aversion, and not taken
+over by delusion. At that time their heart is pointed straight, based on the
+Tathāgata. With the heart pointed straight, Mahānāma, the noble disciple finds
+inspiration in the meaning, finds inspiration in the Dhamma, and finds an
+actively happy state connected with the Dhamma. From that active gladness, joy
+arises. When the mind is joyful, the body relaxes. With the body relaxed, they
+feel satisfaction. With satisfaction, the heart becomes collected.
 
-Remember the Dhamma:
+"Develop this remembering of the Buddha while walking, Mahānāma. Develop it
+while standing, develop it while sitting, develop it while lying down, develop
+it while working, and develop it while living at home with your children around
+you.
 
-> The Dhamma is well taught by the Buddha, visible here and now, timeless,
-> inviting you to come and see, leading onward, and to be known personally by
-> the wise.
+### Remembering the Dhamma
 
-Remember the Saṅgha:
+"Again, Mahānāma, remember the Dhamma: 'The Dhamma is well taught by the Buddha,
+visible here and now, timeless, inviting you to come and see, leading onward, to
+be known personally by the wise.'
 
-> The Buddha's Saṅgha of disciples practices well, directly, properly, and
-> rightly. It consists of the four pairs of persons, the eight kinds of
-> individuals. This Saṅgha is worthy of offerings, hospitality, gifts, and
-> reverential greeting—the unsurpassed field of merit for the world.
+"When a noble disciple remembers the Dhamma, Mahānāma, at that time their heart
+is not taken over by passion, not taken over by aversion, and not taken over by
+delusion. At that time their heart is pointed straight, based on the Dhamma.
+With the heart pointed straight, Mahānāma, the noble disciple finds inspiration
+in the meaning, finds inspiration in the Dhamma, and finds an actively happy
+state connected with the Dhamma. From that active gladness, joy arises. When the
+mind is joyful, the body relaxes. With the body relaxed, they feel satisfaction.
+With satisfaction, the heart becomes collected.
 
-Remember your own good habits: habits that are unbroken, intact, spotless, and
-freeing; praised by the wise, not grasped at, and leading to collectedness.
+"Develop this remembering of the Dhamma while walking, Mahānāma. Develop it
+while standing, develop it while sitting, develop it while lying down, develop
+it while working, and develop it while living at home with your children around
+you.
 
-Remember your own generosity:
+### Remembering the Saṅgha
 
-> Among people stained by stinginess, I live at home free from stinginess. I
-> am openhanded, glad to let go, responsive when asked, and glad to give and
-> share.
+"Again, Mahānāma, remember the Saṅgha: 'The Buddha's Saṅgha of disciples is
+practicing well, practicing straight, practicing the proper way, and practicing
+rightly; that is, the four pairs of persons, the eight kinds of individuals.
+This Saṅgha of the Buddha's disciples is worthy of offerings, hospitality,
+gifts, and reverential greeting, the unsurpassed field of merit for the world.'
 
-Remember the devas. Devas live in the heavens of the Four Great Kings, the
-Thirty-Three, Yāma, the Contented, those Delighting in Creation, those who
-Control What Others Create, Brahmā's company, and still higher realms. They
-were reborn there with qualities such as confidence, good habits, learning,
-generosity, and discernment. Remember that these qualities are present in you
-too.
+"When a noble disciple remembers the Saṅgha, Mahānāma, at that time their heart
+is not taken over by passion, not taken over by aversion, and not taken over by
+delusion. At that time their heart is pointed straight, based on the Saṅgha.
+With the heart pointed straight, Mahānāma, the noble disciple finds inspiration
+in the meaning, finds inspiration in the Dhamma, and finds an actively happy
+state connected with the Dhamma. From that active gladness, joy arises. When the
+mind is joyful, the body relaxes. With the body relaxed, they feel satisfaction.
+With satisfaction, the heart becomes collected.
 
-### What This Does to the Heart
+"Develop this remembering of the Saṅgha while walking, Mahānāma. Develop it
+while standing, develop it while sitting, develop it while lying down, develop
+it while working, and develop it while living at home with your children around
+you.
 
-While a noble disciple develops any of these recollections, their heart is not
-taken over by passion, aversion, or delusion. At that time, the recollection
-points their heart straight.
+### Remembering Your Own Good Habits
 
-With the heart pointed straight, they find inspiration in the meaning and in
-the Dhamma. An actively happy state connected with the Dhamma arises.
+"Again, Mahānāma, remember your own good habits: unbroken, untorn, unspotted,
+and unblemished; freeing, praised by the wise, not grasped at, and leading to
+collectedness.
 
-From that active gladness comes joy. With a joyful heart, the body
-relaxes. A relaxed body feels satisfaction. With satisfaction, the heart
-becomes collected.
+"When a noble disciple remembers their good habits, Mahānāma, at that time their
+heart is not taken over by passion, not taken over by aversion, and not taken
+over by delusion. At that time their heart is pointed straight, based on their
+good habits. With the heart pointed straight, Mahānāma, the noble disciple finds
+inspiration in the meaning, finds inspiration in the Dhamma, and finds an
+actively happy state connected with the Dhamma. From that active gladness, joy
+arises. When the mind is joyful, the body relaxes. With the body relaxed, they
+feel satisfaction. With satisfaction, the heart becomes collected.
 
-### Practice Anywhere
+"Develop this remembering of your good habits while walking, Mahānāma. Develop
+it while standing, develop it while sitting, develop it while lying down,
+develop it while working, and develop it while living at home with your children
+around you.
 
-Develop these recollections while walking, standing, sitting, or lying down.
-Develop them while working and while living at home with your children around
+### Remembering Your Own Generosity
+
+"Again, Mahānāma, remember your own generosity: 'It is my gain, it is my good
+fortune, that among people taken over by the stain of stinginess I live at home
+with a heart free from the stain of stinginess. I am openhanded, glad to let go,
+responsive when asked, and glad to give and share.'
+
+"When a noble disciple remembers their generosity, Mahānāma, at that time their
+heart is not taken over by passion, not taken over by aversion, and not taken
+over by delusion. At that time their heart is pointed straight, based on their
+generosity. With the heart pointed straight, Mahānāma, the noble disciple finds
+inspiration in the meaning, finds inspiration in the Dhamma, and finds an
+actively happy state connected with the Dhamma. From that active gladness, joy
+arises. When the mind is joyful, the body relaxes. With the body relaxed, they
+feel satisfaction. With satisfaction, the heart becomes collected.
+
+"Develop this remembering of your generosity while walking, Mahānāma. Develop it
+while standing, develop it while sitting, develop it while lying down, develop
+it while working, and develop it while living at home with your children around
+you.
+
+### Remembering the Devas
+
+"Again, Mahānāma, remember the devas: 'There are the devas of the Four Great
+Kings, the devas of the Thirty-Three, the Yāma devas, the Contented devas, the
+devas Delighting in Creation, the devas who Control What Others Create, the
+devas of Brahmā's company, and devas higher still. Those devas had such
+confidence that, passing away from here, they were reborn there. Such confidence
+is found in me too. Those devas had such good habits that, passing away from
+here, they were reborn there. Such good habits are found in me too. Those devas
+had such learning that, passing away from here, they were reborn there. Such
+learning is found in me too. Those devas had such generosity that, passing away
+from here, they were reborn there. Such generosity is found in me too. Those
+devas had such discernment that, passing away from here, they were reborn there.
+Such discernment is found in me too.'
+
+"When a noble disciple remembers their own and those devas' confidence, good
+habits, learning, generosity, and discernment, Mahānāma, at that time their
+heart is not taken over by passion, not taken over by aversion, and not taken
+over by delusion. At that time their heart is pointed straight, based on the
+devas. With the heart pointed straight, Mahānāma, the noble disciple finds
+inspiration in the meaning, finds inspiration in the Dhamma, and finds an
+actively happy state connected with the Dhamma. From that active gladness, joy
+arises. When the mind is joyful, the body relaxes. With the body relaxed, they
+feel satisfaction. With satisfaction, the heart becomes collected.
+
+"Develop this remembering of the devas while walking, Mahānāma. Develop it while
+standing, develop it while sitting, develop it while lying down, develop it
+while working, and develop it while living at home with your children around
 you."
 
 The second discourse is finished.
@@ -189,8 +270,6 @@ The second discourse is finished.
 <dd>Plain gladness, the glad feeling that comes with seeing things go well in practice. For &quot;muditā&quot;, gladness at others&#x27; good fortune, the page says gladness for others.</dd>
 <dt><dfn>good habits</dfn></dt>
 <dd>Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.</dd>
-<dt><dfn>habits</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;sīla&quot;, often translated &quot;morality&quot; or &quot;virtue&quot;. How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.</dd>
 <dt><dfn>heart</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;citta&quot;: the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.</dd>
 <dt><dfn>joy</dfn></dt>
@@ -205,6 +284,8 @@ The second discourse is finished.
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
 <dt><dfn>Saṅgha</dfn></dt>
 <dd>The community of the Buddha&#x27;s disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.</dd>
+<dt><dfn>Tathāgata</dfn></dt>
+<dd>A title for the Buddha, traditionally left untranslated. It means roughly &quot;the one who has arrived at things as they truly are.&quot;</dd>
 <dt><dfn>world</dfn></dt>
 <dd>A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.</dd>
 </dl>
@@ -215,7 +296,7 @@ The second discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Ekādasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an11-12-dutiyamahanama-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `04e62c22`
+- **Text last revised:** 2026-12-24 · body version `d8a5bf6b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2011.12) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -244,7 +325,6 @@ The second discourse is finished.
 *[Dhamma]: With a capital, reality, and the Buddha's teaching that describes it. In lower case, a dhamma is just a thing, so this project says "things" ("All things are not-self").
 *[gladness]: Plain gladness, the glad feeling that comes with seeing things go well in practice. For "muditā", gladness at others' good fortune, the page says gladness for others.
 *[good habits]: Sīla where the text praises it: habits that are unbroken, that free a person, and that lead to collectedness.
-*[habits]: This project's rendering of "sīla", often translated "morality" or "virtue". How you conduct yourself is often your habit. The rest of the practice grows from good habits; they are not a set of rules to obey.
 *[heart]: This project's rendering of "citta": the heart, the feeling mind. The thinking mind is only empty thoughts, so it is always at peace. The heart is what can be at war or at peace, and it is what holds on. You do not hold on to something you do not feel some way about.
 *[joy]: This project's rendering of "pīti" (often translated "rapture"). In the mental themes it is the joy of seeing the hindrances, throwing them out, and knowing the heart and mind are together.
 *[noble disciple]: Someone who has had the breakthrough into the path and so is no longer merely an ordinary person. It does not mean noble by birth, and does not require being a monastic.
@@ -252,4 +332,5 @@ The second discourse is finished.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
 *[Saṅgha]: The community of the Buddha's disciples. In traditional recollection formulas, as in AN 11.12, it means especially those who have entered and realized the path, not everyone who calls themselves Buddhist.
+*[Tathāgata]: A title for the Buddha, traditionally left untranslated. It means roughly "the one who has arrived at things as they truly are."
 *[world]: A word whose scope shifts with the teaching. It can mean the lived world we build through the senses and the mind, or the wider physical cosmos. The surrounding passage shows which sense it has.

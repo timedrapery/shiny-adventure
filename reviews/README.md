@@ -10,18 +10,17 @@ handoff-ready queue. The JSON ledger remains authoritative; this page is the
 human-readable operating view.
 
 Current state: **0 of 60 newcomer sessions recorded** and **2 of 12 read-aloud
-reviews complete**. The read-aloud gates for AN 3.65, SN 12.44, SN 36.6,
-SN 22.59, SN 56.11, and MN 19 reopened when the 2026-12-16 rulings changed their wording.
-The gates for SN 45.2, AN 11.12, and MN 63 reopened when the December 2026 house
-term decisions changed their wording. The gate for AN 8.6 reopened on 2026-12-22, when
-`ageing` became `aging`. Each needs a fresh full read. Source-fidelity review is signed off for none of the
-twelve cohort texts. SN 36.6 and SN 22.59 were signed off, but the 2026-12-16
-`feeling` ruling changed their wording; only the changed lines need
-rechecking. The other ten gates are open again: most were edited on the same day they were
-signed off, so that sign-off could not be tied to the text now published, and
-SN 56.11 and AN 3.65 changed under the 2026-11-08 term rulings. Those two need
-only a few lines rechecked; see the
-[recheck packet](source-fidelity-recheck-2026-11-08.md) and
+reviews complete** (AN 2.9 and SN 56.17). The read-aloud gates for the other ten
+texts reopened in December 2026. Term rulings and spelling changed their wording
+first. On 2026-12-24 the same ten texts were compared with the Chaṭṭha Saṅgāyana
+text and repaired, so each needs a fresh full read.
+
+Source-fidelity review is signed off for none of the twelve cohort texts. The
+2026-12-24 comparison is described in each text's notes. It is a drafting check,
+not a sign-off. The ten repaired texts now need the whole text reviewed, not
+only a few lines, so the older
+[recheck packet](source-fidelity-recheck-2026-11-08.md) no longer covers
+SN 56.11 and AN 3.65. See
 [source fidelity](../docs/newcomer-review-protocol.md#source-fidelity).
 
 Reproduce the tally with `python scripts/check_newcomer_reviews.py`; the table
