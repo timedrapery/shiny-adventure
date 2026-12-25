@@ -155,9 +155,9 @@ clearly knowing, and experience satisfaction in the body. They enter and
 remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 "Brahmin, for bhikkhus who are trainees, who have not reached their heart's

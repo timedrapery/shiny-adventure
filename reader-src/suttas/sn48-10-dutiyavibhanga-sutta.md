@@ -7,7 +7,7 @@
 
 *SN 48.10, the Dutiyavibhaṅga Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 729 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 732 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -62,7 +62,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -113,8 +113,9 @@ With the fading of joy, they remain in dynamic balance, remembering and clearly 
 third mental theme, of which the noble ones say: 'Someone with dynamic balance
 and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 This, bhikkhus, is called the faculty of collectedness.
@@ -225,7 +226,7 @@ finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn48-10-dutiyavibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `fe87a473`
+- **Text last revised:** 2026-12-25 · body version `0a375c1b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2048.10) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -7,7 +7,7 @@
 
 *SN 36.31, the Nirāmisa Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 843 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 845 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -119,8 +119,8 @@ The dynamic balance that arises because of these five kinds of sensual
 stimulation: this, bhikkhus, is called worldly dynamic balance.
 
 And what, bhikkhus, is unworldly dynamic balance? Here, bhikkhus, with the
-abandoning of satisfaction and dissatisfaction, and with the earlier ending of
-gladness and distress, a bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+giving up of satisfaction and dissatisfaction, and with the earlier passing away
+of gladness and distress, a bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 This, bhikkhus, is called unworldly dynamic balance.
@@ -208,7 +208,7 @@ The eleventh discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Saḷāyatanavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn36-31-niramisa-sutta-notes.md)
-- **Text last revised:** 2026-12-23 · body version `05825615`
+- **Text last revised:** 2026-12-25 · body version `07118747`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2036.31) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

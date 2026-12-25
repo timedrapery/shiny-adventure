@@ -319,12 +319,12 @@ whatever they think it is, it turns out otherwise.' Putting non-identification
 first, they do not praise themselves or put others down because of attaining the
 third mental theme. This, too, bhikkhus, is a quality of a good person.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and dissatisfaction,
-and with the earlier ending of gladness and distress, a bad person enters and
-remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
-dynamic balance and remembering. They reflect: 'I have attained the fourth
-mental theme, but these other bhikkhus have not.' Because of attaining the
-fourth mental theme, they praise themselves and put others down. This, too,
+Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
+and with the earlier passing away of gladness and distress, a bad person enters
+and remains in the fourth mental theme, neither unpleasant nor pleasant,
+purified by dynamic balance and remembering. They reflect: 'I have attained the
+fourth mental theme, but these other bhikkhus have not.' Because of attaining
+the fourth mental theme, they praise themselves and put others down. This, too,
 bhikkhus, is a quality of a bad person.
 
 But a good person, bhikkhus, reflects: 'The Buddha has spoken of

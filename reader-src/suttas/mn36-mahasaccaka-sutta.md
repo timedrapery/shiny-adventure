@@ -7,7 +7,7 @@
 
 *MN 36, the Mahāsaccaka Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 36 min · 6,319 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 36 min · 6,321 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -629,10 +629,11 @@ remained in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.' But even
 pleasant feeling like that, once it arose, did not take over my heart.
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering. But even pleasant feeling like that, once it arose,
-did not take over my heart.
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, I entered and remained in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering. But even pleasant feeling like that, once it arose, did not take
+over my heart.
 
 ### The Three Knowledges
 
@@ -892,7 +893,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn36-mahasaccaka-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `3a6ee994`
+- **Text last revised:** 2026-12-25 · body version `8ab60f98`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2036) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

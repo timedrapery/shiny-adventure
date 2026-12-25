@@ -109,8 +109,8 @@ The dynamic balance that arises because of these five kinds of sensual
 stimulation: this, bhikkhus, is called worldly dynamic balance.
 
 And what, bhikkhus, is unworldly dynamic balance? Here, bhikkhus, with the
-abandoning of satisfaction and dissatisfaction, and with the earlier ending of
-gladness and distress, a bhikkhu enters and remains in the fourth mental
+giving up of satisfaction and dissatisfaction, and with the earlier passing away
+of gladness and distress, a bhikkhu enters and remains in the fourth mental
 theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 

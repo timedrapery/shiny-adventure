@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 22 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 22 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 3,142 Pali words.
 - Control surface: the repository's current term policy, especially `viññāṇa`,
   `vedanā`, `saññā`, `saṅkhārā`, `nibbidā`, `virāga`, `vimutti`, `āsava`,
   `avijjā`, `taṇhā`, `saṁyojana`, `asmimāna`, `upadhi`, `paññā`.
@@ -38,10 +41,9 @@ source-audit calls, and edition notes that govern it.
   that produces welfare (correctly). The cobra simile makes the contrast
   concrete: grasping a cobra by the coil causes a fatal bite; pinning it and
   grasping it by the neck is safe.
-- `kullūpama` is rendered "the teaching as like a raft." `Kulla` = raft;
+- `kullūpama` is rendered "the Dhamma as like a raft." `Kulla` = raft;
   `upama` = simile. The full formula: `Kullūpamaṁ vo, bhikkhave, dhammaṁ
-  desessāmi nittharaṇatthāya, no gahaṇatthāya` = "I will teach you the
-  teaching as like a raft — for crossing over, not for holding on." This is
+  desessāmi nittharaṇatthāya, no gahaṇatthāya` = "I will teach you the Dhamma as like a raft, for crossing over, not for holding on." This is
   the source sutta for the raft simile referenced in MN 38. The rendering
   "for crossing over, not for holding on" is used here and should be used
   consistently in any future surface referencing this simile.
@@ -205,6 +207,24 @@ source-audit calls, and edition notes that govern it.
 - `brahmacariya` now reads `holy life`, in place of `spiritual life`: what is more holy than to see dissatisfaction and bring it to an end? `Celibate life` stays where the Pali means abstaining from sex. Earlier notes above keep the older wording as history.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `dukkha` reads `dissatisfaction` (adjective `dissatisfying`) where `suffering`, `unsatisfactory`, or `dissatisfactory` had slipped in; `anicca` reads `impermanent` in place of `inconstant`; `nirodha` reads `quenching` in place of `cessation`; and `parinibbāyī` reads `fully cooled` in place of `extinguished`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. Everything the
+  Pali says is now said in full, also where the printed Pali has `…pe…`.
+- The first part was the most shortened: the bhikkhus question Ariṭṭha, and then
+  they tell the Buddha everything they said and heard. All of it is now
+  translated.
+- The ten comparisons for sensual pleasures are given as separate sentences,
+  five times, as in the Pali.
+- The three questions about a possession, a self-doctrine, and a view are
+  translated in full, and so are the five heaps.
+- `Āvuso` is `friend`. It had been `reverend`. `Pāpaka` is `harmful`. It had been `pernicious`.
+- `Attānañca khanasi` is `you dig yourself up`, as the Pali says. `Apuñña` is
+  `harm for yourself`, from the house term `benefit` for `puñña`.
+- `Venayika` is `someone who leads people to ruin`. The Pali word does not
+  itself say `annihilationist`.
+- The setting begins with `So I heard`, as in the VRI text.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
@@ -212,10 +232,13 @@ Word slips fixed under the December 2026 house term decisions (docs/house-term-d
 - Review: simplified Ariṭṭha's repeated claim and the cobra-simile syntax;
   preserved the ten sensual-pleasure similes, the wrong/right grasp parallel,
   the raft teaching, the not-self refrain, and intentional repetition.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
-- Governed wording retained: `the teaching as like a raft — for crossing over,
+- Governed wording retained: `the Dhamma as like a raft, for crossing over,
   not for holding on` remains unchanged because this notes file fixes that
   rendering for MN 22 and its cross-surface use.

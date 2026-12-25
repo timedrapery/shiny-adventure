@@ -7,7 +7,7 @@
 
 *MN 107, the Gaṇakamoggallāna Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,171 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,173 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -159,8 +159,9 @@ clearly knowing, and experience satisfaction in the body. They enter and
 remain in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.'
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 "Brahmin, for bhikkhus who are trainees, who have not reached their heart's
@@ -383,7 +384,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn107-ganakamoggallana-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `8a1b2b2c`
+- **Text last revised:** 2026-12-25 · body version `a3b76e2f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20107) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

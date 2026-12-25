@@ -7,7 +7,7 @@
 
 *MN 19, the Dvedhāvitakka Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,634 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,636 words</p>
 
 <nav class="first-twelve-nav" aria-label="First 12 reading route" markdown="1">
 
@@ -246,8 +246,9 @@ and satisfaction born of seclusion.
 "With the fading of joy, I remained in dynamic balance, remembering and clearly knowing, and I experienced satisfaction in the body. I entered and remained in
 the third mental theme, of which the noble ones say: 'Someone with dynamic balance and remembering lives in satisfaction.'
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, I entered and remained in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 "With the heart well collected, purified, bright, stainless, free from
@@ -481,7 +482,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn19-dvedhavitakka-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `49f44b1c`
+- **Text last revised:** 2026-12-25 · body version `20b3df41`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2019) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

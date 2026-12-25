@@ -299,7 +299,7 @@ unwholesome qualities do not arise; they make an effort, arouse energy, take
 hold of the heart, and exert themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -349,9 +349,9 @@ knowing, and experience satisfaction in the body. They enter and remain in the
 third mental theme, of which the noble ones say: 'Someone with dynamic balance
 and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 This, friends, is called right collectedness.

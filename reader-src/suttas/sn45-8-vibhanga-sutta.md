@@ -7,7 +7,7 @@
 
 *SN 45.8, the Vibhaṅga Sutta — set 2, The Basic Diagnosis and the Path*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 631 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 634 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -99,7 +99,7 @@ unwholesome qualities do not arise; they make an effort, arouse energy, take
 hold of the heart, and exert themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -143,8 +143,9 @@ With the fading of joy, they remain in dynamic balance, remembering and clearly 
 third mental theme, of which the noble ones say: 'Someone with dynamic balance
 and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, they enter and remain in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
 remembering.
 
 This, bhikkhus, is called right collectedness."
@@ -238,7 +239,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn45-8-vibhanga-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `5e223aba`
+- **Text last revised:** 2026-12-25 · body version `e57497ef`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2045.8) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

@@ -347,10 +347,10 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with satisfaction free of joy, so that no part of the whole
 body goes undrenched with satisfaction free of joy.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and
-dissatisfaction, and with the earlier ending of gladness and distress, a
-bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
+and with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 They sit suffusing this very body with a pure, bright heart, so that no
 part of the whole body goes unsuffused with a pure, bright heart.

@@ -114,16 +114,16 @@ This, Ānanda, is called the recognition of drawbacks.
 And what, Ānanda, is the recognition through abandoning?
 
 Here, Ānanda, a bhikkhu does not tolerate sensual thinking that has arisen. They
-give it up, drive it out, bring it to an end, and put it out of existence.
+give it up, dispel it, bring it to an end, and put it out of existence.
 
 They do not tolerate thinking of ill will that has arisen. They give it up,
-drive it out, bring it to an end, and put it out of existence.
+dispel it, bring it to an end, and put it out of existence.
 
-They do not tolerate thinking of harming that has arisen. They give it up, drive
-it out, bring it to an end, and put it out of existence.
+They do not tolerate thinking of harming that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
 They do not tolerate any harmful, unwholesome qualities that arise. They give
-them up, drive them out, bring them to an end, and put them out of existence.
+them up, dispel them, bring them to an end, and put them out of existence.
 
 This, Ānanda, is called the recognition through abandoning.
 

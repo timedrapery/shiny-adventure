@@ -7,7 +7,7 @@
 
 *MN 64, the Mahāmālukya Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,072 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,074 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -71,23 +71,24 @@ Mālukyaputta, with the simile of the infant?
 
 A young, tender infant, Mālukyaputta, lying on its back, does not even have the
 thought 'personality.' So how could personality belief arise in it? Yet the
-underlying tendency to personality belief lies in it.
+underlying tendency toward personality belief lies in it.
 
 A young, tender infant, Mālukyaputta, lying on its back, does not even have the
 thought 'things.' So how could doubt about things arise in it? Yet the
-underlying tendency to doubt lies in it.
+underlying tendency toward doubt lies in it.
 
 A young, tender infant, Mālukyaputta, lying on its back, does not even have the
 thought 'habits.' So how could grasping at habits and observances arise in it?
-Yet the underlying tendency to grasping at habits and observances lies in it.
+Yet the underlying tendency toward grasping at habits and observances lies in
+it.
 
 A young, tender infant, Mālukyaputta, lying on its back, does not even have the
 thought 'sensuality.' So how could sensual desire for sensuality arise in it?
-Yet the underlying tendency to sensual passion lies in it.
+Yet the underlying tendency toward sensual passion lies in it.
 
 A young, tender infant, Mālukyaputta, lying on its back, does not even have the
 thought 'beings.' So how could ill will toward beings arise in it? Yet the
-underlying tendency to ill will lies in it.
+underlying tendency toward ill will lies in it.
 
 Would the wanderers of other traditions not criticize you, Mālukyaputta, with
 the simile of the infant?"
@@ -285,8 +286,8 @@ and are not subject to return from that world.
 This too, Ānanda, is the path, this is the method of practice for giving up the
 five lower fetters.
 
-Furthermore, Ānanda, with the abandoning of satisfaction and dissatisfaction,
-and with the earlier ending of gladness and distress, a bhikkhu enters and
+Furthermore, Ānanda, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
 remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
 dynamic balance and remembering.
 
@@ -535,7 +536,7 @@ The fourth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn64-mahamalukya-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `e6fc430c`
+- **Text last revised:** 2026-12-25 · body version `504b4bb9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2064) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

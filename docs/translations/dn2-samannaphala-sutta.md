@@ -699,10 +699,10 @@ life, better and finer than the former ones.
 
 ### The Fourth Mental Theme
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, a bhikkhu enters and remains in the fourth
-mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering.
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, a bhikkhu enters and remains in the
+fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
+balance and remembering.
 
 They sit suffusing this very body with a pure and bright heart, so that no part
 of the whole body remains untouched by a pure and bright heart.

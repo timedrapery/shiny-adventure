@@ -7,7 +7,7 @@
 
 *MN 43, the Mahāvedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 2,922 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 17 min · 3,059 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -33,12 +33,12 @@ and "release through discernment" have started to blur together.
 So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's park.
+Anāthapiṇḍika's monastery.
 
-Then in the late afternoon Venerable Mahākoṭṭhika came out of seclusion and
-went to Venerable Sāriputta. They exchanged greetings and shared a courteous,
-memorable conversation. Then Mahākoṭṭhika sat to one side and said to
-Sāriputta:
+Then, in the late afternoon, Venerable Mahākoṭṭhika came out of retreat, went to
+Venerable Sāriputta, and exchanged greetings with him. When the friendly and
+polite conversation was over, he sat down to one side. Sitting to one side,
+Venerable Mahākoṭṭhika said to Venerable Sāriputta:
 
 ### Poor In Discernment
 
@@ -46,8 +46,8 @@ Sāriputta:
 
 In what way is someone said to be poor in discernment, friend?"
 
-"'They do not discern, they do not discern,' friend: that is why someone is
-said to be poor in discernment.
+"'They do not discern, they do not discern,' friend: that is why someone is said
+to be poor in discernment.
 
 And what do they not discern?
 
@@ -56,11 +56,11 @@ origin of dissatisfaction.' They do not discern 'this is the quenching of
 dissatisfaction.' They do not discern 'this is the method of practice leading to
 the quenching of dissatisfaction.'
 
-'They do not discern, they do not discern,' friend: that is why someone is
-said to be poor in discernment."
+'They do not discern, they do not discern,' friend: that is why someone is said
+to be poor in discernment."
 
-"Good, friend," Venerable Mahākoṭṭhika said. He was pleased with what
-Venerable Sāriputta had said, and he agreed with it. Then he asked a further
+"Good, friend," Venerable Mahākoṭṭhika said. He was glad and welcomed what
+Venerable Sāriputta had said, and he asked Venerable Sāriputta a further
 question:
 
 ### Discerning
@@ -92,30 +92,29 @@ In what way is it said to be knowing, friend?"
 
 And what does it know?
 
-It knows 'satisfying,' it knows 'dissatisfying,' and it knows 'neither
-dissatisfying nor satisfying.'
+It knows 'pleasant,' it knows 'unpleasant,' and it knows 'neither unpleasant nor
+pleasant.'
 
 'It knows, it knows,' friend: that is why it is said to be knowing."
 
 ### Discernment and Knowing
 
-"Friend, discernment and knowing: are these things mixed together or
-separate? And is it possible to take them apart, again and again, and
-describe the difference between them?"
+"Friend, discernment and knowing: are these things mixed together or separate?
+And is it possible to take them apart, again and again, and describe the
+difference between them?"
 
 "Friend, discernment and knowing are mixed together, not separate. It is not
 possible to take them apart, again and again, and describe the difference
 between them.
 
-For what someone discerns, friend, they know; and what they know, they
-discern.
+For what someone discerns, friend, they know, and what they know, they discern.
 
 That is why these things are mixed together, not separate, and why it is not
 possible to take them apart, again and again, and describe the difference
 between them."
 
-"Friend, discernment and knowing: these things are mixed together, not
-separate. What then is the difference between them?"
+"Friend, discernment and knowing: these things are mixed together, not separate.
+What then is the difference between them?"
 
 "Friend, discernment and knowing are mixed together, not separate. Of these,
 discernment is to be developed, and knowing is to be fully understood.
@@ -132,8 +131,8 @@ In what way is it said to be feeling, friend?"
 
 And what does it feel?
 
-It feels what is satisfying, it feels what is dissatisfying, and it feels what
-is neither dissatisfying nor satisfying.
+It feels what is pleasant, it feels what is unpleasant, and it feels what is
+neither unpleasant nor pleasant.
 
 'It feels, it feels,' friend: that is why it is said to be feeling."
 
@@ -148,23 +147,23 @@ recognition.
 
 And what does it recognize?
 
-It recognizes blue, it recognizes yellow, it recognizes red, and it
-recognizes white.
+It recognizes blue, it recognizes yellow, it recognizes red, and it recognizes
+white.
 
 'It recognizes, it recognizes,' friend: that is why it is said to be
 recognition."
 
 ### Feeling, Recognition, and Knowing
 
-"Friend, feeling, recognition, and knowing: are these things mixed
-together or separate? And is it possible to take them apart, again and again,
-and describe the difference between them?"
+"Friend, feeling, recognition, and knowing: are these things mixed together or
+separate? And is it possible to take them apart, again and again, and describe
+the difference between them?"
 
-"Friend, feeling, recognition, and knowing are mixed together, not
-separate. It is not possible to take them apart, again and again, and describe
-the difference between them.
+"Friend, feeling, recognition, and knowing are mixed together, not separate. It
+is not possible to take them apart, again and again, and describe the difference
+between them.
 
-For what someone feels, friend, they recognize; and what they recognize, they
+For what someone feels, friend, they recognize, and what they recognize, they
 know.
 
 That is why these things are mixed together, not separate, and why it is not
@@ -176,8 +175,7 @@ between them."
 "Friend, what can be reached by purified mind-knowing, released from the five
 faculties?"
 
-"Friend, by purified mind-knowing, released from the five faculties, the
-sphere of boundless space can be reached as 'space is boundless'; the sphere of boundless knowing can be reached as 'knowing is boundless'; and the sphere of nothingness can be reached as 'there is nothing.'"
+"Friend, by purified mind-knowing, released from the five faculties, the sphere of boundless space can be reached as 'space is boundless,' the sphere of boundless knowing can be reached as 'knowing is boundless,' and the sphere of nothingness can be reached as 'there is nothing.'"
 
 "Friend, with what does someone discern a thing that can be reached?"
 
@@ -187,7 +185,7 @@ discernment."
 "Friend, what is the purpose of discernment?"
 
 "Friend, the purpose of discernment is higher knowing, full understanding, and
-abandoning."
+giving up."
 
 ### The Conditions for Right View
 
@@ -196,20 +194,19 @@ abandoning."
 "Friend, there are two conditions for the arising of right view: the word of
 another, and wise attention.
 
-Friend, these are the two conditions for the arising of right view."
+These, friend, are the two conditions for the arising of right view."
 
-"Friend, by how many factors is right view supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit
-and benefit?"
+"Friend, by how many factors is right view supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit and
+benefit?"
 
-"Friend, right view is supported by five factors when it has release of heart
-as its fruit and benefit, and release through discernment as its fruit and
-benefit.
+"Friend, right view is supported by five factors when it has release of heart as
+its fruit and benefit, and release through discernment as its fruit and benefit.
 
 Friend, right view is supported by good habits, supported by learning, supported
 by discussion, supported by tranquility, and supported by insight.
 
-By these five factors, friend, right view is supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit
-and benefit."
+By these five factors, friend, right view is supported when it has release of heart as its fruit and benefit, and release through discernment as its fruit and
+benefit."
 
 ### Becoming
 
@@ -225,8 +222,8 @@ delighting now here and now there, renewed becoming arises in the future."
 
 "Friend, how does renewed becoming not arise in the future?"
 
-"Friend, when ignorance fades, true knowledge arises, and ignorant wanting is
-quenched, renewed becoming does not arise in the future."
+"Friend, when ignorance fades, clear knowledge arises, and ignorant wanting
+quenches, renewed becoming does not arise in the future."
 
 ### The First Mental Theme
 
@@ -252,11 +249,11 @@ factors does it have?"
 "Friend, the first mental theme has left behind five factors and has five
 factors.
 
-Friend, for a bhikkhu who has entered the first mental theme, wishful thinking—thinking about how you want things to be different from how they are
-right now—is abandoned, angry thinking is abandoned, depressive thinking is
-abandoned, anxious thinking is abandoned, and doubtful thinking is abandoned;
-
-and there occur thinking, pondering, joy, satisfaction, and directness of heart.
+Friend, for a bhikkhu who has entered the first mental theme, wishful thinking
+has been given up, angry thinking has been given up, depressive thinking has
+been given up, anxious thinking has been given up, and doubtful thinking has
+been given up, and there occur thinking, pondering, joy, satisfaction, and
+directness of heart.
 
 Friend, that is how the first mental theme has left behind five factors and has
 five factors."
@@ -273,8 +270,8 @@ ranges, and they do not experience one another's range and scope. They are:
 - the body faculty
 
 Now, friend, these five faculties have different scopes and different ranges,
-and they do not experience one another's range and scope. What is their
-resort, and what experiences their range and scope?"
+and they do not experience one another's range and scope. What is their resort,
+and what experiences their range and scope?"
 
 "Friend, there are these five faculties with different scopes and different
 ranges, and they do not experience one another's range and scope. They are:
@@ -318,13 +315,13 @@ Depending on vitality, friend, these five faculties remain."
 "Warmth remains depending on vitality."
 
 "Just now, friend, we understood Venerable Sāriputta to say, 'vitality remains
-depending on warmth.' And just now, friend, we understood Venerable Sāriputta
-to say, 'warmth remains depending on vitality.'
+depending on warmth.' And just now, friend, we understood Venerable Sāriputta to
+say, 'warmth remains depending on vitality.'
 
 How should the meaning of this statement be seen, friend?"
 
-"Then, friend, I will give you a simile. Some intelligent people here
-understand the meaning of a statement through a simile.
+"Then, friend, I will give you a simile. Some intelligent people here understand
+the meaning of what is said through a simile.
 
 Suppose, friend, an oil lamp were burning. Its light appears depending on its
 flame, and its flame appears depending on its light.
@@ -334,60 +331,58 @@ remains depending on vitality."
 
 ### Forces of Vitality and Felt Things
 
-"Friend, are the forces of vitality the very same as the things that are
-felt, or are the forces of vitality one thing and the things that are felt
-another?"
+"Friend, are the forces of vitality the very same as the things that are felt,
+or are the forces of vitality one thing and the things that are felt another?"
 
-"Friend, the forces of vitality are not the very same as the things that
-are felt.
+"Friend, the forces of vitality are not the very same as the things that are
+felt.
 
-For if the forces of vitality were the very same as the things that are
-felt, friend, no emergence would be discerned for a bhikkhu who had entered
-the quenching of recognition and feeling.
+For if the forces of vitality were the very same as the things that are felt,
+friend, no emergence would be discerned for a bhikkhu who had entered the
+quenching of recognition and feeling.
 
-It is because the forces of vitality are one thing and the things that are
-felt another, friend, that emergence is discerned for a bhikkhu who has
-entered the quenching of recognition and feeling."
+It is because the forces of vitality are one thing and the things that are felt
+another, friend, that emergence is discerned for a bhikkhu who has entered the
+quenching of recognition and feeling."
 
 ### When the Body Is Left Behind
 
-"How many things must leave this body, friend, before it lies discarded and
-cast aside like an unfeeling log?"
+"How many things must leave this body, friend, before it lies discarded and cast
+aside like an unfeeling log?"
 
-"Friend, when three things leave this body — vitality, warmth, and knowing
--- it lies discarded and cast aside like an unfeeling log."
+"Friend, when three things leave this body, vitality, warmth, and knowing, it
+lies discarded and cast aside like an unfeeling log."
 
 "Friend, what is the difference between someone who has died and passed away,
 and a bhikkhu who has entered the quenching of recognition and feeling?"
 
 "Friend, for someone who has died and passed away, what puts the body together
 has ceased and subsided, what puts speech together has ceased and subsided, what
-puts the heart together has ceased and subsided, vitality is exhausted, warmth
+puts the heart together has ceased and subsided, vitality is worn away, warmth
 is stilled, and the faculties are broken up.
 
 For a bhikkhu who has entered the quenching of recognition and feeling, what
 puts the body together has ceased and subsided, what puts speech together has
 ceased and subsided, what puts the heart together has ceased and subsided, but
-vitality is not exhausted, warmth is not stilled, and the faculties are bright.
+vitality is not worn away, warmth is not stilled, and the faculties are bright.
 
 Friend, that is the difference between someone who has died and passed away and
 a bhikkhu who has entered the quenching of recognition and feeling."
 
-### The Neither-Dissatisfying-Nor-Satisfying Release of Heart
+### The Neither-Unpleasant-Nor-Pleasant Release of Heart
 
-"Friend, how many conditions are there for entering the release of heart that
-is neither dissatisfying nor satisfying?"
+"Friend, how many conditions are there for entering the release of heart that is
+neither unpleasant nor pleasant?"
 
 "Friend, there are four conditions for entering the release of heart that is
-neither dissatisfying nor satisfying.
+neither unpleasant nor pleasant.
 
-Friend, with the abandoning of satisfaction and dissatisfaction, and with the
-earlier ending of gladness and distress, a bhikkhu
-enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Friend, with the giving up of satisfaction and dissatisfaction, and with the
+earlier passing away of gladness and distress, a bhikkhu enters and remains in
+the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 Friend, these are the four conditions for entering the release of heart that is
-neither dissatisfying nor satisfying."
+neither unpleasant nor pleasant."
 
 ### The Signless Release of Heart
 
@@ -414,58 +409,64 @@ Friend, these are the two conditions for emerging from the signless release of h
 ### Different in Meaning, or Different Only in Letter
 
 "Friend, there is the measureless release of heart, the release of heart through
-nothingness, the release of heart through emptiness, and the signless release of heart. Are these things different in meaning and different in letter, or
-are they one in meaning and different only in letter?"
+nothingness, the release of heart through emptiness, and the signless release of heart. Are these things different in meaning and different in letter, or are
+they one in meaning and different only in letter?"
 
 "Friend, there is the measureless release of heart, the release of heart through
 nothingness, the release of heart through emptiness, and the signless release of heart. There is a mode of exposition, friend, by which these things are
-different in meaning and different in letter;
-
-and there is a mode of exposition, friend, by which these things are one in
-meaning and different only in letter.
+different in meaning and different in letter, and there is a mode of exposition,
+friend, by which these things are one in meaning and different only in letter.
 
 Friend, what is the mode of exposition by which these things are different in
 meaning and different in letter?
 
-Friend, a bhikkhu pervades one direction with a heart filled with
-friendliness, then the second, then the third, then the fourth. In the same
-way above, below, across, everywhere, for all as for themselves, they keep
-pervading the entire world with a heart filled with friendliness: vast,
-expansive, measureless, without enmity and without ill will.
+Here, friend, a bhikkhu pervades one direction with a heart filled with
+friendliness, then the second, then the third, then the fourth. In the same way
+above, below, across, everywhere, for all as for themselves, they keep pervading
+the entire world with a heart filled with friendliness: vast, expansive,
+measureless, without enmity and without ill will.
 
-They pervade one direction with a heart filled with kindness toward others
-...
+They pervade one direction with a heart filled with kindness toward others, then
+the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with kindness toward others: vast, expansive,
+measureless, without enmity and without ill will.
 
-with a heart filled with gladness for others ...
+They pervade one direction with a heart filled with gladness for others, then
+the second, then the third, then the fourth. In the same way above, below,
+across, everywhere, for all as for themselves, they keep pervading the entire
+world with a heart filled with gladness for others: vast, expansive,
+measureless, without enmity and without ill will.
 
 They pervade one direction with a heart filled with dynamic balance, then the
 second, then the third, then the fourth. In the same way above, below, across,
-everywhere, for all as for themselves, they keep pervading the entire world
-with a heart filled with dynamic balance: vast, expansive, measureless,
-without enmity and without ill will.
+everywhere, for all as for themselves, they keep pervading the entire world with
+a heart filled with dynamic balance: vast, expansive, measureless, without
+enmity and without ill will.
 
 Friend, this is called the measureless release of heart.
 
 And what is the release of heart through nothingness, friend?
 
-Friend, by completely surmounting the sphere of boundless knowing, a bhikkhu
-enters and remains in the sphere of nothingness, aware that 'there is nothing.'
+Here, friend, by completely going beyond the sphere of boundless knowing, a
+bhikkhu enters and remains in the sphere of nothingness, aware that 'there is
+nothing.'
 
 Friend, this is called the release of heart through nothingness.
 
 And what is the release of heart through emptiness, friend?
 
-Friend, a bhikkhu who has gone to the wilderness, or to the root of a tree, or
-to an empty dwelling, reflects like this:
+Here, friend, a bhikkhu goes to the wilderness, to the root of a tree, or to an
+empty hut, and reflects like this:
 
-'This is empty of a self or of what belongs to a self.'
+'This is empty of self or of what belongs to self.'
 
 Friend, this is called the release of heart through emptiness.
 
 And what is the signless release of heart, friend?
 
 Friend, by not attending to any signs, a bhikkhu enters and remains in the
-signless collectedness.
+signless collectedness of heart.
 
 Friend, this is called the signless release of heart.
 
@@ -474,59 +475,59 @@ meaning and different in letter.
 
 ### One in Meaning, Different Only in Letter
 
-Friend, what is the mode of exposition by which these things are one in
-meaning and different only in letter?
+Friend, what is the mode of exposition by which these things are one in meaning
+and different only in letter?
 
-Friend, passion is a maker of measurement; aversion is a maker of measurement;
-delusion is a maker of measurement.
+Friend, passion is a maker of measurement, aversion is a maker of measurement,
+and delusion is a maker of measurement.
 
-For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
-the root, made like a palm stump, done away with, and unable to arise in the
-future.
+For a bhikkhu whose outflows are worn away, these have been given up, cut off at
+the root, made like palm stumps, and put out of existence, so that they are not
+subject to arising in the future.
 
 Of all the measureless releases of heart, friend, the unshakable release of heart is declared the foremost.
 
-And that unshakable release of heart is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion, and
 empty of delusion.
 
-Friend, passion is a something; aversion is a something; delusion is a
+Friend, passion is a something, aversion is a something, and delusion is a
 something.
 
-For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
-the root, made like a palm stump, done away with, and unable to arise in the
-future.
+For a bhikkhu whose outflows are worn away, these have been given up, cut off at
+the root, made like palm stumps, and put out of existence, so that they are not
+subject to arising in the future.
 
-Of all the releases of heart through nothingness, friend, the unshakable
-release of heart is declared the foremost.
+Of all the releases of heart through nothingness, friend, the unshakable release of heart is declared the foremost.
 
-And that unshakable release of heart is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion, and
 empty of delusion.
 
-Friend, passion is a maker of signs; aversion is a maker of signs; delusion is
-a maker of signs.
+Friend, passion is a maker of signs, aversion is a maker of signs, and delusion
+is a maker of signs.
 
-For a bhikkhu whose outflows are exhausted, these are abandoned, cut off at
-the root, made like a palm stump, done away with, and unable to arise in the
-future.
+For a bhikkhu whose outflows are worn away, these have been given up, cut off at
+the root, made like palm stumps, and put out of existence, so that they are not
+subject to arising in the future.
 
 Of all the signless releases of heart, friend, the unshakable release of heart
 is declared the foremost.
 
-And that unshakable release of heart is empty of passion, empty of aversion,
+And that unshakable release of heart is empty of passion, empty of aversion, and
 empty of delusion.
 
-Friend, this is the mode of exposition by which these things are one in
-meaning and different only in letter."
+Friend, this is the mode of exposition by which these things are one in meaning
+and different only in letter."
 
 ### Closing
 
 That is what Venerable Sāriputta said.
 
-Venerable Mahākoṭṭhika was satisfied and delighted in what Venerable Sāriputta
-had said.
+Venerable Mahākoṭṭhika was glad and welcomed what Venerable Sāriputta had said.
+
+The third discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (52)</summary>
+<summary>Words used in this translation (51)</summary>
 <dl>
 <dt><dfn>angry thinking</dfn></dt>
 <dd>Thinking that pushes against people or situations and wishes them harm. The second of the five hindrances.</dd>
@@ -552,8 +553,6 @@ had said.
 <dd>This project&#x27;s rendering of &quot;cittekaggatā&quot;: the heart going directly, not taking the long way home.</dd>
 <dt><dfn>dissatisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;dukkha&quot;. Often translated &quot;suffering&quot;, but that can sound more dramatic than the everyday sense of things not quite being right.</dd>
-<dt><dfn>dissatisfying</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;dukkha&quot; where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is &quot;dissatisfaction&quot;.</dd>
 <dt><dfn>doubtful thinking</dfn></dt>
 <dd>Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.</dd>
 <dt><dfn>dynamic balance</dfn></dt>
@@ -598,6 +597,8 @@ had said.
 <dd>This project&#x27;s rendering of &quot;āsavā&quot; — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated &quot;taints&quot; or &quot;defilements.&quot;</dd>
 <dt><dfn>passion</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;rāga&quot;: I want to get it.</dd>
+<dt><dfn>quenches</dfn></dt>
+<dd>The verb form of &quot;quenching&quot;. Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -612,8 +613,6 @@ had said.
 <dd>Seeing how experience and practice actually work — the first factor of the eightfold path. &quot;Right&quot; here means well-aimed and accurate, not morally righteous.</dd>
 <dt><dfn>satisfaction</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;sukha&quot;: the satisfaction of no longer being hungry or thirsty. Often translated &quot;happiness&quot; or &quot;pleasure&quot;.</dd>
-<dt><dfn>seclusion</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;viveka&quot; — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.</dd>
 <dt><dfn>sphere of boundless knowing</dfn></dt>
 <dd>A deep meditative state in which awareness rests on knowing itself without limit.</dd>
 <dt><dfn>sphere of boundless space</dfn></dt>
@@ -640,7 +639,7 @@ had said.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn43-mahavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `22c9cd84`
+- **Text last revised:** 2026-12-25 · body version `8b12a9ca`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2043) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -668,7 +667,6 @@ had said.
 *[depressive thinking]: Dull, heavy, sinking thinking that drains energy. The third of the five hindrances.
 *[directness of heart]: This project's rendering of "cittekaggatā": the heart going directly, not taking the long way home.
 *[dissatisfaction]: This project's rendering of "dukkha". Often translated "suffering", but that can sound more dramatic than the everyday sense of things not quite being right.
-*[dissatisfying]: This project's rendering of "dukkha" where it says what something is like: it does not satisfy, or it cannot satisfy for good. The noun is "dissatisfaction".
 *[doubtful thinking]: Wavering, undecided thinking about the practice and the teaching. The fifth of the five hindrances.
 *[dynamic balance]: This project's rendering of "upekkhā" (often translated "equanimity"): having your sea legs. A steadiness that stays engaged rather than checking out.
 *[emptiness]: This project's rendering of "suññatā". In MN 122 it is a way of dwelling, entered by not attending to any signs.
@@ -691,6 +689,7 @@ had said.
 *[method of practice]: What you do again and again, as often as you remember, once you see the first three noble truths. You do it here and now; it is not a journey somewhere else.
 *[outflows]: This project's rendering of "āsavā" — deep-running habits that keep seeping out and driving behavior, classically sensuality, becoming, and ignorance. Often translated "taints" or "defilements."
 *[passion]: This project's rendering of "rāga": I want to get it.
+*[quenches]: The verb form of "quenching". Something quenches when it goes out, like a fire with no more fuel. In the chain of dependent arising, each link quenches when the link before it quenches.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[release of heart]: Release from the heart's side of experience: the heart lets go of what it was holding. Only the heart grasps, because it is the one that feels. Often paired with release through discernment.
@@ -698,7 +697,6 @@ had said.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.
 *[right view]: Seeing how experience and practice actually work — the first factor of the eightfold path. "Right" here means well-aimed and accurate, not morally righteous.
 *[satisfaction]: This project's rendering of "sukha": the satisfaction of no longer being hungry or thirsty. Often translated "happiness" or "pleasure".
-*[seclusion]: This project's rendering of "viveka" — being apart from the usual pull of the senses and from unwholesome states. Physical solitude is one form of it, not the whole of it.
 *[sphere of boundless knowing]: A deep meditative state in which awareness rests on knowing itself without limit.
 *[sphere of boundless space]: A deep meditative state in which awareness rests on space without limit.
 *[sphere of nothingness]: A deep meditative state in which awareness rests on there being nothing at all to take up.

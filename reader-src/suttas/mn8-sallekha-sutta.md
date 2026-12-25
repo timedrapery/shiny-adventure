@@ -7,7 +7,7 @@
 
 *MN 8, the Sallekha Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,554 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 26 min · 4,556 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -73,10 +73,10 @@ in satisfaction'.
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the abandoning of
-satisfaction and dissatisfaction, and with the earlier ending of gladness and
-distress, might enter and remain in the fourth mental theme, neither unpleasant
-nor pleasant, purified by dynamic balance and remembering.
+"It is possible, Cunda, that some bhikkhu here, with the giving up of
+satisfaction and dissatisfaction, and with the earlier passing away of gladness
+and distress, might enter and remain in the fourth mental theme, neither
+unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline
@@ -623,7 +623,7 @@ The eighth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn8-sallekha-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `ca6ec68c`
+- **Text last revised:** 2026-12-25 · body version `a0aa5d95`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%208) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

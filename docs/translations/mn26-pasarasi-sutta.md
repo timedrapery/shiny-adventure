@@ -629,10 +629,10 @@ satisfaction.'
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and
-dissatisfaction, and with the earlier ending of gladness and distress, a
-bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
+and with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.

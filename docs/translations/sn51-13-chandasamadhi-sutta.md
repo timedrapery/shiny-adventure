@@ -37,7 +37,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -64,7 +64,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -90,7 +90,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -117,7 +117,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make

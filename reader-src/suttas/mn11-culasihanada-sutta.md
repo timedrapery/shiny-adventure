@@ -7,7 +7,7 @@
 
 *MN 11, the Cūḷasīhanāda Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 11 min · 1,826 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 13 min · 2,278 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -33,103 +33,111 @@ but real companion to AN 3.65 back at the start of this reading order.
 So I heard.
 
 At one time the Buddha was staying near Sāvatthī, in Jeta's Grove,
-Anāthapiṇḍika's monastery.
+Anāthapiṇḍika's monastery. There the Buddha addressed the bhikkhus: "Bhikkhus."
 
-There the Buddha addressed the bhikkhus: "Bhikkhus."
-
-"Bhadante," the bhikkhus replied.
+"Bhante," they replied.
 
 The Buddha said this:
 
 ### The Lion's Roar
 
-"Bhikkhus, only here is there a renunciant; only here a second renunciant; only
-here a third renunciant; only here a fourth renunciant. Other schools are empty
-of renunciants.
-
-Bhikkhus, that is how you should rightly roar your lion's roar.
+"'Only here is there a renunciant. Here is a second renunciant. Here is a third
+renunciant. Here is a fourth renunciant. Other teachings are empty of other
+renunciants.' That, bhikkhus, is how you should rightly roar the lion's roar.
 
 ### What Others Will Ask
 
-Bhikkhus, wanderers of other schools may say: 'And on
-what confidence, on what strength, do the venerable ones say this — that only
-here is there a renunciant, only here a second, only here a third, only here a
-fourth, and that other schools are empty of renunciants?'
+It is possible, bhikkhus, that wanderers of other traditions may say: 'On what
+confidence, on what strength, do you venerable ones say: "Only here is there a
+renunciant. Here is a second renunciant. Here is a third renunciant. Here is a
+fourth renunciant. Other teachings are empty of other renunciants."?'
 
-Wanderers of other schools who speak that way should be told: 'Friends, four
-things have been declared by the Buddha, who knows and sees, the arahant, the
-fully awakened one, and it is because we see them in ourselves that we speak
-this way.
-
-What four?
-
-Friends, we have confidence in the Teacher, we have confidence in the Dhamma,
-we fulfill the precepts, and our companions in the Dhamma are dear and
-agreeable to us — both those who live at home and those who have gone forth.
-
-Friends, these are the four things declared by the Buddha, who knows and sees,
-the arahant, the fully awakened one, and it is because we see them in ourselves
-that we speak this way.'
+Wanderers of other traditions who speak like this, bhikkhus, should be told:
+'Friends, there are four things that have been told to us by the Buddha who
+knows and sees, the arahant, the fully awakened Buddha. Because we see them in
+ourselves, we say: "Only here is there a renunciant. Here is a second
+renunciant. Here is a third renunciant. Here is a fourth renunciant. Other
+teachings are empty of other renunciants." What four? We have confidence in the
+Teacher, friends, we have confidence in the Dhamma, we fulfill the habits, and
+our companions in the Dhamma are dear and agreeable to us, both those who live
+at home and those who have gone forth. These, friends, are the four things that
+have been told to us by the Buddha who knows and sees, the arahant, the fully
+awakened Buddha. Because we see them in ourselves, we say: "Only here is there a
+renunciant. Here is a second renunciant. Here is a third renunciant. Here is a
+fourth renunciant. Other teachings are empty of other renunciants."'
 
 ### When They Claim the Same
 
-Bhikkhus, wanderers of other schools may say: 'Friends,
-we too have confidence in the Teacher — our own Teacher. We too have confidence
-in the Dhamma — our own Dhamma. We too fulfill the precepts — our own precepts.
-Our companions in the Dhamma are dear and agreeable to us too, both those who
-live at home and those who have gone forth. So what is the distinction here,
-friends, what is the difference, what sets you and us apart?'
+It is possible, bhikkhus, that wanderers of other traditions may say: 'We too,
+friends, have confidence in the Teacher, in our own teacher. We too have
+confidence in the Dhamma, in our own Dhamma. We too fulfill the habits, our own
+habits. To us too, our companions in the Dhamma are dear and agreeable, both
+those who live at home and those who have gone forth. So what, friends, is the
+distinction here, what is the disparity, what is the difference between you and
+us?'
 
-Wanderers of other schools who speak that way should be told: 'Friends, is the
-goal one, or are there many goals?'
+Wanderers of other traditions who speak like this, bhikkhus, should be told: 'Is
+there one goal, friends, or are there many goals?'
 
-Answering rightly, bhikkhus, wanderers of other schools would answer:
-'Friends, the goal is one, not many.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'There
+is one goal, friends, not many goals.'
 
-'And is that goal for someone with passion, friends, or for someone free of
+'Is that goal, friends, for someone with passion or for someone free of
 passion?'
 
-Answering rightly, they would answer: 'That goal is for someone free of
-passion, friends, not for someone with passion.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone free of passion. That goal is not for someone with
+passion.'
 
-'And is that goal for someone with aversion, or for someone free of aversion?'
+'Is that goal, friends, for someone with aversion or for someone free of
+aversion?'
 
-Answering rightly, they would answer: 'That goal is for someone free of
-aversion, friends, not for someone with aversion.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone free of aversion. That goal is not for someone
+with aversion.'
 
-'And is that goal for someone with delusion, or for someone free of delusion?'
+'Is that goal, friends, for someone with delusion or for someone free of
+delusion?'
 
-Answering rightly, they would answer: 'That goal is for someone free of
-delusion, friends, not for someone with delusion.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone free of delusion. That goal is not for someone
+with delusion.'
 
-'And is that goal for someone with ignorant wanting, or for someone free of
+'Is that goal, friends, for someone with ignorant wanting or for someone free of
 ignorant wanting?'
 
-Answering rightly, they would answer: 'That goal is for someone free of
-ignorant wanting, friends, not for someone with ignorant wanting.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone free of ignorant wanting. That goal is not for
+someone with ignorant wanting.'
 
-'And is that goal for someone who grasps at things, or for someone who
-does not?'
+'Is that goal, friends, for someone with grasping or for someone without
+grasping?'
 
-Answering rightly, they would answer: 'That goal is for someone who does not
-grasp at things, friends, not for someone who does.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone without grasping. That goal is not for someone
+with grasping.'
 
-'And is that goal for someone who understands, or for someone who does not?'
+'Is that goal, friends, for someone who understands or for someone who does not
+understand?'
 
-Answering rightly, they would answer: 'That goal is for someone who
-understands, friends, not for someone who does not.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone who understands. That goal is not for someone who
+does not understand.'
 
-'And is that goal for someone who favors and opposes, or for someone who does
-neither?'
+'Is that goal, friends, for someone who favors and opposes or for someone who
+does not favor and oppose?'
 
-Answering rightly, they would answer: 'That goal is for someone who neither
-favors nor opposes, friends, not for someone who does.'
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone who does not favor and oppose. That goal is not
+for someone who favors and opposes.'
 
-'And is that goal for someone who enjoys and delights in proliferation, or for
-someone who enjoys and delights in non-proliferation?'
+'Is that goal, friends, for someone who enjoys proliferation and delights in
+proliferation or for someone who enjoys non-proliferation and delights in
+non-proliferation?'
 
-Answering rightly, they would answer: 'That goal is for someone who enjoys and
-delights in non-proliferation, friends, not for someone who enjoys and
+Answering rightly, bhikkhus, wanderers of other traditions would answer: 'That
+goal, friends, is for someone who enjoys non-proliferation and delights in
+non-proliferation. That goal is not for someone who enjoys proliferation and
 delights in proliferation.'
 
 ### The Two Views
@@ -137,171 +145,169 @@ delights in proliferation.'
 There are these two views, bhikkhus: the view of becoming and the view of
 non-becoming.
 
-Any renunciants or brahmins who cleave to the view of becoming, who have gone
-over to it and hold to it, are opposed to the view of non-becoming.
+Whatever renunciants or brahmins, bhikkhus, cling to the view of becoming, have
+gone over to the view of becoming, and hold to the view of becoming, they are
+opposed to the view of non-becoming.
 
-Any renunciants or brahmins who cleave to the view of non-becoming, who have
-gone over to it and hold to it, are opposed to the view of becoming.
+Whatever renunciants or brahmins, bhikkhus, cling to the view of non-becoming,
+have gone over to the view of non-becoming, and hold to the view of
+non-becoming, they are opposed to the view of becoming.
 
-Any renunciants or brahmins who do not discern, as they have come to be, the
-arising, the vanishing, the gratification, the danger, and the escape of these
-two views — they have passion, they have aversion, they have delusion, they have
-ignorant wanting, they grasp at things, they do not understand, they favor and
-oppose, they enjoy and delight in proliferation. They are not freed from birth,
-aging, and death, from sorrow, lamentation, pain, distress, and despair. They
-are not freed from dissatisfaction, I say.
+Whatever renunciants or brahmins, bhikkhus, do not discern, as they have come to
+be, the origin, the vanishing, the gratification, the danger, and the escape of
+these two views, they are with passion, with aversion, with delusion, with
+ignorant wanting, and with grasping. They do not understand, they favor and
+oppose, they enjoy proliferation, and they delight in proliferation. They are
+not freed from birth, aging, and death, from sorrow, lamentation, pain,
+distress, and despair. They are not freed from dissatisfaction, I say.
 
-Any renunciants or brahmins who do discern, as they have come to be, the
-arising, the vanishing, the gratification, the danger, and the escape of these
-two views — they are free of passion, free of aversion, free of delusion, free
-of ignorant wanting, they do not grasp at things, they understand, they neither
-favor nor oppose, they enjoy and delight in non-proliferation. They are freed
-from birth, aging, and death, from sorrow, lamentation, pain, distress, and
-despair. They are freed from dissatisfaction, I say.
+But whatever renunciants or brahmins, bhikkhus, discern, as they have come to
+be, the origin, the vanishing, the gratification, the danger, and the escape of
+these two views, they are free of passion, free of aversion, free of delusion,
+free of ignorant wanting, and without grasping. They understand, they do not
+favor and oppose, they enjoy non-proliferation, and they delight in
+non-proliferation. They are freed from birth, aging, and death, from sorrow,
+lamentation, pain, distress, and despair. They are freed from dissatisfaction, I
+say.
 
 ### The Four Kinds of Grasping
 
-There are these four kinds of grasping, bhikkhus.
+There are these four kinds of grasping, bhikkhus. What four? Grasping at
+sensuality, grasping at views, grasping at habits and observances, and grasping
+at self-doctrine.
 
-What four?
-
-Grasping at sensuality, grasping at views, grasping at habits and
-observances, and grasping at self-doctrine.
-
-There are some renunciants and brahmins, bhikkhus, who claim to teach the full
+There are, bhikkhus, some renunciants and brahmins who claim to teach the full
 understanding of all grasping. They do not rightly describe the full
 understanding of all grasping: they describe the full understanding of grasping
-at sensuality, but not of grasping at views, not of grasping at habits and
-observances, not of grasping at self-doctrine.
+at sensuality, but they do not describe the full understanding of grasping at
+views, they do not describe the full understanding of grasping at habits and
+observances, and they do not describe the full understanding of grasping at
+self-doctrine.
 
-Why is that?
+Why is that? Because those good renunciants and brahmins do not discern these
+three things as they have come to be. So those good renunciants and brahmins
+claim to teach the full understanding of all grasping, but they do not rightly
+describe the full understanding of all grasping: they describe the full
+understanding of grasping at sensuality, but they do not describe the full
+understanding of grasping at views, they do not describe the full understanding
+of grasping at habits and observances, and they do not describe the full
+understanding of grasping at self-doctrine.
 
-Because those good renunciants and brahmins do not discern three of these as
-they have come to be. So although they claim to teach the full understanding of
-all grasping, they do not rightly describe it.
+There are, bhikkhus, some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They do not rightly describe the full
+understanding of all grasping: they describe the full understanding of grasping
+at sensuality, they describe the full understanding of grasping at views, but
+they do not describe the full understanding of grasping at habits and
+observances, and they do not describe the full understanding of grasping at
+self-doctrine.
 
-There are some renunciants and brahmins who claim to teach the full
-understanding of all grasping. They describe the full understanding of grasping
-at sensuality and of grasping at views, but not of grasping at habits and
-observances, not of grasping at self-doctrine.
+Why is that? Because those good renunciants and brahmins do not discern these
+two things as they have come to be. So those good renunciants and brahmins claim
+to teach the full understanding of all grasping, but they do not rightly
+describe the full understanding of all grasping: they describe the full
+understanding of grasping at sensuality, they describe the full understanding of
+grasping at views, but they do not describe the full understanding of grasping
+at habits and observances, and they do not describe the full understanding of
+grasping at self-doctrine.
 
-Why is that?
+There are, bhikkhus, some renunciants and brahmins who claim to teach the full
+understanding of all grasping. They do not rightly describe the full
+understanding of all grasping: they describe the full understanding of grasping
+at sensuality, they describe the full understanding of grasping at views, they
+describe the full understanding of grasping at habits and observances, but they
+do not describe the full understanding of grasping at self-doctrine.
 
-Because those good renunciants and brahmins do not discern two of these as they
-have come to be.
-
-There are some renunciants and brahmins who claim to teach the full
-understanding of all grasping. They describe the full understanding of grasping
-at sensuality, of grasping at views, and of grasping at habits and observances,
-but not of grasping at self-doctrine.
-
-Why is that?
-
-Because those good renunciants and brahmins do not discern one of these as it
-has come to be.
+Why is that? Because those good renunciants and brahmins do not discern this one
+thing as it has come to be. So those good renunciants and brahmins claim to
+teach the full understanding of all grasping, but they do not rightly describe
+the full understanding of all grasping: they describe the full understanding of
+grasping at sensuality, they describe the full understanding of grasping at
+views, they describe the full understanding of grasping at habits and
+observances, but they do not describe the full understanding of grasping at
+self-doctrine.
 
 ### Why Confidence There Does Not Lead Anywhere
 
-Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
-said not to be rightly directed; confidence in the Dhamma is said not to be
-rightly directed; fulfillment of the precepts is said not to be rightly
-directed; and fondness for companions in the Dhamma is said not to be rightly
+In a Dhamma and discipline like that, bhikkhus, confidence in the Teacher is
+said not to be rightly directed, confidence in the Dhamma is said not to be
+rightly directed, fulfillment of the habits is said not to be rightly directed,
+and dearness and agreeableness toward companions in the Dhamma is said not to be
+rightly directed.
+
+Why is that? Because that is how it is, bhikkhus, in a Dhamma and discipline
+that is badly told, badly proclaimed, not leading out, not leading to calming,
+and not proclaimed by a fully awakened Buddha.
+
+But the Tathāgata, bhikkhus, the arahant, the fully awakened Buddha, who claims
+to teach the full understanding of all grasping, rightly describes the full
+understanding of all grasping: he describes the full understanding of grasping
+at sensuality, he describes the full understanding of grasping at views, he
+describes the full understanding of grasping at habits and observances, and he
+describes the full understanding of grasping at self-doctrine.
+
+In a Dhamma and discipline like that, bhikkhus, confidence in the Teacher is
+said to be rightly directed, confidence in the Dhamma is said to be rightly
+directed, fulfillment of the habits is said to be rightly directed, and dearness
+and agreeableness toward companions in the Dhamma is said to be rightly
 directed.
 
-Why is that?
-
-Because, bhikkhus, that is what happens in a Dhamma and discipline badly
-declared, badly proclaimed, not leading out, not conducive to peace, not
-declared by a fully awakened one.
-
-But the Tathāgata, bhikkhus, the arahant, the fully awakened one, claiming to
-teach the full understanding of all grasping, does rightly describe it: he
-describes the full understanding of grasping at sensuality, of grasping at
-views, of grasping at habits and observances, and of grasping at self-doctrine.
-
-Bhikkhus, in a Dhamma and discipline like that, confidence in the Teacher is
-said to be rightly directed; confidence in the Dhamma is said to be rightly
-directed; fulfillment of the precepts is said to be rightly directed; and
-fondness for companions in the Dhamma is said to be rightly directed.
-
-Why is that?
-
-Because, bhikkhus, that is what happens in a Dhamma and discipline well
-declared, well proclaimed, leading out, conducive to peace, declared by a
-fully awakened one.
+Why is that? Because that is how it is, bhikkhus, in a Dhamma and discipline
+that is well told, well proclaimed, leading out, leading to calming, and
+proclaimed by a fully awakened Buddha.
 
 ### Where They Come From
 
-And these four kinds of grasping, bhikkhus — what is their source?
-What is their origin? What are they born from? What produces them?
+And these four kinds of grasping, bhikkhus: what is their source, what is their
+origin, what are they born from, what are they produced from? Ignorant wanting
+is their source, ignorant wanting is their origin. They are born from ignorant wanting and produced from ignorant wanting.
 
-Ignorant wanting is their source, ignorant wanting is their origin; they are
-born from ignorant wanting, and ignorant wanting produces them.
+And this ignorant wanting, bhikkhus: what is its source, what is its origin,
+what is it born from, what is it produced from? Feeling is its source, feeling
+is its origin. It is born from feeling and produced from feeling.
 
-And this ignorant wanting, bhikkhus — what is its source? What is its origin?
-What is it born from? What produces it?
+And this feeling, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? Contact is its source, contact is its
+origin. It is born from contact and produced from contact.
 
-Feeling is its source, feeling is its origin; it is born from
-feeling, and feeling produces it.
+And this contact, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? The six sense gates are its source, the six sense gates are its origin. It is born from the six sense gates and produced
+from the six sense gates.
 
-And this feeling, bhikkhus — what is its source? What is its origin?
-What is it born from? What produces it?
+And these six sense gates, bhikkhus: what is their source, what is their origin,
+what are they born from, what are they produced from? Name-and-form is their
+source, name-and-form is their origin. They are born from name-and-form and
+produced from name-and-form.
 
-Contact is its source, contact is its origin; it is born from contact, and
-contact produces it.
+And this name-and-form, bhikkhus: what is its source, what is its origin, what
+is it born from, what is it produced from? Knowing is its source, knowing is its
+origin. It is born from knowing and produced from knowing.
 
-And this contact, bhikkhus — what is its source? What is its origin? What is it
-born from? What produces it?
+And this knowing, bhikkhus: what is its source, what is its origin, what is it
+born from, what is it produced from? Putting things together is its source,
+putting things together is its origin. It is born from putting things together
+and produced from putting things together.
 
-The six sense gates are its source, the six sense gates are
-its origin; it is born from the six sense gates, and the six sense gates produce it.
-
-And these six sense gates, bhikkhus — what is their source? What is
-their origin? What are they born from? What produces them?
-
-Name-and-form is their source, name-and-form is their origin; they are born
-from name-and-form, and name-and-form produces them.
-
-And this name-and-form, bhikkhus — what is its source? What is its origin? What
-is it born from? What produces it?
-
-Knowing is its source, knowing is its origin; it is born from knowing, and
-knowing produces it.
-
-And this knowing, bhikkhus — what is its source? What is its origin? What is it
-born from? What produces it?
-
-Putting things together is its source, putting things together is its origin;
-it is born from putting things together, and putting things together produces
-it.
-
-And this putting things together, bhikkhus — what is its source? What is its
-origin? What is it born from? What produces it?
-
-Ignorance is its source, ignorance is its origin; it is born from ignorance,
-and ignorance produces it.
+And this putting things together, bhikkhus: what is its source, what is its
+origin, what is it born from, what is it produced from? Ignorance is its source,
+ignorance is its origin. It is born from ignorance and produced from ignorance.
 
 ### When Ignorance Is Given Up
 
-When a bhikkhu has given up ignorance, bhikkhus, and clear knowledge has
-arisen, then with the fading of ignorance and the arising of clear knowledge
-they no longer grasp at sensuality, no longer grasp at views,
-no longer grasp at habits and observances, no longer grasp at
-self-doctrine.
+When, bhikkhus, a bhikkhu has given up ignorance and clear knowledge has arisen,
+then with the fading of ignorance and the arising of clear knowledge they do not
+grasp at sensuality, do not grasp at views, do not grasp at habits and
+observances, and do not grasp at self-doctrine. Not grasping, they are not
+agitated. Not agitated, they personally reach final nibbāna. They discern:
+'Birth is worn away, the holy life has been lived, what had to be done has been
+done, there is no more of this state of being.'"
 
-Not grasping at anything, they are not agitated. Not agitated, they
-personally reach final nibbāna.
-
-They discern: 'Birth is worn away, the holy life has been lived, what had
-to be done has been done, there is no more of this state of being.'"
-
-That is what the Buddha said. Those bhikkhus were glad and welcomed what the
+That is what the Buddha said. The bhikkhus were glad and welcomed what the
 Buddha had said.
 
-The Cūḷasīhanāda Sutta, the first, is finished.
+The first discourse is finished.
 
 <details class="reader-terms">
-<summary>Words used in this translation (29)</summary>
+<summary>Words used in this translation (31)</summary>
 <dl>
 <dt><dfn>arahant</dfn></dt>
 <dd>Someone who has completed the path and has nothing further to do. Left untranslated; &quot;saint&quot; and &quot;perfected one&quot; both mislead.</dd>
@@ -309,12 +315,16 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 <dd>This project&#x27;s rendering of &quot;dosa&quot;: I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.</dd>
 <dt><dfn>becoming</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;bhava&quot;: carrying on what you grasp into the next moment. Often translated &quot;existence&quot;.</dd>
+<dt><dfn>Bhante</dfn></dt>
+<dd>A respectful way of addressing a senior monastic, roughly &quot;venerable sir.&quot; Left untranslated because English has no natural equivalent.</dd>
 <dt><dfn>bhikkhu</dfn></dt>
 <dd>A Buddhist monk — someone who has left household life to practice full time. Left untranslated because &quot;monk&quot; carries centuries of unrelated European associations.</dd>
 <dt><dfn>bhikkhus</dfn></dt>
 <dd>Buddhist monks — those who have left household life to practice full time. The Buddha&#x27;s usual way of addressing the assembly, roughly &quot;friends&quot; in force.</dd>
 <dt><dfn>birth</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;jāti&quot;: what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.</dd>
+<dt><dfn>calming</dfn></dt>
+<dd>A settling and quieting of the mind on the way toward full release.</dd>
 <dt><dfn>confidence</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;saddhā&quot; (often translated &quot;faith&quot;): confidence that you can change, and in your ability to do so.</dd>
 <dt><dfn>contact</dfn></dt>
@@ -369,7 +379,7 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn11-culasihanada-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `1c92c255`
+- **Text last revised:** 2026-12-25 · body version `ec461c9a`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2011) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -388,9 +398,11 @@ The Cūḷasīhanāda Sutta, the first, is finished.
 *[arahant]: Someone who has completed the path and has nothing further to do. Left untranslated; "saint" and "perfected one" both mislead.
 *[aversion]: This project's rendering of "dosa": I want to smash it or get away from it. One of the three roots behind unwholesome action, alongside greed and delusion.
 *[becoming]: This project's rendering of "bhava": carrying on what you grasp into the next moment. Often translated "existence".
+*[Bhante]: A respectful way of addressing a senior monastic, roughly "venerable sir." Left untranslated because English has no natural equivalent.
 *[bhikkhu]: A Buddhist monk — someone who has left household life to practice full time. Left untranslated because "monk" carries centuries of unrelated European associations.
 *[bhikkhus]: Buddhist monks — those who have left household life to practice full time. The Buddha's usual way of addressing the assembly, roughly "friends" in force.
 *[birth]: This project's rendering of "jāti": what you have brought into being. Now you have to maintain it, though you know it will fall apart. That is why it is dissatisfying. In MN 141 the word appears once in its everyday sense, in a simile about a mother.
+*[calming]: A settling and quieting of the mind on the way toward full release.
 *[confidence]: This project's rendering of "saddhā" (often translated "faith"): confidence that you can change, and in your ability to do so.
 *[contact]: This project's rendering of "phassa" — the meeting of a sense, its object, and the knowing of it. A technical link in the dependent-arising sequence, not physical touch specifically.
 *[delusion]: This project's rendering of "moha": I want to figure it out. One of the three roots behind unwholesome action, alongside greed and aversion.

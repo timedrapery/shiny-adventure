@@ -7,7 +7,7 @@
 
 *AN 10.60, the Girimānanda Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,445 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 9 min · 1,441 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -115,16 +115,16 @@ This, Ānanda, is called the recognition of drawbacks.
 And what, Ānanda, is the recognition through abandoning?
 
 Here, Ānanda, a bhikkhu does not tolerate sensual thinking that has arisen. They
-give it up, drive it out, bring it to an end, and put it out of existence.
+give it up, dispel it, bring it to an end, and put it out of existence.
 
 They do not tolerate thinking of ill will that has arisen. They give it up,
-drive it out, bring it to an end, and put it out of existence.
+dispel it, bring it to an end, and put it out of existence.
 
-They do not tolerate thinking of harming that has arisen. They give it up, drive
-it out, bring it to an end, and put it out of existence.
+They do not tolerate thinking of harming that has arisen. They give it up,
+dispel it, bring it to an end, and put it out of existence.
 
 They do not tolerate any harmful, unwholesome qualities that arise. They give
-them up, drive them out, bring them to an end, and put them out of existence.
+them up, dispel them, bring them to an end, and put them out of existence.
 
 This, Ānanda, is called the recognition through abandoning.
 
@@ -314,7 +314,7 @@ The tenth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Dasakanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an10-60-giriminanda-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `b44a180a`
+- **Text last revised:** 2026-12-25 · body version `0cb24fa3`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%2010.60) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

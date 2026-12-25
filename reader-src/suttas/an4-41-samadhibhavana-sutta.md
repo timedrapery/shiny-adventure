@@ -7,7 +7,7 @@
 
 *AN 4.41, the Samādhibhāvanā Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 694 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 4 min · 696 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -64,9 +64,10 @@ and clearly knowing, and experience satisfaction in the body. They enter
 and remain in the third mental theme, of which the noble ones say: 'Someone
 with dynamic balance and remembering lives in satisfaction.'
 
-With the abandoning of satisfaction and dissatisfaction, and with the
-earlier ending of gladness and distress, they enter and remain in the
-fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, they enter and remain in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering.
 
 This, bhikkhus, is the development of collectedness that, when
 developed and kept developing, leads to living in satisfaction in this very
@@ -216,7 +217,7 @@ The first discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-41-samadhibhavana-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `0bd3156b`
+- **Text last revised:** 2026-12-25 · body version `97ab0a4f`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.41) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

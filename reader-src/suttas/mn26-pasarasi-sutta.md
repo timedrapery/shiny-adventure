@@ -7,7 +7,7 @@
 
 *MN 26, the Pāsarāsi Sutta — set 1, Before Any Doctrine*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,435 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 31 min · 5,437 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -612,10 +612,10 @@ satisfaction.'
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and
-dissatisfaction, and with the earlier ending of gladness and distress, a
-bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
+and with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 This bhikkhu is said to have blinded Māra, to have put out Māra's eye without
 a trace, and to have gone where the Wicked One cannot see.
@@ -800,7 +800,7 @@ The sixth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn26-pasarasi-sutta-notes.md)
-- **Text last revised:** 2026-12-24 · body version `00707322`
+- **Text last revised:** 2026-12-25 · body version `83bb11a2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2026) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

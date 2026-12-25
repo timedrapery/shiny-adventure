@@ -7,7 +7,7 @@
 
 *MN 27, the Cūḷahatthipadopama Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,176 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 18 min · 3,178 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -318,10 +318,9 @@ They enter and remain in the third mental theme, of which the noble ones say:
 This too, brahmin, is called a footprint of the Tathāgata, a place the
 Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion.
 
-Again, brahmin, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by
-dynamic balance and remembering.
+Again, brahmin, with the giving up of satisfaction and dissatisfaction, and with
+the earlier passing away of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
 Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble disciple does not yet come to a conclusion: 'The Buddha is fully awakened, the
@@ -538,7 +537,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn27-culahatthipadopama-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `4e43a934`
+- **Text last revised:** 2026-12-25 · body version `0574dd00`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2027) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

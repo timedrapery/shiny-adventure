@@ -623,11 +623,11 @@ remained in the third mental theme, of which the noble ones say: 'Someone with
 dynamic balance and remembering lives in satisfaction.' But even
 pleasant feeling like that, once it arose, did not take over my heart.
 
-"With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, I entered and remained in the fourth mental
-theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering. But even pleasant feeling like that, once it arose,
-did not take over my heart.
+"With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, I entered and remained in the fourth
+mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
+remembering. But even pleasant feeling like that, once it arose, did not take
+over my heart.
 
 ### The Three Knowledges
 

@@ -7,7 +7,7 @@
 
 *SN 51.13, the Chandasamādhi Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 740 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 5 min · 744 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -37,7 +37,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -64,7 +64,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -90,7 +90,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -117,7 +117,7 @@ not arise; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that arisen harmful, unwholesome qualities are
-abandoned; they make an effort, arouse energy, take hold of the heart, and exert
+given up; they make an effort, arouse energy, take hold of the heart, and exert
 themselves.
 
 They generate wise wanting so that unarisen wholesome qualities arise; they make
@@ -163,7 +163,7 @@ The third discourse is finished.
 
 - **Pali text:** Saṃyuttanikāya, Mahāvaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/sn51-13-chandasamadhi-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `fc402ac2`
+- **Text last revised:** 2026-12-25 · body version `56191468`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20SN%2051.13) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

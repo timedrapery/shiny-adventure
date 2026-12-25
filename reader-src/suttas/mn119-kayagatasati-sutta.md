@@ -7,7 +7,7 @@
 
 *MN 119, the Kāyagatāsati Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,495 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 25 min · 4,497 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -343,9 +343,10 @@ This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Fourth Mental Theme
 
-Again, bhikkhus, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 They sit spreading a pure and bright heart through this very body, so that no
 part of the whole body is untouched by a pure and bright heart.
@@ -631,7 +632,7 @@ The ninth discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Uparipaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn119-kayagatasati-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `6febe54c`
+- **Text last revised:** 2026-12-25 · body version `e6f7523b`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%20119) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

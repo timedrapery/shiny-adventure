@@ -7,7 +7,7 @@
 
 *MN 44, the Cūḷavedalla Sutta — set 5, Advanced and Reference Texts*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,526 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 15 min · 2,586 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -36,32 +36,33 @@ At one time the Buddha was staying near Rājagaha, in the Bamboo Grove, at the
 squirrels' feeding ground.
 
 Then Visākha the lay follower went to Dhammadinnā the bhikkhunī. He bowed to
-her and sat to one side. Once seated, he said:
+Dhammadinnā the bhikkhunī and sat down to one side. Sitting to one side, Visākha
+the lay follower said to Dhammadinnā the bhikkhunī:
 
 ### Personality
 
 "Ayye, people say, 'personality, personality.'
 
-What does the Buddha call personality, Ayye?"
+What is it, Ayye, that the Buddha calls personality?"
 
 "Friend Visākha, the Buddha calls these five grasped-at heaps personality:
 
 - the grasped-at heap of form
 - the grasped-at heap of feeling
 - the grasped-at heap of recognition
-- the grasped-at heap of putting things together
+- the grasped-at heap of putting-together activities
 - the grasped-at heap of knowing
 
 Friend Visākha, the Buddha calls these five grasped-at heaps personality."
 
-Saying, "Good, Ayye," Visākha the lay follower was glad and approved of
-Dhammadinnā the bhikkhunī's words. Then he asked her a further question:
+"Good, Ayye," Visākha the lay follower said. He was glad and welcomed what
+Dhammadinnā the bhikkhunī had said, and he asked her a further question:
 
 ### The Origin of Personality
 
 "Ayye, people say, 'the origin of personality, the origin of personality.'
 
-What does the Buddha call the origin of personality?"
+What is it, Ayye, that the Buddha calls the origin of personality?"
 
 "Friend Visākha, it is that ignorant wanting that leads to renewed becoming,
 accompanied by relishing and passion, delighting here and there, that is:
@@ -76,7 +77,7 @@ This, friend Visākha, is what the Buddha calls the origin of personality."
 
 "Ayye, people say, 'the quenching of personality, the quenching of personality.'
 
-What does the Buddha call the quenching of personality?"
+What is it, Ayye, that the Buddha calls the quenching of personality?"
 
 "Friend Visākha, it is the complete fading and quenching of that very ignorant wanting: giving it up, relinquishing it, freedom, non-attachment.
 
@@ -87,8 +88,8 @@ This, friend Visākha, is what the Buddha calls the quenching of personality."
 "Ayye, people say, 'the method of practice leading to the quenching of
 personality, the method of practice leading to the quenching of personality.'
 
-What does the Buddha call the method of practice leading to the quenching of
-personality?"
+What is it, Ayye, that the Buddha calls the method of practice leading to the
+quenching of personality?"
 
 "Friend Visākha, it is just this noble eightfold path:
 
@@ -106,58 +107,58 @@ the quenching of personality."
 
 ### Grasping
 
-"Is grasping the same as the five grasped-at heaps, Ayye, or is it
-separate from them?"
+"Is grasping the same as the five grasped-at heaps, Ayye, or is it separate from
+them?"
 
-"Friend Visākha, grasping is not the same as the five grasped-at heaps,
-nor is it separate from them.
+"Friend Visākha, grasping is not the same as the five grasped-at heaps, nor is
+it separate from them.
 
-The desire and passion in regard to the five grasped-at heaps: that is the
-grasping there."
+The desire and passion for the five grasped-at heaps: that is the grasping
+there."
 
 ### Personality Belief
 
 "But, Ayye, how does personality belief come to be?"
 
-"Friend Visākha, an unlearned ordinary person, someone who has not seen the
-noble ones, who is unskilled and untrained in the noble Dhamma, someone who has
-not seen true persons, who is unskilled and untrained in the true person's
-Dhamma, regards form as self, or self as having form, or form as in self, or
-self as in form.
+"Friend Visākha, an unlearned ordinary person, who has not seen the noble ones,
+who is unskilled and untrained in the noble Dhamma, who has not seen good
+people, who is unskilled and untrained in the good person's Dhamma, regards form
+as self, or self as having form, or form as in self, or self as in form.
 
-That person regards feeling as self, or self as having feeling, or feeling as
-in self, or self as in feeling.
+They regard feeling as self, or self as having feeling, or feeling as in self,
+or self as in feeling.
 
-That person regards recognition as self, or self as having recognition, or
-recognition as in self, or self as in recognition.
+They regard recognition as self, or self as having recognition, or recognition
+as in self, or self as in recognition.
 
-That person regards putting things together as self, or self as having putting things together, or putting things together as in self, or self as in putting things together.
+They regard putting-together activities as self, or self as having
+putting-together activities, or putting-together activities as in self, or self
+as in putting-together activities.
 
-That person regards knowing as self, or self as having knowing, or knowing as
-in self, or self as in knowing.
+They regard knowing as self, or self as having knowing, or knowing as in self,
+or self as in knowing.
 
 This, friend Visākha, is how personality belief comes to be."
 
 "But, Ayye, how does personality belief not come to be?"
 
-"Friend Visākha, a learned noble disciple, someone who has seen the noble ones,
-who is skilled and trained in the noble Dhamma, someone who has seen true
-persons, who is skilled and trained in the true person's Dhamma, does not
-regard form as self, or self as having form, or form as in self, or self as in
-form.
+"Friend Visākha, a learned noble disciple, who has seen the noble ones, who is
+skilled and trained in the noble Dhamma, who has seen good people, who is
+skilled and trained in the good person's Dhamma, does not regard form as self,
+or self as having form, or form as in self, or self as in form.
 
-That disciple does not regard feeling as self, or self as having feeling, or
-feeling as in self, or self as in feeling.
+They do not regard feeling as self, or self as having feeling, or feeling as in
+self, or self as in feeling.
 
-That disciple does not regard recognition as self, or self as having
-recognition, or recognition as in self, or self as in recognition.
+They do not regard recognition as self, or self as having recognition, or
+recognition as in self, or self as in recognition.
 
-That disciple does not regard putting things together as self, or self as
-having putting things together, or putting things together as in self, or self
-as in putting things together.
+They do not regard putting-together activities as self, or self as having
+putting-together activities, or putting-together activities as in self, or self
+as in putting-together activities.
 
-That disciple does not regard knowing as self, or self as having knowing, or
-knowing as in self, or self as in knowing.
+They do not regard knowing as self, or self as having knowing, or knowing as in
+self, or self as in knowing.
 
 This, friend Visākha, is how personality belief does not come to be."
 
@@ -185,18 +186,18 @@ noble eightfold path included within the three heaps?"
 
 "Friend Visākha, the three heaps are not included within the noble eightfold path. Rather, the noble eightfold path is included within the three heaps.
 
-Right speech, right action, and right livelihood are included within the
-habits heap.
+Right speech, right action, and right livelihood are included within the habits
+heap.
 
-Right effort, right remembering, and right collectedness are included
-within the collectedness heap.
+Right effort, right remembering, and right collectedness are included within the
+collectedness heap.
 
 Right view and right attitude are included within the discernment heap."
 
 ### Collectedness
 
-"Ayye, what is collectedness? What things are signs of collectedness?
-What things are its equipment? What is the development of collectedness?"
+"Ayye, what is collectedness? What things are signs of collectedness? What
+things are its equipment? What is the development of collectedness?"
 
 "Friend Visākha, directness of the heart is collectedness.
 
@@ -204,7 +205,7 @@ The four establishments of remembering are signs of collectedness.
 
 The four right exertions are its equipment.
 
-The repetition, development, and making-much of these same things is the
+The practicing, developing, and cultivating of these same things is the
 development of collectedness here."
 
 ### Three Ways of Putting Together
@@ -217,8 +218,8 @@ development of collectedness here."
 - what puts speech together
 - what puts the heart together"
 
-"Ayye, what puts the body together? What puts speech together? What puts
-the heart together?"
+"Ayye, what puts the body together? What puts speech together? What puts the
+heart together?"
 
 "Friend Visākha, in-breathing and out-breathing are what puts the body together.
 
@@ -230,66 +231,64 @@ Recognition and feeling are what puts the heart together."
 are thinking and pondering what puts speech together? Why are recognition and
 feeling what puts the heart together?"
 
-"Friend Visākha, in-breathing and out-breathing are bodily things, bound up
-with the body. That is why in-breathing and out-breathing are what puts
-the body together.
+"Friend Visākha, in-breathing and out-breathing are bodily things, bound up with
+the body. That is why in-breathing and out-breathing are what puts the body
+together.
 
-First a person thinks and ponders, and afterward they break into speech. That
-is why thinking and pondering are what puts speech together.
+First a person thinks and ponders, and afterward they break into speech. That is
+why thinking and pondering are what puts speech together.
 
-Recognition and feeling are mental things, bound up with the heart.
-That is why recognition and feeling are what puts the heart together."
+Recognition and feeling are mental things, bound up with the heart. That is why
+recognition and feeling are what puts the heart together."
 
 ### Attainment of Quenching
 
-"Ayye, how does the attainment of quenching of recognition and feeling
-come to be?"
+"Ayye, how does the attainment of quenching of recognition and feeling come to
+be?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of quenching of
-recognition and feeling, it does not occur:
+recognition and feeling, there is no thought like this:
 
-'I will enter the attainment of quenching of recognition and feeling,'
-or 'I am entering the attainment of quenching of recognition and feeling,' or
-'I have entered the attainment of quenching of recognition and
-feeling.'
+'I will enter the attainment of quenching of recognition and feeling,' or 'I am
+entering the attainment of quenching of recognition and feeling,' or 'I have
+entered the attainment of quenching of recognition and feeling.'
 
-Rather, that bhikkhu's heart has already been developed in such a way
-that it leads to that state."
+Rather, that bhikkhu's heart has already been developed in such a way that it
+leads to that state."
 
 "Ayye, for a bhikkhu entering the attainment of quenching of recognition and
-feeling, which things are quenched first: what puts the body together, what
-puts speech together, or what puts the heart together?"
+feeling, which things cease first: what puts the body together, what puts speech
+together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu entering the attainment of quenching of
-recognition and feeling, what puts speech together is quenched first, then
-what puts the body together, then what puts the heart together."
+recognition and feeling, what puts speech together ceases first, then what puts
+the body together, then what puts the heart together."
 
 "Ayye, how does emergence from the attainment of quenching of recognition and
 feeling come to be?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
-recognition and feeling, it does not occur:
+recognition and feeling, there is no thought like this:
 
-'I will emerge from the attainment of quenching of recognition and feeling,'
-or 'I am emerging from the attainment of quenching of recognition
-and feeling,' or 'I have emerged from the attainment of quenching of
-recognition and feeling.'
+'I will emerge from the attainment of quenching of recognition and feeling,' or
+'I am emerging from the attainment of quenching of recognition and feeling,' or
+'I have emerged from the attainment of quenching of recognition and feeling.'
 
-Rather, that bhikkhu's heart has already been developed in such a way
-that it leads to that state."
+Rather, that bhikkhu's heart has already been developed in such a way that it
+leads to that state."
 
 "Ayye, for a bhikkhu emerging from the attainment of quenching of recognition
-and feeling, which things arise first: what puts the body together, what
-puts speech together, or what puts the heart together?"
+and feeling, which things arise first: what puts the body together, what puts
+speech together, or what puts the heart together?"
 
 "Friend Visākha, for a bhikkhu emerging from the attainment of quenching of
 recognition and feeling, what puts the heart together arises first, then what
 puts the body together, then what puts speech together."
 
-"Ayye, how many contacts touch a bhikkhu who has emerged from the attainment
-of quenching of recognition and feeling?"
+"Ayye, how many kinds of contact touch a bhikkhu who has emerged from the
+attainment of quenching of recognition and feeling?"
 
-"Friend Visākha, three contacts touch a bhikkhu who has emerged from the
+"Friend Visākha, three kinds of contact touch a bhikkhu who has emerged from the
 attainment of quenching of recognition and feeling:
 
 - emptiness contact
@@ -297,12 +296,12 @@ attainment of quenching of recognition and feeling:
 - wishless contact"
 
 "Ayye, for a bhikkhu who has emerged from the attainment of quenching of
-recognition and feeling, toward what is the heart inclined,
-sloping, and leaning?"
+recognition and feeling, toward what is the heart inclined, sloping, and
+leaning?"
 
-"Friend Visākha, for a bhikkhu who has emerged from the attainment of
-quenching of recognition and feeling, the heart is inclined to
-seclusion, slopes to seclusion, and leans to seclusion."
+"Friend Visākha, for a bhikkhu who has emerged from the attainment of quenching
+of recognition and feeling, the heart is inclined to seclusion, slopes to
+seclusion, and leans to seclusion."
 
 ### Three Kinds of Feeling
 
@@ -330,14 +329,14 @@ dissatisfying? In what way is unpleasant feeling satisfying, and in what way is
 it dissatisfying? In what way is feeling that is neither unpleasant nor pleasant
 satisfying, and in what way is it dissatisfying?"
 
-"Friend Visākha, pleasant feeling is satisfying while it stays and
-dissatisfying when it changes.
+"Friend Visākha, pleasant feeling is satisfying while it stays and dissatisfying
+when it changes.
 
 Unpleasant feeling is dissatisfying while it stays and satisfying when it
 changes.
 
-Mixed feeling is satisfying when there is knowledge and dissatisfying when
-there is no knowledge."
+Feeling that is neither unpleasant nor pleasant is satisfying when there is
+knowledge and dissatisfying when there is no knowledge."
 
 ### Feeling and Underlying Tendencies
 
@@ -345,8 +344,8 @@ there is no knowledge."
 underlying tendency lies underneath unpleasant feeling? What underlying tendency
 lies underneath feeling that is neither unpleasant nor pleasant?"
 
-"Friend Visākha, the underlying tendency toward passion lies underneath
-pleasant feeling.
+"Friend Visākha, the underlying tendency toward passion lies underneath pleasant
+feeling.
 
 The underlying tendency toward resistance lies underneath unpleasant feeling.
 
@@ -362,33 +361,34 @@ underneath every pleasant feeling. The underlying tendency toward resistance
 does not lie underneath every unpleasant feeling. The underlying tendency toward
 ignorance does not lie underneath every feeling that is neither unpleasant nor pleasant."
 
-"Ayye, what should be abandoned in relation to pleasant feeling? What should be
-abandoned in relation to unpleasant feeling? What should be abandoned in
-relation to feeling that is neither unpleasant nor pleasant?"
+"Ayye, what should be given up in relation to pleasant feeling? What should be
+given up in relation to unpleasant feeling? What should be given up in relation
+to feeling that is neither unpleasant nor pleasant?"
 
-"Friend Visākha, the underlying tendency toward passion should be abandoned in
+"Friend Visākha, the underlying tendency toward passion should be given up in
 relation to pleasant feeling.
 
-The underlying tendency toward resistance should be abandoned in relation to
+The underlying tendency toward resistance should be given up in relation to
 unpleasant feeling.
 
-The underlying tendency toward ignorance should be abandoned in relation to
+The underlying tendency toward ignorance should be given up in relation to
 feeling that is neither unpleasant nor pleasant."
 
-"Ayye, should the underlying tendency toward passion be abandoned in relation to
+"Ayye, should the underlying tendency toward passion be given up in relation to
 every pleasant feeling? Should the underlying tendency toward resistance be
-abandoned in relation to every unpleasant feeling? Should the underlying tendency toward ignorance be abandoned in relation to every feeling that is neither unpleasant nor pleasant?"
+given up in relation to every unpleasant feeling? Should the underlying tendency
+toward ignorance be given up in relation to every feeling that is neither unpleasant nor pleasant?"
 
-"No, friend Visākha. The underlying tendency toward passion should not be
-abandoned in relation to every pleasant feeling. The underlying tendency toward
-resistance should not be abandoned in relation to every unpleasant feeling. The
-underlying tendency toward ignorance should not be abandoned in relation to
-every feeling that is neither unpleasant nor pleasant.
+"No, friend Visākha. The underlying tendency toward passion should not be given
+up in relation to every pleasant feeling. The underlying tendency toward
+resistance should not be given up in relation to every unpleasant feeling. The
+underlying tendency toward ignorance should not be given up in relation to every
+feeling that is neither unpleasant nor pleasant.
 
 Friend Visākha, quite secluded from sensuality, secluded from unwholesome
 things, a bhikkhu enters and remains in the first mental theme, with thinking and pondering, and with joy and satisfaction born of seclusion.
 
-Through that, they abandon passion, and the underlying tendency toward passion
+Through that, they give up passion, and the underlying tendency toward passion
 does not lie there.
 
 Friend Visākha, a bhikkhu reflects:
@@ -396,18 +396,17 @@ Friend Visākha, a bhikkhu reflects:
 'When will I enter and remain in that field which the noble ones now enter and
 remain in?'
 
-As they set up longing for unsurpassed releases, distress arises with longing
-as condition.
+As they set up longing for the unsurpassed releases in this way, distress arises
+with longing as condition.
 
-Through that, they abandon resistance, and the underlying tendency toward
+Through that, they give up resistance, and the underlying tendency toward
 resistance does not lie there.
 
-Friend Visākha, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by
-dynamic balance and remembering.
+Friend Visākha, with the giving up of satisfaction and dissatisfaction, and with
+the earlier passing away of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
 
-Through that, they abandon ignorance, and the underlying tendency toward
+Through that, they give up ignorance, and the underlying tendency toward
 ignorance does not lie there."
 
 ### Counterparts
@@ -441,37 +440,37 @@ ignorance does not lie there."
 "You have gone too far with the question, friend Visākha. You could not grasp
 the limit of questions.
 
-Friend Visākha, the holy life is grounded in nibbāna, directed to
-nibbāna, and completed in nibbāna.
+Friend Visākha, the holy life is grounded in nibbāna, directed to nibbāna, and
+completed in nibbāna.
 
-If you wish, friend Visākha, you should go to the Buddha and ask him about
-this matter. You should remember it just as the Buddha answers."
+If you wish, friend Visākha, you should go to the Buddha and ask him about this
+matter. As the Buddha answers you, so you should remember it."
 
 ### The Buddha Confirms Dhammadinnā
 
-Then Visākha the lay follower was glad and approved of Dhammadinnā the
-bhikkhunī's words. He rose from his seat, bowed to her, and respectfully
-circled her, keeping her to his right. Then he went to the Buddha, bowed, and
-sat to one side.
+Then Visākha the lay follower was glad and welcomed what Dhammadinnā the
+bhikkhunī had said. He got up from his seat, bowed to Dhammadinnā the bhikkhunī,
+and walked around her with his right side toward her. Then he went to the
+Buddha, bowed, and sat down to one side.
 
-Once seated, he recounted his whole conversation with Dhammadinnā the
-bhikkhunī.
+Sitting to one side, Visākha the lay follower told the Buddha the whole of the
+conversation he had had with Dhammadinnā the bhikkhunī.
 
-When this was said, the Buddha said to him:
+When this was said, the Buddha said to Visākha the lay follower:
 
-"Dhammadinnā the bhikkhunī is wise, Visākha. Dhammadinnā the bhikkhunī has
-great discernment.
+"Dhammadinnā the bhikkhunī is wise, Visākha. Dhammadinnā the bhikkhunī has great
+discernment, Visākha.
 
-If you had asked me about this matter, I would have answered it in exactly the
-same way that Dhammadinnā the bhikkhunī answered it.
+If you had asked me about this matter, Visākha, I too would have answered it in
+just the way that Dhammadinnā the bhikkhunī answered it.
 
-That is its meaning. Remember it like this."
+That is what it means, and that is how you should remember it."
 
 That is what the Buddha said.
 
-Visākha the lay follower was satisfied and welcomed what the Buddha had said.
+Visākha the lay follower was glad and welcomed what the Buddha had said.
 
-The Cūḷavedalla Sutta, the fourth discourse, is finished.
+The fourth discourse is finished.
 
 <details class="reader-terms">
 <summary>Words used in this translation (58)</summary>
@@ -554,8 +553,8 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 <dd>The five grasped-at heaps taken as who you are.</dd>
 <dt><dfn>personality belief</dfn></dt>
 <dd>Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.</dd>
-<dt><dfn>putting things together</dfn></dt>
-<dd>This project&#x27;s rendering of &quot;saṅkhāra&quot;: putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say &quot;formations&quot; or &quot;fabrications&quot;.</dd>
+<dt><dfn>putting-together activities</dfn></dt>
+<dd>This project&#x27;s rendering of &quot;saṅkhārā&quot; (often translated &quot;mental formations&quot;) — the mind&#x27;s constructing and assembling activity, one of the five heaps.</dd>
 <dt><dfn>quenching</dfn></dt>
 <dd>This project&#x27;s rendering of &quot;nirodha&quot;: the going out of dissatisfaction and its causes, as a fire goes out and cools.</dd>
 <dt><dfn>recognition</dfn></dt>
@@ -600,7 +599,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn44-culavedalla-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `e95ff858`
+- **Text last revised:** 2026-12-25 · body version `fc1efa9e`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2044) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
@@ -655,7 +654,7 @@ The Cūḷavedalla Sutta, the fourth discourse, is finished.
 *[passion]: This project's rendering of "rāga": I want to get it.
 *[personality]: The five grasped-at heaps taken as who you are.
 *[personality belief]: Believing you are your personality: a limited life script. Off the script we rely on habits and observances; throwing both away brings great doubt. The first of the fetters, the bondage that ties you up.
-*[putting things together]: This project's rendering of "saṅkhāra": putting things together, making things up. It names the activity and also what the activity assembles; context shows which. Other translations often say "formations" or "fabrications".
+*[putting-together activities]: This project's rendering of "saṅkhārā" (often translated "mental formations") — the mind's constructing and assembling activity, one of the five heaps.
 *[quenching]: This project's rendering of "nirodha": the going out of dissatisfaction and its causes, as a fire goes out and cools.
 *[recognition]: This project's rendering of "saññā" (often translated "perception") — the mind's act of identifying and labeling what it encounters.
 *[remembering]: This project's rendering of "sati" (often translated "mindfulness"): remembering the Dhamma, keeping it in mind, and remembering to practice correctly right here, right now.

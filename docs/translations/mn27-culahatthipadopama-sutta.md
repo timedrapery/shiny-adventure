@@ -318,10 +318,10 @@ This too, brahmin, is called a footprint of the Tathāgata, a place the
 Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble
 disciple does not yet come to a conclusion.
 
-Again, brahmin, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by
-dynamic balance and remembering.
+Again, brahmin, with the giving up of satisfaction and dissatisfaction, and with
+the earlier passing away of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
+balance and remembering.
 
 This too, brahmin, is called a footprint of the Tathāgata, a place the
 Tathāgata has brushed against, a mark the Tathāgata has scored. But the noble

@@ -7,7 +7,7 @@
 
 *DN 2, the Sāmaññaphala Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,957 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 39 min · 6,959 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -703,10 +703,9 @@ life, better and finer than the former ones.
 
 ### The Fourth Mental Theme
 
-With the abandoning of satisfaction and dissatisfaction, and with the earlier
-ending of gladness and distress, a bhikkhu enters and remains in the fourth
-mental theme, neither unpleasant nor pleasant, purified by dynamic balance and
-remembering.
+With the giving up of satisfaction and dissatisfaction, and with the earlier
+passing away of gladness and distress, a bhikkhu enters and remains in the
+fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 They sit suffusing this very body with a pure and bright heart, so that no part
 of the whole body remains untouched by a pure and bright heart.
@@ -1156,7 +1155,7 @@ Buddha had said.
 
 - **Pali text:** Dīghanikāya, Sīlakkhandhavaggapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/dn2-samannaphala-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `47add48d`
+- **Text last revised:** 2026-12-25 · body version `2c4ada3c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20DN%202) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

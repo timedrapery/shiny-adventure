@@ -191,8 +191,8 @@ arising of putting-together activities. Such are the vanishing of
 putting-together activities. Such is knowing. Such is the arising of knowing.
 Such is the vanishing of knowing.' So I say that the Tathāgata is released by
 not grasping, through the wearing away, fading, quenching, giving up, and
-letting go of all conceivings, all agitations, and all underlying tendencies to
-I-making, mine-making, and conceit."
+letting go of all conceivings, all agitations, and all underlying tendencies
+toward I-making, mine-making, and conceit."
 
 ### Where Does He Reappear?
 
@@ -392,7 +392,7 @@ The second discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn72-aggivaccha-sutta-notes.md)
-- **Text last revised:** 2026-12-20 · body version `0f1be246`
+- **Text last revised:** 2026-12-25 · body version `11ef1352`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2072) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

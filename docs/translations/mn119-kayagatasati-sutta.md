@@ -339,10 +339,10 @@ This too, bhikkhus, is how a bhikkhu develops kāyagatā sati.
 
 ### The Fourth Mental Theme
 
-Again, bhikkhus, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic
-balance and remembering.
+Again, bhikkhus, with the giving up of satisfaction and dissatisfaction, and
+with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 They sit spreading a pure and bright heart through this very body, so that no
 part of the whole body is untouched by a pure and bright heart.

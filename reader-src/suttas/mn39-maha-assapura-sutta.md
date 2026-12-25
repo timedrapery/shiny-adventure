@@ -7,7 +7,7 @@
 
 *MN 39, the Mahā-Assapura Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,355 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 19 min · 3,357 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -347,10 +347,10 @@ In the same way, bhikkhus, a bhikkhu drenches, saturates, fills, and spreads
 this very body with satisfaction free of joy, so that no part of the whole
 body goes undrenched with satisfaction free of joy.
 
-Furthermore, bhikkhus, with the abandoning of satisfaction and
-dissatisfaction, and with the earlier ending of gladness and distress, a
-bhikkhu enters and remains in the fourth mental theme, neither unpleasant nor
-pleasant, purified by dynamic balance and remembering.
+Furthermore, bhikkhus, with the giving up of satisfaction and dissatisfaction,
+and with the earlier passing away of gladness and distress, a bhikkhu enters and
+remains in the fourth mental theme, neither unpleasant nor pleasant, purified by
+dynamic balance and remembering.
 
 They sit suffusing this very body with a pure, bright heart, so that no
 part of the whole body goes unsuffused with a pure, bright heart.
@@ -581,7 +581,7 @@ The Greater Discourse at Assapura is finished.
 
 - **Pali text:** Majjhimanikāya, Mūlapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn39-maha-assapura-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `44aaa4a4`
+- **Text last revised:** 2026-12-25 · body version `239185d2`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2039) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

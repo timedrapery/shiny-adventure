@@ -70,10 +70,10 @@ in satisfaction'.
 discipline, Cunda, these are not called self-effacement. In the noble discipline
 they are called pleasant abidings in this very life.
 
-"It is possible, Cunda, that some bhikkhu here, with the abandoning of
-satisfaction and dissatisfaction, and with the earlier ending of gladness and
-distress, might enter and remain in the fourth mental theme, neither unpleasant
-nor pleasant, purified by dynamic balance and remembering.
+"It is possible, Cunda, that some bhikkhu here, with the giving up of
+satisfaction and dissatisfaction, and with the earlier passing away of gladness
+and distress, might enter and remain in the fourth mental theme, neither
+unpleasant nor pleasant, purified by dynamic balance and remembering.
 
 "They might think: 'I am living by self-effacement.' But in the noble
 discipline, Cunda, these are not called self-effacement. In the noble discipline

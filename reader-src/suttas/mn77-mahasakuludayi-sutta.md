@@ -7,7 +7,7 @@
 
 *MN 77, the Mahāsakuludāyi Sutta — set 3, Learning to Look at Your Own Mind*
 
-<p class="reading-meta"><strong>Reading time:</strong> about 34 min · 6,094 words</p>
+<p class="reading-meta"><strong>Reading time:</strong> about 34 min · 6,096 words</p>
 
 [Skip to the translation](#translation){ .reader-skip-link }
 
@@ -511,12 +511,11 @@ drenched, steeped, filled, and suffused by cool water, so that no part of
 them remains untouched by cool water. In the same way, a bhikkhu drenches,
 steeps, fills, and suffuses this very body with satisfaction free of joy.
 
-Again, Udāyī, with the abandoning of satisfaction and dissatisfaction, and
-with the earlier ending of gladness and distress, a bhikkhu enters and remains
-in the fourth mental theme, neither unpleasant nor pleasant, purified by
-dynamic balance and remembering. They sit suffusing this very body with a
-pure and bright heart, so that no part of the whole body remains untouched by
-a pure and bright heart.
+Again, Udāyī, with the giving up of satisfaction and dissatisfaction, and with
+the earlier passing away of gladness and distress, a bhikkhu enters and remains
+in the fourth mental theme, neither unpleasant nor pleasant, purified by dynamic balance and remembering. They sit suffusing this very body with a pure and
+bright heart, so that no part of the whole body remains untouched by a pure and
+bright heart.
 
 It is like a person sitting wrapped from head to foot in a white cloth, so
 that no part of the whole body remains uncovered by the white cloth. In the
@@ -871,7 +870,7 @@ The seventh discourse is finished.
 
 - **Pali text:** Majjhimanikāya, Majjhimapaṇṇāsapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/mn77-mahasakuludayi-sutta-notes.md)
-- **Text last revised:** 2026-12-22 · body version `a24ec9f7`
+- **Text last revised:** 2026-12-25 · body version `1d1bcfa9`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20MN%2077) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>
