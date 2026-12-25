@@ -9,6 +9,9 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of MN 10 as segmented in SuttaCentral's
   Bilara data.
+- Source check, 2026-12-25: the Pali text of MN 10 in the Chaṭṭha Saṅgāyana
+  edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
+  `scripts/vri_source.py`. 3,796 Pali words.
 - Control surface: the repository's current term policy, especially
   `satipaṭṭhāna`, `sati`, `sampajañña`, `kāya`, `vedanā`, `citta`, `dhamma`,
   `ajjhatta`, `bahiddha`, `nīvaraṇa`, `bojjhaṅga`, `ariyasacca`, `upādāna`,
@@ -19,17 +22,15 @@ source-audit calls, and edition notes that govern it.
 
 ## Governing Decisions
 
-- `Satipaṭṭhāna` is rendered `Establishment of Sati` in the title and
-  `establishment of sati` in the body.
+- `Satipaṭṭhāna` is rendered `establishment of remembering`.
 - `sati` remains `remembering`.
 - `sampajañña` remains `clear knowing`.
-- `vedanā` remains `feeling`, and the third register is rendered
-  `mixed feeling`.
+- `vedanā` remains `feeling`, and the third kind is `feeling that is neither
+  unpleasant nor pleasant`, as the Pali says.
 - `citta` remains `heart`.
-- `dhamma` remains untranslated in `dhammānupassanā`.
-- The five `nīvaraṇa` members follow the current repo family language:
-  `sensual desire`, `ill will`, `sloth and torpor`,
-  `restlessness and worry`, and `doubt`.
+- `dhamma` is `thing` in `dhammānupassanā`: `observing things among things`.
+- The five `nīvaraṇa` members are five kinds of thinking: wishful, angry,
+  depressive, anxious, and doubtful.
 - The opening `ekāyano ayaṁ ... maggo` line is governed here as `direct path`,
   not as an uncontrolled `the only way` slogan.
 - The MN 10 opening line and the repeated practical qualifier line are now
@@ -38,7 +39,7 @@ source-audit calls, and edition notes that govern it.
 ## Re-audit Calls
 
 - `so satova assasati satova passasati` is aligned with the current MN 118
-  handling: `One breathes in remembering the Dhamma; one breathes out
+  handling: `They breathe in remembering the Dhamma; they breathe out
   remembering the Dhamma.` That shared breathing-side line now has its own
   governed phrase record, so MN 10 and MN 118 can stay synchronized by live
   policy rather than by document-local memory.
@@ -51,28 +52,28 @@ source-audit calls, and edition notes that govern it.
   versus objective or as self versus other.
 - `'Atthi kāyo'ti ... anissito ca viharati, na ca kiñci loke upādiyati` is
   handled as a practical anchor: `'There is body,' just enough for knowing and
-  for remembering ... does not grasp at anything in the world.` It is
-  not treated as a metaphysical existence statement.
+  for remembering ... do not grasp at anything in the world.` It is not treated
+  as a metaphysical existence statement.
 - The citta-state list now uses `contracted / scattered`, `expanded /
-  unexpanded`, `surpassable / unsurpassable`, `unified / ununified`, and
+  unexpanded`, `surpassable / unsurpassable`, `collected / uncollected`, and
   `released / unreleased`. Those choices fit the current house voice, but they
   are still more translation-local than the stronger cluster-governed families.
-- `dhammesu dhammānupassī viharati` remains `one remains observing dhammas
-  among dhammas`, in line with the current `dhamma` record.
-- `upādāna` force in the refrain ending is carried through as `does not grasp at
+- `dhammesu dhammānupassī viharati` is `they remain observing things among
+  things`, in line with the current `dhamma` record.
+- `upādāna` force in the refrain ending is carried through as `do not grasp at
   anything in the world`, not generic non-attachment rhetoric.
 
 ## Practice Clarifications
 
 - This edition does not treat MN 10 as a discourse about bare attention,
   passive noting, or technique collection.
-- It is handled as a structured training in remembering and clear knowing
-  across body, feeling, heart, and dhammas.
+- It is handled as a structured training in remembering and clear knowing across
+  body, feeling, heart, and things.
 - The body branch is not isolated from MN 118. The breathing subsection is
   translated so the family relation remains visible.
-- The dhamma branch is not reduced to doctrinal study. The discourse keeps the
-  hindrances, grasped-at heaps, sense fields, awakening factors, and noble truths
-  inside active observation and discernment.
+- The branch on things is not reduced to doctrinal study. The discourse keeps
+  the hindrances, grasped-at heaps, sense fields, awakening factors, and noble
+  truths inside active observation and discernment.
 - The closing fruit formula is kept plain and practical rather than inflated
   into attainment rhetoric.
 
@@ -82,11 +83,9 @@ source-audit calls, and edition notes that govern it.
   as a study text.
 - Those headings are editorial aids, not claims that such headings stand in
   the root text itself.
-- The first full refrain in each major branch is laid out in full.
-- Later formally identical refrains are compacted with bracketed refrain cues
-  once the governing pattern is fully clear.
-- The charnel-ground sequence is deliberately compacted into a readable staged
-  list rather than repeated line by line.
+- Every refrain is laid out in full each time it occurs, also where the printed
+  Pali shortens it with `…pe…`.
+- The nine charnel-ground reflections stand one by one, as in the Pali.
 
 ## Next Refinement Areas
 
@@ -136,19 +135,65 @@ source-audit calls, and edition notes that govern it.
 Lower-case `dhamma` now reads `thing` and `dhammas` and `phenomena` read `things` ("All things are not-self", "observing things among things"); `Dhamma` with a capital (reality, the teaching, the Dhamma eye, a Dhamma exposition, the refuge) stays. This follows the December 2026 house term decisions (docs/house-term-decisions-2026-12.md) and replaces the earlier wording recorded above where they conflict.
 Word slips fixed under the December 2026 house term decisions (docs/house-term-decisions-2026-12.md): `kusala` and `akusala` read `wholesome` and `unwholesome` in place of `skillful` and `unskillful`; `saddhā` reads `confidence` in place of `faith`; `moha` reads `delusion` in place of `confusion`; `ottappa` reads `moral caution` in place of `concern`; `kamma` reads `action` in place of `kamma` or `deed`; `appamāda` and `pamāda` read `heedful` and `heedless` in place of `diligent` and `negligent`; and `anariya` reads `not noble` in place of `ignoble`.
 
+## Source Check and Wording Revision: 2026-12-25
+
+- Every sentence was compared with the Chaṭṭha Saṅgāyana text. The earlier
+  version gave the four noble truths in four lines, used bracketed cues in place
+  of six refrains, and had one refrain for all nine charnel-ground reflections.
+  It now says everything the Pali says.
+- The four noble truths are explained in full, as the VRI text of this discourse
+  does: birth to despair defined one by one, the five things that are not gained
+  by wishing, the sixty places in the world where ignorant wanting arises and
+  settles and where it is given up and ceases, and each factor of the path. The
+  definitions share the wording of MN 141.
+- The full refrain closes every section. Bracketed cues such as `[The same body
+  refrain follows here]` are gone, and the line `This too, bhikkhus, is how a
+  bhikkhu remains observing the body in relation to the body` is back wherever
+  the Pali has it.
+- The nine charnel-ground reflections stand one by one, each with its own
+  reflection and refrain. They had been one list. The herons, tigers, and
+  leopards are back among the animals, and the thirteen scattered bones are
+  named.
+- `apagatamaṃsalohitaṃ` is `without flesh and blood`. It had been `bloodless`.
+- The second list of the parts of the body, the six pairs of sense gates and
+  sense fields, the seven awakening factors, and the times from seven years down
+  to seven days are written out. The Pali shortens some of these with `…pe…`.
+- Each act of clear knowing and each act of discerning has its own sentence,
+  because the Pali repeats the verb each time.
+- The grains are `hill rice, rice in the husk, mung beans, black gram, sesame
+  seeds, and husked rice`. `Māsa` had been `peas`, and `vīhi` and `taṇḍula` had
+  both been rice grains.
+- `Iti rūpaṃ, iti rūpassa samudayo` is `Such is form. Such is the arising of
+  form`, the wording of AN 4.41 and MN 122.
+- In the four truths, `samudaya` is `origin`, its governed rendering. It had
+  been `arising`.
+- `Iti` before the refrain is `In this way`. It had been `Then`, which made the
+  refrain sound like a later step.
+- `Diṭṭheva dhamme` is `in this very life`, and `sati vā upādisese anāgāmitā` is
+  `if there is a remainder, the state of a non-returner`.
+- `Bhikkhus` is back wherever the Buddha says it.
+- `Loke piyarūpaṃ sātarūpaṃ` is new here: `delightful and pleasant in the
+  world`. `Piyarūpa` is already `delightful` in SN 47.6 and AN 6.63.
+- The closing lines of the sections (`The section on breathing is finished`) and
+  of the discourse are translated. The VRI text calls the discourse the
+  Mahāsatipaṭṭhāna Sutta. The summary verse for the chapter is not translated.
+
 ## Readability Review
 
 - Standard: `plain-english-v1`
 - Status: `provisional`
-- Review result: the feeling examples and dhamma-subsection questions
-  now keep one clear subject from action to action; the four establishments,
-  internal/external contrasts, and recurring observation refrains remain
-  intact.
+- Review result: the four establishments, the internal and external contrasts,
+  and the full refrains keep the spoken rhythm of the Pali; every question is
+  answered before the next one is asked, and headings mark each section, so a
+  reader can go straight to one practice.
 - Governed wording left unchanged: `remembering the Dhamma` in the breathing
-  formula and `observing dhammas among dhammas` remain shared policy choices,
-  even where a newcomer may initially find them unfamiliar.
-- Automated governance review: complete; the full repository verification
-  suite passed on 2026-08-22.
+  formula and `observing things among things` remain shared policy choices, even
+  where a newcomer may initially find them unfamiliar.
+- Source check, 2026-12-25: complete; every sentence was compared with the VRI
+  text, and the changes are listed in the section dated that day. This is not a
+  source-fidelity sign-off, which is still pending.
+- Automated governance review: complete; the full repository verification suite
+  passed on 2026-12-25.
 - Human read-aloud usability review: pending.
 - Newcomer comprehension review: pending.
 

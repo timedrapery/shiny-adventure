@@ -16,7 +16,7 @@ All 176 translations, grouped by collection. If you would rather be guided, use 
 - [**The Dirty Cloth**](mn7-vattha-sutta.md) — MN 7 · Vattha Sutta · about 11 min · 1,903 words · Set 2. A mind is like cloth: dye it while it is dirty and the color comes out wrong.
 - [**Forty-Four Ways Against the Current**](mn8-sallekha-sutta.md) — MN 8 · Sallekha Sutta · about 26 min · 4,554 words · Set 3. Deep meditation is a pleasant place to rest, not self-effacement.
 - [**Right View from Many Angles**](mn9-sammaditthi-sutta.md) — MN 9 · Sammādiṭṭhi Sutta · about 15 min · 2,568 words · Set 4. Right view examined through more than a dozen different doctrinal lenses in one text.
-- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 16 min · 2,872 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
+- [**The Four Foundations of Remembering**](mn10-satipatthana-sutta.md) — MN 10 · Satipaṭṭhāna Sutta · about 62 min · 11,046 words · Set 3. The four foundations of remembering, and the longest, densest text so far.
 - [**Who Counts as a Genuine Practitioner?**](mn11-culasihanada-sutta.md) — MN 11 · Cūḷasīhanāda Sutta · about 11 min · 1,826 words · Set 5. Who counts as a genuine practitioner?
 - [**How Thought Snowballs**](mn18-madhupindika-sutta.md) — MN 18 · Madhupiṇḍika Sutta · about 9 min · 1,459 words · Set 5. The honey-ball sutta, on how recognition snowballs into proliferating thought.
 - [**Two Kinds of Thinking**](mn19-dvedhavitakka-sutta.md) — MN 19 · Dvedhāvitakka Sutta · about 15 min · 2,634 words · Set 3. Sorting thoughts into two bins and learning what to do with each.
