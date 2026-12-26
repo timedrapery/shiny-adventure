@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [SN 12.44 Translation Notes](sn12-44-loka-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
-  Every sentence was checked again on 2026-12-24 against the Chaṭṭha Saṅgāyana
-  edition (VRI).
+- Source basis: the Pali text of SN 12.44 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-24. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `loka` is rendered `world`. Here it means the world of lived experience as
   it develops through seeing, hearing, smelling, tasting, touching, and
   thinking—not the creation or destruction of a planet.

@@ -40,25 +40,29 @@ of the devas, and of renunciants and brahmins."
 
 ### Verses
 
-> "For the good of many,
-> a wise person living at home,
-> tireless day and night,
-> cares for mother and father and those who came before.
+> <span class="verse-line">"For the good of many,</span>
+> <span class="verse-line">a wise person living at home,</span>
+> <span class="verse-line">tireless day and night,</span>
+> <span class="verse-line verse-line--last">cares for mother and father and those who came before.</span>
+> {: .verse }
 >
-> He honors them as is right,
-> remembering what they did for him.
-> He honors the homeless ones who have gone forth,
-> the reverent ones who live the holy life.
+> <span class="verse-line">He honors them as is right,</span>
+> <span class="verse-line">remembering what they did for him.</span>
+> <span class="verse-line">He honors the homeless ones who have gone forth,</span>
+> <span class="verse-line verse-line--last">the reverent ones who live the holy life.</span>
+> {: .verse }
 >
-> Settled in confidence, he honors them,
-> knowing the teachings, and gentle himself.
-> He is good for the king, good for the devas,
-> good for his relatives and friends.
+> <span class="verse-line">Settled in confidence, he honors them,</span>
+> <span class="verse-line">knowing the teachings, and gentle himself.</span>
+> <span class="verse-line">He is good for the king, good for the devas,</span>
+> <span class="verse-line verse-line--last">good for his relatives and friends.</span>
+> {: .verse }
 >
-> He is good for everyone,
-> firmly set in the true Dhamma.
-> Having removed the stain of stinginess,
-> he takes his place in a blessed world."
+> <span class="verse-line">He is good for everyone,</span>
+> <span class="verse-line">firmly set in the true Dhamma.</span>
+> <span class="verse-line">Having removed the stain of stinginess,</span>
+> <span class="verse-line verse-line--last">he takes his place in a blessed world."</span>
+> {: .verse }
 
 The eighth discourse is finished.
 

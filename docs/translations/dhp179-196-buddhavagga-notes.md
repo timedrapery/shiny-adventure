@@ -7,9 +7,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of Dhp 179-196 as segmented in SuttaCentral's
-  Bilara data (`dhp179:0.1` to `dhp196:6`), fetched from the upstream Bilara
-  root.
+- First draft made from: the Pali text of Dhp 179-196 as segmented in
+  SuttaCentral's Bilara data (`dhp179:0.1` to `dhp196:6`), fetched from the
+  upstream Bilara root.
 - Source check, 2026-12-25: the Pali text of Dhp 179-196 in the Chaṭṭha
   Saṅgāyana edition (VRI, Khuddakanikāya, Dhammapadapāḷi), read through
   `scripts/vri_source.py`. 203 Pali words.

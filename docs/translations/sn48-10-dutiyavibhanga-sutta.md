@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 48.10 Translation Notes](sn48-10-dutiyavibhanga-sutta-notes.md)
-- Source basis: the Pali text of SN 48. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).10 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 48.10 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `indriya` is rendered `faculty`;
   `saddhā` is rendered `confidence`; `vīriya` is rendered `energy`; `sati` is
   rendered `remembering`; `samādhi` is rendered `collectedness`; `paññā` is

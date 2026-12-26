@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn46.1:1.1`–`sn46.1:1.13`.
 - Source check, 2026-12-25: the Pali text of SN 46.1 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
   `scripts/vri_source.py`. 120 Pali words.
-- Canonical reader source: <https://suttacentral.net/sn46.1/pli/ms>.
 - Source boundary: the discourse ends at `sn46.1:1.13`. The segment after it,
   `1.14` (`Paṭhamaṁ`), is collection apparatus marking the first discourse of
   the Pabbatavagga. The closing line `The first discourse is finished.`

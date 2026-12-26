@@ -502,12 +502,41 @@ class VersePresentationTests(unittest.TestCase):
         )
 
     def test_lists_and_later_prose_sections_are_left_alone(self) -> None:
-        body = "### Verses\n\n- one\n- two\n\n### After\n\nProse that\nwraps."
+        body = (
+            "### Verses\n\n- one\n- two\n\n### After\n\n"
+            "Then the brahmin rose from his seat, bowed to the Buddha, walked around him\n"
+            "with his right side toward him, and left."
+        )
         out = reader.present_verse(body)
         self.assertNotIn("{: .verse }", out)
 
+    def test_a_stanza_is_found_without_a_verse_heading(self) -> None:
+        out = reader.present_verse(
+            "### One Fine Night\n\nThe Buddha said this:\n\n"
+            "\"Don't chase after the past\nor long for the future.\""
+        )
+        self.assertIn('<span class="verse-line">"Don\'t chase after the past</span>', out)
+        self.assertEqual(out.count("{: .verse }"), 1)
+
+    def test_quoted_stanzas_keep_their_lines_inside_the_quote(self) -> None:
+        out = reader.present_verse("> First line,\n> second line.\n>\n> Third,\n> fourth.")
+        self.assertEqual(out.count("\n> {: .verse }"), 2)
+        self.assertTrue(all(line.startswith(">") for line in out.splitlines()))
+
+    def test_wrapped_prose_is_never_set_as_verse(self) -> None:
+        prose = (
+            "That is what the Buddha said. Having said this, the Sugata, the Teacher, said\n"
+            "further:"
+        )
+        quote = "> " + prose.replace("\n", "\n> ")
+        for body in (prose, quote, f"### Verses\n\n{prose}"):
+            self.assertEqual(reader.present_verse(body), body)
+
     def test_every_verse_page_marks_its_stanzas(self) -> None:
-        for page in ("iti44-nibbanadhatu-sutta", "iti49-ditthigata-sutta",
+        for page in ("an4-5-anusota-sutta", "an5-57-upajjhatthabba-sutta",
+                     "sn1-1-oghatara-sutta", "mn131-bhaddekaratta-sutta",
+                     "mn7-vattha-sutta", "snp2-1-ratana-sutta", "dn21-sakkapanha-sutta",
+                     "iti44-nibbanadhatu-sutta", "iti49-ditthigata-sutta",
                      "sn22-22-bhara-sutta", "sn36-6-salla-sutta"):
             text = (SUTTA_DIR / f"{page}.md").read_text(encoding="utf-8")
             self.assertIn("{: .verse }", text, page)

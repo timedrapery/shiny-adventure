@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 12.15 Translation Notes](sn12-15-kaccanagotta-sutta-notes.md)
-- Source basis: the Pali text of SN 12. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).15 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 12.15 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `sammādiṭṭhi` is rendered `right
   view`; `atthitā` is rendered `the view of existence`; `natthitā` is rendered
   `the view of non-existence`; `upādāna` is rendered `grasping`;

@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 3.88 Translation Notes](an3-88-tatiyasikkha-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of AN 3.88 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - More than 150 monastic rules are gathered into three trainings: higher
   habits, higher heart, and higher discernment.
 - The traditional attainment ladder is translated as a series of plain

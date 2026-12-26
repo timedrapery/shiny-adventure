@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [AN 4.113 Translation Notes](an4-113-patoda-sutta-notes.md)
-- Source basis: the Pali text of AN 4. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).113 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 4.113 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `saṁvega` is rendered `urgency`;
   `yoniso` is rendered `thoroughly` in the striving formula; `paññā` is
   rendered `discernment`; `kāya` is rendered `body`; and `vedanā` in the

@@ -29,111 +29,128 @@ they go cool, like a lamp that goes out.
 
 ### The Jewels
 
-> Whatever beings have gathered here,
-> of the earth or of the sky,
-> may all these beings be glad at heart
-> and listen carefully to what is said.
+> <span class="verse-line">Whatever beings have gathered here,</span>
+> <span class="verse-line">of the earth or of the sky,</span>
+> <span class="verse-line">may all these beings be glad at heart</span>
+> <span class="verse-line verse-line--last">and listen carefully to what is said.</span>
+> {: .verse }
 >
-> So, all you beings, pay attention:
-> show friendliness to humankind.
-> Day and night they bring you offerings,
-> so guard them, and be heedful.
+> <span class="verse-line">So, all you beings, pay attention:</span>
+> <span class="verse-line">show friendliness to humankind.</span>
+> <span class="verse-line">Day and night they bring you offerings,</span>
+> <span class="verse-line verse-line--last">so guard them, and be heedful.</span>
+> {: .verse }
 >
-> Whatever treasure there is, here or beyond,
-> or whatever precious jewel in the heavens,
-> none is equal to the Tathāgata.
-> This too is a precious jewel in the Buddha.
-> By this truth may there be well-being.
+> <span class="verse-line">Whatever treasure there is, here or beyond,</span>
+> <span class="verse-line">or whatever precious jewel in the heavens,</span>
+> <span class="verse-line">none is equal to the Tathāgata.</span>
+> <span class="verse-line">This too is a precious jewel in the Buddha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Wearing away, fading, the deathless, the sublime,
-> which the collected Sage of the Sakyans reached:
-> nothing is equal to that Dhamma.
-> This too is a precious jewel in the Dhamma.
-> By this truth may there be well-being.
+> <span class="verse-line">Wearing away, fading, the deathless, the sublime,</span>
+> <span class="verse-line">which the collected Sage of the Sakyans reached:</span>
+> <span class="verse-line">nothing is equal to that Dhamma.</span>
+> <span class="verse-line">This too is a precious jewel in the Dhamma.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> The pure collectedness the best of Buddhas praised,
-> which they call collectedness with immediate result:
-> no collectedness is equal to it.
-> This too is a precious jewel in the Dhamma.
-> By this truth may there be well-being.
+> <span class="verse-line">The pure collectedness the best of Buddhas praised,</span>
+> <span class="verse-line">which they call collectedness with immediate result:</span>
+> <span class="verse-line">no collectedness is equal to it.</span>
+> <span class="verse-line">This too is a precious jewel in the Dhamma.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> The eight persons praised by the good
-> make up these four pairs.
-> They are the Sugata's disciples, worthy of gifts.
-> What is given to them bears great fruit.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">The eight persons praised by the good</span>
+> <span class="verse-line">make up these four pairs.</span>
+> <span class="verse-line">They are the Sugata's disciples, worthy of gifts.</span>
+> <span class="verse-line">What is given to them bears great fruit.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Those who apply themselves well, with a firm mind,
-> free of sensual desire, in Gotama's teaching,
-> have reached the goal and plunged into the deathless.
-> They enjoy, freely gained, the cooling they have won.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">Those who apply themselves well, with a firm mind,</span>
+> <span class="verse-line">free of sensual desire, in Gotama's teaching,</span>
+> <span class="verse-line">have reached the goal and plunged into the deathless.</span>
+> <span class="verse-line">They enjoy, freely gained, the cooling they have won.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> As a gatepost set firm in the earth
-> does not shake in the four winds,
-> so, I say, is the good person
-> who sees the noble truths for themselves.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">As a gatepost set firm in the earth</span>
+> <span class="verse-line">does not shake in the four winds,</span>
+> <span class="verse-line">so, I say, is the good person</span>
+> <span class="verse-line">who sees the noble truths for themselves.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Those who make the noble truths clear,
-> well taught by the one of deep discernment,
-> however heedless they may become,
-> do not take up an eighth becoming.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">Those who make the noble truths clear,</span>
+> <span class="verse-line">well taught by the one of deep discernment,</span>
+> <span class="verse-line">however heedless they may become,</span>
+> <span class="verse-line">do not take up an eighth becoming.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> With the success of their seeing,
-> three things are left behind:
-> personality belief and doubt,
-> and whatever habits and observances there are.
-> They are free from the four woeful states,
-> and they cannot do the six grave wrongs.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">With the success of their seeing,</span>
+> <span class="verse-line">three things are left behind:</span>
+> <span class="verse-line">personality belief and doubt,</span>
+> <span class="verse-line">and whatever habits and observances there are.</span>
+> <span class="verse-line">They are free from the four woeful states,</span>
+> <span class="verse-line">and they cannot do the six grave wrongs.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Even if they do a bad action
-> by body, by speech, or by heart,
-> they cannot hide it.
-> That inability is stated of one who has seen the path.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">Even if they do a bad action</span>
+> <span class="verse-line">by body, by speech, or by heart,</span>
+> <span class="verse-line">they cannot hide it.</span>
+> <span class="verse-line">That inability is stated of one who has seen the path.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Like a forest grove with its treetops in flower
-> in the first month of the hot season,
-> so he taught the excellent Dhamma,
-> which leads to nibbāna, for the highest good.
-> This too is a precious jewel in the Buddha.
-> By this truth may there be well-being.
+> <span class="verse-line">Like a forest grove with its treetops in flower</span>
+> <span class="verse-line">in the first month of the hot season,</span>
+> <span class="verse-line">so he taught the excellent Dhamma,</span>
+> <span class="verse-line">which leads to nibbāna, for the highest good.</span>
+> <span class="verse-line">This too is a precious jewel in the Buddha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> The excellent one, knower, giver, and bringer of the excellent,
-> the unsurpassed one taught the excellent Dhamma.
-> This too is a precious jewel in the Buddha.
-> By this truth may there be well-being.
+> <span class="verse-line">The excellent one, knower, giver, and bringer of the excellent,</span>
+> <span class="verse-line">the unsurpassed one taught the excellent Dhamma.</span>
+> <span class="verse-line">This too is a precious jewel in the Buddha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> The old is worn away, and nothing new comes to be.
-> Their hearts have no passion for future becoming.
-> Their seeds worn away, their desire no longer growing,
-> the wise are cooled, as this lamp goes out.
-> This too is a precious jewel in the Saṅgha.
-> By this truth may there be well-being.
+> <span class="verse-line">The old is worn away, and nothing new comes to be.</span>
+> <span class="verse-line">Their hearts have no passion for future becoming.</span>
+> <span class="verse-line">Their seeds worn away, their desire no longer growing,</span>
+> <span class="verse-line">the wise are cooled, as this lamp goes out.</span>
+> <span class="verse-line">This too is a precious jewel in the Saṅgha.</span>
+> <span class="verse-line verse-line--last">By this truth may there be well-being.</span>
+> {: .verse }
 >
-> Whatever beings have gathered here,
-> of the earth or of the sky,
-> we pay homage to the Buddha, the Tathāgata,
-> honored by gods and humans. May there be well-being.
+> <span class="verse-line">Whatever beings have gathered here,</span>
+> <span class="verse-line">of the earth or of the sky,</span>
+> <span class="verse-line">we pay homage to the Buddha, the Tathāgata,</span>
+> <span class="verse-line verse-line--last">honored by gods and humans. May there be well-being.</span>
+> {: .verse }
 >
-> Whatever beings have gathered here,
-> of the earth or of the sky,
-> we pay homage to the Dhamma, the Tathāgata's,
-> honored by gods and humans. May there be well-being.
+> <span class="verse-line">Whatever beings have gathered here,</span>
+> <span class="verse-line">of the earth or of the sky,</span>
+> <span class="verse-line">we pay homage to the Dhamma, the Tathāgata's,</span>
+> <span class="verse-line verse-line--last">honored by gods and humans. May there be well-being.</span>
+> {: .verse }
 >
-> Whatever beings have gathered here,
-> of the earth or of the sky,
-> we pay homage to the Saṅgha, the Tathāgata's,
-> honored by gods and humans. May there be well-being.
+> <span class="verse-line">Whatever beings have gathered here,</span>
+> <span class="verse-line">of the earth or of the sky,</span>
+> <span class="verse-line">we pay homage to the Saṅgha, the Tathāgata's,</span>
+> <span class="verse-line verse-line--last">honored by gods and humans. May there be well-being.</span>
+> {: .verse }
 
 The Jewel Discourse, the first, is finished.
 

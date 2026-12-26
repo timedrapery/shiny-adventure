@@ -44,14 +44,14 @@ ease."
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "Greed, aversion, and delusion,
-> arising from within,
-> harm a person with a harmful heart,
-> as its own fruit destroys a bamboo."
+> <span class="verse-line">"Greed, aversion, and delusion,</span>
+> <span class="verse-line">arising from within,</span>
+> <span class="verse-line">harm a person with a harmful heart,</span>
+> <span class="verse-line verse-line--last">as its own fruit destroys a bamboo."</span>
+> {: .verse }
 
 <details class="reader-terms">
 <summary>Words used in this translation (6)</summary>

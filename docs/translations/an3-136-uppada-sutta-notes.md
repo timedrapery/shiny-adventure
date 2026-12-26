@@ -7,9 +7,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 3.136 as segmented in SuttaCentral's
-  Bilara data (`an3.136:1.1` to `an3.136:1.16`), fetched from the upstream
-  Bilara root and matching its hash in `reviews/source-pins.json`.
+- First draft made from: the Pali text of AN 3.136 as segmented in
+  SuttaCentral's Bilara data (`an3.136:1.1` to `an3.136:1.16`), fetched from
+  the upstream Bilara root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of AN 3.136 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
   `scripts/vri_source.py`. 97 Pali words.

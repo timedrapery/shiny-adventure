@@ -6,9 +6,9 @@
   a single Markdown document.
 - Companion translator notes:
   [MN 43 Translation Notes](mn43-mahavedalla-sutta-notes.md)
-- Source basis: the Pali text of MN 43 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 43 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `paññā` is rendered
   `discernment`; `viññāṇa` is rendered `knowing`; `vedanā` is rendered
   `feeling`; `saññā` is rendered `recognition`; `cetovimutti` is rendered

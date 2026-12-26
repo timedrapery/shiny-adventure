@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 39 Translation Notes](mn39-maha-assapura-sutta-notes.md)
-- Source basis: the Pali text of MN 39 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 39 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `samaṇa` is rendered `renunciant`;
   `hirī-ottappa` is rendered `conscience and concern`; `sati` is rendered
   `remembering`; `sampajañña` is rendered `clear knowing`; `indriya` is

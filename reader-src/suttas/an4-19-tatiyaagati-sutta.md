@@ -40,15 +40,17 @@ Bhikkhus, these are the four ways of not going wrong."
 
 ### Verses
 
-> "When desire, aversion, fear, or delusion
-> makes someone go against the Dhamma,
-> their good name fades away
-> like the moon in the dark half of the month.
+> <span class="verse-line">"When desire, aversion, fear, or delusion</span>
+> <span class="verse-line">makes someone go against the Dhamma,</span>
+> <span class="verse-line">their good name fades away</span>
+> <span class="verse-line verse-line--last">like the moon in the dark half of the month.</span>
+> {: .verse }
 >
-> When desire, aversion, fear, or delusion
-> does not make someone go against the Dhamma,
-> their good name fills out
-> like the moon in the bright half of the month."
+> <span class="verse-line">When desire, aversion, fear, or delusion</span>
+> <span class="verse-line">does not make someone go against the Dhamma,</span>
+> <span class="verse-line">their good name fills out</span>
+> <span class="verse-line verse-line--last">like the moon in the bright half of the month."</span>
+> {: .verse }
 
 The ninth discourse is finished.
 

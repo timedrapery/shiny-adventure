@@ -174,28 +174,33 @@ the underlying tendencies are ended."
 
 ### In Verse
 
-"Subject to illness, subject to aging,
-and subject to death as well:
-as things are, so are beings,
-yet ordinary people feel disgust.
+<span class="verse-line">"Subject to illness, subject to aging,</span>
+<span class="verse-line">and subject to death as well:</span>
+<span class="verse-line">as things are, so are beings,</span>
+<span class="verse-line verse-line--last">yet ordinary people feel disgust.</span>
+{: .verse }
 
-If I were to feel disgust
-at beings who share this nature,
-it would not be fitting for me,
-living as I live.
+<span class="verse-line">If I were to feel disgust</span>
+<span class="verse-line">at beings who share this nature,</span>
+<span class="verse-line">it would not be fitting for me,</span>
+<span class="verse-line verse-line--last">living as I live.</span>
+{: .verse }
 
-Living in this way,
-I came to know the Dhamma free of supports.
-Intoxication with health, with youth,
-and with life: I overcame it all,
+<span class="verse-line">Living in this way,</span>
+<span class="verse-line">I came to know the Dhamma free of supports.</span>
+<span class="verse-line">Intoxication with health, with youth,</span>
+<span class="verse-line verse-line--last">and with life: I overcame it all,</span>
+{: .verse }
 
-seeing renunciation as security.
-Zeal arose in me
-as I saw nibbāna clearly.
-Now I am not able to indulge in sensual pleasures.
+<span class="verse-line">seeing renunciation as security.</span>
+<span class="verse-line">Zeal arose in me</span>
+<span class="verse-line">as I saw nibbāna clearly.</span>
+<span class="verse-line verse-line--last">Now I am not able to indulge in sensual pleasures.</span>
+{: .verse }
 
-I will not turn back.
-The holy life is my goal."
+<span class="verse-line">I will not turn back.</span>
+<span class="verse-line verse-line--last">The holy life is my goal."</span>
+{: .verse }
 
 The seventh discourse is finished.
 

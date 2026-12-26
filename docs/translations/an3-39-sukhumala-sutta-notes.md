@@ -9,8 +9,7 @@ source-audit calls, and edition notes that govern it.
 
 - Primary source: the Pali text of AN 3.39 in the Chaṭṭha Saṅgāyana edition
   (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
-  `scripts/vri_source.py`. 426 Pali words. VRI and SuttaCentral both number
-  it AN 3.39.
+  `scripts/vri_source.py`. 426 Pali words.
 - The VRI text has no setting line. The English adds none.
 - The Pali abbreviates the second and third intoxications, for the ordinary
   person and for the bhikkhu, with `…pe…`. The English writes them out.

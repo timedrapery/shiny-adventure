@@ -7,8 +7,8 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of SN 12.11 as segmented in SuttaCentral's
-  Bilara data (32 segments).
+- First draft made from: the Pali text of SN 12.11 as segmented in
+  SuttaCentral's Bilara data (32 segments).
 - Source check, 2026-12-25: the Pali text of SN 12.11 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Nidānavaggapāḷi), read through
   `scripts/vri_source.py`. 172 Pali words.

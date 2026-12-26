@@ -77,15 +77,17 @@ of dissatisfaction without reaching the end of the world.
 "For it is in this very fathom-long body, with its recognition and its thinking mind, that I describe the world, the origin of the world, the quenching of the
 world, and the method of practice leading to the quenching of the world."
 
-> "The end of the world can never
-> be reached by traveling.
-> Yet without reaching the end of the world
-> there is no release from dissatisfaction.
+> <span class="verse-line">"The end of the world can never</span>
+> <span class="verse-line">be reached by traveling.</span>
+> <span class="verse-line">Yet without reaching the end of the world</span>
+> <span class="verse-line verse-line--last">there is no release from dissatisfaction.</span>
+> {: .verse }
 >
-> So one of good understanding, a knower of the world,
-> gone to the end of the world, the holy life lived,
-> having come to know the end of the world, at peace,
-> longs neither for this world nor for another."
+> <span class="verse-line">So one of good understanding, a knower of the world,</span>
+> <span class="verse-line">gone to the end of the world, the holy life lived,</span>
+> <span class="verse-line">having come to know the end of the world, at peace,</span>
+> <span class="verse-line verse-line--last">longs neither for this world nor for another."</span>
+> {: .verse }
 
 The fifth discourse is finished.
 

@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.26 Translation Notes](sn22-26-assada-sutta-notes.md)
-- Source basis: the Pali text of SN 22. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).26 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 22.26 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `assāda`, `ādīnava`, and
   `nissaraṇa` are rendered `gratification`, `danger`, and `escape`, as in
   DN 15 and MN 11; the five heaps keep their governed names; `pañcupādānakkhandhā`

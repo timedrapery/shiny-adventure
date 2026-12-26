@@ -5,12 +5,10 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an11.12:1.1`–`an11.12:5.17`.
-- Canonical reader source: <https://suttacentral.net/an11.12/pli/ms>.
-- Expansion control: the parallel first discourse with Mahānāma,
-  <https://suttacentral.net/an11.11/pli/ms>, together with the recollection
-  formulas already translated in MN 7.
+- Expansion control: the parallel first discourse with Mahānāma, AN 11.11,
+  together with the recollection formulas already translated in MN 7.
 - The discourse has about 367 Pali words after front matter is excluded.
 - Source check, 2026-12-24: the Pali text of AN 11.12 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Ekādasakanipātapāḷi), read through

@@ -76,22 +76,25 @@ has grown.' So he has no regret either way."
 
 ### Verses
 
-> "I have enjoyed my wealth and supported those who depend on me.
-> I have come through disasters.
-> I have given an uplifting offering
-> and made the five offerings.
-> I have served those with good habits,
-> the restrained who live the holy life.
+> <span class="verse-line">"I have enjoyed my wealth and supported those who depend on me.</span>
+> <span class="verse-line">I have come through disasters.</span>
+> <span class="verse-line">I have given an uplifting offering</span>
+> <span class="verse-line">and made the five offerings.</span>
+> <span class="verse-line">I have served those with good habits,</span>
+> <span class="verse-line verse-line--last">the restrained who live the holy life.</span>
+> {: .verse }
 >
-> The purpose for which a wise person
-> living at home would wish for wealth,
-> that purpose I have reached.
-> I have done nothing I will regret.
+> <span class="verse-line">The purpose for which a wise person</span>
+> <span class="verse-line">living at home would wish for wealth,</span>
+> <span class="verse-line">that purpose I have reached.</span>
+> <span class="verse-line verse-line--last">I have done nothing I will regret.</span>
+> {: .verse }
 >
-> A mortal who remembers this
-> stands firm in the noble teaching.
-> People praise him in this life,
-> and after death he rejoices in heaven."
+> <span class="verse-line">A mortal who remembers this</span>
+> <span class="verse-line">stands firm in the noble teaching.</span>
+> <span class="verse-line">People praise him in this life,</span>
+> <span class="verse-line verse-line--last">and after death he rejoices in heaven."</span>
+> {: .verse }
 
 The first discourse is finished.
 

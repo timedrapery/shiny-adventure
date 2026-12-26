@@ -79,8 +79,11 @@ content.
 ## The record before this decision
 
 The 80 translations published before 2026-11-10 were drafted against the
-Mahāsaṅgīti, and their editorial notes and review records say so. That history
-is left as written, because it is what happened. From 2026-11-10 source checks
+Mahāsaṅgīti. Each of their editorial notes now names the VRI edition as the
+source, gives the date when every sentence was checked against it, and says
+which edition the first draft was made from. The companion notes and the review
+records keep that history, because it is what happened, but no file links to
+suttacentral.net. From 2026-11-10 source checks
 run against the VRI edition. When the 2026-11-10 switch was made, the citation
 check gave 593 exact matches, 183 qualified, 0 failed, and 72 inconclusive
 because VRI abridges those passages, against 601, 168, 0, and 79 on the old

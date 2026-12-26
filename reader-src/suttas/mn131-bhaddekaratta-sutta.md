@@ -55,25 +55,29 @@ Listen and pay close attention. I will speak."
 
 The Buddha said this:
 
-"Don't chase after the past
-or long for the future.
-The past has been left behind,
-and the future hasn't arrived.
+<span class="verse-line">"Don't chase after the past</span>
+<span class="verse-line">or long for the future.</span>
+<span class="verse-line">The past has been left behind,</span>
+<span class="verse-line verse-line--last">and the future hasn't arrived.</span>
+{: .verse }
 
-See clearly what is happening now,
-right where it is.
-Don't be pulled away or shaken.
-Know this, and keep developing it.
+<span class="verse-line">See clearly what is happening now,</span>
+<span class="verse-line">right where it is.</span>
+<span class="verse-line">Don't be pulled away or shaken.</span>
+<span class="verse-line verse-line--last">Know this, and keep developing it.</span>
+{: .verse }
 
-The work must be done today.
-Who knows if death will come tomorrow?
-There is no bargaining
-with death and its great army.
+<span class="verse-line">The work must be done today.</span>
+<span class="verse-line">Who knows if death will come tomorrow?</span>
+<span class="verse-line">There is no bargaining</span>
+<span class="verse-line verse-line--last">with death and its great army.</span>
+{: .verse }
 
-Someone who lives this way—
-energetic, tireless day and night—
-is what the peaceful sage calls
-someone who has lived one fine night."
+<span class="verse-line">Someone who lives this way—</span>
+<span class="verse-line">energetic, tireless day and night—</span>
+<span class="verse-line">is what the peaceful sage calls</span>
+<span class="verse-line verse-line--last">someone who has lived one fine night."</span>
+{: .verse }
 
 ### Chasing After the Past
 
@@ -198,25 +202,29 @@ That, bhikkhus, is how you are not pulled away by what is happening now.
 
 ### The Teaching Repeated
 
-"Don't chase after the past
-or long for the future.
-The past has been left behind,
-and the future hasn't arrived.
+<span class="verse-line">"Don't chase after the past</span>
+<span class="verse-line">or long for the future.</span>
+<span class="verse-line">The past has been left behind,</span>
+<span class="verse-line verse-line--last">and the future hasn't arrived.</span>
+{: .verse }
 
-See clearly what is happening now,
-right where it is.
-Don't be pulled away or shaken.
-Know this, and keep developing it.
+<span class="verse-line">See clearly what is happening now,</span>
+<span class="verse-line">right where it is.</span>
+<span class="verse-line">Don't be pulled away or shaken.</span>
+<span class="verse-line verse-line--last">Know this, and keep developing it.</span>
+{: .verse }
 
-The work must be done today.
-Who knows if death will come tomorrow?
-There is no bargaining
-with death and its great army.
+<span class="verse-line">The work must be done today.</span>
+<span class="verse-line">Who knows if death will come tomorrow?</span>
+<span class="verse-line">There is no bargaining</span>
+<span class="verse-line verse-line--last">with death and its great army.</span>
+{: .verse }
 
-Someone who lives this way—
-energetic, tireless day and night—
-is what the peaceful sage calls
-someone who has lived one fine night."
+<span class="verse-line">Someone who lives this way—</span>
+<span class="verse-line">energetic, tireless day and night—</span>
+<span class="verse-line">is what the peaceful sage calls</span>
+<span class="verse-line verse-line--last">someone who has lived one fine night."</span>
+{: .verse }
 
 "'I will teach you, bhikkhus, the summary and explanation of "One Fine Night."'
 That is what was said, and this is why it was said."

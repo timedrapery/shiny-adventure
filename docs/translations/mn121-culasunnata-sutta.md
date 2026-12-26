@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 121 Translation Notes](mn121-culasunnata-sutta-notes.md)
-- Source basis: the Pali text of MN 121 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 121 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `suññatā` is `emptiness` and
   `suñña` `empty`; `saññā` is `recognition`; `ekatta` is `oneness`;
   `daratha` is `disturbance`; the formless spheres keep MN 26's names; `citta`

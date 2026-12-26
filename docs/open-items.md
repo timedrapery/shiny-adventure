@@ -100,35 +100,15 @@ accuracy or comprehension.
 
 ### Translations and reader
 
-1. Wave 21 is complete: the owner approved the
-   [Wave 21 execution plan](archive/wave-21-execution-plan.md) on 2026-12-20.
-   Its citation repair is done, and all eight of its texts are published. The
-   orphan count fell from 33 to 22.
-2. Wave 22 is complete: the owner approved the
-   [Wave 22 execution plan](archive/wave-22-execution-plan.md) on 2026-12-21.
-   Both its citation batches are done, and all eight of its texts are
-   published. The uncited count fell from 477 to 415, and reading set 1 grew
-   from 12 texts to 20.
-3. Wave 23 is complete: the owner approved the
-   [Wave 23 execution plan](archive/wave-23-execution-plan.md) on 2026-12-22,
-   and ruled that `jarāmaraṇa` is `aging and dying` on every page. All nine
-   items are done, and six new texts are published. The uncited count fell
-   from 415 to 308.
-4. Wave 24 is complete: the owner approved the
-   [Wave 24 execution plan](archive/wave-24-execution-plan.md) on 2026-12-23.
-   All ten items are done, and seven new texts are published. The uncited
-   count fell from 308 to 210, and 83 of those come from later literature.
-5. Wave 25 is complete: the owner approved the
-   [Wave 25 execution plan](archive/wave-25-execution-plan.md) on 2026-12-23.
-   All eleven items are done, and nine new texts are published. The uncited
-   count fell from 210 to 175, and 108 of those carry a source note.
-   The next step is a Wave 26 audit.
-6. Every text was compared with the VRI text by 2026-12-25. Words that had been
+1. Waves 1 to 25 are complete. The plans are in [the archive](archive/), and
+   the [roadmap](translation-roadmap.md) lists every text. The uncited count is
+   175, and 108 of those carry a source note. The next step is a Wave 26 audit.
+2. Every text was compared with the VRI text by 2026-12-25. Words that had been
    added were removed, missing lines were put back, and every shortened passage
    is now written out in full. MN 10 has the whole section on the four truths.
    This comparison is not a source-fidelity sign-off. A person who reads Pali
    still needs to check the First 12.
-7. Each stock phrase has one wording, set on 2026-12-25. The change is recorded
+3. Each stock phrase has one wording, set on 2026-12-25. The change is recorded
    in the notes of each text under `Stock Wording`. Two differences are
    deliberate: AN 8.6 and SN 36.6 share stanzas but keep their own verse
    wording, because the prose of each one leads into its verse, and Dhp 183
@@ -139,7 +119,3 @@ accuracy or comprehension.
 1. `scripts/text_utils.safe_text` escapes every Pali diacritic in reports
    (`abhijjhā`) even on a UTF-8 terminal. Escape only what the output
    stream cannot encode.
-2. The reader sets verse as lines only under a heading that starts with `Verse`
-   or `Verses` (`VERSE_HEADING_RE` in `scripts/generate_reader.py`). The verses
-   of AN 4.5 (`The Four in Verse`), AN 5.57 (`In Verse`), and SN 1.1
-   (`The Deity's Verse`) print as running prose.

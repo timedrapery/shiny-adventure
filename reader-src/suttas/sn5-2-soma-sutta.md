@@ -41,10 +41,11 @@ Then Māra the Wicked One wanted to make the bhikkhuni Somā feel fear, terror,
 and dread, and to make her fall away from collectedness. He went up to her and
 spoke to her in verse:
 
-> "That state is hard to reach.
-> It is for sages to attain.
-> A woman, with her two fingers' worth of wisdom,
-> cannot attain it."
+> <span class="verse-line">"That state is hard to reach.</span>
+> <span class="verse-line">It is for sages to attain.</span>
+> <span class="verse-line">A woman, with her two fingers' worth of wisdom,</span>
+> <span class="verse-line verse-line--last">cannot attain it."</span>
+> {: .verse }
 
 Then the bhikkhuni Somā thought: "Who is this that speaks a verse, a human
 being or a being that is not human?"
@@ -58,15 +59,17 @@ collectedness."
 Then the bhikkhuni Somā, knowing, "This is Māra the Wicked One," answered him
 in verse:
 
-> "What does womanhood matter
-> when the heart is well collected,
-> when knowledge is present,
-> when one rightly sees into the Dhamma?
+> <span class="verse-line">"What does womanhood matter</span>
+> <span class="verse-line">when the heart is well collected,</span>
+> <span class="verse-line">when knowledge is present,</span>
+> <span class="verse-line verse-line--last">when one rightly sees into the Dhamma?</span>
+> {: .verse }
 >
-> Anyone who might think,
-> 'I am a woman,' or 'I am a man,'
-> or 'I am' anything at all,
-> is the one Māra should talk to."
+> <span class="verse-line">Anyone who might think,</span>
+> <span class="verse-line">'I am a woman,' or 'I am a man,'</span>
+> <span class="verse-line">or 'I am' anything at all,</span>
+> <span class="verse-line verse-line--last">is the one Māra should talk to."</span>
+> {: .verse }
 
 Then Māra the Wicked One, thinking, "The bhikkhuni Somā knows me," was unhappy
 and downcast, and he disappeared right there.

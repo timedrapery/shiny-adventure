@@ -29,83 +29,97 @@ anyone.
 
 ### The Moving Body
 
-> Walking or standing,
-> sitting or lying down,
-> it bends and it stretches:
-> this is the body's movement.
+> <span class="verse-line">Walking or standing,</span>
+> <span class="verse-line">sitting or lying down,</span>
+> <span class="verse-line">it bends and it stretches:</span>
+> <span class="verse-line verse-line--last">this is the body's movement.</span>
+> {: .verse }
 >
-> Joined together with bones and tendons,
-> plastered with skin and flesh,
-> covered over by the outer skin,
-> the body is not seen as it has come to be.
+> <span class="verse-line">Joined together with bones and tendons,</span>
+> <span class="verse-line">plastered with skin and flesh,</span>
+> <span class="verse-line">covered over by the outer skin,</span>
+> <span class="verse-line verse-line--last">the body is not seen as it has come to be.</span>
+> {: .verse }
 
 ### What It Is Full Of
 
-> It is full of intestines, full of stomach,
-> of the lump of the liver and the bladder,
-> of heart and lungs,
-> kidneys and spleen,
+> <span class="verse-line">It is full of intestines, full of stomach,</span>
+> <span class="verse-line">of the lump of the liver and the bladder,</span>
+> <span class="verse-line">of heart and lungs,</span>
+> <span class="verse-line verse-line--last">kidneys and spleen,</span>
+> {: .verse }
 >
-> of mucus and saliva,
-> of sweat and fat,
-> of blood and joint-fluid,
-> of bile and grease.
+> <span class="verse-line">of mucus and saliva,</span>
+> <span class="verse-line">of sweat and fat,</span>
+> <span class="verse-line">of blood and joint-fluid,</span>
+> <span class="verse-line verse-line--last">of bile and grease.</span>
+> {: .verse }
 >
-> And from its nine openings
-> what is unclean is always flowing:
-> from the eyes, eye dirt,
-> from the ears, ear dirt,
+> <span class="verse-line">And from its nine openings</span>
+> <span class="verse-line">what is unclean is always flowing:</span>
+> <span class="verse-line">from the eyes, eye dirt,</span>
+> <span class="verse-line verse-line--last">from the ears, ear dirt,</span>
+> {: .verse }
 >
-> and mucus from the nose.
-> From the mouth it sometimes vomits;
-> it vomits bile and phlegm.
-> From the body come sweat and grime.
+> <span class="verse-line">and mucus from the nose.</span>
+> <span class="verse-line">From the mouth it sometimes vomits;</span>
+> <span class="verse-line">it vomits bile and phlegm.</span>
+> <span class="verse-line verse-line--last">From the body come sweat and grime.</span>
+> {: .verse }
 >
-> And its hollow head
-> is filled with brain.
-> The fool, led by ignorance,
-> thinks it is beautiful.
+> <span class="verse-line">And its hollow head</span>
+> <span class="verse-line">is filled with brain.</span>
+> <span class="verse-line">The fool, led by ignorance,</span>
+> <span class="verse-line verse-line--last">thinks it is beautiful.</span>
+> {: .verse }
 
 ### When It Lies Dead
 
-> And when it lies dead,
-> bloated and livid,
-> thrown away in a charnel ground,
-> its relatives care for it no more.
+> <span class="verse-line">And when it lies dead,</span>
+> <span class="verse-line">bloated and livid,</span>
+> <span class="verse-line">thrown away in a charnel ground,</span>
+> <span class="verse-line verse-line--last">its relatives care for it no more.</span>
+> {: .verse }
 >
-> Dogs eat it, and jackals,
-> wolves and worms.
-> Crows and vultures eat it,
-> and whatever other creatures there are.
+> <span class="verse-line">Dogs eat it, and jackals,</span>
+> <span class="verse-line">wolves and worms.</span>
+> <span class="verse-line">Crows and vultures eat it,</span>
+> <span class="verse-line verse-line--last">and whatever other creatures there are.</span>
+> {: .verse }
 
 ### Seeing It as It Is
 
-> Having heard the Buddha's words,
-> a discerning bhikkhu here
-> fully understands it,
-> for they see it as it has come to be.
+> <span class="verse-line">Having heard the Buddha's words,</span>
+> <span class="verse-line">a discerning bhikkhu here</span>
+> <span class="verse-line">fully understands it,</span>
+> <span class="verse-line verse-line--last">for they see it as it has come to be.</span>
+> {: .verse }
 >
-> "As this is, so is that.
-> As that is, so is this."
-> Within and without,
-> they should let desire for the body fade.
+> <span class="verse-line">"As this is, so is that.</span>
+> <span class="verse-line">As that is, so is this."</span>
+> <span class="verse-line">Within and without,</span>
+> <span class="verse-line verse-line--last">they should let desire for the body fade.</span>
+> {: .verse }
 >
-> A discerning bhikkhu here,
-> free from desire and lust,
-> has reached the deathless, peace,
-> nibbāna, the state that does not pass away.
+> <span class="verse-line">A discerning bhikkhu here,</span>
+> <span class="verse-line">free from desire and lust,</span>
+> <span class="verse-line">has reached the deathless, peace,</span>
+> <span class="verse-line verse-line--last">nibbāna, the state that does not pass away.</span>
+> {: .verse }
 
 ### No Reason for Pride
 
-> This two-footed, unclean, bad-smelling thing
-> is carried around and cared for,
-> full of all kinds of rot,
-> oozing from here and from there.
+> <span class="verse-line">This two-footed, unclean, bad-smelling thing</span>
+> <span class="verse-line">is carried around and cared for,</span>
+> <span class="verse-line">full of all kinds of rot,</span>
+> <span class="verse-line verse-line--last">oozing from here and from there.</span>
+> {: .verse }
 >
-> With a body like this,
-> if someone thinks to praise themselves
-> or to look down on another,
-> what is that but not seeing?
+> <span class="verse-line">With a body like this,</span>
+> <span class="verse-line">if someone thinks to praise themselves</span>
+> <span class="verse-line">or to look down on another,</span>
+> <span class="verse-line verse-line--last">what is that but not seeing?</span>
+> {: .verse }
 
 The eleventh discourse is finished.
 

@@ -5,9 +5,8 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an8.6:1.1`–`an8.6:9.5`.
-- Canonical reader source: <https://suttacentral.net/an8.6/pli/ms>.
 - Existing records for the eight members were reviewed together before
   drafting.
 - Source check, 2026-12-24: the Pali text of AN 8.6 in the Chaṭṭha Saṅgāyana

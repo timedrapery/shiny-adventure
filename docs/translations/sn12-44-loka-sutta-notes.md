@@ -5,9 +5,8 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn12.44:1.1`–`sn12.44:5.12`.
-- Canonical reader source: <https://suttacentral.net/sn12.44/pli/ms>.
 - Cross-check: SuttaCentral's published Bhikkhu Sujato segmentation was used
   to confirm the source boundary and the scope of each peyyāla. Its wording
   was not used as the governing English surface.

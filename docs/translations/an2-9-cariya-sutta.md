@@ -4,7 +4,9 @@
 
 - Companion translator notes:
   [AN 2.9 Translation Notes](an2-9-cariya-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 2.9 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - `hiri` and `ottappa` are rendered as `conscience` and `moral caution`.
 - The ancient social example concerns sexual boundaries within families and
   relationships. It has been kept direct rather than hidden behind vague

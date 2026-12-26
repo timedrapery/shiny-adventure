@@ -7,9 +7,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 5.14 as segmented in SuttaCentral's
-  Bilara data (`an5.14:1.1` to `an5.14:6.5`), fetched from the upstream
-  Bilara root and matching its hash in `reviews/source-pins.json`.
+- First draft made from: the Pali text of AN 5.14 as segmented in
+  SuttaCentral's Bilara data (`an5.14:1.1` to `an5.14:6.5`), fetched from the
+  upstream Bilara root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of AN 5.14 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Pañcakanipātapāḷi), read through
   `scripts/vri_source.py`. 183 Pali words.

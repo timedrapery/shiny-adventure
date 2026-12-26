@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 8.6 Translation Notes](an8-6-dutiyalokadhamma-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
-  Every sentence was checked again on 2026-12-24 against the Chaṭṭha Saṅgāyana
-  edition (VRI).
+- Source basis: the Pali text of AN 8.6 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-24. The first draft was made
+  from the Mahāsaṅgīti edition.
 - The eight worldly conditions are `gain and loss, fame and disrepute, blame
   and praise, pleasure and pain`.
 - `anicca`, `dukkha`, and `vipariṇāmadhamma` are rendered as

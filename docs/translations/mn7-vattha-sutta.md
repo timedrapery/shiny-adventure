@@ -6,9 +6,9 @@
   single Markdown document.
 - Companion translator notes:
   [MN 7 Translation Notes](mn7-vattha-sutta-notes.md)
-- Source basis: the Pali text of MN 7 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 7 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `citta` is rendered `heart`;
   `upakkilesa` is rendered `corruption`; `kilesa` is rendered
   `defilement`; `aveccappasada` is rendered `verified confidence`; `metta` is

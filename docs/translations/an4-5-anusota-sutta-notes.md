@@ -5,13 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an4.5:1.1`–`an4.5:8.5`, stored in
   `.bilara-cache/an4.5_root-pli-ms.json`.
 - Source check, 2026-12-25: the Pali text of AN 4.5 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Catukkanipātapāḷi), read through
   `scripts/vri_source.py`. 197 Pali words.
-- Canonical reader source: <https://suttacentral.net/an4.5/pli/ms>.
 - Comparison reference: Bhikkhu Sujato's published English translation in
   SuttaCentral's Bilara data.
 - The source contains 196 Pali words.
@@ -89,7 +88,7 @@ This document records the source and editorial decisions for
   `pain`. It had been `suffering`.
 - `Bhikkhus` is back wherever the Buddha says it.
 - In the verses, `jātijarūpagāmi` is `go to birth and aging`. The other lines
-  did not change.
+  did not change. The first stanza is set in four lines, like the other three.
 
 ## Readability Review
 

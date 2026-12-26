@@ -68,15 +68,17 @@ enjoys sensual pleasures can attain, from time to time and on occasion."
 
 ### Verses
 
-> "Knowing the satisfaction of being free of debt,
-> and then the satisfaction of owning,
-> a mortal who enjoys the satisfaction of using wealth
-> then sees clearly with discernment.
+> <span class="verse-line">"Knowing the satisfaction of being free of debt,</span>
+> <span class="verse-line">and then the satisfaction of owning,</span>
+> <span class="verse-line">a mortal who enjoys the satisfaction of using wealth</span>
+> <span class="verse-line verse-line--last">then sees clearly with discernment.</span>
+> {: .verse }
 >
-> Seeing clearly, the wise one knows
-> both kinds of satisfaction.
-> They are not worth a sixteenth part
-> of the satisfaction of blamelessness."
+> <span class="verse-line">Seeing clearly, the wise one knows</span>
+> <span class="verse-line">both kinds of satisfaction.</span>
+> <span class="verse-line">They are not worth a sixteenth part</span>
+> <span class="verse-line verse-line--last">of the satisfaction of blamelessness."</span>
+> {: .verse }
 
 The second discourse is finished.
 

@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 12.2 Translation Notes](sn12-2-paticcasamuppada-vibhanga-sutta-notes.md)
-- Source basis: the Pali text of SN 12. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).2 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 12.2 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `paṭiccasamuppāda` is rendered
   `dependent arising`; `paccaya` remains `condition`; `saṅkhārā` in the chain
   is rendered `putting things together`; `viññāṇa` is rendered `knowing`;

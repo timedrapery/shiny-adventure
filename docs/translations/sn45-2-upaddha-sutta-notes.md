@@ -5,9 +5,8 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn45.2:1.1`–`sn45.2:4.4`.
-- Canonical reader source: <https://suttacentral.net/sn45.2/pli/ms>.
 - Source check, 2026-12-24: the Pali text of SN 45.2 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
   `scripts/vri_source.py`. 174 Pali words.

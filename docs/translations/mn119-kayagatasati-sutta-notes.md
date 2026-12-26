@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `mn119:1.1`–`mn119:43.4`.
 - Source check, 2026-12-25: the Pali text of MN 119 in the Chaṭṭha Saṅgāyana
   edition (VRI, Majjhimanikāya, Uparipaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 1,895 Pali words.
-- Canonical reader source: <https://suttacentral.net/mn119/pli/ms>.
 - Control surfaces: MN 10 for body practice, MN 118 for the shared breathing
   lines, and DN 2 for the four mental themes and higher knowledges.
 

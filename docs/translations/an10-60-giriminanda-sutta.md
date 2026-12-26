@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [AN 10.60 Translation Notes](an10-60-giriminanda-sutta-notes.md)
-- Source basis: the Pali text of AN 10. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).60 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 10.60 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `saññā` is rendered
   `recognition`; `anicca` is rendered `impermanent`; `virāga` is rendered
   `fading`; `nirodha` is rendered `quenching`; `saṅkhāra` is rendered `what

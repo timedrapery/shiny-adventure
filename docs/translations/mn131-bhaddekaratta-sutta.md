@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 131 Translation Notes](mn131-bhaddekaratta-sutta-notes.md)
-- Source basis: the Pali text of MN 131 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of MN 131 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bhaddekaratta` is rendered `one
   fine night`; `nandī` is rendered `relishing`; `rūpa` is `form`; `vedanā` is
   `feeling`; `saññā` is `recognition`; `saṅkhārā` is `putting-together

@@ -5,13 +5,12 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `an3.88:1.1`–`an3.88:3.3`, stored locally in
   `.bilara-cache/an3.88_root-pli-ms.json`.
 - Source check, 2026-12-25: the Pali text of AN 3.88 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Tikanipātapāḷi), read through
   `scripts/vri_source.py`. 230 Pali words.
-- Canonical reader source: <https://suttacentral.net/an3.88/pli/ms>.
 - Cross-check: Bhikkhu Sujato's published English segmentation in
   SuttaCentral's Bilara data was used to confirm the source boundary and the
   five non-returner categories. Its wording does not govern this edition.

@@ -65,56 +65,66 @@ Kosambī for alms. When he had walked for alms in Kosambī and returned from his
 almsround after the meal, he set his lodging in order, took his bowl and robe,
 and, standing where he was, spoke these verses:
 
-> "Loud is the noise of the crowd.
-> No one thinks, 'I am a fool.'
-> As the Saṅgha was splitting,
-> no one thought of anything more.
+> <span class="verse-line">"Loud is the noise of the crowd.</span>
+> <span class="verse-line">No one thinks, 'I am a fool.'</span>
+> <span class="verse-line">As the Saṅgha was splitting,</span>
+> <span class="verse-line verse-line--last">no one thought of anything more.</span>
+> {: .verse }
 >
-> "Confused, putting on a show of wisdom,
-> they talk with words as their only range.
-> They open their mouths as wide as they like
-> and do not know what leads them on.
+> <span class="verse-line">"Confused, putting on a show of wisdom,</span>
+> <span class="verse-line">they talk with words as their only range.</span>
+> <span class="verse-line">They open their mouths as wide as they like</span>
+> <span class="verse-line verse-line--last">and do not know what leads them on.</span>
+> {: .verse }
 >
-> "'He insulted me, he hit me,
-> he beat me, he robbed me.'
-> For those who keep hold of that resentment,
-> enmity is not calmed.
+> <span class="verse-line">"'He insulted me, he hit me,</span>
+> <span class="verse-line">he beat me, he robbed me.'</span>
+> <span class="verse-line">For those who keep hold of that resentment,</span>
+> <span class="verse-line verse-line--last">enmity is not calmed.</span>
+> {: .verse }
 >
-> "'He insulted me, he hit me,
-> he beat me, he robbed me.'
-> For those who do not keep hold of that resentment,
-> enmity is calmed.
+> <span class="verse-line">"'He insulted me, he hit me,</span>
+> <span class="verse-line">he beat me, he robbed me.'</span>
+> <span class="verse-line">For those who do not keep hold of that resentment,</span>
+> <span class="verse-line verse-line--last">enmity is calmed.</span>
+> {: .verse }
 >
-> "Enmities are never calmed
-> by enmity here in the world.
-> They are calmed by non-enmity:
-> this is a law that has always held.
+> <span class="verse-line">"Enmities are never calmed</span>
+> <span class="verse-line">by enmity here in the world.</span>
+> <span class="verse-line">They are calmed by non-enmity:</span>
+> <span class="verse-line verse-line--last">this is a law that has always held.</span>
+> {: .verse }
 >
-> "Others do not understand
-> that here we are passing away.
-> Those who do understand it
-> settle their quarrels because of it.
+> <span class="verse-line">"Others do not understand</span>
+> <span class="verse-line">that here we are passing away.</span>
+> <span class="verse-line">Those who do understand it</span>
+> <span class="verse-line verse-line--last">settle their quarrels because of it.</span>
+> {: .verse }
 >
-> "Those who break bones and take lives,
-> who steal cattle, horses, and wealth,
-> who plunder a whole country,
-> even they can come together.
-> Why can't you?
+> <span class="verse-line">"Those who break bones and take lives,</span>
+> <span class="verse-line">who steal cattle, horses, and wealth,</span>
+> <span class="verse-line">who plunder a whole country,</span>
+> <span class="verse-line">even they can come together.</span>
+> <span class="verse-line verse-line--last">Why can't you?</span>
+> {: .verse }
 >
-> "If you find a wise companion,
-> someone to walk with, who lives well and is steady,
-> overcoming all dangers,
-> walk with them, glad and remembering.
+> <span class="verse-line">"If you find a wise companion,</span>
+> <span class="verse-line">someone to walk with, who lives well and is steady,</span>
+> <span class="verse-line">overcoming all dangers,</span>
+> <span class="verse-line verse-line--last">walk with them, glad and remembering.</span>
+> {: .verse }
 >
-> "If you find no wise companion,
-> someone to walk with, who lives well and is steady,
-> then, like a king who leaves the realm he has conquered,
-> walk alone, like a bull elephant in the wilds.
+> <span class="verse-line">"If you find no wise companion,</span>
+> <span class="verse-line">someone to walk with, who lives well and is steady,</span>
+> <span class="verse-line">then, like a king who leaves the realm he has conquered,</span>
+> <span class="verse-line verse-line--last">walk alone, like a bull elephant in the wilds.</span>
+> {: .verse }
 >
-> "It is better to walk alone.
-> There is no companionship with a fool.
-> Walk alone and do no harm,
-> untroubled, like a bull elephant in the wilds."
+> <span class="verse-line">"It is better to walk alone.</span>
+> <span class="verse-line">There is no companionship with a fool.</span>
+> <span class="verse-line">Walk alone and do no harm,</span>
+> <span class="verse-line verse-line--last">untroubled, like a bull elephant in the wilds."</span>
+> {: .verse }
 
 ### With Bhagu
 

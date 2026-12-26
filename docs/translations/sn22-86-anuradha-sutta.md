@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [SN 22.86 Translation Notes](sn22-86-anuradha-sutta-notes.md)
-- Source basis: the Pali text of SN 22. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).86 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 22.86 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `tathāgata` remains `Tathāgata`;
   `rūpa` is `form`; `vedanā` is `feeling`; `saññā` is `recognition`; `saṅkhārā`
   in the heap sequence is `putting-together activities`; `viññāṇa` is `knowing`;

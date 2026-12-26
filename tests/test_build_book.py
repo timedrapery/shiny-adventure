@@ -108,6 +108,18 @@ The governed body stays.
 
 
 class VerseTests(unittest.TestCase):
+    def test_quoted_verse_stays_in_its_quote(self) -> None:
+        page = (
+            '> <span class="verse-line">First line,</span>\n'
+            '> <span class="verse-line verse-line--last">second line.</span>\n'
+            "> {: .verse }\n"
+        )
+        stanza = "> | First line,\n> | second line.\n"
+        self.assertEqual(book.verse_to_line_blocks(page), stanza)
+        self.assertEqual(
+            book.verse_to_line_blocks(f"{page}>\n{page}"), f"{stanza}>\n{stanza}"
+        )
+
     def test_web_verse_becomes_a_pandoc_line_block(self) -> None:
         page = (
             'Prose.\n\n<span class="verse-number">21</span>'

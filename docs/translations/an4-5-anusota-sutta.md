@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [AN 4.5 Translation Notes](an4-5-anusota-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of AN 4.5 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - The four people are described through one sustained river image: going with
   the stream, going against it, standing firm, and crossing to dry land.
 - `tiṇṇo pāraṅgato` is rendered `crossed over, gone to the far shore`,
@@ -58,9 +58,10 @@ These, bhikkhus, are the four kinds of people found in the world.
 
 ### The Four in Verse
 
-People unrestrained in sensual pleasures, still caught in passion and enjoying
-those pleasures here, go to birth and aging again and again. Overwhelmed by
-ignorant wanting, they go with the stream.
+People unrestrained in sensual pleasures,
+still caught in passion and enjoying those pleasures here,
+go to birth and aging again and again.
+Overwhelmed by ignorant wanting, they go with the stream.
 
 So a clear-sighted person, with remembering established,
 does not indulge in sensual pleasures or harmful actions.

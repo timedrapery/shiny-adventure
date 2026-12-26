@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 5.14 Translation Notes](an5-14-vitthata-sutta-notes.md)
-- Source basis: the Pali text of AN 5. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).14 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 5.14 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bala` is `strength`, and the
   five strengths keep their records: `confidence strength`, `energy
   strength`, `remembering strength`, `collectedness strength`, and

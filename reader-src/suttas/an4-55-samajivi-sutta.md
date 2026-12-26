@@ -53,20 +53,23 @@ in the life to come."
 
 ### Verses
 
-> "When both have confidence and are generous,
-> restrained, living by the Dhamma,
-> husband and wife
-> speak kindly to each other.
+> <span class="verse-line">"When both have confidence and are generous,</span>
+> <span class="verse-line">restrained, living by the Dhamma,</span>
+> <span class="verse-line">husband and wife</span>
+> <span class="verse-line verse-line--last">speak kindly to each other.</span>
+> {: .verse }
 >
-> Their good fortune grows,
-> and they live at ease.
-> Their enemies are dismayed,
-> when both are equal in good habits.
+> <span class="verse-line">Their good fortune grows,</span>
+> <span class="verse-line">and they live at ease.</span>
+> <span class="verse-line">Their enemies are dismayed,</span>
+> <span class="verse-line verse-line--last">when both are equal in good habits.</span>
+> {: .verse }
 >
-> Having lived by the Dhamma here,
-> both equal in good habits and practice,
-> they rejoice in the world of the devas,
-> delighting, enjoying the pleasures they wish for."
+> <span class="verse-line">Having lived by the Dhamma here,</span>
+> <span class="verse-line">both equal in good habits and practice,</span>
+> <span class="verse-line">they rejoice in the world of the devas,</span>
+> <span class="verse-line verse-line--last">delighting, enjoying the pleasures they wish for."</span>
+> {: .verse }
 
 The fifth discourse is finished.
 

@@ -6,9 +6,9 @@
   a single Markdown document.
 - Companion translator notes:
   [DN 15 Translation Notes](dn15-mahanidana-sutta-notes.md)
-- Source basis: the Pali text of DN 15 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of DN 15 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `paṭiccasamuppāda` is rendered
   `dependent arising`; `paccaya` is rendered `condition`; `viññāṇa` is
   rendered `knowing`; `nāmarūpa` is rendered `name-and-form`; `phassa` is

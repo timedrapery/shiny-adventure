@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `sn45.8:1.1`–`sn45.8:10.7`.
 - Source check, 2026-12-25: the Pali text of SN 45.8 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
   `scripts/vri_source.py`. 309 Pali words.
-- Canonical reader source: <https://suttacentral.net/sn45.8/pli/ms>.
 - Control surfaces: the matching path definitions in MN 141, the right-effort
   formula in SN 51.13, the remembering and unification of mind definitions in SN 48.10,
   and the governed path-factor records.

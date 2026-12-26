@@ -7,9 +7,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 8.41 as segmented in SuttaCentral's
-  Bilara data (`an8.41:1.1` to `an8.41:10.2`), fetched from the upstream
-  Bilara root and matching its hash in `reviews/source-pins.json`.
+- First draft made from: the Pali text of AN 8.41 as segmented in
+  SuttaCentral's Bilara data (`an8.41:1.1` to `an8.41:10.2`), fetched from the
+  upstream Bilara root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of AN 8.41 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Aṭṭhakanipātapāḷi), read through
   `scripts/vri_source.py`. 353 Pali words.

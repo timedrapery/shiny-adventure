@@ -7,10 +7,10 @@
   document.
 - Companion translator notes:
   [Dhp 179-196 Translation Notes](dhp179-196-buddhavagga-notes.md)
-- Source basis: the Pali text of Dhp 179-196 as segmented in SuttaCentral's
-  Bilara data. Every sentence was checked again on 2026-12-25 against the
-  Chaṭṭha Saṅgāyana edition (VRI). The verse titles from the later commentary
-  are not translated.
+- Source basis: the Pali text of Dhp 179-196 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition. The verse titles from the later
+  commentary are not translated.
 - House choices that most affect this chapter: `taṇhā` is `ignorant
   wanting`; `khanti` is `patience`; `pāṭimokkha` is left untranslated;
   `adhicitta` is `the higher heart`; `saraṇa` is `refuge`; `kāma` is

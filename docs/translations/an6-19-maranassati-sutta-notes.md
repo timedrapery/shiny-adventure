@@ -7,9 +7,9 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 6.19 as segmented in SuttaCentral's
-  Bilara data (`an6.19:1.1` to `an6.19:16.4`), fetched from the upstream
-  Bilara root and matching its hash in `reviews/source-pins.json`.
+- First draft made from: the Pali text of AN 6.19 as segmented in
+  SuttaCentral's Bilara data (`an6.19:1.1` to `an6.19:16.4`), fetched from the
+  upstream Bilara root and matching its hash in `reviews/source-pins.json`.
 - Source check, 2026-12-25: the Pali text of AN 6.19 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Chakkanipātapāḷi), read through
   `scripts/vri_source.py`. 512 Pali words.

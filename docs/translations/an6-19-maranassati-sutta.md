@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 6.19 Translation Notes](an6-19-maranassati-sutta-notes.md)
-- Source basis: the Pali text of AN 6. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).19 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 6.19 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `maraṇassati` is `remembering
   death`; `pamatta` and `appamatta` are `heedless` and `heedful`, as in
   Dhp 21-32; `amata` is `the deathless`; `āsavānaṁ khayāya` is `for the

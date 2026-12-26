@@ -7,8 +7,8 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of SN 48.10 as segmented in SuttaCentral's
-  Bilara data.
+- First draft made from: the Pali text of SN 48.10 as segmented in
+  SuttaCentral's Bilara data.
 - Source check, 2026-12-25: the Pali text of SN 48.10 in the Chaṭṭha Saṅgāyana
   edition (VRI, Saṃyuttanikāya, Mahāvaggapāḷi), read through
   `scripts/vri_source.py`. 301 Pali words.

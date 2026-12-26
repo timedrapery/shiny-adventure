@@ -6,9 +6,9 @@
   readable as a single Markdown document.
 - Companion translator notes:
   [AN 11.9 Translation Notes](an11-9-saddha-sutta-notes.md)
-- Source basis: the Pali text of AN 11. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).9 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 11.9 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `jhāyati` is rendered `think
   like this` in instruction and positive contexts (house default); in the
   pejorative descriptive passages it is rendered `holds as theme`, following

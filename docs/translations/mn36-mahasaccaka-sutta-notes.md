@@ -5,12 +5,11 @@ This document records the source and editorial decisions for
 
 ## Source Base
 
-- Primary source: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
+- First draft made from: SuttaCentral Bilara Mahāsaṅgīti root text, segment IDs
   `mn36:1.1`–`mn36:48.18`.
 - Source check, 2026-12-25: the Pali text of MN 36 in the Chaṭṭha Saṅgāyana
   edition (VRI, Majjhimanikāya, Mūlapaṇṇāsapāḷi), read through
   `scripts/vri_source.py`. 3,990 Pali words.
-- Canonical reader source: <https://suttacentral.net/mn36/pli/ms>.
 - Source boundary: the whole discourse is translated. `mn36:48.18`
   (`Mahāsaccakasuttaṁ niṭṭhitaṁ chaṭṭhaṁ`) is rendered `The sixth discourse is
   finished.`, matching how MN 26 closes.

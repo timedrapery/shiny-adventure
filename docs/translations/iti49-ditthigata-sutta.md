@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [Iti 49 Translation Notes](iti49-ditthigata-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of Iti 49 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - The opening says that two views can take people over. One clings to
   continued becoming; the other welcomes annihilation as the answer.
 - The middle way is practical rather than speculative: see what has come to

@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 12.11 Translation Notes](sn12-11-ahara-sutta-notes.md)
-- Source basis: the Pali text of SN 12. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).11 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 12.11 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - Not to be confused with [SN 46.51](sn46-51-ahara-sutta.md), which is also
   titled Āhāra Sutta but is a different discourse, about what feeds and starves
   the hindrances and the awakening factors. This surface is the first in the

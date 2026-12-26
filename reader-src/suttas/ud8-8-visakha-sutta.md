@@ -87,15 +87,17 @@ without sorrow, stainless, and without despair, I say."
 Then, understanding what this meant, the Buddha expressed this inspired saying
 at that time:
 
-> "Whatever sorrow and lamentation there is,
-> and dissatisfaction of many kinds in the world,
-> it comes to be because of what is dear.
-> When nothing is dear, it does not come to be.
+> <span class="verse-line">"Whatever sorrow and lamentation there is,</span>
+> <span class="verse-line">and dissatisfaction of many kinds in the world,</span>
+> <span class="verse-line">it comes to be because of what is dear.</span>
+> <span class="verse-line verse-line--last">When nothing is dear, it does not come to be.</span>
+> {: .verse }
 >
-> So those are satisfied and free from sorrow
-> who hold nothing dear anywhere in the world.
-> So one who longs for the sorrowless, the stainless,
-> should hold nothing dear anywhere in the world."
+> <span class="verse-line">So those are satisfied and free from sorrow</span>
+> <span class="verse-line">who hold nothing dear anywhere in the world.</span>
+> <span class="verse-line">So one who longs for the sorrowless, the stainless,</span>
+> <span class="verse-line verse-line--last">should hold nothing dear anywhere in the world."</span>
+> {: .verse }
 
 The eighth discourse is finished.
 

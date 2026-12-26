@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [AN 6.63 Translation Notes](an6-63-nibbedhika-sutta-notes.md)
-- Source basis: the Pali text of AN 6. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).63 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of AN 6.63 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `kamma` is rendered `action`;
   `cetanā` is `intention`; `vipāka` is `result`; `kāma` is `sensuality`;
   `vedanā` is `feeling`; `saññā` is `recognition`; `āsava` is

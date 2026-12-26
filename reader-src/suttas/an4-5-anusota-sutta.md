@@ -71,24 +71,29 @@ These, bhikkhus, are the four kinds of people found in the world.
 
 ### The Four in Verse
 
-People unrestrained in sensual pleasures, still caught in passion and enjoying
-those pleasures here, go to birth and aging again and again. Overwhelmed by
-ignorant wanting, they go with the stream.
+<span class="verse-line">People unrestrained in sensual pleasures,</span>
+<span class="verse-line">still caught in passion and enjoying those pleasures here,</span>
+<span class="verse-line">go to birth and aging again and again.</span>
+<span class="verse-line verse-line--last">Overwhelmed by ignorant wanting, they go with the stream.</span>
+{: .verse }
 
-So a clear-sighted person, with remembering established,
-does not indulge in sensual pleasures or harmful actions.
-Even through pain, they should let sensual pleasures go.
-Such a person is said to go against the stream.
+<span class="verse-line">So a clear-sighted person, with remembering established,</span>
+<span class="verse-line">does not indulge in sensual pleasures or harmful actions.</span>
+<span class="verse-line">Even through pain, they should let sensual pleasures go.</span>
+<span class="verse-line verse-line--last">Such a person is said to go against the stream.</span>
+{: .verse }
 
-Someone who has abandoned five stains,
-a fully developed trainee who cannot fall back,
-master of their heart, with their faculties collected,
-is called a person who stands firm.
+<span class="verse-line">Someone who has abandoned five stains,</span>
+<span class="verse-line">a fully developed trainee who cannot fall back,</span>
+<span class="verse-line">master of their heart, with their faculties collected,</span>
+<span class="verse-line verse-line--last">is called a person who stands firm.</span>
+{: .verse }
 
-Whoever has fully understood things high and low
-has swept them away; they have ended and are no more.
-That sage has completed the holy life,
-gone to the world's end, and reached the far shore."
+<span class="verse-line">Whoever has fully understood things high and low</span>
+<span class="verse-line">has swept them away; they have ended and are no more.</span>
+<span class="verse-line">That sage has completed the holy life,</span>
+<span class="verse-line verse-line--last">gone to the world's end, and reached the far shore."</span>
+{: .verse }
 
 The fifth discourse is finished.
 
@@ -153,7 +158,7 @@ The fifth discourse is finished.
 
 - **Pali text:** Aṅguttaranikāya, Catukkanipātapāḷi, in the [Chaṭṭha Saṅgāyana Tipiṭaka, Vipassana Research Institute](https://tipitaka.org/romn/)
 - **Translation notes:** [Editorial decisions and source audit](https://github.com/timedrapery/shiny-adventure/blob/main/docs/translations/an4-5-anusota-sutta-notes.md)
-- **Text last revised:** 2026-12-25 · body version `771c568c`
+- **Text last revised:** 2026-12-25 · body version `f13efd7c`
 - [Report a problem with this page](https://github.com/timedrapery/shiny-adventure/issues/new?title=Reader%20correction%3A%20AN%204.5) · [License and reuse](https://github.com/timedrapery/shiny-adventure/blob/main/LICENSE)
 
 </details>

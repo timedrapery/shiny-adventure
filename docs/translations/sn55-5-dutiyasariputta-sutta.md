@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 55.5 Translation Notes](sn55-5-dutiyasariputta-sutta-notes.md)
-- Source basis: the Pali text of SN 55. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).5 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 55.5 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `sotāpatti` is rendered
   `stream-entry` and `sotāpanna` `stream-enterer`; `sappurisa` is `good
   person`; `yoniso manasikāra` is `wise attention`; `ariyo aṭṭhaṅgiko maggo` is

@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 36.6 Translation Notes](sn36-6-salla-sutta-notes.md)
-- Source basis: the Pali text of SN 36.6 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-24 against the Chaṭṭha
-  Saṅgāyana edition (VRI).
+- Source basis: the Pali text of SN 36.6 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-24. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `vedanā` is rendered `feeling`; the
   three feeling registers are rendered `pleasant feeling`, `unpleasant feeling`,
   and `feeling that is neither unpleasant nor pleasant`; `puthujjana` is

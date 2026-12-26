@@ -7,8 +7,8 @@ translation choices, source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of AN 10.60 as segmented in SuttaCentral's
-  Bilara data.
+- First draft made from: the Pali text of AN 10.60 as segmented in
+  SuttaCentral's Bilara data.
 - Source check, 2026-12-25: the Pali text of AN 10.60 in the Chaṭṭha Saṅgāyana
   edition (VRI, Aṅguttaranikāya, Dasakanipātapāḷi), read through
   `scripts/vri_source.py`. 651 Pali words.

@@ -119,30 +119,35 @@ ask him about it?"
 
 Then the bandit Aṅgulimāla addressed the Buddha in verse:
 
-> "Renunciant, while you are walking, you say, 'I have stopped.'
-> And to me, who has stopped, you say I have not stopped.
-> I ask you this, renunciant:
-> how have you stopped, and how have I not?"
+> <span class="verse-line">"Renunciant, while you are walking, you say, 'I have stopped.'</span>
+> <span class="verse-line">And to me, who has stopped, you say I have not stopped.</span>
+> <span class="verse-line">I ask you this, renunciant:</span>
+> <span class="verse-line verse-line--last">how have you stopped, and how have I not?"</span>
+> {: .verse }
 
-> "Aṅgulimāla, I have stopped for good:
-> I have laid down the rod toward all beings.
-> But you are unrestrained toward living things.
-> That is why I have stopped, and you have not."
+> <span class="verse-line">"Aṅgulimāla, I have stopped for good:</span>
+> <span class="verse-line">I have laid down the rod toward all beings.</span>
+> <span class="verse-line">But you are unrestrained toward living things.</span>
+> <span class="verse-line verse-line--last">That is why I have stopped, and you have not."</span>
+> {: .verse }
 
-> "At long last a revered great sage,
-> a speaker of truth, has come to this great forest.
-> I will give up doing harm for good,
-> now that I have heard your verse, which is in line with the Dhamma."
+> <span class="verse-line">"At long last a revered great sage,</span>
+> <span class="verse-line">a speaker of truth, has come to this great forest.</span>
+> <span class="verse-line">I will give up doing harm for good,</span>
+> <span class="verse-line verse-line--last">now that I have heard your verse, which is in line with the Dhamma."</span>
+> {: .verse }
 
-> With these words the bandit threw his sword and weapons
-> over a cliff into a chasm.
-> The bandit bowed at the Sugata's feet,
-> and asked him then and there for the going forth.
+> <span class="verse-line">With these words the bandit threw his sword and weapons</span>
+> <span class="verse-line">over a cliff into a chasm.</span>
+> <span class="verse-line">The bandit bowed at the Sugata's feet,</span>
+> <span class="verse-line verse-line--last">and asked him then and there for the going forth.</span>
+> {: .verse }
 >
-> Then the Buddha, the caring great sage,
-> teacher of the world with its devas,
-> said to him, 'Come, bhikkhu.'
-> And that was how he became a bhikkhu.
+> <span class="verse-line">Then the Buddha, the caring great sage,</span>
+> <span class="verse-line">teacher of the world with its devas,</span>
+> <span class="verse-line">said to him, 'Come, bhikkhu.'</span>
+> <span class="verse-line verse-line--last">And that was how he became a bhikkhu.</span>
+> {: .verse }
 
 ### The King
 
@@ -290,85 +295,101 @@ for many years, many hundreds of years, many thousands of years."
 Then Venerable Aṅgulimāla, alone in seclusion, experienced the satisfaction
 of release. At that time he spoke these inspired words:
 
-> "Whoever was heedless before
-> but afterward is heedless no more
-> lights up this world
-> like the moon freed from a cloud.
+> <span class="verse-line">"Whoever was heedless before</span>
+> <span class="verse-line">but afterward is heedless no more</span>
+> <span class="verse-line">lights up this world</span>
+> <span class="verse-line verse-line--last">like the moon freed from a cloud.</span>
+> {: .verse }
 >
-> Whoever covers over
-> a bad action they have done with a wholesome one
-> lights up this world
-> like the moon freed from a cloud.
+> <span class="verse-line">Whoever covers over</span>
+> <span class="verse-line">a bad action they have done with a wholesome one</span>
+> <span class="verse-line">lights up this world</span>
+> <span class="verse-line verse-line--last">like the moon freed from a cloud.</span>
+> {: .verse }
 >
-> The young bhikkhu
-> who takes up the Buddha's teaching
-> lights up this world
-> like the moon freed from a cloud.
+> <span class="verse-line">The young bhikkhu</span>
+> <span class="verse-line">who takes up the Buddha's teaching</span>
+> <span class="verse-line">lights up this world</span>
+> <span class="verse-line verse-line--last">like the moon freed from a cloud.</span>
+> {: .verse }
 >
-> Let my enemies hear a talk on the Dhamma.
-> Let my enemies devote themselves to the Buddha's teaching.
-> Let my enemies keep company with those people,
-> the peaceful, who lead others to the Dhamma alone.
+> <span class="verse-line">Let my enemies hear a talk on the Dhamma.</span>
+> <span class="verse-line">Let my enemies devote themselves to the Buddha's teaching.</span>
+> <span class="verse-line">Let my enemies keep company with those people,</span>
+> <span class="verse-line verse-line--last">the peaceful, who lead others to the Dhamma alone.</span>
+> {: .verse }
 >
-> Let my enemies hear the Dhamma in time
-> from those who speak of patience
-> and praise freedom from conflict,
-> and let them follow it.
+> <span class="verse-line">Let my enemies hear the Dhamma in time</span>
+> <span class="verse-line">from those who speak of patience</span>
+> <span class="verse-line">and praise freedom from conflict,</span>
+> <span class="verse-line verse-line--last">and let them follow it.</span>
+> {: .verse }
 >
-> Then surely they would not harm me,
-> or anyone else at all.
-> Having reached the highest peace,
-> they would protect the frail and the firm.
+> <span class="verse-line">Then surely they would not harm me,</span>
+> <span class="verse-line">or anyone else at all.</span>
+> <span class="verse-line">Having reached the highest peace,</span>
+> <span class="verse-line verse-line--last">they would protect the frail and the firm.</span>
+> {: .verse }
 >
-> Irrigators guide the water,
-> fletchers straighten arrows,
-> carpenters shape wood,
-> the wise tame themselves.
+> <span class="verse-line">Irrigators guide the water,</span>
+> <span class="verse-line">fletchers straighten arrows,</span>
+> <span class="verse-line">carpenters shape wood,</span>
+> <span class="verse-line verse-line--last">the wise tame themselves.</span>
+> {: .verse }
 >
-> Some are tamed by the rod,
-> by goads and whips.
-> I was tamed by someone steady,
-> without rod or weapon.
+> <span class="verse-line">Some are tamed by the rod,</span>
+> <span class="verse-line">by goads and whips.</span>
+> <span class="verse-line">I was tamed by someone steady,</span>
+> <span class="verse-line verse-line--last">without rod or weapon.</span>
+> {: .verse }
 >
-> My name is Harmless,
-> though I was harmful before.
-> Today my name is true:
-> I do no harm to anyone.
+> <span class="verse-line">My name is Harmless,</span>
+> <span class="verse-line">though I was harmful before.</span>
+> <span class="verse-line">Today my name is true:</span>
+> <span class="verse-line verse-line--last">I do no harm to anyone.</span>
+> {: .verse }
 >
-> I was a bandit before,
-> known far and wide as Aṅgulimāla.
-> Swept along by the great flood,
-> I went for refuge to the Buddha.
+> <span class="verse-line">I was a bandit before,</span>
+> <span class="verse-line">known far and wide as Aṅgulimāla.</span>
+> <span class="verse-line">Swept along by the great flood,</span>
+> <span class="verse-line verse-line--last">I went for refuge to the Buddha.</span>
+> {: .verse }
 >
-> I had blood on my hands before,
-> known far and wide as Aṅgulimāla.
-> See my going for refuge:
-> the conduit to becoming is uprooted.
+> <span class="verse-line">I had blood on my hands before,</span>
+> <span class="verse-line">known far and wide as Aṅgulimāla.</span>
+> <span class="verse-line">See my going for refuge:</span>
+> <span class="verse-line verse-line--last">the conduit to becoming is uprooted.</span>
+> {: .verse }
 >
-> I did many actions
-> of the kind that lead to a bad destination.
-> The result of those actions has touched me,
-> and I eat my food free of debt.
+> <span class="verse-line">I did many actions</span>
+> <span class="verse-line">of the kind that lead to a bad destination.</span>
+> <span class="verse-line">The result of those actions has touched me,</span>
+> <span class="verse-line verse-line--last">and I eat my food free of debt.</span>
+> {: .verse }
 >
-> Fools, people of poor understanding,
-> give themselves to heedlessness;
-> the intelligent guard heedfulness
-> as their greatest treasure.
+> <span class="verse-line">Fools, people of poor understanding,</span>
+> <span class="verse-line">give themselves to heedlessness;</span>
+> <span class="verse-line">the intelligent guard heedfulness</span>
+> <span class="verse-line verse-line--last">as their greatest treasure.</span>
+> {: .verse }
 >
-> Do not give yourselves to heedlessness,
-> nor to intimacy with sensual delight.
-> Whoever is heedful and practices the mental themes
-> reaches abundant satisfaction.
+> <span class="verse-line">Do not give yourselves to heedlessness,</span>
+> <span class="verse-line">nor to intimacy with sensual delight.</span>
+> <span class="verse-line">Whoever is heedful and practices the mental themes</span>
+> <span class="verse-line verse-line--last">reaches abundant satisfaction.</span>
+> {: .verse }
 >
-> It was welcome, not unwelcome,
-> and it was no bad advice for me.
-> Of all the teachings that are shared out,
-> I came to the best.
+> <span class="verse-line">It was welcome, not unwelcome,</span>
+> <span class="verse-line">and it was no bad advice for me.</span>
+> <span class="verse-line">Of all the teachings that are shared out,</span>
+> <span class="verse-line verse-line--last">I came to the best.</span>
+> {: .verse }
 >
-> It was welcome, not unwelcome,
-> and it was no bad advice for me.
-> The three clear knowledges are attained,
-> and the Buddha's teaching is done."
+> <span class="verse-line">It was welcome, not unwelcome,</span>
+> <span class="verse-line">and it was no bad advice for me.</span>
+> <span class="verse-line">The three clear knowledges are attained,</span>
+> <span class="verse-line verse-line--last">and the Buddha's teaching is done."</span>
+> {: .verse }
 
 The Aṅgulimāla Sutta, the sixth, is finished.
 

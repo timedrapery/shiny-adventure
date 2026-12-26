@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 51.13 Translation Notes](sn51-13-chandasamadhi-sutta-notes.md)
-- Source basis: the Pali text of SN 51. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).13 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 51.13 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `chanda` is rendered
   `wise wanting`; `iddhipāda` is rendered `basis of power`; `vīmaṁsā` is
   rendered `investigation`; `vīriya` is rendered `energy`; `citta` is rendered

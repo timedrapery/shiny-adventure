@@ -59,64 +59,72 @@ with contempt as young."
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "A ruling noble of good birth,
-> high-born and famous:
-> no one should look down on him as young
-> or treat him with contempt.
+> <span class="verse-line">"A ruling noble of good birth,</span>
+> <span class="verse-line">high-born and famous:</span>
+> <span class="verse-line">no one should look down on him as young</span>
+> <span class="verse-line verse-line--last">or treat him with contempt.</span>
+> {: .verse }
 >
-> For this lord of men, the ruling noble,
-> may yet gain the kingdom.
-> Then in anger he strikes hard
-> with a king's punishment.
-> So keep clear of him
-> to protect your own life.
+> <span class="verse-line">For this lord of men, the ruling noble,</span>
+> <span class="verse-line">may yet gain the kingdom.</span>
+> <span class="verse-line">Then in anger he strikes hard</span>
+> <span class="verse-line">with a king's punishment.</span>
+> <span class="verse-line">So keep clear of him</span>
+> <span class="verse-line verse-line--last">to protect your own life.</span>
+> {: .verse }
 >
-> In a village or in the wilds,
-> wherever you see a snake,
-> no one should look down on it as young
-> or treat it with contempt.
+> <span class="verse-line">In a village or in the wilds,</span>
+> <span class="verse-line">wherever you see a snake,</span>
+> <span class="verse-line">no one should look down on it as young</span>
+> <span class="verse-line verse-line--last">or treat it with contempt.</span>
+> {: .verse }
 >
-> In many shapes and colors
-> the fiery serpent moves.
-> Someday it may strike and bite the fool,
-> a man or a woman.
-> So keep clear of it
-> to protect your own life.
+> <span class="verse-line">In many shapes and colors</span>
+> <span class="verse-line">the fiery serpent moves.</span>
+> <span class="verse-line">Someday it may strike and bite the fool,</span>
+> <span class="verse-line">a man or a woman.</span>
+> <span class="verse-line">So keep clear of it</span>
+> <span class="verse-line verse-line--last">to protect your own life.</span>
+> {: .verse }
 >
-> A blazing fire with a huge appetite,
-> that leaves a black trail:
-> no one should look down on it as young
-> or treat it with contempt.
+> <span class="verse-line">A blazing fire with a huge appetite,</span>
+> <span class="verse-line">that leaves a black trail:</span>
+> <span class="verse-line">no one should look down on it as young</span>
+> <span class="verse-line verse-line--last">or treat it with contempt.</span>
+> {: .verse }
 >
-> For when it finds fuel
-> and grows into a great blaze,
-> someday it may catch and burn the fool,
-> a man or a woman.
-> So keep clear of it
-> to protect your own life.
+> <span class="verse-line">For when it finds fuel</span>
+> <span class="verse-line">and grows into a great blaze,</span>
+> <span class="verse-line">someday it may catch and burn the fool,</span>
+> <span class="verse-line">a man or a woman.</span>
+> <span class="verse-line">So keep clear of it</span>
+> <span class="verse-line verse-line--last">to protect your own life.</span>
+> {: .verse }
 >
-> When a fire burns a forest,
-> the blaze that leaves a black trail,
-> new shoots grow there
-> as the days and nights go by.
+> <span class="verse-line">When a fire burns a forest,</span>
+> <span class="verse-line">the blaze that leaves a black trail,</span>
+> <span class="verse-line">new shoots grow there</span>
+> <span class="verse-line verse-line--last">as the days and nights go by.</span>
+> {: .verse }
 >
-> But when a bhikkhu accomplished in good habits
-> burns someone with his power,
-> that one's children and cattle do not thrive,
-> and his heirs find no wealth.
-> Without offspring, without heirs,
-> they become like palm stumps.
+> <span class="verse-line">But when a bhikkhu accomplished in good habits</span>
+> <span class="verse-line">burns someone with his power,</span>
+> <span class="verse-line">that one's children and cattle do not thrive,</span>
+> <span class="verse-line">and his heirs find no wealth.</span>
+> <span class="verse-line">Without offspring, without heirs,</span>
+> <span class="verse-line verse-line--last">they become like palm stumps.</span>
+> {: .verse }
 >
-> So a wise person,
-> seeing what is good for himself,
-> should treat each of these rightly:
-> a snake, a fire,
-> a famous ruling noble,
-> and a bhikkhu accomplished in good habits."
+> <span class="verse-line">So a wise person,</span>
+> <span class="verse-line">seeing what is good for himself,</span>
+> <span class="verse-line">should treat each of these rightly:</span>
+> <span class="verse-line">a snake, a fire,</span>
+> <span class="verse-line">a famous ruling noble,</span>
+> <span class="verse-line verse-line--last">and a bhikkhu accomplished in good habits."</span>
+> {: .verse }
 
 ### Going for Refuge
 

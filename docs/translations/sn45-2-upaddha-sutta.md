@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [SN 45.2 Translation Notes](sn45-2-upaddha-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data.
-  Every sentence was checked again on 2026-12-24 against the Chaṭṭha Saṅgāyana
-  edition (VRI).
+- Source basis: the Pali text of SN 45.2 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-24. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `kalyāṇamittatā`, `kalyāṇasahāyatā`, and `kalyāṇasampavaṅkatā` are rendered
   `good friendship, good companionship, and good fellowship`.
 - `brahmacariya` is rendered `holy life`; the text's point is the whole

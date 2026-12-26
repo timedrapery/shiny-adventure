@@ -7,9 +7,9 @@ source-audit calls, and edition notes that govern it.
 
 ## Source Base
 
-- Primary source: the Pali text of Snp 1.8 as segmented in SuttaCentral's
-  Bilara data (`snp1.8:0.1` to `snp1.8:10.5`), fetched from the upstream
-  Bilara root.
+- First draft made from: the Pali text of Snp 1.8 as segmented in
+  SuttaCentral's Bilara data (`snp1.8:0.1` to `snp1.8:10.5`), fetched from the
+  upstream Bilara root.
 - Source check, 2026-12-25: the Pali text of Snp 1.8 in the Chaṭṭha Saṅgāyana
   edition (VRI, Khuddakanikāya, Suttanipātapāḷi), read through
   `scripts/vri_source.py`. 140 Pali words.

@@ -91,20 +91,23 @@ to nibbāna."
 
 ### Verses
 
-> "A bhikkhu established in good habits,
-> restrained in the faculties,
-> who knows measure in eating
-> and is devoted to wakefulness,
+> <span class="verse-line">"A bhikkhu established in good habits,</span>
+> <span class="verse-line">restrained in the faculties,</span>
+> <span class="verse-line">who knows measure in eating</span>
+> <span class="verse-line verse-line--last">and is devoted to wakefulness,</span>
+> {: .verse }
 >
-> living like this, ardent,
-> tireless day and night,
-> develops what is wholesome
-> to reach security from the yoke.
+> <span class="verse-line">living like this, ardent,</span>
+> <span class="verse-line">tireless day and night,</span>
+> <span class="verse-line">develops what is wholesome</span>
+> <span class="verse-line verse-line--last">to reach security from the yoke.</span>
+> {: .verse }
 >
-> A bhikkhu who delights in heedfulness,
-> or who sees fear in heedlessness,
-> cannot fall away
-> and is close to nibbāna."
+> <span class="verse-line">A bhikkhu who delights in heedfulness,</span>
+> <span class="verse-line">or who sees fear in heedlessness,</span>
+> <span class="verse-line">cannot fall away</span>
+> <span class="verse-line verse-line--last">and is close to nibbāna."</span>
+> {: .verse }
 
 The seventh discourse is finished.
 

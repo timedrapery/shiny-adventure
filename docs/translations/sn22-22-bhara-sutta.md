@@ -6,9 +6,9 @@
   as a single Markdown document.
 - Companion translator notes:
   [SN 22.22 Translation Notes](sn22-22-bhara-sutta-notes.md)
-- Source basis: the Pali text of SN 22. Every sentence was checked again on
-  2026-12-25 against the Chaṭṭha Saṅgāyana edition (VRI).22 as segmented in
-  SuttaCentral's Bilara data.
+- Source basis: the Pali text of SN 22.22 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - House choices that most affect this sutta: `bhāra` is rendered `burden`;
   `pañcupādānakkhandhā` is rendered `five grasped-at heaps`; `puggala` is
   rendered `individual`; `taṇhā` is rendered `ignorant wanting`; the origin

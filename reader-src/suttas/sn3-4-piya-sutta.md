@@ -57,33 +57,36 @@ hold themselves dear."
 
 ### Verses
 
-<span class="verse-line">That is what the Buddha said. Having said this, the Sugata, the Teacher, said</span>
-<span class="verse-line verse-line--last">further:</span>
-{: .verse }
+That is what the Buddha said. Having said this, the Sugata, the Teacher, said
+further:
 
-> "If one knew oneself as dear,
-> one would not yoke oneself to harm.
-> Satisfaction is not easy to find
-> for someone who does wrong.
+> <span class="verse-line">"If one knew oneself as dear,</span>
+> <span class="verse-line">one would not yoke oneself to harm.</span>
+> <span class="verse-line">Satisfaction is not easy to find</span>
+> <span class="verse-line verse-line--last">for someone who does wrong.</span>
+> {: .verse }
 >
-> When the End-maker has seized a person
-> who is leaving the human state,
-> what is truly their own?
-> What do they take with them as they go?
-> What follows after them
-> like a shadow that never leaves?
+> <span class="verse-line">When the End-maker has seized a person</span>
+> <span class="verse-line">who is leaving the human state,</span>
+> <span class="verse-line">what is truly their own?</span>
+> <span class="verse-line">What do they take with them as they go?</span>
+> <span class="verse-line">What follows after them</span>
+> <span class="verse-line verse-line--last">like a shadow that never leaves?</span>
+> {: .verse }
 >
-> Both the benefit and the harm
-> that a mortal does here:
-> that is truly their own,
-> that they take with them as they go,
-> that follows after them
-> like a shadow that never leaves.
+> <span class="verse-line">Both the benefit and the harm</span>
+> <span class="verse-line">that a mortal does here:</span>
+> <span class="verse-line">that is truly their own,</span>
+> <span class="verse-line">that they take with them as they go,</span>
+> <span class="verse-line">that follows after them</span>
+> <span class="verse-line verse-line--last">like a shadow that never leaves.</span>
+> {: .verse }
 >
-> So one should do what is good,
-> a store for the life to come.
-> Acts that bring benefit are a support
-> for living beings in the next world."
+> <span class="verse-line">So one should do what is good,</span>
+> <span class="verse-line">a store for the life to come.</span>
+> <span class="verse-line">Acts that bring benefit are a support</span>
+> <span class="verse-line verse-line--last">for living beings in the next world."</span>
+> {: .verse }
 
 <details class="reader-terms">
 <summary>Words used in this translation (6)</summary>

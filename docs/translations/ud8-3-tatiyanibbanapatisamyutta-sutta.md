@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [Ud 8.3 Translation Notes](ud8-3-tatiyanibbanapatisamyutta-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of Ud 8.3 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition.
 - This is the repository's first Udāna surface, so it also settles the
   collection's framing formula. See the notes.
 - `ajāta abhūta akata asaṅkhata` is rendered as four parallel participles —

@@ -668,21 +668,70 @@ def render_first_twelve_progress(surface: TranslationSurface) -> list[str]:
 
 VERSE_HEADING_RE = re.compile(r"^#{2,6}\s+Verses?\b")
 VERSE_NUMBER_RE = re.compile(r"^\*\*(\d+)\*\*\s+")
+# A line that stops this early, with the next word still to come, is a verse line.
+VERSE_BREAK_WIDTH = 66
+
+
+def is_set_as_verse(lines: list[str]) -> bool:
+    """Say whether a paragraph's line breaks are verse lines, not plain wrapping.
+
+    Wrapped prose fills each line before it breaks. In a stanza the next word
+    would usually have fitted, so the break is there on purpose.
+    """
+    breaks = list(zip(lines, lines[1:]))
+    early = sum(
+        len(line) + 1 + len(following.split()[0]) <= VERSE_BREAK_WIDTH
+        for line, following in breaks
+    )
+    return bool(breaks) and early >= max(1, 0.6 * len(breaks))
+
+
+def mark_stanza(stanza: str) -> str:
+    """Give each line of a stanza its own span, and the stanza a class."""
+    prefix = ""
+    number = VERSE_NUMBER_RE.match(stanza)
+    if number:
+        prefix = f'<span class="verse-number">{number.group(1)}</span>'
+        stanza = stanza[number.end():]
+    raw = [line.strip() for line in stanza.split("\n") if line.strip()]
+    lines = [
+        '<span class="verse-line'
+        + (" verse-line--last" if index == len(raw) - 1 else "")
+        + f'">{line}</span>'
+        for index, line in enumerate(raw)
+    ]
+    return prefix + "\n".join(lines) + "\n{: .verse }"
+
+
+def present_quoted_verse(quote: str) -> str:
+    """Mark the stanzas of a block quote, and leave quoted prose alone."""
+    inner = "\n".join(line.lstrip()[1:].strip() for line in quote.split("\n"))
+    parts = [part.strip("\n") for part in re.split(r"\n{2,}", inner)]
+    if not any(is_set_as_verse(part.split("\n")) for part in parts):
+        return quote
+    marked = "\n\n".join(
+        mark_stanza(part) if is_set_as_verse(part.split("\n")) else part
+        for part in parts
+    )
+    return "\n".join(f"> {line}".rstrip() for line in marked.split("\n"))
 
 
 def present_verse(body: str) -> str:
     """Mark verse stanzas so the reader keeps their line breaks.
 
     A governed translation sets verse as one paragraph per stanza, one line per
-    verse line, under a heading that starts with `Verse` or `Verses`. Plain
-    Markdown joins those lines into running prose, so each multi-line paragraph
-    in such a section gets a `verse` class and each line its own `verse-line`
-    span, which the stylesheet sets as a block with a hanging indent so a
-    wrapped line is distinguishable from a new one. The class sits on the paragraph itself, not on a wrapper, so
-    the paragraph stays a direct child of the translation and reader feedback
-    still finds it. Single-line paragraphs in the section, such as a closing
-    `The first discourse is finished.`, stay prose. A stanza that opens with a
-    bold number (`**21** ...`) shows that number as its verse number.
+    verse line. Plain Markdown joins those lines into running prose, so each
+    stanza gets a `verse` class and each line its own `verse-line` span, which
+    the stylesheet sets as a block with a hanging indent so a wrapped line is
+    distinguishable from a new one. A stanza is a multi-line paragraph under a
+    heading that starts with `Verse` or `Verses`, or a paragraph anywhere, also
+    in a block quote, whose line breaks are deliberate. Prose that ends with a
+    colon to introduce the verse stays prose. The class sits on the
+    paragraph itself, not on a wrapper, so the paragraph stays a direct child of
+    the translation and reader feedback still finds it. Single-line paragraphs,
+    such as a closing `The first discourse is finished.`, stay prose. A stanza
+    that opens with a bold number (`**21** ...`) shows that number as its verse
+    number.
     """
     out: list[str] = []
     in_verse = False
@@ -691,25 +740,15 @@ def present_verse(body: str) -> str:
         first = stripped.lstrip()
         if first.startswith("#") and "\n" not in stripped.strip():
             in_verse = bool(VERSE_HEADING_RE.match(first))
-            out.append(block)
-            continue
-        is_paragraph = first and not re.match(r"^([-*+]\s|\d+\.\s|>|<|\|)", first)
-        if in_verse and is_paragraph and "\n" in stripped.strip():
-            stanza = stripped.strip()
-            prefix = ""
-            number = VERSE_NUMBER_RE.match(stanza)
-            if number:
-                prefix = f'<span class="verse-number">{number.group(1)}</span>'
-                stanza = stanza[number.end():]
-            raw = [line.strip() for line in stanza.split("\n") if line.strip()]
-            lines = [
-                f'<span class="verse-line'
-                + (' verse-line--last' if index == len(raw) - 1 else '')
-                + f'">{line}</span>'
-                for index, line in enumerate(raw)
-            ]
-            out.append(prefix + "\n".join(lines) + "\n{: .verse }")
-            continue
+        elif first.startswith(">"):
+            block = present_quoted_verse(stripped)
+        elif first and not re.match(r"^([-*+]\s|\d+\.\s|<|\|)", first):
+            lines = stripped.strip().split("\n")
+            introduces = lines[-1].endswith(":")
+            if len(lines) > 1 and (
+                is_set_as_verse(lines) or (in_verse and not introduces)
+            ):
+                block = mark_stanza(stripped.strip())
         out.append(block)
     return "\n\n".join(out)
 

@@ -6,10 +6,10 @@
   as a single Markdown document.
 - Companion translator notes:
   [MN 113 Translation Notes](mn113-sappurisa-sutta-notes.md)
-- Source basis: the Pali text of MN 113 as segmented in SuttaCentral's Bilara
-  data. Every sentence was checked again on 2026-12-25 against the Chaṭṭha
-  Saṅgāyana edition (VRI). The passages the source abbreviates are written out
-  in full.
+- Source basis: the Pali text of MN 113 in the Chaṭṭha Saṅgāyana edition (VRI).
+  Every sentence was checked against it on 2026-12-25. The first draft was made
+  from the Mahāsaṅgīti edition. The passages the source abbreviates are written
+  out in full.
 - House choices that most affect this sutta: `sappurisa` is `good person` and
   `asappurisa` `bad person`; `atammayatā` is `non-identification`; `maññati`
   is `thinks of`; the mental themes follow MN 19 and the formless spheres and

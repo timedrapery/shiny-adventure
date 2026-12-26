@@ -4,9 +4,9 @@
 
 - Companion translator notes:
   [SN 46.1 Translation Notes](sn46-1-himavanta-sutta-notes.md)
-- Primary source: the Mahāsaṅgīti Pali text in SuttaCentral's Bilara data. Every
-  sentence was checked again on 2026-12-25 against the Chaṭṭha Saṅgāyana edition
-  (VRI).
+- Source basis: the Pali text of SN 46.1 in the Chaṭṭha Saṅgāyana edition
+  (VRI). Every sentence was checked against it on 2026-12-25. The first draft
+  was made from the Mahāsaṅgīti edition.
 - `sīla` is `good habits`, and the English repeats `relying on`
   for `nissāya` on both sides of the simile, as the Pali does.
 - `mahantatta vepulatta` is `greatness and fullness` in both halves. The pair
